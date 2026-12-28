@@ -1,0 +1,141 @@
+{
+ "note": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "bb2a41b401e54d5b",
+ "extracted_at": "2026-12-28T02:07:49-05:00",
+ "prompt_tokens": 2192,
+ "completion_tokens": 5309,
+ "reasoning_tokens": 4314,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 148.5,
+ "completion_tokens_all": 5309,
+ "entities": [
+  {
+   "name": "Dora Noda",
+   "type": "Person",
+   "quote": "Dora Noda writes that the August 21, 2026 ComputeSDK burst benchmark"
+  },
+  {
+   "name": "ComputeSDK burst benchmark",
+   "type": "Dataset",
+   "quote": "the August 21, 2026 ComputeSDK burst benchmark"
+  },
+  {
+   "name": "Daytona",
+   "type": "Tool",
+   "quote": "The fastest median, Daytona at 0.27 seconds, succeeded only 37 of 100 attempts"
+  },
+  {
+   "name": "E2B",
+   "type": "Tool",
+   "quote": "the row with the 1.61-second median, E2B, completed all 100"
+  },
+  {
+   "name": "Modal",
+   "type": "Tool",
+   "quote": "Modal posts an 0.88s median compressing to a 1.08s P99, all 100 completions"
+  },
+  {
+   "name": "Runloop",
+   "type": "Tool",
+   "quote": "Runloop's 0.89s median with a 3.27s P95 sits 10ms off Modal's 0.88s median"
+  },
+  {
+   "name": "Firecracker",
+   "type": "Tool",
+   "quote": "E2B builds on Firecracker microVMs"
+  },
+  {
+   "name": "gVisor",
+   "type": "Tool",
+   "quote": "Modal on gVisor"
+  },
+  {
+   "name": "median",
+   "type": "Metric",
+   "quote": "Daytona posts a 0.27-second median in the August burst run"
+  },
+  {
+   "name": "Sol",
+   "type": "Tool",
+   "quote": "an AI coding agent named Sol live-testing ten providers on August 27, 2026"
+  },
+  {
+   "name": "agent-experience benchmark",
+   "type": "Dataset",
+   "quote": "Superagent's agent-experience benchmark (an AI coding agent named Sol live-testing ten providers on August 27, 2026)"
+  },
+  {
+   "name": "NumaVM",
+   "type": "Tool",
+   "quote": "restore snapshots (~125ms class, NumaVM March 2026)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Daytona",
+   "relation": "contrasts_with",
+   "target": "E2B",
+   "quote": "The fastest median, Daytona at 0.27 seconds, succeeded only 37 of 100 attempts; the row with the 1.61-second median, E2B, completed all 100.",
+   "verifier": "supported",
+   "verifier_reason": "Quote directly compares Daytona and E2B performance."
+  },
+  {
+   "source": "E2B",
+   "relation": "uses",
+   "target": "Firecracker",
+   "quote": "E2B builds on Firecracker microVMs",
+   "verifier": "supported",
+   "verifier_reason": "Quote states E2B builds on Firecracker microVMs.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Modal",
+   "relation": "uses",
+   "target": "gVisor",
+   "quote": "Modal on gVisor",
+   "verifier": "supported",
+   "verifier_reason": "Quote states Modal runs on gVisor.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Runloop",
+   "relation": "contrasts_with",
+   "target": "Modal",
+   "quote": "Runloop's median (0.89s) and Modal's (0.88s) differ by 10ms but Runloop's P95 (3.27s) is 3.3x Modal's (1.00s)",
+   "verifier": "supported",
+   "verifier_reason": "Quote directly contrasts Runloop and Modal latency stats."
+  },
+  {
+   "source": "Daytona",
+   "relation": "measured_by",
+   "target": "median",
+   "quote": "Daytona posts a 0.27-second median in the August burst run but completed only 37 of 100 attempts",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Daytona posts a 0.27-second median."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Sol",
+   "relation": "part_of",
+   "target": "agent-experience benchmark",
+   "quote": "Superagent's agent-experience benchmark (an AI coding agent named Sol live-testing ten providers on August 27, 2026)",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions Sol within benchmark context but does not assert part_of."
+  }
+ ]
+}

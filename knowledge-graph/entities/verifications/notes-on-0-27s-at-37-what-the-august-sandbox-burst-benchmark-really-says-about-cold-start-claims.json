@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1087,
+ "completion_tokens": 1138,
+ "reasoning_tokens": 905,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 28.2,
+ "completion_tokens_all": 1138,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Daytona",
+   "relation": "contrasts_with",
+   "target": "E2B",
+   "verdict": "supported",
+   "reason": "Quote directly compares Daytona and E2B performance."
+  },
+  {
+   "id": 1,
+   "source": "E2B",
+   "relation": "uses",
+   "target": "Firecracker",
+   "verdict": "supported",
+   "reason": "Quote states E2B builds on Firecracker microVMs."
+  },
+  {
+   "id": 2,
+   "source": "Modal",
+   "relation": "uses",
+   "target": "gVisor",
+   "verdict": "supported",
+   "reason": "Quote states Modal runs on gVisor."
+  },
+  {
+   "id": 3,
+   "source": "Runloop",
+   "relation": "contrasts_with",
+   "target": "Modal",
+   "verdict": "supported",
+   "reason": "Quote directly contrasts Runloop and Modal latency stats."
+  },
+  {
+   "id": 4,
+   "source": "Daytona",
+   "relation": "measured_by",
+   "target": "median",
+   "verdict": "supported",
+   "reason": "Quote says Daytona posts a 0.27-second median."
+  },
+  {
+   "id": 5,
+   "source": "Sol",
+   "relation": "part_of",
+   "target": "agent-experience benchmark",
+   "verdict": "co_mention",
+   "reason": "Quote mentions Sol within benchmark context but does not assert part_of."
+  }
+ ]
+}

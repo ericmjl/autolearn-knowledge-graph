@@ -1,0 +1,136 @@
+{
+ "note": "bursts-size-the-pool-on-p99-and-success-rate-not-the-median",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "4a86a270c0802b24",
+ "extracted_at": "2026-12-28T02:07:00-05:00",
+ "prompt_tokens": 1542,
+ "completion_tokens": 3572,
+ "reasoning_tokens": 2493,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 99.8,
+ "completion_tokens_all": 3572,
+ "entities": [
+  {
+   "name": "Daytona",
+   "type": "Tool",
+   "quote": "Daytona posts a 0.27-second median in the August 100-way burst yet completed only 37 of 100 attempts"
+  },
+  {
+   "name": "E2B",
+   "type": "Tool",
+   "quote": "E2B's 1.61-second median with a 1.81s P99 completed all 100"
+  },
+  {
+   "name": "Runloop",
+   "type": "Tool",
+   "quote": "Runloop's 0.89s median sits 10ms below Modal's 0.88s"
+  },
+  {
+   "name": "Modal",
+   "type": "Tool",
+   "quote": "Runloop's 0.89s median sits 10ms below Modal's 0.88s"
+  },
+  {
+   "name": "Firecracker",
+   "type": "Tool",
+   "quote": "Firecracker microVMs pay a near-constant resume cost and every launch completes"
+  },
+  {
+   "name": "gVisor",
+   "type": "Tool",
+   "quote": "gVisor compresses to a tight tail with all 100 completions"
+  },
+  {
+   "name": "August 100-way burst",
+   "type": "Dataset",
+   "quote": "Daytona posts a 0.27-second median in the August 100-way burst yet completed only 37 of 100 attempts"
+  },
+  {
+   "name": "P99",
+   "type": "Metric",
+   "quote": "E2B's 1.61-second median with a 1.81s P99 completed all 100"
+  },
+  {
+   "name": "P95",
+   "type": "Metric",
+   "quote": "Runloop's P95 (3.27s) runs 3.3x Modal's (1.00s)"
+  },
+  {
+   "name": "success rate",
+   "type": "Metric",
+   "quote": "the new source shows it lands in the success rate and the P99, not the median"
+  },
+  {
+   "name": "warm pool exhausted",
+   "type": "Concept",
+   "quote": "the 0.27s container-pool row is a warm pool exhausted"
+  },
+  {
+   "name": "capacity bet",
+   "type": "Concept",
+   "quote": "the pool behind it is a capacity bet"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Daytona",
+   "relation": "evaluated_on",
+   "target": "August 100-way burst",
+   "quote": "Daytona posts a 0.27-second median in the August 100-way burst yet completed only 37 of 100 attempts",
+   "verifier": "supported",
+   "verifier_reason": "Daytona posts a median in the August 100-way burst."
+  },
+  {
+   "source": "E2B",
+   "relation": "evaluated_on",
+   "target": "August 100-way burst",
+   "quote": "Daytona posts a 0.27-second median in the August 100-way burst yet completed only 37 of 100 attempts, while E2B's 1.61-second median with a 1.81s P99 completed all 100",
+   "verifier": "supported",
+   "verifier_reason": "E2B is compared in the same August 100-way burst context."
+  },
+  {
+   "source": "Runloop",
+   "relation": "contrasts_with",
+   "target": "Modal",
+   "quote": "Runloop's 0.89s median sits 10ms below Modal's 0.88s, but Runloop's P95 (3.27s) runs 3.3x Modal's (1.00s)",
+   "verifier": "supported",
+   "verifier_reason": "Runloop and Modal are set against each other on latency."
+  },
+  {
+   "source": "E2B",
+   "relation": "measured_by",
+   "target": "P99",
+   "quote": "E2B's 1.61-second median with a 1.81s P99 completed all 100",
+   "verifier": "supported",
+   "verifier_reason": "E2B is reported with a 1.81s P99."
+  },
+  {
+   "source": "Runloop",
+   "relation": "measured_by",
+   "target": "P95",
+   "quote": "Runloop's P95 (3.27s) runs 3.3x Modal's (1.00s)",
+   "verifier": "supported",
+   "verifier_reason": "Runloop is reported with P95 3.27s."
+  },
+  {
+   "source": "Modal",
+   "relation": "measured_by",
+   "target": "P95",
+   "quote": "Runloop's P95 (3.27s) runs 3.3x Modal's (1.00s)",
+   "verifier": "supported",
+   "verifier_reason": "Modal is reported with P95 1.00s."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

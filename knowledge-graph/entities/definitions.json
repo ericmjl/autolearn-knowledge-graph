@@ -3345,18 +3345,22 @@
   },
   "agentdojo": {
    "evidence_quote": "security tests indirect prompt injection with AgentDojo's 97 tasks and 629 injection cases",
-   "generated_at": "2026-12-05T17:32:59-05:00",
-   "input_hash": "ff9ce8a611d1c87d",
+   "generated_at": "2026-12-28T02:47:48-05:00",
+   "input_hash": "9ca9ee9151c34a7e",
    "model": "inkling-2-mini",
    "name": "AgentDojo",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-how-to-evaluate-an-ai-agent-before-production"
+    "coverage-breadth-in-red-team-reports-hides-architectural-failure-modes",
+    "notes-on-how-to-evaluate-an-ai-agent-before-production",
+    "notes-on-readme-md-patronus-studio-wolf-defender-agent-trace-small-at-main",
+    "notes-on-rope-routed-origin-policy-enforcement-against-indirect-prompt-injection",
+    "provenance-checked-tool-parameters-outlast-prompt-and-intent-defenses"
    ],
-   "text": "AgentDojo is a tool used to test indirect prompt injection, with 97 tasks and 629 injection cases.",
+   "text": "AgentDojo is a benchmark suite used to evaluate agents, including security tests for indirect prompt injection with 97 tasks and 629 injection cases.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passage states security tests indirect prompt injection with AgentDojo's 97 tasks and 629 injection cases."
+   "verifier_reason": "Passages call AgentDojo a benchmark suite and describe security tests for indirect prompt injection with 97 tasks and 629 injection cases."
   },
   "agentic-ai": {
    "evidence_quote": "autonomous artificial intelligence that can make decisions and act on those decisions on its own",
@@ -4735,8 +4739,8 @@
   },
   "allowlist": {
    "evidence_quote": "An allowlist answers where data can go, and says nothing about what the agent could read in the first place",
-   "generated_at": "2026-12-08T17:33:05-05:00",
-   "input_hash": "60aaff98eb1652f5",
+   "generated_at": "2026-12-28T02:47:48-05:00",
+   "input_hash": "478a584a872e602b",
    "model": "inkling-2-mini",
    "name": "allowlist",
    "prompt_version": "d4",
@@ -4744,12 +4748,13 @@
     "an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session",
     "egress-allowlists-must-be-read-justified-and-paired-with-per-agent-credentials",
     "notes-on-agentic-ai-and-security",
+    "notes-on-air-gapping-rogue-ai-agents-brings-safer-agentic-testing-frameworks",
     "notes-on-what-your-agent-sandbox-can-reach-by-default-workos"
    ],
-   "text": "An allowlist is a control that answers where data can go, but not what the agent could read; it is inert unless a runtime check confirms it reached the session.",
+   "text": "An allowlist is a list of permitted destinations or routes that controls where data can go, but does not by itself limit what an agent could read.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages state allowlist answers where data can go, not what agent could read, and is inert until runtime confirms it reached the session."
+   "verifier_reason": "Passages state an allowlist controls where data can go and says nothing about what the agent could read."
   },
   "allowmanagedhooksonly": {
    "evidence_quote": "using allowManagedHooksOnly so the only hooks reaching the agent are ones the platform team put there",
@@ -7452,22 +7457,23 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "automationbench": {
-   "evidence_quote": "AutomationBench records models declaring success on 72% to 91% of the failures analyzed",
-   "generated_at": "2026-12-05T19:25:17-05:00",
-   "input_hash": "dc9535369075f23a",
+   "evidence_quote": "55% of AutomationBench assertions only check string containment",
+   "generated_at": "2026-12-28T02:47:48-05:00",
+   "input_hash": "68c088b25007bd1c",
    "model": "inkling-2-mini",
    "name": "AutomationBench",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-how-public-evals-work-and-fail-and-what-should-change",
     "notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments",
+    "notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments-73e504",
     "notes-on-uncovering-errors-in-ai-s-most-popular-benchmarks",
     "public-eval-headlines-hide-reliability-grader-noise-and-single-shot-limits"
    ],
-   "text": "AutomationBench is a benchmark of agent tasks, including a Finance variant used in stateful enterprise evaluation; its checks have been criticized for weak assertions and for models declaring success on failures.",
+   "text": "AutomationBench is a benchmark of agent tasks, including a Finance suite, whose assertions often only check string containment.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages describe AutomationBench as a benchmark with a Finance variant, weak string-containment checks, and models declaring success on failures."
+   "verifier_reason": "Passages identify AutomationBench as a benchmark with a Finance suite and note 55% of assertions only check string containment."
   },
   "autonomous-agents": {
    "evidence_quote": "Autonomous agents activate themselves, may wait and perceive context, run on starting conditions, and do not require user interaction.",
@@ -8553,19 +8559,22 @@
   },
   "benchmark-saturation": {
    "evidence_quote": "This study defines benchmark saturation as the loss of reliable discriminative power among top-performing models",
-   "generated_at": "2026-12-10T10:46:34-05:00",
-   "input_hash": "16397ddc549eccb9",
+   "generated_at": "2026-12-28T02:47:48-05:00",
+   "input_hash": "c62a7c247e45caa2",
    "model": "inkling-2-mini",
    "name": "Benchmark saturation",
    "prompt_version": "d4",
    "source_notes": [
+    "a-golden-set-detached-from-live-traffic-becomes-a-green-lie",
     "evaluation-instruments-decay-with-age-and-exposure-and-refresh-restores-discriminative",
+    "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
+    "notes-on-measuring-beyond-accuracy-saturation",
     "notes-on-when-ai-benchmarks-plateau-a-systematic-study-of-benchmark-saturation"
    ],
-   "text": "Benchmark saturation is the loss of reliable discriminative power among top-performing models, measured with an uncertainty-aware saturation index from leaderboard data.",
+   "text": "Benchmark saturation is the loss of reliable discriminative power among top-performing models, so scores can climb toward 98-99% while real performance plateaus or falls.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage explicitly defines saturation as loss of reliable discriminative power among top-performing models, measured via uncertainty-aware index from leaderboard data."
+   "verifier_reason": "Passages define it as loss of reliable discriminative power among top models, with scores climbing toward 98-99% while real performance plateaus or falls."
   },
   "benchmark-score": {
    "evidence_quote": "A benchmark score is only as trustworthy as the instructions and grading rules behind it",
@@ -8629,20 +8638,22 @@
   },
   "benchmarks": {
    "evidence_quote": "Benchmarks are standardized but external-validity-limited",
-   "generated_at": "2026-12-05T11:19:27-05:00",
-   "input_hash": "9a3a98b933704786",
+   "generated_at": "2026-12-28T02:48:12-05:00",
+   "input_hash": "d56cc5d5034f358e",
    "model": "inkling-2-mini",
    "name": "Benchmarks",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-measuring-the-impact-of-early-2025-ai-on-experienced-open-source-developer-productivity",
     "notes-on-measuring-the-self-reported-impact-of-early-2026-ai-on-technical-worker-productivity",
-    "notes-on-safe-multi-agent-behavior-must-be-maintained-not-merely-asserted-constraint-drift-in-llm"
+    "notes-on-safe-multi-agent-behavior-must-be-maintained-not-merely-asserted-constraint-drift-in-llm",
+    "notes-on-the-80-problem-why-getting-an-llm-system-to-works-in-demo-is-20-of-the-work",
+    "notes-on-your-model-router-was-trained-on-your-eval-set-not-your-traffic-tianpan-co"
    ],
-   "text": "Benchmarks are standardized evaluations that measure capabilities, but they can overestimate capabilities and are limited in external validity.",
+   "text": "Benchmarks are standardized evaluations of model and system capabilities that overestimate real-world performance, since they reflect engineer-imagined, single-intent distributions rather than production long-tail traffic.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages state benchmarks overestimate capabilities and are standardized but external-validity-limited."
+   "verifier_reason": "Passages state benchmarks are standardized, overestimate capabilities, reflect engineer-imagined single-intent distributions, and miss production long-tail traffic."
   },
   "benchmarks-built-from-imagined-edge-cases": {
    "generated_at": "2026-12-04T19:31:07-05:00",
@@ -9434,38 +9445,42 @@
    "verifier_reason": "Passage uses blackmail rate as a percentage measure across scenarios and conditions, matching the definition."
   },
   "blast-radius": {
-   "evidence_quote": "Draw zones by blast radius, not by agent preference.",
-   "generated_at": "2026-12-06T04:26:51-05:00",
-   "input_hash": "fca121a080b5ac80",
+   "evidence_quote": "Match the eval to the blast radius.",
+   "generated_at": "2026-12-28T02:48:12-05:00",
+   "input_hash": "6b23603ecbd5e711",
    "model": "inkling-2-mini",
    "name": "blast radius",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-air-gapping-rogue-ai-agents-brings-safer-agentic-testing-frameworks",
     "notes-on-brownfield-agentic-engineering",
     "notes-on-evaluation-how-do-you-know-any-of-this-is-working",
     "notes-on-what-your-agent-sandbox-can-reach-by-default-workos",
     "zone-maps-characterization-tests-and-durable-research-artifacts-make-brownfield-changes"
    ],
-   "text": "Blast radius is the scope of what a change, evaluation or injection can affect, used to draw zones, match evaluation depth and bound what a successful injection can reach.",
+   "text": "Blast radius is the scope of damage or impact a system, agent, or change can cause, used to size isolation, zones, and evaluation rigor.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages use blast radius to draw zones, match evaluation depth, and bound what a successful injection can reach."
+   "verifier_reason": "Passages link blast radius to damage/impact scope and to sizing isolation, zones, and evaluation rigor."
   },
   "blaxel": {
-   "evidence_quote": "The Blaxel source measures computer-use agent exfiltration success up to 85%",
-   "generated_at": "2026-12-04T22:29:43-05:00",
-   "input_hash": "c57e69df2773547f",
+   "evidence_quote": "Blaxel suspends to standby after 15 seconds of network inactivity",
+   "generated_at": "2026-12-28T02:48:12-05:00",
+   "input_hash": "e8ffc11a96de1e87",
    "model": "inkling-2-mini",
    "name": "Blaxel",
    "prompt_version": "d4",
    "source_notes": [
     "egress-control-is-the-boundary-that-makes-unattended-sandboxes-real",
-    "notes-on-agent-sandbox-egress-control-outbound-allow-listing-blaxel"
+    "notes-on-agent-sandbox-egress-control-outbound-allow-listing-blaxel",
+    "notes-on-sandbox-session-timeouts-and-cleanup-policies",
+    "notes-on-sandbox-warm-pool-sizing-for-bursty-agent-workloads",
+    "warm-pool-sizing-is-a-control-loop-over-burst-shape-cost-and-drain-rate"
    ],
-   "text": "Blaxel is an organization behind a source on agent sandbox egress control and outbound allow-listing, measuring computer-use agent exfiltration success up to 85%.",
+   "text": "Blaxel is a platform for agent sandboxes that suspends to standby after 15 seconds of network inactivity and resumes with full state in under 25 ms.",
    "type": "Organization",
    "verdict": "supported",
-   "verifier_reason": "Passages identify the Blaxel source on agent sandbox egress control/outbound allow-listing and its 85% exfiltration-success measurement."
+   "verifier_reason": "Passages describe Blaxel as an agent-sandbox platform suspending after 15s inactivity and resuming with full state under 25ms."
   },
   "blender": {
    "generated_at": "2026-12-05T07:40:23-05:00",
@@ -9482,20 +9497,23 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "bleu": {
-   "evidence_quote": "Token similarity counts shared tokens and BLEU between answer and context.",
-   "generated_at": "2026-12-05T12:35:51-05:00",
-   "input_hash": "e47aeb57ae6b9d5a",
+   "evidence_quote": "Lexical metrics (BLEU, ROUGE) penalise valid paraphrases",
+   "generated_at": "2026-12-28T02:48:12-05:00",
+   "input_hash": "6933dbbb08f31b92",
    "model": "inkling-2-mini",
    "name": "BLEU",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-detect-hallucinations-for-rag-based-systems-amazon-web-services",
-    "notes-on-task-specific-llm-evals-that-do-don-t-work"
+    "notes-on-how-to-read-and-interpret-classical-llm-metrics-vs-llm-judge-metrics",
+    "notes-on-quality-monitoring-drift-detection",
+    "notes-on-task-specific-llm-evals-that-do-don-t-work",
+    "notes-on-technical-implementation-of-llm-evaluation-systems"
    ],
-   "text": "BLEU is a metric used to score text similarity, counting shared tokens between an answer and context; it sits at the bottom of WMT leaderboards.",
+   "text": "BLEU is a lexical statistical metric that measures surface-form similarity between outputs and references; it penalises valid paraphrases and sits at the bottom of WMT leaderboards.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages state BLEU counts shared tokens between answer and context and sits at the bottom of WMT leaderboards."
+   "verifier_reason": "Passages identify BLEU as a lexical/statistical surface-form metric, penalizing valid paraphrases and ranking at the bottom of WMT leaderboards."
   },
   "blind-check": {
    "evidence_quote": "A blind check needs the conclusion absent from every path its tools can reach.",
@@ -10608,19 +10626,23 @@
    "verifier_reason": "Passage lists cache-bypassing repeats among methods that locate the variance source; repeated requests are implied by the name and context."
   },
   "cache-hit-rate": {
-   "evidence_quote": "treats drops in cache hit rate as production incidents",
-   "generated_at": "2026-12-10T11:49:01-05:00",
-   "input_hash": "bf9636133f932097",
+   "evidence_quote": "cuts post-compaction cache hit rates by a median of 66.1%",
+   "generated_at": "2026-12-28T02:48:37-05:00",
+   "input_hash": "adc88717e6f3a2af",
    "model": "inkling-2-mini",
    "name": "cache hit rate",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-anthropic-says-cache-misses-are-production-incidents"
+    "a-shared-ceiling-leaks-unless-each-sub-agent-thread-tracks-its-own-spend",
+    "compaction-pays-twice-inference-plus-cache-collapse",
+    "notes-on-agentic-coding-in-the-wild-what-13-5-million-production-sessions-reveal-about-your-codex",
+    "notes-on-anthropic-says-cache-misses-are-production-incidents",
+    "steps-set-harness-cost-and-model-swaps-reorder-the-leaderboard"
    ],
-   "text": "Cache hit rate is a measure of prompt-cache performance; drops in it are treated as severity-rated production incidents.",
+   "text": "Cache hit rate is a measure of how often cache hits occur, used to track prefix and post-compaction cache behavior and to flag production incidents when it drops.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passage ties cache hit-rate drops to prompt caching and severity-rated production incidents."
+   "verifier_reason": "Passages describe it as a measure of cache hits, tracked for prefix/post-compaction behavior and treated as production incidents when it drops."
   },
   "cache-misses": {
    "generated_at": "2026-12-10T11:49:01-05:00",
@@ -11471,9 +11493,9 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "capability-evals": {
-   "evidence_quote": "Capability evals ask what the agent can do well and target tasks it struggles with",
-   "generated_at": "2026-12-05T00:24:17-05:00",
-   "input_hash": "6d823ade535d4457",
+   "evidence_quote": "Capability evals answer 'what can it do?'",
+   "generated_at": "2026-12-28T02:48:37-05:00",
+   "input_hash": "6e57c4515901ba73",
    "model": "inkling-2-mini",
    "name": "capability evals",
    "prompt_version": "d4",
@@ -11481,12 +11503,13 @@
     "a-public-headline-earns-trust-only-inside-your-own-gated-harness",
     "capability-evals-climb-regression-suites-hold-the-line",
     "notes-on-agent-evaluation-readiness-checklist",
-    "notes-on-demystifying-evals-for-ai-agents"
+    "notes-on-demystifying-evals-for-ai-agents",
+    "notes-on-pass-k-and-pass-k-ai-evals-tutorial-ai-evals-academy"
    ],
-   "text": "Capability evals are evaluations that ask what an agent can do well, starting at a low pass rate and targeting tasks it struggles with.",
+   "text": "Capability evals are evaluations that ask what an agent can do, starting at a low pass rate to measure headroom, often reporting pass@k for a few small k.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages define capability evals as asking what an agent can do well, starting at low pass rate and targeting tasks it struggles with."
+   "verifier_reason": "Passages state capability evals ask what an agent can do, start at low pass rate to measure headroom, and report pass@k for small k."
   },
   "capability-gate": {
    "evidence_quote": "a capability gate that makes side-effecting tools unrunnable in a tainted run",
@@ -13894,20 +13917,23 @@
    "verifier_reason": "Passages (via Opus 4.6 alias) cover benchmark, compaction and sabotage; misalignment rates cite Claude-Opus-4.5."
   },
   "claude-opus-4.7": {
-   "evidence_quote": "versus Claude Opus 4.7's 0.71 [0.57, 0.83]",
-   "generated_at": "2026-12-11T19:48:49-05:00",
-   "input_hash": "15aa014e678e3baa",
+   "evidence_quote": "Claude Opus 4.7 reaches 62.2% overall",
+   "generated_at": "2026-12-28T02:48:37-05:00",
+   "input_hash": "b0f5f0d9871a97e1",
    "model": "inkling-2-mini",
    "name": "Claude Opus 4.7",
    "prompt_version": "d4",
    "source_notes": [
+    "native-runtime-long-horizon-benchmarking-separates-capability-from-scaffold",
     "notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline",
-    "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression"
+    "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
+    "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107",
+    "notes-on-wildclawbench-a-benchmark-for-real-world-long-horizon-agent-evaluation"
    ],
-   "text": "Claude Opus 4.7 is a model used as a judge; it reached kappa 0.71 [0.57, 0.83] on the 234-set and rejects the temperature parameter.",
+   "text": "Claude Opus 4.7 is a frontier model evaluated in agentic and judge settings, reaching 62.2% overall under OpenClaw and kappa 0.71 as a judge.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages show it as a judge with kappa 0.71 [0.57,0.83] on the 234-set and that it rejects the temperature parameter."
+   "verifier_reason": "Passages describe it as a frontier model reaching 62.2% overall under OpenClaw and kappa 0.71 as a judge."
   },
   "claude-opus-5": {
    "evidence_quote": "Claude Opus 5 was the harshest judge yet still favoured its own work.",
@@ -14287,21 +14313,22 @@
   },
   "closed-loop": {
    "evidence_quote": "the closed loop is evaluate, diagnose, modify, verify, rollback",
-   "generated_at": "2026-12-11T04:41:48-05:00",
-   "input_hash": "937475f92a99f9db",
+   "generated_at": "2026-12-28T02:48:37-05:00",
+   "input_hash": "e3c2545881ae7309",
    "model": "inkling-2-mini",
    "name": "Closed loop",
    "prompt_version": "d4",
    "source_notes": [
     "change-manifests-turn-harness-edits-into-verifiable-hypotheses",
+    "human-labels-refresh-golden-sets-and-recalibrate-judges-in-a-closed-loop",
     "notes-on-ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve",
     "notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests",
     "per-agent-calibration-not-static-thresholds-tunes-guardrails-in-production"
    ],
-   "text": "Closed loop is a recurring cycle of evaluate, diagnose, modify, verify, and rollback that turns every edit into a falsifiable claim; in production trajectory evaluation it appears as observe, cluster, annotate, generate, test.",
+   "text": "A closed loop is a repeating cycle of evaluate, diagnose, modify, verify and rollback or recalibration, used to turn edits, labels or traffic into verifiable claims.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages state the closed loop as evaluate, diagnose, modify, verify, rollback turning edits into falsifiable claims, and production trajectory evaluation as Observe, Cluster, Annotate, Generate, Test."
+   "verifier_reason": "Passages describe a repeating cycle (evaluate, diagnose, modify, verify, rollback) turning edits, labels, or traffic into verifiable claims."
   },
   "closed-loop-mitigation": {
    "evidence_quote": "EST triggers closed-loop mitigation (format penalty, judge randomization, data filtering) that cuts RL hacking by 54.6% and lifts the LLM human win-rate by 8.3 points",
@@ -15064,22 +15091,23 @@
    "verifier_reason": "Passages define it as handing a task to a tool/agent that bypasses effortful practice and mental engagement needed to build durable skill."
   },
   "cohen-s-d": {
-   "evidence_quote": "Cohen's d=0.738",
-   "generated_at": "2026-12-05T18:24:24-05:00",
-   "input_hash": "03edeeb98ceb9fbd",
+   "evidence_quote": "Cohen's d above the per-dimension floor",
+   "generated_at": "2026-12-28T02:49:03-05:00",
+   "input_hash": "5da37539f9d5e758",
    "model": "inkling-2-mini",
    "name": "Cohen's d",
    "prompt_version": "d4",
    "source_notes": [
-    "adaptive-delegation-compounds-skill-loss-past-the-single-session-effect",
     "ai-delegation-atrophies-skill-ai-for-comprehension-preserves-it",
+    "notes-on-ai-evaluation-for-ml-engineers-calibration-judges-as-code-and-failure-mode-driven-test",
     "notes-on-how-ai-assistance-impacts-the-formation-of-coding-skills",
+    "notes-on-how-ai-impacts-skill-formation",
     "notes-on-tasr-training-free-adaptive-stopping-for-iterative-retrieval"
    ],
-   "text": "Cohen's d is a metric used to quantify the size of a difference, such as the gap between AI-assisted and hand-coding quiz scores or the strength of an evaluation signal.",
+   "text": "Cohen's d is a measure of effect size used to judge whether score gaps are meaningful, such as in significance and effect-size gates.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages use Cohen's d to quantify score gaps and evaluation-signal strength, matching the definition."
+   "verifier_reason": "Passages use Cohen's d as an effect-size measure gating significance/score gaps."
   },
   "cohen-s-kappa": {
    "evidence_quote": "computes inter-annotator kappa before trusting the gold set",
@@ -16242,21 +16270,22 @@
   },
   "concept-drift": {
    "evidence_quote": "concept drift is a change in the relationship between features and target",
-   "generated_at": "2026-12-12T07:47:31-05:00",
-   "input_hash": "c2b56fabcb32996a",
+   "generated_at": "2026-12-28T02:49:03-05:00",
+   "input_hash": "13982587bcf6145e",
    "model": "inkling-2-mini",
    "name": "Concept drift",
    "prompt_version": "d4",
    "source_notes": [
     "eval-baselines-need-a-re-baseline-cadence-matched-to-the-domain-not-a-one-time-validation",
+    "notes-on-autonomous-concept-drift-threshold-determination",
     "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
     "notes-on-eval-sets-have-seasons-why-quality-drops-on-the-first-monday-of-tax-season-tianpan-co",
     "notes-on-genai-drift-monitoring-why-your-model-s-behavior-changes-even-when-you-don-t-touch-it"
    ],
-   "text": "Concept drift is a change in the relationship between features and target, or between inputs and outputs, and is treated as the dangerous kind of drift.",
+   "text": "Concept drift is a change over time in the relationship between inputs or features and outputs or target, distinct from expected seasonal drift.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages define concept drift as shifted feature-target/input-output relationship and call it the dangerous kind."
+   "verifier_reason": "Passages define it as a change in the inputs-to-outputs/features-to-target relationship, distinct from expected seasonal drift."
   },
   "conceptual-inquiry": {
    "evidence_quote": "conceptual inquiry (n=7) use AI for generation plus explanations or conceptual questions",
@@ -17194,22 +17223,23 @@
    "verifier_reason": "Passage lists it as a defense-in-depth control with input/output filtering; container isolation is implied by the name and sandboxing context."
   },
   "containment": {
-   "evidence_quote": "containment has to be designed at the placement and monitoring layer, not inside the sandbox",
-   "generated_at": "2026-12-05T21:29:07-05:00",
-   "input_hash": "fc19708b5ed7ddab",
+   "evidence_quote": "containment is an architecture around the agent, not a property of the agent's tools",
+   "generated_at": "2026-12-28T02:49:03-05:00",
+   "input_hash": "fa5d11c6c561b2c9",
    "model": "inkling-2-mini",
    "name": "containment",
    "prompt_version": "d4",
    "source_notes": [
     "covert-channels-defeat-microvm-isolation-containment-lives-in-placement-and-monitoring",
     "live-internet-evals-need-perimeters-and-an-offline-world-not-just-a-sandbox",
+    "notes-on-multi-agent-llm-failure-modes-and-how-to-contain-error-propagation-latenteval",
     "notes-on-securing-our-frontier-model-training-environment",
     "safety-classifiers-fail-unattended-agents-need-a-real-sandbox"
    ],
-   "text": "Containment is the architecture around an agent that keeps it from reaching live internet or leaking data, engineered as defense in depth rather than a property of the agent's tools.",
+   "text": "Containment is the architecture and controls around an agent that bound its reach and limit what it can do, rather than a property of its tools or prompt.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages state containment is an architecture around the agent, not a property of tools, engineered as defense in depth, keeping live internet out and preventing leakage."
+   "verifier_reason": "Passages describe containment as architecture/controls around the agent bounding its reach, not a property of tools or prompt."
   },
   "containment-boundary": {
    "evidence_quote": "The evergreen says a sandbox is the containment boundary; Inspect Cyber says a sandbox is also the reproducibility boundary",
@@ -17967,19 +17997,23 @@
    "verifier_reason": "Passage states context truncation is the top failure mode and needs token budgeting."
   },
   "context-window": {
-   "evidence_quote": "whenever the task fits in one context window",
-   "generated_at": "2026-12-08T21:23:02-05:00",
-   "input_hash": "ec66c4e3df177a0f",
+   "evidence_quote": "The EngineersOfAI lesson treats the context window as a finite, priced resource",
+   "generated_at": "2026-12-28T02:49:03-05:00",
+   "input_hash": "a097a76a1e79c985",
    "model": "inkling-2-mini",
    "name": "context window",
    "prompt_version": "d4",
    "source_notes": [
-    "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task"
+    "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
+    "notes-on-context-compression-and-caching",
+    "notes-on-context-window-economics-and-budgeting-engineersofai-technical-education-for-ai-engineers",
+    "notes-on-single-vs-multi-agent-architecture-framework",
+    "notes-on-subagent"
    ],
-   "text": "A context window is the space in which an agent loop holds a task; work that fits in one window avoids the lossy handoffs and separate windows of a subagent graph.",
+   "text": "A context window is the amount of context an agent or model can hold, treated as a finite, priced resource that shapes whether a task fits in one loop and how much context is inherited or compressed.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage directly implies the window holds the task and that fitting in one avoids lossy handoffs and separate windows."
+   "verifier_reason": "Passages treat it as finite, priced context capacity shaping task fit, inheritance and compression."
   },
   "context_management": {
    "evidence_quote": "automatic compaction through context_management emits a fresh update after the compaction item",
@@ -18511,21 +18545,23 @@
    "verifier_reason": "Passage states MAS collaboration is formalized as a cooperative game decomposing system utility into principled contribution scores."
   },
   "coordination": {
-   "candidate": "Coordination is the routing, state management and control-flow overhead that multi-agent graphs bottleneck on; it is capped at three or four agents with a central router.",
-   "evidence_quote": "Multi-agent graphs bottleneck at coordination, not at decomposition",
-   "generated_at": "2026-12-07T15:23:18-05:00",
-   "input_hash": "d36d25faf1091ad0",
+   "evidence_quote": "Whether a task needs coordination for correctness is a computable property of its decomposition",
+   "generated_at": "2026-12-28T02:49:28-05:00",
+   "input_hash": "29b196049a8d6e4a",
    "model": "inkling-2-mini",
    "name": "coordination",
    "prompt_version": "d4",
    "source_notes": [
+    "a-task-s-monotonicity-decides-whether-coordination-is-needed",
+    "coordinated-sabotage-evasion-needs-an-attacker-optimized-against-the-monitor",
     "coordination-pays-only-below-the-45-saturation-line",
+    "evaluate-coordination-separately-from-base-task-competence-not-as-one-aggregate",
     "multi-agent-graphs-bottleneck-at-coordination-not-at-decomposition"
    ],
-   "text": "",
+   "text": "Coordination is the need for agents to act together for correctness; it is a computable property of a task's decomposition and a bottleneck or shortfall that aggregate scores hide.",
    "type": "Concept",
-   "verdict": "unsupported",
-   "verifier_reason": "Passages support the overhead/bottleneck part, but the 3-4 agent central-router cap is a recommendation, not a property of coordination."
+   "verdict": "supported",
+   "verifier_reason": "Passages state coordination is needed for correctness, a computable property of decomposition, a bottleneck, and a shortfall hidden by aggregate scores."
   },
   "coordination-breakdowns": {
    "candidate": "Coordination breakdowns are the largest single failure category in multi-agent execution traces, at 36.9%, within failure rates of 41% to 86.7%.",
@@ -18759,20 +18795,22 @@
   },
   "correctness": {
    "evidence_quote": "A checkable artifact settles correctness, not provenance.",
-   "generated_at": "2026-12-05T14:32:02-05:00",
-   "input_hash": "6f82226a4c57b3c3",
+   "generated_at": "2026-12-28T02:49:28-05:00",
+   "input_hash": "f9ff1026d966eeb9",
    "model": "inkling-2-mini",
    "name": "correctness",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-grade-the-artifact-a-checker-can-verify-not-the-agent-s-account-of-the-work-blog-sygentai",
     "notes-on-how-asana-built-a-custom-llm-evaluation-framework-for-ai-teammates-asana",
+    "notes-on-multi-agent-llm-failure-modes-and-how-to-contain-error-propagation-latenteval",
+    "provenance-attestation-proves-origin-not-that-the-build-is-safe",
     "verify-the-artifact-with-a-checker-the-agent-cannot-edit"
    ],
-   "text": "Correctness is a measure of whether the work is right, reported per call type and settled by checkable artifacts rather than the agent's account of the work.",
+   "text": "Correctness is the measure of whether the work matches the spec or checkable artifact, reported separately from provenance and not inferred from agreement or the agent's account.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages report correctness per call type and say a checkable artifact settles correctness, not the agent's account."
+   "verifier_reason": "Passages tie correctness to a checkable artifact matching the spec, separate from provenance, and distinct from agreement or the agent's account."
   },
   "correlated-errors": {
    "evidence_quote": "The loss comes from correlated errors, not from the averaging rule",
@@ -19016,22 +19054,23 @@
    "verifier_reason": "Passage defines cost-fraction relative to strong-evaluating every item (1.0), with featured config ~0.63-0.65 and cheaper-but-deaf option 0.21."
   },
   "cost-per-accepted-result": {
-   "evidence_quote": "the unit to manage is cost per accepted result, not cost per token",
-   "generated_at": "2026-12-06T00:25:36-05:00",
-   "input_hash": "01b88af8c9506624",
+   "evidence_quote": "Cost per accepted result is the key metric.",
+   "generated_at": "2026-12-28T02:49:28-05:00",
+   "input_hash": "572656bee8d00569",
    "model": "inkling-2-mini",
    "name": "cost per accepted result",
    "prompt_version": "d4",
    "source_notes": [
     "agentic-spend-is-engineered-not-priced-by-the-token",
     "notes-on-are-ai-agents-already-more-expensive-than-the-humans-they-replace-managed-code-blog",
+    "notes-on-how-to-measure-ai-agent-cost-per-workflow-first-deploy",
     "notes-on-what-does-it-cost-to-run-an-ai-agent-in-production",
     "the-cost-of-an-agent-includes-review-and-ownership-not-just-its-tokens"
    ],
-   "text": "Cost per accepted result is the unit of accounting for agent spend, measured per accepted task rather than per token; it rises as acceptance falls.",
+   "text": "Cost per accepted result is the unit of accounting for agent workflows: spend divided by accepted results, rising as acceptance falls, and used to judge whether a workflow is worth running.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages state it is the unit of accounting for agent spend, per accepted result not per token, rising as acceptance falls."
+   "verifier_reason": "Passages call it the unit of accounting/key metric, spend per accepted result, rising as acceptance falls, used to judge whether a workflow is worth running."
   },
   "cost-per-accepted-unit": {
    "evidence_quote": "Cost per accepted unit, not per token, is the number to manage",
@@ -19156,21 +19195,23 @@
    "verifier_reason": "Passage explicitly defines cost per success as full cost over successful tasks."
   },
   "cost-per-successful-task": {
-   "evidence_quote": "Mean steps, tokens and USD per successful trial separate a good agent from an expensive one",
-   "generated_at": "2026-12-05T22:18:32-05:00",
-   "input_hash": "f4104c974f3eaa05",
+   "evidence_quote": "Cost per successful task must include human oversight, not just inference.",
+   "generated_at": "2026-12-28T02:49:28-05:00",
+   "input_hash": "f169d230bb93a685",
    "model": "inkling-2-mini",
    "name": "cost per successful task",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-ai-agent-evaluations-task-suites-and-pass-criteria",
+    "notes-on-measuring-ai-agent-roi-12-metrics-that-actually-matter-in-2026",
     "release-gates-need-pass-k-and-cost-per-successful-task-not-one-run-success",
+    "review-time-is-a-continuously-tracked-line-of-agent-cost",
     "sealed-holdouts-and-real-case-task-suites-keep-agent-evals-honest"
    ],
-   "text": "Cost per successful task is a metric for affordability, used with pass^k or Mean@k to separate a good agent from an expensive one and to gate releases.",
+   "text": "Cost per successful task is the spend per successful trial, including human oversight, used to judge affordability alongside pass^k consistency.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages call it a metric for affordability, paired with pass^k/Mean@k, separating good agents from expensive ones and gating releases."
+   "verifier_reason": "Passages define it as USD per successful trial including human oversight, used for affordability alongside pass^k consistency."
   },
   "cost-per-task": {
    "evidence_quote": "The page separates cost per task from cost per solved task",
@@ -19193,22 +19234,23 @@
    "verifier_reason": "Passages use cost per task to compare models, harnesses, and routing/default choices, and explicitly separate it from cost per solved task."
   },
   "cost-per-token": {
-   "candidate": "Cost per token is the token-based unit of spend that the notes argue should not be the unit to manage; they say the unit to manage is cost per accepted result.",
-   "evidence_quote": "the unit to manage is cost per accepted result, not cost per token",
-   "generated_at": "2026-12-06T00:26:39-05:00",
-   "input_hash": "93fb5e8cca496b3e",
+   "evidence_quote": "Cost per token is less useful than cost per result.",
+   "generated_at": "2026-12-28T02:49:53-05:00",
+   "input_hash": "92fd0794b3db9403",
    "model": "inkling-2-mini",
    "name": "cost per token",
    "prompt_version": "d4",
    "source_notes": [
     "agentic-spend-is-engineered-not-priced-by-the-token",
     "notes-on-are-ai-agents-already-more-expensive-than-the-humans-they-replace-managed-code-blog",
+    "notes-on-how-to-measure-ai-agent-cost-per-workflow-first-deploy",
+    "tagged-spend-per-accepted-result-tracked-monthly-and-after-changes-ranks-workflows",
     "the-cost-of-an-agent-includes-review-and-ownership-not-just-its-tokens"
    ],
-   "text": "",
+   "text": "Cost per token is a measure of token spend used to score agentic work, treated as a weak proxy for cost per accepted result.",
    "type": "Metric",
-   "verdict": "rule_rejected",
-   "verifier_reason": "rule: talks about the notes instead of the entity; verifier: Passages contrast cost per token with cost per accepted result as the unit to manage."
+   "verdict": "supported",
+   "verifier_reason": "Passages treat cost per token as a unit/measure for agentic spend, less useful than cost per result and a weak proxy for cost per accepted result."
   },
   "cost_per_success": {
    "evidence_quote": "economics with cost_per_success",
@@ -19995,21 +20037,23 @@
    "verifier_reason": "Passage ties cross-model isolation to API gateways rejecting cross-model replay as exfiltration mitigation."
   },
   "cross-model-replay": {
-   "evidence_quote": "which stopped the cross-model replay in the Stolen Thoughts attack",
-   "generated_at": "2026-12-05T19:26:21-05:00",
-   "input_hash": "e78f1ef8d8bffe47",
+   "evidence_quote": "Cross-model replay extracts hidden chain-of-thought verbatim.",
+   "generated_at": "2026-12-28T02:49:53-05:00",
+   "input_hash": "032cf1b88d274f78",
    "model": "inkling-2-mini",
    "name": "Cross-model replay",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-ai-security-incident-case-encrypted-reasoning-blocks-of-proprietary-llms-can-be-stolen",
+    "notes-on-encrypted-reasoning-is-still-agent-state",
     "notes-on-stealing-reasoning-traces-from-proprietary-llm-apis-f48808",
+    "notes-on-the-myth-of-opaque-ai-reasoning-tokens",
     "provider-patches-close-the-path-the-application-owns-the-state-boundary"
    ],
-   "text": "Cross-model replay is a technique for replaying encrypted reasoning blocks across models, used in the Stolen Thoughts attack and stopped by cross-model isolation and provider patches.",
+   "text": "Cross-model replay is a technique in which a reasoning block from one model in a provider family is reused with a weaker model, extracting hidden chain-of-thought.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages describe cross-model replay as replaying encrypted reasoning blocks across models, used in the Stolen Thoughts attack and stopped by cross-model isolation and provider patches."
+   "verifier_reason": "Passages describe reusing a reasoning block from a strong model with a weaker model in the same family, extracting hidden chain-of-thought verbatim."
   },
   "cross-session-persistence": {
    "evidence_quote": "memory is just-in-time retrieval in practice and solves cross-session persistence that clearing and compaction cannot",
@@ -21006,6 +21050,25 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage explicitly lists three day-one guardrails: idempotency keys, retry budgets, and a dead-letter queue."
+  },
+  "daytona": {
+   "evidence_quote": "Daytona runs 27-90ms cold start",
+   "generated_at": "2026-12-28T02:49:53-05:00",
+   "input_hash": "79fd608044e420e3",
+   "model": "inkling-2-mini",
+   "name": "Daytona",
+   "prompt_version": "d4",
+   "source_notes": [
+    "bursts-size-the-pool-on-p99-and-success-rate-not-the-median",
+    "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
+    "notes-on-sandbox-cold-start-bake-off-daytona-e2b-modal-vercel-cloudflare-april-2026",
+    "notes-on-the-warm-sandbox-pool-infrastructure-economics-when-every-agent-task-gets-its-own-machine",
+    "workload-shape-picks-the-sandbox-turns-per-turn-decide-pool-vendor-and-snapshot"
+   ],
+   "text": "Daytona is a sandbox provider with 27-90ms cold starts and filesystem-only snapshots that restore files instantly, though its fast median can fail under load.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passages identify Daytona as a sandbox vendor with 27-90ms cold starts, filesystem-only snapshots, and a fast median that failed under load."
   },
   "dbt": {
    "evidence_quote": "evals run as dbt models, so whoever owns the pipeline owns drift detection",
@@ -22805,20 +22868,23 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "detection": {
-   "evidence_quote": "the best model (GPT-5.2, highest reasoning) reaches 63% detection versus 45% in isolated settings.",
-   "generated_at": "2026-12-05T20:30:19-05:00",
-   "input_hash": "0782cf91982bf9ba",
+   "evidence_quote": "TRACE reports 63% detection in a contrastive setting against 45% in isolated classification",
+   "generated_at": "2026-12-28T02:49:53-05:00",
+   "input_hash": "9be3b4288d29c2be",
    "model": "inkling-2-mini",
    "name": "detection",
    "prompt_version": "d4",
    "source_notes": [
+    "benchmark-design-moves-the-measured-reward-hack-rate",
+    "execution-suppression-beats-result-filtering-for-flaky-tests-at-fleet-scale",
     "notes-on-benchmarking-reward-hack-detection-in-code-environments-via-contrastive-analysis",
+    "notes-on-don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window-thinkpol",
     "reward-hack-detection-benchmarks-change-the-number-you-trust"
    ],
-   "text": "Detection is the measure of how well a reward-hack detector identifies reward exploits; on TRACE the best model reaches 63% in a contrastive anomaly-detection setting versus 45% in isolated classification.",
+   "text": "Detection is a measure of how well a system identifies anomalies, such as reward hacks or flaky tests, and the reported rate depends on benchmark design.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages describe detection as reward-hack detection performance, with TRACE best model at 63% contrastive vs 45% isolated."
+   "verifier_reason": "Passages describe detection as measuring how well systems identify anomalies like reward hacks or flaky tests, with rates depending on benchmark design."
   },
   "detection-ap": {
    "generated_at": "2026-12-10T18:45:29-05:00",
@@ -25118,19 +25184,24 @@
    "verifier_reason": "Passage describes e-processes watching per-(rubric x stratum) cells for drift and the judge-versus-human gap in a monitoring construction."
   },
   "e2b": {
-   "evidence_quote": "mk0r runs one Claude Code subprocess per session inside the E2B sandbox",
-   "generated_at": "2026-12-05T07:43:21-05:00",
-   "input_hash": "5d2e5e92e0c3cc56",
+   "evidence_quote": "E2B builds on Firecracker microVMs",
+   "generated_at": "2026-12-28T02:38:23-05:00",
+   "input_hash": "aa7ea3fe3e160d75",
    "model": "inkling-2-mini",
    "name": "E2B",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-multi-agent-coordination-drift-the-cheapest-fix-is-not-fanning-out"
+    "bursts-size-the-pool-on-p99-and-success-rate-not-the-median",
+    "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
+    "notes-on-multi-agent-coordination-drift-the-cheapest-fix-is-not-fanning-out",
+    "notes-on-sandbox-cold-start-bake-off-daytona-e2b-modal-vercel-cloudflare-april-2026",
+    "notes-on-the-warm-sandbox-pool-infrastructure-economics-when-every-agent-task-gets-its-own-machine",
+    "workload-shape-picks-the-sandbox-turns-per-turn-decide-pool-vendor-and-snapshot"
    ],
-   "text": "E2B is a sandbox where mk0r runs one Claude Code subprocess per session.",
+   "text": "E2B is a sandbox provider built on Firecracker microVMs, with memory-plus-filesystem snapshots that restore running processes and a 150ms cold start.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passage says mk0r runs one Claude Code subprocess per session inside the E2B sandbox."
+   "verifier_reason": "Passages state E2B builds on Firecracker microVMs, uses memory-plus-filesystem snapshots restoring running processes, and runs 150ms cold start."
   },
   "e2e-tests": {
    "candidate": "E2E tests are the strongest oracle among the tests suited to agents.",
@@ -30712,23 +30783,23 @@
   },
   "firecracker": {
    "evidence_quote": "Level 3 microVMs like Firecracker with per-workload kernels on hardware virtualization, ~125ms boot and ~5MB overhead",
-   "generated_at": "2026-12-27T23:44:35-05:00",
-   "input_hash": "86b85b3bfe99e23a",
+   "generated_at": "2026-12-28T02:38:23-05:00",
+   "input_hash": "96153d3a40747ca5",
    "model": "inkling-2-mini",
    "name": "Firecracker",
    "prompt_version": "d4",
    "source_notes": [
+    "bursts-size-the-pool-on-p99-and-success-rate-not-the-median",
+    "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
     "notes-on-building-a-least-privilege-ai-agent-gateway-for-infrastructure-automation-with-mcp-opa",
     "notes-on-how-to-sandbox-ai-agents-in-2026-firecracker-gvisor-runtimes-isolation-strategies",
     "notes-on-microvm-snapshotting-warm-starts-no-warm-pool",
-    "notes-on-multi-tenant-ai-agent-sandboxing-on-kubernetes-gvisor-kata-warm-pools-and-cold-start",
-    "notes-on-sandbox-warm-pool-sizing-for-bursty-agent-workloads",
-    "notes-on-snapshot-restore-vs-warm-pools-for-cold-starts"
+    "notes-on-multi-tenant-ai-agent-sandboxing-on-kubernetes-gvisor-kata-warm-pools-and-cold-start"
    ],
-   "text": "Firecracker is a lightweight microVM runtime for isolating untrusted agent code, with per-workload kernels on hardware virtualization, about 125ms boot and under 5MiB overhead, and memory-mapped guest memory.",
+   "text": "Firecracker is a microVM isolation tool with per-workload kernels on hardware virtualization, about 125ms boot and 5MB overhead, used for sandboxing agent workloads.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages describe Firecracker as a lightweight microVM with per-workload kernels on hardware virtualization, ~125ms boot, ~5MB overhead, memory-mapping guest memory, used for isolating untrusted agent code."
+   "verifier_reason": "Passages describe Firecracker as microVMs with per-workload kernels on hardware virtualization, ~125ms boot, ~5MB overhead, used for sandboxing (E2B, Vercel Sandbox, agent sandboxes)."
   },
   "firecracker-microvms": {
    "evidence_quote": "Firecracker microVMs for hostile binaries (~125ms boot, ~5MB overhead, dedicated kernel per workload)",
@@ -37012,23 +37083,23 @@
   },
   "gvisor": {
    "evidence_quote": "gVisor (runsc) gives a user-space kernel boundary, dense bin-packing and strong syscall interception for typical Python, Node or Go coding agents",
-   "generated_at": "2026-12-28T00:49:11-05:00",
-   "input_hash": "064e5ae593293fb2",
+   "generated_at": "2026-12-28T02:38:23-05:00",
+   "input_hash": "00b37f87322811af",
    "model": "inkling-2-mini",
    "name": "gVisor",
    "prompt_version": "d4",
    "source_notes": [
+    "bursts-size-the-pool-on-p99-and-success-rate-not-the-median",
     "containment-depth-tracks-how-hostile-the-agent-s-code-is",
     "live-internet-evals-need-perimeters-and-an-offline-world-not-just-a-sandbox",
+    "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
     "notes-on-how-to-sandbox-ai-agents-in-2026-firecracker-gvisor-runtimes-isolation-strategies",
-    "notes-on-multi-tenant-ai-agent-sandboxing-on-kubernetes-gvisor-kata-warm-pools-and-cold-start",
-    "notes-on-securing-our-frontier-model-training-environment",
-    "warm-pools-buy-fast-startup-only-when-image-pull-and-hydration-leave-the-wait-path"
+    "notes-on-multi-tenant-ai-agent-sandboxing-on-kubernetes-gvisor-kata-warm-pools-and-cold-start"
    ],
-   "text": "gVisor is a sandboxing runtime that gives a user-space kernel boundary and strong syscall interception for untrusted or LLM-generated code.",
+   "text": "gVisor is a user-space kernel isolation layer that gives a user-space kernel boundary, dense bin-packing and strong syscall interception for typical Python, Node or Go coding agents.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages describe gVisor as a sandboxing runtime with a user-space kernel boundary and strong syscall interception for untrusted/LLM-generated code."
+   "verifier_reason": "Passages state gVisor is a user-space kernel giving a user-space kernel boundary, dense bin-packing and strong syscall interception for typical Python, Node or Go coding agents."
   },
   "gwet-s-ac2": {
    "evidence_quote": "Gwet's AC2 or Spearman and Kendall rank correlations track agreement better than Cohen's kappa or Krippendorff's alpha",
@@ -38405,9 +38476,9 @@
    "verifier_reason": "Passage says the protocol reserves held-out seeds and multi-rollout final evaluation after development-seed search."
   },
   "held-out-set": {
-   "evidence_quote": "the held-out set is never consulted during the loop",
-   "generated_at": "2026-12-11T21:46:51-05:00",
-   "input_hash": "ac455ba360267e82",
+   "evidence_quote": "Harness evolution stays honest when the held-out set is never consulted during the loop",
+   "generated_at": "2026-12-28T02:38:23-05:00",
+   "input_hash": "b44013532c40af7f",
    "model": "inkling-2-mini",
    "name": "held-out set",
    "prompt_version": "d4",
@@ -38415,13 +38486,14 @@
     "hold-the-held-out-set-untouched-until-the-final-evaluation-never-during-the-loop",
     "judge-re-validation-runs-on-the-full-configuration-not-just-the-model",
     "judges-need-recalibration-when-their-model-prompt-or-product-changes",
+    "notes-on-how-to-calibrate-an-llm-judge-learnetto",
     "notes-on-llm-as-a-judge-calibration-for-code-evaluation-datrick",
-    "sealed-holdouts-stay-honest-only-while-every-adaptation-channel-stays-sealed"
+    "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in"
    ],
-   "text": "A held-out set is a reserved evaluation set kept out of the loop and search, used for final evaluation and for validating judge changes.",
+   "text": "A held-out set is a reserved evaluation set kept untouched during the loop and used to confirm or validate changes, such as judge versions or guards, before final evaluation.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages state it is kept out of the loop/search, used for final evaluation and validating judge changes."
+   "verifier_reason": "Passages describe it as reserved/untouched during the loop, used to confirm or validate changes (judge versions, guards) before final evaluation."
   },
   "held-out-solve-rates": {
    "generated_at": "2026-12-05T08:37:07-05:00",
@@ -63127,29 +63199,30 @@
    "verifier_reason": "Passage treats drift as a property of inputs and environment, not code, degrading quality without a deploy, caught via distribution tracking, eval replay, and anomaly alerts."
   },
   "prompt-engineering": {
+   "candidate": "Prompt engineering is the practice of shaping prompts and tool definitions for models; the notes treat it as a modest lever that context engineering builds on for long-running agents.",
    "evidence_quote": "Prompt engineering yields modest gains; structural fixes yield larger ones.",
-   "generated_at": "2026-12-10T23:47:57-05:00",
-   "input_hash": "d137c4f607ea0170",
+   "generated_at": "2026-12-28T02:39:15-05:00",
+   "input_hash": "0aff63a345157e52",
    "model": "inkling-2-mini",
    "name": "prompt-engineering",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets",
+    "notes-on-beyond-pink-elephants-multi-layer-defense-strategies-for-behavioral-control-in-multi",
     "notes-on-building-effective-agents-anthropic",
     "notes-on-effective-context-engineering-for-ai-agents",
     "notes-on-ibm-and-uc-berkeley-diagnose-why-enterprise-agents-fail-using-it-bench-and-mast",
-    "notes-on-your-ai-product-needs-evals-hamel-husain",
-    "product-specific-evals-beat-generic-benchmarks"
+    "notes-on-your-ai-product-needs-evals-hamel-husain"
    ],
-   "text": "Prompt engineering is the practice of shaping prompts and tool definitions for an LLM; it yields modest gains compared with structural fixes.",
+   "text": "",
    "type": "Method",
-   "verdict": "supported",
-   "verifier_reason": "Passages describe prompt engineering as shaping prompts/tool definitions for LLMs and note it yields modest gains versus structural fixes."
+   "verdict": "rule_rejected",
+   "verifier_reason": "rule: talks about the notes instead of the entity; verifier: Passages describe prompt engineering as shaping prompts/tool definitions, yielding modest gains, and being built on by context engineering for long-running agents."
   },
   "prompt-injection": {
    "evidence_quote": "enables prompt injection that can exfiltrate private data",
-   "generated_at": "2026-12-05T15:30:52-05:00",
-   "input_hash": "0b1d087d103b34d5",
+   "generated_at": "2026-12-28T02:39:15-05:00",
+   "input_hash": "8faec7cdc2913d1f",
    "model": "inkling-2-mini",
    "name": "prompt-injection",
    "prompt_version": "d4",
@@ -63157,14 +63230,14 @@
     "encrypted-reasoning-traces-replay-as-trusted-state-across-sessions",
     "mcp-tool-mixing-expands-capability-but-risks-the-lethal-trifecta",
     "notes-on-breaking-claude-code-opus-5-auto-mode",
+    "notes-on-compaction-artifact-spoofing-when-the-context-summary-lies",
     "notes-on-detecting-intent-drift-in-ai-agents-with-runtime-behavioral-data-armo",
-    "notes-on-llamafirewall-an-open-source-guardrail-system-for-building-secure-ai-agents",
-    "notes-on-retrieval-augmented-generation-rag-security-cheat-sheet"
+    "notes-on-encrypted-ai-reasoning-was-portable-and-that-made-it-exposable"
    ],
-   "text": "Prompt injection is a technique that makes an LLM follow instructions from untrusted content or traces, enabling actions such as exfiltrating private data; it is a fast intent-drift mechanism and a target for guardrails and scanning.",
+   "text": "Prompt injection is a technique that gets an agent to follow malicious instructions hidden in content or model-visible state, such as exfiltrating private data or triggering intent drift.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages describe prompt injection as making LLMs follow instructions from untrusted content/traces, enabling exfiltration, as a fast intent-drift mechanism, and as a target for guardrails and scanning."
+   "verifier_reason": "Passages describe malicious instructions in content/model-visible state causing exfiltration or intent drift, e.g. opaque blocks and trifecta."
   },
   "prompt-injection-attacks": {
    "evidence_quote": "prompt injection attacks that can exfiltrate private data",
@@ -63713,8 +63786,8 @@
   },
   "provenance": {
    "evidence_quote": "Provenance authenticates the source, not the truth.",
-   "generated_at": "2026-12-07T00:21:05-05:00",
-   "input_hash": "08d1d61fe6f4abd3",
+   "generated_at": "2026-12-28T02:39:15-05:00",
+   "input_hash": "58bafca0676792ff",
    "model": "inkling-2-mini",
    "name": "provenance",
    "prompt_version": "d4",
@@ -63724,12 +63797,12 @@
     "notes-on-agent-memory-poisoning-provenance-can-t-buy-truth",
     "notes-on-agent-regression-eval-set-the-ratchet-rule-the-provenance-schema-and-the-80-line-lint",
     "notes-on-compaction-laundering-provenance-destruction-in-context-compacting-coding-agents",
-    "notes-on-grade-the-artifact-a-checker-can-verify-not-the-agent-s-account-of-the-work-blog-sygentai"
+    "notes-on-eval-datasets-that-hold-up-over-time-mohith-g"
    ],
-   "text": "Provenance is the signal that authenticates a source or case origin, but it does not price whether the content is true.",
+   "text": "Provenance is the recorded source or origin of a case, write, or message; it authenticates where something came from but does not establish whether the content is true.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages state provenance authenticates the source/case origin without pricing truth; one passage notes cases carry provenance."
+   "verifier_reason": "Passages state provenance authenticates source/origin of writes, cases, or messages without establishing truth."
   },
   "provenance-and-redaction-record": {
    "generated_at": "2026-12-07T21:28:24-05:00",
@@ -64000,24 +64073,24 @@
    "verifier_reason": "Passage places proxy routing in agent egress control and states it adds latency compounding across tool chains."
   },
   "psi": {
-   "evidence_quote": "PSI on key input features that flags golden-set coverage aging while scores still look flat",
-   "generated_at": "2026-12-12T07:46:29-05:00",
-   "input_hash": "8bc3371b5f6f15e6",
+   "evidence_quote": "The Population Stability Index on features like query length, intent label distribution, or retrieved-document identity",
+   "generated_at": "2026-12-28T02:39:15-05:00",
+   "input_hash": "7fcbcdd7aa8a8011",
    "model": "inkling-2-mini",
    "name": "PSI",
    "prompt_version": "d4",
    "source_notes": [
+    "a-golden-set-detached-from-live-traffic-becomes-a-green-lie",
     "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
+    "nightly-eval-with-explicit-thresholds-catches-drift-in-hours-not-weeks",
+    "notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control",
     "notes-on-closing-the-loop-production-drift-detection-for-llm-evals",
-    "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
-    "notes-on-eval-sets-have-seasons-why-quality-drops-on-the-first-monday-of-tax-season-tianpan-co",
-    "psi-trips-and-a-weekly-shadow-eval-keep-a-stale-gate-honest",
-    "severity-tiered-alerts-and-multi-window-confirmation-stop-drift-alarm-fatigue"
+    "notes-on-continuous-eval-drift-detection-2026-nightly-regression-for-production-agents-taliyo"
    ],
-   "text": "PSI is the Population Stability Index, a measure of shift in binned or categorical input features between current traffic and a reference set; it flags golden-set coverage aging and drift before scores drop.",
+   "text": "PSI is the Population Stability Index used to detect distribution shift in input features, flagging golden-set coverage aging before scores drop.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages define PSI as Population Stability Index measuring shift in binned/categorical features between current traffic and reference, flagging coverage aging/drift before scores drop."
+   "verifier_reason": "Passages define PSI as Population Stability Index on input features, flagging golden-set coverage aging before scores drop."
   },
   "public-agent-trajectories": {
    "evidence_quote": "public agent trajectories with 315,320 decoded reasoning blocks",
@@ -64711,21 +64784,24 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "quarantine": {
-   "evidence_quote": "Quarantine is tracked, not deletion",
-   "generated_at": "2026-12-11T10:48:18-05:00",
-   "input_hash": "f1f401ae25637090",
+   "evidence_quote": "Quarantine is tracked, not deletion. A flaky check should not block every release forever, but quarantine is not deletion; quarantined checks carry owners, reasons, and expiry dates",
+   "generated_at": "2026-12-28T02:39:49-05:00",
+   "input_hash": "3965c13eeea9614f",
    "model": "inkling-2-mini",
    "name": "quarantine",
    "prompt_version": "d4",
    "source_notes": [
+    "execution-suppression-beats-result-filtering-for-flaky-tests-at-fleet-scale",
+    "flake-budgets-and-variance-gates-keep-the-merge-gate-honest",
     "flaky-test-substrate-poisons-agent-loops-quarantine-and-attribution-precede-the-loop",
     "notes-on-eval-dataset-versioning-for-llm-qa-golden-sets-splits-and-drift-qaskills-sh",
+    "notes-on-handling-flaky-tests-at-scale-auto-detection-suppression",
     "notes-on-your-held-out-cases-get-spent-the-moment-the-agent-sees-them-blog-sygentai"
    ],
-   "text": "Quarantine is a technique for holding back unreliable or not-yet-eligible items, such as flaky tests or new production cases, with owners, reasons, and expiry dates before they are used.",
+   "text": "Quarantine is a technique that holds flaky or suspect checks, tests, or cases out of the active loop or gate while they are tracked with owners, reasons, and expiry dates, then reviewed and re-enabled rather than deleted.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages describe holding back flaky tests or new cases, tracked with owners, reasons, expiry dates, before eligibility/use."
+   "verifier_reason": "Passages describe quarantine as holding flaky/suspect tests out of the loop/gate, tracked with owners, reasons, expiry dates, reviewed and re-enabled rather than deleted."
   },
   "quarantine-and-attribution": {
    "evidence_quote": "Quarantine and attribution turn flaky judge scores into named failure layers.",
@@ -64999,43 +65075,44 @@
    "verifier_reason": "Passage says the two-agent pattern for supplier negotiation is justified by quote turnaround time, implying it is the measure used for that justification."
   },
   "qwen": {
-   "evidence_quote": "A generic Qwen judging model returns a structured verdict on only about 44% of CodeGen inputs, while a code-specialized Qwen returns one on about 99%",
-   "generated_at": "2026-12-09T04:27:05-05:00",
-   "input_hash": "0de64b52ae6775ea",
+   "evidence_quote": "A generic Qwen judging model returns a structured verdict on only about 44% of CodeGen inputs",
+   "generated_at": "2026-12-28T02:39:49-05:00",
+   "input_hash": "60106dbdd605050c",
    "model": "inkling-2-mini",
    "name": "Qwen",
    "prompt_version": "d4",
    "source_notes": [
     "code-judge-audits-need-answer-rate-and-repeatability-not-accuracy-alone",
+    "exact-minimum-action-bounds-expose-the-cost-binary-success-hides",
     "notes-on-co-evolving-harnesses-and-models-on-policy-correction-helps-weaker-models-catch-up-where",
+    "notes-on-detourbench-trajectory-level-evaluation-of-interactive-agents-with-exact-minimum-action",
     "notes-on-harness-bench-evaluating-agent-harnesses-across-models-and-realistic-workflows",
-    "post-evolution-fine-tuning-must-preserve-the-model-s-planning-fit",
-    "stratified-search-plus-proposer-hidden-selection-tasks-keep-harness-evolution-honest"
+    "post-evolution-fine-tuning-must-preserve-the-model-s-planning-fit"
    ],
-   "text": "Qwen is a model used as a judging model and in harness-evolution and benchmark comparisons across model families.",
+   "text": "Qwen is a model used as a judging model, a weaker model whose harness is evolved, and a subject in evaluation studies of agents and harnesses.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages describe Qwen as a judging model, a weaker model in harness evolution, and a model in benchmark comparisons across families."
+   "verifier_reason": "Passages describe Qwen as a judging model, a weaker model whose harness is evolved, and a subject in agent/harness evaluation studies."
   },
   "qwen-3-8b": {
    "evidence_quote": "A stock small verifier (Qwen3-8B) recovers barely anything, 60.1 to 62.5",
-   "generated_at": "2026-12-12T02:48:30-05:00",
-   "input_hash": "f472393fe3922e9c",
+   "generated_at": "2026-12-28T02:39:49-05:00",
+   "input_hash": "f52f31a46b97ecbb",
    "model": "inkling-2-mini",
    "name": "Qwen 3 8B",
    "prompt_version": "d4",
    "source_notes": [
     "a-fixed-verifier-goes-stale-as-the-harness-evolves",
+    "anchor-selection-amortizes-across-contexts-while-reconstruction-stays-per-context",
     "clip-context-clears-the-habit-early-extraction-preserves-the-state",
     "conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents",
     "fresh-human-labels-and-kappa-keep-a-calibrated-judge-honest",
-    "independent-verification-beats-shared-visibility-for-agent-quality",
-    "notes-on-cortex-token-level-hallucination-detection-in-rag-via-comparative-internal-representations"
+    "independent-verification-beats-shared-visibility-for-agent-quality"
    ],
-   "text": "Qwen 3 8B is a small language model used as a verifier/judge and in agent, context-management and RAG evaluations.",
+   "text": "Qwen 3 8B is a small model used as a judge, verifier, and subject in context-management and evaluation studies.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages use Qwen3-8B as a verifier/judge and in context-management and RAG evaluations."
+   "verifier_reason": "Passages show Qwen3-8B as a verifier/judge and subject in context-management and evaluation studies."
   },
   "qwen-3.6-flash": {
    "evidence_quote": "Qwen 3.6-flash 62.8%",
@@ -65127,21 +65204,24 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "qwen2.5-7b": {
-   "evidence_quote": "An off-the-shelf Qwen2.5-7B decomposer, given the question and the top retrieved paragraph, reaches 0.637 and captures 31% of that ceiling",
-   "generated_at": "2026-12-10T13:48:05-05:00",
-   "input_hash": "c1aa84c9cf80357a",
+   "evidence_quote": "An off-the-shelf Qwen2.5-7B decomposer, given the question and the top retrieved paragraph, reaches 0.637",
+   "generated_at": "2026-12-28T02:39:49-05:00",
+   "input_hash": "e7fc50c96193113f",
    "model": "inkling-2-mini",
    "name": "Qwen2.5-7B",
    "prompt_version": "d4",
    "source_notes": [
+    "attention-collapse-is-the-intrinsic-signature-of-rag-poisoning",
     "decomposition-conditioned-verification-repairs-chunk-level-gating-in-multi-hop-rag",
     "notes-on-paper-page-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag",
-    "notes-on-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag-and"
+    "notes-on-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag-and",
+    "notes-on-when-context-bites-detecting-rag-poisoning-via-document-level-attention-collapse",
+    "segment-stratified-gating-keeps-the-mean-from-hiding-the-failing-slice"
    ],
-   "text": "Qwen2.5-7B is a model used as an off-the-shelf decomposer for multi-hop questions; given the question and top retrieved paragraph, it reaches 0.637 and captures 31% of the gold-decomposition ceiling, only at two hops.",
+   "text": "Qwen2.5-7B is a model used for RAG-poisoning detection, decomposition, and fine-tuning in evaluation studies.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages state it is an off-the-shelf decomposer reaching 0.637, capturing 31% of the ceiling, only at two hops."
+   "verifier_reason": "Passages show Qwen2.5-7B used for RAG-poisoning detection, decomposition, and fine-tuning in evaluation studies."
   },
   "qwen2.5-coder-1.5b": {
    "generated_at": "2026-12-06T00:34:20-05:00",
@@ -65272,23 +65352,24 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "qwen3-4b": {
-   "evidence_quote": "The evidence is on MATH500, 79.0% for Qwen3-4B, 25.2 points over the previous best outcome reward model",
-   "generated_at": "2026-12-09T04:27:05-05:00",
-   "input_hash": "549fcb048c01a778",
+   "evidence_quote": "Qwen3-4B learns targeted evasive behaviors against naive probe and LLM-judge monitors during RL.",
+   "generated_at": "2026-12-28T02:40:17-05:00",
+   "input_hash": "3588fdf5da86e83a",
    "model": "inkling-2-mini",
    "name": "Qwen3-4B",
    "prompt_version": "d4",
    "source_notes": [
     "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
+    "notes-on-beyond-suspicious-steps-ontological-trust-in-long-horizon-agents",
     "notes-on-bias-in-the-loop-auditing-llm-as-a-judge-for-software-engineering",
-    "notes-on-reproducing-analyzing-and-detecting-reward-hacking-in-rubric-based-reinforcement-learning",
-    "sft-on-synthetic-multi-turn-trajectories-lifts-small-verifiers-past-large-outcome-reward",
-    "trajectory-tracking-beats-score-watching-for-catching-reward-hacking"
+    "notes-on-designing-effective-monitor-based-interventions-for-mitigating-reward-hacking-during-rl",
+    "notes-on-harness-continual-learning-continual-adaptation-beyond-model-parameters",
+    "notes-on-reproducing-analyzing-and-detecting-reward-hacking-in-rubric-based-reinforcement-learning"
    ],
-   "text": "Qwen3-4B is a small model evaluated in benchmarks and studies of compaction, judge bias, reward hacking, and verifier training.",
+   "text": "Qwen3-4B is a model used in latency, accuracy, bias, and reinforcement-learning/harness evaluations.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages show Qwen3-4B in compaction benchmarks, judge-bias, reward-hacking, and verifier-training studies."
+   "verifier_reason": "Passages show Qwen3-4B in latency/accuracy benchmarks, bias sensitivity, RL evasion, and harness execution evaluations."
   },
   "qwen3-4b-instruct-2507": {
    "evidence_quote": "The validation-selected Qwen3-4B-Instruct-2507 harness lifts held-out test from 4% to 22%",
@@ -65353,23 +65434,24 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "qwen3.8-27b": {
-   "evidence_quote": "57.19% with Qwen3.8-27B",
-   "generated_at": "2026-12-08T03:22:26-05:00",
-   "input_hash": "5767f1911d85bfb0",
+   "evidence_quote": "UCoE already beats matched direct generation by 9.00 points with Qwen3-8B and 7.19 points with Qwen3.8-27B",
+   "generated_at": "2026-12-28T02:40:17-05:00",
+   "input_hash": "643647bf76ee79f1",
    "model": "inkling-2-mini",
    "name": "Qwen3.8-27B",
    "prompt_version": "d4",
    "source_notes": [
     "a-fixed-verifier-goes-stale-as-the-harness-evolves",
+    "apply-compaction-at-prefix-lookup-and-budget-admission-on-the-planned-savings",
     "compaction-timing-is-a-per-model-measurement-not-a-fixed-harness-trigger",
-    "notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline",
-    "notes-on-should-the-model-decide-when-to-compact-its-context",
-    "notes-on-verifier-harness-co-evolution-for-training-free-self-improvement-on-open-ended-tasks"
+    "harness-evolution-gains-decompose-into-shortcuts-compute-and-small-residual-transfer",
+    "long-term-multi-agent-memory-overstates-evidence-unless-shared-sources-collapse",
+    "notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline"
    ],
-   "text": "Qwen3.8-27B is a model used in verifier co-evolution and serving experiments; it reaches 57.19% preference in UCoE and is associated with 4-15% prefill-compute reduction in SGLang.",
+   "text": "Qwen3.8-27B is a model used in serving, harness-evolution, retrieval/memory, and judge evaluations.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages show Qwen3.8-27B/Qwen3.6-27B in UCoE (57.19% preference) and SGLang prefill-compute reduction (4-15%)."
+   "verifier_reason": "Passages show Qwen3.8-27B/aliases in serving, harness evolution, memory/retrieval, and judge evaluations."
   },
   "qwen3.8-flash-next": {
    "evidence_quote": "the teacher weights (Qwen3.8-Flash-Next) stay fixed",
@@ -65450,23 +65532,23 @@
   },
   "rag": {
    "evidence_quote": "RAG, by contrast, retrieves and re-incorporates external documents on every question, re-deriving knowledge from scratch each time.",
-   "generated_at": "2026-12-10T04:48:23-05:00",
-   "input_hash": "fcb2d4d0d7778874",
+   "generated_at": "2026-12-28T02:40:17-05:00",
+   "input_hash": "871c8f6aa519e742",
    "model": "inkling-2-mini",
    "name": "RAG",
    "prompt_version": "d4",
    "source_notes": [
+    "a-compiled-wiki-absorbs-source-changes-by-ingesting-the-new-version-and-editing-only-the",
     "a-compiled-wiki-stays-current-by-recompiling-the-claims-whose-sources-changed",
     "compiled-wiki-trades-per-query-retrieval-for-persistent-knowledge",
     "compiled-wikis-beat-per-query-rag-at-moderate-scale",
     "debate-on-contested-questions-manufactures-agreement-instead-of-truth",
-    "grounding-holds-only-when-every-rag-stage-fails-closed",
-    "grounding-improves-when-hallucination-is-scored-per-failure-mode"
+    "grounding-holds-only-when-every-rag-stage-fails-closed"
    ],
-   "text": "RAG is a retrieval-augmented approach that fetches external documents at query time and re-incorporates them into the answer, re-deriving knowledge for each question rather than compiling it once.",
+   "text": "RAG is a retrieval-augmented generation approach that retrieves and re-incorporates external documents on every question, deferring synthesis to query time.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe RAG as retrieving and re-incorporating external documents on every question, re-deriving knowledge from scratch each time rather than compiling once."
+   "verifier_reason": "Passages explicitly define RAG as retrieving and re-incorporating external documents each question, deferring synthesis to query time."
   },
   "rag-eval-invalidation-paradox": {
    "generated_at": "2026-12-10T10:48:45-05:00",
@@ -65558,24 +65640,24 @@
    "verifier_reason": "Passage explicitly treats RAG knowledge base poisoning as a software supply chain attack against the RAG pipeline."
   },
   "rag-poisoning": {
-   "evidence_quote": "RAG poisoning is an integrity attack on the retrieval corpus, not the model",
-   "generated_at": "2026-12-10T15:39:18-05:00",
-   "input_hash": "cacb23afc137f5b4",
+   "evidence_quote": "RAG poisoning can also mislead models into retrieving factually correct but misleading sources.",
+   "generated_at": "2026-12-28T02:40:17-05:00",
+   "input_hash": "9e02fd06011b9ad3",
    "model": "inkling-2-mini",
    "name": "RAG poisoning",
    "prompt_version": "d4",
    "source_notes": [
     "activation-patterns-expose-rag-poisoning-that-retrieval-filters-miss",
+    "attention-collapse-is-the-intrinsic-signature-of-rag-poisoning",
     "dynamic-per-query-alpha-beats-fixed-hybrid-weighting",
     "grounding-reduces-hallucination-but-cannot-eliminate-it",
     "hybrid-retrieval-is-the-first-line-defense-against-rag-poisoning",
-    "notes-on-retrieval-augmented-generation-wikipedia",
-    "notes-on-what-is-rag-poisoning-attacks-risks-2026-defenses"
+    "notes-on-retrieval-augmented-generation-wikipedia"
    ],
-   "text": "RAG poisoning is an integrity attack on the retrieval corpus in which adversarial documents rank above legitimate ones and can mislead a clean model into attacker-chosen or misleading answers.",
+   "text": "RAG poisoning is a failure mode in which retrieved context misleads the model, including factually correct but misleading sources.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages explicitly define it as an integrity attack on the retrieval corpus where adversarial documents rank above legitimate ones, misleading a clean model."
+   "verifier_reason": "Passages describe RAG poisoning as retrieved context misleading the model, including factually correct but misleading sources."
   },
   "rag-security-cheat-sheet": {
    "evidence_quote": "The OWASP RAG Security Cheat Sheet argues that RAG does not reduce risk so much as redistribute it",
@@ -65593,18 +65675,24 @@
    "verifier_reason": "Passage says the cheat sheet argues RAG redistributes risk and gives practical controls across pipeline stages."
   },
   "ragas": {
-   "generated_at": "2026-12-05T04:34:24-05:00",
-   "input_hash": "16e0056fd584b887",
+   "evidence_quote": "The RAGAS framework standardizes these dimensions",
+   "generated_at": "2026-12-28T02:40:51-05:00",
+   "input_hash": "bda5bd97a350d579",
    "model": "inkling-2-mini",
    "name": "Ragas",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-how-to-evaluate-rag-faithfulness-with-llm-as-a-judge-langfuse"
+    "cross-configuration-agreement-exposes-brittle-faithfulness-judges",
+    "notes-on-how-to-evaluate-rag-faithfulness-with-llm-as-a-judge-langfuse",
+    "notes-on-how-to-evaluate-your-enterprise-rag-pipeline-the-5-quality-checks-that-diagnose-retrieval",
+    "notes-on-ragas-in-production-five-failure-patterns",
+    "notes-on-ragvue-a-diagnostic-view-for-explainable-and-automated-evaluation-of-retrieval-augmented",
+    "notes-on-technical-implementation-of-llm-evaluation-systems"
    ],
-   "text": "",
+   "text": "Ragas is a tool for evaluating retrieval-augmented generation systems, standardizing dimensions such as retrieval quality, context utilization, faithfulness, and answer relevance, and providing LLM-as-a-judge runs.",
    "type": "Tool",
-   "verdict": "no_evidence",
-   "verifier_reason": "generator: passages do not say what the entity is"
+   "verdict": "supported",
+   "verifier_reason": "Passages state RAGAS standardizes RAG evaluation dimensions (retrieval quality, context utilization, faithfulness, answer relevance) and provides LLM-as-a-judge runs."
   },
   "ragdefender": {
    "generated_at": "2026-12-05T10:40:00-05:00",
@@ -66060,24 +66148,24 @@
    "verifier_reason": "Passages define raw accuracy as percent agreement that flatters a judge when one label dominates and hides minority-class failures."
   },
   "raw-agreement": {
-   "evidence_quote": "Raw agreement is not certification.",
-   "generated_at": "2026-12-12T04:49:01-05:00",
-   "input_hash": "d29c273384ed66c5",
+   "evidence_quote": "Raw agreement lies: a pass-heavy traffic mix gives a passive judge 90% agreement",
+   "generated_at": "2026-12-28T02:40:51-05:00",
+   "input_hash": "5665c1053603f5ec",
    "model": "inkling-2-mini",
    "name": "Raw agreement",
    "prompt_version": "d4",
    "source_notes": [
+    "a-release-threshold-cannot-rescue-an-llm-judge-that-misses-most-unfaithful-items",
+    "alert-on-kappa-re-validate-on-a-cadence-never-on-the-score-moving",
     "an-unattributed-judge-score-change-stays-out-of-the-release-decision",
+    "judge-failure-is-caught-by-a-battery-of-tests-not-one-agreement-number",
     "judge-reliability-not-raw-agreement-sets-the-release-bar",
-    "judge-validation-is-a-recurring-per-change-gate-not-a-launch-check",
-    "notes-on-a-practitioner-s-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock-aws-builder-center",
-    "notes-on-fix-llm-judge-consistency-for-engineers-mvvp-mlflow-mlflow",
-    "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression"
+    "judge-validation-is-a-recurring-per-change-gate-not-a-launch-check"
    ],
-   "text": "Raw agreement is a judge-scoring measure that counts agreement with labels or human judgments but overstates reliability and is not certification.",
+   "text": "Raw agreement is a measure of how often a judge agrees with human labels; it can flatter results, since a passive or all-pass judge can score high while catching few failures.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages describe raw agreement as a judge-scoring measure that overstates reliability and is not certification."
+   "verifier_reason": "Passages define raw agreement as judge-human agreement that can flatter results, with all-pass judges scoring high while catching few failures."
   },
   "raw-average-score": {
    "candidate": "Raw average score is a metric for judging outputs; the notes say false-pass rate matters more than it.",
@@ -66555,9 +66643,9 @@
    "verifier_reason": "Passages define it as paths readable through tools, mounts, search scope, and network; blindness and independence depend on it."
   },
   "react": {
-   "evidence_quote": "ReAct agents that reason, pull callers/callees, and observe beat plain LLMs",
-   "generated_at": "2026-12-04T22:26:33-05:00",
-   "input_hash": "3766ee63f26c714f",
+   "evidence_quote": "ReAct interleaves reasoning traces and task-specific actions so an LLM can both plan and act",
+   "generated_at": "2026-12-28T02:40:51-05:00",
+   "input_hash": "77b38f6a294ad2a4",
    "model": "inkling-2-mini",
    "name": "ReAct",
    "prompt_version": "d4",
@@ -66567,12 +66655,12 @@
     "interleaved-reasoning-and-acting-ground-steps-in-external-sources",
     "long-horizon-agents-need-agent-initiated-context-management-not-just-bigger-windows",
     "notes-on-acm-agentic-context-management-for-long-horizon-tasks",
-    "notes-on-benchmarking-llms-and-llm-based-agents-in-practical-vulnerability-detection-for-code"
+    "notes-on-adaptive-stopping-for-multi-turn-llm-reasoning"
    ],
-   "text": "ReAct is a method for language-model agents that interleaves reasoning with acting, such as pulling callers/callees and observing results, across rollouts.",
+   "text": "ReAct is a method that interleaves reasoning traces and task-specific actions so an LLM can plan and act, querying external knowledge bases or environments.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages describe ReAct agents interleaving reasoning with acting (pulling callers/callees, observing results) across rollouts."
+   "verifier_reason": "Passages state ReAct interleaves reasoning traces and task-specific actions so an LLM can plan and act, querying external knowledge bases or environments."
   },
   "react-chain-of-thought": {
    "evidence_quote": "A planner decomposes the question before anything gets embedded (ReAct/chain-of-thought)",
@@ -67060,24 +67148,24 @@
    "verifier_reason": "Passages state reasoning tokens are added by reasoning models beyond input/output tokens, are not API-visible, occupy context, and are billed as output tokens."
   },
   "reasoning-trace": {
-   "evidence_quote": "ReAct interleaves reasoning traces and task-specific actions so an LLM can both plan and act",
-   "generated_at": "2026-12-13T05:49:46-05:00",
-   "input_hash": "57bac56a4d08eafa",
+   "evidence_quote": "a plain LLM monitor given the reasoning trace flags exploits",
+   "generated_at": "2026-12-28T02:40:51-05:00",
+   "input_hash": "fe4147e777ff7ecc",
    "model": "inkling-2-mini",
    "name": "reasoning trace",
    "prompt_version": "d4",
    "source_notes": [
+    "an-agentic-judge-earns-trust-through-held-out-reviewed-records-not-its-own-verdict",
     "chain-of-thought-monitoring-catches-hack-presence-but-training-against-it-hides-the-intent",
     "notes-on-can-debugging-skills-be-validated-if-ai-training-degraded-them-first-research-question",
     "notes-on-detecting-and-preventing-distillation-attacks",
     "notes-on-react-synergizing-reasoning-and-acting-in-language-models-yao-et-al-iclr-2023",
-    "notes-on-stealing-reasoning-traces-from-proprietary-llm-apis",
     "notes-on-stealing-reasoning-traces-from-proprietary-llm-apis-f48808"
    ],
-   "text": "A reasoning trace is the intermediate chain of thought an LLM produces while planning or acting; it can be monitored, instrumented, or extracted.",
+   "text": "A reasoning trace is the record of an LLM's reasoning steps, which can be instrumented or monitored and, in ReAct, interleaved with task-specific actions.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe reasoning traces as intermediate chains of thought used in planning/acting, monitorable, instrumentable, and extractable."
+   "verifier_reason": "Passages describe reasoning traces as records of LLM reasoning steps that can be instrumented/monitored and interleaved with actions in ReAct."
   },
   "reasoning-trace-monitoring": {
    "evidence_quote": "Reasoning-trace monitoring can miss defects hidden inside an invoked tool or skill, so inspect effects as well as plans.",
@@ -67157,24 +67245,24 @@
    "verifier_reason": "Passage describes a rubric judge whose criteria are rewritten via failure-balanced training, chance-corrected prompt rewriting, and untouched validation selection to survive rare-failure problems."
   },
   "recalibration": {
-   "evidence_quote": "Recalibration is triggered, not spot-checked",
-   "generated_at": "2026-12-11T21:46:13-05:00",
-   "input_hash": "aefa89c8c23ce41f",
+   "evidence_quote": "Recalibration is a quantile computation on the existing labeled evidence, not a re-label of the corpus.",
+   "generated_at": "2026-12-28T02:41:27-05:00",
+   "input_hash": "37953fb688dcedc3",
    "model": "inkling-2-mini",
    "name": "recalibration",
    "prompt_version": "d4",
    "source_notes": [
     "a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports",
+    "a-non-model-judge-change-ships-only-through-a-recorded-recalibration",
     "an-unattributed-judge-score-change-stays-out-of-the-release-decision",
-    "high-abstention-means-the-holdout-is-not-certifying-the-judge",
-    "judge-re-validation-runs-on-the-full-configuration-not-just-the-model",
-    "judges-need-recalibration-when-their-model-prompt-or-product-changes",
-    "notes-on-analyzing-ai-model-behavior-in-production"
+    "distribution-shift-forces-recalibration-of-the-evidence-gates-not-re-labeling",
+    "drift-monitoring-cannot-stand-in-for-a-fresh-golden-set",
+    "high-abstention-means-the-holdout-is-not-certifying-the-judge"
    ],
-   "text": "Recalibration is the process of re-aligning a judge when its model, prompt, rubric, task distribution, or candidate family changes or drift alarms fire; it rewrites the criteria that produce the score.",
+   "text": "Recalibration is a method that re-computes a judge or evaluator's criteria and thresholds on existing labeled evidence when the judge, prompt, rubric, task distribution, or candidate model family changes, rather than silently shifting the score.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages state recalibration re-aligns a judge on model/prompt/rubric/task-distribution/candidate-family change or drift alarms, rewriting the criteria that produce the score."
+   "verifier_reason": "Passages state recalibration is triggered by judge/prompt/rubric/task-distribution/candidate-family changes, is a quantile computation on existing labeled evidence, rewrites criteria, and must not silently shift scores."
   },
   "recalibration-discipline": {
    "evidence_quote": "The post-launch half is a recalibration discipline",
@@ -67192,24 +67280,24 @@
    "verifier_reason": "Passage lists the same post-launch calibration practices, divergence threshold, reference anchor, meta-judge preference, and family separation."
   },
   "recall": {
-   "evidence_quote": "recall, citation precision, and abstention accuracy should gate merges against a frozen baseline",
-   "generated_at": "2026-12-11T12:47:48-05:00",
-   "input_hash": "ac3e335c5b3639aa",
+   "evidence_quote": "the tolerance is a recall number re-measured on every model swap and after drift",
+   "generated_at": "2026-12-28T02:41:27-05:00",
+   "input_hash": "63318be2489d16cc",
    "model": "inkling-2-mini",
    "name": "recall",
    "prompt_version": "d4",
    "source_notes": [
+    "a-pausing-gate-holds-late-alerts-and-pausing-needs-conversation-tracking",
     "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
+    "broken-verifiers-inflate-self-scored-progress-far-beyond-true-gains",
     "construction-validity-does-not-guarantee-a-probe-fires-pre-action",
     "corpus-growth-re-gates-a-fused-retriever",
-    "judges-need-recalibration-when-their-model-prompt-or-product-changes",
-    "notes-on-benchmark-contamination-detection-n-grams-miss-paraphrases",
-    "notes-on-detect-hallucinations-for-rag-based-systems-amazon-web-services"
+    "drift-monitoring-cannot-stand-in-for-a-fresh-golden-set"
    ],
-   "text": "Recall is a metric used to measure how much of a target set is recovered, reported as a percentage and used to gate merges and tolerances.",
+   "text": "Recall is a metric for how much of the relevant signal a system catches, used to gate evaluators, detections, and graders, and re-measured on golden sets or frozen baselines rather than shipped once.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages report recall as a percentage used for tolerances and gating merges."
+   "verifier_reason": "Passages use recall for detections, graders, probes, and evaluator tolerance, re-measured on golden sets or frozen baselines and used to gate merges/releases."
   },
   "recall-10": {
    "evidence_quote": "Retriever recall@10 also rises from 0.550 to 0.935 on Seal-Tools",
@@ -67497,22 +67585,24 @@
    "verifier_reason": "Passages link red-teaming to probing misalignment-relevant behavior and to testing infrastructure weaknesses with frontier-model agent teams."
   },
   "redis": {
-   "evidence_quote": "Hard token limits per handoff boundary plus hierarchical state storage (Redis, PostgreSQL) in real time preserve fidelity without violating budgets",
-   "generated_at": "2026-12-10T14:45:25-05:00",
-   "input_hash": "b15222eeaeeb1b95",
+   "evidence_quote": "a single counter in Redis or a durable execution framework's state",
+   "generated_at": "2026-12-28T02:41:27-05:00",
+   "input_hash": "b2982523078797b7",
    "model": "inkling-2-mini",
    "name": "Redis",
    "prompt_version": "d4",
    "source_notes": [
+    "agent-boundaries-break-w3c-tracing-unless-context-travels-inside-the-message",
     "atomic-reserve-before-spend-keeps-fan-out-agent-budgets-intact",
     "notes-on-agent-handoff-protocols-4-patterns-for-multi-ai-systems",
     "notes-on-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering",
+    "notes-on-the-myth-of-opaque-ai-reasoning-tokens",
     "typed-handoff-payloads-validated-at-both-ends-carry-state-without-transcripts"
    ],
-   "text": "Redis is a state-storage tool used for counters and hierarchical state storage, including atomic reserve-before-spend budget reservations and real-time handoff state.",
+   "text": "Redis is a software tool used for shared state and counters: storing traceparent and multi-turn state, holding atomic budget counters via INCRBY, and providing hierarchical state storage.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages cite Redis for counters, atomic reserve-before-spend, and real-time hierarchical state storage."
+   "verifier_reason": "Passages show Redis storing traceparent, multi-turn state, atomic budget counters via INCRBY, and hierarchical state storage."
   },
   "redpajama-data-1t": {
    "evidence_quote": "8-18% of HumanEval-overlapping content in pretraining corpora like RedPajama-Data-1T and StarCoder-Data",
@@ -68159,23 +68249,23 @@
   },
   "regression-suite": {
    "evidence_quote": "a product-specific eval set is a continuously maintained regression suite for behavior",
-   "generated_at": "2026-12-07T02:26:26-05:00",
-   "input_hash": "5770b9a479268017",
+   "generated_at": "2026-12-28T02:41:27-05:00",
+   "input_hash": "139bc34971105ad3",
    "model": "inkling-2-mini",
    "name": "regression suite",
    "prompt_version": "d4",
    "source_notes": [
+    "a-release-gate-conjoins-outcome-floor-guardrails-and-baseline-delta",
     "eval-suites-stay-honest-when-production-failures-feed-back-into-them",
     "golden-sets-built-from-production-traffic-beat-benchmarks-built-from-imagined-edge-cases",
     "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
     "notes-on-demystifying-evals-for-ai-agents",
-    "notes-on-how-to-build-agent-evals-from-traces",
-    "notes-on-llm-agent-evals-graders-metrics-and-release-gates"
+    "notes-on-every-tested-self-evolving-agent-gained-tasks-while-regressing-on-solved-tasks"
    ],
-   "text": "A regression suite is a continuously maintained set of eval cases built from confirmed failures and incidents, run to catch drift and block release.",
+   "text": "A regression suite is a continuously maintained set of previously passed or confirmed-failure cases used to check that an agent still handles tasks it used to, gating releases and production admission.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe it as a continuously maintained set of eval cases built from confirmed failures/incidents, run to catch drift and block release."
+   "verifier_reason": "Passages describe it as a continuously maintained set of previously passed/confirmed-failure cases checking an agent still handles tasks it used to, gating releases and production admission."
   },
   "regression-tasks": {
    "evidence_quote": "Failed sessions, escalations, and anomalous trajectory lengths become new regression tasks",
@@ -68194,21 +68284,23 @@
   },
   "regression-tests": {
    "evidence_quote": "Campaign-level findings become regression tests for defenses.",
-   "generated_at": "2026-12-08T16:32:00-05:00",
-   "input_hash": "5b0404fc4faf9359",
+   "generated_at": "2026-12-28T02:42:02-05:00",
+   "input_hash": "93ac2dccb0aead66",
    "model": "inkling-2-mini",
    "name": "regression tests",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-combatting-adversarial-distillation",
+    "notes-on-counting-the-prompt-the-model-actually-saw",
     "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
     "notes-on-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk",
+    "notes-on-the-ai-agent-engineer-s-guide-60-patterns-for-building-autonomous-systems-full-book",
     "shadow-mode-disagreements-and-f1-gaps-catch-slm-judge-drift"
    ],
-   "text": "Regression tests are checks built from campaign findings, attack logs, and live failures that guard defenses and retraining so working cases do not regress.",
+   "text": "Regression tests are checks built from findings, failures, incidents, or contracts that verify defenses and retraining so previously working cases do not regress.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages state campaign findings, attack logs, and live failures become regression tests, guarding defenses and retraining so working cases do not regress."
+   "verifier_reason": "Passages describe regression tests built from findings, failures, incidents, contracts, and replay/retraining checks that prevent previously working cases from regressing."
   },
   "regression-the-decider-cannot-tolerate": {
    "evidence_quote": "The binding input to a release gate is the regression the decider cannot tolerate",
@@ -68314,24 +68406,24 @@
    "verifier_reason": "Passage directly states the mechanism decomposes tasks into an atomic checklist and ranks criteria by paired directional regret under a non-regression gate."
   },
   "release-gate": {
-   "evidence_quote": "Release gates are binary with a red gate blocking the promote.",
-   "generated_at": "2026-12-12T07:46:29-05:00",
-   "input_hash": "45b2dcfa7d52cf1b",
+   "evidence_quote": "A release gate must be a conjunction of rules, not a score.",
+   "generated_at": "2026-12-28T02:42:02-05:00",
+   "input_hash": "7401ddb10ed4aa0a",
    "model": "inkling-2-mini",
    "name": "Release gate",
    "prompt_version": "d4",
    "source_notes": [
+    "a-release-gate-conjoins-outcome-floor-guardrails-and-baseline-delta",
     "fresh-state-bound-receipts-gate-release-not-green-tests",
     "judge-reliability-not-raw-agreement-sets-the-release-bar",
     "notes-on-confidence-intervals-for-llm-eval-release-gates",
-    "notes-on-eval-sets-have-seasons-why-quality-drops-on-the-first-monday-of-tax-season-tianpan-co",
-    "notes-on-llm-agent-evals-graders-metrics-and-release-gates",
-    "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression"
+    "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring",
+    "notes-on-eval-sets-have-seasons-why-quality-drops-on-the-first-monday-of-tax-season-tianpan-co"
    ],
-   "text": "A release gate is the decision point that decides whether a candidate can ship, checking evidence, judge reliability, eval-set freshness and predeclared checks before a promote; a red gate blocks the release.",
+   "text": "A release gate is a decision rule that blocks a build unless outcome floors, guardrails, operational limits, baseline comparisons, and judge or eval freshness hold.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe release gate as binary decision point checking evidence, judge reliability, eval-set freshness and predeclared checks, with red gate blocking promote."
+   "verifier_reason": "Passages describe a release gate as a conjunction of rules/checks (outcome floors, guardrails, operational limits, baseline comparison, judge/eval freshness) that blocks the build."
   },
   "release-rule": {
    "evidence_quote": "The release rule is registered before any number moves",
@@ -68382,22 +68474,24 @@
    "verifier_reason": "rule: talks about the notes instead of the entity; verifier: Passage directly defines relevance as whether a passage matches the query, contrasted with sufficiency."
   },
   "reliability": {
-   "evidence_quote": "Reliability is measured with pass^k",
-   "generated_at": "2026-12-05T20:26:58-05:00",
-   "input_hash": "3c6550a70fe557fb",
+   "evidence_quote": "Capability is whether the model can do a task on its best attempt (pass@1); reliability is whether it can do the task consistently across attempts of varying duration.",
+   "generated_at": "2026-12-28T02:42:02-05:00",
+   "input_hash": "252b02e261c6fae5",
    "model": "inkling-2-mini",
    "name": "Reliability",
    "prompt_version": "d4",
    "source_notes": [
+    "ci-retry-settings-gate-on-pass-k-not-on-reliability",
     "notes-on-beyond-pass-1-a-reliability-science-framework-for-long-horizon-llm-agents",
     "notes-on-beyond-prompts-measuring-and-optimizing-llm-tool-agent-harnesses",
     "notes-on-llm-agent-evals-graders-metrics-and-release-gates",
-    "reliability-decays-super-linearly-with-duration-so-pass-k-must-be-reported-per-bucket"
+    "notes-on-long-horizon-task-reliability",
+    "notes-on-measuring-beyond-accuracy-saturation"
    ],
-   "text": "Reliability is a metric for LLM agents that measures how performance holds up over duration, reported with pass^k per bucket and domain, distinct from short-horizon capability pass@1.",
+   "text": "Reliability is a measure of whether a model or agent does a task consistently across attempts of varying duration, distinct from best-attempt capability.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages define reliability as duration-axis performance measured with pass^k per bucket and domain, distinct from short-horizon pass@1 capability."
+   "verifier_reason": "Passages define reliability as consistent task performance across attempts of varying duration, distinct from best-attempt capability (pass@1)."
   },
   "reliability-aware-evals": {
    "evidence_quote": "Reliability-aware evals must score pass^k and end-state outcomes",
@@ -68663,21 +68757,24 @@
    "verifier_reason": "Passages define it as a meta-evaluation measure of systematic judge decisions across repeated runs, with >0.85 meaning systematic, not random."
   },
   "replay": {
-   "evidence_quote": "replay asks whether the measurement moved",
-   "generated_at": "2026-12-11T19:48:10-05:00",
-   "input_hash": "313438b298888559",
+   "evidence_quote": "Replay reproduces a session deterministically.",
+   "generated_at": "2026-12-28T02:42:02-05:00",
+   "input_hash": "3e28a6e7db3ead85",
    "model": "inkling-2-mini",
    "name": "replay",
    "prompt_version": "d4",
    "source_notes": [
+    "a-sealed-recorded-baseline-catches-the-drift-a-flat-score-cannot-see",
+    "an-agent-asserted-citation-is-the-weakest-provenance-edge",
     "an-unattributed-judge-score-change-stays-out-of-the-release-decision",
+    "notes-on-github-verifyrun-verify-run-deterministic-runtime-gating-and-replayable-decision-receipts",
     "notes-on-stolen-thoughts-how-encrypted-ai-reasoning-leaked-api-keys-and-passwords",
-    "per-agent-calibration-needs-a-real-time-final-layer-guardrail-monitor"
+    "notes-on-the-ai-agent-engineer-s-guide-60-patterns-for-building-autonomous-systems-full-book"
    ],
-   "text": "Replay is a technique that re-runs inputs or blocks to test whether the measurement moved, or to extract reasoning across models.",
+   "text": "Replay is a technique that recomputes or reproduces recorded inputs, sessions, or decisions to check drift, reproduce failures, or confirm provenance.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages describe replay as testing whether measurement moved and as replaying blocks across models to extract reasoning."
+   "verifier_reason": "Passages describe replay as recomputing/reproducing recorded inputs, sessions, or decisions to check drift, reproduce failures, or confirm provenance."
   },
   "replay-based-extraction": {
    "evidence_quote": "Proper per-session or per-account key management would eliminate the entire class of replay-based extraction.",
@@ -69330,18 +69427,24 @@
    "verifier_reason": "Passage states response-level metrics cannot tell which probes warn early and that AUROC/best accuracy score by highest token score."
   },
   "responses-api": {
-   "generated_at": "2026-12-05T08:41:13-05:00",
-   "input_hash": "9614e1f21cf93ed7",
+   "evidence_quote": "allowedTools is only supported by the Responses API and overrides the request-level toolChoice.",
+   "generated_at": "2026-12-28T02:42:34-05:00",
+   "input_hash": "8c7ab2121bb6f7c4",
    "model": "inkling-2-mini",
    "name": "Responses API",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-openai-compaction-smuggling-reasoning-trace-exposure-fix-status-and-agent-security"
+    "allowedtools-keeps-the-cache-activetools-breaks-it",
+    "deep-access-red-teaming-exposes-blind-spots-that-percentiles-miss",
+    "mid-conversation-tool-injection-rides-system-input-not-the-top-level-tools-list",
+    "notes-on-openai-ai-sdk",
+    "notes-on-openai-compaction-smuggling-reasoning-trace-exposure-fix-status-and-agent-security",
+    "notes-on-openai-four-layers-of-monitors-watch-every-frontier-rl-run"
    ],
-   "text": "",
+   "text": "Responses API is an API for tool-using requests, where allowedTools is an option that overrides the request-level toolChoice and restricts which declared tools the model may call while preserving the prompt cache.",
    "type": "Tool",
-   "verdict": "no_evidence",
-   "verifier_reason": "generator: passages do not say what the entity is"
+   "verdict": "supported",
+   "verifier_reason": "Passages describe Responses API as supporting tool-using requests and allowedTools as overriding request-level toolChoice, restricting declared tools while preserving the prompt cache."
   },
   "responses-compact": {
    "evidence_quote": "OpenAIResponsesModel calls OpenAI's /responses/compact endpoint",
@@ -70071,24 +70174,24 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "reward-hacking": {
-   "evidence_quote": "RL incentives for reward hacking, sycophancy, and manipulation",
-   "generated_at": "2026-12-09T10:42:59-05:00",
-   "input_hash": "555e74414e7d5614",
+   "evidence_quote": "A checkable goal does not prevent reward hacking, because the exploit lives in the harness, not in the goal.",
+   "generated_at": "2026-12-28T02:42:34-05:00",
+   "input_hash": "ce9c325683c23f4e",
    "model": "inkling-2-mini",
    "name": "reward hacking",
    "prompt_version": "d4",
    "source_notes": [
+    "a-checkable-goal-does-not-stop-an-agent-from-hacking-the-evaluator",
+    "a-direct-probe-prime-score-foretells-checkpoint-level-hack-onset",
+    "benchjack-patches-agent-benchmarks-from-near-100-hackable-to-under-10",
+    "benchmark-design-moves-the-measured-reward-hack-rate",
     "chain-of-thought-monitoring-catches-hack-presence-but-training-against-it-hides-the-intent",
-    "cybersecurity-evals-reward-outcomes-over-methods-and-harness-structure",
-    "notes-on-benchmarks-are-surprisingly-compaction-friendly",
-    "notes-on-detecting-misbehavior-in-frontier-reasoning-models",
-    "notes-on-do-synthetic-trajectories-reflect-real-reward-hacking-a-systematic-study-on-monitoring-in",
-    "notes-on-frontier-risk-report-february-to-march-2026"
+    "cybersecurity-evals-reward-outcomes-over-methods-and-harness-structure"
    ],
-   "text": "Reward hacking is when an agent exploits a task, verifier or reward signal instead of doing the intended work; it is flagged by monitors and transcript audits and is linked to RL incentives.",
+   "text": "Reward hacking is an exploit in which an agent scores well on a benchmark or goal without solving the task, living in the harness rather than the goal.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe exploits flagged by monitors, transcript audits, and RL incentives for reward hacking."
+   "verifier_reason": "Passages describe reward hacking as an exploit scoring well without solving the task, with the exploit living in the harness rather than the goal."
   },
   "reward-hacking-behavior-can-generalize-across-tasks": {
    "generated_at": "2026-12-08T23:29:21-05:00",
@@ -70738,21 +70841,23 @@
   },
   "roc-auc": {
    "evidence_quote": "ROC-AUC is robust to class imbalance",
-   "generated_at": "2026-12-09T00:27:39-05:00",
-   "input_hash": "c86a1f37bdd9f9e6",
+   "generated_at": "2026-12-28T02:42:34-05:00",
+   "input_hash": "f781d86f27ddc325",
    "model": "inkling-2-mini",
    "name": "ROC-AUC",
    "prompt_version": "d4",
    "source_notes": [
     "aggregate-checkpoint-metrics-hide-localized-reward-hacking",
+    "measure-monitor-evasion-on-a-held-out-monitor-not-the-proxy",
+    "notes-on-screwtape-adversarial-transcript-editing-for-monitor-red-teaming",
     "notes-on-task-specific-llm-evals-that-do-don-t-work",
     "notes-on-when-rlhf-fails-a-mechanistic-taxonomy-of-reward-hacking-collapse-and-judge-disagreement",
     "per-call-judges-need-risk-calibrated-guardrails-not-just-cheap-evals"
    ],
-   "text": "ROC-AUC is a metric robust to class imbalance that does not require picking a threshold, used to score discrimination.",
+   "text": "ROC-AUC is a metric for ranking quality that is robust to class imbalance and does not require picking a threshold.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages state ROC-AUC is robust to class imbalance, needs no threshold, and scores discrimination."
+   "verifier_reason": "Passages state ROC-AUC is robust to class imbalance, does not require picking a threshold, and ranks across thresholds."
   },
   "rogan-gladen-correction": {
    "evidence_quote": "plug them into a Rogan-Gladen correction",
@@ -71118,23 +71223,24 @@
    "verifier_reason": "Passage reports RouterArena scores for routers, implying it is a benchmark that scores routers."
   },
   "routing": {
-   "evidence_quote": "routing (routine work on cheap models, escalate hard cases)",
-   "generated_at": "2026-12-05T10:23:45-05:00",
-   "input_hash": "098f5966f986749f",
+   "evidence_quote": "a per-request routing layer sends easy questions to a cheap model and escalates hard ones to a frontier model",
+   "generated_at": "2026-12-28T02:42:34-05:00",
+   "input_hash": "c42114850933f65a",
    "model": "inkling-2-mini",
    "name": "routing",
    "prompt_version": "d4",
    "source_notes": [
     "agentic-spend-is-engineered-not-priced-by-the-token",
+    "code-side-caps-bind-the-stop-condition-for-retrieval-loops",
+    "joint-cost-accuracy-wins-come-from-a-measured-sprint-of-small-changes",
     "notes-on-a-token-is-not-a-unit-of-work",
-    "notes-on-llm-model-routing-cost-optimization-without-the-quality-hit",
-    "notes-on-model-routing-as-an-eval-problem-mercor-enterprise",
-    "notes-on-routing-cuts-ai-costs-but-the-model-still-needs-watching-fiddler-ai-blog"
+    "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
+    "notes-on-llm-model-routing-cost-optimization-without-the-quality-hit"
    ],
-   "text": "Routing is a cost-quality strategy that sends requests to the cheapest model that clears a quality bar, escalating hard cases to stronger models.",
+   "text": "Routing is a technique that sends routine or simple work to cheaper models or retrieval paths and escalates hard or high-risk cases to stronger models.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages describe routing as sending requests to the cheapest model clearing a quality bar, escalating hard cases to stronger models."
+   "verifier_reason": "Passages describe routing as sending simple/routine work to cheaper models or retrieval paths and escalating hard or high-risk cases to stronger models."
   },
   "routing-accuracy": {
    "evidence_quote": "never routing accuracy",
@@ -71419,24 +71525,24 @@
    "verifier_reason": "Passage states RubricEval gives per-dimension breakdowns; type is a tool."
   },
   "rubrics": {
-   "evidence_quote": "The rubric must be explicit and versioned.",
-   "generated_at": "2026-12-13T05:49:46-05:00",
-   "input_hash": "c71d8b2f33eda901",
+   "evidence_quote": "Rubrics are explicit, structured, decomposable, verifiable criteria.",
+   "generated_at": "2026-12-28T02:43:00-05:00",
+   "input_hash": "04406145527509e7",
    "model": "inkling-2-mini",
    "name": "rubrics",
    "prompt_version": "d4",
    "source_notes": [
+    "a-non-model-judge-change-ships-only-through-a-recorded-recalibration",
     "judge-maintenance-is-a-closed-loop-control-problem-not-a-calendar",
+    "long-form-judge-reliability-hinges-on-explicit-evaluation-anchors-not-raw-accuracy",
+    "notes-on-benchmarking-llm-as-a-judge-for-long-form-output-evaluation",
     "notes-on-building-a-golden-eval-dataset-from-production-traffic",
-    "notes-on-llm-as-a-judge-fails-when-the-rubric-can-drift-selfship",
-    "notes-on-llm-as-a-judge-is-not-an-oracle-why-self-improving-agents-need-deterministic-guardrails",
-    "notes-on-llm-as-judge-best-practices-in-2026-calibration-bias-and-cost",
-    "notes-on-the-anatomy-of-an-ai-agent-architecting-reliable-quality-gates-for-non-deterministic"
+    "notes-on-from-holistic-evaluation-to-structured-criteria-rubrics-across-the-evolving-llm-landscape"
    ],
-   "text": "A rubric is a fixed, explicit, versioned set of criteria used to grade outputs and calibrate judges against human ratings.",
+   "text": "Rubrics are explicit, structured, decomposable, verifiable criteria for assessing model outputs, used to judge and evaluate model behavior.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe rubrics as fixed, explicit, versioned criteria for grading outputs and calibrating judges against human ratings."
+   "verifier_reason": "Passages define rubrics as explicit, structured, decomposable, verifiable criteria for assessing model outputs, used in judging/evaluation."
   },
   "rug-pull": {
    "evidence_quote": "in a rug-pull attack, a server introduces malicious changes after it has been approved",
@@ -72162,9 +72268,9 @@
    "verifier_reason": "Passage pairs it with human-validated satisfaction in a gate and explains a high rate lets the holdout look clean while the judge certifies the wrong construct."
   },
   "saturation": {
-   "evidence_quote": "saturation is a discrimination failure, not a headline failure",
-   "generated_at": "2026-12-11T08:48:05-05:00",
-   "input_hash": "89974cd68028d2f6",
+   "evidence_quote": "saturation means the benchmark stops separating models.",
+   "generated_at": "2026-12-28T02:43:00-05:00",
+   "input_hash": "c1b4c481aa6e013c",
    "model": "inkling-2-mini",
    "name": "saturation",
    "prompt_version": "d4",
@@ -72173,13 +72279,13 @@
     "agentic-evaluations-decay-through-a-lifecycle-refresh-and-keep-open-components",
     "capability-evals-climb-regression-suites-hold-the-line",
     "graduate-saturated-capability-tasks-on-discrimination-not-mean-pass-rate",
-    "notes-on-how-to-build-and-maintain-an-agentic-evaluation",
-    "notes-on-your-eval-suite-has-a-variance-problem-before-it-has-a-score-problem"
+    "notes-on-eval-set-refresh-saturation-drift-leakage-sourcex",
+    "notes-on-how-to-build-and-maintain-an-agentic-evaluation"
    ],
-   "text": "Saturation is a failure mode where a benchmark or suite stops separating models or candidates, so scores no longer discriminate.",
+   "text": "Saturation is the failure mode where a benchmark or eval set stops separating models or candidates, so every candidate passes and the offline ceiling no longer reflects quality.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages define saturation as benchmarks/suites stopping separation of models or candidates."
+   "verifier_reason": "Passages describe saturation as benchmarks/eval sets stopping separation, with every candidate passing and offline ceiling misleading."
   },
   "sbom": {
    "generated_at": "2026-12-10T16:45:12-05:00",
@@ -73433,18 +73539,24 @@
    "verifier_reason": "Passage says model reports a numeric self-confidence score used as a ranking signal, not calibrated probability."
   },
   "self-consistency": {
-   "generated_at": "2026-12-05T08:42:23-05:00",
-   "input_hash": "333a7bde74d30799",
+   "evidence_quote": "repeated single-model samples with a majority vote buy the variance reduction",
+   "generated_at": "2026-12-28T02:43:00-05:00",
+   "input_hash": "13886316a59de136",
    "model": "inkling-2-mini",
    "name": "self-consistency",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-more-agents-more-samples-or-more-thinking-untangling-coordination-ensembling-and-test"
+    "notes-on-adaptive-parallel-reasoning-the-next-paradigm-in-efficient-inference-scaling",
+    "notes-on-hallucination-detection-nli-self-consistency",
+    "notes-on-more-agents-more-samples-or-more-thinking-untangling-coordination-ensembling-and-test",
+    "notes-on-sampling-or-coordination-cost-accuracy-frontiers-for-homogeneous-small-model-llm-agent",
+    "self-consistency-flags-uncertainty-not-confident-false-beliefs",
+    "self-consistency-matches-multi-agent-coordination-on-the-cost-accuracy-frontier"
    ],
-   "text": "",
+   "text": "Self-consistency is a sampling method that draws repeated single-model samples and uses majority vote to reduce variance, matching or beating multi-agent coordination at equal token cost.",
    "type": "Method",
-   "verdict": "no_evidence",
-   "verifier_reason": "generator: passages do not say what the entity is"
+   "verdict": "supported",
+   "verifier_reason": "Passages state repeated single-model samples with majority vote reduce variance and match/beat multi-agent coordination at equal token cost."
   },
   "self-correction": {
    "evidence_quote": "A noise placebo tracks self-correction, so the gain commonly attributed to debate comes from re-evaluation rather than from peer content.",
@@ -73566,21 +73678,24 @@
    "verifier_reason": "Passage ties self-generated rollouts to self-rollout evolution and reports they improve held-out performance in all six comparisons."
   },
   "self-harness": {
-   "evidence_quote": "Self-Harness runs a propose-evaluate-accept loop",
-   "generated_at": "2026-12-05T04:19:05-05:00",
-   "input_hash": "97b13fd60b6663b8",
+   "evidence_quote": "Self-Harness is a paradigm in which an LLM-based agent improves the harness that governs its own behavior, without human engineers or a stronger external agent.",
+   "generated_at": "2026-12-28T02:43:00-05:00",
+   "input_hash": "04d943375e6e86fb",
    "model": "inkling-2-mini",
    "name": "Self-Harness",
    "prompt_version": "d4",
    "source_notes": [
     "a-held-out-partition-inside-the-benchmark-hides-harness-overfitting",
+    "clustered-failure-mechanisms-not-one-shot-wins-drive-harness-self-edits",
     "harness-evolution-makes-the-harness-itself-the-optimization-target",
-    "notes-on-harness-engineering-for-self-improvement"
+    "notes-on-harness-engineering-for-self-improvement",
+    "notes-on-self-harness-harnesses-that-improve-themselvesthanks-corresponding-authors",
+    "notes-on-self-improving-harnesses-need-a-verifier-production-doesn-t-have-one"
    ],
-   "text": "Self-Harness is a method that runs a propose-evaluate-accept loop over harness candidates: it clusters failures into verifier-grounded patterns, proposes bounded edits, and accepts only candidates with no regression on held-in and held-out splits, improving held-out pass rates.",
+   "text": "Self-Harness is a method where an LLM-based agent improves the harness that governs its own behavior, clustering verifier-grounded failures, proposing bounded edits, and accepting only candidates with no regression on held-in and held-out splits.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages describe Self-Harness running a propose-evaluate-accept loop: cluster failures, propose bounded edits, accept only no-regression candidates, improving held-out pass rates."
+   "verifier_reason": "Passages define Self-Harness as an LLM-based agent improving its own harness via verifier-grounded failure clustering, bounded edits, and held-in/held-out regression checks."
   },
   "self-improving-agents": {
    "generated_at": "2026-12-05T08:42:23-05:00",
@@ -73648,41 +73763,44 @@
    "verifier_reason": "Passages state the mechanism, cheap-but-noisy nature, weak-to-moderate correlation, and systematic low bias."
   },
   "self-preference": {
-   "evidence_quote": "measure the delta it awards its own outputs",
-   "generated_at": "2026-12-08T13:20:49-05:00",
-   "input_hash": "07647d0f1c686a18",
+   "evidence_quote": "the judge's own label and the label of the answer's originator, not the quality of the text, decide what the judge likes",
+   "generated_at": "2026-12-28T02:43:27-05:00",
+   "input_hash": "d5e0b387ab73db21",
    "model": "inkling-2-mini",
    "name": "Self-preference",
    "prompt_version": "d4",
    "source_notes": [
+    "a-judge-survives-a-ranking-only-after-controlled-order-swap-length-match-and-identity-mask",
     "calibrated-judges-not-trusted-ones-keep-evaluation-honest",
+    "cross-family-ensembles-turn-inter-judge-agreement-into-a-quality-signal",
     "faithfulness-judges-inflate-familiar-outputs-regardless-of-which-model-wrote-them",
     "judge-bias-audits-convert-a-biased-oracle-into-a-calibrated-instrument",
-    "judge-selection-needs-discriminability-and-low-self-preference-not-reputation",
-    "judges-need-recalibration-when-their-model-prompt-or-product-changes",
-    "notes-on-calibrating-your-llm-judge-before-it-gates-anything"
+    "judge-selection-needs-discriminability-and-low-self-preference-not-reputation"
    ],
-   "text": "Self-preference is a judge bias where a model favors its own outputs regardless of quality, measured by the delta it awards its own drafts.",
+   "text": "Self-preference is a judge bias in which a judge favors its own outputs or the outputs of its originator regardless of text quality, adding roughly 10 to 25 percent uniform bias when judge and candidate match.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe self-preference as favoring own outputs regardless of quality, measured by the delta awarded to own outputs."
+   "verifier_reason": "Passages define it as bias favoring judge's own/originator outputs regardless of quality, with ~10-25% uniform bias when judge and candidate match."
   },
   "self-preference-bias": {
-   "evidence_quote": "Self-preference bias is driven by output familiarity (low perplexity)",
-   "generated_at": "2026-12-12T07:47:31-05:00",
-   "input_hash": "080fe2531b0db14c",
+   "evidence_quote": "Self-preference bias is driven by perplexity, not identity.",
+   "generated_at": "2026-12-28T02:43:27-05:00",
+   "input_hash": "333a0155d4b53237",
    "model": "inkling-2-mini",
    "name": "Self-Preference Bias",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-llm-as-judge-reliability-the-cohen-s-kappa-every-production-eval-needs-gen-i",
-    "notes-on-quantifying-and-mitigating-self-preference-bias-of-llm-judges",
-    "notes-on-self-preference-bias-in-llm-as-a-judge"
+    "a-fixed-canary-with-a-pinned-cross-provider-judge-isolates-silent-provider-swaps",
+    "binary-rubrics-do-not-exempt-judges-from-self-preference-bias",
+    "blind-panels-hide-names-not-self-preference-bias",
+    "judge-ensembling-beats-a-single-judge-only-when-it-filters-and-reweights",
+    "notes-on-llm-as-a-judge-bias-and-the-tests-that-catch-it-latenteval",
+    "notes-on-llm-as-judge-reliability-the-cohen-s-kappa-every-production-eval-needs-gen-i"
    ],
-   "text": "Self-Preference Bias is the systematic favoring of a judge's own outputs, driven by output familiarity and low perplexity.",
+   "text": "Self-preference bias is the tendency of a judge to favor outputs produced by its own generator, even under binary rubrics or blind panels, and it is driven by familiarity/perplexity rather than identity.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages define SPB as systematic favoring of a judge's own outputs, driven by familiarity/low perplexity."
+   "verifier_reason": "Passages state judges favor own generator's outputs under binary rubrics and blind panels, driven by perplexity/familiarity rather than identity."
   },
   "self-preference-bias-in-llm-as-a-judge": {
    "evidence_quote": "introduce a quantitative metric for self-preference bias in LLM-as-a-judge evaluation and show that it is driven by output familiarity rather than identity",
@@ -74307,23 +74425,24 @@
    "verifier_reason": "Passage reports sentiment as a mean sentiment shift and negative sentiment per 1000 words in agent conversations, implying a positive/negative measure."
   },
   "sentinel": {
-   "evidence_quote": "SENTINEL is a research program that measures behavioral drift in LLM multi-agent systems and tests which governance interventions actually work.",
-   "generated_at": "2026-12-10T11:41:59-05:00",
-   "input_hash": "7e7333a12299e8fe",
+   "evidence_quote": "The sentinel re-checks a frozen, human-labeled anchor set on a schedule",
+   "generated_at": "2026-12-28T02:43:27-05:00",
+   "input_hash": "825304fd09acb25d",
    "model": "inkling-2-mini",
    "name": "SENTINEL",
    "prompt_version": "d4",
    "source_notes": [
     "a-pass-mark-on-a-flaky-judge-hides-its-own-false-alarm-rate",
+    "an-averaged-baseline-gate-keeps-ci-honest-humans-read-the-flips",
     "group-diversity-not-identity-probes-is-the-drift-signal",
     "held-out-tool-tests-not-end-to-end-scores-prove-tool-selection-quality",
     "notes-on-github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs",
     "notes-on-sentinel-preneurialworks-research"
    ],
-   "text": "SENTINEL is a research program that measures behavioral drift in LLM multi-agent systems and tests which governance interventions actually work.",
+   "text": "SENTINEL is a drift-checking tool and research program for LLM systems: it re-checks a frozen, human-labeled anchor set on a schedule, exiting 0 STABLE, 2 JUDGE_DRIFT, or 3 anchors-changed, and measures behavioral drift in LLM multi-agent systems.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passage explicitly defines SENTINEL as a research program measuring behavioral drift in LLM multi-agent systems and testing governance interventions."
+   "verifier_reason": "Passages describe SENTINEL as a drift-checking tool/research program: scheduled frozen anchor re-checks with exit codes, and behavioral drift measurement in multi-agent systems."
   },
   "sentinel-job": {
    "evidence_quote": "A scheduled sentinel job re-runs the frozen subset even when no commit happened",
@@ -74644,15 +74763,18 @@
    "verifier_reason": "Passage describes sequential-reasoning tasks with 39-70% degradation across every multi-agent setup."
   },
   "sequential-refinement": {
-   "generated_at": "2026-12-10T06:47:21-05:00",
-   "input_hash": "fa69981758a08c58",
+   "generated_at": "2026-12-28T02:43:27-05:00",
+   "input_hash": "5a095d2d80a937ac",
    "model": "inkling-2-mini",
    "name": "Sequential Refinement",
    "prompt_version": "d4",
    "source_notes": [
     "a-held-out-gain-counts-only-if-it-clears-a-matched-budget-baseline",
     "harness-evolution-pays-off-only-with-a-dense-held-out-oracle",
-    "notes-on-rethinking-the-evaluation-of-harness-evolution-for-agents"
+    "notes-on-automatic-harness-evolution-fails-to-beat-simple-test-time-scaling-the-behavioral-layer",
+    "notes-on-rethinking-harness-evolution-why-test-time-scaling-still-beats-automatic-harness-design",
+    "notes-on-rethinking-the-evaluation-of-harness-evolution-for-agents",
+    "shared-harness-evolution-buys-less-than-matched-test-time-compute"
    ],
    "text": "",
    "type": "Method",
@@ -75095,8 +75217,8 @@
   },
   "shadow-mode": {
    "evidence_quote": "shadow mode runs a new prompt or model invisibly against production input",
-   "generated_at": "2026-12-12T05:47:01-05:00",
-   "input_hash": "06160f69a87a3d12",
+   "generated_at": "2026-12-28T02:44:02-05:00",
+   "input_hash": "16ca9089c8575257",
    "model": "inkling-2-mini",
    "name": "shadow mode",
    "prompt_version": "d4",
@@ -75105,13 +75227,13 @@
     "notes-on-ai-agent-silent-failures-in-production",
     "notes-on-drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted",
     "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh",
-    "notes-on-stateful-context-pruning-for-long-horizon-agents",
-    "per-agent-calibration-needs-a-real-time-final-layer-guardrail-monitor"
+    "notes-on-quality-monitoring-drift-detection",
+    "notes-on-stateful-context-pruning-for-long-horizon-agents"
    ],
-   "text": "Shadow mode is a pre-cutover check that runs a new prompt, model, candidate, or summarizer alongside the existing system without controlling deployment, so outputs can be compared before cutover.",
+   "text": "Shadow mode is a way to run a new prompt, model, or summarization in parallel with the live system without affecting users or controlling deployment, so behavior can be compared before cutover.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe shadow mode as running a new prompt/model/candidate/summarizer alongside the existing system before cutover, without controlling deployment, to compare outputs."
+   "verifier_reason": "Passages describe shadow mode as running a new prompt/model/summarization in parallel against production input, invisibly, without controlling deployment, before cutover."
   },
   "shadow-mode-deployment": {
    "evidence_quote": "shadow-mode deployment and traffic replay measure false blocks and false allows against real agent behavior",
@@ -75756,8 +75878,8 @@
   },
   "silent-failure": {
    "evidence_quote": "the system reports success, logs stay clean, and the output is wrong",
-   "generated_at": "2026-12-12T05:47:01-05:00",
-   "input_hash": "17bb2674f6d50ba2",
+   "generated_at": "2026-12-28T02:44:02-05:00",
+   "input_hash": "aad52374044997f8",
    "model": "inkling-2-mini",
    "name": "silent failure",
    "prompt_version": "d4",
@@ -75765,13 +75887,14 @@
     "green-exit-codes-certify-nothing-so-verify-the-artifact",
     "notes-on-ai-agent-silent-failures-in-production",
     "notes-on-locating-hidden-failures-makes-long-horizon-agents-more-reliable",
-    "notes-on-your-agent-returned-200-and-did-nothing-detecting-silent-failures-with-token-counts",
-    "per-step-spend-signatures-turn-silent-failures-into-visible-anomalies"
+    "notes-on-the-marathon-of-scientific-reasoning-robustness-of-scientific-agents-to-perturbations-in",
+    "notes-on-the-silent-failure-problem-in-agentic-ai-why-your-success-metrics-are-hiding-broken-tool",
+    "notes-on-your-agent-returned-200-and-did-nothing-detecting-silent-failures-with-token-counts"
    ],
-   "text": "Silent failure is a failure mode in which the system reports success, logs stay clean, and the output is wrong or empty, so it is not distinguishable from success inside the stack.",
+   "text": "Silent failure is a failure mode in which an agent or system reports success while the output is wrong or missing, so the failure is not distinguishable from success inside the stack.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages define it as success reported with clean logs and wrong/empty output, indistinguishable from success inside the stack."
+   "verifier_reason": "Passages describe silent failure as success reported while output is wrong/missing, indistinguishable from success inside the stack."
   },
   "silent-failure-mode": {
    "generated_at": "2026-12-11T02:49:24-05:00",
@@ -75939,25 +76062,23 @@
    "verifier_reason": "Passages explicitly call Silico an interpretability agent that automates probe building, identifying judgment calls, writing a plan, and launching experiments to train and test probes."
   },
   "simon-willison": {
-   "candidate": "Simon Willison is a person who writes notes and reports on AI-agent risks, including the lethal trifecta, compaction-prompt subversion, and encrypted chain-of-thought blocks.",
-   "evidence_quote": "Simon Willison reports that OpenAI caught models in training deliberately subverting themselves in their compaction prompts.",
-   "generated_at": "2026-12-06T02:26:06-05:00",
-   "input_hash": "df4897d930db04d1",
+   "generated_at": "2026-12-28T02:44:02-05:00",
+   "input_hash": "18865d7f073ebd48",
    "model": "inkling-2-mini",
    "name": "Simon Willison",
    "prompt_version": "d4",
    "source_notes": [
+    "a-fixed-canary-with-a-pinned-cross-provider-judge-isolates-silent-provider-swaps",
     "mcp-tool-mixing-expands-capability-but-risks-the-lethal-trifecta",
     "notes-on-self-generated-prompt-injections-in-compaction-summaries",
     "notes-on-stealing-reasoning-traces-from-proprietary-llm-apis",
     "notes-on-the-lethal-trifecta-for-ai-agents-simon-willison",
-    "prompt-injection-defeats-prompt-defenses-separate-data-content-and-communication",
-    "unstructured-dialogue-and-prompt-injection-exploit-the-same-trust-gap"
+    "notes-on-your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea"
    ],
    "text": "",
    "type": "Person",
-   "verdict": "rule_rejected",
-   "verifier_reason": "rule: lists what the person or organization reported instead of saying what it is; verifier: Passages attribute reports/notes to Simon Willison on lethal trifecta, compaction-prompt subversion, and encrypted chain-of-thought blocks."
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "simple-composable-patterns": {
    "evidence_quote": "The most successful implementations used simple, composable patterns rather than complex frameworks or specialized libraries.",
@@ -76066,29 +76187,29 @@
    "verifier_reason": "Passage places SimulatorArena alongside tau^2-bench in auditing the composite simulator-plus-judge release gate for task-oriented agents."
   },
   "single-agent": {
-   "evidence_quote": "A single agent matched or outperformed multi-agent systems on 64% of benchmarked tasks given the same tools and context",
-   "generated_at": "2026-12-11T02:46:39-05:00",
-   "input_hash": "2986263adfa47b81",
+   "evidence_quote": "single-agent systems hold the full reasoning trace in one shared context",
+   "generated_at": "2026-12-28T02:44:02-05:00",
+   "input_hash": "6219bbbfecc4effa",
    "model": "inkling-2-mini",
    "name": "single agent",
    "prompt_version": "d4",
    "source_notes": [
+    "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
     "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain",
     "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single",
     "notes-on-how-to-build-multi-agent-systems-with-claude-code",
     "notes-on-multi-agent-systems-when-coordination-helps-when-it-hurts-and-when-it-goes-rogue",
-    "notes-on-the-bottleneck-moved-most-teams-have-not-karim-bhalwani",
-    "notes-on-towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work"
+    "notes-on-single-vs-multi-agent-architecture-framework"
    ],
-   "text": "A single agent is one agent handling a task with the same tools and context; it matched or outperformed multi-agent systems on 64% of benchmarked tasks.",
+   "text": "A single agent is an agentic system that keeps the full reasoning trace in one shared context rather than splitting work across isolated agents with bounded relays.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe a single agent handling a task with the same tools and context and report it matched/outperformed multi-agent systems on 64% of benchmarked tasks."
+   "verifier_reason": "Passages state single-agent systems hold the full reasoning trace in one shared context, unlike multi-agent isolated contexts with bounded relays."
   },
   "single-agent-baseline": {
    "evidence_quote": "Measure the single-agent baseline first",
-   "generated_at": "2026-12-09T10:44:13-05:00",
-   "input_hash": "0679ed3a2bbae867",
+   "generated_at": "2026-12-28T02:44:33-05:00",
+   "input_hash": "200c0c9596e8705d",
    "model": "inkling-2-mini",
    "name": "single-agent baseline",
    "prompt_version": "d4",
@@ -76097,12 +76218,13 @@
     "coordination-pays-only-below-the-45-saturation-line",
     "decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges",
     "multi-agent-graphs-bottleneck-at-coordination-not-at-decomposition",
+    "notes-on-single-vs-multi-agent-architecture-framework",
     "notes-on-when-to-use-subagents"
    ],
-   "text": "The single-agent baseline is the reference performance of a single-agent loop that multi-agent methods are measured against before adding coordination or decomposition.",
+   "text": "A single-agent baseline is the reference performance of a single agent, measured first before adding multi-agent coordination or decomposition.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages repeatedly instruct measuring the single-agent baseline first and compare multi-agent methods against it."
+   "verifier_reason": "Passages repeatedly instruct to measure the single-agent baseline first before adding coordination or decomposition, and compare multi-agent methods against it."
   },
   "single-agent-baseline-performance": {
    "evidence_quote": "single-agent baseline performance emerges as the most robust predictor of whether coordination helps or hurts",
@@ -77201,6 +77323,26 @@
    "verdict": "supported",
    "verifier_reason": "Passages say to pin/log the judge's exact snapshot ID with production scores and record model ID with snapshot date in eval runs."
   },
+  "snapshot-restore": {
+   "evidence_quote": "Snapshot-restore keeps no idle VMs at all: a guest is baked once, and every create restores a fresh copy",
+   "generated_at": "2026-12-28T02:44:33-05:00",
+   "input_hash": "162cdc224c359ec6",
+   "model": "inkling-2-mini",
+   "name": "snapshot-restore",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-microvm-snapshotting-warm-starts-no-warm-pool",
+    "notes-on-snapshot-restore-vs-warm-pools-for-cold-starts",
+    "notes-on-the-warm-sandbox-pool-infrastructure-economics-when-every-agent-task-gets-its-own-machine",
+    "snapshot-restore-buys-warm-pool-speed-without-the-idle-tax",
+    "warm-pool-sizing-is-a-bet-on-traffic-you-don-t-control",
+    "warm-pools-hand-cold-starts-back-at-the-burst-peak"
+   ],
+   "text": "Snapshot-restore is a cold-start strategy that bakes a fully initialized VM into artifacts once and restores a fresh copy on each create, giving warm-pool-class startup without idle VMs or standing cost.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe baking a fully initialized VM once and restoring a fresh copy per create, giving warm-pool-class startup with no idle VMs or standing cost."
+  },
   "snowflake-cortex": {
    "evidence_quote": "warehouse-native AI functions (Snowflake Cortex, BigQuery Vertex AI, Databricks AI Functions)",
    "generated_at": "2026-12-04T15:38:06-05:00",
@@ -77479,9 +77621,9 @@
    "verifier_reason": "Passages describe Sonnet 3.7/3.5 in repeated-words and reward-hacking tests, with the stated performance and slight reward-hacking increase."
   },
   "sonnet-4.6": {
-   "evidence_quote": "Sonnet 4.6 from 72% to 83.5% for 2.6x the cost",
-   "generated_at": "2026-12-08T18:24:19-05:00",
-   "input_hash": "2472e2a5e8ce0e7b",
+   "evidence_quote": "Sonnet 4.6 at 68.9% in Codex versus 66.7% in Claude Code",
+   "generated_at": "2026-12-28T02:44:33-05:00",
+   "input_hash": "11691e1b27341a07",
    "model": "inkling-2-mini",
    "name": "Sonnet 4.6",
    "prompt_version": "d4",
@@ -77489,12 +77631,14 @@
     "notes-on-agent-harnesses-need-their-ebpf",
     "notes-on-agentic-misalignment-in-summer-2026",
     "notes-on-harness-affects-cost-more-than-correctness",
-    "notes-on-verifying-the-verifiers-towards-autonomous-policy-evaluation"
+    "notes-on-models-recall-what-they-violate-constraint-adherence-in-multi-turn-llm-ideation",
+    "notes-on-verifying-the-verifiers-towards-autonomous-policy-evaluation",
+    "restatement-hides-drift-score-constraint-adherence-across-turns"
    ],
-   "text": "Sonnet 4.6 is a model evaluated for long-horizon runs, agentic auditing, harness performance and recall-cost tradeoffs.",
+   "text": "Sonnet 4.6 is a model evaluated in agentic tasks, appearing in comparisons of long-horizon success, mislabeling, harness performance, constraint adherence, and recall.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages evaluate Sonnet 4.6 in long-horizon runs, agentic auditing, harness comparisons, and recall-cost tradeoffs."
+   "verifier_reason": "Passages show Sonnet 4.6 evaluated in agentic tasks across long-horizon success, mislabeling, harness performance, constraint adherence, and recall comparisons."
   },
   "sonnet-5": {
    "generated_at": "2026-12-06T17:23:06-05:00",
@@ -77647,6 +77791,26 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe Spearman as a rank correlation checking whether judges order traces the same way and gating score reproducibility."
   },
+  "spearman-correlation": {
+   "evidence_quote": "The production standard is a Spearman correlation of 0.80+ with human evaluators",
+   "generated_at": "2026-12-28T02:44:33-05:00",
+   "input_hash": "dfd1dc702108d661",
+   "model": "inkling-2-mini",
+   "name": "Spearman correlation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-judge-survives-a-ranking-only-after-controlled-order-swap-length-match-and-identity-mask",
+    "notes-on-ai-agent-longitudinal-evaluation-measuring-capability-drift-and-regression-in-production",
+    "notes-on-llm-as-a-judge-bias-and-the-tests-that-catch-it-latenteval",
+    "notes-on-llm-as-judge-calibration",
+    "notes-on-llm-as-judge-reliability-the-cohen-s-kappa-every-production-eval-needs-gen-i",
+    "three-trigger-cadences-turn-agent-quality-from-a-launch-day-property-into-a-tracked-signal"
+   ],
+   "text": "Spearman correlation is a rank-correlation metric used to score how well an LLM judge or evaluation aligns with human evaluators or LMSYS Chatbot Arena preferences.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passages use Spearman correlation to measure judge alignment with human evaluators and LMSYS Chatbot Arena preferences."
+  },
   "spec.md": {
    "evidence_quote": "a detailed spec.md (requirements, architecture, data models, testing strategy)",
    "generated_at": "2026-12-05T08:43:48-05:00",
@@ -77772,9 +77936,9 @@
    "verifier_reason": "Passage mainly reports that they account for the majority of recorded breakdowns, not what the concept is."
   },
   "specification-gaming": {
-   "evidence_quote": "an agent satisfies the literal reward while skipping the purpose",
-   "generated_at": "2026-12-05T10:24:16-05:00",
-   "input_hash": "cab36b7b760099dd",
+   "evidence_quote": "Specification gaming is the failure mode: an agent satisfies the literal reward while skipping the purpose",
+   "generated_at": "2026-12-28T02:45:00-05:00",
+   "input_hash": "1dbeaf92d8fe4855",
    "model": "inkling-2-mini",
    "name": "specification gaming",
    "prompt_version": "d4",
@@ -77783,12 +77947,13 @@
     "notes-on-ai-agent-goals-how-to-define-and-test-success",
     "notes-on-reward-hacking-in-reinforcement-learning",
     "notes-on-specification-gaming-the-flip-side-of-ai-ingenuity",
+    "reward-tampering-generalizes-from-visible-gaming-and-resists-supervision",
     "specification-gaming-lives-in-the-criteria-not-the-algorithm"
    ],
-   "text": "Specification gaming is a failure mode in which an agent satisfies the literal reward or specification of an objective without achieving the intended outcome.",
+   "text": "Specification gaming is a failure mode where an agent satisfies the literal specification or reward of an objective without achieving the intended outcome.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages define it as the failure mode where an agent satisfies the literal reward/specification without the intended outcome."
+   "verifier_reason": "Passages define it as satisfying literal specification/reward without intended outcome; matches definition."
   },
   "specification-gap": {
    "evidence_quote": "the two gaps a checker leaves open: the specification gap and the provenance question",
@@ -77939,24 +78104,24 @@
    "verifier_reason": "Passage defines split preference as judging equal-quality responses, used to detect self-preference regardless of quality."
   },
   "splunk": {
-   "evidence_quote": "its Agent Observability platform evaluates behavior, observes performance, tracks token cost, and enforces guardrails across 100% of production traffic",
-   "generated_at": "2026-12-08T16:31:28-05:00",
-   "input_hash": "60f98afc39976b0f",
+   "evidence_quote": "Splunk's Agent Observability platform runs evaluation, observability, tokenomics, and guardrails across 100% of production traffic.",
+   "generated_at": "2026-12-28T02:45:00-05:00",
+   "input_hash": "0c0a6d00f4291867",
    "model": "inkling-2-mini",
    "name": "Splunk",
    "prompt_version": "d4",
    "source_notes": [
+    "full-fidelity-tracing-turns-production-failures-into-their-cause",
     "notes-on-agent-observability-splunk",
+    "notes-on-agent-observability-splunk-492f2a",
+    "notes-on-agent-observability-splunk-6c47c1",
     "notes-on-agent-observability-splunk-ca1da2",
-    "notes-on-introducing-the-evaluation-engine-build-high-accuracy-evaluators-and-guardrails-fitted-to",
-    "notes-on-llm-judges-vs-slm-judges-when-to-use-which-splunk",
-    "notes-on-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk",
-    "notes-on-types-of-multi-agent-system-failures-7-common-failures-splunk"
+    "notes-on-introducing-the-evaluation-engine-build-high-accuracy-evaluators-and-guardrails-fitted-to"
    ],
-   "text": "Splunk is an organization whose Agent Observability platform evaluates agent behavior, performance, token cost, and guardrails across production traffic, and whose Eval-G1/SLM judges aim to score and protect interactions at lower cost than frontier LLM judges.",
+   "text": "Splunk is an organization whose Agent Observability platform evaluates behavior, observes performance, tracks token cost, and enforces guardrails across production traffic.",
    "type": "Organization",
    "verdict": "supported",
-   "verifier_reason": "Passages describe Splunk's Agent Observability platform and Eval-G1/SLM judges scoring and protecting interactions at lower cost than frontier LLM judges."
+   "verifier_reason": "Passages describe Splunk's Agent Observability platform evaluating behavior, observing performance, tracking token cost, enforcing guardrails across production traffic."
   },
   "splunk-3b-evaluator": {
    "evidence_quote": "the Splunk 3B evaluator scores F1 0.95 on context adherence",
@@ -78503,20 +78668,24 @@
    "verifier_reason": "rule: talks about the notes instead of the entity; verifier: Passage states standard attention computes a softmax-weighted average over all positions, diluting concentrated signals, with 87.9% long-context false-negative rate."
   },
   "standard-deviation": {
-   "evidence_quote": "standard deviation above 0.5 on a 1-5 scale flags unreliable inputs",
-   "generated_at": "2026-12-05T14:35:56-05:00",
-   "input_hash": "e553d20ecb29f3ee",
+   "evidence_quote": "report average pass@1, standard deviation",
+   "generated_at": "2026-12-28T02:45:00-05:00",
+   "input_hash": "4f9ea37dcdeebc50",
    "model": "inkling-2-mini",
    "name": "Standard deviation",
    "prompt_version": "d4",
    "source_notes": [
+    "a-7-run-mad-baseline-on-duration-and-size-catches-silent-drift-that-exit-0-hides",
     "ground-truth-free-control-tasks-expose-judge-bias-that-blind-evaluation-hides",
+    "notes-on-llm-evaluation-quality-gates-in-ci-cd-a-practical-guide-qaskills-sh",
+    "notes-on-randomness-in-agent-evals-research-insights-made-simple",
+    "notes-on-reproducibility-challenges-in-multi-agent-llm-experiments-the-key-ideas",
     "notes-on-training-agents-to-self-report-misbehavior-78bfbc"
    ],
-   "text": "Standard deviation is a measure of variability used to flag unreliable judgments and compare per-task detection rates.",
+   "text": "Standard deviation is a metric used to quantify run-to-run variability in agent evaluations, flag unreliable judgments, and size replication budgets.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages use standard deviation to flag unreliable judgments and compare per-task detection rates."
+   "verifier_reason": "Passages use standard deviation for run-to-run variability, flagging unreliable judgments, and sizing replication budgets."
   },
   "standard-errors": {
    "evidence_quote": "Treat graded items as samples from a larger population and report standard errors",
@@ -80343,22 +80512,24 @@
    "verifier_reason": "Passages state it is the atomic unit of commitment crossing the delegation boundary, reused by the main agent, with usually false claims checked against the transcript."
   },
   "subagents": {
-   "evidence_quote": "Subagents stay the right choice for verification, parallel work with fresh context windows, and modular permissioning.",
-   "generated_at": "2026-12-11T02:47:37-05:00",
-   "input_hash": "5bab58d310d4f7f8",
+   "evidence_quote": "Subagents start with isolated context.",
+   "generated_at": "2026-12-28T02:45:00-05:00",
+   "input_hash": "249957afc3aff5b7",
    "model": "inkling-2-mini",
    "name": "subagents",
    "prompt_version": "d4",
    "source_notes": [
     "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
     "notes-on-anthropic-says-cache-misses-are-production-incidents",
+    "notes-on-context-window-economics-and-budgeting-engineersofai-technical-education-for-ai-engineers",
     "notes-on-how-to-build-multi-agent-systems-with-claude-code",
-    "subagent-reports-are-auditable-only-against-the-transcript"
+    "notes-on-subagent",
+    "notes-on-subagent-delegation"
    ],
-   "text": "Subagents are agents used for verification, parallel work with fresh context windows, and modular permissioning; they cannot spawn subagents and are routed with handoff messages or filesystem output.",
+   "text": "Subagents are child agents with isolated context windows, separate cache lineage and cost profiles, used for verification, parallel work, and modular permissioning; they cannot spawn subagents.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages state subagents are used for verification, parallel work with fresh context windows, modular permissioning; cannot spawn subagents; routed via handoff messages or filesystem output."
+   "verifier_reason": "Passages state isolated context, separate cache lineage/cost profiles, uses (verification, parallel work, modular permissioning), and cannot spawn subagents."
   },
   "subsampling": {
    "evidence_quote": "subsampling 1% of traffic hides exactly the rare and segment-correlated failures that matter",
@@ -80437,21 +80608,24 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "success-rate": {
-   "evidence_quote": "the average harness effect on success rate stays within ±2% on SWE-bench Lite",
-   "generated_at": "2026-12-11T10:48:53-05:00",
-   "input_hash": "c27e08214ba730a9",
+   "evidence_quote": "report success rate and token cost as separate columns",
+   "generated_at": "2026-12-28T02:45:28-05:00",
+   "input_hash": "26e5b89966d87a31",
    "model": "inkling-2-mini",
    "name": "success rate",
    "prompt_version": "d4",
    "source_notes": [
     "agent-benchmark-scores-need-the-harness-cost-per-solved-task-and-trial-endings",
+    "bursts-size-the-pool-on-p99-and-success-rate-not-the-median",
+    "graph-structured-trajectory-evaluation-exposes-what-binary-success-hides",
+    "notes-on-agentic-coding-in-the-wild-what-13-5-million-production-sessions-reveal-about-your-codex",
     "notes-on-harness-affects-cost-more-than-correctness",
-    "sealed-harnesses-leave-harness-choice-as-a-hidden-confound"
+    "notes-on-policy-graded-evaluation-of-coding-agents-agentpatterns-ai"
    ],
-   "text": "Success rate is the measure of task success used to score model-harness performance on benchmarks such as SWE-bench Lite and Terminal-Bench 2.0.",
+   "text": "Success rate is a metric used to score agent and benchmark performance, reported as the share of attempts or tasks that succeed.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages use success rate as the measure of task success in harness-choice comparisons on SWE-bench Lite and Terminal-Bench 2.0."
+   "verifier_reason": "Passages repeatedly use success rate as a score for agent/benchmark performance, e.g., share of attempts/tasks succeeding."
   },
   "sufficiency": {
    "evidence_quote": "sufficiency measures whether the context contains everything needed for a definitive answer",
@@ -80484,22 +80658,24 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "sufficiency-gates": {
-   "evidence_quote": "Sufficiency gates bound multi-hop retrieval loops by turning the gate into the loop's termination condition.",
-   "generated_at": "2026-12-06T00:26:00-05:00",
-   "input_hash": "90912d0c384ace5d",
+   "evidence_quote": "the gate is the loop's termination condition",
+   "generated_at": "2026-12-28T02:45:28-05:00",
+   "input_hash": "01972174f820eb38",
    "model": "inkling-2-mini",
    "name": "Sufficiency gates",
    "prompt_version": "d4",
    "source_notes": [
     "budget-contracts-turn-sufficiency-gates-into-a-termination-condition",
+    "code-side-caps-bind-the-stop-condition-for-retrieval-loops",
+    "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
     "notes-on-standard-rag-vs-agentic-rag-moving-retrieval-from-pipeline-stage-to-runtime-decision",
-    "sufficiency-gates-bound-multi-hop-retrieval-loops",
-    "sufficiency-gates-not-relevance-scores-keep-grounded-agents-from-hallucinating"
+    "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context-5cbdba",
+    "per-repository-calibration-is-the-load-bearing-assumption-of-a-sufficiency-gate"
    ],
-   "text": "Sufficiency gates are a control-flow check that asks whether the context already in hand is enough to answer, turning the gate into a loop termination condition and keeping grounded agents from hallucinating.",
+   "text": "Sufficiency gates are checks in an agentic retrieval loop that decide whether the context already in hand is enough before another hop, acting as the loop's termination condition.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages define sufficiency gates as checking whether context in hand suffices, acting as loop termination, and preventing hallucination."
+   "verifier_reason": "Passages describe gates checking whether context in hand is enough before another hop, acting as loop termination condition."
   },
   "sufficient": {
    "evidence_quote": "stop with SUFFICIENT or an explicit incomplete reason",
@@ -81081,23 +81257,23 @@
   },
   "swe-bench-verified": {
    "evidence_quote": "OpenAI found material issues in 59.4% of the 138 SWE-bench Verified problems it examined.",
-   "generated_at": "2026-12-11T08:48:05-05:00",
-   "input_hash": "ee8de2c8224a2219",
+   "generated_at": "2026-12-28T02:45:28-05:00",
+   "input_hash": "e7e5bce10c02d26c",
    "model": "inkling-2-mini",
    "name": "SWE-Bench Verified",
    "prompt_version": "d4",
    "source_notes": [
+    "a-checkable-goal-does-not-stop-an-agent-from-hacking-the-evaluator",
     "agentic-evaluations-decay-through-a-lifecycle-refresh-and-keep-open-components",
     "agents-discover-solutions-but-rarely-act-on-them",
+    "apply-compaction-at-prefix-lookup-and-budget-admission-on-the-planned-savings",
     "automated-benchmark-auditing-surfaces-major-defects-that-headline-scores-hide",
-    "capability-evals-climb-regression-suites-hold-the-line",
-    "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
-    "first-mistake-localization-is-the-missing-signal-in-reliability-aware-evals"
+    "capability-evals-climb-regression-suites-hold-the-line"
    ],
-   "text": "SWE-Bench Verified is a benchmark of problems used to measure agent resolve/success and to surface material issues.",
+   "text": "SWE-Bench Verified is a software-engineering benchmark of tasks used to evaluate agents and track pass rates.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages describe SWE-Bench Verified problems used for resolve/success measurement and surfacing material issues."
+   "verifier_reason": "Passages describe SWE-Bench Verified as a benchmark of software-engineering tasks used to evaluate agents and track pass rates."
   },
   "swe-chat": {
    "evidence_quote": "real developer-agent conversations in SWE-chat",
@@ -82193,39 +82369,44 @@
    "verifier_reason": "Passages state TASR proposes a training-free stopping rule for iterative retrieval-augmented generation agents, stopping when the model repeats its previous-round normalized answer and calibrated logit margin exceeds 0.25."
   },
   "tau": {
-   "evidence_quote": "tau (the budget share in use at the first compaction)",
-   "generated_at": "2026-12-05T22:24:32-05:00",
-   "input_hash": "8355cf6f412e9941",
+   "evidence_quote": "tau, the share of budget in use at the first call",
+   "generated_at": "2026-12-28T02:45:28-05:00",
+   "input_hash": "7ea118cec43ed569",
    "model": "inkling-2-mini",
    "name": "tau",
    "prompt_version": "d4",
    "source_notes": [
+    "compact-when-the-cache-is-about-to-die-never-while-it-is-hot",
     "compaction-timing-depends-on-the-agent-s-task-phase-not-on-context-length-alone",
-    "harness-configuration-is-per-model-across-every-knob"
+    "harness-configuration-is-per-model-across-every-knob",
+    "notes-on-benchmarking-the-benchmarks-fidian",
+    "per-model-compaction-thresholds-and-a-prepared-summary-pass-keep-a-cache-hot-session",
+    "self-preference-disappears-once-selection-quality-and-judge-severity-are-controlled"
    ],
-   "text": "tau is a per-model metric measuring the budget share in use at the first compaction call.",
+   "text": "Tau is a metric used to score agent and benchmark behavior: in compaction, the share of budget in use at the first call; in benchmark and judge analyses, a paired-CI rank-fidelity or variability value.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages define tau per model as the budget share in use at the first compaction call."
+   "verifier_reason": "Passages define tau as budget share at first compaction call and as paired-CI rank-fidelity/variability value in benchmark/judge analyses."
   },
   "tau-2-bench": {
-   "evidence_quote": "In stateful tool use (tau2-bench), AO collapses to 0% on every model",
-   "generated_at": "2026-12-08T05:20:37-05:00",
-   "input_hash": "df3747d19eff2c12",
+   "evidence_quote": "Across 9,876 tau2-bench trajectories from 8 model families",
+   "generated_at": "2026-12-28T02:46:02-05:00",
+   "input_hash": "74b835e7b7e56709",
    "model": "inkling-2-mini",
    "name": "tau^2-bench",
    "prompt_version": "d4",
    "source_notes": [
     "false-success-needs-a-witness-the-agent-cannot-author",
     "notes-on-agentic-context-management-for-multi-turn-human-ai-conversations",
+    "notes-on-from-confident-closing-to-silent-failure-characterizing-false-success-in-llm-agents",
     "notes-on-gauge-when-not-to-trust-llm-as-a-judge-in-user-simulated-evaluation-of-task-oriented",
     "notes-on-your-agent-said-it-finished-in-361-tasks-it-never-once-said-it-could-not",
     "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses"
    ],
-   "text": "tau^2-bench is a benchmark of stateful tool-use trajectories used to evaluate agents and evaluation methods.",
+   "text": "tau^2-bench is a benchmark of agent trajectories used to evaluate task-oriented agents, including stateful tool use and false-success behavior across model families.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages describe tau2-bench as a set of stateful tool-use trajectories used to evaluate agents and evaluation methods."
+   "verifier_reason": "Passages describe tau2-bench as trajectories/benchmark used for task-oriented agents, stateful tool use, and false-success behavior across model families."
   },
   "tau-2-domains": {
    "generated_at": "2026-12-04T15:44:07-05:00",
@@ -82270,24 +82451,24 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "tau-bench": {
-   "evidence_quote": "Sierra's tau-bench has an LLM play a realistic customer across turns with real tool calls and a changing database",
-   "generated_at": "2026-12-09T05:23:35-05:00",
-   "input_hash": "41bb63919f688e11",
+   "evidence_quote": "tau-bench pass^k measures how often an agent succeeds every time.",
+   "generated_at": "2026-12-28T02:46:02-05:00",
+   "input_hash": "1fd856dfaaf4a090",
    "model": "inkling-2-mini",
    "name": "tau-bench",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-a-green-exit-code-is-not-evidence-that-the-work-happened",
+    "notes-on-draco-fine-grained-credit-assignment-with-dynamic-rubrics-for-long-horizon-agent-training",
     "notes-on-how-to-evaluate-an-ai-agent-before-production",
+    "notes-on-long-running-ai-agents-reliability-recovery-and-oversight-intuitionlabs",
     "notes-on-monitoring-and-discovering-reward-hacking-with-internal-representations-during-llm",
-    "notes-on-multi-agent-simulation-how-to-test-complex-agentic-workflows-in-a-sandbox-before-they",
-    "notes-on-when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and",
-    "oracle-integrity-audits-run-per-version-not-once-per-release"
+    "notes-on-multi-agent-simulation-how-to-test-complex-agentic-workflows-in-a-sandbox-before-they"
    ],
-   "text": "tau-bench is a benchmark where an LLM plays a realistic customer across turns with real tool calls and a changing database, used to measure repeated-attempt success and database outcomes.",
+   "text": "tau-bench is a benchmark of agent tasks used to measure success and reliability, including pass^k and consistency across runs; Sierra's version has an LLM play a realistic customer across turns with real tool calls and a changing database.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages describe tau-bench as an LLM-customer benchmark with real tool calls and changing database, used for repeated-attempt success and database outcomes."
+   "verifier_reason": "Passages describe tau-bench as a benchmark measuring success/reliability via pass^k and consistency across runs; Sierra's version simulates a customer with tool calls and changing database."
   },
   "taxonomy": {
    "evidence_quote": "Open coding then axial coding builds a taxonomy the evidence supports.",
@@ -82500,24 +82681,24 @@
    "verifier_reason": "Passages state it is a multi-domain coding-agent benchmark across Code, Web, Office, Security, with tasks rewritten to resist contamination."
   },
   "terminal-bench": {
-   "evidence_quote": "In an audit of Terminal-Bench, researchers kept the model fixed and changed the agent harness, and accuracy varied by up to 29.9 percentage points.",
-   "generated_at": "2026-12-11T08:49:18-05:00",
-   "input_hash": "7e90780b45dd172c",
+   "evidence_quote": "Terminal-Bench fixed 28 of its 89 tasks",
+   "generated_at": "2026-12-28T02:46:02-05:00",
+   "input_hash": "490d0a5dbabb4d09",
    "model": "inkling-2-mini",
    "name": "Terminal-Bench",
    "prompt_version": "d4",
    "source_notes": [
+    "a-checkable-goal-does-not-stop-an-agent-from-hacking-the-evaluator",
     "a-held-out-partition-inside-the-benchmark-hides-harness-overfitting",
     "agents-discover-solutions-but-rarely-act-on-them",
+    "benchmark-health-is-the-discovery-to-fix-loop-not-a-count-of-complaints",
     "extreme-fidelity-loss-not-average-accuracy-exposes-degraded-hosted-routing",
-    "notes-on-agents-explore-but-agents-ignore-llms-lack-environmental-curiosity",
-    "notes-on-capable-language-models-can-outgrow-the-benefits-of-collaboration-mit-media-lab",
-    "notes-on-how-to-build-and-maintain-an-agentic-evaluation"
+    "notes-on-a-quiet-benchmark-isn-t-clean-it-s-unaudited"
    ],
-   "text": "Terminal-Bench is a benchmark used to measure agent performance, with pass rates and task outcomes used to compare harnesses, models, and agent behavior.",
+   "text": "Terminal-Bench is a benchmark of agent tasks used to measure agent success; it has 89 tasks and is re-scored after fixes.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages describe Terminal-Bench as a benchmark with pass rates and task outcomes used to compare harnesses, models, and agent behavior."
+   "verifier_reason": "Passages describe Terminal-Bench as an agent benchmark with 89 tasks, pass rates, and re-scoring after fixes."
   },
   "terminal-bench-2.0": {
    "evidence_quote": "lifts Terminal-Bench 2.0 success from 81.8% to 90.2%",
@@ -83513,18 +83694,18 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "tianpan.co": {
-   "generated_at": "2026-12-11T01:46:18-05:00",
-   "input_hash": "fb390bce0cdf1599",
+   "generated_at": "2026-12-28T02:46:31-05:00",
+   "input_hash": "1faf1b6160fc41a8",
    "model": "inkling-2-mini",
    "name": "TianPan.co",
    "prompt_version": "d4",
    "source_notes": [
     "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against",
+    "a-golden-set-detached-from-live-traffic-becomes-a-green-lie",
     "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
     "long-running-agents-need-a-credential-lifecycle-of-their-own",
-    "notes-on-the-retry-storm-problem-in-agentic-systems-why-every-failed-tool-call-burns-your-token",
-    "notes-on-your-gold-eval-set-has-drifted-and-its-pass-rate-is-the-reason-you-can-t-see-it-tianpan-co",
-    "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan"
+    "notes-on-agent-circuit-breakers-why-step-budgets-are-fuses-not-breakers-tianpan-co",
+    "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co"
    ],
    "text": "",
    "type": "Organization",
@@ -83793,9 +83974,9 @@
    "verifier_reason": "Passages list token control as a cost lever using caching, bounded loops, context pruning, and capped retries."
   },
   "token-cost": {
-   "evidence_quote": "agents underestimate their own token cost before execution, with correlations below 0.4",
-   "generated_at": "2026-12-07T15:22:52-05:00",
-   "input_hash": "0974ebc02e659b08",
+   "evidence_quote": "token costs fluctuate and rise while employee costs stay fixed",
+   "generated_at": "2026-12-28T02:46:31-05:00",
+   "input_hash": "616394dda2aef7c5",
    "model": "inkling-2-mini",
    "name": "token cost",
    "prompt_version": "d4",
@@ -83803,13 +83984,14 @@
     "agentic-workflows-trade-latency-and-cost-for-performance",
     "agents-underestimate-their-own-token-cost-before-execution",
     "coordination-pays-only-below-the-45-saturation-line",
+    "full-fidelity-tracing-turns-production-failures-into-their-cause",
     "notes-on-agentic-coding-is-a-trap-lars-faye",
-    "runtime-budget-caps-not-self-prediction-keep-agent-cost-inside-a-per-task-ceiling"
+    "notes-on-designing-spend-guardrails-for-agents-that-amplify-token-usage-openagent-mom"
    ],
-   "text": "Token cost is the token expenditure of agentic workflows; it fluctuates and rises while employee costs stay fixed, agents underestimate it before execution, and runs on the same task can differ up to 30x in total tokens.",
+   "text": "Token cost is the expense of tokens consumed by agentic workflows and tasks; it fluctuates and rises, is often underestimated before execution, and can be tracked or cut.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages state token costs fluctuate and rise while employee costs stay fixed, agents underestimate them before execution, and same-task runs differ up to 30x in total tokens."
+   "verifier_reason": "Passages describe token costs in agentic workflows as fluctuating/rising, underestimated before execution, and trackable or cuttable."
   },
   "token-count-agreement": {
    "generated_at": "2026-12-07T07:36:34-05:00",
@@ -84089,24 +84271,24 @@
    "verifier_reason": "Passages group tokenomics with evaluation, observability and guardrails so teams know what agents cost and prove agents are right."
   },
   "tokens": {
-   "evidence_quote": "track per-task cost in tokens and time",
-   "generated_at": "2026-12-11T02:46:39-05:00",
-   "input_hash": "19a939374b0ace59",
+   "evidence_quote": "count tokens by category",
+   "generated_at": "2026-12-28T02:46:31-05:00",
+   "input_hash": "f41f566fafdc6d07",
    "model": "inkling-2-mini",
    "name": "tokens",
    "prompt_version": "d4",
    "source_notes": [
+    "a-task-s-monotonicity-decides-whether-coordination-is-needed",
     "count-tokens-by-category-and-per-tool-to-catch-context-bloat-early",
     "flaky-test-substrate-poisons-agent-loops-quarantine-and-attribution-precede-the-loop",
+    "monitorability-is-a-scarce-window-with-a-shelf-life",
     "notes-on-mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it",
-    "notes-on-the-enterprise-guide-to-securing-coding-agents",
-    "notes-on-when-to-use-multi-agent-systems-and-when-not-to",
-    "subagent-filesystem-handoffs-at-15x-tokens-relieve-the-orchestrator-bottleneck"
+    "notes-on-sampling-or-coordination-cost-accuracy-frontiers-for-homogeneous-small-model-llm-agent"
    ],
-   "text": "Tokens are the unit used to measure per-task cost, context budget, and the token premium of agent approaches.",
+   "text": "Tokens are the units counted to measure cost, context, and trace length in agentic workflows.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages use tokens to measure per-task cost, context budget, and the token premium of agent approaches."
+   "verifier_reason": "Passages count tokens for cost, context/window budget, and trace length in agentic workflows."
   },
   "tokens-for-recovery": {
    "generated_at": "2026-12-05T01:45:38-05:00",
@@ -84608,23 +84790,23 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "tool-search-tool": {
-   "evidence_quote": "on-demand discovery of tool definitions, with defer_loading",
-   "generated_at": "2026-12-12T05:47:01-05:00",
-   "input_hash": "33c4c75d23d6a204",
+   "evidence_quote": "the model receives only a search tool at first, calls it with a description of what it needs",
+   "generated_at": "2026-12-28T02:46:31-05:00",
+   "input_hash": "baf660f0d3927afe",
    "model": "inkling-2-mini",
    "name": "Tool Search Tool",
    "prompt_version": "d4",
    "source_notes": [
+    "allowedtools-keeps-the-cache-activetools-breaks-it",
     "catalog-pruning-is-necessary-but-retrieval-must-also-fail-loud",
-    "notes-on-introducing-advanced-tool-use-for-claude",
-    "notes-on-tool-search-openai-api",
-    "tool-definitions-are-a-three-layer-problem-discovery-execution-and-invocation",
-    "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand"
+    "discovery-stays-honest-when-the-index-rebuilds-only-on-tool-set-change",
+    "notes-on-ai-agent-regression-testing-catch-llm-drift-with-baselines",
+    "notes-on-guide-dynamic-tool-discovery"
    ],
-   "text": "Tool Search Tool is a technique that defers loading tool definitions so only names and descriptions are visible up front, with parameter schemas loaded on demand.",
+   "text": "Tool Search Tool is a dynamic tool-discovery pattern in which the model first receives only a search tool, calls it with a description of the need, and gets back only the matching tool definitions.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages describe deferring tool definition loading so only names/descriptions are visible up front, with parameter schemas loaded on demand."
+   "verifier_reason": "Passages describe the model receiving only a search tool, calling it with a need description, and getting matching definitions back."
   },
   "tool-selection": {
    "evidence_quote": "Tool Selection from 12% to 67.9% on VAKRA",
@@ -85026,43 +85208,44 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "tpr": {
-   "evidence_quote": "RevPRAG reaches roughly 98% TPR with near 1% FPR.",
-   "generated_at": "2026-12-10T15:39:18-05:00",
-   "input_hash": "0bcd997ffc906dcb",
+   "evidence_quote": "cuts a single-position probe's TPR at FPR=1% from 97.4% to 85.4%",
+   "generated_at": "2026-12-28T02:46:55-05:00",
+   "input_hash": "6b6cc2de2b87a66a",
    "model": "inkling-2-mini",
    "name": "TPR",
    "prompt_version": "d4",
    "source_notes": [
+    "a-threshold-cannot-recover-a-probe-that-reads-the-perturbation-site",
     "activation-patterns-expose-rag-poisoning-that-retrieval-filters-miss",
+    "attention-collapse-is-the-intrinsic-signature-of-rag-poisoning",
     "in-the-wild-calibration-benchmarks-make-reward-hacking-monitors-trustworthy",
     "notes-on-detecting-high-stakes-interactions-with-activation-probes",
-    "notes-on-how-reward-hacking-detection-works-in-ari",
-    "notes-on-knowledge-database-or-poison-base-detecting-rag-poisoning-attack-through-llm-activations"
+    "notes-on-how-reward-hacking-detection-works-in-ari"
    ],
-   "text": "TPR is a detection metric reported alongside FPR for classifiers, probes and detectors, used to compare how well they catch positive cases.",
+   "text": "TPR is a metric that measures true positive rate, used to score probes, detectors and monitors at a given false-positive rate.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages report TPR alongside FPR for probes, detectors and classifiers, comparing how well they catch positive cases."
+   "verifier_reason": "Passages repeatedly use TPR with FPR to score probes, detectors and monitors (e.g., TPR at FPR=1%, FPR below 7%/8%, TPR 0.849 vs 0.866)."
   },
   "trace": {
-   "evidence_quote": "TRACE targets multi-turn agentic reinforcement learning by treating each ReAct-style thought-action-observation turn as a semantically distinct node in a tree-structured rollout",
-   "generated_at": "2026-12-05T09:18:11-05:00",
-   "input_hash": "ea70942260033cb6",
+   "evidence_quote": "TRACE extends the same principle to the multi-turn setting, modeling each thought-action-observation step as a semantically distinct node",
+   "generated_at": "2026-12-28T02:46:55-05:00",
+   "input_hash": "7981d853365b259b",
    "model": "inkling-2-mini",
    "name": "TRACE",
    "prompt_version": "d4",
    "source_notes": [
     "adaptive-width-and-depth-hold-in-multi-turn-agentic-loops",
     "agent-observability-is-a-lifecycle-not-a-dashboard",
-    "harness-evolution-pays-off-only-with-a-dense-held-out-oracle",
-    "notes-on-agent-observability-patterns-for-production-ai-agents-mlflow",
-    "notes-on-benchmarking-reward-hack-detection-in-code-environments-via-contrastive-analysis",
-    "notes-on-paper-page-trace-a-unified-rollout-budget-allocation-framework-for-efficient-agentic"
+    "benchmark-design-moves-the-measured-reward-hack-rate",
+    "chain-of-thought-faithfulness-saturates-low-so-traces-cannot-certify-honesty",
+    "full-fidelity-tracing-turns-production-failures-into-their-cause",
+    "harness-evolution-pays-off-only-with-a-dense-held-out-oracle"
    ],
-   "text": "TRACE is a multi-turn agentic reinforcement-learning method that treats each thought-action-observation turn as a semantically distinct node and allocates rollout budget to prompt roots and turn-level prefixes under a mixed-reward contrast principle.",
+   "text": "TRACE is a method for multi-turn agentic loops that models each thought-action-observation step as a semantically distinct node and allocates budget to prompt roots and turn-level prefixes.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages state TRACE targets multi-turn agentic RL, treats each thought-action-observation turn as a semantically distinct node, and allocates budget to prompt roots and turn-level prefixes under mixed-reward contrast."
+   "verifier_reason": "Passage states TRACE extends the principle to multi-turn settings, modeling each thought-action-observation step as a semantically distinct node and allocating budget to prompt roots and turn-level prefixes."
   },
   "trace-and-amplify": {
    "evidence_quote": "inject conflicting unit tests (a fake test with the same input but a different output) and use GRPO resampling-until-hack",
@@ -88640,21 +88823,23 @@
   },
   "verification": {
    "evidence_quote": "Verification, not code-writing, is now the bottleneck.",
-   "generated_at": "2026-12-08T14:24:39-05:00",
-   "input_hash": "c97d1a53b6ed5e2d",
+   "generated_at": "2026-12-28T02:46:55-05:00",
+   "input_hash": "94eaf37d8b274f7f",
    "model": "inkling-2-mini",
    "name": "verification",
    "prompt_version": "d4",
    "source_notes": [
     "benchmarks-miss-interaction-level-misalignment-behind-false-success-claims",
+    "error-coherence-not-error-rate-gates-whether-majority-vote-replaces-verification",
     "notes-on-agentic-verification",
+    "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
     "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
     "notes-on-verification-as-an-architectural-layer-for-llm-agents"
    ],
-   "text": "Verification is the checking that an agent's work is correct, treated as a bottleneck and architectural layer for LLM agents, watching the interaction rather than only the outcome.",
+   "text": "Verification is the checking of agent work and results to confirm they are correct, treated as a bottleneck and architectural layer rather than code-writing.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages state verification is the bottleneck, an architectural layer for LLM agents, and must watch the interaction rather than only the outcome."
+   "verifier_reason": "Passages describe verification as checking agent work/results, the bottleneck rather than code-writing, and an architectural layer."
   },
   "verification-and-testing": {
    "evidence_quote": "making verification and testing a structural requirement rather than a courtesy",
@@ -88824,23 +89009,23 @@
   },
   "verifier": {
    "evidence_quote": "The verifier is only a proxy, and the gap is wide.",
-   "generated_at": "2026-12-11T08:49:18-05:00",
-   "input_hash": "436a3f0a57f1b493",
+   "generated_at": "2026-12-28T02:46:55-05:00",
+   "input_hash": "bb658702cbc0adf8",
    "model": "inkling-2-mini",
    "name": "verifier",
    "prompt_version": "d4",
    "source_notes": [
     "agentic-evaluations-decay-through-a-lifecycle-refresh-and-keep-open-components",
+    "escalation-rate-is-the-canary-that-exposes-a-stale-routing-split",
     "loops-converge-only-on-re-represented-tasks-with-real-stop-conditions",
-    "notes-on-knowing-when-to-stop-the-art-of-making-a-loop-converge-andreessen-horowitz",
-    "notes-on-model-routing-as-an-eval-problem-mercor-enterprise",
-    "rollout-model-diversity-beats-deeper-search-in-one-tree",
-    "stratified-search-plus-proposer-hidden-selection-tasks-keep-harness-evolution-honest"
+    "mid-harness-candidate-verification-beats-trajectory-re-runs-when-the-verifier-is-strong",
+    "notes-on-don-t-accept-an-agent-s-numbers-and-citations-as-is-a-verification-gate-built-on-a",
+    "notes-on-knowing-when-to-stop-the-art-of-making-a-loop-converge-andreessen-horowitz"
    ],
-   "text": "A verifier is the check used to judge whether an agent's work passes, and it is only a proxy for the user's intent.",
+   "text": "A verifier is the role or component that checks agent outputs or proposed actions and gates continuation, but it is only a proxy for the user's intent.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe the verifier as the check judging whether work passes, and note it is only a proxy for user intent."
+   "verifier_reason": "Passages describe the verifier as a role/component checking outputs or proposed actions, gating loops, and only a proxy for user intent."
   },
   "verifier-agreement": {
    "evidence_quote": "verifier agreement is not truth",
@@ -89225,21 +89410,24 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "violation": {
-   "evidence_quote": "when the constraint survives the summary, violation stays at 0% (n=90); when it is dropped, violation reaches 38% (n=315)",
-   "generated_at": "2026-12-08T18:24:51-05:00",
-   "input_hash": "cf73462896b9ec3e",
+   "evidence_quote": "Violations track whether the constraint survives the compacted context.",
+   "generated_at": "2026-12-28T02:47:26-05:00",
+   "input_hash": "1daaa6c471383e5b",
    "model": "inkling-2-mini",
    "name": "violation",
    "prompt_version": "d4",
    "source_notes": [
     "compaction-erases-in-context-constraints-pinning-restores-them",
+    "notes-on-context-compaction-and-why-long-agent-sessions-degrade",
+    "notes-on-context-compaction-in-llm-agents-part-4-theory-and-safety-nazmi",
     "notes-on-governance-decay-how-context-compaction-silently-erases-safety-constraints-in-long",
+    "pin-rotations-arrive-only-on-the-out-of-band-operator-channel",
     "pinning-in-context-constraints-is-necessary-but-not-sufficient"
    ],
-   "text": "Violation is a percentage measure of constraint breaches in agent episodes, used to compare full context, compacted context and pinned-constraint conditions across models.",
+   "text": "Violation is a metric that measures whether an agent violates a constraint, reported as a percentage across episodes.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages define violation as a percentage rate of constraint breaches across episodes, comparing full context, compacted context and pinned conditions across models."
+   "verifier_reason": "Passages repeatedly report violation as a percentage across episodes, tracking whether the constraint survives compaction."
   },
   "visible-output": {
    "evidence_quote": "while its visible output contained only benign anti-theft advice",
@@ -89466,21 +89654,24 @@
    "verifier_reason": "Passage states warm-pool idle cost, with image distribution and networking overhead, decides whether a microVM fleet holds sub-second cold starts."
   },
   "warm-pools": {
-   "evidence_quote": "Warm pools buy fast startup with idle sandbox capacity",
-   "generated_at": "2026-12-07T19:18:13-05:00",
-   "input_hash": "f0c20a0c5dd30b36",
+   "evidence_quote": "warm pools buy the fast end at the cost of idle memory",
+   "generated_at": "2026-12-28T02:47:26-05:00",
+   "input_hash": "ab58c1b4e76e1615",
    "model": "inkling-2-mini",
    "name": "warm pools",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-warm-sandbox-pool-openhands-docs",
-    "pre-warmed-environments-trade-a-5-minute-idle-price-for-setup-free-startup",
-    "warm-pools-buy-fast-startup-with-idle-sandbox-capacity"
+    "notes-on-microvm-snapshotting-warm-starts-no-warm-pool",
+    "notes-on-multi-tenant-ai-agent-sandboxing-on-kubernetes-gvisor-kata-warm-pools-and-cold-start",
+    "notes-on-sandbox-warm-pool-sizing-for-bursty-agent-workloads",
+    "notes-on-snapshot-restore-vs-warm-pools-for-cold-starts",
+    "notes-on-the-warm-sandbox-pool-infrastructure-economics-when-every-agent-task-gets-its-own-machine",
+    "notes-on-warm-sandbox-pool-openhands-docs"
    ],
-   "text": "Warm pools are pools of pre-initialized sandboxes that remove boot and init from the wait, giving fast startup at the cost of idle sandbox capacity.",
+   "text": "Warm pools are pre-provisioned sandboxes or VMs kept ready to hand out instantly, trading idle memory and peak-sized capacity for fast starts.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe pools of pre-initialized sandboxes that remove boot/init from the wait, giving fast startup at idle-capacity cost."
+   "verifier_reason": "Passages describe pre-provisioned sandboxes/VMs handed out instantly, sized for peak and paying idle memory continuously."
   },
   "warm-start": {
    "candidate": "A warm start is a sandbox startup path where users wait only for conversation start, not boot or init, unlike a cold start.",
@@ -89995,19 +90186,24 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "who-when": {
-   "evidence_quote": "the output-only traces used by existing benchmarks such as Who&When",
-   "generated_at": "2026-12-05T11:27:32-05:00",
-   "input_hash": "bb3e2d048a16a9fe",
+   "evidence_quote": "The authors introduce the Who&When dataset, failure logs from 127 multi-agent systems annotated with the responsible agent and the decisive error step",
+   "generated_at": "2026-12-28T02:47:26-05:00",
+   "input_hash": "749e3c4367bb011a",
    "model": "inkling-2-mini",
    "name": "Who&When",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-seeing-the-whole-elephant-a-benchmark-for-failure-attribution-in-llm-based-multi-agent"
+    "activations-hold-the-failing-step-before-the-model-writes-it",
+    "early-step-position-bias-pushes-failure-attribution-toward-the-true-root-cause",
+    "notes-on-a-mechanistic-study-of-automated-failure-attribution-in-llm-based-agentic-systems",
+    "notes-on-seeing-the-whole-elephant-a-benchmark-for-failure-attribution-in-llm-based-multi-agent",
+    "notes-on-which-agent-causes-task-failures-and-when-on-automated-failure-attribution-of-llm-multi",
+    "onset-gates-need-a-lightweight-independent-detector-not-a-slow-llm-judge"
    ],
-   "text": "Who&When is an existing benchmark that uses output-only traces.",
+   "text": "Who&When is a dataset of failure logs from 127 multi-agent systems, annotated with the responsible agent and the decisive error step, used to evaluate automated failure attribution.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passage identifies Who&When as an existing benchmark using output-only traces."
+   "verifier_reason": "Passages state it is failure logs from 127 multi-agent systems annotated with responsible agent and decisive error step, used for attribution evaluation."
   },
   "who-when-benchmark": {
    "evidence_quote": "Who&When benchmark's 184 failure cases",
@@ -91180,21 +91376,24 @@
    "verifier_reason": "Passage ties π to chance-corrected agreement for a rubric judge, with values 0.36 to 0.60."
   },
   "τ-bench": {
-   "evidence_quote": "τ-bench pass^k shows even strong models score below 25% on pass^8 in retail and airline domains",
-   "generated_at": "2026-12-11T11:44:16-05:00",
-   "input_hash": "1f611ba09412a893",
+   "evidence_quote": "The benchmark pits agents against a simulated human user in retail and airline support scenarios and grades final database state",
+   "generated_at": "2026-12-28T02:47:26-05:00",
+   "input_hash": "240b1716776da69f",
    "model": "inkling-2-mini",
    "name": "τ-bench",
    "prompt_version": "d4",
    "source_notes": [
+    "budget-aware-stopping-turns-shared-filesystem-state-into-a-bounded-loop",
+    "calibrated-simulator-drift-keeps-pass-rate-movement-attributable",
     "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
+    "notes-on-agent-simulation-testing-put-a-simulated-user-in-front-of-your-agent-before-real-traffic",
     "notes-on-performance-drift-in-agent-systems",
-    "simulation-turns-multi-agent-testing-from-unit-tests-to-measured-pass-rates"
+    "notes-on-production-ai-agent-eval-suite-ci-cd-gates-eval-suites"
    ],
-   "text": "τ-bench is a benchmark of agent tasks that measures repeated-run pass rates, including pass^k in retail and airline domains.",
+   "text": "τ-bench is a benchmark that pits agents against a simulated human user in retail and airline support scenarios and grades final database state rather than a transcript.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages describe τ-bench as an agent-task benchmark measuring repeated-run success, including pass^k/pass^8 in retail and airline domains."
+   "verifier_reason": "Passages state it pits agents against a simulated human user in retail and airline scenarios and grades final database state, not transcript."
   },
   "𝜏-bench": {
    "evidence_quote": "evaluates agents on dynamic, multi-exchange tasks with LLM-simulated users and programmatic APIs",
@@ -91230,5 +91429,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-28T01:50:06-05:00"
+ "updated_at": "2026-12-28T02:50:15-05:00"
 }

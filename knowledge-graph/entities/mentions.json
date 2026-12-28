@@ -5235,7 +5235,7 @@
   "type": "Concept",
   "quote": "A MAD baseline watches the shape of an agent's output, duration and byte size, and cannot read meaning",
   "id": "mad-baseline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-semantic-check-beside-a-mad-baseline-catches-drift-shape-watch-misses",
@@ -5253,7 +5253,7 @@
   "type": "Concept",
   "quote": "a confident run at the usual speed passes shape-watch anyway",
   "id": "shape-watch",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-semantic-check-beside-a-mad-baseline-catches-drift-shape-watch-misses",
@@ -5262,7 +5262,7 @@
   "type": "Method",
   "quote": "the rollout runs shadow-only first and measures detection accuracy against production incidents",
   "id": "shadow-only",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-semantic-check-beside-a-mad-baseline-catches-drift-shape-watch-misses",
@@ -5271,7 +5271,7 @@
   "type": "Metric",
   "quote": "measures detection accuracy against production incidents",
   "id": "detection-accuracy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-semantic-check-beside-a-mad-baseline-catches-drift-shape-watch-misses",
@@ -5298,7 +5298,7 @@
   "type": "Dataset",
   "quote": "a healthcare referral pipeline that flagged 12% deprecated ICD-10 codes at 88% precision",
   "id": "healthcare-referral-pipeline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-semantic-check-beside-a-mad-baseline-catches-drift-shape-watch-misses",
@@ -5316,7 +5316,7 @@
   "type": "Dataset",
   "quote": "a 50K-article/day financial news pipeline that caught 847 test rows in 4 seconds",
   "id": "financial-news-pipeline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-semantic-external-check-fails-when-the-judge-is-weaker-than-the-creator",
@@ -14830,6 +14830,114 @@
   "quote": "samples, scaffolding)",
   "id": "scaffolding",
   "how": "alias"
+ },
+ {
+  "note": "bursts-size-the-pool-on-p99-and-success-rate-not-the-median",
+  "kind": "evergreen",
+  "surface": "Daytona",
+  "type": "Tool",
+  "quote": "Daytona posts a 0.27-second median in the August 100-way burst yet completed only 37 of 100 attempts",
+  "id": "daytona",
+  "how": "alias"
+ },
+ {
+  "note": "bursts-size-the-pool-on-p99-and-success-rate-not-the-median",
+  "kind": "evergreen",
+  "surface": "E2B",
+  "type": "Tool",
+  "quote": "E2B's 1.61-second median with a 1.81s P99 completed all 100",
+  "id": "e2b",
+  "how": "alias"
+ },
+ {
+  "note": "bursts-size-the-pool-on-p99-and-success-rate-not-the-median",
+  "kind": "evergreen",
+  "surface": "Runloop",
+  "type": "Tool",
+  "quote": "Runloop's 0.89s median sits 10ms below Modal's 0.88s",
+  "id": "runloop",
+  "how": "new"
+ },
+ {
+  "note": "bursts-size-the-pool-on-p99-and-success-rate-not-the-median",
+  "kind": "evergreen",
+  "surface": "Modal",
+  "type": "Tool",
+  "quote": "Runloop's 0.89s median sits 10ms below Modal's 0.88s",
+  "id": "modal",
+  "how": "alias"
+ },
+ {
+  "note": "bursts-size-the-pool-on-p99-and-success-rate-not-the-median",
+  "kind": "evergreen",
+  "surface": "Firecracker",
+  "type": "Tool",
+  "quote": "Firecracker microVMs pay a near-constant resume cost and every launch completes",
+  "id": "firecracker",
+  "how": "alias"
+ },
+ {
+  "note": "bursts-size-the-pool-on-p99-and-success-rate-not-the-median",
+  "kind": "evergreen",
+  "surface": "gVisor",
+  "type": "Tool",
+  "quote": "gVisor compresses to a tight tail with all 100 completions",
+  "id": "gvisor",
+  "how": "alias"
+ },
+ {
+  "note": "bursts-size-the-pool-on-p99-and-success-rate-not-the-median",
+  "kind": "evergreen",
+  "surface": "August 100-way burst",
+  "type": "Dataset",
+  "quote": "Daytona posts a 0.27-second median in the August 100-way burst yet completed only 37 of 100 attempts",
+  "id": "august-100-way-burst",
+  "how": "new"
+ },
+ {
+  "note": "bursts-size-the-pool-on-p99-and-success-rate-not-the-median",
+  "kind": "evergreen",
+  "surface": "P99",
+  "type": "Metric",
+  "quote": "E2B's 1.61-second median with a 1.81s P99 completed all 100",
+  "id": "p99",
+  "how": "alias"
+ },
+ {
+  "note": "bursts-size-the-pool-on-p99-and-success-rate-not-the-median",
+  "kind": "evergreen",
+  "surface": "P95",
+  "type": "Metric",
+  "quote": "Runloop's P95 (3.27s) runs 3.3x Modal's (1.00s)",
+  "id": "p95",
+  "how": "alias"
+ },
+ {
+  "note": "bursts-size-the-pool-on-p99-and-success-rate-not-the-median",
+  "kind": "evergreen",
+  "surface": "success rate",
+  "type": "Metric",
+  "quote": "the new source shows it lands in the success rate and the P99, not the median",
+  "id": "success-rate",
+  "how": "alias"
+ },
+ {
+  "note": "bursts-size-the-pool-on-p99-and-success-rate-not-the-median",
+  "kind": "evergreen",
+  "surface": "warm pool exhausted",
+  "type": "Concept",
+  "quote": "the 0.27s container-pool row is a warm pool exhausted",
+  "id": "warm-pool-exhausted",
+  "how": "new"
+ },
+ {
+  "note": "bursts-size-the-pool-on-p99-and-success-rate-not-the-median",
+  "kind": "evergreen",
+  "surface": "capacity bet",
+  "type": "Concept",
+  "quote": "the pool behind it is a capacity bet",
+  "id": "capacity-bet",
+  "how": "new"
  },
  {
   "note": "cache-continuity-not-the-trigger-decides-compaction-payoff",
@@ -44080,6 +44188,114 @@
   "quote": "An edit survives only if it clears a 0.12 tolerance band",
   "id": "tolerance-band",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
+  "kind": "source-note",
+  "surface": "Dora Noda",
+  "type": "Person",
+  "quote": "Dora Noda writes that the August 21, 2026 ComputeSDK burst benchmark",
+  "id": "dora-noda",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
+  "kind": "source-note",
+  "surface": "ComputeSDK burst benchmark",
+  "type": "Dataset",
+  "quote": "the August 21, 2026 ComputeSDK burst benchmark",
+  "id": "computesdk-burst-benchmark",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
+  "kind": "source-note",
+  "surface": "Daytona",
+  "type": "Tool",
+  "quote": "The fastest median, Daytona at 0.27 seconds, succeeded only 37 of 100 attempts",
+  "id": "daytona",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
+  "kind": "source-note",
+  "surface": "E2B",
+  "type": "Tool",
+  "quote": "the row with the 1.61-second median, E2B, completed all 100",
+  "id": "e2b",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
+  "kind": "source-note",
+  "surface": "Modal",
+  "type": "Tool",
+  "quote": "Modal posts an 0.88s median compressing to a 1.08s P99, all 100 completions",
+  "id": "modal",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
+  "kind": "source-note",
+  "surface": "Runloop",
+  "type": "Tool",
+  "quote": "Runloop's 0.89s median with a 3.27s P95 sits 10ms off Modal's 0.88s median",
+  "id": "runloop",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
+  "kind": "source-note",
+  "surface": "Firecracker",
+  "type": "Tool",
+  "quote": "E2B builds on Firecracker microVMs",
+  "id": "firecracker",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
+  "kind": "source-note",
+  "surface": "gVisor",
+  "type": "Tool",
+  "quote": "Modal on gVisor",
+  "id": "gvisor",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
+  "kind": "source-note",
+  "surface": "median",
+  "type": "Metric",
+  "quote": "Daytona posts a 0.27-second median in the August burst run",
+  "id": "median",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
+  "kind": "source-note",
+  "surface": "Sol",
+  "type": "Tool",
+  "quote": "an AI coding agent named Sol live-testing ten providers on August 27, 2026",
+  "id": "sol",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
+  "kind": "source-note",
+  "surface": "agent-experience benchmark",
+  "type": "Dataset",
+  "quote": "Superagent's agent-experience benchmark (an AI coding agent named Sol live-testing ten providers on August 27, 2026)",
+  "id": "agent-experience-benchmark",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
+  "kind": "source-note",
+  "surface": "NumaVM",
+  "type": "Tool",
+  "quote": "restore snapshots (~125ms class, NumaVM March 2026)",
+  "id": "numavm",
+  "how": "new"
  },
  {
   "note": "notes-on-1-introduction-d39377",
@@ -123972,7 +124188,7 @@
   "type": "Concept",
   "quote": "Notes on: The Semantic Gap in Data Quality: Why Your Monitoring is Lying to You",
   "id": "semantic-gap",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-semantic-gap-in-data-quality-why-your-monitoring-is-lying-to-you",
@@ -123981,7 +124197,7 @@
   "type": "Concept",
   "quote": "Structure-only monitoring misses semantically wrong data.",
   "id": "structure-only-monitoring",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-semantic-gap-in-data-quality-why-your-monitoring-is-lying-to-you",
@@ -123990,7 +124206,7 @@
   "type": "Method",
   "quote": "The fix the author proposes is a push-down architecture: platform-native compute for structural checks plus LLM-based semantic validation",
   "id": "push-down-architecture",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-semantic-gap-in-data-quality-why-your-monitoring-is-lying-to-you",
@@ -123999,7 +124215,7 @@
   "type": "Method",
   "quote": "platform-native compute for structural checks plus LLM-based semantic validation",
   "id": "llm-based-semantic-validation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-semantic-gap-in-data-quality-why-your-monitoring-is-lying-to-you",
@@ -124008,7 +124224,7 @@
   "type": "Method",
   "quote": "Multi-agent specialization beats single-model detection.",
   "id": "multi-agent-specialization",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-semantic-gap-in-data-quality-why-your-monitoring-is-lying-to-you",
@@ -124017,7 +124233,7 @@
   "type": "Method",
   "quote": "Multi-agent specialization beats single-model detection.",
   "id": "single-model-detection",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-semantic-gap-in-data-quality-why-your-monitoring-is-lying-to-you",
@@ -124026,7 +124242,7 @@
   "type": "Method",
   "quote": "Decision layer gates autonomy on confidence.",
   "id": "decision-layer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-semantic-gap-in-data-quality-why-your-monitoring-is-lying-to-you",
@@ -124053,7 +124269,7 @@
   "type": "Method",
   "quote": "LLM validation needs determinism discipline.",
   "id": "llm-validation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-semantic-illusion-certified-limits-of-embedding-based-hallucination-detection-in-rag",

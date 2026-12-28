@@ -65669,6 +65669,54 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "runloop": {
+   "name": "Runloop",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "august-100-way-burst": {
+   "name": "August 100-way burst",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "warm-pool-exhausted": {
+   "name": "warm pool exhausted",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "capacity-bet": {
+   "name": "capacity bet",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dora-noda": {
+   "name": "Dora Noda",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "computesdk-burst-benchmark": {
+   "name": "ComputeSDK burst benchmark",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agent-experience-benchmark": {
+   "name": "agent-experience benchmark",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "numavm": {
+   "name": "NumaVM",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -101754,6 +101802,16 @@
    "string": 0.857,
    "cosine": 0.884,
    "note": "notes-on-the-semantic-gap-in-data-quality-why-your-monitoring-is-lying-to-you",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "agent-experience benchmark",
+   "b": "agentic benchmarks",
+   "b_id": "agentic-benchmarks",
+   "string": 0.791,
+   "cosine": 0.848,
+   "note": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

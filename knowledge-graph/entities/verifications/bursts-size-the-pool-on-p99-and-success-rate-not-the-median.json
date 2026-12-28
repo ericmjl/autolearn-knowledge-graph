@@ -1,0 +1,62 @@
+{
+ "note": "bursts-size-the-pool-on-p99-and-success-rate-not-the-median",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1141,
+ "completion_tokens": 724,
+ "reasoning_tokens": 487,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 21.4,
+ "completion_tokens_all": 724,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Daytona",
+   "relation": "evaluated_on",
+   "target": "August 100-way burst",
+   "verdict": "supported",
+   "reason": "Daytona posts a median in the August 100-way burst."
+  },
+  {
+   "id": 1,
+   "source": "E2B",
+   "relation": "evaluated_on",
+   "target": "August 100-way burst",
+   "verdict": "supported",
+   "reason": "E2B is compared in the same August 100-way burst context."
+  },
+  {
+   "id": 2,
+   "source": "Runloop",
+   "relation": "contrasts_with",
+   "target": "Modal",
+   "verdict": "supported",
+   "reason": "Runloop and Modal are set against each other on latency."
+  },
+  {
+   "id": 3,
+   "source": "E2B",
+   "relation": "measured_by",
+   "target": "P99",
+   "verdict": "supported",
+   "reason": "E2B is reported with a 1.81s P99."
+  },
+  {
+   "id": 4,
+   "source": "Runloop",
+   "relation": "measured_by",
+   "target": "P95",
+   "verdict": "supported",
+   "reason": "Runloop is reported with P95 3.27s."
+  },
+  {
+   "id": 5,
+   "source": "Modal",
+   "relation": "measured_by",
+   "target": "P95",
+   "verdict": "supported",
+   "reason": "Modal is reported with P95 1.00s."
+  }
+ ]
+}
