@@ -456,6 +456,7 @@
 - [[bursts-size-the-pool-on-p99-and-success-rate-not-the-median|Bursts size the pool on P99 and success rate, not the median]]
 - [[a-convergence-ledger-turns-failure-summaries-into-gated-iterations|A convergence ledger turns failure summaries into gated iterations]]
 - [[a-fingerprint-drift-trigger-needs-two-clocks-a-per-change-ci-gate-and-a-scheduled-full|A fingerprint drift trigger needs two clocks, a per-change CI gate and a scheduled full pass]]
+- [[freshness-is-a-machine-checked-precondition-of-the-write|Freshness is a machine-checked precondition of the write]]
 
 ## Open questions
 

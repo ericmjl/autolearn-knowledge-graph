@@ -47693,6 +47693,90 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/pre-execution-budget-ceilings-not-dashboards-stop-agent-spend-at-the-wall.md"
+    },
+    {
+      "id": "long-running-agents",
+      "type": "Concept",
+      "label": "Long-running Agents",
+      "created_at": "2026-12-28T19:06:30.368823Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "checkpoints-holding-graph-state-and-pending-approvals-make-long-running-agents-recoverable",
+        "long-running-agents-need-a-credential-lifecycle-of-their-own",
+        "long-running-agents-should-abort-and-salvage-not-retry-past-the-50-horizon",
+        "notes-on-context-engineering-memory-compaction-and-tool-clearing-claude-cookbook",
+        "notes-on-effective-context-engineering-for-ai-agents",
+        "notes-on-how-to-stop-an-ai-agent-from-acting-on-stale-data",
+        "notes-on-how-we-built-our-multi-agent-research-system",
+        "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan"
+      ]
+    },
+    {
+      "id": "deterministic-code",
+      "type": "Concept",
+      "label": "Deterministic Code",
+      "created_at": "2026-12-28T19:06:30.368823Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "freshness-is-a-machine-checked-precondition-of-the-write",
+        "notes-on-calibrating-guardrail-thresholds-against-over-refusal",
+        "notes-on-llm-drift-detection-build-a-behavior-canary-for-production-ai-pavel-duglas",
+        "notes-on-self-improving-harnesses-need-a-verifier-production-doesn-t-have-one",
+        "notes-on-the-anatomy-of-an-ai-agent-architecting-reliable-quality-gates-for-non-deterministic",
+        "notes-on-what-building-an-autonomous-culture-through-boundaries-of-action-taught-me-about-ai-agent",
+        "notes-on-what-we-learned-evaluating-an-llm-classifier-and-a-code-parser-against-their-previous",
+        "per-slice-constraints-and-a-replayed-canary-keep-guardrail-thresholds-honest-in-production"
+      ]
+    },
+    {
+      "id": "raw-how-to-stop-an-ai-agent-from-acting-on-stale-data",
+      "type": "RawArticle",
+      "label": "How to Stop an AI Agent From Acting on Stale Data",
+      "title": "How to Stop an AI Agent From Acting on Stale Data",
+      "url": "https://allainews.net/how-to-stop-an-ai-agent-from-acting-on-stale-data/",
+      "hash_sha256": "0c6890a38fcd389b",
+      "fetched_at": "2026-12-28T19:01:05Z",
+      "fetch_status": "ok",
+      "domain": "allainews.net",
+      "path": "raw/how-to-stop-an-ai-agent-from-acting-on-stale-data.md",
+      "created_at": "2026-12-28T19:06:30Z"
+    },
+    {
+      "id": "notes-on-how-to-stop-an-ai-agent-from-acting-on-stale-data",
+      "type": "SourceNote",
+      "label": "Notes on: How to Stop an AI Agent From Acting on Stale Data",
+      "title": "Notes on: How to Stop an AI Agent From Acting on Stale Data",
+      "raw": "how-to-stop-an-ai-agent-from-acting-on-stale-data",
+      "url": "https://allainews.net/how-to-stop-an-ai-agent-from-acting-on-stale-data/",
+      "created_at": "2026-12-28T19:01:26Z",
+      "updated_at": "2026-12-28T19:01:26Z",
+      "path": "source-notes/notes-on-how-to-stop-an-ai-agent-from-acting-on-stale-data.md"
+    },
+    {
+      "id": "freshness-is-a-machine-checked-precondition-of-the-write",
+      "type": "EvergreenNote",
+      "label": "Freshness is a machine-checked precondition of the write",
+      "title": "Freshness is a machine-checked precondition of the write",
+      "slug": "freshness-is-a-machine-checked-precondition-of-the-write",
+      "inputs": [
+        "notes-on-how-to-stop-an-ai-agent-from-acting-on-stale-data",
+        "lineage-validity-not-state-freshness-authorizes-an-action"
+      ],
+      "provenance_urls": [
+        "https://allainews.net/how-to-stop-an-ai-agent-from-acting-on-stale-data/",
+        "https://arxiv.org/html/2609.03340v1",
+        "https://en.wikipedia.org/wiki/Agent",
+        "https://arxiv.org/abs/2210.03629",
+        "https://arxiv.org/abs/2005.11401"
+      ],
+      "created_at": "2026-12-28T19:05:22Z",
+      "updated_at": "2026-12-28T19:05:22Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/freshness-is-a-machine-checked-precondition-of-the-write.md"
     }
   ],
   "edges": [
@@ -72864,6 +72948,55 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-agent-cost-enforcement-before-vs-after-2026",
+      "target": "agent-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-agent-cost-enforcement-before-vs-after-2026",
+      "target": "tools-like",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-agent-cost-enforcement-before-vs-after-2026",
+      "target": "token-budget",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-agent-cost-enforcement-before-vs-after-2026",
+      "target": "token-consumption",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "pre-execution-budget-ceilings-not-dashboards-stop-agent-spend-at-the-wall",
+      "target": "token-consumption",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "pre-execution-budget-ceilings-not-dashboards-stop-agent-spend-at-the-wall",
+      "target": "token-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "pre-execution-budget-ceilings-not-dashboards-stop-agent-spend-at-the-wall",
+      "target": "token-budget",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -74767,6 +74900,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-how-to-set-llm-drift-alert-thresholds-from-repeated-baseline-evaluations",
       "target": "raw-how-to-set-llm-drift-alert-thresholds-from-repeated-baseline-evaluations"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-how-to-stop-an-ai-agent-from-acting-on-stale-data",
+      "target": "raw-how-to-stop-an-ai-agent-from-acting-on-stale-data"
     },
     {
       "type": "SUMMARIZES",
@@ -81853,6 +81991,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "freshness-is-a-machine-checked-precondition-of-the-write",
+      "target": "notes-on-how-to-stop-an-ai-agent-from-acting-on-stale-data"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "freshness-is-a-machine-checked-precondition-of-the-write",
+      "target": "lineage-validity-not-state-freshness-authorizes-an-action"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "freshness-requires-a-pipeline-of-metadata-decay-and-regression-tests",
       "target": "notes-on-stale-retrieval-the-data-quality-problem-your-rag-pipeline-is-hiding-tianpan-co"
     },
@@ -87973,50 +88121,134 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-ai-agent-cost-enforcement-before-vs-after-2026",
-      "target": "agent-cost",
+      "source": "notes-on-calibrating-guardrail-thresholds-against-over-refusal",
+      "target": "deterministic-code",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-ai-agent-cost-enforcement-before-vs-after-2026",
-      "target": "tools-like",
+      "source": "notes-on-context-engineering-memory-compaction-and-tool-clearing-claude-cookbook",
+      "target": "long-running-agents",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-ai-agent-cost-enforcement-before-vs-after-2026",
-      "target": "token-budget",
+      "source": "notes-on-effective-context-engineering-for-ai-agents",
+      "target": "long-running-agents",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-ai-agent-cost-enforcement-before-vs-after-2026",
-      "target": "token-consumption",
+      "source": "notes-on-how-to-stop-an-ai-agent-from-acting-on-stale-data",
+      "target": "tool-design",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "pre-execution-budget-ceilings-not-dashboards-stop-agent-spend-at-the-wall",
-      "target": "token-consumption",
+      "source": "notes-on-how-to-stop-an-ai-agent-from-acting-on-stale-data",
+      "target": "agent-reads",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "pre-execution-budget-ceilings-not-dashboards-stop-agent-spend-at-the-wall",
-      "target": "token-cost",
+      "source": "notes-on-how-to-stop-an-ai-agent-from-acting-on-stale-data",
+      "target": "long-running-agents",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "pre-execution-budget-ceilings-not-dashboards-stop-agent-spend-at-the-wall",
-      "target": "token-budget",
+      "source": "notes-on-how-we-built-our-multi-agent-research-system",
+      "target": "long-running-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-drift-detection-build-a-behavior-canary-for-production-ai-pavel-duglas",
+      "target": "deterministic-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-self-improving-harnesses-need-a-verifier-production-doesn-t-have-one",
+      "target": "deterministic-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-anatomy-of-an-ai-agent-architecting-reliable-quality-gates-for-non-deterministic",
+      "target": "deterministic-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-what-building-an-autonomous-culture-through-boundaries-of-action-taught-me-about-ai-agent",
+      "target": "deterministic-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-what-we-learned-evaluating-an-llm-classifier-and-a-code-parser-against-their-previous",
+      "target": "deterministic-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
+      "target": "long-running-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-7-run-mad-baseline-on-duration-and-size-catches-silent-drift-that-exit-0-hides",
+      "target": "long-running-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "checkpoints-holding-graph-state-and-pending-approvals-make-long-running-agents-recoverable",
+      "target": "long-running-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "freshness-is-a-machine-checked-precondition-of-the-write",
+      "target": "deterministic-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "long-running-agents-need-a-credential-lifecycle-of-their-own",
+      "target": "long-running-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "long-running-agents-should-abort-and-salvage-not-retry-past-the-50-horizon",
+      "target": "long-running-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "per-slice-constraints-and-a-replayed-canary-keep-guardrail-thresholds-honest-in-production",
+      "target": "deterministic-code",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

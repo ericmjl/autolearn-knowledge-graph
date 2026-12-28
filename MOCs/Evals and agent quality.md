@@ -839,6 +839,7 @@
 - [[evidence-gated-admission-abstains-instead-of-committing-on-a-noise-floor-diff|Evidence-gated admission abstains instead of committing on a noise-floor diff]]
 - [[judge-self-preference-audits-need-statistical-power-not-just-cadence|Judge self-preference audits need statistical power, not just cadence]]
 - [[paired-order-swapped-calls-and-tie-open-labels-separate-item-preference-from-presentation|Paired order-swapped calls and tie-open labels separate item preference from presentation bias]]
+- [[freshness-is-a-machine-checked-precondition-of-the-write|Freshness is a machine-checked precondition of the write]]
 
 ## Open questions
 

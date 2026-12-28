@@ -49,6 +49,7 @@ Agents that do data analysis and exploration: notebooks, dataframes, SQL, plotti
 - [[notes-on-investigating-reward-tampering-in-language-models|Investigating reward tampering in language models]]
 - [[notes-on-the-semantic-gap-in-data-quality-why-your-monitoring-is-lying-to-you|The Semantic Gap in Data Quality: Why Your Monitoring is Lying to You]]
 - [[notes-on-ai-agent-audit-log-integrity-is-append-only-enough-fullmakt|AI Agent Audit Log Integrity: Is Append-Only Enough? — Fullmakt]]
+- [[notes-on-how-to-stop-an-ai-agent-from-acting-on-stale-data|How to Stop an AI Agent From Acting on Stale Data]]
 
 ## Notes
 
