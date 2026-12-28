@@ -47475,6 +47475,70 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/evidence-gated-admission-abstains-instead-of-committing-on-a-noise-floor-diff.md"
+    },
+    {
+      "id": "raw-github-effram360-judgecal-statistically-rigorous-batch-first-reliability-auditing-for-llm",
+      "type": "RawArticle",
+      "label": "GitHub - Effram360/judgecal: Statistically rigorous, batch-first reliability auditing for LLM judges & reward models \u2014 clustered-bootstrap CIs, McNemar, BH-FDR, power/MDE, planted-bias validation. No API key required.",
+      "title": "GitHub - Effram360/judgecal: Statistically rigorous, batch-first reliability auditing for LLM judges & reward models \u2014 clustered-bootstrap CIs, McNemar, BH-FDR, power/MDE, planted-bias validation. No API key required.",
+      "url": "https://github.com/Effram360/judgecal",
+      "hash_sha256": "1b26e6419483c6f5",
+      "fetched_at": "2026-12-28T15:01:45Z",
+      "fetch_status": "ok",
+      "domain": "github.com",
+      "path": "raw/github-effram360-judgecal-statistically-rigorous-batch-first-reliability-auditing-for-llm.md",
+      "created_at": "2026-12-28T15:08:32Z"
+    },
+    {
+      "id": "notes-on-github-effram360-judgecal-statistically-rigorous-batch-first-reliability-auditing-for-llm",
+      "type": "SourceNote",
+      "label": "Notes on: GitHub - Effram360/judgecal: Statistically rigorous, batch-first reliability auditing for LLM judges & reward models \u2014 clustered-bootstrap CIs, McNemar, BH-FDR, power/MDE, planted-bias validation. No API key required.",
+      "title": "Notes on: GitHub - Effram360/judgecal: Statistically rigorous, batch-first reliability auditing for LLM judges & reward models \u2014 clustered-bootstrap CIs, McNemar, BH-FDR, power/MDE, planted-bias validation. No API key required.",
+      "raw": "github-effram360-judgecal-statistically-rigorous-batch-first-reliability-auditing-for-llm",
+      "url": "https://github.com/Effram360/judgecal",
+      "created_at": "2026-12-28T15:02:56Z",
+      "updated_at": "2026-12-28T15:02:56Z",
+      "path": "source-notes/notes-on-github-effram360-judgecal-statistically-rigorous-batch-first-reliability-auditing-for-llm.md"
+    },
+    {
+      "id": "judge-self-preference-audits-need-statistical-power-not-just-cadence",
+      "type": "EvergreenNote",
+      "label": "Judge self-preference audits need statistical power, not just cadence",
+      "title": "Judge self-preference audits need statistical power, not just cadence",
+      "slug": "judge-self-preference-audits-need-statistical-power-not-just-cadence",
+      "inputs": [
+        "notes-on-github-effram360-judgecal-statistically-rigorous-batch-first-reliability-auditing-for-llm",
+        "blind-panels-hide-names-not-self-preference-bias",
+        "a-weekly-drift-cron-is-the-standing-floor-for-a-judge-audit"
+      ],
+      "provenance_urls": [
+        "https://github.com/Effram360/judgecal",
+        "https://www.startrise.io/blog/llm-judge-bias/",
+        "https://mlflow.org/articles/integrating-evaluation-into-ai-workflows-2026-guide/",
+        "https://arxiv.org/html/2511.21140",
+        "https://aclanthology.org/2026.findings-emnlp.1571/",
+        "https://aws.amazon.com/blogs/machine-learning/detect-hallucinations-for-rag-based-systems/",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model",
+        "https://vuihoc.ai/case-studies/eval-framework/implementation/",
+        "https://tianpan.co/blog/2026/04/27/llm-judge-bias-audit-length-position-format",
+        "https://arxiv.org/html/2604.22891v4",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://www.tekstream.com/blog/llm-as-a-judge-calibration-ai-quality/",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/",
+        "https://www.ratkonikolic.com/p/evaluation-how-do-you-know-any-of",
+        "https://metix.ai/research/agent-performance-drift"
+      ],
+      "created_at": "2026-12-28T15:07:24Z",
+      "updated_at": "2026-12-28T15:07:24Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/judge-self-preference-audits-need-statistical-power-not-just-cadence.md"
     }
   ],
   "edges": [
@@ -72527,6 +72591,69 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-auditing-harness-tampering-in-self-improving-agents",
+      "target": "harness-edit",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-co-evolving-harnesses-and-models-on-policy-correction-helps-weaker-models-catch-up-where",
+      "target": "harness-edit",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-gateadapt-measurement-gated-admission-for-self-modifying-agent-harnesses",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-gateadapt-measurement-gated-admission-for-self-modifying-agent-harnesses",
+      "target": "harness-edit",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-one-recipe-many-harnesses-what-self-evolution-encodes-across-languages-and-models",
+      "target": "harness-edit",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "delayed-safety-regression-not-the-one-shot-win-gates-promotion-of-harness-edits",
+      "target": "harness-edit",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "regret-guided-gating-turns-harness-selection-into-a-non-regression-decision",
+      "target": "harness-edit",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "regularized-selection-keeps-evolved-harnesses-from-memorizing-their-benchmarks",
+      "target": "harness-edit",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "two-axis-tamper-audit-holds-the-self-improving-harness-honest",
+      "target": "harness-edit",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -74055,6 +74182,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-github-bradduy-wiki-knowledge-compiler-wiki-knowledge-compiler-turn-your-documents-into-a",
       "target": "raw-github-bradduy-wiki-knowledge-compiler-wiki-knowledge-compiler-turn-your-documents-into-a"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-github-effram360-judgecal-statistically-rigorous-batch-first-reliability-auditing-for-llm",
+      "target": "raw-github-effram360-judgecal-statistically-rigorous-batch-first-reliability-auditing-for-llm"
     },
     {
       "type": "SUMMARIZES",
@@ -82731,6 +82863,21 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "judge-self-preference-audits-need-statistical-power-not-just-cadence",
+      "target": "notes-on-github-effram360-judgecal-statistically-rigorous-batch-first-reliability-auditing-for-llm"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "judge-self-preference-audits-need-statistical-power-not-just-cadence",
+      "target": "blind-panels-hide-names-not-self-preference-bias"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "judge-self-preference-audits-need-statistical-power-not-just-cadence",
+      "target": "a-weekly-drift-cron-is-the-standing-floor-for-a-judge-audit"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "judge-validation-is-a-recurring-per-change-gate-not-a-launch-check",
       "target": "notes-on-fix-llm-judge-consistency-for-engineers-mvvp-mlflow-mlflow"
     },
@@ -87571,64 +87718,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-auditing-harness-tampering-in-self-improving-agents",
-      "target": "harness-edit",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-co-evolving-harnesses-and-models-on-policy-correction-helps-weaker-models-catch-up-where",
-      "target": "harness-edit",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-gateadapt-measurement-gated-admission-for-self-modifying-agent-harnesses",
-      "target": "routing",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-gateadapt-measurement-gated-admission-for-self-modifying-agent-harnesses",
-      "target": "harness-edit",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-one-recipe-many-harnesses-what-self-evolution-encodes-across-languages-and-models",
-      "target": "harness-edit",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "delayed-safety-regression-not-the-one-shot-win-gates-promotion-of-harness-edits",
-      "target": "harness-edit",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "regret-guided-gating-turns-harness-selection-into-a-non-regression-decision",
-      "target": "harness-edit",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "regularized-selection-keeps-evolved-harnesses-from-memorizing-their-benchmarks",
-      "target": "harness-edit",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "two-axis-tamper-audit-holds-the-self-improving-harness-honest",
-      "target": "harness-edit",
+      "source": "notes-on-github-effram360-judgecal-statistically-rigorous-batch-first-reliability-auditing-for-llm",
+      "target": "judge-reliability",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
