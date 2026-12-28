@@ -219,6 +219,7 @@
 - [[notes-on-autonomous-concept-drift-threshold-determination|Autonomous Concept Drift Threshold Determination]]
 - [[notes-on-agent-circuit-breakers-why-step-budgets-are-fuses-not-breakers-tianpan-co|Agent Circuit Breakers: Why Step Budgets Are Fuses, Not Breakers - TianPan.co]]
 - [[notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims|0.27s at 37%: What the August Sandbox Burst Benchmark Really Says About Cold-Start Claims]]
+- [[notes-on-neo-autonomous-ml-engineer-c73a59|Neo — Autonomous ML Engineer]]
 
 ## Notes
 
@@ -451,6 +452,7 @@
 - [[a-three-way-uncertain-verdict-routes-the-flagged-tail-and-re-derives-as-traffic-drifts|A three-way uncertain verdict routes the flagged tail and re-derives as traffic drifts]]
 - [[compaction-is-a-ladder-of-cuts-not-a-single-threshold|Compaction is a ladder of cuts, not a single threshold]]
 - [[bursts-size-the-pool-on-p99-and-success-rate-not-the-median|Bursts size the pool on P99 and success rate, not the median]]
+- [[a-convergence-ledger-turns-failure-summaries-into-gated-iterations|A convergence ledger turns failure summaries into gated iterations]]
 
 ## Open questions
 

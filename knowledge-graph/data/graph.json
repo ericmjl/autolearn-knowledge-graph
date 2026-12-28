@@ -47094,6 +47094,57 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/bursts-size-the-pool-on-p99-and-success-rate-not-the-median.md"
+    },
+    {
+      "id": "raw-neo-autonomous-ml-engineer-c73a59",
+      "type": "RawArticle",
+      "label": "Neo \u2014 Autonomous ML Engineer",
+      "title": "Neo \u2014 Autonomous ML Engineer",
+      "url": "https://heyneo.com/blog/agent-memory-compressor",
+      "hash_sha256": "c73a59aaf6d59714",
+      "fetched_at": "2026-12-28T08:01:35Z",
+      "fetch_status": "ok",
+      "domain": "heyneo.com",
+      "path": "raw/neo-autonomous-ml-engineer-c73a59.md",
+      "created_at": "2026-12-28T08:10:11Z"
+    },
+    {
+      "id": "notes-on-neo-autonomous-ml-engineer-c73a59",
+      "type": "SourceNote",
+      "label": "Notes on: Neo \u2014 Autonomous ML Engineer",
+      "title": "Notes on: Neo \u2014 Autonomous ML Engineer",
+      "raw": "neo-autonomous-ml-engineer-c73a59",
+      "url": "https://heyneo.com/blog/agent-memory-compressor",
+      "created_at": "2026-12-28T08:02:57Z",
+      "updated_at": "2026-12-28T08:02:57Z",
+      "path": "source-notes/notes-on-neo-autonomous-ml-engineer-c73a59.md"
+    },
+    {
+      "id": "a-convergence-ledger-turns-failure-summaries-into-gated-iterations",
+      "type": "EvergreenNote",
+      "label": "A convergence ledger turns failure summaries into gated iterations",
+      "title": "A convergence ledger turns failure summaries into gated iterations",
+      "slug": "a-convergence-ledger-turns-failure-summaries-into-gated-iterations",
+      "inputs": [
+        "notes-on-neo-autonomous-ml-engineer-c73a59",
+        "failure-mining-converts-observed-agent-failures-into-owned-regression-cases"
+      ],
+      "provenance_urls": [
+        "https://heyneo.com/blog/agent-memory-compressor",
+        "https://dev.to/raju_dandigam/your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk-1moc",
+        "https://latitude.so/blog/evaluating-multi-turn-agent-conversations",
+        "https://www.langchain.com/articles/llm-evaluation-framework",
+        "https://strandsagents.com/docs/user-guide/evals-sdk/evaluators/faithfulness_evaluator/",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-28T08:09:04Z",
+      "updated_at": "2026-12-28T08:09:04Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-convergence-ledger-turns-failure-summaries-into-gated-iterations.md"
     }
   ],
   "edges": [
@@ -74629,6 +74680,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-neo-autonomous-ml-engineer-c73a59",
+      "target": "raw-neo-autonomous-ml-engineer-c73a59"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-neo-autonomous-ml-engineer",
       "target": "raw-neo-autonomous-ml-engineer"
     },
@@ -76398,6 +76454,16 @@
       "type": "SYNTHESIZES",
       "source": "a-compiled-wiki-stays-current-by-recompiling-the-claims-whose-sources-changed",
       "target": "compiled-wiki-trades-per-query-retrieval-for-persistent-knowledge"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-convergence-ledger-turns-failure-summaries-into-gated-iterations",
+      "target": "notes-on-neo-autonomous-ml-engineer-c73a59"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-convergence-ledger-turns-failure-summaries-into-gated-iterations",
+      "target": "failure-mining-converts-observed-agent-failures-into-owned-regression-cases"
     },
     {
       "type": "SYNTHESIZES",
@@ -86909,6 +86975,27 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-neo-autonomous-ml-engineer-c73a59",
+      "target": "agent-memory",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-neo-autonomous-ml-engineer-c73a59",
+      "target": "long-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-convergence-ledger-turns-failure-summaries-into-gated-iterations",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }
