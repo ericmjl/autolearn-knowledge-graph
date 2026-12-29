@@ -199,6 +199,7 @@
 - [[one-sentence-personas-capture-the-gain-architectures-decide-coverage|One-sentence personas capture the gain; architectures decide coverage]]
 - [[activations-hold-the-failing-step-before-the-model-writes-it|Activations hold the failing step before the model writes it]]
 - [[pre-execution-budget-ceilings-not-dashboards-stop-agent-spend-at-the-wall|Pre-execution budget ceilings, not dashboards, stop agent spend at the wall]]
+- [[request-path-policy-turns-encrypted-traces-into-an-auditable-boundary|Request-path policy turns encrypted traces into an auditable boundary]]
 
 ## Open questions
 

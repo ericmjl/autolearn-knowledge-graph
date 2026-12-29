@@ -85,6 +85,7 @@
 - [[notes-on-guide-dynamic-tool-discovery|Guide: Dynamic Tool Discovery]]
 - [[notes-on-context-compaction-and-why-long-agent-sessions-degrade|Context compaction and why long agent sessions degrade]]
 - [[notes-on-mcp-server-registry-discovery-versioning-trust|MCP Server Registry: Discovery, Versioning, Trust]]
+- [[notes-on-encrypted-reasoning-blocks-need-request-path-policy|Encrypted Reasoning Blocks Need Request-Path Policy]]
 
 ## Notes
 

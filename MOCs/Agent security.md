@@ -148,6 +148,7 @@
 - [[notes-on-gpt-6-astra-system-card-openai-deployment-safety-hub|GPT-6 Astra System Card - OpenAI Deployment Safety Hub]]
 - [[notes-on-flaky-tests-quarantine-with-an-expiry-not-a-retry|Flaky Tests: Quarantine With an Expiry, Not a Retry]]
 - [[notes-on-guard-explained-improve-agent-harnesses-without-hiding-regressions|GUARD Explained: Improve Agent Harnesses Without Hiding Regressions]]
+- [[notes-on-encrypted-reasoning-blocks-need-request-path-policy|Encrypted Reasoning Blocks Need Request-Path Policy]]
 
 ## Notes
 
@@ -292,6 +293,7 @@
 - [[an-agent-audit-log-must-record-authority-and-survive-side-door-gaps|An agent audit log must record authority and survive side-door gaps]]
 - [[a-registry-backed-gateway-rejects-unsigned-or-mis-versioned-servers-at-routing-time|A registry-backed gateway rejects unsigned or mis-versioned servers at routing time]]
 - [[expiry-dates-and-a-ratchet-make-flake-quarantine-self-enforcing|Expiry dates and a ratchet make flake quarantine self-enforcing]]
+- [[request-path-policy-turns-encrypted-traces-into-an-auditable-boundary|Request-path policy turns encrypted traces into an auditable boundary]]
 
 ## Open questions
 
