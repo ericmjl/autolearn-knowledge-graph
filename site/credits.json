@@ -1819,6 +1819,13 @@
   "publication": "SlagBot",
   "date": "2026-08-12"
  },
+ "encrypted-reasoning-blocks-need-request-path-policy": {
+  "title": "Encrypted Reasoning Blocks Need Request-Path Policy",
+  "url": "https://www.deepinspect.ai/blog/encrypted-reasoning-block-replay-llm-api-cross-session-portability",
+  "authors": "DeepInspect, Parminder Singh",
+  "publication": "DeepInspect",
+  "date": "2026-08-15"
+ },
  "encrypted-reasoning-is-still-agent-state": {
   "title": "Encrypted Reasoning Is Still Agent State",
   "url": "https://rye.ai/blog/reasoning-trace-leakage-llm-api-encrypted-blobs/",
