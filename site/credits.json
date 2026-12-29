@@ -4913,6 +4913,13 @@
   "publication": "Abner Shang",
   "date": "2026-05-29"
  },
+ "stratified-eval-sets-for-rare-high-risk-cases-sourcex": {
+  "title": "Stratified Eval Sets for Rare High-Risk Cases | SourceX",
+  "url": "https://sourcex.si/ai-data/evaluation/stratified-eval-sets-rare-high-risk-cases",
+  "authors": "SourceX Editorial",
+  "publication": "SourceX",
+  "date": "2026-10-10"
+ },
  "subagent": {
   "title": "Subagent",
   "url": "https://gptme.org/docs/tools/subagent.html",
