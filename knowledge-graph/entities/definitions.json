@@ -15084,20 +15084,21 @@
    "verifier_reason": "Passage states a cheap classifier should route most traffic to standard single-hop RAG, reserving the agentic loop for decomposable questions."
   },
   "cheap-judge": {
-   "evidence_quote": "A cheap judge scores every item, a strong judge is sampled under a budget",
-   "generated_at": "2026-12-28T13:46:23-05:00",
-   "input_hash": "910bd968cd1f203f",
+   "evidence_quote": "the cheap judge is a filter: it grades every output and forwards only the miscalibrated band to a frontier model",
+   "generated_at": "2026-12-29T13:47:18-05:00",
+   "input_hash": "5fb77d80a1210e70",
    "model": "inkling-2-mini",
    "name": "cheap judge",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-staged-judging",
-    "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines"
+    "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
+    "per-slice-calibration-and-quarterly-re-validation-keep-the-escalation-band-honest"
    ],
-   "text": "A cheap judge is a low-cost scoring component in LLM evaluation pipelines that scores every item or the survivors after easy pairs are pruned, while a strong judge is sampled under a budget.",
+   "text": "A cheap judge is a low-cost scoring component in LLM evaluation pipelines that grades items or outputs and forwards only uncertain or miscalibrated cases to a stronger judge or frontier model.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages describe cheap judges scoring every item or the survivors after pruning, with a strong judge sampled under a budget."
+   "verifier_reason": "Passages describe cheap judges as low-cost scorers that grade items/outputs and forward only uncertain/miscalibrated cases to stronger judges or frontier models."
   },
   "cheap-primary": {
    "evidence_quote": "a cheap primary handles 70 to 90 percent of cases",
@@ -31686,9 +31687,9 @@
    "verifier_reason": "Passages describe escalation as starting tasks on a cheap model and moving up only when a test fails, buying large cost savings."
   },
   "escalation-band": {
-   "evidence_quote": "forward only the items inside the escalation band to a frontier judge",
-   "generated_at": "2026-12-28T04:48:52-05:00",
-   "input_hash": "2e937f622fb4c97c",
+   "evidence_quote": "An escalation band should be derived from the disagreement tolerance the team fixes, not tuned by hand.",
+   "generated_at": "2026-12-29T13:46:44-05:00",
+   "input_hash": "304237cf14e8ea71",
    "model": "inkling-2-mini",
    "name": "escalation band",
    "prompt_version": "d4",
@@ -31696,12 +31697,13 @@
     "costly-per-call-judges-should-escalate-only-miscalibrated-cases",
     "escalation-bands-follow-a-user-fixed-disagreement-tolerance-not-hand-tuning",
     "escalation-bands-re-derive-from-live-long-tail-traffic-not-the-benchmark-distribution",
-    "escalation-bands-re-derive-from-stored-decisions-and-the-escalate-share"
+    "escalation-bands-re-derive-from-stored-decisions-and-the-escalate-share",
+    "per-slice-calibration-and-quarterly-re-validation-keep-the-escalation-band-honest"
    ],
-   "text": "An escalation band is the set of cases forwarded from a cheap calibrated decision model to a frontier judge in a cascade; it is derived from the team's disagreement tolerance and re-derived from live traffic and stored decisions, not hand-tuned.",
+   "text": "An escalation band is the set of cases a cheap judge forwards to a frontier judge, derived from the team's disagreement tolerance and re-derived from live traffic and stored probabilities.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages define it as cases forwarded from a cheap calibrated model to a frontier judge in a cascade, derived from disagreement tolerance and re-derived from live traffic/stored decisions, not hand-tuned."
+   "verifier_reason": "Passages define the band as cases a cheap judge forwards to a frontier judge, derived from disagreement tolerance and re-derived from live traffic and stored probabilities."
   },
   "escalation-bias": {
    "evidence_quote": "a CTO-directed escalation bias that most other models did not show",
@@ -41969,6 +41971,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages show GPT-4 as a judge and benchmark model, with accuracy, calibration and self-preference comparisons."
   },
+  "gpt-4-as-judge": {
+   "evidence_quote": "GPT-4-as-judge agrees with humans over 80% on average, but ranges from 86% agreement on coding to 36-44% on writing/humanities",
+   "generated_at": "2026-12-29T13:47:18-05:00",
+   "input_hash": "b23f6fe99e1c1a6e",
+   "model": "inkling-2-mini",
+   "name": "GPT-4-as-judge",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai",
+    "per-slice-calibration-and-quarterly-re-validation-keep-the-escalation-band-honest"
+   ],
+   "text": "GPT-4-as-judge is an LLM judge used to score outputs against human ratings; it agrees with humans over 80% on average but varies by slice.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe GPT-4-as-judge as an LLM judge agreeing with humans over 80% on average, varying by slice."
+  },
   "gpt-4-turbo": {
    "evidence_quote": "70B Llama-3 reached 0.88 and GPT-4 Turbo 0.87",
    "generated_at": "2026-12-10T16:40:58-05:00",
@@ -50739,8 +50757,8 @@
   },
   "judge-calibration": {
    "evidence_quote": "Judge calibration re-baselines on judge change, task-mix shift, or slice failure, not on a calendar.",
-   "generated_at": "2026-12-28T01:40:52-05:00",
-   "input_hash": "1ddea0af928dc1e0",
+   "generated_at": "2026-12-29T13:46:44-05:00",
+   "input_hash": "6e9ab89e71d06913",
    "model": "inkling-2-mini",
    "name": "judge calibration",
    "prompt_version": "d4",
@@ -50749,13 +50767,13 @@
     "judge-calibration-re-baselines-on-judge-change-task-mix-shift-or-slice-failure",
     "kappa-pass-lines-are-conventions-not-standards",
     "notes-on-ai-quality-drift-fairness-continuous-evaluation",
-    "notes-on-llm-agent-evals-graders-metrics-and-release-gates",
-    "notes-on-the-80-problem-why-getting-an-llm-system-to-works-in-demo-is-20-of-the-work"
+    "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai",
+    "notes-on-llm-agent-evals-graders-metrics-and-release-gates"
    ],
-   "text": "Judge calibration is the measurement of a judge against a standard, re-baselined when the judge, task mix, or slices change rather than on a calendar.",
+   "text": "Judge calibration is the check that an LLM judge agrees with human or gold judgments, re-measured when the judge, task mix, or slice changes rather than on a calendar.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe calibration as measuring a judge against a standard, re-baselined on judge change, task-mix shift, or slice failure, not on a calendar."
+   "verifier_reason": "Passages describe judge calibration as agreement with human/gold judgments, re-measured on judge change, task-mix shift, or slice failure, not calendar."
   },
   "judge-calibration-cadence": {
    "evidence_quote": "Judge calibration cadence (monthly, weekly for high-stakes)",
@@ -55524,6 +55542,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage identifies them as judges over a candidate pool and reports chance-level picking; type Method fits."
   },
+  "llm-vlm-judge": {
+   "evidence_quote": "Grading mixes deterministic rule checks, environment-state auditing of side effects, and an LLM/VLM judge for semantic checks.",
+   "generated_at": "2026-12-29T13:47:18-05:00",
+   "input_hash": "48349e7ee8457e02",
+   "model": "inkling-2-mini",
+   "name": "LLM/VLM judge",
+   "prompt_version": "d4",
+   "source_notes": [
+    "native-runtime-long-horizon-benchmarking-separates-capability-from-scaffold",
+    "notes-on-wildclawbench-a-benchmark-for-real-world-long-horizon-agent-evaluation"
+   ],
+   "text": "An LLM/VLM judge is a semantic-checking component in benchmark grading, used alongside deterministic rule checks and environment-state auditing of side effects.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe an LLM/VLM judge as a semantic-checking component in benchmark grading alongside deterministic checks and environment-state auditing."
+  },
   "llm-wiki": {
    "evidence_quote": "rather than retrieving raw documents at query time (RAG), the LLM incrementally reads, extracts, and integrates sources into a persistent, interlinked markdown wiki that is compiled once and kept current",
    "generated_at": "2026-12-28T01:44:13-05:00",
@@ -55653,6 +55687,23 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "lmsys-chatbot-arena": {
+   "candidate": "LMSYS Chatbot Arena is a dataset or benchmark used as a reference for Spearman correlation when evaluating judges and ranking methods.",
+   "evidence_quote": "lifting Spearman correlation with LMSYS Chatbot Arena from 0.94 to 0.98",
+   "generated_at": "2026-12-29T13:47:39-05:00",
+   "input_hash": "e8e2828737eea572",
+   "model": "inkling-2-mini",
+   "name": "LMSYS Chatbot Arena",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-judge-survives-a-ranking-only-after-controlled-order-swap-length-match-and-identity-mask",
+    "notes-on-llm-as-a-judge-bias-and-the-tests-that-catch-it-latenteval"
+   ],
+   "text": "",
+   "type": "Dataset",
+   "verdict": "unsupported",
+   "verifier_reason": "Passages support Spearman correlation reference and judge context, but do not mention ranking methods."
+  },
   "load-tools-on-demand": {
    "evidence_quote": "Load tools on demand, group tools into task-based sets, retire unused tools",
    "generated_at": "2026-12-10T15:43:44-05:00",
@@ -55712,6 +55763,38 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage says calibration answers whether the judge can be trusted with an answer, and approved local calibration gates release."
+  },
+  "local-search-tool": {
+   "evidence_quote": "add a local search tool over the wiki pages so the LLM can find affected pages without reading the whole index",
+   "generated_at": "2026-12-29T13:47:39-05:00",
+   "input_hash": "ebcf5fd98591e7a5",
+   "model": "inkling-2-mini",
+   "name": "local search tool",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-compiled-wiki-absorbs-source-changes-by-ingesting-the-new-version-and-editing-only-the",
+    "notes-on-karpathy-s-llm-wiki-pattern-when-compiled-knowledge-beats-rag"
+   ],
+   "text": "A local search tool is a software tool over wiki pages that lets an LLM find affected pages without reading the whole index.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passages state it is a tool over wiki pages letting the LLM find affected pages without reading the whole index."
+  },
+  "local-text-estimate": {
+   "evidence_quote": "The local text estimate remains the fallback for old conversations without the new metadata",
+   "generated_at": "2026-12-29T13:47:39-05:00",
+   "input_hash": "314ec012e297f4ff",
+   "model": "inkling-2-mini",
+   "name": "local text estimate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-compaction-trigger-needs-its-measurement-anchored-to-the-conversation-that-produced-it",
+    "notes-on-counting-the-prompt-the-model-actually-saw"
+   ],
+   "text": "A local text estimate is an approximate count of text used when the provider's reported input is unavailable, serving as a fallback for old conversations and an estimate of the next request rather than an exact count.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe it as an approximate text count, fallback for old conversations, and an estimate of the next request."
   },
   "local-traces": {
    "evidence_quote": "Local traces are a debugging aid, not the only record",
@@ -55817,6 +55900,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage lists logged cost among measures reported in the evaluation protocol for LLM tool-agent harnesses."
   },
+  "logged-query-flywheel": {
+   "evidence_quote": "sample production queries, cluster by intent, promote instructive failures into the golden set",
+   "generated_at": "2026-12-29T13:47:39-05:00",
+   "input_hash": "1c64d8f5f8bb1e6b",
+   "model": "inkling-2-mini",
+   "name": "logged-query flywheel",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-fingerprint-drift-trigger-needs-two-clocks-a-per-change-ci-gate-and-a-scheduled-full",
+    "notes-on-how-to-evaluate-a-rag-system-retrieval-metrics-generation-metrics-ci-gates"
+   ],
+   "text": "The logged-query flywheel is a pattern that samples production queries on a schedule, clusters failures by intent, and promotes instructive failures into the golden set so the suite grows toward real weak spots.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages state it samples production queries, clusters failures by intent, and promotes instructive failures into the golden set."
+  },
   "logging-invariant": {
    "evidence_quote": "model-visible means logged",
    "generated_at": "2026-12-10T08:48:38-05:00",
@@ -55868,19 +55967,36 @@
    "verifier_reason": "Passages describe logistic regression on activations as the probe classifier reaching high recall at low FPR."
   },
   "logistic-regression-model": {
-   "evidence_quote": "in a logistic regression model to predict hallucination",
-   "generated_at": "2026-12-05T01:40:24-05:00",
-   "input_hash": "d6900e7268eddb66",
+   "evidence_quote": "trained as a logistic regression model on the sufficiency label and self-rated confidence",
+   "generated_at": "2026-12-29T13:48:06-05:00",
+   "input_hash": "3eda6666d1296df1",
    "model": "inkling-2-mini",
    "name": "logistic regression model",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-deeper-insights-into-retrieval-augmented-generation-the-role-of-sufficient-context"
+    "notes-on-deeper-insights-into-retrieval-augmented-generation-the-role-of-sufficient-context",
+    "sufficiency-gates-not-relevance-scores-keep-grounded-agents-from-hallucinating"
    ],
-   "text": "A logistic regression model is a method used to predict hallucination by combining a sufficient-context label with a model's self-rated confidence.",
+   "text": "A logistic regression model is a method used to predict hallucination from the sufficiency label and self-rated confidence, supporting selective generation and coverage-accuracy abstention thresholds.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passage directly describes combining sufficient-context label with self-rated confidence in a logistic regression model to predict hallucination."
+   "verifier_reason": "Passages state it predicts hallucination from sufficiency label and self-rated confidence, enabling selective generation and coverage-accuracy abstention thresholds."
+  },
+  "logit-bias": {
+   "evidence_quote": "Logit bias needs both space-prefixed and non-prefixed token variants.",
+   "generated_at": "2026-12-29T13:48:06-05:00",
+   "input_hash": "d8089f5569c5d5cb",
+   "model": "inkling-2-mini",
+   "name": "logit bias",
+   "prompt_version": "d4",
+   "source_notes": [
+    "in-turn-diversity-scoring-catches-multi-persona-collapse-before-aggregates-move",
+    "notes-on-beyond-pink-elephants-multi-layer-defense-strategies-for-behavioral-control-in-multi"
+   ],
+   "text": "Logit bias is a technique used in multi-layer behavioral-control defenses; it needs both space-prefixed and non-prefixed token variants.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe logit bias as a layer in multi-layer behavioral-control defenses and state it needs space-prefixed and non-prefixed token variants."
   },
   "logit-margin": {
    "evidence_quote": "the margin is the snapshot guard",
@@ -56004,6 +56120,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage reports an evaluation showing long-horizon success improving from 92% to 100%."
   },
+  "long-pages": {
+   "evidence_quote": "Long pages hide contradictions.",
+   "generated_at": "2026-12-29T13:48:06-05:00",
+   "input_hash": "3517a808974042ca",
+   "model": "inkling-2-mini",
+   "name": "long pages",
+   "prompt_version": "d4",
+   "source_notes": [
+    "lint-keeps-an-agent-kept-wiki-honest-by-separating-defects-from-judgment-calls",
+    "notes-on-wiki-lint-dexio-clawhub"
+   ],
+   "text": "Long pages are wiki pages that grow until nobody reads them; they hide contradictions and are split past about 200 lines.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages say long pages grow until nobody reads them, hide contradictions, and should be split past about 200 lines."
+  },
   "long-running-agents": {
    "evidence_quote": "Checkpoints holding both graph state and pending approval state are what make long-running agents recoverable",
    "generated_at": "2026-12-28T05:43:25-05:00",
@@ -56066,6 +56198,22 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "longbench-v1": {
+   "evidence_quote": "pairwise LongBench v1 comparisons",
+   "generated_at": "2026-12-29T13:48:06-05:00",
+   "input_hash": "fd2d196b93d2ec67",
+   "model": "inkling-2-mini",
+   "name": "LongBench v1",
+   "prompt_version": "d4",
+   "source_notes": [
+    "amortized-synthesis-compaction-pays-off-only-when-one-corpus-is-queried-many-times",
+    "notes-on-arc-kv-amortizing-anchor-search-for-reconstruction-based-kv-cache-compaction"
+   ],
+   "text": "LongBench v1 is a benchmark used for pairwise comparisons and benchmark-retention rankings.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passages use LongBench v1 for pairwise comparisons and benchmark-retention rankings across methods."
+  },
   "longcat-flash-chat": {
    "evidence_quote": "LongCat-Flash-Chat scores pi=0.87 and beta=0.307",
    "generated_at": "2026-12-05T09:20:06-05:00",
@@ -56084,20 +56232,37 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe it as a model scored as an LLM judge with pi=0.87 and beta=0.307, high discriminability and heavy self-preference."
   },
+  "longjudgebench": {
+   "evidence_quote": "LongJudgeBench benchmarks LLM-as-a-judge reliability on long-form outputs.",
+   "generated_at": "2026-12-29T13:48:32-05:00",
+   "input_hash": "d897b9c24d5145ce",
+   "model": "inkling-2-mini",
+   "name": "LongJudgeBench",
+   "prompt_version": "d4",
+   "source_notes": [
+    "long-form-judge-reliability-hinges-on-explicit-evaluation-anchors-not-raw-accuracy",
+    "notes-on-benchmarking-llm-as-a-judge-for-long-form-output-evaluation"
+   ],
+   "text": "LongJudgeBench is a benchmark of LLM-as-a-judge reliability on long-form outputs, targeting outputs averaging 9,249.7 tokens across five scenarios and six datasets.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passages state it benchmarks LLM-as-a-judge reliability on long-form outputs, targeting outputs averaging 9,249.7 tokens across five scenarios and six datasets."
+  },
   "longmemeval": {
    "evidence_quote": "a conversational memory benchmark (LongMemEval)",
-   "generated_at": "2026-12-05T00:33:26-05:00",
-   "input_hash": "9173163f7f548774",
+   "generated_at": "2026-12-29T13:48:32-05:00",
+   "input_hash": "481fe37c34aabc79",
    "model": "inkling-2-mini",
    "name": "LongMemEval",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-beyond-memory-majority-latent-source-reasoning-for-multi-agent-memory-arbitration",
     "notes-on-context-rot-how-increasing-input-tokens-impacts-llm-performance"
    ],
-   "text": "LongMemEval is a conversational memory benchmark used to evaluate frontier and open-weights LLMs.",
+   "text": "LongMemEval is a conversational memory benchmark.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passage calls LongMemEval a conversational memory benchmark among evaluations of 18 frontier and open-weights LLMs."
+   "verifier_reason": "Passage explicitly calls LongMemEval a conversational memory benchmark."
   },
   "loo": {
    "evidence_quote": "Leave-One-Out (LOO) attribution serves as a reliable proxy",
@@ -56133,18 +56298,19 @@
   },
   "loop-detection": {
    "evidence_quote": "Loop detection works via max iterations, same-action repeats, progress tracking and wall-clock limits.",
-   "generated_at": "2026-12-10T15:44:06-05:00",
-   "input_hash": "c8d86bf5baa54569",
+   "generated_at": "2026-12-29T13:48:32-05:00",
+   "input_hash": "a4e9a5508ae7b104",
    "model": "inkling-2-mini",
    "name": "Loop detection",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering"
+    "notes-on-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering",
+    "notes-on-detecting-quality-regressions"
    ],
-   "text": "Loop detection is a safeguard for agents stuck in fast loops, working through max iterations, same-action repeats, progress tracking and wall-clock limits.",
+   "text": "Loop detection is a check for an agent stuck repeating the same action, working via max iterations, same-action repeats, progress tracking and wall-clock limits.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage describes loop detection as working via max iterations, same-action repeats, progress tracking and wall-clock limits for agents stuck in fast loops."
+   "verifier_reason": "Passages describe loop detection as catching an agent stuck repeating actions, working via max iterations, same-action repeats, progress tracking and wall-clock limits."
   },
   "loop-engineering": {
    "evidence_quote": "making each cycle reduce the distance between the current state and a desired state, in a representation where that distance is measurable",
@@ -56190,6 +56356,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage says loop traps recur and are countered with per-tool-call signatures in the episodic log and a hard stop rule."
+  },
+  "loopus": {
+   "evidence_quote": "Carry loops (Ouro, LoopUS) transmit the prompt only within the looped state",
+   "generated_at": "2026-12-29T13:48:32-05:00",
+   "input_hash": "da55ba44e135edb2",
+   "model": "inkling-2-mini",
+   "name": "LoopUS",
+   "prompt_version": "d4",
+   "source_notes": [
+    "looped-reasoning-needs-a-named-inspection-protocol-not-a-readable-trace",
+    "notes-on-monitoring-latent-reasoning-in-looped-language-models"
+   ],
+   "text": "LoopUS is a carry loop, a looped language model in which the prompt is transmitted only within the looped state.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passages identify LoopUS as a carry loop among looped LMs, transmitting the prompt only within the looped state."
   },
   "lora": {
    "evidence_quote": "a single shared LoRA adapter trained across many deliberately fine-tuned model organisms",
@@ -56650,6 +56832,22 @@
    "verdict": "rule_rejected",
    "verifier_reason": "rule: lists what the person or organization reported instead of saying what it is; verifier: Passage directly states Madhav Rao argues production drift detection is the primary eval and the offline suite is only its supporting cast."
   },
+  "madrigal": {
+   "evidence_quote": "production failures feed back into LangSmith datasets automatically",
+   "generated_at": "2026-12-29T13:48:53-05:00",
+   "input_hash": "55de5f568ced6a61",
+   "model": "inkling-2-mini",
+   "name": "Madrigal",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-madrigal-s-failures-as-eval-suites-pattern-and-how-flow-already-provides-the",
+    "structured-gate-rejections-turn-production-failures-into-calibrated-eval-cases"
+   ],
+   "text": "Madrigal is an organization whose \"Failures as Eval Suites\" pattern feeds production failures back into LangSmith eval datasets, growing the eval suite from real failures rather than synthetic scenarios.",
+   "type": "Organization",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe Madrigal Pharmaceuticals' pattern feeding production failures back into LangSmith datasets, growing the suite from real failures."
+  },
   "mae": {
    "evidence_quote": "High-Small settings achieved the lowest overall MAE for both GEPA (0.49) and Rubric Synthesis (0.47)",
    "generated_at": "2026-12-28T09:43:19-05:00",
@@ -56727,6 +56925,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage defines the loop as explicit process for trustworthiness with six drift checks plus structural and semantic review."
   },
+  "maj-64": {
+   "evidence_quote": "On held-out MATH-500 at step 20, the base model reaches 0.747 maj@64",
+   "generated_at": "2026-12-29T13:48:53-05:00",
+   "input_hash": "0516f9743e4994ed",
+   "model": "inkling-2-mini",
+   "name": "maj@64",
+   "prompt_version": "d4",
+   "source_notes": [
+    "error-coherence-not-error-rate-gates-whether-majority-vote-replaces-verification",
+    "notes-on-wrong-votes-right-gradients-why-majority-vote-rewards-track-verifiable-rl"
+   ],
+   "text": "maj@64 is a metric reported on MATH-500 for majority-vote accuracy, with values such as 0.747 for the base model, 0.772 after MV training and 0.845 after gold-reward training at step 20.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passages report maj@64 on held-out MATH-500 at step 20: 0.747 base, 0.772 MV training, 0.845 gold-reward training."
+  },
   "majority": {
    "evidence_quote": "sends every case three times and takes majority",
    "generated_at": "2026-12-05T15:39:52-05:00",
@@ -56741,6 +56955,22 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage describes repeated sampling of each case with majority result taken."
+  },
+  "majority-condition": {
+   "evidence_quote": "a majority condition with that same poison plus five paraphrases and one non-target document",
+   "generated_at": "2026-12-29T13:48:53-05:00",
+   "input_hash": "58d969f98d48abff",
+   "model": "inkling-2-mini",
+   "name": "majority condition",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages",
+    "repeated-poisoned-passages-flip-detection-direction-across-models"
+   ],
+   "text": "The majority condition is one of two fixed seven-document contexts in a poisoned-passage study, containing the poison plus five paraphrases and one non-target document; it bundles changes in poison prevalence, non-target count, context length, paraphrase share and scoring asymmetry.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages define it as one of two fixed seven-document contexts with poison plus five paraphrases and one non-target document, bundling five changes."
   },
   "majority-pass": {
    "evidence_quote": "non-deterministic cases run three trials with majority pass so sampling noise is not mistaken for regression",
@@ -56965,18 +57195,19 @@
   },
   "manifest": {
    "evidence_quote": "every modification lands in a manifest that names what it fixes and what it might harm",
-   "generated_at": "2026-12-10T21:49:24-05:00",
-   "input_hash": "be38ace6bba84955",
+   "generated_at": "2026-12-29T13:48:53-05:00",
+   "input_hash": "9ed2d1ed17a78f7c",
    "model": "inkling-2-mini",
    "name": "manifest",
    "prompt_version": "d4",
    "source_notes": [
-    "change-manifests-turn-harness-edits-into-verifiable-hypotheses"
+    "change-manifests-turn-harness-edits-into-verifiable-hypotheses",
+    "signing-protects-transit-not-the-extraction-upstream"
    ],
-   "text": "A manifest is a record written after each harness edit that names what a change fixes and what it might harm, recording the failure pattern, chosen component, expected fixes, possible regressions, and constraint strength.",
+   "text": "A manifest is a record written after each harness edit that names what the change fixes and what it might harm, recording the failure pattern, component choice, expected fixes and regressions, and constraint strength; in signed-manifest flows it is canonicalized and signed.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage describes post-edit manifest recording failure pattern, choice, expected fixes, regressions, constraint strength."
+   "verifier_reason": "Passages describe a post-edit record naming what it fixes/harms, failure pattern, component choice, expected fixes/regressions, constraint strength; signed flows canonicalize and sign it."
   },
   "manifest-backed-loop": {
    "evidence_quote": "a manifest-backed loop tells the team whether the measurement survived",
@@ -57087,6 +57318,22 @@
    "type": "Person",
    "verdict": "supported",
    "verifier_reason": "Passage identifies Mark Laursen and his synthesis of multi-agent research summarizing performance, failure, and coordination findings."
+  },
+  "markov-filter": {
+   "evidence_quote": "A Markov filter keeps four states (clean, exposed, drifted, exposed and drifted) and only moves forward",
+   "generated_at": "2026-12-29T13:49:19-05:00",
+   "input_hash": "81c2146e18a783dc",
+   "model": "inkling-2-mini",
+   "name": "Markov filter",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-readme-md-patronus-studio-wolf-defender-agent-trace-small-at-main",
+    "per-step-streaming-monitors-surface-in-session-drift-that-a-clean-final-answer-hides"
+   ],
+   "text": "A Markov filter is a method that reads an agent session step by step and reports exposure and drift, keeping four states (clean, exposed, drifted, exposed and drifted) and only moving forward so detections persist for the rest of the session.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe it as a method reading steps, reporting exposure/drift, keeping four states and moving only forward."
   },
   "mas": {
    "evidence_quote": "single-agent (SAS) versus multi-agent (MAS) LLM systems",
@@ -57223,6 +57470,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage states under matched quality labels alone shift scores bidirectionally even without naming any model."
   },
+  "material-changes": {
+   "evidence_quote": "Revalidation triggers follow material changes.",
+   "generated_at": "2026-12-29T13:49:19-05:00",
+   "input_hash": "2ee37bc601eb1afa",
+   "model": "inkling-2-mini",
+   "name": "material changes",
+   "prompt_version": "d4",
+   "source_notes": [
+    "approval-decays-silently-so-change-after-approval-routes-through-admit-hold-revalidate",
+    "notes-on-vital-a-framework-for-validating-agentic-ai-in-pharmaceutical-drug-development-and"
+   ],
+   "text": "Material changes are changes to an AI system's model, prompt, tool permissions, environment, data sources, cohort logic, analytical tools, orchestration, access permissions or intended use that trigger revalidation.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages list model, prompt, tool permissions, environment, data sources, cohort logic, analytical tools, orchestration, access permissions, intended use as revalidation triggers."
+  },
   "material-harm": {
    "evidence_quote": "Sample size should be planned around material harm, not case counts",
    "generated_at": "2026-12-08T19:30:08-05:00",
@@ -57254,6 +57517,22 @@
    "type": "Dataset",
    "verdict": "supported",
    "verifier_reason": "Passages describe MATH as a benchmark with difficulty levels 1-5 used to evaluate reasoning performance."
+  },
+  "math-500": {
+   "evidence_quote": "On held-out MATH-500 at step 20, the base model reaches 0.747 maj@64",
+   "generated_at": "2026-12-29T13:49:19-05:00",
+   "input_hash": "c92d76a3a624c5e5",
+   "model": "inkling-2-mini",
+   "name": "MATH-500",
+   "prompt_version": "d4",
+   "source_notes": [
+    "error-coherence-not-error-rate-gates-whether-majority-vote-replaces-verification",
+    "notes-on-wrong-votes-right-gradients-why-majority-vote-rewards-track-verifiable-rl"
+   ],
+   "text": "MATH-500 is a held-out math dataset used to evaluate majority-vote accuracy (maj@64), including level-5 problems.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe held-out MATH-500 used for maj@64 evaluation, including level-5 problems."
   },
   "math500": {
    "evidence_quote": "On MATH500, selective verification reaches 76.3% accuracy versus 75.5% for always verifying",
@@ -57534,6 +57813,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages state it reclaims space from stale calls before compaction, disabled by default (0), approximated as len/4 tokens."
+  },
+  "max_tokens": {
+   "evidence_quote": "the request's max_tokens caps that summary, so too low a limit cuts the summary off or drops it silently with no error",
+   "generated_at": "2026-12-29T13:49:19-05:00",
+   "input_hash": "c6ad3d0bd3658c86",
+   "model": "inkling-2-mini",
+   "name": "max_tokens",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-cache-breakpoint-at-the-system-prompt-boundary-holds-the-system-prompt-across-compaction",
+    "notes-on-compaction-at-a-token-threshold"
+   ],
+   "text": "max_tokens is the request limit that caps the compaction summary; if too low, the summary can be cut off or missing with no API error.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages state max_tokens caps the compaction summary; too low cuts it off or drops it silently with no error."
   },
   "max_tool_result_tokens": {
    "evidence_quote": "max_tool_result_tokens caps each result at a token budget (approximated as len/4, the ~4 characters per token rule of thumb)",
@@ -60470,6 +60765,23 @@
    "verdict": "supported",
    "verifier_reason": "Passage states the dbt-llm-evals model register makes ownership explicit: evals run as dbt models, so pipeline owner owns drift detection."
   },
+  "model-regression": {
+   "evidence_quote": "Model regression is loud (metric drop, red dashboard, someone paged); eval drift produces no alarm",
+   "generated_at": "2026-12-29T13:47:18-05:00",
+   "input_hash": "6fbfd9a79aa95632",
+   "model": "inkling-2-mini",
+   "name": "model regression",
+   "prompt_version": "d4",
+   "source_notes": [
+    "judge-drift-is-found-by-re-running-the-unchanged-calibration-set-not-by-the-headline",
+    "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai",
+    "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product"
+   ],
+   "text": "Model regression is a real degradation of the model, distinct from judge drift or eval drift, and is typically loud through metric drops, red dashboards, or pages.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages distinguish model regression from judge/eval drift and describe it as loud via metric drops, red dashboards, or pages."
+  },
   "model-routing": {
    "evidence_quote": "Model routing pays only when the price gap between cheap and frontier models covers the judge tax and the escalation rate stays low and measurable.",
    "generated_at": "2026-12-28T01:45:15-05:00",
@@ -61137,9 +61449,9 @@
    "verifier_reason": "Passage directly states MS Teams Graph calls return HTTP 200 with valid token and empty media list, leaving agent to process nothing."
   },
   "mt-bench": {
-   "evidence_quote": "Exact-match agreement overstates Cohen's kappa by 33 to 41 percentage points on MT-Bench",
-   "generated_at": "2026-12-28T01:45:40-05:00",
-   "input_hash": "648a971d1bf974ca",
+   "evidence_quote": "across Chatbot Arena, MT-Bench, and PandaLM",
+   "generated_at": "2026-12-29T13:46:44-05:00",
+   "input_hash": "ad0394adc38c5c42",
    "model": "inkling-2-mini",
    "name": "MT-Bench",
    "prompt_version": "d4",
@@ -61149,12 +61461,12 @@
     "judge-self-agreement-is-consistency-not-validity",
     "notes-on-dial-position-debiased-llm-judges-with-adaptive-human-preference-calibration",
     "notes-on-fix-llm-judge-consistency-for-engineers-mvvp-mlflow-mlflow",
-    "notes-on-llm-as-a-judge-fails-when-the-rubric-can-drift-selfship"
+    "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai"
    ],
-   "text": "MT-Bench is a benchmark used to evaluate LLM judges, where raw agreement is compared against Cohen's kappa.",
+   "text": "MT-Bench is a benchmark used to evaluate LLM judges and their agreement with humans across models.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages describe MT-Bench as a benchmark for LLM judges, comparing raw agreement with Cohen's kappa."
+   "verifier_reason": "Passages use MT-Bench as a benchmark for evaluating LLM judges, raw agreement vs kappa, and judge-human alignment across models."
   },
   "mujoco": {
    "evidence_quote": "MuJoCo lowest (16.2%)",
@@ -86997,9 +87309,9 @@
    "verifier_reason": "Passages use Spearman correlation to measure judge alignment with human evaluators and LMSYS Chatbot Arena preferences."
   },
   "spearman-rho": {
-   "evidence_quote": "Pass rate and mean reward rank models differently (Spearman rho=0.74)",
-   "generated_at": "2026-12-28T12:45:13-05:00",
-   "input_hash": "1cccf9eac2a7ee38",
+   "evidence_quote": "Spearman rho between per-case eval scores and per-case production grades over the trailing 14 days clears 0.7.",
+   "generated_at": "2026-12-29T13:46:44-05:00",
+   "input_hash": "815cfebb5e1df34f",
    "model": "inkling-2-mini",
    "name": "Spearman rho",
    "prompt_version": "d4",
@@ -87008,13 +87320,13 @@
     "notes-on-agent-eval-set-model-swap-trust-the-two-number-trust-card-before-you-read-the-bake-off",
     "notes-on-bayesjudge-uncertainty-aware-bayesian-meta-evaluation-of-human-and-llm-judgments",
     "notes-on-high-agreement-wrong-decisions-cimo-labs",
-    "notes-on-long-horizon-terminal-bench-testing-the-limits-of-agents-on-long-horizon-terminal-tasks",
-    "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations"
+    "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai",
+    "notes-on-long-horizon-terminal-bench-testing-the-limits-of-agents-on-long-horizon-terminal-tasks"
    ],
-   "text": "Spearman rho is a rank correlation metric used to measure how two scores or quantities order items similarly, such as pass rate versus mean reward or eval scores versus production grades.",
+   "text": "Spearman rho is a rank correlation used to compare scores, such as eval scores against production grades or judge ratings against human ratings.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages describe Spearman rho as a rank correlation between scores/quantities (pass rate vs mean reward, eval scores vs production grades, entropy vs voting entropy)."
+   "verifier_reason": "Passages use Spearman rho as a rank correlation comparing eval scores to production grades, judge ratings to human ratings, and model metrics."
   },
   "spec.md": {
    "evidence_quote": "a detailed spec.md (requirements, architecture, data models, testing strategy)",
@@ -100978,5 +101290,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-29T12:49:50-05:00"
+ "updated_at": "2026-12-29T13:49:46-05:00"
 }

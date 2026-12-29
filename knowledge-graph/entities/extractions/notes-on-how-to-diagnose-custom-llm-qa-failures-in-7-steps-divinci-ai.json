@@ -1,0 +1,183 @@
+{
+ "note": "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "7192786e79ad3a41",
+ "extracted_at": "2026-12-29T13:16:08-05:00",
+ "seconds": 539.6,
+ "chunks": 3,
+ "chunk_errors": [],
+ "completion_tokens_all": 8309,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "How to Diagnose Custom LLM QA Failures in 7 Steps",
+   "type": "Paper",
+   "quote": "How to Diagnose Custom LLM QA Failures in 7 Steps | Divinci AI"
+  },
+  {
+   "name": "Divinci AI",
+   "type": "Organization",
+   "quote": "How to Diagnose Custom LLM QA Failures in 7 Steps | Divinci AI"
+  },
+  {
+   "name": "diagnostic tree",
+   "type": "Method",
+   "quote": "A diagnostic tree for a QA alert that is not a model regression: six upstream checks run in cheap-to-expensive order before the model is ever looked at."
+  },
+  {
+   "name": "QA alert",
+   "type": "Concept",
+   "quote": "A diagnostic tree for a QA alert that is not a model regression"
+  },
+  {
+   "name": "eval-coverage gap",
+   "type": "Concept",
+   "quote": "The two biggest slices, eval-coverage gap and judge miscalibration, account for half of QA alerts, neither of them is a model problem."
+  },
+  {
+   "name": "judge miscalibration",
+   "type": "Concept",
+   "quote": "The two biggest slices, eval-coverage gap and judge miscalibration, account for half of QA alerts, neither of them is a model problem."
+  },
+  {
+   "name": "judge calibration",
+   "type": "Concept",
+   "quote": "Judge calibration is re-checked per slice, with Spearman rho against a small human-rated sample of 50 items"
+  },
+  {
+   "name": "Spearman rho",
+   "type": "Metric",
+   "quote": "Judge calibration is re-checked per slice, with Spearman rho against a small human-rated sample of 50 items"
+  },
+  {
+   "name": "human-rated sample",
+   "type": "Dataset",
+   "quote": "with Spearman rho against a small human-rated sample of 50 items"
+  },
+  {
+   "name": "quarterly re-validation cadence",
+   "type": "Concept",
+   "quote": "the quarterly re-validation cadence and traffic-shape trigger make the judge honest in production"
+  },
+  {
+   "name": "traffic-shape trigger",
+   "type": "Concept",
+   "quote": "the quarterly re-validation cadence and traffic-shape trigger make the judge honest in production"
+  },
+  {
+   "name": "QA failure alert",
+   "type": "Concept",
+   "quote": "A QA failure alert is a symptom, not a model regression."
+  },
+  {
+   "name": "model regression",
+   "type": "Concept",
+   "quote": "A QA failure alert is a symptom, not a model regression."
+  },
+  {
+   "name": "MT-Bench",
+   "type": "Dataset",
+   "quote": "MT-Bench variance hides slice-level judge failure."
+  },
+  {
+   "name": "GPT-4-as-judge",
+   "type": "Tool",
+   "quote": "GPT-4-as-judge agrees with humans over 80% on average, but ranges from 86% agreement on coding to 36-44% on writing/humanities"
+  },
+  {
+   "name": "agreement",
+   "type": "Metric",
+   "quote": "GPT-4-as-judge agrees with humans over 80% on average, but ranges from 86% agreement on coding to 36-44% on writing/humanities"
+  },
+  {
+   "name": "manifest SHA",
+   "type": "Concept",
+   "quote": "Each diagnostic step compares a manifest SHA (eval suite, prompt template, preprocessing, dataset, retrieval index) rather than model checkpoints"
+  },
+  {
+   "name": "model checkpoints",
+   "type": "Concept",
+   "quote": "Each diagnostic step compares a manifest SHA (eval suite, prompt template, preprocessing, dataset, retrieval index) rather than model checkpoints"
+  }
+ ],
+ "relations": [
+  {
+   "source": "How to Diagnose Custom LLM QA Failures in 7 Steps",
+   "relation": "proposed_by",
+   "target": "Divinci AI",
+   "quote": "How to Diagnose Custom LLM QA Failures in 7 Steps | Divinci AI",
+   "verifier": "supported",
+   "verifier_reason": "Title is attributed to Divinci AI via pipe separator."
+  },
+  {
+   "source": "judge calibration",
+   "relation": "measured_by",
+   "target": "Spearman rho",
+   "quote": "Judge calibration is re-checked per slice, with Spearman rho against a small human-rated sample of 50 items",
+   "verifier": "supported",
+   "verifier_reason": "Calibration is re-checked with Spearman rho."
+  },
+  {
+   "source": "judge calibration",
+   "relation": "evaluated_on",
+   "target": "human-rated sample",
+   "quote": "Judge calibration is re-checked per slice, with Spearman rho against a small human-rated sample of 50 items",
+   "verifier": "supported",
+   "verifier_reason": "Calibration is checked against a human-rated sample."
+  },
+  {
+   "source": "QA failure alert",
+   "relation": "contrasts_with",
+   "target": "model regression",
+   "quote": "A QA failure alert is a symptom, not a model regression.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts alert with model regression."
+  },
+  {
+   "source": "GPT-4-as-judge",
+   "relation": "measured_by",
+   "target": "agreement",
+   "quote": "GPT-4-as-judge agrees with humans over 80% on average, but ranges from 86% agreement on coding to 36-44% on writing/humanities",
+   "verifier": "supported",
+   "verifier_reason": "GPT-4-as-judge is described via agreement percentages."
+  },
+  {
+   "source": "manifest SHA",
+   "relation": "contrasts_with",
+   "target": "model checkpoints",
+   "quote": "Each diagnostic step compares a manifest SHA (eval suite, prompt template, preprocessing, dataset, retrieval index) rather than model checkpoints",
+   "verifier": "supported",
+   "verifier_reason": "Manifest SHA is compared rather than model checkpoints."
+  },
+  {
+   "source": "judge miscalibration",
+   "relation": "part_of",
+   "target": "QA alert",
+   "quote": "Two slices dominate QA alerts: eval coverage gap and judge miscalibration.",
+   "verifier": "supported",
+   "verifier_reason": "Judge miscalibration is listed as a QA alert slice."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "eval coverage gap",
+    "relation": "part_of",
+    "target": "QA alerts",
+    "quote": "Two slices dominate QA alerts: eval coverage gap and judge miscalibration."
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 23,
+  "relations": 9
+ },
+ "rejected_by_verifier": []
+}

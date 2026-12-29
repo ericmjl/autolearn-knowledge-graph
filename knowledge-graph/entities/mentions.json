@@ -7206,7 +7206,7 @@
   "type": "Method",
   "quote": "Chain-of-thought monitoring is far more effective than monitoring agent actions and outputs alone.",
   "id": "monitoring-agent-actions-and-outputs-alone",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-weak-monitor-can-watch-a-strong-model-if-training-never-pressures-the-trace",
@@ -7233,7 +7233,7 @@
   "type": "Concept",
   "quote": "Structural probes in the latent-and-energy monitoring evergreen catch proxy-reward divergence early that scalar KL cannot see",
   "id": "proxy-reward-divergence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-weak-monitor-can-watch-a-strong-model-if-training-never-pressures-the-trace",
@@ -7242,7 +7242,7 @@
   "type": "Method",
   "quote": "Structural probes in the latent-and-energy monitoring evergreen catch proxy-reward divergence early that scalar KL cannot see",
   "id": "structural-probes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-weak-monitor-can-watch-a-strong-model-if-training-never-pressures-the-trace",
@@ -7251,7 +7251,7 @@
   "type": "Metric",
   "quote": "Structural probes in the latent-and-energy monitoring evergreen catch proxy-reward divergence early that scalar KL cannot see",
   "id": "scalar-kl",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-weak-monitor-can-watch-a-strong-model-if-training-never-pressures-the-trace",
@@ -7269,7 +7269,7 @@
   "type": "Method",
   "quote": "Read-only detectors paired with unpressured traces are the pairing that keeps both layers honest.",
   "id": "read-only-detectors",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-weak-monitor-can-watch-a-strong-model-if-training-never-pressures-the-trace",
@@ -7278,7 +7278,7 @@
   "type": "Concept",
   "quote": "Read-only detectors paired with unpressured traces are the pairing that keeps both layers honest.",
   "id": "unpressured-traces",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-weekly-drift-cron-is-the-standing-floor-for-a-judge-audit",
@@ -86139,6 +86139,168 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai",
+  "kind": "source-note",
+  "surface": "How to Diagnose Custom LLM QA Failures in 7 Steps",
+  "type": "Paper",
+  "quote": "How to Diagnose Custom LLM QA Failures in 7 Steps | Divinci AI",
+  "id": "how-to-diagnose-custom-llm-qa-failures-in-7-steps",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai",
+  "kind": "source-note",
+  "surface": "Divinci AI",
+  "type": "Organization",
+  "quote": "How to Diagnose Custom LLM QA Failures in 7 Steps | Divinci AI",
+  "id": "divinci-ai",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai",
+  "kind": "source-note",
+  "surface": "diagnostic tree",
+  "type": "Method",
+  "quote": "A diagnostic tree for a QA alert that is not a model regression: six upstream checks run in cheap-to-expensive order before the model is ever looked at.",
+  "id": "diagnostic-tree",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai",
+  "kind": "source-note",
+  "surface": "QA alert",
+  "type": "Concept",
+  "quote": "A diagnostic tree for a QA alert that is not a model regression",
+  "id": "qa-alert",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai",
+  "kind": "source-note",
+  "surface": "eval-coverage gap",
+  "type": "Concept",
+  "quote": "The two biggest slices, eval-coverage gap and judge miscalibration, account for half of QA alerts, neither of them is a model problem.",
+  "id": "eval-coverage-gap",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai",
+  "kind": "source-note",
+  "surface": "judge miscalibration",
+  "type": "Concept",
+  "quote": "The two biggest slices, eval-coverage gap and judge miscalibration, account for half of QA alerts, neither of them is a model problem.",
+  "id": "judge-miscalibration",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai",
+  "kind": "source-note",
+  "surface": "judge calibration",
+  "type": "Concept",
+  "quote": "Judge calibration is re-checked per slice, with Spearman rho against a small human-rated sample of 50 items",
+  "id": "judge-calibration",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai",
+  "kind": "source-note",
+  "surface": "Spearman rho",
+  "type": "Metric",
+  "quote": "Judge calibration is re-checked per slice, with Spearman rho against a small human-rated sample of 50 items",
+  "id": "spearman-rho",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai",
+  "kind": "source-note",
+  "surface": "human-rated sample",
+  "type": "Dataset",
+  "quote": "with Spearman rho against a small human-rated sample of 50 items",
+  "id": "human-rated-sample",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai",
+  "kind": "source-note",
+  "surface": "quarterly re-validation cadence",
+  "type": "Concept",
+  "quote": "the quarterly re-validation cadence and traffic-shape trigger make the judge honest in production",
+  "id": "quarterly-re-validation-cadence",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai",
+  "kind": "source-note",
+  "surface": "traffic-shape trigger",
+  "type": "Concept",
+  "quote": "the quarterly re-validation cadence and traffic-shape trigger make the judge honest in production",
+  "id": "traffic-shape-trigger",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai",
+  "kind": "source-note",
+  "surface": "QA failure alert",
+  "type": "Concept",
+  "quote": "A QA failure alert is a symptom, not a model regression.",
+  "id": "qa-failure-alert",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai",
+  "kind": "source-note",
+  "surface": "model regression",
+  "type": "Concept",
+  "quote": "A QA failure alert is a symptom, not a model regression.",
+  "id": "model-regression",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai",
+  "kind": "source-note",
+  "surface": "MT-Bench",
+  "type": "Dataset",
+  "quote": "MT-Bench variance hides slice-level judge failure.",
+  "id": "mt-bench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai",
+  "kind": "source-note",
+  "surface": "GPT-4-as-judge",
+  "type": "Tool",
+  "quote": "GPT-4-as-judge agrees with humans over 80% on average, but ranges from 86% agreement on coding to 36-44% on writing/humanities",
+  "id": "gpt-4-as-judge",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai",
+  "kind": "source-note",
+  "surface": "agreement",
+  "type": "Metric",
+  "quote": "GPT-4-as-judge agrees with humans over 80% on average, but ranges from 86% agreement on coding to 36-44% on writing/humanities",
+  "id": "agreement",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai",
+  "kind": "source-note",
+  "surface": "manifest SHA",
+  "type": "Concept",
+  "quote": "Each diagnostic step compares a manifest SHA (eval suite, prompt template, preprocessing, dataset, retrieval index) rather than model checkpoints",
+  "id": "manifest-sha",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai",
+  "kind": "source-note",
+  "surface": "model checkpoints",
+  "type": "Concept",
+  "quote": "Each diagnostic step compares a manifest SHA (eval suite, prompt template, preprocessing, dataset, retrieval index) rather than model checkpoints",
+  "id": "model-checkpoints",
+  "how": "new"
+ },
+ {
   "note": "notes-on-how-to-evaluate-a-rag-system-retrieval-metrics-generation-metrics-ci-gates",
   "kind": "source-note",
   "surface": "RAG evaluation harness",
@@ -103110,7 +103272,7 @@
   "type": "Method",
   "quote": "Chain-of-thought monitoring beats monitoring agent actions and outputs alone.",
   "id": "monitoring-agent-actions-and-outputs-alone",
-  "how": "auto-merge string=0.91 cos=0.94"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitoring-reasoning-models-for-misbehavior-and-the-risks-of-promoting-obfuscation",
@@ -103164,7 +103326,7 @@
   "type": "Method",
   "quote": "Integrating CoT monitors into the reinforcement learning reward can produce more capable and more aligned agents in the low optimization regime.",
   "id": "cot-monitors",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitoring-reasoning-models-for-misbehavior-and-the-risks-of-promoting-obfuscation",
@@ -103173,7 +103335,7 @@
   "type": "Concept",
   "quote": "Integrating CoT monitors into the reinforcement learning reward can produce more capable and more aligned agents in the low optimization regime.",
   "id": "reinforcement-learning-reward",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitoring-reasoning-models-for-misbehavior-and-the-risks-of-promoting-obfuscation",
@@ -141838,6 +142000,105 @@
   "quote": "while evidence- and retrieval-state checks flag most of them",
   "id": "evidence--and-retrieval-state-checks",
   "how": "alias"
+ },
+ {
+  "note": "per-slice-calibration-and-quarterly-re-validation-keep-the-escalation-band-honest",
+  "kind": "evergreen",
+  "surface": "escalation band",
+  "type": "Concept",
+  "quote": "the escalation band, not the judge's average accuracy, decides what reaches the frontier",
+  "id": "escalation-band",
+  "how": "alias"
+ },
+ {
+  "note": "per-slice-calibration-and-quarterly-re-validation-keep-the-escalation-band-honest",
+  "kind": "evergreen",
+  "surface": "judge calibration",
+  "type": "Method",
+  "quote": "Judge calibration is measured per slice, not in aggregate: Spearman rho against 50 human-rated items on the failing slice",
+  "id": "judge-calibration",
+  "how": "alias"
+ },
+ {
+  "note": "per-slice-calibration-and-quarterly-re-validation-keep-the-escalation-band-honest",
+  "kind": "evergreen",
+  "surface": "Spearman rho",
+  "type": "Metric",
+  "quote": "Spearman rho against 50 human-rated items on the failing slice",
+  "id": "spearman-rho",
+  "how": "alias"
+ },
+ {
+  "note": "per-slice-calibration-and-quarterly-re-validation-keep-the-escalation-band-honest",
+  "kind": "evergreen",
+  "surface": "MT-Bench",
+  "type": "Dataset",
+  "quote": "The MT-Bench variance is the operating evidence",
+  "id": "mt-bench",
+  "how": "alias"
+ },
+ {
+  "note": "per-slice-calibration-and-quarterly-re-validation-keep-the-escalation-band-honest",
+  "kind": "evergreen",
+  "surface": "GPT-4-as-judge",
+  "type": "Tool",
+  "quote": "GPT-4-as-judge agrees with humans over 80% on average",
+  "id": "gpt-4-as-judge",
+  "how": "alias"
+ },
+ {
+  "note": "per-slice-calibration-and-quarterly-re-validation-keep-the-escalation-band-honest",
+  "kind": "evergreen",
+  "surface": "cheap judge",
+  "type": "Tool",
+  "quote": "the cheap judge is a filter: it grades every output and forwards only the miscalibrated band to a frontier model",
+  "id": "cheap-judge",
+  "how": "alias"
+ },
+ {
+  "note": "per-slice-calibration-and-quarterly-re-validation-keep-the-escalation-band-honest",
+  "kind": "evergreen",
+  "surface": "miscalibrated band",
+  "type": "Concept",
+  "quote": "the cheap judge is a filter: it grades every output and forwards only the miscalibrated band to a frontier model",
+  "id": "miscalibrated-band",
+  "how": "new"
+ },
+ {
+  "note": "per-slice-calibration-and-quarterly-re-validation-keep-the-escalation-band-honest",
+  "kind": "evergreen",
+  "surface": "re-validation",
+  "type": "Method",
+  "quote": "Re-validation runs at minimum every quarter",
+  "id": "re-validation",
+  "how": "alias"
+ },
+ {
+  "note": "per-slice-calibration-and-quarterly-re-validation-keep-the-escalation-band-honest",
+  "kind": "evergreen",
+  "surface": "traffic-shape change",
+  "type": "Concept",
+  "quote": "any meaningful traffic-shape change on a slice forces a benchmark re-check too",
+  "id": "traffic-shape-change",
+  "how": "new"
+ },
+ {
+  "note": "per-slice-calibration-and-quarterly-re-validation-keep-the-escalation-band-honest",
+  "kind": "evergreen",
+  "surface": "manifest-sha diffs",
+  "type": "Method",
+  "quote": "manifest-sha diffs for eval suite, prompt, preprocessing, dataset, and retrieval index before the model is ever touched",
+  "id": "manifest-sha-diffs",
+  "how": "new"
+ },
+ {
+  "note": "per-slice-calibration-and-quarterly-re-validation-keep-the-escalation-band-honest",
+  "kind": "evergreen",
+  "surface": "quarterly checks",
+  "type": "Method",
+  "quote": "Quarterly checks plus a traffic-shape trigger",
+  "id": "quarterly-checks",
+  "how": "new"
  },
  {
   "note": "per-slice-constraints-and-a-replayed-canary-keep-guardrail-thresholds-honest-in-production",

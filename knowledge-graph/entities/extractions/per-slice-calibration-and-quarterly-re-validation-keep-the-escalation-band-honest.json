@@ -1,0 +1,124 @@
+{
+ "note": "per-slice-calibration-and-quarterly-re-validation-keep-the-escalation-band-honest",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "74383a21f4972cf2",
+ "extracted_at": "2026-12-29T13:13:13-05:00",
+ "prompt_tokens": 1451,
+ "completion_tokens": 5913,
+ "reasoning_tokens": 4992,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 368.6,
+ "completion_tokens_all": 17913,
+ "entities": [
+  {
+   "name": "escalation band",
+   "type": "Concept",
+   "quote": "the escalation band, not the judge's average accuracy, decides what reaches the frontier"
+  },
+  {
+   "name": "judge calibration",
+   "type": "Method",
+   "quote": "Judge calibration is measured per slice, not in aggregate: Spearman rho against 50 human-rated items on the failing slice"
+  },
+  {
+   "name": "Spearman rho",
+   "type": "Metric",
+   "quote": "Spearman rho against 50 human-rated items on the failing slice"
+  },
+  {
+   "name": "MT-Bench",
+   "type": "Dataset",
+   "quote": "The MT-Bench variance is the operating evidence"
+  },
+  {
+   "name": "GPT-4-as-judge",
+   "type": "Tool",
+   "quote": "GPT-4-as-judge agrees with humans over 80% on average"
+  },
+  {
+   "name": "cheap judge",
+   "type": "Tool",
+   "quote": "the cheap judge is a filter: it grades every output and forwards only the miscalibrated band to a frontier model"
+  },
+  {
+   "name": "miscalibrated band",
+   "type": "Concept",
+   "quote": "the cheap judge is a filter: it grades every output and forwards only the miscalibrated band to a frontier model"
+  },
+  {
+   "name": "re-validation",
+   "type": "Method",
+   "quote": "Re-validation runs at minimum every quarter"
+  },
+  {
+   "name": "traffic-shape change",
+   "type": "Concept",
+   "quote": "any meaningful traffic-shape change on a slice forces a benchmark re-check too"
+  },
+  {
+   "name": "manifest-sha diffs",
+   "type": "Method",
+   "quote": "manifest-sha diffs for eval suite, prompt, preprocessing, dataset, and retrieval index before the model is ever touched"
+  },
+  {
+   "name": "quarterly checks",
+   "type": "Method",
+   "quote": "Quarterly checks plus a traffic-shape trigger"
+  }
+ ],
+ "relations": [
+  {
+   "source": "judge calibration",
+   "relation": "measured_by",
+   "target": "Spearman rho",
+   "quote": "Judge calibration is measured per slice, not in aggregate: Spearman rho against 50 human-rated items on the failing slice",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says judge calibration is measured via Spearman rho."
+  },
+  {
+   "source": "manifest-sha diffs",
+   "relation": "part_of",
+   "target": "quarterly checks",
+   "quote": "Quarterly checks plus a traffic-shape trigger, a per-slice Spearman rho below 0.4 that forces a re-baseline, and manifest-sha diffs for eval suite, prompt, preprocessing, dataset, and retrieval index before the model is ever touched.",
+   "verifier": "supported",
+   "verifier_reason": "Manifest-sha diffs are listed as part of the quarterly-check/trigger set."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "GPT-4-as-judge",
+   "relation": "evaluated_on",
+   "target": "MT-Bench",
+   "quote": "The MT-Bench variance is the operating evidence: GPT-4-as-judge agrees with humans over 80% on average",
+   "verifier": "co_mention",
+   "verifier_reason": "MT-Bench and GPT-4-as-judge are mentioned together, but no explicit evaluation on MT-Bench."
+  },
+  {
+   "source": "cheap judge",
+   "relation": "uses",
+   "target": "miscalibrated band",
+   "quote": "the cheap judge is a filter: it grades every output and forwards only the miscalibrated band to a frontier model",
+   "verifier": "co_mention",
+   "verifier_reason": "Cheap judge forwards the miscalibrated band; it does not use it as a tool/component."
+  },
+  {
+   "source": "re-validation",
+   "relation": "uses",
+   "target": "traffic-shape change",
+   "quote": "Re-validation runs at minimum every quarter, and the trigger is not the calendar alone: any meaningful traffic-shape change on a slice forces a benchmark re-check too",
+   "verifier": "co_mention",
+   "verifier_reason": "Traffic-shape change triggers re-validation; it is not used by it."
+  }
+ ]
+}

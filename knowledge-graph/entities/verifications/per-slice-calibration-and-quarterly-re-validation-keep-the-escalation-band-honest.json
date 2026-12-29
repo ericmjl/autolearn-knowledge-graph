@@ -1,0 +1,54 @@
+{
+ "note": "per-slice-calibration-and-quarterly-re-validation-keep-the-escalation-band-honest",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1084,
+ "completion_tokens": 1368,
+ "reasoning_tokens": 1136,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 30.2,
+ "completion_tokens_all": 1368,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "judge calibration",
+   "relation": "measured_by",
+   "target": "Spearman rho",
+   "verdict": "supported",
+   "reason": "Quote explicitly says judge calibration is measured via Spearman rho."
+  },
+  {
+   "id": 1,
+   "source": "GPT-4-as-judge",
+   "relation": "evaluated_on",
+   "target": "MT-Bench",
+   "verdict": "co_mention",
+   "reason": "MT-Bench and GPT-4-as-judge are mentioned together, but no explicit evaluation on MT-Bench."
+  },
+  {
+   "id": 2,
+   "source": "cheap judge",
+   "relation": "uses",
+   "target": "miscalibrated band",
+   "verdict": "co_mention",
+   "reason": "Cheap judge forwards the miscalibrated band; it does not use it as a tool/component."
+  },
+  {
+   "id": 3,
+   "source": "re-validation",
+   "relation": "uses",
+   "target": "traffic-shape change",
+   "verdict": "co_mention",
+   "reason": "Traffic-shape change triggers re-validation; it is not used by it."
+  },
+  {
+   "id": 4,
+   "source": "manifest-sha diffs",
+   "relation": "part_of",
+   "target": "quarterly checks",
+   "verdict": "supported",
+   "reason": "Manifest-sha diffs are listed as part of the quarterly-check/trigger set."
+  }
+ ]
+}

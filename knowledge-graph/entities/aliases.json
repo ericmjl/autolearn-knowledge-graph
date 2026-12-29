@@ -66858,6 +66858,108 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "how-to-diagnose-custom-llm-qa-failures-in-7-steps": {
+   "name": "How to Diagnose Custom LLM QA Failures in 7 Steps",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "divinci-ai": {
+   "name": "Divinci AI",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "diagnostic-tree": {
+   "name": "diagnostic tree",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "qa-alert": {
+   "name": "QA alert",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "eval-coverage-gap": {
+   "name": "eval-coverage gap",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "judge-miscalibration": {
+   "name": "judge miscalibration",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "human-rated-sample": {
+   "name": "human-rated sample",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "quarterly-re-validation-cadence": {
+   "name": "quarterly re-validation cadence",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "traffic-shape-trigger": {
+   "name": "traffic-shape trigger",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "qa-failure-alert": {
+   "name": "QA failure alert",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gpt-4-as-judge": {
+   "name": "GPT-4-as-judge",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "manifest-sha": {
+   "name": "manifest SHA",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "model-checkpoints": {
+   "name": "model checkpoints",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "miscalibrated-band": {
+   "name": "miscalibrated band",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "traffic-shape-change": {
+   "name": "traffic-shape change",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "manifest-sha-diffs": {
+   "name": "manifest-sha diffs",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "quarterly-checks": {
+   "name": "quarterly checks",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -103883,6 +103985,96 @@
    "string": 0.873,
    "cosine": 0.864,
    "note": "notes-on-monitoring-reasoning-models-for-misbehavior-and-the-risks-of-promoting-obfuscation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "QA alert",
+   "b": "late alert",
+   "b_id": "late-alert",
+   "string": 0.778,
+   "cosine": 0.75,
+   "note": "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "eval-coverage gap",
+   "b": "eval coverage",
+   "b_id": "eval-coverage",
+   "string": 0.867,
+   "cosine": 0.89,
+   "note": "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "judge miscalibration",
+   "b": "judge calibration",
+   "b_id": "judge-calibration",
+   "string": 0.919,
+   "cosine": 0.902,
+   "note": "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "human-rated sample",
+   "b": "human-scored sample",
+   "b_id": "human-scored-sample",
+   "string": 0.865,
+   "cosine": 0.917,
+   "note": "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "manifest SHA",
+   "b": "manifest",
+   "b_id": "manifest",
+   "string": 0.8,
+   "cosine": 0.841,
+   "note": "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "model checkpoints",
+   "b": "budget checkpoint",
+   "b_id": "budget-checkpoint",
+   "string": 0.788,
+   "cosine": 0.793,
+   "note": "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "miscalibrated band",
+   "b": "calibrated-bar",
+   "b_id": "calibrated-bar",
+   "string": 0.812,
+   "cosine": 0.779,
+   "note": "per-slice-calibration-and-quarterly-re-validation-keep-the-escalation-band-honest",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "traffic-shape change",
+   "b": "traffic-shape trigger",
+   "b_id": "traffic-shape-trigger",
+   "string": 0.78,
+   "cosine": 0.85,
+   "note": "per-slice-calibration-and-quarterly-re-validation-keep-the-escalation-band-honest",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "manifest-sha diffs",
+   "b": "manifest SHA",
+   "b_id": "manifest-sha",
+   "string": 0.828,
+   "cosine": 0.903,
+   "note": "per-slice-calibration-and-quarterly-re-validation-keep-the-escalation-band-honest",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

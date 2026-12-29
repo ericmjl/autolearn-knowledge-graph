@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1129,
+ "completion_tokens": 1030,
+ "reasoning_tokens": 771,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.3,
+ "completion_tokens_all": 1030,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "How to Diagnose Custom LLM QA Failures in 7 Steps",
+   "relation": "proposed_by",
+   "target": "Divinci AI",
+   "verdict": "supported",
+   "reason": "Title is attributed to Divinci AI via pipe separator."
+  },
+  {
+   "id": 1,
+   "source": "judge calibration",
+   "relation": "measured_by",
+   "target": "Spearman rho",
+   "verdict": "supported",
+   "reason": "Calibration is re-checked with Spearman rho."
+  },
+  {
+   "id": 2,
+   "source": "judge calibration",
+   "relation": "evaluated_on",
+   "target": "human-rated sample",
+   "verdict": "supported",
+   "reason": "Calibration is checked against a human-rated sample."
+  },
+  {
+   "id": 3,
+   "source": "QA failure alert",
+   "relation": "contrasts_with",
+   "target": "model regression",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts alert with model regression."
+  },
+  {
+   "id": 4,
+   "source": "GPT-4-as-judge",
+   "relation": "measured_by",
+   "target": "agreement",
+   "verdict": "supported",
+   "reason": "GPT-4-as-judge is described via agreement percentages."
+  },
+  {
+   "id": 5,
+   "source": "manifest SHA",
+   "relation": "contrasts_with",
+   "target": "model checkpoints",
+   "verdict": "supported",
+   "reason": "Manifest SHA is compared rather than model checkpoints."
+  },
+  {
+   "id": 6,
+   "source": "judge miscalibration",
+   "relation": "part_of",
+   "target": "QA alert",
+   "verdict": "supported",
+   "reason": "Judge miscalibration is listed as a QA alert slice."
+  }
+ ]
+}
