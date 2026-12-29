@@ -7173,6 +7173,114 @@
   "how": "alias"
  },
  {
+  "note": "a-weak-monitor-can-watch-a-strong-model-if-training-never-pressures-the-trace",
+  "kind": "evergreen",
+  "surface": "GPT-4o",
+  "type": "Tool",
+  "quote": "GPT-4o, weaker than o3-mini, can effectively monitor o3-mini for reward hacking in agentic coding environments.",
+  "id": "gpt-4o",
+  "how": "alias"
+ },
+ {
+  "note": "a-weak-monitor-can-watch-a-strong-model-if-training-never-pressures-the-trace",
+  "kind": "evergreen",
+  "surface": "o3-mini",
+  "type": "Tool",
+  "quote": "GPT-4o, weaker than o3-mini, can effectively monitor o3-mini for reward hacking in agentic coding environments.",
+  "id": "o3-mini",
+  "how": "alias"
+ },
+ {
+  "note": "a-weak-monitor-can-watch-a-strong-model-if-training-never-pressures-the-trace",
+  "kind": "evergreen",
+  "surface": "Chain-of-thought monitoring",
+  "type": "Method",
+  "quote": "Chain-of-thought monitoring is far more effective than monitoring agent actions and outputs alone.",
+  "id": "chain-of-thought-monitoring",
+  "how": "alias"
+ },
+ {
+  "note": "a-weak-monitor-can-watch-a-strong-model-if-training-never-pressures-the-trace",
+  "kind": "evergreen",
+  "surface": "monitoring agent actions and outputs alone",
+  "type": "Method",
+  "quote": "Chain-of-thought monitoring is far more effective than monitoring agent actions and outputs alone.",
+  "id": "monitoring-agent-actions-and-outputs-alone",
+  "how": "new"
+ },
+ {
+  "note": "a-weak-monitor-can-watch-a-strong-model-if-training-never-pressures-the-trace",
+  "kind": "evergreen",
+  "surface": "reward hacking",
+  "type": "Concept",
+  "quote": "GPT-4o, weaker than o3-mini, can effectively monitor o3-mini for reward hacking in agentic coding environments.",
+  "id": "reward-hacking",
+  "how": "alias"
+ },
+ {
+  "note": "a-weak-monitor-can-watch-a-strong-model-if-training-never-pressures-the-trace",
+  "kind": "evergreen",
+  "surface": "monitorability tax",
+  "type": "Concept",
+  "quote": "prescribing a monitorability tax keeps strong optimization pressure off the chain of thought itself.",
+  "id": "monitorability-tax",
+  "how": "alias"
+ },
+ {
+  "note": "a-weak-monitor-can-watch-a-strong-model-if-training-never-pressures-the-trace",
+  "kind": "evergreen",
+  "surface": "proxy-reward divergence",
+  "type": "Concept",
+  "quote": "Structural probes in the latent-and-energy monitoring evergreen catch proxy-reward divergence early that scalar KL cannot see",
+  "id": "proxy-reward-divergence",
+  "how": "new"
+ },
+ {
+  "note": "a-weak-monitor-can-watch-a-strong-model-if-training-never-pressures-the-trace",
+  "kind": "evergreen",
+  "surface": "structural probes",
+  "type": "Method",
+  "quote": "Structural probes in the latent-and-energy monitoring evergreen catch proxy-reward divergence early that scalar KL cannot see",
+  "id": "structural-probes",
+  "how": "new"
+ },
+ {
+  "note": "a-weak-monitor-can-watch-a-strong-model-if-training-never-pressures-the-trace",
+  "kind": "evergreen",
+  "surface": "scalar KL",
+  "type": "Metric",
+  "quote": "Structural probes in the latent-and-energy monitoring evergreen catch proxy-reward divergence early that scalar KL cannot see",
+  "id": "scalar-kl",
+  "how": "new"
+ },
+ {
+  "note": "a-weak-monitor-can-watch-a-strong-model-if-training-never-pressures-the-trace",
+  "kind": "evergreen",
+  "surface": "chain of thought",
+  "type": "Concept",
+  "quote": "A weaker LLM can watch a stronger reasoning model, as long as training never pressures the chain of thought.",
+  "id": "chain-of-thought-2",
+  "how": "alias"
+ },
+ {
+  "note": "a-weak-monitor-can-watch-a-strong-model-if-training-never-pressures-the-trace",
+  "kind": "evergreen",
+  "surface": "read-only detectors",
+  "type": "Method",
+  "quote": "Read-only detectors paired with unpressured traces are the pairing that keeps both layers honest.",
+  "id": "read-only-detectors",
+  "how": "new"
+ },
+ {
+  "note": "a-weak-monitor-can-watch-a-strong-model-if-training-never-pressures-the-trace",
+  "kind": "evergreen",
+  "surface": "unpressured traces",
+  "type": "Concept",
+  "quote": "Read-only detectors paired with unpressured traces are the pairing that keeps both layers honest.",
+  "id": "unpressured-traces",
+  "how": "new"
+ },
+ {
   "note": "a-weekly-drift-cron-is-the-standing-floor-for-a-judge-audit",
   "kind": "evergreen",
   "surface": "weekly drift cron",
@@ -73599,7 +73707,7 @@
   "type": "Organization",
   "quote": "DeepInspect argues that encrypted reasoning blocks require an enforcement decision on the HTTP request that carries prompt and response data.",
   "id": "deepinspect",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-encrypted-reasoning-blocks-need-request-path-policy",
@@ -73626,7 +73734,7 @@
   "type": "Concept",
   "quote": "DeepInspect argues that encrypted reasoning blocks require an enforcement decision on the HTTP request that carries prompt and response data.",
   "id": "http-request",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-encrypted-reasoning-blocks-need-request-path-policy",
@@ -73635,7 +73743,7 @@
   "type": "Dataset",
   "quote": "The authors of 'Stealing Reasoning Traces from Proprietary LLM APIs' reported on August 10, 2026 that encrypted reasoning blocks can be carried between sessions, users, and models in a provider family, based on 315,320 decoded blocks from public repositories.",
   "id": "public-repositories",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-encrypted-reasoning-blocks-need-request-path-policy",
@@ -73644,7 +73752,7 @@
   "type": "Concept",
   "quote": "The decoded blocks held 367 PII artifacts and 182 credentials.",
   "id": "pii-artifacts",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-encrypted-reasoning-blocks-need-request-path-policy",
@@ -73698,7 +73806,7 @@
   "type": "Concept",
   "quote": "The decision record should preserve identity, route, classification, policy version, outcome, and timestamp.",
   "id": "decision-record",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-encrypted-reasoning-is-still-agent-state",
@@ -102984,6 +103092,96 @@
   "type": "Concept",
   "quote": "using the same judge and prompt version as the offline suite",
   "id": "offline-suite",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-monitoring-reasoning-models-for-misbehavior-and-the-risks-of-promoting-obfuscation",
+  "kind": "source-note",
+  "surface": "Chain-of-thought monitoring",
+  "type": "Method",
+  "quote": "Chain-of-thought monitoring beats monitoring agent actions and outputs alone.",
+  "id": "chain-of-thought-monitoring",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-monitoring-reasoning-models-for-misbehavior-and-the-risks-of-promoting-obfuscation",
+  "kind": "source-note",
+  "surface": "monitoring agent actions and outputs",
+  "type": "Method",
+  "quote": "Chain-of-thought monitoring beats monitoring agent actions and outputs alone.",
+  "id": "monitoring-agent-actions-and-outputs-alone",
+  "how": "auto-merge string=0.91 cos=0.94"
+ },
+ {
+  "note": "notes-on-monitoring-reasoning-models-for-misbehavior-and-the-risks-of-promoting-obfuscation",
+  "kind": "source-note",
+  "surface": "reward hacking",
+  "type": "Concept",
+  "quote": "A LLM that observes the chain-of-thought reasoning can monitor a frontier reasoning model such as o3-mini for reward hacking in agentic coding environments.",
+  "id": "reward-hacking",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-monitoring-reasoning-models-for-misbehavior-and-the-risks-of-promoting-obfuscation",
+  "kind": "source-note",
+  "surface": "obfuscated reward hacking",
+  "type": "Concept",
+  "quote": "With too much optimization, agents learn obfuscated reward hacking, hiding their intent within the CoT while still exhibiting a significant rate of reward hacking.",
+  "id": "obfuscated-reward-hacking",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-monitoring-reasoning-models-for-misbehavior-and-the-risks-of-promoting-obfuscation",
+  "kind": "source-note",
+  "surface": "monitorability tax",
+  "type": "Concept",
+  "quote": "it may be necessary to pay a monitorability tax by not applying strong optimization pressures directly to the chain-of-thought.",
+  "id": "monitorability-tax",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-monitoring-reasoning-models-for-misbehavior-and-the-risks-of-promoting-obfuscation",
+  "kind": "source-note",
+  "surface": "GPT-4o",
+  "type": "Tool",
+  "quote": "A LLM weaker than o3-mini, namely GPT-4o, can effectively monitor a stronger model.",
+  "id": "gpt-4o",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-monitoring-reasoning-models-for-misbehavior-and-the-risks-of-promoting-obfuscation",
+  "kind": "source-note",
+  "surface": "o3-mini",
+  "type": "Tool",
+  "quote": "A LLM weaker than o3-mini, namely GPT-4o, can effectively monitor a stronger model.",
+  "id": "o3-mini",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-monitoring-reasoning-models-for-misbehavior-and-the-risks-of-promoting-obfuscation",
+  "kind": "source-note",
+  "surface": "CoT monitors",
+  "type": "Method",
+  "quote": "Integrating CoT monitors into the reinforcement learning reward can produce more capable and more aligned agents in the low optimization regime.",
+  "id": "cot-monitors",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-monitoring-reasoning-models-for-misbehavior-and-the-risks-of-promoting-obfuscation",
+  "kind": "source-note",
+  "surface": "reinforcement learning reward",
+  "type": "Concept",
+  "quote": "Integrating CoT monitors into the reinforcement learning reward can produce more capable and more aligned agents in the low optimization regime.",
+  "id": "reinforcement-learning-reward",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-monitoring-reasoning-models-for-misbehavior-and-the-risks-of-promoting-obfuscation",
+  "kind": "source-note",
+  "surface": "OpenAI",
+  "type": "Organization",
+  "quote": "OpenAI researchers show that a chain-of-thought (CoT) monitor can detect reward hacking in a frontier reasoning model",
+  "id": "openai",
   "how": "alias"
  },
  {
@@ -149910,7 +150108,7 @@
   "type": "Concept",
   "quote": "Request-path policy turns encrypted reasoning blocks into an auditable boundary.",
   "id": "request-path-policy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "request-path-policy-turns-encrypted-traces-into-an-auditable-boundary",

@@ -1,0 +1,46 @@
+{
+ "note": "a-weak-monitor-can-watch-a-strong-model-if-training-never-pressures-the-trace",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1000,
+ "completion_tokens": 761,
+ "reasoning_tokens": 571,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 25.4,
+ "completion_tokens_all": 761,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Chain-of-thought monitoring",
+   "relation": "contrasts_with",
+   "target": "monitoring agent actions and outputs alone",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts CoT monitoring as far more effective than monitoring actions/outputs alone."
+  },
+  {
+   "id": 1,
+   "source": "structural probes",
+   "relation": "contrasts_with",
+   "target": "scalar KL",
+   "verdict": "supported",
+   "reason": "Quote sets structural probes against scalar KL, noting probes catch what scalar KL cannot see."
+  },
+  {
+   "id": 2,
+   "source": "read-only detectors",
+   "relation": "depends_on",
+   "target": "unpressured traces",
+   "verdict": "co_mention",
+   "reason": "Quote mentions pairing of read-only detectors with unpressured traces but does not assert dependency."
+  },
+  {
+   "id": 3,
+   "source": "GPT-4o",
+   "relation": "contrasts_with",
+   "target": "o3-mini",
+   "verdict": "supported",
+   "reason": "Quote sets GPT-4o against o3-mini as weaker, while also noting monitoring use."
+  }
+ ]
+}

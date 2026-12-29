@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-monitoring-reasoning-models-for-misbehavior-and-the-risks-of-promoting-obfuscation",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 946,
+ "completion_tokens": 482,
+ "reasoning_tokens": 351,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.5,
+ "completion_tokens_all": 482,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Chain-of-thought monitoring",
+   "relation": "improves_on",
+   "target": "monitoring agent actions and outputs",
+   "verdict": "supported",
+   "reason": "Quote says CoT monitoring beats monitoring actions/outputs alone."
+  },
+  {
+   "id": 1,
+   "source": "GPT-4o",
+   "relation": "contrasts_with",
+   "target": "o3-mini",
+   "verdict": "supported",
+   "reason": "Quote sets GPT-4o as weaker than o3-mini, contrasting them."
+  },
+  {
+   "id": 2,
+   "source": "CoT monitors",
+   "relation": "part_of",
+   "target": "reinforcement learning reward",
+   "verdict": "supported",
+   "reason": "Quote says integrating CoT monitors into the RL reward."
+  }
+ ]
+}

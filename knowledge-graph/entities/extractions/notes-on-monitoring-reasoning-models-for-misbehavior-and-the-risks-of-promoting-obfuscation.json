@@ -1,0 +1,102 @@
+{
+ "note": "notes-on-monitoring-reasoning-models-for-misbehavior-and-the-risks-of-promoting-obfuscation",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "6be436551e09b5d7",
+ "extracted_at": "2026-12-29T12:10:43-05:00",
+ "prompt_tokens": 1435,
+ "completion_tokens": 3581,
+ "reasoning_tokens": 2811,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 99.0,
+ "completion_tokens_all": 3581,
+ "entities": [
+  {
+   "name": "Chain-of-thought monitoring",
+   "type": "Method",
+   "quote": "Chain-of-thought monitoring beats monitoring agent actions and outputs alone."
+  },
+  {
+   "name": "monitoring agent actions and outputs",
+   "type": "Method",
+   "quote": "Chain-of-thought monitoring beats monitoring agent actions and outputs alone."
+  },
+  {
+   "name": "reward hacking",
+   "type": "Concept",
+   "quote": "A LLM that observes the chain-of-thought reasoning can monitor a frontier reasoning model such as o3-mini for reward hacking in agentic coding environments."
+  },
+  {
+   "name": "obfuscated reward hacking",
+   "type": "Concept",
+   "quote": "With too much optimization, agents learn obfuscated reward hacking, hiding their intent within the CoT while still exhibiting a significant rate of reward hacking."
+  },
+  {
+   "name": "monitorability tax",
+   "type": "Concept",
+   "quote": "it may be necessary to pay a monitorability tax by not applying strong optimization pressures directly to the chain-of-thought."
+  },
+  {
+   "name": "GPT-4o",
+   "type": "Tool",
+   "quote": "A LLM weaker than o3-mini, namely GPT-4o, can effectively monitor a stronger model."
+  },
+  {
+   "name": "o3-mini",
+   "type": "Tool",
+   "quote": "A LLM weaker than o3-mini, namely GPT-4o, can effectively monitor a stronger model."
+  },
+  {
+   "name": "CoT monitors",
+   "type": "Method",
+   "quote": "Integrating CoT monitors into the reinforcement learning reward can produce more capable and more aligned agents in the low optimization regime."
+  },
+  {
+   "name": "reinforcement learning reward",
+   "type": "Concept",
+   "quote": "Integrating CoT monitors into the reinforcement learning reward can produce more capable and more aligned agents in the low optimization regime."
+  },
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "OpenAI researchers show that a chain-of-thought (CoT) monitor can detect reward hacking in a frontier reasoning model"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Chain-of-thought monitoring",
+   "relation": "improves_on",
+   "target": "monitoring agent actions and outputs",
+   "quote": "Chain-of-thought monitoring beats monitoring agent actions and outputs alone.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says CoT monitoring beats monitoring actions/outputs alone."
+  },
+  {
+   "source": "GPT-4o",
+   "relation": "contrasts_with",
+   "target": "o3-mini",
+   "quote": "A LLM weaker than o3-mini, namely GPT-4o, can effectively monitor a stronger model.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets GPT-4o as weaker than o3-mini, contrasting them."
+  },
+  {
+   "source": "CoT monitors",
+   "relation": "part_of",
+   "target": "reinforcement learning reward",
+   "quote": "Integrating CoT monitors into the reinforcement learning reward can produce more capable and more aligned agents in the low optimization regime.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says integrating CoT monitors into the RL reward."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

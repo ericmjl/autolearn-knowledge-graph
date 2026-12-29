@@ -1,0 +1,121 @@
+{
+ "note": "a-weak-monitor-can-watch-a-strong-model-if-training-never-pressures-the-trace",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ed59aa61940e0cd1",
+ "extracted_at": "2026-12-29T12:10:33-05:00",
+ "prompt_tokens": 1334,
+ "completion_tokens": 3885,
+ "reasoning_tokens": 2947,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 88.4,
+ "completion_tokens_all": 3885,
+ "entities": [
+  {
+   "name": "GPT-4o",
+   "type": "Tool",
+   "quote": "GPT-4o, weaker than o3-mini, can effectively monitor o3-mini for reward hacking in agentic coding environments."
+  },
+  {
+   "name": "o3-mini",
+   "type": "Tool",
+   "quote": "GPT-4o, weaker than o3-mini, can effectively monitor o3-mini for reward hacking in agentic coding environments."
+  },
+  {
+   "name": "Chain-of-thought monitoring",
+   "type": "Method",
+   "quote": "Chain-of-thought monitoring is far more effective than monitoring agent actions and outputs alone."
+  },
+  {
+   "name": "monitoring agent actions and outputs alone",
+   "type": "Method",
+   "quote": "Chain-of-thought monitoring is far more effective than monitoring agent actions and outputs alone."
+  },
+  {
+   "name": "reward hacking",
+   "type": "Concept",
+   "quote": "GPT-4o, weaker than o3-mini, can effectively monitor o3-mini for reward hacking in agentic coding environments."
+  },
+  {
+   "name": "monitorability tax",
+   "type": "Concept",
+   "quote": "prescribing a monitorability tax keeps strong optimization pressure off the chain of thought itself."
+  },
+  {
+   "name": "proxy-reward divergence",
+   "type": "Concept",
+   "quote": "Structural probes in the latent-and-energy monitoring evergreen catch proxy-reward divergence early that scalar KL cannot see"
+  },
+  {
+   "name": "structural probes",
+   "type": "Method",
+   "quote": "Structural probes in the latent-and-energy monitoring evergreen catch proxy-reward divergence early that scalar KL cannot see"
+  },
+  {
+   "name": "scalar KL",
+   "type": "Metric",
+   "quote": "Structural probes in the latent-and-energy monitoring evergreen catch proxy-reward divergence early that scalar KL cannot see"
+  },
+  {
+   "name": "chain of thought",
+   "type": "Concept",
+   "quote": "A weaker LLM can watch a stronger reasoning model, as long as training never pressures the chain of thought."
+  },
+  {
+   "name": "read-only detectors",
+   "type": "Method",
+   "quote": "Read-only detectors paired with unpressured traces are the pairing that keeps both layers honest."
+  },
+  {
+   "name": "unpressured traces",
+   "type": "Concept",
+   "quote": "Read-only detectors paired with unpressured traces are the pairing that keeps both layers honest."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Chain-of-thought monitoring",
+   "relation": "contrasts_with",
+   "target": "monitoring agent actions and outputs alone",
+   "quote": "Chain-of-thought monitoring is far more effective than monitoring agent actions and outputs alone.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts CoT monitoring as far more effective than monitoring actions/outputs alone."
+  },
+  {
+   "source": "structural probes",
+   "relation": "contrasts_with",
+   "target": "scalar KL",
+   "quote": "Structural probes in the latent-and-energy monitoring evergreen catch proxy-reward divergence early that scalar KL cannot see",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets structural probes against scalar KL, noting probes catch what scalar KL cannot see."
+  },
+  {
+   "source": "GPT-4o",
+   "relation": "contrasts_with",
+   "target": "o3-mini",
+   "quote": "GPT-4o, weaker than o3-mini, can effectively monitor o3-mini for reward hacking in agentic coding environments.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets GPT-4o against o3-mini as weaker, while also noting monitoring use."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "read-only detectors",
+   "relation": "depends_on",
+   "target": "unpressured traces",
+   "quote": "Read-only detectors paired with unpressured traces are the pairing that keeps both layers honest.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions pairing of read-only detectors with unpressured traces but does not assert dependency."
+  }
+ ]
+}

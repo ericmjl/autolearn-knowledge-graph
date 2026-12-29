@@ -66808,6 +66808,56 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "monitoring-agent-actions-and-outputs-alone": {
+   "name": "monitoring agent actions and outputs alone",
+   "type": "Method",
+   "aliases": [
+    "monitoring agent actions and outputs"
+   ],
+   "status": "auto"
+  },
+  "proxy-reward-divergence": {
+   "name": "proxy-reward divergence",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "structural-probes": {
+   "name": "structural probes",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "scalar-kl": {
+   "name": "scalar KL",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "read-only-detectors": {
+   "name": "read-only detectors",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "unpressured-traces": {
+   "name": "unpressured traces",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cot-monitors": {
+   "name": "CoT monitors",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reinforcement-learning-reward": {
+   "name": "reinforcement learning reward",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -103793,6 +103843,46 @@
    "string": 0.75,
    "cosine": 0.8,
    "note": "notes-on-encrypted-reasoning-blocks-need-request-path-policy",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "structural probes",
+   "b": "structural approach",
+   "b_id": "structural-approach",
+   "string": 0.769,
+   "cosine": 0.77,
+   "note": "a-weak-monitor-can-watch-a-strong-model-if-training-never-pressures-the-trace",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "read-only detectors",
+   "b": "Anomaly detectors",
+   "b_id": "anomaly-detectors",
+   "string": 0.765,
+   "cosine": 0.783,
+   "note": "a-weak-monitor-can-watch-a-strong-model-if-training-never-pressures-the-trace",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "CoT monitors",
+   "b": "CoT monitoring",
+   "b_id": "cot-monitoring",
+   "string": 0.88,
+   "cosine": 0.872,
+   "note": "notes-on-monitoring-reasoning-models-for-misbehavior-and-the-risks-of-promoting-obfuscation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "reinforcement learning reward",
+   "b": "reinforcement learning run",
+   "b_id": "reinforcement-learning-run",
+   "string": 0.873,
+   "cosine": 0.864,
+   "note": "notes-on-monitoring-reasoning-models-for-misbehavior-and-the-risks-of-promoting-obfuscation",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
