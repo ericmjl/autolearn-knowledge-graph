@@ -405,6 +405,7 @@
 - [[notes-on-bayesjudge-uncertainty-aware-bayesian-meta-evaluation-of-human-and-llm-judgments|BayesJudge: Uncertainty-Aware Bayesian Meta-Evaluation of Human and LLM Judgments]]
 - [[notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research|What makes harness design evaluation distinct from model capability evaluation? · research question answered from AI papers]]
 - [[notes-on-monitoring-reasoning-models-for-misbehavior-and-the-risks-of-promoting-obfuscation|Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation]]
+- [[notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai|How to Diagnose Custom LLM QA Failures in 7 Steps | Divinci AI]]
 
 ## Notes
 
@@ -845,6 +846,7 @@
 - [[hard-invariants-and-holdout-acceptance-cases-keep-a-gain-over-hurt-gate-honest|Hard invariants and holdout acceptance cases keep a gain-over-hurt gate honest]]
 - [[harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property|Harness evaluation is a conditional, per-pair measurement, not a model property]]
 - [[a-weak-monitor-can-watch-a-strong-model-if-training-never-pressures-the-trace|A weak monitor can watch a strong model, if training never pressures the trace]]
+- [[per-slice-calibration-and-quarterly-re-validation-keep-the-escalation-band-honest|Per-slice calibration and quarterly re-validation keep the escalation band honest]]
 
 ## Open questions
 

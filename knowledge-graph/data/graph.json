@@ -48097,6 +48097,73 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-weak-monitor-can-watch-a-strong-model-if-training-never-pressures-the-trace.md"
+    },
+    {
+      "id": "eval-coverage",
+      "type": "Concept",
+      "label": "Eval Coverage",
+      "created_at": "2026-12-29T18:06:20.856869Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "a-golden-set-detached-from-live-traffic-becomes-a-green-lie",
+        "closing-the-shadow-to-bench-loop-keeps-eval-coverage-current",
+        "notes-on-eval-overfitting-in-ai-agents-how-the-fix-and-retest-trap-kills-reliability",
+        "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
+        "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai",
+        "notes-on-the-golden-dataset-decay-problem-when-your-eval-set-becomes-a-liability-tianpan-co",
+        "per-slice-calibration-and-quarterly-re-validation-keep-the-escalation-band-honest",
+        "three-eval-loops-catch-three-different-failures-and-the-shadow-loop-owns-the-bench"
+      ]
+    },
+    {
+      "id": "raw-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai",
+      "type": "RawArticle",
+      "label": "How to Diagnose Custom LLM QA Failures in 7 Steps | Divinci AI",
+      "title": "How to Diagnose Custom LLM QA Failures in 7 Steps | Divinci AI",
+      "url": "https://divinci.ai/blog/how-to-diagnose-custom-llm-qa-failures-in-7-steps/",
+      "hash_sha256": "d1d338681d41a055",
+      "fetched_at": "2026-12-29T18:01:03Z",
+      "fetch_status": "ok",
+      "domain": "divinci.ai",
+      "path": "raw/how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai.md",
+      "created_at": "2026-12-29T18:06:20Z"
+    },
+    {
+      "id": "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai",
+      "type": "SourceNote",
+      "label": "Notes on: How to Diagnose Custom LLM QA Failures in 7 Steps | Divinci AI",
+      "title": "Notes on: How to Diagnose Custom LLM QA Failures in 7 Steps | Divinci AI",
+      "raw": "how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai",
+      "url": "https://divinci.ai/blog/how-to-diagnose-custom-llm-qa-failures-in-7-steps/",
+      "created_at": "2026-12-29T18:01:34Z",
+      "updated_at": "2026-12-29T18:01:34Z",
+      "path": "source-notes/notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai.md"
+    },
+    {
+      "id": "per-slice-calibration-and-quarterly-re-validation-keep-the-escalation-band-honest",
+      "type": "EvergreenNote",
+      "label": "Per-slice calibration and quarterly re-validation keep the escalation band honest",
+      "title": "Per-slice calibration and quarterly re-validation keep the escalation band honest",
+      "slug": "per-slice-calibration-and-quarterly-re-validation-keep-the-escalation-band-honest",
+      "inputs": [
+        "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai",
+        "costly-per-call-judges-should-escalate-only-miscalibrated-cases"
+      ],
+      "provenance_urls": [
+        "https://divinci.ai/blog/how-to-diagnose-custom-llm-qa-failures-in-7-steps/",
+        "https://trueiq.si/guides/llm-judge-model",
+        "https://eugeneyan.com/writing/evals/",
+        "https://galileo.ai/blog/llm-evaluation-step-by-step-guide",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502"
+      ],
+      "created_at": "2026-12-29T18:05:12Z",
+      "updated_at": "2026-12-29T18:05:12Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/per-slice-calibration-and-quarterly-re-validation-keep-the-escalation-band-honest.md"
     }
   ],
   "edges": [
@@ -73758,6 +73825,48 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-monitoring-reasoning-models-for-misbehavior-and-the-risks-of-promoting-obfuscation",
+      "target": "optimization-pressure",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-monitoring-reasoning-models-for-misbehavior-and-the-risks-of-promoting-obfuscation",
+      "target": "where-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-monitoring-reasoning-models-for-misbehavior-and-the-risks-of-promoting-obfuscation",
+      "target": "reasoning-models",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-monitoring-reasoning-models-for-misbehavior-and-the-risks-of-promoting-obfuscation",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-weak-monitor-can-watch-a-strong-model-if-training-never-pressures-the-trace",
+      "target": "optimization-pressure",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-weak-monitor-can-watch-a-strong-model-if-training-never-pressures-the-trace",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -75621,6 +75730,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-how-to-detect-evaluation-drift-in-llm-test-suites-before-your-scores-become-meaningless",
       "target": "raw-how-to-detect-evaluation-drift-in-llm-test-suites-before-your-scores-become-meaningless"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai",
+      "target": "raw-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai"
     },
     {
       "type": "SUMMARIZES",
@@ -85236,6 +85350,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "per-slice-calibration-and-quarterly-re-validation-keep-the-escalation-band-honest",
+      "target": "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "per-slice-calibration-and-quarterly-re-validation-keep-the-escalation-band-honest",
+      "target": "costly-per-call-judges-should-escalate-only-miscalibrated-cases"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "per-slice-constraints-and-a-replayed-canary-keep-guardrail-thresholds-honest-in-production",
       "target": "notes-on-calibrating-guardrail-thresholds-against-over-refusal"
     },
@@ -88962,43 +89086,71 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-monitoring-reasoning-models-for-misbehavior-and-the-risks-of-promoting-obfuscation",
-      "target": "optimization-pressure",
+      "source": "notes-on-eval-overfitting-in-ai-agents-how-the-fix-and-retest-trap-kills-reliability",
+      "target": "eval-coverage",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-monitoring-reasoning-models-for-misbehavior-and-the-risks-of-promoting-obfuscation",
-      "target": "where-agents",
+      "source": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
+      "target": "eval-coverage",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-monitoring-reasoning-models-for-misbehavior-and-the-risks-of-promoting-obfuscation",
-      "target": "reasoning-models",
+      "source": "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai",
+      "target": "eval-suite",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-monitoring-reasoning-models-for-misbehavior-and-the-risks-of-promoting-obfuscation",
-      "target": "chain-of-thought",
+      "source": "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai",
+      "target": "eval-coverage",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "a-weak-monitor-can-watch-a-strong-model-if-training-never-pressures-the-trace",
-      "target": "optimization-pressure",
+      "source": "notes-on-the-golden-dataset-decay-problem-when-your-eval-set-becomes-a-liability-tianpan-co",
+      "target": "eval-coverage",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "a-weak-monitor-can-watch-a-strong-model-if-training-never-pressures-the-trace",
-      "target": "chain-of-thought",
+      "source": "a-golden-set-detached-from-live-traffic-becomes-a-green-lie",
+      "target": "eval-coverage",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "closing-the-shadow-to-bench-loop-keeps-eval-coverage-current",
+      "target": "eval-coverage",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "per-slice-calibration-and-quarterly-re-validation-keep-the-escalation-band-honest",
+      "target": "eval-suite",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "per-slice-calibration-and-quarterly-re-validation-keep-the-escalation-band-honest",
+      "target": "eval-coverage",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "three-eval-loops-catch-three-different-failures-and-the-shadow-loop-owns-the-bench",
+      "target": "eval-coverage",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
