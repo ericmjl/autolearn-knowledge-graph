@@ -4052,6 +4052,13 @@
   "publication": "Make Your Agent",
   "date": "2026-11-19"
  },
+ "playing-the-long-game-adversarial-self-play-for-multi-turn-safety": {
+  "title": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety",
+  "url": "https://arxiv.org/html/2612.23707",
+  "authors": "Mickel Liu Affiliation FAIR",
+  "publication": "arXiv",
+  "date": "2026-12-15"
+ },
  "policy-graded-evaluation-of-coding-agents-agentpatterns-ai": {
   "title": "Policy-Graded Evaluation of Coding Agents — AgentPatterns.ai",
   "url": "https://agentpatterns.ai/verification/policy-graded-agent-evaluation/",
