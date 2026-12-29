@@ -147,6 +147,7 @@
 - [[notes-on-encrypted-ai-reasoning-was-portable-and-that-made-it-exposable|Encrypted AI Reasoning Was Portable—and That Made It Exposable]]
 - [[notes-on-gpt-6-astra-system-card-openai-deployment-safety-hub|GPT-6 Astra System Card - OpenAI Deployment Safety Hub]]
 - [[notes-on-flaky-tests-quarantine-with-an-expiry-not-a-retry|Flaky Tests: Quarantine With an Expiry, Not a Retry]]
+- [[notes-on-guard-explained-improve-agent-harnesses-without-hiding-regressions|GUARD Explained: Improve Agent Harnesses Without Hiding Regressions]]
 
 ## Notes
 

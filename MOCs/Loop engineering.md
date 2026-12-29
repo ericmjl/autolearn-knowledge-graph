@@ -222,6 +222,7 @@
 - [[notes-on-neo-autonomous-ml-engineer-c73a59|Neo — Autonomous ML Engineer]]
 - [[notes-on-drift-detection-in-production|Drift Detection in Production]]
 - [[notes-on-gateadapt-measurement-gated-admission-for-self-modifying-agent-harnesses|GateAdapt: Measurement-Gated Admission for Self-Modifying Agent Harnesses]]
+- [[notes-on-guard-explained-improve-agent-harnesses-without-hiding-regressions|GUARD Explained: Improve Agent Harnesses Without Hiding Regressions]]
 
 ## Notes
 
