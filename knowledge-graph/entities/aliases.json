@@ -2122,7 +2122,9 @@
   "llama-3.1-8b": {
    "name": "Llama-3.1-8B",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "Llama 3.1 8B"
+   ],
    "status": "auto"
   },
   "adaptive-width-depth-split": {
@@ -29841,7 +29843,9 @@
   "claude-opus-4.7": {
    "name": "Claude Opus 4.7",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "Claude Opus 4.1"
+   ],
    "status": "auto"
   },
   "grade-hallucination": {
@@ -54116,7 +54120,9 @@
   "sparse-autoencoders": {
    "name": "sparse autoencoders",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "sparse autoencoder"
+   ],
    "status": "auto"
   },
   "thought-communication-research": {
@@ -67052,6 +67058,48 @@
   "safemt-sft": {
    "name": "SafeMT-SFT",
    "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sae-probe": {
+   "name": "SAE probe",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "attention-probes": {
+   "name": "attention probes",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rakuten": {
+   "name": "Rakuten",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "raw-activation-probes": {
+   "name": "raw activation probes",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "frozen-sidecar": {
+   "name": "frozen-sidecar",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "random-forest-classifier": {
+   "name": "random-forest classifier",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "exact-match-coverage": {
+   "name": "exact-match coverage",
+   "type": "Metric",
    "aliases": [],
    "status": "auto"
   }
@@ -104209,6 +104257,56 @@
    "string": 0.957,
    "cosine": 0.781,
    "note": "notes-on-playing-the-long-game-adversarial-self-play-for-multi-turn-safety",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "SAE probe",
+   "b": "EFL probe",
+   "b_id": "efl-probe",
+   "string": 0.778,
+   "cosine": 0.782,
+   "note": "notes-on-deploying-interpretability-to-production-with-rakuten-sae-probes-for-pii-detection",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "attention probes",
+   "b": "activation probes",
+   "b_id": "activation-probes",
+   "string": 0.774,
+   "cosine": 0.812,
+   "note": "notes-on-deploying-interpretability-to-production-with-rakuten-sae-probes-for-pii-detection",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "raw activation probes",
+   "b": "activation probes",
+   "b_id": "activation-probes",
+   "string": 0.889,
+   "cosine": 0.901,
+   "note": "sae-probes-hold-recall-across-drift-only-with-a-frozen-chunked-sidecar",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "frozen-sidecar",
+   "b": "frozen suite",
+   "b_id": "frozen-suite",
+   "string": 0.769,
+   "cosine": 0.735,
+   "note": "sae-probes-hold-recall-across-drift-only-with-a-frozen-chunked-sidecar",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "exact-match coverage",
+   "b": "exact-match rate",
+   "b_id": "exact-match-rate",
+   "string": 0.833,
+   "cosine": 0.854,
+   "note": "sae-probes-hold-recall-across-drift-only-with-a-frozen-chunked-sidecar",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

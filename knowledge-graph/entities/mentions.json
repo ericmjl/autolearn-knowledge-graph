@@ -17961,7 +17961,7 @@
   "type": "Method",
   "quote": "Online self-play closes the multi-turn robustness gap",
   "id": "online-self-play",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "co-evolving-the-attacker-with-the-live-defender-closes-the-multi-turn-gap",
@@ -17970,7 +17970,7 @@
   "type": "Concept",
   "quote": "Online self-play closes the multi-turn robustness gap",
   "id": "multi-turn-robustness-gap",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "co-evolving-the-attacker-with-the-live-defender-closes-the-multi-turn-gap",
@@ -17979,7 +17979,7 @@
   "type": "Method",
   "quote": "In the PARRY source, the attacker is a low-rank adapter mounted on the defender's live weights",
   "id": "parry",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "co-evolving-the-attacker-with-the-live-defender-closes-the-multi-turn-gap",
@@ -17988,7 +17988,7 @@
   "type": "Method",
   "quote": "X-Teaming attack success rates fall 31 to 47 points with PARRY-Shared",
   "id": "parry-shared",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "co-evolving-the-attacker-with-the-live-defender-closes-the-multi-turn-gap",
@@ -18006,7 +18006,7 @@
   "type": "Tool",
   "quote": "The guard classifier feeds a discounted reward-to-go",
   "id": "guard-classifier",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "co-evolving-the-attacker-with-the-live-defender-closes-the-multi-turn-gap",
@@ -18015,7 +18015,7 @@
   "type": "Concept",
   "quote": "The guard classifier feeds a discounted reward-to-go",
   "id": "discounted-reward-to-go",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "co-evolving-the-attacker-with-the-live-defender-closes-the-multi-turn-gap",
@@ -18024,7 +18024,7 @@
   "type": "Dataset",
   "quote": "X-Teaming attack success rates fall 31 to 47 points with PARRY-Shared",
   "id": "x-teaming",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "co-evolving-the-attacker-with-the-live-defender-closes-the-multi-turn-gap",
@@ -18042,7 +18042,7 @@
   "type": "Metric",
   "quote": "WJB-OR never exceeds 1% on Qwen3-8B while the separate-adapter variant reaches 35% by step 300",
   "id": "wjb-or",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "co-evolving-the-attacker-with-the-live-defender-closes-the-multi-turn-gap",
@@ -18060,7 +18060,7 @@
   "type": "Method",
   "quote": "WJB-OR never exceeds 1% on Qwen3-8B while the separate-adapter variant reaches 35% by step 300",
   "id": "separate-adapter-variant",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "code-judge-audits-need-answer-rate-and-repeatability-not-accuracy-alone",
@@ -69282,6 +69282,69 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-deploying-interpretability-to-production-with-rakuten-sae-probes-for-pii-detection",
+  "kind": "source-note",
+  "surface": "SAE probe",
+  "type": "Method",
+  "quote": "SAE probes (probe classifiers over sparse autoencoder feature activations from a frozen Llama 3.1 8B sidecar)",
+  "id": "sae-probe",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-deploying-interpretability-to-production-with-rakuten-sae-probes-for-pii-detection",
+  "kind": "source-note",
+  "surface": "activation probes",
+  "type": "Method",
+  "quote": "SAE probes outperformed activation probes and attention probes on real production data",
+  "id": "activation-probes",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-deploying-interpretability-to-production-with-rakuten-sae-probes-for-pii-detection",
+  "kind": "source-note",
+  "surface": "attention probes",
+  "type": "Method",
+  "quote": "attention probes also faulted on OOD performance despite sweeps",
+  "id": "attention-probes",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-deploying-interpretability-to-production-with-rakuten-sae-probes-for-pii-detection",
+  "kind": "source-note",
+  "surface": "Llama 3.1 8B",
+  "type": "Tool",
+  "quote": "from a frozen Llama 3.1 8B sidecar",
+  "id": "llama-3.1-8b",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-deploying-interpretability-to-production-with-rakuten-sae-probes-for-pii-detection",
+  "kind": "source-note",
+  "surface": "Rakuten",
+  "type": "Organization",
+  "quote": "Rakuten deployed SAE probes for production guardrails",
+  "id": "rakuten",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-deploying-interpretability-to-production-with-rakuten-sae-probes-for-pii-detection",
+  "kind": "source-note",
+  "surface": "exact match",
+  "type": "Metric",
+  "quote": "The SAE probe matched the fine-tuned DeBERTa baseline on exact match",
+  "id": "exact-match",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-deploying-interpretability-to-production-with-rakuten-sae-probes-for-pii-detection",
+  "kind": "source-note",
+  "surface": "LLM-as-judge",
+  "type": "Method",
+  "quote": "ran 10-500x cheaper than LLM-as-judge setups (GPT-5 Mini and Claude Opus 4.1) with comparable accuracy",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-designing-effective-monitor-based-interventions-for-mitigating-reward-hacking-during-rl",
   "kind": "source-note",
   "surface": "Qwen3-4B",
@@ -109032,7 +109095,7 @@
   "type": "Method",
   "quote": "PARRY-Split's separate adapter on a frozen backbone incurs higher WJB-OR and FalseReject rates than PARRY-Shared",
   "id": "parry-split",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-playing-the-long-game-adversarial-self-play-for-multi-turn-safety",
@@ -109050,7 +109113,7 @@
   "type": "Method",
   "quote": "An attacker and a defender derived from the same language model are co-trained with multi-agent reinforcement learning",
   "id": "multi-agent-reinforcement-learning",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-playing-the-long-game-adversarial-self-play-for-multi-turn-safety",
@@ -109059,7 +109122,7 @@
   "type": "Tool",
   "quote": "Training rewards combine a turn-level guard classifier (Qwen3Guard-Gen-8B)",
   "id": "qwen3guard-gen-8b",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-playing-the-long-game-adversarial-self-play-for-multi-turn-safety",
@@ -109086,7 +109149,7 @@
   "type": "Metric",
   "quote": "PARRY-Shared lowers mean ASR@10 by 18 to 27 points versus the 1-turn ablation",
   "id": "asr-10",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-playing-the-long-game-adversarial-self-play-for-multi-turn-safety",
@@ -109104,7 +109167,7 @@
   "type": "Metric",
   "quote": "FalseReject rates lower on every backbone",
   "id": "falsereject",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-playing-the-long-game-adversarial-self-play-for-multi-turn-safety",
@@ -109113,7 +109176,7 @@
   "type": "Method",
   "quote": "SafeMT-SFT reduces attack success only by inducing severe over-refusal",
   "id": "safemt-sft",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-policy-graded-evaluation-of-coding-agents-agentpatterns-ai",
@@ -152566,6 +152629,105 @@
   "quote": "The pinner addresses rug-pull (changes after approval)",
   "id": "pinner",
   "how": "alias"
+ },
+ {
+  "note": "sae-probes-hold-recall-across-drift-only-with-a-frozen-chunked-sidecar",
+  "kind": "evergreen",
+  "surface": "SAE probe",
+  "type": "Method",
+  "quote": "SAE probes beat raw activation probes in format, length, and class-distribution shift",
+  "id": "sae-probe",
+  "how": "alias"
+ },
+ {
+  "note": "sae-probes-hold-recall-across-drift-only-with-a-frozen-chunked-sidecar",
+  "kind": "evergreen",
+  "surface": "raw activation probes",
+  "type": "Method",
+  "quote": "SAE probes beat raw activation probes in format, length, and class-distribution shift",
+  "id": "raw-activation-probes",
+  "how": "new"
+ },
+ {
+  "note": "sae-probes-hold-recall-across-drift-only-with-a-frozen-chunked-sidecar",
+  "kind": "evergreen",
+  "surface": "frozen-sidecar",
+  "type": "Method",
+  "quote": "The architecture from the Rakuten deployment is frozen-sidecar, chunked, and cheap",
+  "id": "frozen-sidecar",
+  "how": "new"
+ },
+ {
+  "note": "sae-probes-hold-recall-across-drift-only-with-a-frozen-chunked-sidecar",
+  "kind": "evergreen",
+  "surface": "Llama 3.1 8B",
+  "type": "Tool",
+  "quote": "a frozen Llama 3.1 8B sidecar runs in parallel with the primary model",
+  "id": "llama-3.1-8b",
+  "how": "alias"
+ },
+ {
+  "note": "sae-probes-hold-recall-across-drift-only-with-a-frozen-chunked-sidecar",
+  "kind": "evergreen",
+  "surface": "random-forest classifier",
+  "type": "Method",
+  "quote": "a random-forest classifier over sparse autoencoder feature activations predicts token-level PII",
+  "id": "random-forest-classifier",
+  "how": "new"
+ },
+ {
+  "note": "sae-probes-hold-recall-across-drift-only-with-a-frozen-chunked-sidecar",
+  "kind": "evergreen",
+  "surface": "sparse autoencoder",
+  "type": "Method",
+  "quote": "a random-forest classifier over sparse autoencoder feature activations predicts token-level PII",
+  "id": "sparse-autoencoders",
+  "how": "alias"
+ },
+ {
+  "note": "sae-probes-hold-recall-across-drift-only-with-a-frozen-chunked-sidecar",
+  "kind": "evergreen",
+  "surface": "DeBERTa",
+  "type": "Tool",
+  "quote": "the fine-tuned DeBERTa baseline on exact-match coverage",
+  "id": "deberta",
+  "how": "alias"
+ },
+ {
+  "note": "sae-probes-hold-recall-across-drift-only-with-a-frozen-chunked-sidecar",
+  "kind": "evergreen",
+  "surface": "GPT-5 Mini",
+  "type": "Tool",
+  "quote": "GPT-5 Mini and Claude Opus 4.1 guardrails",
+  "id": "gpt-5-mini",
+  "how": "alias"
+ },
+ {
+  "note": "sae-probes-hold-recall-across-drift-only-with-a-frozen-chunked-sidecar",
+  "kind": "evergreen",
+  "surface": "Claude Opus 4.1",
+  "type": "Tool",
+  "quote": "GPT-5 Mini and Claude Opus 4.1 guardrails",
+  "id": "claude-opus-4.7",
+  "how": "auto-merge string=0.93 cos=0.94"
+ },
+ {
+  "note": "sae-probes-hold-recall-across-drift-only-with-a-frozen-chunked-sidecar",
+  "kind": "evergreen",
+  "surface": "F1",
+  "type": "Metric",
+  "quote": "with F1 up from 51% to 96%",
+  "id": "f1",
+  "how": "alias"
+ },
+ {
+  "note": "sae-probes-hold-recall-across-drift-only-with-a-frozen-chunked-sidecar",
+  "kind": "evergreen",
+  "surface": "exact-match coverage",
+  "type": "Metric",
+  "quote": "on exact-match coverage",
+  "id": "exact-match-coverage",
+  "how": "new"
  },
  {
   "note": "safety-classifiers-fail-unattended-agents-need-a-real-sandbox",

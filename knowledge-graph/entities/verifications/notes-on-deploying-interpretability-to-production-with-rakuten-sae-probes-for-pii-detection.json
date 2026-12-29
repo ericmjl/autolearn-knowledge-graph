@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-deploying-interpretability-to-production-with-rakuten-sae-probes-for-pii-detection",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1083,
+ "completion_tokens": 783,
+ "reasoning_tokens": 530,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 21.2,
+ "completion_tokens_all": 783,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "SAE probe",
+   "relation": "uses",
+   "target": "Llama 3.1 8B",
+   "verdict": "supported",
+   "reason": "Quote says SAE probes are classifiers over activations from frozen Llama 3.1 8B."
+  },
+  {
+   "id": 1,
+   "source": "Rakuten",
+   "relation": "uses",
+   "target": "SAE probe",
+   "verdict": "supported",
+   "reason": "Rakuten deployed SAE probes for production guardrails."
+  },
+  {
+   "id": 2,
+   "source": "SAE probe",
+   "relation": "improves_on",
+   "target": "activation probes",
+   "verdict": "supported",
+   "reason": "SAE probes outperformed activation probes on real production data."
+  },
+  {
+   "id": 3,
+   "source": "SAE probe",
+   "relation": "improves_on",
+   "target": "attention probes",
+   "verdict": "supported",
+   "reason": "SAE probes outperformed attention probes on real production data."
+  },
+  {
+   "id": 4,
+   "source": "SAE probe",
+   "relation": "measured_by",
+   "target": "exact match",
+   "verdict": "supported",
+   "reason": "SAE probe matched baseline on exact match, indicating scoring by exact match."
+  },
+  {
+   "id": 5,
+   "source": "SAE probe",
+   "relation": "contrasts_with",
+   "target": "LLM-as-judge",
+   "verdict": "supported",
+   "reason": "SAE probe is set against LLM-as-judge setups as cheaper with comparable accuracy."
+  }
+ ]
+}

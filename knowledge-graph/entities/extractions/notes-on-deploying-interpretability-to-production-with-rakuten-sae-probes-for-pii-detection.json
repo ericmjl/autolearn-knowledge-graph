@@ -1,0 +1,115 @@
+{
+ "note": "notes-on-deploying-interpretability-to-production-with-rakuten-sae-probes-for-pii-detection",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "722bdd99a293054d",
+ "extracted_at": "2026-12-29T15:08:29-05:00",
+ "prompt_tokens": 1707,
+ "completion_tokens": 3831,
+ "reasoning_tokens": 3067,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 105.3,
+ "completion_tokens_all": 3831,
+ "entities": [
+  {
+   "name": "SAE probe",
+   "type": "Method",
+   "quote": "SAE probes (probe classifiers over sparse autoencoder feature activations from a frozen Llama 3.1 8B sidecar)"
+  },
+  {
+   "name": "activation probes",
+   "type": "Method",
+   "quote": "SAE probes outperformed activation probes and attention probes on real production data"
+  },
+  {
+   "name": "attention probes",
+   "type": "Method",
+   "quote": "attention probes also faulted on OOD performance despite sweeps"
+  },
+  {
+   "name": "Llama 3.1 8B",
+   "type": "Tool",
+   "quote": "from a frozen Llama 3.1 8B sidecar"
+  },
+  {
+   "name": "Rakuten",
+   "type": "Organization",
+   "quote": "Rakuten deployed SAE probes for production guardrails"
+  },
+  {
+   "name": "exact match",
+   "type": "Metric",
+   "quote": "The SAE probe matched the fine-tuned DeBERTa baseline on exact match"
+  },
+  {
+   "name": "LLM-as-judge",
+   "type": "Method",
+   "quote": "ran 10-500x cheaper than LLM-as-judge setups (GPT-5 Mini and Claude Opus 4.1) with comparable accuracy"
+  }
+ ],
+ "relations": [
+  {
+   "source": "SAE probe",
+   "relation": "uses",
+   "target": "Llama 3.1 8B",
+   "quote": "SAE probes (probe classifiers over sparse autoencoder feature activations from a frozen Llama 3.1 8B sidecar)",
+   "verifier": "supported",
+   "verifier_reason": "Quote says SAE probes are classifiers over activations from frozen Llama 3.1 8B.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Rakuten",
+   "relation": "uses",
+   "target": "SAE probe",
+   "quote": "Rakuten deployed SAE probes for production guardrails",
+   "verifier": "supported",
+   "verifier_reason": "Rakuten deployed SAE probes for production guardrails.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "SAE probe",
+   "relation": "improves_on",
+   "target": "activation probes",
+   "quote": "SAE probes outperformed activation probes and attention probes on real production data",
+   "verifier": "supported",
+   "verifier_reason": "SAE probes outperformed activation probes on real production data."
+  },
+  {
+   "source": "SAE probe",
+   "relation": "improves_on",
+   "target": "attention probes",
+   "quote": "SAE probes outperformed activation probes and attention probes on real production data",
+   "verifier": "supported",
+   "verifier_reason": "SAE probes outperformed attention probes on real production data."
+  },
+  {
+   "source": "SAE probe",
+   "relation": "measured_by",
+   "target": "exact match",
+   "quote": "The SAE probe matched the fine-tuned DeBERTa baseline on exact match",
+   "verifier": "supported",
+   "verifier_reason": "SAE probe matched baseline on exact match, indicating scoring by exact match."
+  },
+  {
+   "source": "SAE probe",
+   "relation": "contrasts_with",
+   "target": "LLM-as-judge",
+   "quote": "The SAE probe matched the fine-tuned DeBERTa baseline on exact match while slightly underperforming on partial match, and ran 10-500x cheaper than LLM-as-judge setups (GPT-5 Mini and Claude Opus 4.1) with comparable accuracy.",
+   "verifier": "supported",
+   "verifier_reason": "SAE probe is set against LLM-as-judge setups as cheaper with comparable accuracy."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 7,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

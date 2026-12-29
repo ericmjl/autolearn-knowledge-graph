@@ -1,0 +1,78 @@
+{
+ "note": "sae-probes-hold-recall-across-drift-only-with-a-frozen-chunked-sidecar",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1360,
+ "completion_tokens": 1025,
+ "reasoning_tokens": 716,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.8,
+ "completion_tokens_all": 1025,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "SAE probe",
+   "relation": "improves_on",
+   "target": "raw activation probes",
+   "verdict": "supported",
+   "reason": "Quote says SAE probes beat raw activation probes."
+  },
+  {
+   "id": 1,
+   "source": "random-forest classifier",
+   "relation": "uses",
+   "target": "sparse autoencoder",
+   "verdict": "supported",
+   "reason": "Classifier operates over sparse autoencoder feature activations."
+  },
+  {
+   "id": 2,
+   "source": "frozen-sidecar",
+   "relation": "uses",
+   "target": "Llama 3.1 8B",
+   "verdict": "supported",
+   "reason": "Frozen Llama 3.1 8B sidecar runs in parallel."
+  },
+  {
+   "id": 3,
+   "source": "SAE probe",
+   "relation": "measured_by",
+   "target": "F1",
+   "verdict": "supported",
+   "reason": "Quote reports F1 rising from 51% to 96%."
+  },
+  {
+   "id": 4,
+   "source": "SAE probe",
+   "relation": "measured_by",
+   "target": "exact-match coverage",
+   "verdict": "supported",
+   "reason": "Quote says SAE probe matched baseline on exact-match coverage."
+  },
+  {
+   "id": 5,
+   "source": "SAE probe",
+   "relation": "contrasts_with",
+   "target": "DeBERTa",
+   "verdict": "supported",
+   "reason": "Quote compares SAE probe against DeBERTa baseline."
+  },
+  {
+   "id": 6,
+   "source": "SAE probe",
+   "relation": "contrasts_with",
+   "target": "GPT-5 Mini",
+   "verdict": "supported",
+   "reason": "Quote contrasts SAE probe cost with GPT-5 Mini."
+  },
+  {
+   "id": 7,
+   "source": "SAE probe",
+   "relation": "contrasts_with",
+   "target": "Claude Opus 4.1",
+   "verdict": "supported",
+   "reason": "Quote contrasts SAE probe cost with Claude Opus 4.1."
+  }
+ ]
+}

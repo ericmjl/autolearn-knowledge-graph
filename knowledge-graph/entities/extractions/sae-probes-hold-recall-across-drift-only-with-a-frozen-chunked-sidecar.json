@@ -1,0 +1,151 @@
+{
+ "note": "sae-probes-hold-recall-across-drift-only-with-a-frozen-chunked-sidecar",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "731c5f2b93cf0967",
+ "extracted_at": "2026-12-29T15:09:23-05:00",
+ "prompt_tokens": 1604,
+ "completion_tokens": 5802,
+ "reasoning_tokens": 4556,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 159.3,
+ "completion_tokens_all": 5802,
+ "entities": [
+  {
+   "name": "SAE probe",
+   "type": "Method",
+   "quote": "SAE probes beat raw activation probes in format, length, and class-distribution shift"
+  },
+  {
+   "name": "raw activation probes",
+   "type": "Method",
+   "quote": "SAE probes beat raw activation probes in format, length, and class-distribution shift"
+  },
+  {
+   "name": "frozen-sidecar",
+   "type": "Method",
+   "quote": "The architecture from the Rakuten deployment is frozen-sidecar, chunked, and cheap"
+  },
+  {
+   "name": "Llama 3.1 8B",
+   "type": "Tool",
+   "quote": "a frozen Llama 3.1 8B sidecar runs in parallel with the primary model"
+  },
+  {
+   "name": "random-forest classifier",
+   "type": "Method",
+   "quote": "a random-forest classifier over sparse autoencoder feature activations predicts token-level PII"
+  },
+  {
+   "name": "sparse autoencoder",
+   "type": "Method",
+   "quote": "a random-forest classifier over sparse autoencoder feature activations predicts token-level PII"
+  },
+  {
+   "name": "DeBERTa",
+   "type": "Tool",
+   "quote": "the fine-tuned DeBERTa baseline on exact-match coverage"
+  },
+  {
+   "name": "GPT-5 Mini",
+   "type": "Tool",
+   "quote": "GPT-5 Mini and Claude Opus 4.1 guardrails"
+  },
+  {
+   "name": "Claude Opus 4.1",
+   "type": "Tool",
+   "quote": "GPT-5 Mini and Claude Opus 4.1 guardrails"
+  },
+  {
+   "name": "F1",
+   "type": "Metric",
+   "quote": "with F1 up from 51% to 96%"
+  },
+  {
+   "name": "exact-match coverage",
+   "type": "Metric",
+   "quote": "on exact-match coverage"
+  }
+ ],
+ "relations": [
+  {
+   "source": "SAE probe",
+   "relation": "improves_on",
+   "target": "raw activation probes",
+   "quote": "SAE probes beat raw activation probes in format, length, and class-distribution shift",
+   "verifier": "supported",
+   "verifier_reason": "Quote says SAE probes beat raw activation probes."
+  },
+  {
+   "source": "random-forest classifier",
+   "relation": "uses",
+   "target": "sparse autoencoder",
+   "quote": "a random-forest classifier over sparse autoencoder feature activations predicts token-level PII",
+   "verifier": "supported",
+   "verifier_reason": "Classifier operates over sparse autoencoder feature activations.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "frozen-sidecar",
+   "relation": "uses",
+   "target": "Llama 3.1 8B",
+   "quote": "The architecture from the Rakuten deployment is frozen-sidecar, chunked, and cheap: a frozen Llama 3.1 8B sidecar runs in parallel with the primary model",
+   "verifier": "supported",
+   "verifier_reason": "Frozen Llama 3.1 8B sidecar runs in parallel.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "SAE probe",
+   "relation": "measured_by",
+   "target": "F1",
+   "quote": "the SAE probe matched the fine-tuned DeBERTa baseline on exact-match coverage and nudged below it on partial match, with F1 up from 51% to 96% against the same model as a black-box judge",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports F1 rising from 51% to 96%."
+  },
+  {
+   "source": "SAE probe",
+   "relation": "measured_by",
+   "target": "exact-match coverage",
+   "quote": "the SAE probe matched the fine-tuned DeBERTa baseline on exact-match coverage and nudged below it on partial match, with F1 up from 51% to 96% against the same model as a black-box judge",
+   "verifier": "supported",
+   "verifier_reason": "Quote says SAE probe matched baseline on exact-match coverage."
+  },
+  {
+   "source": "SAE probe",
+   "relation": "contrasts_with",
+   "target": "DeBERTa",
+   "quote": "the SAE probe matched the fine-tuned DeBERTa baseline on exact-match coverage and nudged below it on partial match, with F1 up from 51% to 96% against the same model as a black-box judge",
+   "verifier": "supported",
+   "verifier_reason": "Quote compares SAE probe against DeBERTa baseline."
+  },
+  {
+   "source": "SAE probe",
+   "relation": "contrasts_with",
+   "target": "GPT-5 Mini",
+   "quote": "the SAE probe matched the fine-tuned DeBERTa baseline on exact-match coverage and nudged below it on partial match, with F1 up from 51% to 96% against the same model as a black-box judge, and ran 10-500x cheaper than GPT-5 Mini and Claude Opus 4.1 guardrails",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts SAE probe cost with GPT-5 Mini."
+  },
+  {
+   "source": "SAE probe",
+   "relation": "contrasts_with",
+   "target": "Claude Opus 4.1",
+   "quote": "the SAE probe matched the fine-tuned DeBERTa baseline on exact-match coverage and nudged below it on partial match, with F1 up from 51% to 96% against the same model as a black-box judge, and ran 10-500x cheaper than GPT-5 Mini and Claude Opus 4.1 guardrails",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts SAE probe cost with Claude Opus 4.1."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 8
+ },
+ "rejected_by_verifier": []
+}
