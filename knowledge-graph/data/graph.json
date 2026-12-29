@@ -48217,6 +48217,60 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/co-evolving-the-attacker-with-the-live-defender-closes-the-multi-turn-gap.md"
+    },
+    {
+      "id": "raw-deploying-interpretability-to-production-with-rakuten-sae-probes-for-pii-detection",
+      "type": "RawArticle",
+      "label": "Deploying Interpretability to Production with Rakuten: SAE Probes for PII Detection",
+      "title": "Deploying Interpretability to Production with Rakuten: SAE Probes for PII Detection",
+      "url": "https://www.goodfire.com/research/rakuten-sae-probes-for-pii-detection",
+      "hash_sha256": "5789422539881240",
+      "fetched_at": "2026-12-29T20:00:57Z",
+      "fetch_status": "ok",
+      "domain": "www.goodfire.com",
+      "path": "raw/deploying-interpretability-to-production-with-rakuten-sae-probes-for-pii-detection.md",
+      "created_at": "2026-12-29T20:06:00Z"
+    },
+    {
+      "id": "notes-on-deploying-interpretability-to-production-with-rakuten-sae-probes-for-pii-detection",
+      "type": "SourceNote",
+      "label": "Notes on: Deploying Interpretability to Production with Rakuten: SAE Probes for PII Detection",
+      "title": "Notes on: Deploying Interpretability to Production with Rakuten: SAE Probes for PII Detection",
+      "raw": "deploying-interpretability-to-production-with-rakuten-sae-probes-for-pii-detection",
+      "url": "https://www.goodfire.com/research/rakuten-sae-probes-for-pii-detection",
+      "created_at": "2026-12-29T20:01:24Z",
+      "updated_at": "2026-12-29T20:01:24Z",
+      "path": "source-notes/notes-on-deploying-interpretability-to-production-with-rakuten-sae-probes-for-pii-detection.md"
+    },
+    {
+      "id": "sae-probes-hold-recall-across-drift-only-with-a-frozen-chunked-sidecar",
+      "type": "EvergreenNote",
+      "label": "SAE probes hold recall across drift only with a frozen chunked sidecar",
+      "title": "SAE probes hold recall across drift only with a frozen chunked sidecar",
+      "slug": "sae-probes-hold-recall-across-drift-only-with-a-frozen-chunked-sidecar",
+      "inputs": [
+        "notes-on-deploying-interpretability-to-production-with-rakuten-sae-probes-for-pii-detection",
+        "probe-recall-collapses-under-sequence-length-drift-aggregation-architecture-is-the-fix"
+      ],
+      "provenance_urls": [
+        "https://www.goodfire.com/research/rakuten-sae-probes-for-pii-detection",
+        "https://learnmechinterp.com/topics/probes-in-production/",
+        "https://arxiv.org/html/2506.10805v1",
+        "https://openai.com/index/how-we-detect-frontier-model-misalignment/",
+        "https://arxiv.org/html/2609.19101v2",
+        "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://www.goodfire.com/research/reward-hacking-activation-monitors"
+      ],
+      "created_at": "2026-12-29T20:04:44Z",
+      "updated_at": "2026-12-29T20:04:44Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/sae-probes-hold-recall-across-drift-only-with-a-frozen-chunked-sidecar.md"
     }
   ],
   "edges": [
@@ -73990,6 +74044,20 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-playing-the-long-game-adversarial-self-play-for-multi-turn-safety",
+      "target": "attack-success",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "co-evolving-the-attacker-with-the-live-defender-closes-the-multi-turn-gap",
+      "target": "attack-success",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -75088,6 +75156,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-demystifying-evals-for-ai-agents",
       "target": "raw-demystifying-evals-for-ai-agents"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-deploying-interpretability-to-production-with-rakuten-sae-probes-for-pii-detection",
+      "target": "raw-deploying-interpretability-to-production-with-rakuten-sae-probes-for-pii-detection"
     },
     {
       "type": "SUMMARIZES",
@@ -86914,6 +86987,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "sae-probes-hold-recall-across-drift-only-with-a-frozen-chunked-sidecar",
+      "target": "notes-on-deploying-interpretability-to-production-with-rakuten-sae-probes-for-pii-detection"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "sae-probes-hold-recall-across-drift-only-with-a-frozen-chunked-sidecar",
+      "target": "probe-recall-collapses-under-sequence-length-drift-aggregation-architecture-is-the-fix"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "safety-classifiers-fail-unattended-agents-need-a-real-sandbox",
       "target": "notes-on-breaking-claude-code-opus-5-auto-mode"
     },
@@ -89224,15 +89307,36 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-playing-the-long-game-adversarial-self-play-for-multi-turn-safety",
-      "target": "attack-success",
+      "source": "notes-on-deploying-interpretability-to-production-with-rakuten-sae-probes-for-pii-detection",
+      "target": "lower-cost",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "co-evolving-the-attacker-with-the-live-defender-closes-the-multi-turn-gap",
-      "target": "attack-success",
+      "source": "notes-on-deploying-interpretability-to-production-with-rakuten-sae-probes-for-pii-detection",
+      "target": "guardrails",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-deploying-interpretability-to-production-with-rakuten-sae-probes-for-pii-detection",
+      "target": "context-length",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-deploying-interpretability-to-production-with-rakuten-sae-probes-for-pii-detection",
+      "target": "inference-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "sae-probes-hold-recall-across-drift-only-with-a-frozen-chunked-sidecar",
+      "target": "guardrails",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

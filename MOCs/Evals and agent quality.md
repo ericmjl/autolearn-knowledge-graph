@@ -406,6 +406,7 @@
 - [[notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research|What makes harness design evaluation distinct from model capability evaluation? · research question answered from AI papers]]
 - [[notes-on-monitoring-reasoning-models-for-misbehavior-and-the-risks-of-promoting-obfuscation|Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation]]
 - [[notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai|How to Diagnose Custom LLM QA Failures in 7 Steps | Divinci AI]]
+- [[notes-on-deploying-interpretability-to-production-with-rakuten-sae-probes-for-pii-detection|Deploying Interpretability to Production with Rakuten: SAE Probes for PII Detection]]
 
 ## Notes
 
