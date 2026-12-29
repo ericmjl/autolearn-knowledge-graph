@@ -853,6 +853,13 @@
   "publication": "TECHCOMMUNITY.MICROSOFT.COM",
   "date": "2026-07-08"
  },
+ "behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time": {
+  "title": "Behavioral Drift in AI Agents: The Invisible Risk That Grows Over Time",
+  "url": "https://trust.armalo.ai/blog/behavioral-drift-detection-ai-agents",
+  "authors": "Armalo Team",
+  "publication": "Armalo AI",
+  "date": "2025-12-29"
+ },
  "bench-benchmarking-ai-agents-for-the-real-world": {
   "title": "𝜏-Bench: Benchmarking AI agents for the real-world",
   "url": "https://sierra.ai/blog/benchmarking-ai-agents",
