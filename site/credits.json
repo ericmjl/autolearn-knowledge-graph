@@ -5914,6 +5914,13 @@
   "publication": "DEV Community",
   "date": "2026-10-13"
  },
+ "your-agent-passes-evals-and-fails-in-production-here-s-why-2026": {
+  "title": "Your Agent Passes Evals and Fails in Production. Here's Why. (2026)",
+  "url": "https://futureagi.com/blog/agent-passes-evals-fails-production-2026/",
+  "authors": "Rishav Hada",
+  "publication": "Future AGI",
+  "date": "2026-04-21"
+ },
  "your-agent-returned-200-and-did-nothing-detecting-silent-failures-with-token-counts": {
   "title": "Your Agent Returned 200 and Did Nothing: Detecting Silent Failures with Token Counts",
   "url": "https://dev.to/opsveritas/your-agent-returned-200-and-did-nothing-detecting-silent-failures-with-token-counts-1nc2",
