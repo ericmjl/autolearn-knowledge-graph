@@ -1,0 +1,86 @@
+{
+ "note": "co-evolving-the-attacker-with-the-live-defender-closes-the-multi-turn-gap",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1404,
+ "completion_tokens": 1737,
+ "reasoning_tokens": 1351,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 27.5,
+ "completion_tokens_all": 1737,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Online self-play",
+   "relation": "improves_on",
+   "target": "multi-turn robustness gap",
+   "verdict": "supported",
+   "reason": "Quote says online self-play closes the multi-turn robustness gap."
+  },
+  {
+   "id": 1,
+   "source": "PARRY",
+   "relation": "uses",
+   "target": "low-rank adapter",
+   "verdict": "supported",
+   "reason": "Quote says PARRY's attacker is a low-rank adapter mounted on defender weights."
+  },
+  {
+   "id": 2,
+   "source": "PARRY-Shared",
+   "relation": "evaluated_on",
+   "target": "X-Teaming",
+   "verdict": "supported",
+   "reason": "Quote reports X-Teaming attack success rates falling with PARRY-Shared."
+  },
+  {
+   "id": 3,
+   "source": "PARRY-Shared",
+   "relation": "measured_by",
+   "target": "attack success rates",
+   "verdict": "supported",
+   "reason": "Quote scores PARRY-Shared via X-Teaming attack success rates."
+  },
+  {
+   "id": 4,
+   "source": "PARRY-Shared",
+   "relation": "measured_by",
+   "target": "WJB-OR",
+   "verdict": "supported",
+   "reason": "Quote reports WJB-OR staying under 1% with PARRY-Shared."
+  },
+  {
+   "id": 5,
+   "source": "separate-adapter variant",
+   "relation": "measured_by",
+   "target": "WJB-OR",
+   "verdict": "supported",
+   "reason": "Quote contrasts separate-adapter variant reaching 35% WJB-OR by step 300."
+  },
+  {
+   "id": 6,
+   "source": "Qwen3-8B",
+   "relation": "measured_by",
+   "target": "WJB-OR",
+   "verdict": "supported",
+   "reason": "Quote states WJB-OR never exceeds 1% on Qwen3-8B."
+  },
+  {
+   "id": 7,
+   "source": "guard classifier",
+   "relation": "uses",
+   "target": "discounted reward-to-go",
+   "verdict": "wrong_direction",
+   "reason": "Quote says guard classifier feeds discounted reward-to-go, not uses it."
+  },
+  {
+   "id": 8,
+   "source": "PARRY-Shared",
+   "relation": "contrasts_with",
+   "target": "separate-adapter variant",
+   "verdict": "supported",
+   "reason": "Quote sets PARRY-Shared against separate-adapter variant with 'while'."
+  }
+ ]
+}

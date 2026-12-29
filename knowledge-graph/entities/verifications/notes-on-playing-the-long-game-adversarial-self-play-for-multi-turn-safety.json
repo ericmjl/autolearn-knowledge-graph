@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-playing-the-long-game-adversarial-self-play-for-multi-turn-safety",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1341,
+ "completion_tokens": 1035,
+ "reasoning_tokens": 693,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.9,
+ "completion_tokens_all": 1035,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "PARRY",
+   "relation": "uses",
+   "target": "multi-agent reinforcement learning",
+   "verdict": "supported",
+   "reason": "Quote says attacker and defender are co-trained with multi-agent reinforcement learning."
+  },
+  {
+   "id": 1,
+   "source": "PARRY-Shared",
+   "relation": "uses",
+   "target": "LoRA",
+   "verdict": "supported",
+   "reason": "Quote says PARRY-Shared mounts the attacker as a LoRA adapter."
+  },
+  {
+   "id": 2,
+   "source": "PARRY-Shared",
+   "relation": "evaluated_on",
+   "target": "X-Teaming",
+   "verdict": "supported",
+   "reason": "Quote says PARRY-Shared is tested against X-Teaming and cuts attack success."
+  },
+  {
+   "id": 3,
+   "source": "PARRY-Shared",
+   "relation": "measured_by",
+   "target": "ASR@10",
+   "verdict": "supported",
+   "reason": "Quote reports PARRY-Shared lowers mean ASR@10."
+  },
+  {
+   "id": 4,
+   "source": "PARRY-Shared",
+   "relation": "measured_by",
+   "target": "WJB-OR",
+   "verdict": "supported",
+   "reason": "Quote reports PARRY-Shared never exceeds 1% WJB-OR."
+  },
+  {
+   "id": 5,
+   "source": "PARRY-Shared",
+   "relation": "measured_by",
+   "target": "FalseReject",
+   "verdict": "supported",
+   "reason": "Quote reports FalseReject rates lower on every backbone."
+  },
+  {
+   "id": 6,
+   "source": "PARRY-Shared",
+   "relation": "contrasts_with",
+   "target": "PARRY-Split",
+   "verdict": "supported",
+   "reason": "Quote contrasts PARRY-Split's higher WJB-OR/FalseReject with PARRY-Shared."
+  },
+  {
+   "id": 7,
+   "source": "PARRY-Shared",
+   "relation": "contrasts_with",
+   "target": "SafeMT-SFT",
+   "verdict": "supported",
+   "reason": "Quote contrasts PARRY-Shared with SafeMT-SFT's over-refusal approach."
+  }
+ ]
+}

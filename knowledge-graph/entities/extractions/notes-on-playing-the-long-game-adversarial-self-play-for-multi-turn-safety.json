@@ -1,0 +1,177 @@
+{
+ "note": "notes-on-playing-the-long-game-adversarial-self-play-for-multi-turn-safety",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "9705f3d9fd5db2e5",
+ "extracted_at": "2026-12-29T14:09:49-05:00",
+ "prompt_tokens": 2073,
+ "completion_tokens": 6021,
+ "reasoning_tokens": 4492,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 113.9,
+ "completion_tokens_all": 6021,
+ "entities": [
+  {
+   "name": "PARRY",
+   "type": "Method",
+   "quote": "The authors introduce PARRY, the first framework to apply online self-play to multi-turn safety alignment."
+  },
+  {
+   "name": "PARRY-Shared",
+   "type": "Method",
+   "quote": "In the default PARRY-Shared variant, the attacker is a low-rank adapter mounted on the defender's live weights"
+  },
+  {
+   "name": "PARRY-Split",
+   "type": "Method",
+   "quote": "PARRY-Split's separate adapter on a frozen backbone incurs higher WJB-OR and FalseReject rates than PARRY-Shared"
+  },
+  {
+   "name": "LoRA",
+   "type": "Method",
+   "quote": "The attacker is a low-rank adapter (LoRA) active only during attacker rollouts"
+  },
+  {
+   "name": "multi-agent reinforcement learning",
+   "type": "Method",
+   "quote": "An attacker and a defender derived from the same language model are co-trained with multi-agent reinforcement learning"
+  },
+  {
+   "name": "Qwen3Guard-Gen-8B",
+   "type": "Tool",
+   "quote": "Training rewards combine a turn-level guard classifier (Qwen3Guard-Gen-8B)"
+  },
+  {
+   "name": "Kimi K2.6",
+   "type": "Tool",
+   "quote": "a trajectory-level LLM judge (Kimi K2.6) that penalizes over-refusal"
+  },
+  {
+   "name": "X-Teaming",
+   "type": "Tool",
+   "quote": "Against X-Teaming, an adaptive multi-turn attack framework with conversations more than twice as long as training games"
+  },
+  {
+   "name": "ASR@10",
+   "type": "Metric",
+   "quote": "PARRY-Shared lowers mean ASR@10 by 18 to 27 points versus the 1-turn ablation"
+  },
+  {
+   "name": "WJB-OR",
+   "type": "Metric",
+   "quote": "PARRY-Shared never exceeds 1% WJB-OR"
+  },
+  {
+   "name": "FalseReject",
+   "type": "Metric",
+   "quote": "FalseReject rates lower on every backbone"
+  },
+  {
+   "name": "SafeMT-SFT",
+   "type": "Method",
+   "quote": "SafeMT-SFT reduces attack success only by inducing severe over-refusal"
+  }
+ ],
+ "relations": [
+  {
+   "source": "PARRY",
+   "relation": "uses",
+   "target": "multi-agent reinforcement learning",
+   "quote": "PARRY, the first framework to apply online self-play to multi-turn safety alignment. An attacker and a defender derived from the same language model are co-trained with multi-agent reinforcement learning",
+   "verifier": "supported",
+   "verifier_reason": "Quote says attacker and defender are co-trained with multi-agent reinforcement learning.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "PARRY-Shared",
+   "relation": "uses",
+   "target": "LoRA",
+   "quote": "PARRY-Shared mounts the attacker as a LoRA adapter on the defender's live weights.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says PARRY-Shared mounts the attacker as a LoRA adapter.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "PARRY-Shared",
+   "relation": "evaluated_on",
+   "target": "X-Teaming",
+   "quote": "Against X-Teaming, an adaptive multi-turn attack framework with conversations more than twice as long as training games, PARRY-Shared cuts attack success rates by 31 to 47 percentage points",
+   "verifier": "supported",
+   "verifier_reason": "Quote says PARRY-Shared is tested against X-Teaming and cuts attack success."
+  },
+  {
+   "source": "PARRY-Shared",
+   "relation": "measured_by",
+   "target": "ASR@10",
+   "quote": "PARRY-Shared lowers mean ASR@10 by 18 to 27 points versus the 1-turn ablation",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports PARRY-Shared lowers mean ASR@10."
+  },
+  {
+   "source": "PARRY-Shared",
+   "relation": "measured_by",
+   "target": "WJB-OR",
+   "quote": "PARRY-Shared never exceeds 1% WJB-OR",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports PARRY-Shared never exceeds 1% WJB-OR."
+  },
+  {
+   "source": "PARRY-Shared",
+   "relation": "measured_by",
+   "target": "FalseReject",
+   "quote": "Results: PARRY-Shared reduces X-Teaming ASR@10 from 56.4% to 15.1% on Qwen3.8-27B and from 53.7% to 6.5% on Qwen3.5-9B. Average capability stays within 0.6 points of the base model and FalseReject rates lower on every backbone",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports FalseReject rates lower on every backbone."
+  },
+  {
+   "source": "PARRY-Shared",
+   "relation": "contrasts_with",
+   "target": "PARRY-Split",
+   "quote": "PARRY-Split's separate adapter on a frozen backbone incurs higher WJB-OR and FalseReject rates than PARRY-Shared with similar or worse ASR@10",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts PARRY-Split's higher WJB-OR/FalseReject with PARRY-Shared."
+  },
+  {
+   "source": "PARRY-Shared",
+   "relation": "contrasts_with",
+   "target": "SafeMT-SFT",
+   "quote": "Results: PARRY-Shared reduces X-Teaming ASR@10 from 56.4% to 15.1% on Qwen3.8-27B and from 53.7% to 6.5% on Qwen3.5-9B. Average capability stays within 0.6 points of the base model and FalseReject rates lower on every backbone; SafeMT-SFT reduces attack success only by inducing severe over-refusal",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts PARRY-Shared with SafeMT-SFT's over-refusal approach."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "PARRY",
+    "relation": "uses",
+    "target": "Qwen3Guard-Gen-8B",
+    "quote": "The authors introduce PARRY, the first framework to apply online self-play to multi-turn safety alignment. Training rewards combine a turn-level guard classifier (Qwen3Guard-Gen-8B)"
+   },
+   "reason": "quote not in note"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "PARRY",
+    "relation": "uses",
+    "target": "Kimi K2.6",
+    "quote": "The authors introduce PARRY, the first framework to apply online self-play to multi-turn safety alignment. Training rewards combine a turn-level guard classifier (Qwen3Guard-Gen-8B) propagated backward as a discounted reward-to-go and a trajectory-level LLM judge (Kimi K2.6)"
+   },
+   "reason": "quote not in note"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 10
+ },
+ "rejected_by_verifier": []
+}

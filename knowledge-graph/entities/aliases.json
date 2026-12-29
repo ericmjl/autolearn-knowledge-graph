@@ -6765,7 +6765,9 @@
   "attack-success-rate": {
    "name": "attack success rate",
    "type": "Metric",
-   "aliases": [],
+   "aliases": [
+    "attack success rates"
+   ],
    "status": "auto"
   },
   "instructrag": {
@@ -24419,7 +24421,9 @@
   "low-rank-adapters": {
    "name": "low-rank adapters",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "low-rank adapter"
+   ],
    "status": "auto"
   },
   "apertus": {
@@ -66960,6 +66964,96 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "online-self-play": {
+   "name": "Online self-play",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "multi-turn-robustness-gap": {
+   "name": "multi-turn robustness gap",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "parry": {
+   "name": "PARRY",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "parry-shared": {
+   "name": "PARRY-Shared",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "guard-classifier": {
+   "name": "guard classifier",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "discounted-reward-to-go": {
+   "name": "discounted reward-to-go",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "x-teaming": {
+   "name": "X-Teaming",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "wjb-or": {
+   "name": "WJB-OR",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "separate-adapter-variant": {
+   "name": "separate-adapter variant",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "parry-split": {
+   "name": "PARRY-Split",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "multi-agent-reinforcement-learning": {
+   "name": "multi-agent reinforcement learning",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "qwen3guard-gen-8b": {
+   "name": "Qwen3Guard-Gen-8B",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "asr-10": {
+   "name": "ASR@10",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "falsereject": {
+   "name": "FalseReject",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "safemt-sft": {
+   "name": "SafeMT-SFT",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -104075,6 +104169,46 @@
    "string": 0.828,
    "cosine": 0.903,
    "note": "per-slice-calibration-and-quarterly-re-validation-keep-the-escalation-band-honest",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "guard classifier",
+   "b": "linear classifier",
+   "b_id": "linear-classifier",
+   "string": 0.788,
+   "cosine": 0.763,
+   "note": "co-evolving-the-attacker-with-the-live-defender-closes-the-multi-turn-gap",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "PARRY-Split",
+   "b": "repair-split",
+   "b_id": "repair-split",
+   "string": 0.783,
+   "cosine": 0.757,
+   "note": "notes-on-playing-the-long-game-adversarial-self-play-for-multi-turn-safety",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "multi-agent reinforcement learning",
+   "b": "Rubric-Based Reinforcement Learning",
+   "b_id": "rubric-based-reinforcement-learning",
+   "string": 0.812,
+   "cosine": 0.772,
+   "note": "notes-on-playing-the-long-game-adversarial-self-play-for-multi-turn-safety",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "FalseReject",
+   "b": "False rejects",
+   "b_id": "false-rejects",
+   "string": 0.957,
+   "cosine": 0.781,
+   "note": "notes-on-playing-the-long-game-adversarial-self-play-for-multi-turn-safety",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

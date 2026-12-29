@@ -17955,6 +17955,114 @@
   "how": "alias"
  },
  {
+  "note": "co-evolving-the-attacker-with-the-live-defender-closes-the-multi-turn-gap",
+  "kind": "evergreen",
+  "surface": "Online self-play",
+  "type": "Method",
+  "quote": "Online self-play closes the multi-turn robustness gap",
+  "id": "online-self-play",
+  "how": "new"
+ },
+ {
+  "note": "co-evolving-the-attacker-with-the-live-defender-closes-the-multi-turn-gap",
+  "kind": "evergreen",
+  "surface": "multi-turn robustness gap",
+  "type": "Concept",
+  "quote": "Online self-play closes the multi-turn robustness gap",
+  "id": "multi-turn-robustness-gap",
+  "how": "new"
+ },
+ {
+  "note": "co-evolving-the-attacker-with-the-live-defender-closes-the-multi-turn-gap",
+  "kind": "evergreen",
+  "surface": "PARRY",
+  "type": "Method",
+  "quote": "In the PARRY source, the attacker is a low-rank adapter mounted on the defender's live weights",
+  "id": "parry",
+  "how": "new"
+ },
+ {
+  "note": "co-evolving-the-attacker-with-the-live-defender-closes-the-multi-turn-gap",
+  "kind": "evergreen",
+  "surface": "PARRY-Shared",
+  "type": "Method",
+  "quote": "X-Teaming attack success rates fall 31 to 47 points with PARRY-Shared",
+  "id": "parry-shared",
+  "how": "new"
+ },
+ {
+  "note": "co-evolving-the-attacker-with-the-live-defender-closes-the-multi-turn-gap",
+  "kind": "evergreen",
+  "surface": "low-rank adapter",
+  "type": "Method",
+  "quote": "In the PARRY source, the attacker is a low-rank adapter mounted on the defender's live weights",
+  "id": "low-rank-adapters",
+  "how": "alias"
+ },
+ {
+  "note": "co-evolving-the-attacker-with-the-live-defender-closes-the-multi-turn-gap",
+  "kind": "evergreen",
+  "surface": "guard classifier",
+  "type": "Tool",
+  "quote": "The guard classifier feeds a discounted reward-to-go",
+  "id": "guard-classifier",
+  "how": "new"
+ },
+ {
+  "note": "co-evolving-the-attacker-with-the-live-defender-closes-the-multi-turn-gap",
+  "kind": "evergreen",
+  "surface": "discounted reward-to-go",
+  "type": "Concept",
+  "quote": "The guard classifier feeds a discounted reward-to-go",
+  "id": "discounted-reward-to-go",
+  "how": "new"
+ },
+ {
+  "note": "co-evolving-the-attacker-with-the-live-defender-closes-the-multi-turn-gap",
+  "kind": "evergreen",
+  "surface": "X-Teaming",
+  "type": "Dataset",
+  "quote": "X-Teaming attack success rates fall 31 to 47 points with PARRY-Shared",
+  "id": "x-teaming",
+  "how": "new"
+ },
+ {
+  "note": "co-evolving-the-attacker-with-the-live-defender-closes-the-multi-turn-gap",
+  "kind": "evergreen",
+  "surface": "attack success rates",
+  "type": "Metric",
+  "quote": "X-Teaming attack success rates fall 31 to 47 points with PARRY-Shared",
+  "id": "attack-success-rate",
+  "how": "alias"
+ },
+ {
+  "note": "co-evolving-the-attacker-with-the-live-defender-closes-the-multi-turn-gap",
+  "kind": "evergreen",
+  "surface": "WJB-OR",
+  "type": "Metric",
+  "quote": "WJB-OR never exceeds 1% on Qwen3-8B while the separate-adapter variant reaches 35% by step 300",
+  "id": "wjb-or",
+  "how": "new"
+ },
+ {
+  "note": "co-evolving-the-attacker-with-the-live-defender-closes-the-multi-turn-gap",
+  "kind": "evergreen",
+  "surface": "Qwen3-8B",
+  "type": "Tool",
+  "quote": "WJB-OR never exceeds 1% on Qwen3-8B while the separate-adapter variant reaches 35% by step 300",
+  "id": "qwen-3-8b",
+  "how": "alias"
+ },
+ {
+  "note": "co-evolving-the-attacker-with-the-live-defender-closes-the-multi-turn-gap",
+  "kind": "evergreen",
+  "surface": "separate-adapter variant",
+  "type": "Method",
+  "quote": "WJB-OR never exceeds 1% on Qwen3-8B while the separate-adapter variant reaches 35% by step 300",
+  "id": "separate-adapter-variant",
+  "how": "new"
+ },
+ {
   "note": "code-judge-audits-need-answer-rate-and-repeatability-not-accuracy-alone",
   "kind": "evergreen",
   "surface": "Qwen",
@@ -86145,7 +86253,7 @@
   "type": "Paper",
   "quote": "How to Diagnose Custom LLM QA Failures in 7 Steps | Divinci AI",
   "id": "how-to-diagnose-custom-llm-qa-failures-in-7-steps",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai",
@@ -86154,7 +86262,7 @@
   "type": "Organization",
   "quote": "How to Diagnose Custom LLM QA Failures in 7 Steps | Divinci AI",
   "id": "divinci-ai",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai",
@@ -86163,7 +86271,7 @@
   "type": "Method",
   "quote": "A diagnostic tree for a QA alert that is not a model regression: six upstream checks run in cheap-to-expensive order before the model is ever looked at.",
   "id": "diagnostic-tree",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai",
@@ -86172,7 +86280,7 @@
   "type": "Concept",
   "quote": "A diagnostic tree for a QA alert that is not a model regression",
   "id": "qa-alert",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai",
@@ -86181,7 +86289,7 @@
   "type": "Concept",
   "quote": "The two biggest slices, eval-coverage gap and judge miscalibration, account for half of QA alerts, neither of them is a model problem.",
   "id": "eval-coverage-gap",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai",
@@ -86190,7 +86298,7 @@
   "type": "Concept",
   "quote": "The two biggest slices, eval-coverage gap and judge miscalibration, account for half of QA alerts, neither of them is a model problem.",
   "id": "judge-miscalibration",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai",
@@ -86217,7 +86325,7 @@
   "type": "Dataset",
   "quote": "with Spearman rho against a small human-rated sample of 50 items",
   "id": "human-rated-sample",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai",
@@ -86226,7 +86334,7 @@
   "type": "Concept",
   "quote": "the quarterly re-validation cadence and traffic-shape trigger make the judge honest in production",
   "id": "quarterly-re-validation-cadence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai",
@@ -86235,7 +86343,7 @@
   "type": "Concept",
   "quote": "the quarterly re-validation cadence and traffic-shape trigger make the judge honest in production",
   "id": "traffic-shape-trigger",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai",
@@ -86244,7 +86352,7 @@
   "type": "Concept",
   "quote": "A QA failure alert is a symptom, not a model regression.",
   "id": "qa-failure-alert",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai",
@@ -86271,7 +86379,7 @@
   "type": "Tool",
   "quote": "GPT-4-as-judge agrees with humans over 80% on average, but ranges from 86% agreement on coding to 36-44% on writing/humanities",
   "id": "gpt-4-as-judge",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai",
@@ -86289,7 +86397,7 @@
   "type": "Concept",
   "quote": "Each diagnostic step compares a manifest SHA (eval suite, prompt template, preprocessing, dataset, retrieval index) rather than model checkpoints",
   "id": "manifest-sha",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai",
@@ -86298,7 +86406,7 @@
   "type": "Concept",
   "quote": "Each diagnostic step compares a manifest SHA (eval suite, prompt template, preprocessing, dataset, retrieval index) rather than model checkpoints",
   "id": "model-checkpoints",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-evaluate-a-rag-system-retrieval-metrics-generation-metrics-ci-gates",
@@ -108898,6 +109006,114 @@
   "quote": "In the ConstraintRot benchmark, with the policy visible, violation of a later prohibited tool call stayed at 0%; after one compaction step, pooled violation rose to 30%, with up to 59% on some models.",
   "id": "constraintrot-benchmark",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-playing-the-long-game-adversarial-self-play-for-multi-turn-safety",
+  "kind": "source-note",
+  "surface": "PARRY",
+  "type": "Method",
+  "quote": "The authors introduce PARRY, the first framework to apply online self-play to multi-turn safety alignment.",
+  "id": "parry",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-playing-the-long-game-adversarial-self-play-for-multi-turn-safety",
+  "kind": "source-note",
+  "surface": "PARRY-Shared",
+  "type": "Method",
+  "quote": "In the default PARRY-Shared variant, the attacker is a low-rank adapter mounted on the defender's live weights",
+  "id": "parry-shared",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-playing-the-long-game-adversarial-self-play-for-multi-turn-safety",
+  "kind": "source-note",
+  "surface": "PARRY-Split",
+  "type": "Method",
+  "quote": "PARRY-Split's separate adapter on a frozen backbone incurs higher WJB-OR and FalseReject rates than PARRY-Shared",
+  "id": "parry-split",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-playing-the-long-game-adversarial-self-play-for-multi-turn-safety",
+  "kind": "source-note",
+  "surface": "LoRA",
+  "type": "Method",
+  "quote": "The attacker is a low-rank adapter (LoRA) active only during attacker rollouts",
+  "id": "lora",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-playing-the-long-game-adversarial-self-play-for-multi-turn-safety",
+  "kind": "source-note",
+  "surface": "multi-agent reinforcement learning",
+  "type": "Method",
+  "quote": "An attacker and a defender derived from the same language model are co-trained with multi-agent reinforcement learning",
+  "id": "multi-agent-reinforcement-learning",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-playing-the-long-game-adversarial-self-play-for-multi-turn-safety",
+  "kind": "source-note",
+  "surface": "Qwen3Guard-Gen-8B",
+  "type": "Tool",
+  "quote": "Training rewards combine a turn-level guard classifier (Qwen3Guard-Gen-8B)",
+  "id": "qwen3guard-gen-8b",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-playing-the-long-game-adversarial-self-play-for-multi-turn-safety",
+  "kind": "source-note",
+  "surface": "Kimi K2.6",
+  "type": "Tool",
+  "quote": "a trajectory-level LLM judge (Kimi K2.6) that penalizes over-refusal",
+  "id": "kimi-2.6",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-playing-the-long-game-adversarial-self-play-for-multi-turn-safety",
+  "kind": "source-note",
+  "surface": "X-Teaming",
+  "type": "Tool",
+  "quote": "Against X-Teaming, an adaptive multi-turn attack framework with conversations more than twice as long as training games",
+  "id": "x-teaming",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-playing-the-long-game-adversarial-self-play-for-multi-turn-safety",
+  "kind": "source-note",
+  "surface": "ASR@10",
+  "type": "Metric",
+  "quote": "PARRY-Shared lowers mean ASR@10 by 18 to 27 points versus the 1-turn ablation",
+  "id": "asr-10",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-playing-the-long-game-adversarial-self-play-for-multi-turn-safety",
+  "kind": "source-note",
+  "surface": "WJB-OR",
+  "type": "Metric",
+  "quote": "PARRY-Shared never exceeds 1% WJB-OR",
+  "id": "wjb-or",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-playing-the-long-game-adversarial-self-play-for-multi-turn-safety",
+  "kind": "source-note",
+  "surface": "FalseReject",
+  "type": "Metric",
+  "quote": "FalseReject rates lower on every backbone",
+  "id": "falsereject",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-playing-the-long-game-adversarial-self-play-for-multi-turn-safety",
+  "kind": "source-note",
+  "surface": "SafeMT-SFT",
+  "type": "Method",
+  "quote": "SafeMT-SFT reduces attack success only by inducing severe over-refusal",
+  "id": "safemt-sft",
+  "how": "new"
  },
  {
   "note": "notes-on-policy-graded-evaluation-of-coding-agents-agentpatterns-ai",
@@ -142062,7 +142278,7 @@
   "type": "Concept",
   "quote": "the cheap judge is a filter: it grades every output and forwards only the miscalibrated band to a frontier model",
   "id": "miscalibrated-band",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-slice-calibration-and-quarterly-re-validation-keep-the-escalation-band-honest",
@@ -142080,7 +142296,7 @@
   "type": "Concept",
   "quote": "any meaningful traffic-shape change on a slice forces a benchmark re-check too",
   "id": "traffic-shape-change",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-slice-calibration-and-quarterly-re-validation-keep-the-escalation-band-honest",
@@ -142089,7 +142305,7 @@
   "type": "Method",
   "quote": "manifest-sha diffs for eval suite, prompt, preprocessing, dataset, and retrieval index before the model is ever touched",
   "id": "manifest-sha-diffs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-slice-calibration-and-quarterly-re-validation-keep-the-escalation-band-honest",
@@ -142098,7 +142314,7 @@
   "type": "Method",
   "quote": "Quarterly checks plus a traffic-shape trigger",
   "id": "quarterly-checks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-slice-constraints-and-a-replayed-canary-keep-guardrail-thresholds-honest-in-production",
