@@ -48164,6 +48164,59 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/per-slice-calibration-and-quarterly-re-validation-keep-the-escalation-band-honest.md"
+    },
+    {
+      "id": "raw-playing-the-long-game-adversarial-self-play-for-multi-turn-safety",
+      "type": "RawArticle",
+      "label": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety",
+      "title": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety",
+      "url": "https://arxiv.org/html/2612.23707",
+      "hash_sha256": "5f15e01b32dabbb2",
+      "fetched_at": "2026-12-29T19:00:58Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/playing-the-long-game-adversarial-self-play-for-multi-turn-safety.md",
+      "created_at": "2026-12-29T19:07:13Z"
+    },
+    {
+      "id": "notes-on-playing-the-long-game-adversarial-self-play-for-multi-turn-safety",
+      "type": "SourceNote",
+      "label": "Notes on: Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety",
+      "title": "Notes on: Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety",
+      "raw": "playing-the-long-game-adversarial-self-play-for-multi-turn-safety",
+      "url": "https://arxiv.org/html/2612.23707",
+      "created_at": "2026-12-29T19:01:45Z",
+      "updated_at": "2026-12-29T19:01:45Z",
+      "path": "source-notes/notes-on-playing-the-long-game-adversarial-self-play-for-multi-turn-safety.md"
+    },
+    {
+      "id": "co-evolving-the-attacker-with-the-live-defender-closes-the-multi-turn-gap",
+      "type": "EvergreenNote",
+      "label": "Co-evolving the attacker with the live defender closes the multi-turn gap",
+      "title": "Co-evolving the attacker with the live defender closes the multi-turn gap",
+      "slug": "co-evolving-the-attacker-with-the-live-defender-closes-the-multi-turn-gap",
+      "inputs": [
+        "notes-on-playing-the-long-game-adversarial-self-play-for-multi-turn-safety",
+        "self-play-red-teaming-turns-improving-defenders-into-stronger-adversaries"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2612.23707",
+        "https://arxiv.org/abs/2607.26115",
+        "https://arxiv.org/abs/2605.09684?context=cs.AI",
+        "https://facebookresearch.github.io/RAM/blogs/hackbench/",
+        "https://arxiv.org/html/2606.04923v3",
+        "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2026-12-29T19:06:02Z",
+      "updated_at": "2026-12-29T19:06:02Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/co-evolving-the-attacker-with-the-live-defender-closes-the-multi-turn-gap.md"
     }
   ],
   "edges": [
@@ -73867,6 +73920,76 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-eval-overfitting-in-ai-agents-how-the-fix-and-retest-trap-kills-reliability",
+      "target": "eval-coverage",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
+      "target": "eval-coverage",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai",
+      "target": "eval-suite",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai",
+      "target": "eval-coverage",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-golden-dataset-decay-problem-when-your-eval-set-becomes-a-liability-tianpan-co",
+      "target": "eval-coverage",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-golden-set-detached-from-live-traffic-becomes-a-green-lie",
+      "target": "eval-coverage",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "closing-the-shadow-to-bench-loop-keeps-eval-coverage-current",
+      "target": "eval-coverage",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "per-slice-calibration-and-quarterly-re-validation-keep-the-escalation-band-honest",
+      "target": "eval-suite",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "per-slice-calibration-and-quarterly-re-validation-keep-the-escalation-band-honest",
+      "target": "eval-coverage",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "three-eval-loops-catch-three-different-failures-and-the-shadow-loop-owns-the-bench",
+      "target": "eval-coverage",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -76760,6 +76883,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-pin-governance-constraints-across-agent-compaction",
       "target": "raw-pin-governance-constraints-across-agent-compaction"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-playing-the-long-game-adversarial-self-play-for-multi-turn-safety",
+      "target": "raw-playing-the-long-game-adversarial-self-play-for-multi-turn-safety"
     },
     {
       "type": "SUMMARIZES",
@@ -80835,6 +80963,16 @@
       "type": "SYNTHESIZES",
       "source": "clustered-production-traces-and-expected-behavior-labels-feed-the-golden-set",
       "target": "failure-mining-converts-observed-agent-failures-into-owned-regression-cases"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "co-evolving-the-attacker-with-the-live-defender-closes-the-multi-turn-gap",
+      "target": "notes-on-playing-the-long-game-adversarial-self-play-for-multi-turn-safety"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "co-evolving-the-attacker-with-the-live-defender-closes-the-multi-turn-gap",
+      "target": "self-play-red-teaming-turns-improving-defenders-into-stronger-adversaries"
     },
     {
       "type": "SYNTHESIZES",
@@ -89086,71 +89224,15 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-eval-overfitting-in-ai-agents-how-the-fix-and-retest-trap-kills-reliability",
-      "target": "eval-coverage",
+      "source": "notes-on-playing-the-long-game-adversarial-self-play-for-multi-turn-safety",
+      "target": "attack-success",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
-      "target": "eval-coverage",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai",
-      "target": "eval-suite",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai",
-      "target": "eval-coverage",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-the-golden-dataset-decay-problem-when-your-eval-set-becomes-a-liability-tianpan-co",
-      "target": "eval-coverage",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-golden-set-detached-from-live-traffic-becomes-a-green-lie",
-      "target": "eval-coverage",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "closing-the-shadow-to-bench-loop-keeps-eval-coverage-current",
-      "target": "eval-coverage",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "per-slice-calibration-and-quarterly-re-validation-keep-the-escalation-band-honest",
-      "target": "eval-suite",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "per-slice-calibration-and-quarterly-re-validation-keep-the-escalation-band-honest",
-      "target": "eval-coverage",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "three-eval-loops-catch-three-different-failures-and-the-shadow-loop-owns-the-bench",
-      "target": "eval-coverage",
+      "source": "co-evolving-the-attacker-with-the-live-defender-closes-the-multi-turn-gap",
+      "target": "attack-success",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

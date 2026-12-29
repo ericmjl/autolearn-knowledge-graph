@@ -225,6 +225,7 @@
 - [[notes-on-guard-explained-improve-agent-harnesses-without-hiding-regressions|GUARD Explained: Improve Agent Harnesses Without Hiding Regressions]]
 - [[notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research|What makes harness design evaluation distinct from model capability evaluation? · research question answered from AI papers]]
 - [[notes-on-monitoring-reasoning-models-for-misbehavior-and-the-risks-of-promoting-obfuscation|Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation]]
+- [[notes-on-playing-the-long-game-adversarial-self-play-for-multi-turn-safety|Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety]]
 
 ## Notes
 
@@ -463,6 +464,7 @@
 - [[harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property|Harness evaluation is a conditional, per-pair measurement, not a model property]]
 - [[per-workload-baselines-and-unit-of-work-ratios-separate-runaway-loops-from-busy-days|Per-workload baselines and unit-of-work ratios separate runaway loops from busy days]]
 - [[a-weak-monitor-can-watch-a-strong-model-if-training-never-pressures-the-trace|A weak monitor can watch a strong model, if training never pressures the trace]]
+- [[co-evolving-the-attacker-with-the-live-defender-closes-the-multi-turn-gap|Co-evolving the attacker with the live defender closes the multi-turn gap]]
 
 ## Open questions
 
