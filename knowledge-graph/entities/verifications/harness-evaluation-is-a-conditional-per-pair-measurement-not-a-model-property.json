@@ -1,0 +1,70 @@
+{
+ "note": "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1067,
+ "completion_tokens": 1202,
+ "reasoning_tokens": 941,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 38.0,
+ "completion_tokens_all": 1202,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Harness evaluation",
+   "relation": "contrasts_with",
+   "target": "model property",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts harness evaluation with model property."
+  },
+  {
+   "id": 1,
+   "source": "harness-cost confound",
+   "relation": "depends_on",
+   "target": "rerun noise",
+   "verdict": "supported",
+   "reason": "Quote locates the harness-cost confound in rerun noise."
+  },
+  {
+   "id": 2,
+   "source": "pass rates",
+   "relation": "contrasts_with",
+   "target": "token cost",
+   "verdict": "supported",
+   "reason": "Quote contrasts stable pass rates with rising token cost."
+  },
+  {
+   "id": 3,
+   "source": "harness evolution",
+   "relation": "improves_on",
+   "target": "same-budget task-level search control",
+   "verdict": "co_mention",
+   "reason": "Quote only requires gains to beat control, not that they do."
+  },
+  {
+   "id": 4,
+   "source": "inference-time scaffolds",
+   "relation": "uses",
+   "target": "deterministic code",
+   "verdict": "supported",
+   "reason": "Scaffolds offload reasoning into deterministic code."
+  },
+  {
+   "id": 5,
+   "source": "harness choice",
+   "relation": "depends_on",
+   "target": "pairing-specific failures",
+   "verdict": "supported",
+   "reason": "Harness choice is set by pairing-specific failures."
+  },
+  {
+   "id": 6,
+   "source": "harness choice",
+   "relation": "depends_on",
+   "target": "token cost",
+   "verdict": "supported",
+   "reason": "Harness choice is also set by token cost."
+  }
+ ]
+}

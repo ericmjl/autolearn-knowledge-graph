@@ -1,0 +1,147 @@
+{
+ "note": "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "bc752fbdb585cd9b",
+ "extracted_at": "2026-12-29T09:14:38-05:00",
+ "prompt_tokens": 1467,
+ "completion_tokens": 5292,
+ "reasoning_tokens": 4319,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 130.7,
+ "completion_tokens_all": 5292,
+ "entities": [
+  {
+   "name": "Harness evaluation",
+   "type": "Concept",
+   "quote": "Harness evaluation is a conditional, per-pair measurement, not a model property"
+  },
+  {
+   "name": "model property",
+   "type": "Concept",
+   "quote": "Harness evaluation is a conditional, per-pair measurement, not a model property"
+  },
+  {
+   "name": "rerun noise",
+   "type": "Concept",
+   "quote": "the rerun noise of that measurement is where the harness-cost confound lives"
+  },
+  {
+   "name": "harness-cost confound",
+   "type": "Concept",
+   "quote": "the rerun noise of that measurement is where the harness-cost confound lives"
+  },
+  {
+   "name": "token cost",
+   "type": "Metric",
+   "quote": "pass rates stayed inside rerun variation while token cost moved up to threefold"
+  },
+  {
+   "name": "pass rates",
+   "type": "Metric",
+   "quote": "pass rates stayed inside rerun variation while token cost moved up to threefold"
+  },
+  {
+   "name": "harness evolution",
+   "type": "Concept",
+   "quote": "Harness evolution deserves the same control. Reported gains must beat a same-budget task-level search control"
+  },
+  {
+   "name": "same-budget task-level search control",
+   "type": "Concept",
+   "quote": "Harness evolution deserves the same control. Reported gains must beat a same-budget task-level search control"
+  },
+  {
+   "name": "inference-time scaffolds",
+   "type": "Method",
+   "quote": "writing inference-time scaffolds that offload shaky reasoning into deterministic code"
+  },
+  {
+   "name": "deterministic code",
+   "type": "Concept",
+   "quote": "writing inference-time scaffolds that offload shaky reasoning into deterministic code"
+  },
+  {
+   "name": "harness choice",
+   "type": "Concept",
+   "quote": "harness choice is set by pairing-specific failures and token cost"
+  },
+  {
+   "name": "pairing-specific failures",
+   "type": "Concept",
+   "quote": "harness choice is set by pairing-specific failures and token cost"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Harness evaluation",
+   "relation": "contrasts_with",
+   "target": "model property",
+   "quote": "Harness evaluation is a conditional, per-pair measurement, not a model property",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts harness evaluation with model property."
+  },
+  {
+   "source": "harness-cost confound",
+   "relation": "depends_on",
+   "target": "rerun noise",
+   "quote": "the rerun noise of that measurement is where the harness-cost confound lives",
+   "verifier": "supported",
+   "verifier_reason": "Quote locates the harness-cost confound in rerun noise."
+  },
+  {
+   "source": "pass rates",
+   "relation": "contrasts_with",
+   "target": "token cost",
+   "quote": "pass rates stayed inside rerun variation while token cost moved up to threefold",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts stable pass rates with rising token cost."
+  },
+  {
+   "source": "inference-time scaffolds",
+   "relation": "uses",
+   "target": "deterministic code",
+   "quote": "writing inference-time scaffolds that offload shaky reasoning into deterministic code",
+   "verifier": "supported",
+   "verifier_reason": "Scaffolds offload reasoning into deterministic code.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "harness choice",
+   "relation": "depends_on",
+   "target": "pairing-specific failures",
+   "quote": "harness choice is set by pairing-specific failures and token cost",
+   "verifier": "supported",
+   "verifier_reason": "Harness choice is set by pairing-specific failures."
+  },
+  {
+   "source": "harness choice",
+   "relation": "depends_on",
+   "target": "token cost",
+   "quote": "harness choice is set by pairing-specific failures and token cost",
+   "verifier": "supported",
+   "verifier_reason": "Harness choice is also set by token cost."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "harness evolution",
+   "relation": "improves_on",
+   "target": "same-budget task-level search control",
+   "quote": "Harness evolution deserves the same control. Reported gains must beat a same-budget task-level search control",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote only requires gains to beat control, not that they do."
+  }
+ ]
+}

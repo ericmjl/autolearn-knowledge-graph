@@ -66598,6 +66598,84 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "harness-evaluation": {
+   "name": "Harness evaluation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "model-property": {
+   "name": "model property",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rerun-noise": {
+   "name": "rerun noise",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "harness-cost-confound": {
+   "name": "harness-cost confound",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "same-budget-task-level-search-control": {
+   "name": "same-budget task-level search control",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "inference-time-scaffolds": {
+   "name": "inference-time scaffolds",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "deterministic-code": {
+   "name": "deterministic code",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "harness-choice": {
+   "name": "harness choice",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pairing-specific-failures": {
+   "name": "pairing-specific failures",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "harness-design-evaluation": {
+   "name": "harness design evaluation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "model-capability-evaluation": {
+   "name": "model capability evaluation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "evosafeharness": {
+   "name": "EvoSafeHarness",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rsi-index": {
+   "name": "RSI-Index",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -103393,6 +103471,86 @@
    "string": 0.8,
    "cosine": 0.821,
    "note": "notes-on-how-to-stop-an-ai-agent-from-acting-on-stale-data",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Harness evaluation",
+   "b": "harness evolution",
+   "b_id": "harness-evolution",
+   "string": 0.914,
+   "cosine": 0.802,
+   "note": "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "rerun noise",
+   "b": "grader noise",
+   "b_id": "grader-noise",
+   "string": 0.783,
+   "cosine": 0.716,
+   "note": "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "inference-time scaffolds",
+   "b": "inference-time compute",
+   "b_id": "inference-time-compute",
+   "string": 0.756,
+   "cosine": 0.843,
+   "note": "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "deterministic code",
+   "b": "deterministic core",
+   "b_id": "deterministic-core",
+   "string": 0.944,
+   "cosine": 0.867,
+   "note": "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "harness choice",
+   "b": "harness check",
+   "b_id": "harness-check",
+   "string": 0.815,
+   "cosine": 0.823,
+   "note": "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "harness design evaluation",
+   "b": "Harness evaluation",
+   "b_id": "harness-evaluation",
+   "string": 0.837,
+   "cosine": 0.91,
+   "note": "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "model capability evaluation",
+   "b": "model capability tier",
+   "b_id": "model-capability-tier",
+   "string": 0.792,
+   "cosine": 0.834,
+   "note": "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "EvoSafeHarness",
+   "b": "evolved harness",
+   "b_id": "evolved-harness",
+   "string": 0.759,
+   "cosine": 0.583,
+   "note": "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

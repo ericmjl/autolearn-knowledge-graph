@@ -31407,7 +31407,7 @@
   "type": "Concept",
   "quote": "The mechanism is an evidence contract that deterministic code evaluates before the action runs.",
   "id": "evidence-contract",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "freshness-is-a-machine-checked-precondition-of-the-write",
@@ -31416,7 +31416,7 @@
   "type": "Concept",
   "quote": "Freshness windows attach to the action rather than the agent: a customer name may be safe to reuse for hours, inventory needs minute-level checks, and a fraud score needs seconds.",
   "id": "freshness-windows",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "freshness-is-a-machine-checked-precondition-of-the-write",
@@ -31425,7 +31425,7 @@
   "type": "Method",
   "quote": "using optimistic concurrency, a current_version check, or a canonical hash.",
   "id": "optimistic-concurrency",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "freshness-is-a-machine-checked-precondition-of-the-write",
@@ -31434,7 +31434,7 @@
   "type": "Method",
   "quote": "using optimistic concurrency, a current_version check, or a canonical hash.",
   "id": "current_version-check",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "freshness-is-a-machine-checked-precondition-of-the-write",
@@ -31443,7 +31443,7 @@
   "type": "Metric",
   "quote": "The signal that detects staleness is the source-to-index lag, not the time since the agent read the index.",
   "id": "source-to-index-lag",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "freshness-is-a-machine-checked-precondition-of-the-write",
@@ -31452,7 +31452,7 @@
   "type": "Method",
   "quote": "selective refresh for high-impact reads and aggressive caching for stable data is the right split.",
   "id": "selective-refresh",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "freshness-is-a-machine-checked-precondition-of-the-write",
@@ -31461,7 +31461,7 @@
   "type": "Method",
   "quote": "selective refresh for high-impact reads and aggressive caching for stable data is the right split.",
   "id": "aggressive-caching",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "freshness-is-a-machine-checked-precondition-of-the-write",
@@ -34612,6 +34612,114 @@
   "quote": "points to post-training, not another hook",
   "id": "post-training",
   "how": "alias"
+ },
+ {
+  "note": "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property",
+  "kind": "evergreen",
+  "surface": "Harness evaluation",
+  "type": "Concept",
+  "quote": "Harness evaluation is a conditional, per-pair measurement, not a model property",
+  "id": "harness-evaluation",
+  "how": "new"
+ },
+ {
+  "note": "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property",
+  "kind": "evergreen",
+  "surface": "model property",
+  "type": "Concept",
+  "quote": "Harness evaluation is a conditional, per-pair measurement, not a model property",
+  "id": "model-property",
+  "how": "new"
+ },
+ {
+  "note": "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property",
+  "kind": "evergreen",
+  "surface": "rerun noise",
+  "type": "Concept",
+  "quote": "the rerun noise of that measurement is where the harness-cost confound lives",
+  "id": "rerun-noise",
+  "how": "new"
+ },
+ {
+  "note": "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property",
+  "kind": "evergreen",
+  "surface": "harness-cost confound",
+  "type": "Concept",
+  "quote": "the rerun noise of that measurement is where the harness-cost confound lives",
+  "id": "harness-cost-confound",
+  "how": "new"
+ },
+ {
+  "note": "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property",
+  "kind": "evergreen",
+  "surface": "token cost",
+  "type": "Metric",
+  "quote": "pass rates stayed inside rerun variation while token cost moved up to threefold",
+  "id": "token-cost",
+  "how": "alias"
+ },
+ {
+  "note": "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property",
+  "kind": "evergreen",
+  "surface": "pass rates",
+  "type": "Metric",
+  "quote": "pass rates stayed inside rerun variation while token cost moved up to threefold",
+  "id": "pass-rate",
+  "how": "alias"
+ },
+ {
+  "note": "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property",
+  "kind": "evergreen",
+  "surface": "harness evolution",
+  "type": "Concept",
+  "quote": "Harness evolution deserves the same control. Reported gains must beat a same-budget task-level search control",
+  "id": "harness-evolution",
+  "how": "alias"
+ },
+ {
+  "note": "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property",
+  "kind": "evergreen",
+  "surface": "same-budget task-level search control",
+  "type": "Concept",
+  "quote": "Harness evolution deserves the same control. Reported gains must beat a same-budget task-level search control",
+  "id": "same-budget-task-level-search-control",
+  "how": "new"
+ },
+ {
+  "note": "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property",
+  "kind": "evergreen",
+  "surface": "inference-time scaffolds",
+  "type": "Method",
+  "quote": "writing inference-time scaffolds that offload shaky reasoning into deterministic code",
+  "id": "inference-time-scaffolds",
+  "how": "new"
+ },
+ {
+  "note": "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property",
+  "kind": "evergreen",
+  "surface": "deterministic code",
+  "type": "Concept",
+  "quote": "writing inference-time scaffolds that offload shaky reasoning into deterministic code",
+  "id": "deterministic-code",
+  "how": "new"
+ },
+ {
+  "note": "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property",
+  "kind": "evergreen",
+  "surface": "harness choice",
+  "type": "Concept",
+  "quote": "harness choice is set by pairing-specific failures and token cost",
+  "id": "harness-choice",
+  "how": "new"
+ },
+ {
+  "note": "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property",
+  "kind": "evergreen",
+  "surface": "pairing-specific failures",
+  "type": "Concept",
+  "quote": "harness choice is set by pairing-specific failures and token cost",
+  "id": "pairing-specific-failures",
+  "how": "new"
  },
  {
   "note": "harness-evolution-gains-decompose-into-shortcuts-compute-and-small-residual-transfer",
@@ -86946,7 +87054,7 @@
   "type": "Method",
   "quote": "through freshness metadata, age limits by action, action-time revalidation, and fail-closed fallback",
   "id": "action-time-revalidation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-stop-an-ai-agent-from-acting-on-stale-data",
@@ -86955,7 +87063,7 @@
   "type": "Method",
   "quote": "Microsoft's freshness-aware retrieval biases ranking toward newer documents",
   "id": "freshness-aware-retrieval",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-stop-an-ai-agent-from-acting-on-stale-data",
@@ -86982,7 +87090,7 @@
   "type": "Concept",
   "quote": "Read tools allow broad access for reasoning, while action tools carry narrower permissions",
   "id": "action-tools",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-stop-an-ai-agent-from-acting-on-stale-data",
@@ -86991,7 +87099,7 @@
   "type": "Concept",
   "quote": "The guide separates read-time context from action-time evidence",
   "id": "read-time-context",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-stop-an-ai-agent-from-acting-on-stale-data",
@@ -87000,7 +87108,7 @@
   "type": "Concept",
   "quote": "The guide separates read-time context from action-time evidence",
   "id": "action-time-evidence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-stop-an-ai-agent-from-acting-on-stale-data",
@@ -87018,7 +87126,7 @@
   "type": "Metric",
   "quote": "Measure end-to-end source-to-index lag, not just retrieval time",
   "id": "retrieval-time",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-stop-an-ai-agent-from-acting-on-stale-data",
@@ -87036,7 +87144,7 @@
   "type": "Concept",
   "quote": "Memory is a clue to re-query, not permanent authority",
   "id": "permanent-authority",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-use-decision-models-for-evals-hamel-s-blog",
@@ -131415,6 +131523,114 @@
   "type": "Tool",
   "quote": "Wire a fast 40-to-60 case golden evaluation subset into GitHub Actions",
   "id": "github-action",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research",
+  "kind": "source-note",
+  "surface": "harness design evaluation",
+  "type": "Concept",
+  "quote": "What makes harness design evaluation distinct from model capability evaluation?",
+  "id": "harness-design-evaluation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research",
+  "kind": "source-note",
+  "surface": "model capability evaluation",
+  "type": "Concept",
+  "quote": "What makes harness design evaluation distinct from model capability evaluation?",
+  "id": "model-capability-evaluation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research",
+  "kind": "source-note",
+  "surface": "SWE-bench Verified",
+  "type": "Dataset",
+  "quote": "On SWE-bench Verified, rerunning the same harness flips outcomes nearly as often as swapping harnesses",
+  "id": "swe-bench-verified",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research",
+  "kind": "source-note",
+  "surface": "pass rates",
+  "type": "Metric",
+  "quote": "switching harnesses shifted pass rates within normal rerun variation",
+  "id": "pass-rate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research",
+  "kind": "source-note",
+  "surface": "token cost",
+  "type": "Metric",
+  "quote": "changed token cost up to threefold",
+  "id": "token-cost",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research",
+  "kind": "source-note",
+  "surface": "EvoSafeHarness",
+  "type": "Tool",
+  "quote": "EvoSafeHarness achieves 82.8% utility at zero attack success",
+  "id": "evosafeharness",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research",
+  "kind": "source-note",
+  "surface": "utility",
+  "type": "Metric",
+  "quote": "EvoSafeHarness achieves 82.8% utility at zero attack success",
+  "id": "utility",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research",
+  "kind": "source-note",
+  "surface": "Claude",
+  "type": "Tool",
+  "quote": "Claude agents that prioritized diagnosing",
+  "id": "claude",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research",
+  "kind": "source-note",
+  "surface": "GPT",
+  "type": "Tool",
+  "quote": "GPT agents that trained longer",
+  "id": "gpt",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research",
+  "kind": "source-note",
+  "surface": "RSI-Index",
+  "type": "Metric",
+  "quote": "higher RSI-Index scores",
+  "id": "rsi-index",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research",
+  "kind": "source-note",
+  "surface": "recursive self-improvement",
+  "type": "Concept",
+  "quote": "Recursive self-improvement likely proceeds through harness engineering",
+  "id": "recursive-self-improvement",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research",
+  "kind": "source-note",
+  "surface": "harness engineering",
+  "type": "Concept",
+  "quote": "proceeds through harness engineering, not weight rewriting",
+  "id": "harness-engineering",
   "how": "alias"
  },
  {

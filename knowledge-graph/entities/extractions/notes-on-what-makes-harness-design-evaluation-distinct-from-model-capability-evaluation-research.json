@@ -1,0 +1,145 @@
+{
+ "note": "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "4a5cc90369187f38",
+ "extracted_at": "2026-12-29T09:14:36-05:00",
+ "prompt_tokens": 2095,
+ "completion_tokens": 4935,
+ "reasoning_tokens": 3963,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 128.3,
+ "completion_tokens_all": 4935,
+ "entities": [
+  {
+   "name": "harness design evaluation",
+   "type": "Concept",
+   "quote": "What makes harness design evaluation distinct from model capability evaluation?"
+  },
+  {
+   "name": "model capability evaluation",
+   "type": "Concept",
+   "quote": "What makes harness design evaluation distinct from model capability evaluation?"
+  },
+  {
+   "name": "SWE-bench Verified",
+   "type": "Dataset",
+   "quote": "On SWE-bench Verified, rerunning the same harness flips outcomes nearly as often as swapping harnesses"
+  },
+  {
+   "name": "pass rates",
+   "type": "Metric",
+   "quote": "switching harnesses shifted pass rates within normal rerun variation"
+  },
+  {
+   "name": "token cost",
+   "type": "Metric",
+   "quote": "changed token cost up to threefold"
+  },
+  {
+   "name": "EvoSafeHarness",
+   "type": "Tool",
+   "quote": "EvoSafeHarness achieves 82.8% utility at zero attack success"
+  },
+  {
+   "name": "utility",
+   "type": "Metric",
+   "quote": "EvoSafeHarness achieves 82.8% utility at zero attack success"
+  },
+  {
+   "name": "Claude",
+   "type": "Tool",
+   "quote": "Claude agents that prioritized diagnosing"
+  },
+  {
+   "name": "GPT",
+   "type": "Tool",
+   "quote": "GPT agents that trained longer"
+  },
+  {
+   "name": "RSI-Index",
+   "type": "Metric",
+   "quote": "higher RSI-Index scores"
+  },
+  {
+   "name": "recursive self-improvement",
+   "type": "Concept",
+   "quote": "Recursive self-improvement likely proceeds through harness engineering"
+  },
+  {
+   "name": "harness engineering",
+   "type": "Concept",
+   "quote": "proceeds through harness engineering, not weight rewriting"
+  }
+ ],
+ "relations": [
+  {
+   "source": "harness design evaluation",
+   "relation": "contrasts_with",
+   "target": "model capability evaluation",
+   "quote": "What makes harness design evaluation distinct from model capability evaluation?",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts harness design evaluation with model capability evaluation."
+  },
+  {
+   "source": "EvoSafeHarness",
+   "relation": "measured_by",
+   "target": "utility",
+   "quote": "EvoSafeHarness achieves 82.8% utility at zero attack success",
+   "verifier": "supported",
+   "verifier_reason": "Quote states EvoSafeHarness achieves 82.8% utility."
+  },
+  {
+   "source": "Claude",
+   "relation": "measured_by",
+   "target": "RSI-Index",
+   "quote": "Claude agents that prioritized diagnosing and fixing harness failures achieved higher RSI-Index scores than GPT agents that trained longer on unchanged harnesses.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Claude agents achieved higher RSI-Index scores."
+  },
+  {
+   "source": "Claude",
+   "relation": "contrasts_with",
+   "target": "GPT",
+   "quote": "Claude agents that prioritized diagnosing and fixing harness failures achieved higher RSI-Index scores than GPT agents that trained longer on unchanged harnesses.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets Claude agents against GPT agents."
+  },
+  {
+   "source": "recursive self-improvement",
+   "relation": "depends_on",
+   "target": "harness engineering",
+   "quote": "Recursive self-improvement likely proceeds through harness engineering, not weight rewriting.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says recursive self-improvement proceeds through harness engineering."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "SWE-bench Verified",
+   "relation": "measured_by",
+   "target": "pass rates",
+   "quote": "Across three production harnesses and five models on SWE-bench Verified, switching harnesses shifted pass rates within normal rerun variation but changed token cost up to threefold.",
+   "verifier": "co_mention",
+   "verifier_reason": "Pass rates are reported on SWE-bench Verified, not used to measure the benchmark itself."
+  },
+  {
+   "source": "SWE-bench Verified",
+   "relation": "measured_by",
+   "target": "token cost",
+   "quote": "Across three production harnesses and five models on SWE-bench Verified, switching harnesses shifted pass rates within normal rerun variation but changed token cost up to threefold.",
+   "verifier": "co_mention",
+   "verifier_reason": "Token cost is mentioned alongside SWE-bench Verified but not as its measuring metric."
+  }
+ ]
+}

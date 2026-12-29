@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1130,
+ "completion_tokens": 1340,
+ "reasoning_tokens": 1058,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 39.7,
+ "completion_tokens_all": 1340,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "harness design evaluation",
+   "relation": "contrasts_with",
+   "target": "model capability evaluation",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts harness design evaluation with model capability evaluation."
+  },
+  {
+   "id": 1,
+   "source": "SWE-bench Verified",
+   "relation": "measured_by",
+   "target": "pass rates",
+   "verdict": "co_mention",
+   "reason": "Pass rates are reported on SWE-bench Verified, not used to measure the benchmark itself."
+  },
+  {
+   "id": 2,
+   "source": "SWE-bench Verified",
+   "relation": "measured_by",
+   "target": "token cost",
+   "verdict": "co_mention",
+   "reason": "Token cost is mentioned alongside SWE-bench Verified but not as its measuring metric."
+  },
+  {
+   "id": 3,
+   "source": "EvoSafeHarness",
+   "relation": "measured_by",
+   "target": "utility",
+   "verdict": "supported",
+   "reason": "Quote states EvoSafeHarness achieves 82.8% utility."
+  },
+  {
+   "id": 4,
+   "source": "Claude",
+   "relation": "measured_by",
+   "target": "RSI-Index",
+   "verdict": "supported",
+   "reason": "Quote says Claude agents achieved higher RSI-Index scores."
+  },
+  {
+   "id": 5,
+   "source": "Claude",
+   "relation": "contrasts_with",
+   "target": "GPT",
+   "verdict": "supported",
+   "reason": "Quote sets Claude agents against GPT agents."
+  },
+  {
+   "id": 6,
+   "source": "recursive self-improvement",
+   "relation": "depends_on",
+   "target": "harness engineering",
+   "verdict": "supported",
+   "reason": "Quote says recursive self-improvement proceeds through harness engineering."
+  }
+ ]
+}
