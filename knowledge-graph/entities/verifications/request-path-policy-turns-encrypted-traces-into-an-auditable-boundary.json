@@ -1,0 +1,22 @@
+{
+ "note": "request-path-policy-turns-encrypted-traces-into-an-auditable-boundary",
+ "verifier_version": "v2",
+ "candidates": 1,
+ "prompt_tokens": 852,
+ "completion_tokens": 401,
+ "reasoning_tokens": 347,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 7.7,
+ "completion_tokens_all": 401,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Request-path policy",
+   "relation": "uses",
+   "target": "Encrypted reasoning blocks",
+   "verdict": "supported",
+   "reason": "Quote says the policy turns encrypted reasoning blocks into a boundary, actively employing them."
+  }
+ ]
+}

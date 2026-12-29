@@ -1,0 +1,115 @@
+{
+ "note": "notes-on-encrypted-reasoning-blocks-need-request-path-policy",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "3ec447799887b11c",
+ "extracted_at": "2026-12-29T11:09:50-05:00",
+ "prompt_tokens": 1615,
+ "completion_tokens": 5090,
+ "reasoning_tokens": 4110,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 112.7,
+ "completion_tokens_all": 5090,
+ "entities": [
+  {
+   "name": "DeepInspect",
+   "type": "Organization",
+   "quote": "DeepInspect argues that encrypted reasoning blocks require an enforcement decision on the HTTP request that carries prompt and response data."
+  },
+  {
+   "name": "Stealing Reasoning Traces from Proprietary LLM APIs",
+   "type": "Paper",
+   "quote": "The authors of 'Stealing Reasoning Traces from Proprietary LLM APIs' reported on August 10, 2026 that encrypted reasoning blocks can be carried between sessions, users, and models in a provider family, based on 315,320 decoded blocks from public repositories."
+  },
+  {
+   "name": "encrypted reasoning blocks",
+   "type": "Concept",
+   "quote": "DeepInspect argues that encrypted reasoning blocks require an enforcement decision on the HTTP request that carries prompt and response data."
+  },
+  {
+   "name": "HTTP request",
+   "type": "Concept",
+   "quote": "DeepInspect argues that encrypted reasoning blocks require an enforcement decision on the HTTP request that carries prompt and response data."
+  },
+  {
+   "name": "public repositories",
+   "type": "Dataset",
+   "quote": "The authors of 'Stealing Reasoning Traces from Proprietary LLM APIs' reported on August 10, 2026 that encrypted reasoning blocks can be carried between sessions, users, and models in a provider family, based on 315,320 decoded blocks from public repositories."
+  },
+  {
+   "name": "PII artifacts",
+   "type": "Concept",
+   "quote": "The decoded blocks held 367 PII artifacts and 182 credentials."
+  },
+  {
+   "name": "credentials",
+   "type": "Concept",
+   "quote": "The decoded blocks held 367 PII artifacts and 182 credentials."
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Provider key management, envelope design, model-family compatibility, and the fixes for the demonstrated extraction paths belong to Anthropic, OpenAI, and Google; a gateway cannot enforce those."
+  },
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "Provider key management, envelope design, model-family compatibility, and the fixes for the demonstrated extraction paths belong to Anthropic, OpenAI, and Google; a gateway cannot enforce those."
+  },
+  {
+   "name": "Google",
+   "type": "Organization",
+   "quote": "Provider key management, envelope design, model-family compatibility, and the fixes for the demonstrated extraction paths belong to Anthropic, OpenAI, and Google; a gateway cannot enforce those."
+  },
+  {
+   "name": "DLP",
+   "type": "Tool",
+   "quote": "DLP based on destination domain alone leaves the engine without context."
+  },
+  {
+   "name": "decision record",
+   "type": "Concept",
+   "quote": "The decision record should preserve identity, route, classification, policy version, outcome, and timestamp."
+  }
+ ],
+ "relations": [
+  {
+   "source": "encrypted reasoning blocks",
+   "relation": "depends_on",
+   "target": "HTTP request",
+   "quote": "DeepInspect argues that encrypted reasoning blocks require an enforcement decision on the HTTP request that carries prompt and response data.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says encrypted reasoning blocks require an enforcement decision on the HTTP request."
+  },
+  {
+   "source": "Stealing Reasoning Traces from Proprietary LLM APIs",
+   "relation": "uses",
+   "target": "public repositories",
+   "quote": "The authors of 'Stealing Reasoning Traces from Proprietary LLM APIs' reported on August 10, 2026 that encrypted reasoning blocks can be carried between sessions, users, and models in a provider family, based on 315,320 decoded blocks from public repositories.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the reported finding is based on decoded blocks from public repositories.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "DeepInspect",
+   "relation": "depends_on",
+   "target": "HTTP request",
+   "quote": "DeepInspect argues that encrypted reasoning blocks require an enforcement decision on the HTTP request that carries prompt and response data.",
+   "verifier": "co_mention",
+   "verifier_reason": "DeepInspect argues about blocks needing HTTP-request enforcement; it does not depend on the request."
+  }
+ ]
+}

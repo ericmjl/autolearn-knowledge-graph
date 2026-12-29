@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-encrypted-reasoning-blocks-need-request-path-policy",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 990,
+ "completion_tokens": 517,
+ "reasoning_tokens": 381,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.8,
+ "completion_tokens_all": 517,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "DeepInspect",
+   "relation": "depends_on",
+   "target": "HTTP request",
+   "verdict": "co_mention",
+   "reason": "DeepInspect argues about blocks needing HTTP-request enforcement; it does not depend on the request."
+  },
+  {
+   "id": 1,
+   "source": "encrypted reasoning blocks",
+   "relation": "depends_on",
+   "target": "HTTP request",
+   "verdict": "supported",
+   "reason": "Quote says encrypted reasoning blocks require an enforcement decision on the HTTP request."
+  },
+  {
+   "id": 2,
+   "source": "Stealing Reasoning Traces from Proprietary LLM APIs",
+   "relation": "uses",
+   "target": "public repositories",
+   "verdict": "supported",
+   "reason": "Quote says the reported finding is based on decoded blocks from public repositories."
+  }
+ ]
+}

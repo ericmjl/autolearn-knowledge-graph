@@ -66772,6 +66772,42 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "deepinspect": {
+   "name": "DeepInspect",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "http-request": {
+   "name": "HTTP request",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "public-repositories": {
+   "name": "public repositories",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pii-artifacts": {
+   "name": "PII artifacts",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "decision-record": {
+   "name": "decision record",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "request-path-policy": {
+   "name": "Request-path policy",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -103727,6 +103763,36 @@
    "string": 0.857,
    "cosine": 0.918,
    "note": "per-workload-baselines-and-unit-of-work-ratios-separate-runaway-loops-from-busy-days",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "HTTP request",
+   "b": "pull requests",
+   "b_id": "pull-requests",
+   "string": 0.75,
+   "cosine": 0.777,
+   "note": "notes-on-encrypted-reasoning-blocks-need-request-path-policy",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "PII artifacts",
+   "b": "artifact",
+   "b_id": "artifact",
+   "string": 0.8,
+   "cosine": 0.747,
+   "note": "notes-on-encrypted-reasoning-blocks-need-request-path-policy",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "decision record",
+   "b": "decision contract",
+   "b_id": "decision-contract",
+   "string": 0.75,
+   "cosine": 0.8,
+   "note": "notes-on-encrypted-reasoning-blocks-need-request-path-policy",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

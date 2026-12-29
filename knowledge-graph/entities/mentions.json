@@ -53556,7 +53556,7 @@
   "type": "Concept",
   "quote": "ProjectCOZY lays out what a real LLM cost anomaly looks like in the token primitives",
   "id": "llm-cost-anomaly",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-cost-anomaly-detection-that-catches-real-problems",
@@ -53565,7 +53565,7 @@
   "type": "Organization",
   "quote": "ProjectCOZY lays out what a real LLM cost anomaly looks like in the token primitives",
   "id": "projectcozy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-cost-anomaly-detection-that-catches-real-problems",
@@ -53574,7 +53574,7 @@
   "type": "Method",
   "quote": "Rate-of-change thresholds beat absolute ceilings.",
   "id": "rate-of-change-thresholds",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-cost-anomaly-detection-that-catches-real-problems",
@@ -53583,7 +53583,7 @@
   "type": "Concept",
   "quote": "Rate-of-change thresholds beat absolute ceilings.",
   "id": "absolute-ceilings",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-cost-anomaly-detection-that-catches-real-problems",
@@ -53610,7 +53610,7 @@
   "type": "Concept",
   "quote": "A runaway loop shows rising request count with flat cost per request and rising input per request",
   "id": "runaway-loop",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-cost-anomaly-detection-that-catches-real-problems",
@@ -53619,7 +53619,7 @@
   "type": "Method",
   "quote": "Cost per unit of work separates runaway loops from legitimate growth.",
   "id": "cost-per-unit-of-work",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-cost-anomaly-detection-that-catches-real-problems",
@@ -53628,7 +53628,7 @@
   "type": "Concept",
   "quote": "The turn-ceiling tail catches loops early.",
   "id": "turn-ceiling-tail",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-cost-anomaly-detection-that-catches-real-problems",
@@ -53637,7 +53637,7 @@
   "type": "Concept",
   "quote": "Rate-of-change detection is blind to slow drift.",
   "id": "slow-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-cost-anomaly-detection-that-catches-real-problems",
@@ -53646,7 +53646,7 @@
   "type": "Method",
   "quote": "catching these needs a monthly comparison of cost per unit of work against the figure from three months ago",
   "id": "monthly-comparison",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-engineering-evals-regression-gates-in-ci",
@@ -73591,6 +73591,114 @@
   "quote": "The article draws on the preprint, OpenAI documentation, and Anthropic documentation",
   "id": "anthropic",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-encrypted-reasoning-blocks-need-request-path-policy",
+  "kind": "source-note",
+  "surface": "DeepInspect",
+  "type": "Organization",
+  "quote": "DeepInspect argues that encrypted reasoning blocks require an enforcement decision on the HTTP request that carries prompt and response data.",
+  "id": "deepinspect",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-encrypted-reasoning-blocks-need-request-path-policy",
+  "kind": "source-note",
+  "surface": "Stealing Reasoning Traces from Proprietary LLM APIs",
+  "type": "Paper",
+  "quote": "The authors of 'Stealing Reasoning Traces from Proprietary LLM APIs' reported on August 10, 2026 that encrypted reasoning blocks can be carried between sessions, users, and models in a provider family, based on 315,320 decoded blocks from public repositories.",
+  "id": "stealing-reasoning-traces-from-proprietary-llm-apis",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-encrypted-reasoning-blocks-need-request-path-policy",
+  "kind": "source-note",
+  "surface": "encrypted reasoning blocks",
+  "type": "Concept",
+  "quote": "DeepInspect argues that encrypted reasoning blocks require an enforcement decision on the HTTP request that carries prompt and response data.",
+  "id": "encrypted-reasoning-blocks",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-encrypted-reasoning-blocks-need-request-path-policy",
+  "kind": "source-note",
+  "surface": "HTTP request",
+  "type": "Concept",
+  "quote": "DeepInspect argues that encrypted reasoning blocks require an enforcement decision on the HTTP request that carries prompt and response data.",
+  "id": "http-request",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-encrypted-reasoning-blocks-need-request-path-policy",
+  "kind": "source-note",
+  "surface": "public repositories",
+  "type": "Dataset",
+  "quote": "The authors of 'Stealing Reasoning Traces from Proprietary LLM APIs' reported on August 10, 2026 that encrypted reasoning blocks can be carried between sessions, users, and models in a provider family, based on 315,320 decoded blocks from public repositories.",
+  "id": "public-repositories",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-encrypted-reasoning-blocks-need-request-path-policy",
+  "kind": "source-note",
+  "surface": "PII artifacts",
+  "type": "Concept",
+  "quote": "The decoded blocks held 367 PII artifacts and 182 credentials.",
+  "id": "pii-artifacts",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-encrypted-reasoning-blocks-need-request-path-policy",
+  "kind": "source-note",
+  "surface": "credentials",
+  "type": "Concept",
+  "quote": "The decoded blocks held 367 PII artifacts and 182 credentials.",
+  "id": "credentials",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-encrypted-reasoning-blocks-need-request-path-policy",
+  "kind": "source-note",
+  "surface": "Anthropic",
+  "type": "Organization",
+  "quote": "Provider key management, envelope design, model-family compatibility, and the fixes for the demonstrated extraction paths belong to Anthropic, OpenAI, and Google; a gateway cannot enforce those.",
+  "id": "anthropic",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-encrypted-reasoning-blocks-need-request-path-policy",
+  "kind": "source-note",
+  "surface": "OpenAI",
+  "type": "Organization",
+  "quote": "Provider key management, envelope design, model-family compatibility, and the fixes for the demonstrated extraction paths belong to Anthropic, OpenAI, and Google; a gateway cannot enforce those.",
+  "id": "openai",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-encrypted-reasoning-blocks-need-request-path-policy",
+  "kind": "source-note",
+  "surface": "Google",
+  "type": "Organization",
+  "quote": "Provider key management, envelope design, model-family compatibility, and the fixes for the demonstrated extraction paths belong to Anthropic, OpenAI, and Google; a gateway cannot enforce those.",
+  "id": "google",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-encrypted-reasoning-blocks-need-request-path-policy",
+  "kind": "source-note",
+  "surface": "DLP",
+  "type": "Tool",
+  "quote": "DLP based on destination domain alone leaves the engine without context.",
+  "id": "dlp",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-encrypted-reasoning-blocks-need-request-path-policy",
+  "kind": "source-note",
+  "surface": "decision record",
+  "type": "Concept",
+  "quote": "The decision record should preserve identity, route, classification, policy version, outcome, and timestamp.",
+  "id": "decision-record",
+  "how": "new"
  },
  {
   "note": "notes-on-encrypted-reasoning-is-still-agent-state",
@@ -142098,7 +142206,7 @@
   "type": "Concept",
   "quote": "Per-workload rolling baselines and unit-of-work ratios separate a runaway loop from a busy day.",
   "id": "per-workload-rolling-baseline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-workload-baselines-and-unit-of-work-ratios-separate-runaway-loops-from-busy-days",
@@ -142107,7 +142215,7 @@
   "type": "Metric",
   "quote": "log the four primitives per workload per hour, compute the rolling median",
   "id": "rolling-median",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-workload-baselines-and-unit-of-work-ratios-separate-runaway-loops-from-busy-days",
@@ -142116,7 +142224,7 @@
   "type": "Concept",
   "quote": "each anomaly has a distinct shape across four primitives (input tokens, output tokens, cached input, request count)",
   "id": "four-primitives",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-workload-baselines-and-unit-of-work-ratios-separate-runaway-loops-from-busy-days",
@@ -142143,7 +142251,7 @@
   "type": "Concept",
   "quote": "separate a runaway loop from a busy day",
   "id": "busy-day",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-workload-baselines-and-unit-of-work-ratios-separate-runaway-loops-from-busy-days",
@@ -142152,7 +142260,7 @@
   "type": "Concept",
   "quote": "the share of runs hitting the turn ceiling trips an alert before token numbers move",
   "id": "turn-ceiling",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-workload-baselines-and-unit-of-work-ratios-separate-runaway-loops-from-busy-days",
@@ -142161,7 +142269,7 @@
   "type": "Method",
   "quote": "Rate-of-change detection is blind to anything that grows smoothly",
   "id": "rate-of-change-detection",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-workload-baselines-and-unit-of-work-ratios-separate-runaway-loops-from-busy-days",
@@ -142179,7 +142287,7 @@
   "type": "Method",
   "quote": "treat slow drift with a monthly human comparison of cost per unit of work against the figure from three months ago",
   "id": "monthly-human-comparison",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-workload-baselines-and-unit-of-work-ratios-separate-runaway-loops-from-busy-days",
@@ -149793,6 +149901,51 @@
   "type": "Paper",
   "quote": "Characterizing and Detecting Unfaithful Work Reports by Coding Agents",
   "id": "characterizing-and-detecting-unfaithful-work-reports-by-coding-agents",
+  "how": "alias"
+ },
+ {
+  "note": "request-path-policy-turns-encrypted-traces-into-an-auditable-boundary",
+  "kind": "evergreen",
+  "surface": "Request-path policy",
+  "type": "Concept",
+  "quote": "Request-path policy turns encrypted reasoning blocks into an auditable boundary.",
+  "id": "request-path-policy",
+  "how": "new"
+ },
+ {
+  "note": "request-path-policy-turns-encrypted-traces-into-an-auditable-boundary",
+  "kind": "evergreen",
+  "surface": "Encrypted reasoning blocks",
+  "type": "Concept",
+  "quote": "Request-path policy turns encrypted reasoning blocks into an auditable boundary.",
+  "id": "encrypted-reasoning-blocks",
+  "how": "alias"
+ },
+ {
+  "note": "request-path-policy-turns-encrypted-traces-into-an-auditable-boundary",
+  "kind": "evergreen",
+  "surface": "policy-aware proxy",
+  "type": "Tool",
+  "quote": "a policy-aware proxy flags blocks that carry reasoning fields when extended thinking is off and alerts on size anomalies",
+  "id": "policy-aware-proxy",
+  "how": "alias"
+ },
+ {
+  "note": "request-path-policy-turns-encrypted-traces-into-an-auditable-boundary",
+  "kind": "evergreen",
+  "surface": "decision record",
+  "type": "Concept",
+  "quote": "The decision record preserves the requesting identity, route, classification result, policy version, outcome, and timestamp",
+  "id": "decision-record",
+  "how": "alias"
+ },
+ {
+  "note": "request-path-policy-turns-encrypted-traces-into-an-auditable-boundary",
+  "kind": "evergreen",
+  "surface": "DeepInspect",
+  "type": "Paper",
+  "quote": "According to the DeepInspect source, providers remediated the demonstrated extraction routes",
+  "id": "deepinspect",
   "how": "alias"
  },
  {

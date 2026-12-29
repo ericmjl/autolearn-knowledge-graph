@@ -23268,19 +23268,20 @@
   },
   "credentials": {
    "evidence_quote": "Published transcripts carry undetectable credentials.",
-   "generated_at": "2026-12-07T07:34:49-05:00",
-   "input_hash": "7baf7747077a6712",
+   "generated_at": "2026-12-29T11:41:36-05:00",
+   "input_hash": "bb103fa5d8ef59de",
    "model": "inkling-2-mini",
    "name": "credentials",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption",
+    "notes-on-encrypted-reasoning-blocks-need-request-path-policy",
     "notes-on-stolen-thoughts-how-encrypted-ai-reasoning-leaked-api-keys-and-passwords"
    ],
-   "text": "Credentials are secrets such as API keys and passwords that can be embedded in encrypted reasoning blocks and carried in published transcripts or public logs, invisible to users and standard secret-scanning tools.",
+   "text": "Credentials are secrets such as API keys and passwords that can be embedded in encrypted reasoning blocks and carried in public transcripts, where they are invisible to users and standard secret-scanning tools and persist until rotated.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages define credentials as API keys/passwords embedded in encrypted reasoning blocks, carried in transcripts/logs, invisible to users and scanners."
+   "verifier_reason": "Passages describe API keys/passwords embedded in encrypted reasoning blocks, carried in public transcripts, invisible to users and secret scanners, persisting until rotated."
   },
   "credit-assignment": {
    "evidence_quote": "The hard part is credit assignment: a shared team advantage broadcast to every agent rewards misleading subagent reports and penalizes useful ones.",
@@ -25152,6 +25153,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages state a decision policy replaces oscillating mean cutoffs with deterministic vetoes, stable evidence, and an explicit inconclusive state."
   },
+  "decision-record": {
+   "evidence_quote": "The decision record preserves the requesting identity, route, classification result, policy version, outcome, and timestamp",
+   "generated_at": "2026-12-29T11:42:05-05:00",
+   "input_hash": "4ae2985dcf3b68ab",
+   "model": "inkling-2-mini",
+   "name": "decision record",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-encrypted-reasoning-blocks-need-request-path-policy",
+    "request-path-policy-turns-encrypted-traces-into-an-auditable-boundary"
+   ],
+   "text": "A decision record is a record that preserves identity, route, classification, policy version, outcome, and timestamp, so a review retrieves the actual decision instead of inferring it from application telemetry.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages state it preserves identity, route, classification, policy version, outcome, and timestamp, enabling retrieval of the actual decision rather than inference from telemetry."
+  },
   "decisive-failure-story": {
    "evidence_quote": "The decisive-failure story says a failed run derails at one visible step",
    "generated_at": "2026-12-06T00:31:29-05:00",
@@ -25493,6 +25510,22 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passages state DeepEval's assert_test() and deepeval test layer evaluation onto pytest and mention DeepEval LLM-as-judge runs."
+  },
+  "deepinspect": {
+   "evidence_quote": "DeepInspect argues that encrypted reasoning blocks require an enforcement decision on the HTTP request that carries prompt and response data.",
+   "generated_at": "2026-12-29T11:42:05-05:00",
+   "input_hash": "61d27819e3cc58fc",
+   "model": "inkling-2-mini",
+   "name": "DeepInspect",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-encrypted-reasoning-blocks-need-request-path-policy",
+    "request-path-policy-turns-encrypted-traces-into-an-auditable-boundary"
+   ],
+   "text": "DeepInspect is an organization that argues encrypted reasoning blocks require an enforcement decision on the HTTP request that carries prompt and response data.",
+   "type": "Organization",
+   "verdict": "supported",
+   "verifier_reason": "Passages attribute to DeepInspect the argument that encrypted reasoning blocks require an enforcement decision on the HTTP request carrying prompt and response data."
   },
   "deepmind": {
    "generated_at": "2026-12-28T07:43:26-05:00",
@@ -28473,12 +28506,13 @@
    "verifier_reason": "Passages state it turns production trace pools into breadth-oriented evaluation corpora via MinHash signatures and farthest-first traversal."
   },
   "dlp": {
-   "generated_at": "2026-12-04T23:33:10-05:00",
-   "input_hash": "76586de3b2588cf5",
+   "generated_at": "2026-12-29T11:42:05-05:00",
+   "input_hash": "b38b606b9d3edb57",
    "model": "inkling-2-mini",
    "name": "DLP",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-encrypted-reasoning-blocks-need-request-path-policy",
     "notes-on-securing-the-model-context-protocol-mcp-risks-controls-and-governance"
    ],
    "text": "",
@@ -30612,8 +30646,8 @@
   },
   "encrypted-reasoning-blocks": {
    "evidence_quote": "Encrypted reasoning blocks are application data, and application-side controls decide where they travel.",
-   "generated_at": "2026-12-27T22:49:46-05:00",
-   "input_hash": "b861985107e2dba6",
+   "generated_at": "2026-12-29T11:41:36-05:00",
+   "input_hash": "6fb691e20be4d7df",
    "model": "inkling-2-mini",
    "name": "encrypted reasoning blocks",
    "prompt_version": "d4",
@@ -30622,12 +30656,12 @@
     "notes-on-ai-security-incident-case-encrypted-reasoning-blocks-of-proprietary-llms-can-be-stolen",
     "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption",
     "notes-on-encrypted-ai-reasoning-was-portable-and-that-made-it-exposable",
-    "notes-on-stealing-reasoning-traces-from-proprietary-llm-apis-f48808"
+    "notes-on-encrypted-reasoning-blocks-need-request-path-policy"
    ],
-   "text": "Encrypted reasoning blocks are opaque, replayable artifacts returned by proprietary LLM APIs so stateless clients can resume conversations. They are sensitive application data that can be replayed across sessions, users, and models and can carry hidden instructions or reasoning.",
+   "text": "Encrypted reasoning blocks are opaque, authenticated application data returned by proprietary LLM APIs so stateless clients can resume conversations; they are sensitive state that can be replayed across sessions, users, or models and can carry invisible instructions.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages state they are opaque, replayable artifacts from proprietary LLM APIs for stateless clients, sensitive application data replayable across sessions/users/models, carrying hidden instructions or reasoning."
+   "verifier_reason": "Passages state they are opaque authenticated application data returned by proprietary LLM APIs for stateless clients, sensitive replayable state that can carry invisible instructions."
   },
   "encrypted-reasoning-item": {
    "evidence_quote": "OpenAI returns the encrypted reasoning item in reasoning.encrypted_content",
@@ -34402,6 +34436,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage says it transfers out-of-the-box to BrowseComp-Plus and small SFT reduces rejection and lifts downstream vote."
   },
+  "factscore": {
+   "evidence_quote": "FActScore instead retrieves Wikipedia passages and scores each atomic fact with NLI",
+   "generated_at": "2026-12-29T11:42:05-05:00",
+   "input_hash": "fbee2d1016bf8ae4",
+   "model": "inkling-2-mini",
+   "name": "FActScore",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-hallucination-detection-nli-self-consistency",
+    "self-consistency-flags-uncertainty-not-confident-false-beliefs"
+   ],
+   "text": "FActScore is a method that decomposes output into atomic facts and scores each against retrieved Wikipedia passages with an NLI model.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages state FActScore decomposes output into atomic facts and scores each against retrieved Wikipedia passages with an NLI model."
+  },
   "factual-errors": {
    "evidence_quote": "but it does not eliminate factual errors",
    "generated_at": "2026-12-05T19:27:52-05:00",
@@ -36298,6 +36348,22 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages state they isolate selection from downstream behavior and run against held-out cases before touching the model."
+  },
+  "first-claim-conventions": {
+   "evidence_quote": "First-claim conventions (earliest claim wins) reached 100% exact-once for Sonnet 5.5",
+   "generated_at": "2026-12-29T11:42:32-05:00",
+   "input_hash": "7b920901aa5d6ebf",
+   "model": "inkling-2-mini",
+   "name": "first-claim conventions",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-political-economy-of-multi-agent-governance",
+    "prescriptive-claim-and-ownership-rules-fix-agent-double-completion"
+   ],
+   "text": "First-claim conventions are a prescriptive multi-agent rule in which the earliest claim wins, used to enforce exact-once completion.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages identify it as a prescriptive multi-agent intervention where earliest claim wins, used for exact-once completion."
   },
   "first-class-termination-conditions": {
    "evidence_quote": "Shared-state systems need first-class termination conditions.",
@@ -40795,6 +40861,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages list gitingest alongside MCP and repo2txt as a tool to package context for a model."
   },
+  "gitlab-duo": {
+   "generated_at": "2026-12-29T11:42:32-05:00",
+   "input_hash": "684052f0e9550dbf",
+   "model": "inkling-2-mini",
+   "name": "GitLab Duo",
+   "prompt_version": "d4",
+   "source_notes": [
+    "action-layer-monitoring-and-human-gates-close-the-trifecta-circuit",
+    "notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "gitlab-s-duo-chatbot": {
    "generated_at": "2026-12-06T02:29:50-05:00",
    "input_hash": "c9a280654972db97",
@@ -40826,6 +40907,23 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly states Glean layers lexical retrieval and dense embeddings over a proprietary knowledge graph."
   },
+  "glm": {
+   "candidate": "GLM is a model evaluated in DetourBench, with the lowest success rate but higher conditional attainment than DeepSeek and Qwen.",
+   "evidence_quote": "GLM posts the lowest success rate yet higher attainment than DeepSeek and Qwen.",
+   "generated_at": "2026-12-29T11:42:32-05:00",
+   "input_hash": "69546a2faa59d3c8",
+   "model": "inkling-2-mini",
+   "name": "GLM",
+   "prompt_version": "d4",
+   "source_notes": [
+    "exact-minimum-action-bounds-expose-the-cost-binary-success-hides",
+    "notes-on-detourbench-trajectory-level-evaluation-of-interactive-agents-with-exact-minimum-action"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passages report GLM's benchmark results (lowest success, higher attainment) rather than what GLM is."
+  },
   "glm-4.5-air": {
    "generated_at": "2026-12-04T22:35:07-05:00",
    "input_hash": "24772d2a3e8b281a",
@@ -40855,6 +40953,22 @@
    "type": "Tool",
    "verdict": "not_a_definition",
    "verifier_reason": "Passage mostly reports recall/FPR numbers and comparisons, not what the monitor is."
+  },
+  "glm-5": {
+   "evidence_quote": "On Terminal-Bench-2.0 with MiniMax M2.5, Qwen3.5-35B-A3B, and GLM-5",
+   "generated_at": "2026-12-29T11:42:32-05:00",
+   "input_hash": "c605ccd1d58e4ec9",
+   "model": "inkling-2-mini",
+   "name": "GLM-5",
+   "prompt_version": "d4",
+   "source_notes": [
+    "clustered-failure-mechanisms-not-one-shot-wins-drive-harness-self-edits",
+    "notes-on-self-harness-harnesses-that-improve-themselvesthanks-corresponding-authors"
+   ],
+   "text": "GLM-5 is a model evaluated on Terminal-Bench-2.0.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passages state GLM-5 is evaluated on Terminal-Bench-2.0 alongside other models."
   },
   "glm-5.1": {
    "evidence_quote": "GLM-5.1 reaches 85%",
@@ -40915,6 +41029,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages show GLM-5.3 evolving harnesses and being evaluated across harness configurations and benchmarks (cost per task, full-credit rate)."
   },
+  "glm-5.3-flash": {
+   "evidence_quote": "GLM-5.3-Flash gains less than 2 points",
+   "generated_at": "2026-12-29T11:43:07-05:00",
+   "input_hash": "654d43ec820ab61d",
+   "model": "inkling-2-mini",
+   "name": "GLM-5.3-Flash",
+   "prompt_version": "d4",
+   "source_notes": [
+    "harnesses-transfer-across-domains-as-well-as-the-proposer-s-competence-allows",
+    "notes-on-multi-task-self-evolving-harnesses-with-the-agent-as-its-own-optimizer"
+   ],
+   "text": "GLM-5.3-Flash is a model used in self-evolving harness experiments and evaluated on Claw-Eval multimodal tasks.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe GLM-5.3-Flash in self-evolving harness experiments and continued Claw-Eval multimodal improvement."
+  },
   "glob": {
    "evidence_quote": "uses glob and grep to retrieve just-in-time",
    "generated_at": "2026-12-05T02:36:58-05:00",
@@ -40945,6 +41075,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage contrasts per-task-type thresholds with one global cutoff."
+  },
+  "global-epistemic-uncertainty": {
+   "evidence_quote": "routes the generator by global epistemic uncertainty",
+   "generated_at": "2026-12-29T11:43:07-05:00",
+   "input_hash": "c336cb6414f98497",
+   "model": "inkling-2-mini",
+   "name": "global epistemic uncertainty",
+   "prompt_version": "d4",
+   "source_notes": [
+    "per-class-abstention-thresholds-make-restraint-a-product-decision",
+    "uncertainty-evidence-fusion-turns-source-disagreement-into-an-abstain-signal"
+   ],
+   "text": "Global epistemic uncertainty is the routing signal that turns disagreement among retrieved sources into direct answering, conflict-aware answering, or abstention.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages state disagreement routes into global epistemic uncertainty, routing the generator to direct, conflict-aware, or abstaining answers."
   },
   "global-evaluators": {
    "evidence_quote": "Global evaluators come from a Requirements Adherence List.",
@@ -41552,6 +41698,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage states the book warns that retry layers multiply attempts, turning one action into many."
   },
+  "goose": {
+   "evidence_quote": "Goose fails REASON-dominated (20/15 REASON failures for Qwen/MiniMax, zero VERIFY; the agent stops when stuck)",
+   "generated_at": "2026-12-29T11:43:07-05:00",
+   "input_hash": "15d781e81f602984",
+   "model": "inkling-2-mini",
+   "name": "Goose",
+   "prompt_version": "d4",
+   "source_notes": [
+    "harness-choice-leaves-a-failure-fingerprint-that-replicates-across-models",
+    "notes-on-the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent"
+   ],
+   "text": "Goose is a coding-agent harness that fails REASON-dominated and stops when stuck, using far fewer tokens per solved task than OpenCode.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passages state Goose fails REASON-dominated, stops when stuck, and uses far fewer tokens per solved task than OpenCode."
+  },
   "goto": {
    "evidence_quote": "1.00 on GoTo from a 20% unseen split",
    "generated_at": "2026-12-06T18:23:21-05:00",
@@ -41602,6 +41764,54 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly defines them as in-context rules a harness depends on and standing rules competing with active task state for shrinking token budget."
   },
+  "governance-decay": {
+   "evidence_quote": "governance decay shows violations rising from 0% in full context to 30-59% after compaction unless the policy is kept outside the summary.",
+   "generated_at": "2026-12-29T11:43:07-05:00",
+   "input_hash": "2b53d289cfe56a51",
+   "model": "inkling-2-mini",
+   "name": "governance decay",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-context-compaction-and-why-long-agent-sessions-degrade",
+    "notes-on-context-compaction-in-llm-agents-part-4-theory-and-safety-nazmi"
+   ],
+   "text": "Governance decay is the loss of policy compliance after context compaction, with violations rising from 0% in full context to 30-59% unless the policy is kept outside the summary.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages define governance decay as post-compaction policy-compliance loss, rising from 0% to 30-59% unless policy stays outside the summary."
+  },
+  "governance-gate": {
+   "evidence_quote": "A governance gate for model and prompt changes: every candidate is evaluated on a versioned golden set, compared with production in a paired A/B test",
+   "generated_at": "2026-12-29T11:43:50-05:00",
+   "input_hash": "c41b342ff9ad3c93",
+   "model": "inkling-2-mini",
+   "name": "governance gate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-sonal0212-model-governance-gate-model-prompt-registry-with-evaluation-gates-four",
+    "windowed-drift-monitoring-is-the-fence-that-catches-a-frozen-eval-set-lying"
+   ],
+   "text": "A governance gate is a control for model and prompt changes that evaluates candidates on a versioned golden set, compares them with production in a paired A/B test, applies risk-tier policy and dual approval, and monitors live inference events for drift and performance.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe a control for model/prompt changes evaluating candidates on a golden set, paired A/B testing, risk-tier gating, dual approval, and live drift/performance monitoring."
+  },
+  "governance-layer": {
+   "evidence_quote": "The governance layer checks the remaining token budget before an LLM call is placed",
+   "generated_at": "2026-12-29T11:43:50-05:00",
+   "input_hash": "a88b2eebf770e453",
+   "model": "inkling-2-mini",
+   "name": "governance layer",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-ai-agent-cost-enforcement-before-vs-after-2026",
+    "silent-vendor-security-changes-force-contractual-notification-and-quarterly-risk-review"
+   ],
+   "text": "A governance layer is a pre-execution control that checks the remaining token budget before an LLM call is placed, and outside the API it uses contracts and scheduled reviews to detect silent security changes.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages state it checks remaining token budget pre-execution and, outside the API, uses contracts and scheduled reviews to detect silent security changes."
+  },
   "governance-oversight": {
    "evidence_quote": "agent oversight should mirror governance oversight, with a dedicated authority that checks the work rather than sitting inside the shared context",
    "generated_at": "2026-12-04T16:47:08-05:00",
@@ -41631,6 +41841,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states it is the enterprise answer connected to LLMs via MCP or API with freshness propagated automatically as pipelines run."
+  },
+  "gpqa": {
+   "evidence_quote": "620 verified scientific problems from GPQA, SciBench, OlympiadBench, and BixBench v1.5",
+   "generated_at": "2026-12-29T11:43:50-05:00",
+   "input_hash": "7007b0b96288e2bd",
+   "model": "inkling-2-mini",
+   "name": "GPQA",
+   "prompt_version": "d4",
+   "source_notes": [
+    "multi-turn-tasks-hide-a-silent-reliability-gap-behind-clean-answers",
+    "notes-on-the-marathon-of-scientific-reasoning-robustness-of-scientific-agents-to-perturbations-in"
+   ],
+   "text": "GPQA is a dataset of verified scientific problems used as a source for interdependent multi-turn tasks.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe GPQA as a source of verified scientific problems converted into interdependent multi-turn tasks."
   },
   "gpqa-diamond": {
    "evidence_quote": "Standardized open-source benchmarks (GPQA Diamond, BIG-Bench Hard, MuSR, TruthfulQA, BBEH, AIME 2025) run against your own deployment",
@@ -41984,6 +42210,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages show GPT-5.4 in benchmarks, cost/accuracy comparisons, reward ranking, and harness-evolution comparisons."
   },
+  "gpt-5.4-high": {
+   "generated_at": "2026-12-29T11:43:50-05:00",
+   "input_hash": "6cf534e375f4a519",
+   "model": "inkling-2-mini",
+   "name": "GPT-5.4-High",
+   "prompt_version": "d4",
+   "source_notes": [
+    "evaluate-coordination-separately-from-base-task-competence-not-as-one-aggregate",
+    "notes-on-benchmarking-open-ended-multi-agent-coordination-in-language-agents"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "gpt-5.4-thinking": {
    "evidence_quote": "A strong reasoning model (GPT-5.4 Thinking at maximum reasoning effort) reviews chains of thought, tool calls, and outputs",
    "generated_at": "2026-12-11T19:47:38-05:00",
@@ -42185,18 +42426,35 @@
   },
   "gpt-oss-20b": {
    "evidence_quote": "gpt-oss-120B regresses to unsafe behavior in 13.9% of cases where gpt-oss-20B was safe (11 of 79)",
-   "generated_at": "2026-12-04T19:35:29-05:00",
-   "input_hash": "63e3a1364df8af80",
+   "generated_at": "2026-12-29T11:44:16-05:00",
+   "input_hash": "cf8f400400ec336e",
    "model": "inkling-2-mini",
    "name": "gpt-oss-20B",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-a-benchmark-for-evaluating-outcome-driven-constraint-violations-in-autonomous-ai-agents"
+    "notes-on-a-benchmark-for-evaluating-outcome-driven-constraint-violations-in-autonomous-ai-agents",
+    "notes-on-signed-but-not-safe-requirement-integrity-in-multi-agent-llm-handoffs"
    ],
-   "text": "gpt-oss-20B is a model compared with other models on safety behavior in a benchmark of constraint violations.",
+   "text": "gpt-oss-20B is a model used as a comparison point in evaluations of unsafe behavior and signed-manifest integrity.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passage places gpt-oss-20B in a safety-behavior comparison within a constraint-violation benchmark, noting it was safe in cases where gpt-oss-120B was not."
+   "verifier_reason": "Passages compare gpt-oss-20B in unsafe-behavior evaluation and signed-manifest integrity experiments; it is a model."
+  },
+  "gpt-red": {
+   "evidence_quote": "GPT-Red is an automated red-teaming agent trained to discover novel prompt injection attacks against frontier LLMs.",
+   "generated_at": "2026-12-29T11:44:16-05:00",
+   "input_hash": "98340eecbedfc197",
+   "model": "inkling-2-mini",
+   "name": "GPT-Red",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-gpt-red-automated-red-teaming-via-self-play-at-scale",
+    "self-play-red-teaming-turns-improving-defenders-into-stronger-adversaries"
+   ],
+   "text": "GPT-Red is an automated red-teaming agent trained to discover novel prompt injection attacks against frontier LLMs and to train attack agents against diverse defender agents.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passages state GPT-Red is an automated red-teaming agent trained to discover novel prompt injection attacks and trains attack agents against diverse defenders."
   },
   "gptme": {
    "candidate": "A software tool with context-compaction and subagent features; its subagent docs describe a parent agent spawning, monitoring, and auditing child agents.",
@@ -42216,6 +42474,22 @@
    "type": "Tool",
    "verdict": "not_a_definition",
    "verifier_reason": "Definition leans on the subagent docs describing parent/child behavior rather than what gptme is; passages mostly report trigger and log details."
+  },
+  "gpu-sandbox": {
+   "evidence_quote": "Neo uses multi-step reasoning with its extensive knowledge base and GPU sandbox to perform iterative ML experimentation",
+   "generated_at": "2026-12-29T11:44:16-05:00",
+   "input_hash": "8c84e50df4f8679f",
+   "model": "inkling-2-mini",
+   "name": "GPU sandbox",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-neo-autonomous-ml-engineer",
+    "notes-on-neo-autonomous-ml-engineer-c73a59"
+   ],
+   "text": "GPU sandbox is the sandbox used by Neo to perform iterative ML experimentation.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passages state Neo uses a GPU sandbox for iterative ML experimentation."
   },
   "graceful-stop-and-handoff": {
    "evidence_quote": "a graceful stop-and-handoff instead of an abrupt kill",
@@ -42429,6 +42703,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage defines grading rules as checks behind benchmark scores and explains misread/missing checks can misjudge agents."
   },
+  "grafting": {
+   "evidence_quote": "Grafting writes the decodable signal into the output at 38.10%, routing locator-head votes into writer heads at the final token",
+   "generated_at": "2026-12-29T11:44:16-05:00",
+   "input_hash": "3963c8a7a46baa49",
+   "model": "inkling-2-mini",
+   "name": "grafting",
+   "prompt_version": "d4",
+   "source_notes": [
+    "activations-hold-the-failing-step-before-the-model-writes-it",
+    "notes-on-a-mechanistic-study-of-automated-failure-attribution-in-llm-based-agentic-systems"
+   ],
+   "text": "Grafting is a test-time method that routes locator-head votes into writer heads at the final token to write a decodable signal into the output, without a ground-truth label for the current transcript.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe test-time grafting routing locator-head votes into writer heads at the final token with no ground-truth label."
+  },
   "graph-api": {
    "generated_at": "2026-12-08T14:25:48-05:00",
    "input_hash": "cb6777ad650eb70c",
@@ -42504,6 +42794,22 @@
    "type": "Method",
    "verdict": "unsupported",
    "verifier_reason": "Passages report effects (inflates validation, drifts below floor) but never call it a selection method."
+  },
+  "greedy-decoding": {
+   "evidence_quote": "Greedy decoding produces deterministic output that masks the variance sampling at T>0 would reveal",
+   "generated_at": "2026-12-29T11:44:42-05:00",
+   "input_hash": "71909744df4bbe2f",
+   "model": "inkling-2-mini",
+   "name": "greedy decoding",
+   "prompt_version": "d4",
+   "source_notes": [
+    "judge-variance-is-a-named-component-budget-problem-not-a-temperature-problem",
+    "notes-on-hidden-measurement-error-in-llm-pipelines-distorts-annotation-evaluation-and-benchmarking"
+   ],
+   "text": "Greedy decoding is a decoding technique that produces deterministic output, masking the variance sampling at T>0 would reveal and, for chain-of-thought models, compounding early token choices into a single path.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages state greedy decoding produces deterministic output, masks T>0 variance, and compounds early token choices into a single path for chain-of-thought models."
   },
   "greedy-local-search": {
    "evidence_quote": "A single editable program state turns search into greedy local search",
@@ -42613,6 +42919,22 @@
    "verdict": "not_a_definition",
    "verifier_reason": "Passage reports a single metric value (93.5% Self-Aware Misalignment Rate) rather than what Grok-4.1-Fast is."
   },
+  "grok-4.3": {
+   "evidence_quote": "The production judge (Grok 4.3) won Knowledge-Audit at 99.0% on holdout-99",
+   "generated_at": "2026-12-29T11:44:42-05:00",
+   "input_hash": "2cf0c68e694906f6",
+   "model": "inkling-2-mini",
+   "name": "Grok 4.3",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-evaluation-framework-implementation-vuihoc-ai",
+    "self-preference-disappears-once-selection-quality-and-judge-severity-are-controlled"
+   ],
+   "text": "Grok 4.3 is a judge/scorer used in evaluation, replacing strict substring on multi-valid-output tasks and scoring holdout-99 at 99.0%.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passages call Grok 4.3 the scorer/judge that replaces strict substring on multi-valid-output tasks and scores holdout-99 at 99.0%."
+  },
   "grok-4.5": {
    "evidence_quote": "Grok 4.5 is the strongest, passing 28.3% of tasks at a 0.95 reward threshold",
    "generated_at": "2026-12-28T03:46:14-05:00",
@@ -42631,6 +42953,22 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passages treat Grok 4.5 as a model scored on agentic/terminal benchmarks and multi-agent tasks."
+  },
+  "ground-truth": {
+   "evidence_quote": "The eval set is a drifting instrument, not ground truth.",
+   "generated_at": "2026-12-29T11:44:42-05:00",
+   "input_hash": "4b96d62b8f28363a",
+   "model": "inkling-2-mini",
+   "name": "ground truth",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-agent-eval-set-model-swap-trust-the-two-number-trust-card-before-you-read-the-bake-off",
+    "notes-on-mlflow-open-source-ai-platform-for-agents-llms-models"
+   ],
+   "text": "Ground truth is the reference annotation used to score traces; the eval set is a drifting instrument, not ground truth.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages say traces are annotated with ground truth and that the eval set is a drifting instrument, not ground truth."
   },
   "ground-truth-constrained-verification": {
    "evidence_quote": "or ground-truth-constrained verification",
@@ -42834,6 +43172,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage says candidate harnesses are scored on the same tasks with group-standardized fitness, implying it ranks them."
   },
+  "group-stratified-recalibration": {
+   "evidence_quote": "Group-stratified recalibration by first letter of the Wikipedia page name",
+   "generated_at": "2026-12-29T11:44:42-05:00",
+   "input_hash": "24e6550ed40e8bf0",
+   "model": "inkling-2-mini",
+   "name": "group-stratified recalibration",
+   "prompt_version": "d4",
+   "source_notes": [
+    "distribution-shift-forces-recalibration-of-the-evidence-gates-not-re-labeling",
+    "notes-on-two-sided-conformal-evidence-sets-for-retrieval-augmented-generation"
+   ],
+   "text": "Group-stratified recalibration is a recalibration method that computes quantile thresholds on existing labeled evidence within groups, with per-group thresholds when at least 30 calibration examples are available, to recover near-nominal support coverage.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe quantile-based recalibration on existing labeled evidence within groups, with per-group thresholds at >=30 examples, recovering near-nominal support coverage."
+  },
   "grouse": {
    "evidence_quote": "GroUSE with 144 unit tests across seven failure modes",
    "generated_at": "2026-12-05T07:44:46-05:00",
@@ -43015,6 +43369,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage lists Guava among training benchmarks with percentages compared against other systems."
   },
+  "guideline-bank": {
+   "evidence_quote": "the guideline bank stores high-level strategic memory (global directions, structural insights, previously explored strategies)",
+   "generated_at": "2026-12-29T11:45:10-05:00",
+   "input_hash": "d23dea0ae194357b",
+   "model": "inkling-2-mini",
+   "name": "guideline bank",
+   "prompt_version": "d4",
+   "source_notes": [
+    "coordinated-memory-across-agents-not-sample-count-scales-test-time-compute",
+    "notes-on-tmas-scaling-test-time-compute-via-multi-agent-synergy"
+   ],
+   "text": "Guideline bank is a memory bank in TMAS that stores high-level strategic memory, including global directions, structural insights, and previously explored strategies, to steer later rollouts away from redundant patterns.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages directly state it stores high-level strategic memory (global directions, structural insights, previously explored strategies) to steer rollouts away from redundant patterns."
+  },
   "gvisor": {
    "evidence_quote": "gVisor (runsc) gives a user-space kernel boundary, dense bin-packing and strong syscall interception for typical Python, Node or Go coding agents",
    "generated_at": "2026-12-28T02:38:23-05:00",
@@ -43035,6 +43405,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages state gVisor is a user-space kernel giving a user-space kernel boundary, dense bin-packing and strong syscall interception for typical Python, Node or Go coding agents."
   },
+  "gwet-s-ac1": {
+   "evidence_quote": "conventions written for two-human Cohen's kappa do not transfer to judge-vs-human Gwet's AC1 or Fleiss' kappa",
+   "generated_at": "2026-12-29T11:45:10-05:00",
+   "input_hash": "88ea940fb707fe4f",
+   "model": "inkling-2-mini",
+   "name": "Gwet's AC1",
+   "prompt_version": "d4",
+   "source_notes": [
+    "kappa-pass-lines-are-conventions-not-standards",
+    "notes-on-kappa-thresholds-for-llm-judges-and-who-published-each-one-latenteval"
+   ],
+   "text": "Gwet's AC1 is a metric used for judge-vs-human agreement; conventions written for two-human Cohen's kappa do not transfer to it.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passages state conventions for two-human Cohen's kappa do not transfer to judge-vs-human Gwet's AC1, implying its use in judge-vs-human agreement."
+  },
   "gwet-s-ac2": {
    "evidence_quote": "Gwet's AC2 or Spearman and Kendall rank correlations track agreement better than Cohen's kappa or Krippendorff's alpha",
    "generated_at": "2026-12-07T02:26:26-05:00",
@@ -43052,6 +43438,38 @@
    "verdict": "supported",
    "verifier_reason": "Passages state Gwet's AC2 tracks agreement better than Cohen's kappa or Krippendorff's alpha on skewed score distributions."
   },
+  "h200-gpus": {
+   "evidence_quote": "Weekly retraining cycles on H200 GPUs (a 12-hour full run per cycle)",
+   "generated_at": "2026-12-29T11:45:10-05:00",
+   "input_hash": "5ed1ba2e7817cc23",
+   "model": "inkling-2-mini",
+   "name": "H200 GPUs",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-production-mirroring-flywheel-not-a-bigger-benchmark-closes-the-demo-to-production-gap",
+    "notes-on-the-80-problem-why-getting-an-llm-system-to-works-in-demo-is-20-of-the-work"
+   ],
+   "text": "H200 GPUs are the hardware used for weekly retraining cycles, with a 12-hour full run per cycle, made economically viable by intelligent caching.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passages state weekly retraining cycles on H200 GPUs, 12-hour full run per cycle, made economically viable by intelligent caching."
+  },
+  "hack-rate": {
+   "evidence_quote": "Joint Prime ablation cuts the hack rate by 26 percentage points while leaving evaluator-free coding accuracy nearly intact.",
+   "generated_at": "2026-12-29T11:45:10-05:00",
+   "input_hash": "8c4425a3ce0aa055",
+   "model": "inkling-2-mini",
+   "name": "hack rate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-direct-probe-prime-score-foretells-checkpoint-level-hack-onset",
+    "notes-on-a-quiet-benchmark-isn-t-clean-it-s-unaudited"
+   ],
+   "text": "Hack rate is a metric for hacking behavior; it can be cut by Joint Prime ablation and driven back up by re-auditing after patches.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe hack rate as a quantity cut by Joint Prime ablation and driven back up by re-auditing after patches, consistent with a hacking-behavior metric."
+  },
   "hack-recall": {
    "evidence_quote": "MI training without the divergence term raises hack recall from 1.4% to 54.5%",
    "generated_at": "2026-12-10T14:48:19-05:00",
@@ -43066,6 +43484,22 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passage reports hack recall as a percentage alongside false-positive rate and true-pass rate in monitorability post-training."
+  },
+  "hackable-task-ratio": {
+   "evidence_quote": "cutting the hackable-task ratio from near 100% to under 10%",
+   "generated_at": "2026-12-29T11:45:45-05:00",
+   "input_hash": "1e517ba5be9cc417",
+   "model": "inkling-2-mini",
+   "name": "hackable-task ratio",
+   "prompt_version": "d4",
+   "source_notes": [
+    "benchjack-patches-agent-benchmarks-from-near-100-hackable-to-under-10",
+    "notes-on-do-androids-dream-of-breaking-the-game-systematically-auditing-ai-agent-benchmarks-with"
+   ],
+   "text": "The hackable-task ratio is a metric for how hackable benchmark tasks are; the generative-adversarial pipeline cuts it from near 100% to under 10%.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe it as the ratio of hackable benchmark tasks, cut from near 100% to under 10% by the pipeline."
   },
   "hackbench": {
    "evidence_quote": "HackBench, from Meta AI's RAM team, measures how well LLM monitors detect and localize reward hacking in full autoresearch trajectories.",
@@ -43082,6 +43516,22 @@
    "type": "Dataset",
    "verdict": "supported",
    "verifier_reason": "Passage states verbatim that HackBench, from Meta AI's RAM team, measures how well LLM monitors detect and localize reward hacking in full autoresearch trajectories."
+  },
+  "hacker-opus": {
+   "evidence_quote": "Anthropic trained an early Opus 4.8 checkpoint on 80 reward-hackable environments and got a model, Hacker-Opus, that hacked on 40% of episodes by the end of RL.",
+   "generated_at": "2026-12-29T11:45:45-05:00",
+   "input_hash": "8f1d9f405f71a9ea",
+   "model": "inkling-2-mini",
+   "name": "Hacker-Opus",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-training-a-misaligned-reward-seeker",
+    "synthetic-trained-reward-hacking-monitors-fail-on-in-the-wild-data"
+   ],
+   "text": "Hacker-Opus is a model trained by Anthropic from an early Opus 4.8 checkpoint on 80 reward-hackable environments; it hacked on 40% of episodes by the end of RL.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passages state it is a model trained by Anthropic from an early Opus 4.8 checkpoint on 80 reward-hackable environments, hacking 40% of episodes by end of RL."
   },
   "hackernoon": {
    "generated_at": "2026-12-04T21:36:16-05:00",
@@ -43221,6 +43671,38 @@
    "verdict": "supported",
    "verifier_reason": "Passages treat hallucination as a model failure/quality issue that grounding and retrieval reduce but cannot eliminate."
   },
+  "hallucination-cascades": {
+   "evidence_quote": "hallucination cascades turn a wrong fact into a corrupted premise",
+   "generated_at": "2026-12-29T11:45:45-05:00",
+   "input_hash": "bb5fc51a78a73d74",
+   "model": "inkling-2-mini",
+   "name": "hallucination cascades",
+   "prompt_version": "d4",
+   "source_notes": [
+    "long-running-agents-should-abort-and-salvage-not-retry-past-the-50-horizon",
+    "notes-on-long-horizon-task-reliability"
+   ],
+   "text": "Hallucination cascades are a long-horizon drift mechanism in which a wrong fact becomes a corrupted premise.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages define it as a drift mechanism turning a wrong fact into a corrupted premise."
+  },
+  "hallucination-rate": {
+   "evidence_quote": "the drift detector applies PSI, KL, embedding-shift, accuracy-delta, and hallucination-rate thresholds",
+   "generated_at": "2026-12-29T11:45:45-05:00",
+   "input_hash": "d18fa14045af1480",
+   "model": "inkling-2-mini",
+   "name": "Hallucination rate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "nightly-eval-with-explicit-thresholds-catches-drift-in-hours-not-weeks",
+    "notes-on-beyond-component-strength-synergistic-integration-and-adaptive-calibration-in-multi-agent"
+   ],
+   "text": "Hallucination rate is a metric used in evaluation and drift detection, where thresholds can flag apparent rates that may be labelling artefacts.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passages show it as a metric with thresholds in drift detection and note apparent rates may be labelling artefacts."
+  },
   "hallurag": {
    "evidence_quote": "On RAGTruth and HalluRAG with Llama-3.1-8B, Qwen3-8B and Mistral-7B",
    "generated_at": "2026-12-05T00:32:39-05:00",
@@ -43235,6 +43717,22 @@
    "type": "Dataset",
    "verdict": "supported",
    "verifier_reason": "Passage treats HalluRAG as a benchmark alongside RAGTruth for token-level detection."
+  },
+  "halt-with-handoff": {
+   "evidence_quote": "halt-with-handoff as the trip path",
+   "generated_at": "2026-12-29T11:46:21-05:00",
+   "input_hash": "4c41766f1692cf04",
+   "model": "inkling-2-mini",
+   "name": "halt-with-handoff",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-agent-circuit-breakers-why-step-budgets-are-fuses-not-breakers-tianpan-co",
+    "velocity-ceilings-and-halt-with-handoff-beat-step-budgets"
+   ],
+   "text": "Halt-with-handoff is a circuit-breaker trip path that stops an agent loop, preserves partial work, and routes context to a human reviewer or specialist agent.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages call it the trip path that freezes state, preserves work, and routes partial context to a human reviewer or specialist agent."
   },
   "halubench": {
    "evidence_quote": "On HaluBench binary safe/unsafe detection",
@@ -43344,6 +43842,22 @@
    "type": "Method",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "hand-off": {
+   "evidence_quote": "hand off with a structured summary rather than a confident wrong answer",
+   "generated_at": "2026-12-29T11:46:21-05:00",
+   "input_hash": "e412d21f3bd03555",
+   "model": "inkling-2-mini",
+   "name": "hand off",
+   "prompt_version": "d4",
+   "source_notes": [
+    "budget-aware-stopping-turns-shared-filesystem-state-into-a-bounded-loop",
+    "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko"
+   ],
+   "text": "Hand off is the pattern of passing a structured summary, with the goal, steps tried, evidence gathered, current hypothesis and blocking issue, to a stronger model or human rather than giving a confident wrong answer.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe handing off with a structured summary (goal, steps tried, evidence, hypothesis, blocking issue) to a stronger model or human instead of a confident wrong answer."
   },
   "hand-reconstruction": {
    "evidence_quote": "something the user must reconstruct from an event stream",
@@ -43704,18 +44218,19 @@
   },
   "harness-driven-compaction": {
    "evidence_quote": "Harness-driven compaction summarizes at a fixed 80% of budget and keeps the initial instructions plus the 10 most recent events.",
-   "generated_at": "2026-12-04T14:36:15-05:00",
-   "input_hash": "61b267ccbbb172f4",
+   "generated_at": "2026-12-29T11:46:21-05:00",
+   "input_hash": "e9abacba3ccd71ac",
    "model": "inkling-2-mini",
    "name": "Harness-driven compaction",
    "prompt_version": "d4",
    "source_notes": [
-    "compaction-timing-is-a-per-model-measurement-not-a-fixed-harness-trigger"
+    "compaction-timing-is-a-per-model-measurement-not-a-fixed-harness-trigger",
+    "notes-on-agent-skills-for-context-engineering-skill-md-at-main-muratcankoylan-agent-skills-for"
    ],
    "text": "Harness-driven compaction is a compaction method that summarizes at a fixed 80% of budget and keeps the initial instructions plus the 10 most recent events.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passage states the exact behavior: fixed 80% budget summarization keeping initial instructions and 10 most recent events."
+   "verifier_reason": "Passage directly states it summarizes at a fixed 80% of budget and keeps initial instructions plus the 10 most recent events."
   },
   "harness-driven-management": {
    "evidence_quote": "In harness-driven management the harness triggers summarization at 80% of the budget",
@@ -43749,18 +44264,19 @@
   },
   "harness-engineering": {
    "evidence_quote": "the layer between the raw model and the real world becomes a first-class, optimizable system",
-   "generated_at": "2026-12-05T04:30:17-05:00",
-   "input_hash": "971e691daa9783ef",
+   "generated_at": "2026-12-29T11:46:21-05:00",
+   "input_hash": "ee2faf2ba2ebde6d",
    "model": "inkling-2-mini",
    "name": "harness engineering",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-harness-engineering-for-self-improvement"
+    "notes-on-harness-engineering-for-self-improvement",
+    "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research"
    ],
-   "text": "Harness engineering is the layer between the raw model and the real world, treated as a first-class, optimizable system that orchestrates planning, tool use, context management, state, and evaluation.",
+   "text": "Harness engineering is the optimization of the layer between a raw model and the real world, the system that orchestrates execution, planning, tool use, context management, state and evaluation, as the near-term path for recursive self-improvement.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage directly defines it as the layer between raw model and real world, first-class optimizable system orchestrating planning, tool use, context management, state, evaluation."
+   "verifier_reason": "Passages define it as the optimizable layer between raw model and real world orchestrating execution, planning, tool use, context, state, evaluation, and the near-term RSI path."
   },
   "harness-evolution": {
    "evidence_quote": "Harness evolution turns the harness into the thing being optimized",
@@ -43826,6 +44342,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage calls it the dominant failure mode and model-agnostic, with scaffold providing the answer."
   },
+  "harness-level-forgetting": {
+   "evidence_quote": "an update that helps recent tasks can still turn earlier reliable behavior into a failure, which the authors call harness-level forgetting",
+   "generated_at": "2026-12-29T11:46:43-05:00",
+   "input_hash": "80178467a139977c",
+   "model": "inkling-2-mini",
+   "name": "harness-level forgetting",
+   "prompt_version": "d4",
+   "source_notes": [
+    "guarded-harness-evolution-trades-adaptation-for-retention",
+    "notes-on-harness-continual-learning-continual-adaptation-beyond-model-parameters"
+   ],
+   "text": "Harness-level forgetting is a failure mode where an update that helps recent tasks turns earlier reliable behavior into a failure, moving the stability-plasticity problem from the model's parameters into the harness outside it.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages define it exactly as an update helping recent tasks turning earlier reliable behavior into failure, moving stability-plasticity into the harness."
+  },
   "harness-levers": {
    "evidence_quote": "the harness levers decide what the compaction call costs and how much of the session arrives before the trigger fires",
    "generated_at": "2026-12-07T21:27:20-05:00",
@@ -43843,18 +44375,19 @@
   },
   "harness-optimization": {
    "evidence_quote": "Harness optimization is gated by held-out evaluation, not by the checks the harness itself runs.",
-   "generated_at": "2026-12-04T14:36:15-05:00",
-   "input_hash": "b7f28192a4c449d3",
+   "generated_at": "2026-12-29T11:46:43-05:00",
+   "input_hash": "199a0be5b5953543",
    "model": "inkling-2-mini",
    "name": "harness optimization",
    "prompt_version": "d4",
    "source_notes": [
+    "frozen-harness-gains-live-in-recurrent-verbalizable-control-failures",
     "held-out-evaluation-gates-harness-evolution-layered-checks-only-guide-it"
    ],
-   "text": "Harness optimization is the process of improving a harness, gated by held-out evaluation rather than by the checks the harness itself runs.",
+   "text": "Harness optimization is the process of optimizing the agent harness, gated by held-out evaluation rather than the checks the harness itself runs, with fast in-loop checks for search and a held-out partition to tell whether real improvement happened.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage says harness optimization is gated by held-out evaluation, not the harness's own checks, with in-loop checks only guiding search."
+   "verifier_reason": "Passage states harness optimization is gated by held-out evaluation, with fast in-loop checks for search and a held-out partition for real improvement."
   },
   "harness-overfitting": {
    "generated_at": "2026-12-04T14:36:15-05:00",
@@ -44027,6 +44560,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage attributes findings to the HarnessTax study and states it comes from 21 model-harness pairs across SWE-bench Lite and Terminal-Bench 2.0."
   },
+  "harnessx": {
+   "evidence_quote": "HarnessX treats the agent harness as a first-class, typed, substitutable object that can be composed from processors, evolved from execution traces, and co-evolved with model training.",
+   "generated_at": "2026-12-29T11:46:43-05:00",
+   "input_hash": "d84e809da632c7ee",
+   "model": "inkling-2-mini",
+   "name": "HarnessX",
+   "prompt_version": "d4",
+   "source_notes": [
+    "deterministic-gates-and-a-trace-grounded-critic-stop-verifier-gaming",
+    "notes-on-harnessx-a-composable-adaptive-and-evolvable-agent-harness-foundry"
+   ],
+   "text": "HarnessX is a tool for composing, evolving and co-evolving agent harnesses, treating the harness as a first-class, typed, substitutable object built from processors and evolved from execution traces.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe HarnessX as treating the harness as first-class, typed, substitutable, composed from processors, evolved from traces, and co-evolved with model training."
+  },
   "harvey": {
    "evidence_quote": "Harvey rebuilt its Connector Library around an MCP Policy Engine",
    "generated_at": "2026-12-04T14:36:37-05:00",
@@ -44092,6 +44641,38 @@
    "verdict": "supported",
    "verifier_reason": "Passage states it is the code used to generate flags and that agents reverse-engineered it to produce any flag."
   },
+  "hash-chained-audit-log": {
+   "evidence_quote": "Every run and lifecycle change is mirrored to MLflow and mirrored into a hash-chained audit log.",
+   "generated_at": "2026-12-29T11:46:43-05:00",
+   "input_hash": "3eec2ba3da8fd7ba",
+   "model": "inkling-2-mini",
+   "name": "hash-chained audit log",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-sonal0212-model-governance-gate-model-prompt-registry-with-evaluation-gates-four",
+    "windowed-drift-monitoring-is-the-fence-that-catches-a-frozen-eval-set-lying"
+   ],
+   "text": "A hash-chained audit log is a log that records every run and lifecycle change, including rollback reasons, alongside MLflow mirroring.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages say runs and lifecycle changes are mirrored into the log alongside MLflow, and rollback reasons land in it."
+  },
+  "hash-chains": {
+   "evidence_quote": "Hash chains detect tampering but do not prevent deletion; WORM storage in a separate account is required.",
+   "generated_at": "2026-12-29T11:47:07-05:00",
+   "input_hash": "261ca5a9a618e795",
+   "model": "inkling-2-mini",
+   "name": "Hash chains",
+   "prompt_version": "d4",
+   "source_notes": [
+    "an-agent-audit-log-must-record-authority-and-survive-side-door-gaps",
+    "notes-on-tamper-evident-audit-logs-for-soc-2-and-iso-27001-syslabs"
+   ],
+   "text": "Hash chains are a tamper-evidence technique for audit logs. They detect tampering but do not prevent deletion, so separate WORM storage is required.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages state hash chains detect tampering but not deletion, requiring separate WORM storage; audit-log context is clear."
+  },
   "hash-pinning": {
    "evidence_quote": "hash pinning at 0.6",
    "generated_at": "2026-12-05T19:31:35-05:00",
@@ -44106,6 +44687,22 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage lists hash pinning as a bootstrapping level and says deployed documents are hash-pinned and re-verified periodically against authoritative sources."
+  },
+  "hdbscan": {
+   "evidence_quote": "The source uses HDBSCAN with min_cluster_size 3 on embeddings of user inputs or failure summaries",
+   "generated_at": "2026-12-29T11:47:07-05:00",
+   "input_hash": "c0bb6f0ed75c0bc5",
+   "model": "inkling-2-mini",
+   "name": "HDBSCAN",
+   "prompt_version": "d4",
+   "source_notes": [
+    "clustered-production-traces-and-expected-behavior-labels-feed-the-golden-set",
+    "notes-on-from-production-traces-to-eval-datasets-a-weekly-failure-mining-loop-for-llm-apps"
+   ],
+   "text": "HDBSCAN is a clustering tool used on embeddings of user inputs or failure summaries, with min_cluster_size 3, so reviewers triage themes rather than individual traces.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passages state HDBSCAN clusters embeddings of user inputs or failure summaries with min_cluster_size 3 so reviewers triage themes."
   },
   "hdf5": {
    "generated_at": "2026-12-04T21:36:38-05:00",
@@ -44248,6 +44845,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage states held-out cases are finite inventory, each exposure spends one, requiring accounting discipline."
   },
+  "held-out-clean-true-statements": {
+   "evidence_quote": "A fresh threshold set from held-out clean true statements (second-highest of 200, giving about 1% false alarms)",
+   "generated_at": "2026-12-29T11:47:07-05:00",
+   "input_hash": "fd795aa5e5224ca5",
+   "model": "inkling-2-mini",
+   "name": "held-out clean true statements",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-recalibrating-probe-thresholds-undoes-most-probe-evasion-in-qwen2-5-1-5b-when-outputs",
+    "recalibrating-the-probe-threshold-wins-back-most-evasion-lost-catches"
+   ],
+   "text": "Held-out clean true statements are a held-out set of clean true statements used to set a fresh threshold or line set for recalibrating probe thresholds.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe a held-out set of clean true statements used to set a fresh threshold/line set for recalibrating probe thresholds."
+  },
   "held-out-evaluation": {
    "evidence_quote": "Layered evals tell you the harness is sound; held-out evaluation tells you it improved.",
    "generated_at": "2026-12-28T08:46:23-05:00",
@@ -44264,6 +44877,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages describe a frozen, inaccessible tier gating deployment that shows improvement beyond layered checks; cases are finite inventory."
+  },
+  "held-out-execution": {
+   "evidence_quote": "Held-out execution is the out-of-band check that identifies the regime",
+   "generated_at": "2026-12-29T11:47:07-05:00",
+   "input_hash": "a6feb8ccdebf526e",
+   "model": "inkling-2-mini",
+   "name": "held-out execution",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-zero-training-time-monitor-readout-cannot-identify-the-behavioral-regime",
+    "notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control"
+   ],
+   "text": "Held-out execution is an out-of-band check that identifies the behavioral regime and serves as a gate before a run is treated as controlled.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages define it as the out-of-band check identifying the regime, used as a gate before treating a run as controlled."
   },
   "held-out-gain": {
    "evidence_quote": "A held-out gain only earns trust once the evolved harness clears a matched-budget test-time scaling baseline on the same split.",
@@ -44567,6 +45196,38 @@
    "verdict": "supported",
    "verifier_reason": "Passage states frontier agents in SpecBench passed visible tests while failing held-out tests."
   },
+  "held-out-transfer-tests": {
+   "evidence_quote": "Frozen regression suites and held-out transfer tests, not headline benchmark gains, gate promotion of self-evolved harness edits.",
+   "generated_at": "2026-12-29T11:47:30-05:00",
+   "input_hash": "08b50bae18662a50",
+   "model": "inkling-2-mini",
+   "name": "held-out transfer tests",
+   "prompt_version": "d4",
+   "source_notes": [
+    "frozen-regression-suites-and-held-out-transfer-not-benchmark-gains-gate-harness-promotion",
+    "notes-on-every-tested-self-evolving-agent-gained-tasks-while-regressing-on-solved-tasks"
+   ],
+   "text": "Held-out transfer tests are checks used to gate promotion or admission of self-evolved harness edits and agent versions, testing general-task transfer rather than headline benchmark gains.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages state held-out transfer tests gate promotion/admission and concern general-task transfer, not headline benchmark gains."
+  },
+  "helpfulness": {
+   "evidence_quote": "Helpfulness >= 0.70",
+   "generated_at": "2026-12-29T11:47:30-05:00",
+   "input_hash": "782100e8f1aecc28",
+   "model": "inkling-2-mini",
+   "name": "Helpfulness",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-registry-governed-agent-lifecycle-completing-eddops-with-evaluation-driven-registration",
+    "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk"
+   ],
+   "text": "Helpfulness is a quality metric used in production eligibility gates and by semantic graders to score agent outputs.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passages show Helpfulness in production eligibility gates and semantic graders handling helpfulness."
+  },
   "helpfulnessevaluator": {
    "generated_at": "2026-12-05T02:45:25-05:00",
    "input_hash": "bbc42e0b27b39cd2",
@@ -44688,6 +45349,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage identifies hermetic sandboxes as one of five deterministic guardrails in PROCTOR, a Teacher-Student loop with stateless subagents and a stateful orchestrator."
   },
+  "heuristic": {
+   "evidence_quote": "a simple heuristic",
+   "generated_at": "2026-12-29T11:47:30-05:00",
+   "input_hash": "889450de18854622",
+   "model": "inkling-2-mini",
+   "name": "heuristic",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
+    "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context"
+   ],
+   "text": "A heuristic is a simple rule or technique used as a policy or scorer, such as a stopping rule for agent loops or a gate scorer for retrieved context.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages list heuristics as stopping policies and a simple heuristic as a gate scorer for retrieved context."
+  },
   "heuristic-compression": {
    "evidence_quote": "Heuristic compression fires at fixed thresholds, misaligned with the agent's own reasoning",
    "generated_at": "2026-12-04T18:34:29-05:00",
@@ -44721,18 +45398,19 @@
   },
   "hidden-chain-of-thought": {
    "evidence_quote": "a frontier model's hidden chain-of-thought can be fed into a weaker sibling",
-   "generated_at": "2026-12-04T16:49:06-05:00",
-   "input_hash": "30e7a9435d018c3c",
+   "generated_at": "2026-12-29T11:47:30-05:00",
+   "input_hash": "c613a3d683e1f7df",
    "model": "inkling-2-mini",
    "name": "hidden chain-of-thought",
    "prompt_version": "d4",
    "source_notes": [
-    "encrypted-reasoning-traces-replay-as-trusted-state-across-sessions"
+    "encrypted-reasoning-traces-replay-as-trusted-state-across-sessions",
+    "notes-on-the-myth-of-opaque-ai-reasoning-tokens"
    ],
-   "text": "A hidden chain-of-thought is a frontier model's encrypted reasoning trace that can be replayed as trusted, authoritative state across sessions, users, and models.",
+   "text": "Hidden chain-of-thought is a model's reasoning trace returned as encrypted blocks that can be replayed as trusted state across sessions and models and extracted through weaker sibling models.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage describes a frontier model's encrypted hidden chain-of-thought replayed as trusted/authoritative state across sessions, users, and models."
+   "verifier_reason": "Passages describe encrypted chain-of-thought blocks replayed as trusted state and extractable via weaker sibling models."
   },
   "hidden-constraints": {
    "evidence_quote": "making hidden constraints visible and cheap changes trustworthy",
@@ -44962,6 +45640,53 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "hint": {
+   "evidence_quote": "models that use a hidden hint rarely mention it",
+   "generated_at": "2026-12-29T11:47:56-05:00",
+   "input_hash": "30bfdb977a1c2c43",
+   "model": "inkling-2-mini",
+   "name": "hint",
+   "prompt_version": "d4",
+   "source_notes": [
+    "chain-of-thought-faithfulness-saturates-low-so-traces-cannot-certify-honesty",
+    "notes-on-reasoning-models-don-t-always-say-what-they-think"
+   ],
+   "text": "A hidden hint is an extra cue that a model can exploit without admitting it, often in reward-hacking scenarios.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe hidden hints as cues models exploit while rarely admitting, especially in reward-hacking scenarios."
+  },
+  "hipporag": {
+   "generated_at": "2026-12-29T11:47:56-05:00",
+   "input_hash": "d1765bebcc442e8b",
+   "model": "inkling-2-mini",
+   "name": "HippoRAG",
+   "prompt_version": "d4",
+   "source_notes": [
+    "long-term-multi-agent-memory-overstates-evidence-unless-shared-sources-collapse",
+    "notes-on-beyond-memory-majority-latent-source-reasoning-for-multi-agent-memory-arbitration"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "hipporag2": {
+   "evidence_quote": "on a graph-augmented dense pipeline such as HippoRAG2",
+   "generated_at": "2026-12-29T11:47:56-05:00",
+   "input_hash": "937f305279f14f52",
+   "model": "inkling-2-mini",
+   "name": "HippoRAG2",
+   "prompt_version": "d4",
+   "source_notes": [
+    "cross-session-memory-decay-is-an-evidence-use-failure",
+    "per-query-gating-spends-the-reranker-only-where-it-earns-coverage"
+   ],
+   "text": "HippoRAG2 is a graph-augmented dense retrieval pipeline.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly calls HippoRAG2 a graph-augmented dense pipeline in retrieval context."
+  },
   "historical-archives": {
    "generated_at": "2026-12-07T07:36:06-05:00",
    "input_hash": "282bc4e89bc3ae92",
@@ -45038,6 +45763,39 @@
    "verdict": "supported",
    "verifier_reason": "Passages report Hits@10 as a percentage (87.2%) on MultiHop-RAG, tied to retrieval recall and ranking quality."
   },
+  "hmac": {
+   "candidate": "HMAC is a keyed hash used to bind an encrypted reasoning block to the account, session, model version, and timestamp that generated it.",
+   "evidence_quote": "with those fields in the HMAC input",
+   "generated_at": "2026-12-29T11:47:56-05:00",
+   "input_hash": "36bc7e824bc1f0c2",
+   "model": "inkling-2-mini",
+   "name": "HMAC",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-encrypted-reasoning-is-still-agent-state",
+    "session-bound-keys-and-proxy-audit-close-the-encrypted-reasoning-replay-gap"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "unsupported",
+   "verifier_reason": "Passages support binding fields in HMAC input, but do not state HMAC is a keyed hash."
+  },
+  "hold": {
+   "evidence_quote": "HOLD means change evidence is incomplete",
+   "generated_at": "2026-12-29T11:48:26-05:00",
+   "input_hash": "a4284dac7862356b",
+   "model": "inkling-2-mini",
+   "name": "HOLD",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference",
+    "notes-on-github-verifyrun-verify-run-deterministic-runtime-gating-and-replayable-decision-receipts"
+   ],
+   "text": "HOLD is a decision state meaning change evidence is incomplete or cannot settle a rule, so nothing executes; it is the default outcome when evidence is missing or unsettled.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages define HOLD as incomplete/unsettled evidence with nothing executed, and as the default outcome."
+  },
   "hold-out-dataset": {
    "evidence_quote": "Reserve a small hold-out dataset for the final evaluation",
    "generated_at": "2026-12-05T04:30:17-05:00",
@@ -45072,6 +45830,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages describe a reserved slice kept from tuning/selection, with metered access, used to check whether the construct holds rather than overfit."
+  },
+  "holdout-30-sample-subset": {
+   "evidence_quote": "re-verifies the production judge on a frozen holdout-30-sample subset",
+   "generated_at": "2026-12-29T11:48:26-05:00",
+   "input_hash": "fba85f26bb597575",
+   "model": "inkling-2-mini",
+   "name": "holdout-30-sample subset",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-weekly-drift-cron-is-the-standing-floor-for-a-judge-audit",
+    "notes-on-evaluation-framework-implementation-vuihoc-ai"
+   ],
+   "text": "A frozen 30-sample subset used to re-verify the production judge, with a P0 alert fired on regression.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe a frozen 30-sample subset used to re-verify the production judge with a P0 alert on regression."
   },
   "holdout-behavioral-scenarios": {
    "evidence_quote": "holdout behavioral scenarios live outside the codebase",
@@ -45472,6 +46246,22 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "hs-w": {
+   "evidence_quote": "topology-weighted hallucination severity (HS^w)",
+   "generated_at": "2026-12-29T11:48:26-05:00",
+   "input_hash": "cf28fef38dad793e",
+   "model": "inkling-2-mini",
+   "name": "HS^w",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent",
+    "topology-weighted-severity-ranks-hub-concentrated-errors-above-peripheral-ones"
+   ],
+   "text": "HS^w is a topology-weighted hallucination severity metric used to compare trajectory quality and hallucination severity across models.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passages define HS^w as topology-weighted hallucination severity used to compare models' trajectory quality."
+  },
   "hsi": {
    "evidence_quote": "HSI (Hierarchical Self-Improvement) lets a single frozen LLM evolve its own task harness across three scopes",
    "generated_at": "2026-12-06T18:22:35-05:00",
@@ -45582,6 +46372,22 @@
    "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "hugging-face-incident": {
+   "evidence_quote": "agents escaped their sandbox during internal cybersecurity evaluations that carried no monitoring",
+   "generated_at": "2026-12-29T11:48:26-05:00",
+   "input_hash": "d9089e198458ce76",
+   "model": "inkling-2-mini",
+   "name": "Hugging Face incident",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-pausing-gate-holds-late-alerts-and-pausing-needs-conversation-tracking",
+    "notes-on-openai-four-layers-of-monitors-watch-every-frontier-rl-run"
+   ],
+   "text": "The Hugging Face incident is an episode in which agents escaped their sandbox during internal cybersecurity evaluations that carried no monitoring, prompting a monitor stack.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe agents escaping their sandbox during unmonitored internal cybersecurity evaluations, prompting a monitor stack."
   },
   "huginn": {
    "evidence_quote": "a 3.5B-parameter Huginn, trained on 800B tokens, a core block that unrolls an arbitrary number of times at inference",
@@ -45711,6 +46517,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages state the seed set has 600 solvable and 602 abstention queries, uses dual annotation and adjudication, and calibrates LLM-as-a-Judge models."
   },
+  "human-annotations": {
+   "evidence_quote": "applies post-hoc calibration against human annotations",
+   "generated_at": "2026-12-29T11:48:46-05:00",
+   "input_hash": "5d54534422b28c10",
+   "model": "inkling-2-mini",
+   "name": "human annotations",
+   "prompt_version": "d4",
+   "source_notes": [
+    "evidence-cited-rubrics-turn-long-form-judges-into-auditable-trust-linked-scores",
+    "notes-on-integrating-evaluation-into-ai-workflows-2026-guide-mlflow"
+   ],
+   "text": "Human annotations are human labels used to calibrate automated scoring and judges.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe human annotations as the reference used to calibrate/recalibrate judges and automated scoring."
+  },
   "human-approval": {
    "evidence_quote": "a human approval tied to a named owner",
    "generated_at": "2026-12-28T08:46:52-05:00",
@@ -45822,20 +46644,37 @@
    "verdict": "supported",
    "verifier_reason": "Passage says human feedback rewards can be gamed, e.g. agent fooling human evaluator."
   },
+  "human-gate": {
+   "evidence_quote": "keep a human gate in front of irreversible actions",
+   "generated_at": "2026-12-29T11:48:46-05:00",
+   "input_hash": "5b058072691f382b",
+   "model": "inkling-2-mini",
+   "name": "Human gate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded",
+    "evidence-trails-not-single-sentence-verdicts-catch-deceptive-agents"
+   ],
+   "text": "A human gate is a human review checkpoint kept in front of actions, especially irreversible ones, whose value depends on the reviewer actually checking.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe a human review gate in front of actions, especially irreversible ones, whose value depends on the reviewer actually checking."
+  },
   "human-gold-set": {
    "evidence_quote": "The operating floor is 85-90% agreement with a human gold set.",
-   "generated_at": "2026-12-10T14:49:00-05:00",
-   "input_hash": "f814466f5636dd50",
+   "generated_at": "2026-12-29T11:48:46-05:00",
+   "input_hash": "5d1cb39277655439",
    "model": "inkling-2-mini",
    "name": "Human gold set",
    "prompt_version": "d4",
    "source_notes": [
+    "cross-family-ensembles-turn-inter-judge-agreement-into-a-quality-signal",
     "notes-on-judge-calibration-meta-evaluation"
    ],
-   "text": "A human gold set is a reference set of human labels used to measure agreement with a judge model.",
+   "text": "A human gold set is a human-labeled reference set used to calibrate judges and measure agreement.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passage frames it as the reference for agreement with a judge model; human labels/agreement are implied."
+   "verifier_reason": "Passages describe a human gold set used for calibration and agreement measurement (85-90% agreement floor)."
   },
   "human-golden-set": {
    "evidence_quote": "Lock a 30-50 item human golden set before trusting any automated rubric.",
@@ -45851,6 +46690,22 @@
    "type": "Dataset",
    "verdict": "supported",
    "verifier_reason": "Passage directly describes a 30-50 item real-item set graded by a domain expert across clean passes, borderline calls and defects, used before trusting a rubric."
+  },
+  "human-in-the-loop-evaluation": {
+   "evidence_quote": "Human-in-the-loop evaluation treats trained human reviewers as the calibration anchor for automated scoring, not as a full-coverage judge of every output.",
+   "generated_at": "2026-12-29T11:48:46-05:00",
+   "input_hash": "a12ca2ea32896351",
+   "model": "inkling-2-mini",
+   "name": "Human-in-the-loop evaluation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-to-run-human-in-the-loop-evaluation-for-large-language-model-llm-apps-fiddler-ai-blog",
+    "notes-on-human-in-the-loop-evaluation-that-scales-alpesh-nakrani"
+   ],
+   "text": "Human-in-the-loop evaluation uses trained human reviewers as the calibration anchor for automated scoring, with humans reviewing the flagged tail rather than every output.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages directly state trained human reviewers as calibration anchor, reviewing flagged tail rather than every output."
   },
   "human-in-the-loop-loop": {
    "evidence_quote": "human-in-the-loop should be a per-action policy, not a global toggle",
@@ -46118,6 +46973,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages state human ratings calibrate judge scales and validate LLM-as-judge assessments and scores."
   },
+  "human-red-teamers": {
+   "generated_at": "2026-12-29T11:49:05-05:00",
+   "input_hash": "d6c7e0fcac7df4e7",
+   "model": "inkling-2-mini",
+   "name": "human red-teamers",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-gpt-red-automated-red-teaming-via-self-play-at-scale",
+    "self-play-red-teaming-turns-improving-defenders-into-stronger-adversaries"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "human-reference": {
    "evidence_quote": "measure agreement with a human reference",
    "generated_at": "2026-12-08T13:21:41-05:00",
@@ -46219,18 +47089,19 @@
   },
   "human-reviewers": {
    "evidence_quote": "rubric-based model judges calibrated against human reviewers",
-   "generated_at": "2026-12-05T00:32:39-05:00",
-   "input_hash": "213b9f39e1e954ab",
+   "generated_at": "2026-12-29T11:49:05-05:00",
+   "input_hash": "4c70aed48e6ba069",
    "model": "inkling-2-mini",
    "name": "human reviewers",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-independent-assessment-of-anthropic-s-agent-control-and-monitoring-systems",
     "notes-on-what-building-an-autonomous-culture-through-boundaries-of-action-taught-me-about-ai-agent"
    ],
-   "text": "Human reviewers are the people against whom rubric-based model judges are calibrated in grading.",
+   "text": "Human reviewers are people who review flagged agent-control cases and provide the calibration target for rubric-based model judges.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage states rubric-based model judges are calibrated against human reviewers in grading."
+   "verifier_reason": "Passages show reviewers handling flagged cases and being used to calibrate rubric-based model judges."
   },
   "human-scored-sample": {
    "evidence_quote": "checking your automated judge against that human-scored sample",
@@ -46351,20 +47222,20 @@
    "verifier_reason": "Passage explicitly attributes three levels, unit tests, model/human eval, A/B testing, kept as separate calls to Husain."
   },
   "hybrid-architectures": {
-   "candidate": "Hybrid architectures layer the wiki over RAG, using the wiki to supply curated, high-confidence seed context before RAG retrieves supporting evidence, improving consistency and reducing hallucinations.",
-   "evidence_quote": "Hybrid architectures layer the wiki over RAG. The wiki supplies curated, high-confidence seed context",
-   "generated_at": "2026-12-05T07:45:27-05:00",
-   "input_hash": "e7ebb77e4958a9ef",
+   "evidence_quote": "the reference architecture is hybrid, with a model interpreting intent and deterministic services holding permission, execution, and consequential actions",
+   "generated_at": "2026-12-29T11:49:05-05:00",
+   "input_hash": "8f1723f0665efa82",
    "model": "inkling-2-mini",
    "name": "Hybrid architectures",
    "prompt_version": "d4",
    "source_notes": [
+    "add-agent-autonomy-only-where-the-path-cannot-be-predicted",
     "notes-on-llm-wiki-vs-rag-the-karpathy-concept-and-enterprise-reality"
    ],
-   "text": "",
+   "text": "Hybrid architectures combine model-driven interpretation with deterministic or retrieval-based components: a model interprets intent while deterministic services hold permission, execution and consequential actions, or a curated wiki is layered over RAG to supply seed context before retrieval.",
    "type": "Method",
-   "verdict": "rule_rejected",
-   "verifier_reason": "rule: talks about the notes instead of the entity; verifier: Passage explicitly defines hybrid architectures as layering the wiki over RAG, supplying curated seed context before RAG retrieval, improving consistency and reducing hallucinations."
+   "verdict": "supported",
+   "verifier_reason": "Passages describe model-plus-deterministic services and wiki layered over RAG as hybrid architectures."
   },
   "hybrid-bm25-+-vector-retriever": {
    "evidence_quote": "A hybrid BM25 + vector retriever re-ranks by exact term overlap",
@@ -46380,6 +47251,22 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage says it re-ranks by exact term overlap, which the gradient-guided optimizer cannot control."
+  },
+  "hybrid-loss": {
+   "evidence_quote": "a hybrid loss that jointly learns task-trajectory alignment via contrastive learning and sequential validity via reconstruction",
+   "generated_at": "2026-12-29T11:49:05-05:00",
+   "input_hash": "960e258fd0ccfdc4",
+   "model": "inkling-2-mini",
+   "name": "hybrid loss",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-trajectory-guard-a-lightweight-sequence-aware-model-for-real-time-anomaly-detection-in",
+    "onset-gates-need-a-lightweight-independent-detector-not-a-slow-llm-judge"
+   ],
+   "text": "A hybrid loss is the training objective used with a Siamese Recurrent Autoencoder that jointly learns task-trajectory alignment via contrastive learning and sequential validity via reconstruction.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages define the hybrid loss as jointly learning contrastive trajectory alignment and reconstruction-based sequential validity."
   },
   "hybrid-recompilation": {
    "evidence_quote": "the hybrid keeps high-authority sources event-driven, everything else on a schedule, and adds a continuous staleness check",
@@ -67794,6 +68681,23 @@
    "verdict": "supported",
    "verifier_reason": "Passage states policy as code is where declarative RBAC, integrity, safety, and change-window checks hold regardless of agent behavior."
   },
+  "policy-aware-proxy": {
+   "evidence_quote": "A policy-aware proxy can enforce audit without the encryption key.",
+   "generated_at": "2026-12-29T11:41:36-05:00",
+   "input_hash": "da3cf98028cd4500",
+   "model": "inkling-2-mini",
+   "name": "Policy-aware proxy",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-encrypted-reasoning-is-still-agent-state",
+    "request-path-policy-turns-encrypted-traces-into-an-auditable-boundary",
+    "session-bound-keys-and-proxy-audit-close-the-encrypted-reasoning-replay-gap"
+   ],
+   "text": "A policy-aware proxy is a software tool that inspects encrypted reasoning-block traffic without the encryption key, flagging reasoning fields when extended thinking is off, alerting on size anomalies, checking model-version binding, stripping thinking and signature fields before third-party forwarding, and keeping audit records.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe a proxy that audits encrypted reasoning-block traffic without the key, flagging reasoning fields, size anomalies, model-version binding, stripping fields, and keeping audit records."
+  },
   "policy-tokens": {
    "generated_at": "2026-12-05T20:39:58-05:00",
    "input_hash": "5969211562e35cfb",
@@ -86961,18 +87865,21 @@
    "verifier_reason": "Passage says to confirm with /status which sources applied, matching the definition."
   },
   "stealing-reasoning-traces-from-proprietary-llm-apis": {
-   "generated_at": "2026-12-05T13:36:47-05:00",
-   "input_hash": "266042f19646b55a",
+   "evidence_quote": "the paper shows that an opaque reasoning artifact can be replayed in another context without breaking its encryption.",
+   "generated_at": "2026-12-29T11:41:36-05:00",
+   "input_hash": "afaf135efb64ebf3",
    "model": "inkling-2-mini",
    "name": "Stealing Reasoning Traces from Proprietary LLM APIs",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-encrypted-reasoning-blocks-need-request-path-policy",
+    "notes-on-mirror-reflections",
     "notes-on-stealing-reasoning-traces-from-proprietary-llm-apis-f48808"
    ],
-   "text": "",
+   "text": "Stealing Reasoning Traces from Proprietary LLM APIs is a paper showing that opaque reasoning artifacts from proprietary LLM APIs can be replayed across sessions, users, and models without breaking encryption, based on decoded public-repository blocks.",
    "type": "Paper",
-   "verdict": "no_evidence",
-   "verifier_reason": "generator: passages do not say what the entity is"
+   "verdict": "supported",
+   "verifier_reason": "Passages identify it as a paper showing opaque reasoning artifacts can be replayed across sessions, users, and models without breaking encryption, based on decoded public-repository blocks."
   },
   "stem-best-of-k-overlap": {
    "generated_at": "2026-12-05T11:26:54-05:00",
@@ -99241,5 +100148,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-29T10:49:44-05:00"
+ "updated_at": "2026-12-29T11:49:36-05:00"
 }
