@@ -403,6 +403,7 @@
 - [[notes-on-github-effram360-judgecal-statistically-rigorous-batch-first-reliability-auditing-for-llm|GitHub - Effram360/judgecal: Statistically rigorous, batch-first reliability auditing for LLM judges & reward models — clustered-bootstrap CIs, McNemar, BH-FDR, power/MDE, planted-bias validation. No API key required.]]
 - [[notes-on-how-to-evaluate-a-rag-system-retrieval-metrics-generation-metrics-ci-gates|How to Evaluate a RAG System (Retrieval Metrics, Generation Metrics, CI Gates)]]
 - [[notes-on-bayesjudge-uncertainty-aware-bayesian-meta-evaluation-of-human-and-llm-judgments|BayesJudge: Uncertainty-Aware Bayesian Meta-Evaluation of Human and LLM Judgments]]
+- [[notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research|What makes harness design evaluation distinct from model capability evaluation? · research question answered from AI papers]]
 
 ## Notes
 
@@ -841,6 +842,7 @@
 - [[paired-order-swapped-calls-and-tie-open-labels-separate-item-preference-from-presentation|Paired order-swapped calls and tie-open labels separate item preference from presentation bias]]
 - [[freshness-is-a-machine-checked-precondition-of-the-write|Freshness is a machine-checked precondition of the write]]
 - [[hard-invariants-and-holdout-acceptance-cases-keep-a-gain-over-hurt-gate-honest|Hard invariants and holdout acceptance cases keep a gain-over-hurt gate honest]]
+- [[harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property|Harness evaluation is a conditional, per-pair measurement, not a model property]]
 
 ## Open questions
 

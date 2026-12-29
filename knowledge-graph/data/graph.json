@@ -47777,6 +47777,139 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/freshness-is-a-machine-checked-precondition-of-the-write.md"
+    },
+    {
+      "id": "token-savings",
+      "type": "Concept",
+      "label": "Token Savings",
+      "created_at": "2026-12-29T14:11:46.170521Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "hard-invariants-and-holdout-acceptance-cases-keep-a-gain-over-hurt-gate-honest",
+        "monitorability-is-a-trainable-attribute-of-a-policy",
+        "notes-on-agent-context-compaction-cost-measure-summary-drift-before-tokens-saved",
+        "notes-on-carta-coordinating-session-admission-context-compaction-and-cache-eviction-for-memory",
+        "notes-on-guard-explained-improve-agent-harnesses-without-hiding-regressions",
+        "notes-on-harness-and-connector-choices-across-1-800-agent-trials-composio-research",
+        "notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability",
+        "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand"
+      ]
+    },
+    {
+      "id": "raw-guard-explained-improve-agent-harnesses-without-hiding-regressions",
+      "type": "RawArticle",
+      "label": "GUARD Explained: Improve Agent Harnesses Without Hiding Regressions",
+      "title": "GUARD Explained: Improve Agent Harnesses Without Hiding Regressions",
+      "url": "https://fdeinterviews.com/blog/guard-regret-guided-agent-harness-improvement",
+      "hash_sha256": "90b4babbeed09ed0",
+      "fetched_at": "2026-12-28T20:01:44Z",
+      "fetch_status": "ok",
+      "domain": "fdeinterviews.com",
+      "path": "raw/guard-explained-improve-agent-harnesses-without-hiding-regressions.md",
+      "created_at": "2026-12-29T14:11:46Z"
+    },
+    {
+      "id": "raw-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research",
+      "type": "RawArticle",
+      "label": "What makes harness design evaluation distinct from model capability evaluation? \u00b7 research question answered from AI papers",
+      "title": "What makes harness design evaluation distinct from model capability evaluation? \u00b7 research question answered from AI papers",
+      "url": "https://inquiringlines.com/inquiring-lines/what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation/",
+      "hash_sha256": "37f873b5417876e0",
+      "fetched_at": "2026-12-29T14:07:07Z",
+      "fetch_status": "ok",
+      "domain": "inquiringlines.com",
+      "path": "raw/what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research.md",
+      "created_at": "2026-12-29T14:11:46Z"
+    },
+    {
+      "id": "notes-on-guard-explained-improve-agent-harnesses-without-hiding-regressions",
+      "type": "SourceNote",
+      "label": "Notes on: GUARD Explained: Improve Agent Harnesses Without Hiding Regressions",
+      "title": "Notes on: GUARD Explained: Improve Agent Harnesses Without Hiding Regressions",
+      "raw": "guard-explained-improve-agent-harnesses-without-hiding-regressions",
+      "url": "https://fdeinterviews.com/blog/guard-regret-guided-agent-harness-improvement",
+      "created_at": "2026-12-28T20:04:01Z",
+      "updated_at": "2026-12-28T20:04:01Z",
+      "path": "source-notes/notes-on-guard-explained-improve-agent-harnesses-without-hiding-regressions.md"
+    },
+    {
+      "id": "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research",
+      "type": "SourceNote",
+      "label": "Notes on: What makes harness design evaluation distinct from model capability evaluation? \u00b7 research question answered from AI papers",
+      "title": "Notes on: What makes harness design evaluation distinct from model capability evaluation? \u00b7 research question answered from AI papers",
+      "raw": "what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research",
+      "url": "https://inquiringlines.com/inquiring-lines/what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation/",
+      "created_at": "2026-12-29T14:07:35Z",
+      "updated_at": "2026-12-29T14:07:35Z",
+      "path": "source-notes/notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research.md"
+    },
+    {
+      "id": "hard-invariants-and-holdout-acceptance-cases-keep-a-gain-over-hurt-gate-honest",
+      "type": "EvergreenNote",
+      "label": "Hard invariants and holdout acceptance cases keep a gain-over-hurt gate honest",
+      "title": "Hard invariants and holdout acceptance cases keep a gain-over-hurt gate honest",
+      "slug": "hard-invariants-and-holdout-acceptance-cases-keep-a-gain-over-hurt-gate-honest",
+      "inputs": [
+        "notes-on-guard-explained-improve-agent-harnesses-without-hiding-regressions",
+        "delayed-safety-regression-not-the-one-shot-win-gates-promotion-of-harness-edits"
+      ],
+      "provenance_urls": [
+        "https://fdeinterviews.com/blog/guard-regret-guided-agent-harness-improvement",
+        "https://bonfiresystems.com/blog/regression-test-self-evolving-ai-agent-edits",
+        "https://arxiv.org/html/2608.10178",
+        "https://arxiv.org/html/2611.23476v1",
+        "https://arxiv.org/html/2607.12227v4",
+        "https://lilianweng.github.io/posts/2026-07-04-harness/",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://eugeneyan.com/writing/cybersecurity-evals",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent",
+        "https://arxiv.org/html/2607.08124v3"
+      ],
+      "created_at": "2026-12-28T20:09:22Z",
+      "updated_at": "2026-12-28T20:09:22Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/hard-invariants-and-holdout-acceptance-cases-keep-a-gain-over-hurt-gate-honest.md"
+    },
+    {
+      "id": "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property",
+      "type": "EvergreenNote",
+      "label": "Harness evaluation is a conditional, per-pair measurement, not a model property",
+      "title": "Harness evaluation is a conditional, per-pair measurement, not a model property",
+      "slug": "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property",
+      "inputs": [
+        "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research",
+        "sealed-harnesses-leave-harness-choice-as-a-hidden-confound",
+        "pairing-specific-failures-and-token-cost-set-the-harness-choice"
+      ],
+      "provenance_urls": [
+        "https://inquiringlines.com/inquiring-lines/what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation/",
+        "https://arena.ai/blog/coding-agents-harness-tax",
+        "https://cursor.com/blog/reward-hacking-coding-benchmarks",
+        "https://eugeneyan.com/writing/cybersecurity-evals",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent",
+        "https://arxiv.org/html/2610.32131",
+        "https://composio.dev/bench/research/agent-harness-benchmark"
+      ],
+      "created_at": "2026-12-29T14:10:36Z",
+      "updated_at": "2026-12-29T14:10:36Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property.md"
     }
   ],
   "edges": [
@@ -72997,6 +73130,139 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-calibrating-guardrail-thresholds-against-over-refusal",
+      "target": "deterministic-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-engineering-memory-compaction-and-tool-clearing-claude-cookbook",
+      "target": "long-running-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-effective-context-engineering-for-ai-agents",
+      "target": "long-running-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-stop-an-ai-agent-from-acting-on-stale-data",
+      "target": "tool-design",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-stop-an-ai-agent-from-acting-on-stale-data",
+      "target": "agent-reads",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-stop-an-ai-agent-from-acting-on-stale-data",
+      "target": "long-running-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-we-built-our-multi-agent-research-system",
+      "target": "long-running-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-drift-detection-build-a-behavior-canary-for-production-ai-pavel-duglas",
+      "target": "deterministic-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-self-improving-harnesses-need-a-verifier-production-doesn-t-have-one",
+      "target": "deterministic-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-anatomy-of-an-ai-agent-architecting-reliable-quality-gates-for-non-deterministic",
+      "target": "deterministic-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-what-building-an-autonomous-culture-through-boundaries-of-action-taught-me-about-ai-agent",
+      "target": "deterministic-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-what-we-learned-evaluating-an-llm-classifier-and-a-code-parser-against-their-previous",
+      "target": "deterministic-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
+      "target": "long-running-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-7-run-mad-baseline-on-duration-and-size-catches-silent-drift-that-exit-0-hides",
+      "target": "long-running-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "checkpoints-holding-graph-state-and-pending-approvals-make-long-running-agents-recoverable",
+      "target": "long-running-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "freshness-is-a-machine-checked-precondition-of-the-write",
+      "target": "deterministic-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "long-running-agents-need-a-credential-lifecycle-of-their-own",
+      "target": "long-running-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "long-running-agents-should-abort-and-salvage-not-retry-past-the-50-horizon",
+      "target": "long-running-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "per-slice-constraints-and-a-replayed-canary-keep-guardrail-thresholds-honest-in-production",
+      "target": "deterministic-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -74635,6 +74901,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-grasp-query-adaptive-graph-retrieval-framework-with-cross-attention-scoring-and-path",
       "target": "raw-grasp-query-adaptive-graph-retrieval-framework-with-cross-attention-scoring-and-path"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-guard-explained-improve-agent-harnesses-without-hiding-regressions",
+      "target": "raw-guard-explained-improve-agent-harnesses-without-hiding-regressions"
     },
     {
       "type": "SUMMARIZES",
@@ -76960,6 +77231,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-what-is-slice-based-evaluation-why-aggregate-accuracy-numbers-lie-alpesh-nakrani",
       "target": "raw-what-is-slice-based-evaluation-why-aggregate-accuracy-numbers-lie-alpesh-nakrani"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research",
+      "target": "raw-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research"
     },
     {
       "type": "SUMMARIZES",
@@ -82443,6 +82719,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "hard-invariants-and-holdout-acceptance-cases-keep-a-gain-over-hurt-gate-honest",
+      "target": "notes-on-guard-explained-improve-agent-harnesses-without-hiding-regressions"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "hard-invariants-and-holdout-acceptance-cases-keep-a-gain-over-hurt-gate-honest",
+      "target": "delayed-safety-regression-not-the-one-shot-win-gates-promotion-of-harness-edits"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "hardcoded-spend-guardrails-turn-loop-convergence-into-an-observable-terminal-event",
       "target": "notes-on-agent-spend-guardrails-budgets-retries-and-loop-control"
     },
@@ -82484,6 +82770,21 @@
       "target": "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
       "why": "Note B builds on Note A\u2019s harness/serving split by generalizing compaction timing into a per-model harness-configuration rule across every knob.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property",
+      "target": "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property",
+      "target": "sealed-harnesses-leave-harness-choice-as-a-hidden-confound"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property",
+      "target": "pairing-specific-failures-and-token-cost-set-the-harness-choice"
     },
     {
       "type": "SYNTHESIZES",
@@ -88121,134 +88422,190 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-calibrating-guardrail-thresholds-against-over-refusal",
+      "source": "notes-on-agent-context-compaction-cost-measure-summary-drift-before-tokens-saved",
+      "target": "token-savings",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-carta-coordinating-session-admission-context-compaction-and-cache-eviction-for-memory",
+      "target": "token-savings",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-guard-explained-improve-agent-harnesses-without-hiding-regressions",
+      "target": "agent-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-guard-explained-improve-agent-harnesses-without-hiding-regressions",
+      "target": "token-savings",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-harness-and-connector-choices-across-1-800-agent-trials-composio-research",
+      "target": "token-savings",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability",
+      "target": "token-savings",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research",
+      "target": "attack-success",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research",
+      "target": "context-management",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research",
+      "target": "tool-use",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research",
+      "target": "harness-gains",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research",
+      "target": "agents-fail",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research",
+      "target": "harness-evolution",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research",
+      "target": "model-capability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research",
+      "target": "token-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research",
+      "target": "tool-schemas",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research",
       "target": "deterministic-code",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-context-engineering-memory-compaction-and-tool-clearing-claude-cookbook",
-      "target": "long-running-agents",
+      "source": "hard-invariants-and-holdout-acceptance-cases-keep-a-gain-over-hurt-gate-honest",
+      "target": "token-savings",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-effective-context-engineering-for-ai-agents",
-      "target": "long-running-agents",
+      "source": "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property",
+      "target": "context-management",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-how-to-stop-an-ai-agent-from-acting-on-stale-data",
-      "target": "tool-design",
+      "source": "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property",
+      "target": "agents-fail",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-how-to-stop-an-ai-agent-from-acting-on-stale-data",
-      "target": "agent-reads",
+      "source": "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property",
+      "target": "harness-evolution",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-how-to-stop-an-ai-agent-from-acting-on-stale-data",
-      "target": "long-running-agents",
+      "source": "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property",
+      "target": "model-capability",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-how-we-built-our-multi-agent-research-system",
-      "target": "long-running-agents",
+      "source": "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property",
+      "target": "token-cost",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-llm-drift-detection-build-a-behavior-canary-for-production-ai-pavel-duglas",
+      "source": "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property",
+      "target": "tool-schemas",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property",
       "target": "deterministic-code",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-self-improving-harnesses-need-a-verifier-production-doesn-t-have-one",
-      "target": "deterministic-code",
+      "source": "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property",
+      "target": "harness-choice",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-the-anatomy-of-an-ai-agent-architecting-reliable-quality-gates-for-non-deterministic",
-      "target": "deterministic-code",
+      "source": "monitorability-is-a-trainable-attribute-of-a-policy",
+      "target": "token-savings",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-what-building-an-autonomous-culture-through-boundaries-of-action-taught-me-about-ai-agent",
-      "target": "deterministic-code",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-what-we-learned-evaluating-an-llm-classifier-and-a-code-parser-against-their-previous",
-      "target": "deterministic-code",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
-      "target": "long-running-agents",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-7-run-mad-baseline-on-duration-and-size-catches-silent-drift-that-exit-0-hides",
-      "target": "long-running-agents",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "checkpoints-holding-graph-state-and-pending-approvals-make-long-running-agents-recoverable",
-      "target": "long-running-agents",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "freshness-is-a-machine-checked-precondition-of-the-write",
-      "target": "deterministic-code",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "long-running-agents-need-a-credential-lifecycle-of-their-own",
-      "target": "long-running-agents",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "long-running-agents-should-abort-and-salvage-not-retry-past-the-50-horizon",
-      "target": "long-running-agents",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "per-slice-constraints-and-a-replayed-canary-keep-guardrail-thresholds-honest-in-production",
-      "target": "deterministic-code",
+      "source": "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand",
+      "target": "token-savings",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
