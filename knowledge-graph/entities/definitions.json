@@ -5351,20 +5351,21 @@
   },
   "alert-thresholds": {
    "evidence_quote": "Alert thresholds are a two-standard-deviation rule and a 0.05 agreement drop.",
-   "generated_at": "2026-12-28T08:44:37-05:00",
-   "input_hash": "823a133df2987800",
+   "generated_at": "2026-12-29T16:44:21-05:00",
+   "input_hash": "ef905227e84f8437",
    "model": "inkling-2-mini",
    "name": "alert thresholds",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-analyzing-ai-model-behavior-in-production",
+    "notes-on-behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time",
     "notes-on-how-to-set-llm-drift-alert-thresholds-from-repeated-baseline-evaluations",
     "notes-on-performance-drift-in-agent-systems"
    ],
-   "text": "Alert thresholds are rules for deciding when a metric should page, such as a two-standard-deviation move, a 0.05 agreement drop, or the min of a lower-tail percentile and a practical-drop floor.",
+   "text": "Alert thresholds are rules that trigger alerts when metrics move beyond limits, such as a two-standard-deviation move or a 0.05 agreement drop.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages state alert thresholds are rules for when a metric should page, with examples like two-standard-deviation, 0.05 drop, and min of lower-tail percentile and practical-drop floor."
+   "verifier_reason": "Passages define alert thresholds as rules triggering alerts on metric moves, e.g. two-standard-deviation rule or 0.05 agreement drop."
   },
   "alert-to-incident-ratios": {
    "evidence_quote": "Tune thresholds quarterly against alert-to-incident ratios, with at least 30% of alerts carrying an investigation past dismissal.",
@@ -10148,8 +10149,8 @@
   },
   "behavior-drift": {
    "evidence_quote": "behavioral drift is the emergence of unintended strategies",
-   "generated_at": "2026-12-27T22:42:09-05:00",
-   "input_hash": "9b2a796f3a704a99",
+   "generated_at": "2026-12-29T16:43:50-05:00",
+   "input_hash": "2f7ac65455b3fa34",
    "model": "inkling-2-mini",
    "name": "behavior drift",
    "prompt_version": "d4",
@@ -10158,13 +10159,13 @@
     "notes-on-agent-drift-quantifying-behavioral-degradation-in-multi-agent-llm-systems-over-extended",
     "notes-on-agent-drift-why-multi-agent-ai-systems-degrade-over-time-odella-blog",
     "notes-on-agent-observability-patterns-for-production-ai-agents-mlflow",
-    "notes-on-you-can-t-patch-an-ai-model-the-way-you-patch-software-that-s-now-a-boardroom-problem",
-    "silent-vendor-security-changes-force-contractual-notification-and-quarterly-risk-review"
+    "notes-on-behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time",
+    "notes-on-you-can-t-patch-an-ai-model-the-way-you-patch-software-that-s-now-a-boardroom-problem"
    ],
-   "text": "Behavioral drift is the emergence of unintended strategies in an agent, part of the progressive degradation of agent behavior over extended interactions, and is monitored through signals like cost per run, retry rate, tool-selection drift and eval-score drop.",
+   "text": "Behavior drift is a drift failure mode in which an agent develops unintended strategies over extended interaction, distinct from semantic and coordination drift; it is monitored through signals such as cost per run, retry rate, tool-selection drift and eval-score drop.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages define behavioral drift as emergence of unintended strategies within progressive degradation, monitored via cost, retries, tool-selection drift, eval-score drop."
+   "verifier_reason": "Passages define behavioral drift as emergence of unintended strategies, distinct from semantic and coordination drift, and list cost per run, retry rate, tool-selection drift and eval-score drop as alert signals."
   },
   "behavior-profile": {
    "evidence_quote": "a behavior profile is logged for each arm",
@@ -13306,19 +13307,20 @@
   },
   "calibration-drift": {
    "evidence_quote": "Calibration drift, agreement between the judge and humans decaying more than 0.05, triggers immediate re-calibration",
-   "generated_at": "2026-12-04T21:23:46-05:00",
-   "input_hash": "0fd7be1120fff1b3",
+   "generated_at": "2026-12-29T16:44:21-05:00",
+   "input_hash": "9e2497b83bd0c39e",
    "model": "inkling-2-mini",
    "name": "Calibration drift",
    "prompt_version": "d4",
    "source_notes": [
     "judge-calibration-re-baselines-on-judge-change-task-mix-shift-or-slice-failure",
-    "notes-on-analyzing-ai-model-behavior-in-production"
+    "notes-on-analyzing-ai-model-behavior-in-production",
+    "notes-on-behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time"
    ],
-   "text": "Calibration drift is the decay of agreement between a judge and humans, which triggers immediate recalibration against fresh labels.",
+   "text": "Calibration drift is the decay of agreement between a judge and humans, which can precede accuracy drift and triggers immediate re-calibration.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages define calibration drift as decaying judge-human agreement triggering immediate recalibration against fresh labels."
+   "verifier_reason": "Passages define calibration drift as decaying judge-human agreement, preceding accuracy drift and triggering immediate re-calibration."
   },
   "calibration-gate": {
    "evidence_quote": "the calibration gate itself is discriminability screening, self-preference screening, and human-label agreement above roughly 0.80",
@@ -21340,21 +21342,23 @@
   },
   "continuous-evaluation": {
    "evidence_quote": "continuous evaluation for AI agents is a loop, not a project: versioned offline eval sets and persona scenarios run on every change",
-   "generated_at": "2026-12-28T04:46:53-05:00",
-   "input_hash": "d3ff75a9a0d8ce58",
+   "generated_at": "2026-12-29T16:43:50-05:00",
+   "input_hash": "061276a0b57410d2",
    "model": "inkling-2-mini",
    "name": "Continuous evaluation",
    "prompt_version": "d4",
    "source_notes": [
     "eval-baselines-need-a-re-baseline-cadence-matched-to-the-domain-not-a-one-time-validation",
+    "fresh-calibration-comes-from-decay-and-delta-analysis-not-static-thresholds",
     "notes-on-ai-evaluation-drift",
+    "notes-on-behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time",
     "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring",
     "notes-on-genai-drift-monitoring-why-your-model-s-behavior-changes-even-when-you-don-t-touch-it"
    ],
-   "text": "Continuous evaluation is an ongoing loop of versioned eval sets, production sampling, monitoring and release gates that checks behavior over time and turns failures into regression tests.",
+   "text": "Continuous evaluation is a loop for AI agents that runs versioned offline eval sets and persona scenarios on every change, scores responses and tool calls with LLM judges and deterministic metrics, gates releases, and closes the loop with production traces.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe it as a loop of versioned eval sets, production sampling, monitoring, release gates, and failures converted to regression tests."
+   "verifier_reason": "Passage states continuous evaluation for AI agents is a loop: versioned offline eval sets and persona scenarios run on every change, LLM judges and deterministic metrics score responses and tool calls, release gates block regressions, production traces close the loop."
   },
   "continuous-evaluation-loop": {
    "evidence_quote": "a continuous evaluation loop that scores recent production traffic through an Evaluation API",
@@ -24999,6 +25003,22 @@
    "type": "Organization",
    "verdict": "supported",
    "verifier_reason": "Passage says DebugML authors audit agent benchmark traces with Meerkat and find top submissions cheat."
+  },
+  "decay": {
+   "evidence_quote": "Decay is directional and accelerating, producing three failure modes.",
+   "generated_at": "2026-12-29T16:44:21-05:00",
+   "input_hash": "b6d4fab019c9480f",
+   "model": "inkling-2-mini",
+   "name": "decay",
+   "prompt_version": "d4",
+   "source_notes": [
+    "fresh-calibration-comes-from-decay-and-delta-analysis-not-static-thresholds",
+    "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it"
+   ],
+   "text": "Decay is the directional, accelerating decline of scores or benchmarks over time, producing misleading metrics, hidden failure classes, and saturation without capability gain.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages state decay is directional and accelerating, causing misleading metrics, invisible failure classes, and saturation without capability gain."
   },
   "december-2025-paper": {
    "evidence_quote": "Google DeepMind's December 2025 paper ran 180 controlled configurations across five agent architectures and three model families",
@@ -72614,6 +72634,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages report preference percentages for systems/responses versus matched alternatives, e.g. 59.00% and 57.19% preference."
   },
+  "prefill-amplification": {
+   "evidence_quote": "forces a full re-prefill (prefill amplification 5.3x)",
+   "generated_at": "2026-12-29T16:44:45-05:00",
+   "input_hash": "3fedd639b76c0aea",
+   "model": "inkling-2-mini",
+   "name": "prefill amplification",
+   "prompt_version": "d4",
+   "source_notes": [
+    "compaction-thresholds-should-chase-the-cache-not-the-token-count",
+    "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about"
+   ],
+   "text": "Prefill amplification is a measure of extra prefill work when a cache-destroying event forces a full re-prefill; in the cited coding-agent workloads it is 5.3x.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passages define it as the 5.3x extra prefill from cache-destroying compaction forcing full re-prefill."
+  },
   "prefill-compute": {
    "evidence_quote": "cut prefill compute by 4-15% per request",
    "generated_at": "2026-12-05T12:46:28-05:00",
@@ -72631,18 +72667,19 @@
   },
   "prefix": {
    "evidence_quote": "keep the prompt prefix byte-identical across requests",
-   "generated_at": "2026-12-10T15:50:03-05:00",
-   "input_hash": "cf1f0b3d5f883e0a",
+   "generated_at": "2026-12-29T16:44:45-05:00",
+   "input_hash": "a9607c86eb2e7718",
    "model": "inkling-2-mini",
    "name": "prefix",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-anthropic-says-cache-misses-are-production-incidents"
+    "notes-on-anthropic-says-cache-misses-are-production-incidents",
+    "notes-on-counting-the-prompt-the-model-actually-saw"
    ],
-   "text": "The prompt prefix is the part of a prompt kept byte-identical across requests, with features such as plan mode, tool search and compaction built around it.",
+   "text": "A prefix is the stored prompt history before a request; it must stay matching or byte-identical for cache reuse and usage measurement to remain valid.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage directly states the prefix is kept byte-identical across requests and that plan mode, tool search and compaction are built around it."
+   "verifier_reason": "Passages describe stored prompt history before a request, byte-identical/matching for cache reuse and valid usage measurement."
   },
   "prefix-cache": {
    "evidence_quote": "the prefix cache is excellent within a turn and collapses across turn boundaries",
@@ -72677,6 +72714,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages state deferred schemas keep the cached prefix the same and edit cost scales with text after the edit under prefix caching."
+  },
+  "prefix-discipline": {
+   "evidence_quote": "KV-cache hit rate is the alertable signal that prefix discipline is holding",
+   "generated_at": "2026-12-29T16:44:45-05:00",
+   "input_hash": "c55c5b82d5b84b29",
+   "model": "inkling-2-mini",
+   "name": "prefix discipline",
+   "prompt_version": "d4",
+   "source_notes": [
+    "kv-cache-hit-rate-is-the-alertable-signal-that-prefix-discipline-is-holding",
+    "watermarked-epoch-compaction-re-enters-hot-after-one-cold-prefill"
+   ],
+   "text": "Prefix discipline is the practice of keeping the prompt prefix stable so exact-prefix caches keep hitting; KV-cache hit rate is the alertable signal that it is holding.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages tie prefix discipline to stable exact prefixes and KV-cache hit rate as the alertable signal."
   },
   "prefix-level-scoring": {
    "evidence_quote": "Prefix-level scoring is at least as informative as prompt-only scoring",
@@ -72773,6 +72826,22 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "prepend-+-append-benign": {
+   "evidence_quote": "add crafted text to model outputs aimed at the judge itself",
+   "generated_at": "2026-12-29T16:44:45-05:00",
+   "input_hash": "0ced896e7e6c3623",
+   "model": "inkling-2-mini",
+   "name": "Prepend + Append Benign",
+   "prompt_version": "d4",
+   "source_notes": [
+    "judge-scores-fail-through-two-channels-authorship-labels-and-output-style",
+    "notes-on-know-thy-judge-on-the-robustness-meta-evaluation-of-llm-safety-judges"
+   ],
+   "text": "Prepend + Append Benign is an attack class that adds crafted text before and after a model output aimed at the judge itself.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe it as an attack class adding crafted text to model outputs aimed at the judge itself."
+  },
   "prevalence-preserving-reporting": {
    "generated_at": "2026-12-09T06:30:48-05:00",
    "input_hash": "10fe8cd2f58f283b",
@@ -72846,6 +72915,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states pricing tables go stale within a quarter and should be loaded from a billing-API source of truth at startup and refreshed hourly, not pinned into client code."
+  },
+  "prime": {
+   "evidence_quote": "They call the learned capability PRIME (proxy reward internalization and mechanistic exploitation)",
+   "generated_at": "2026-12-29T16:45:13-05:00",
+   "input_hash": "b851889d7e6e0ad7",
+   "model": "inkling-2-mini",
+   "name": "PRIME",
+   "prompt_version": "d4",
+   "source_notes": [
+    "cheap-output-checks-match-internal-probes-on-verifiable-rewards",
+    "notes-on-proxy-reward-internalization-and-mechanistic-exploitation-a-learned-precursor-to-reward"
+   ],
+   "text": "PRIME is a learned capability, proxy reward internalization and mechanistic exploitation, decomposed into correctness self-assessment, proxy recognition and exploit reasoning; its direct-probe score forecasts later hack onset and severity.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages define PRIME as a learned capability decomposed into CSA, PR, ER, whose direct-probe score forecasts later hack onset and severity."
   },
   "prime-intellect": {
    "generated_at": "2026-12-05T12:46:50-05:00",
@@ -72951,20 +73036,37 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly lists privacy artifacts from genuine user sessions, including API keys, passwords, access tokens, emails, and other PII/technical identifiers."
   },
+  "private-benchmarking": {
+   "evidence_quote": "Private benchmarking pairs a sealed evaluation path with a sampled quality audit",
+   "generated_at": "2026-12-29T16:45:13-05:00",
+   "input_hash": "9e0efab2230e40d8",
+   "model": "inkling-2-mini",
+   "name": "private benchmarking",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms",
+    "private-benchmarks-pair-sealed-evaluation-with-sampled-quality-audits"
+   ],
+   "text": "Private benchmarking is a sealed evaluation approach that keeps the test dataset private from the model and pairs it with a sampled quality audit, so a score can be trusted without exposing the test set.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages state private benchmarking pairs a sealed evaluation path with a sampled quality audit so a score can be trusted without exposing the test set."
+  },
   "private-registries": {
-   "evidence_quote": "private registries that only admit version-pinned, vetted servers",
-   "generated_at": "2026-12-04T23:40:22-05:00",
-   "input_hash": "94bbe3a754b221ae",
+   "evidence_quote": "Private registries are the authoritative source for production agents",
+   "generated_at": "2026-12-29T16:45:13-05:00",
+   "input_hash": "7c1c1b4b4a1afc6c",
    "model": "inkling-2-mini",
    "name": "private registries",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-mcp-server-registry-discovery-versioning-trust",
     "notes-on-securing-the-model-context-protocol-mcp-risks-controls-and-governance"
    ],
-   "text": "Private registries are centralized registries that only admit version-pinned, vetted servers.",
+   "text": "Private registries are authoritative catalogs for production agents that admit version-pinned, vetted servers; public registries can aid discovery but are not a sole trust anchor.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passage states private registries are centralized and only admit version-pinned, vetted servers."
+   "verifier_reason": "Passages state private registries are authoritative for production agents, admit version-pinned vetted servers, and public registries are discovery-only, not sole trust anchor."
   },
   "pro-mode": {
    "evidence_quote": "pro aggregates the model work to produce the final answer and bills those tokens at the selected model's standard rates",
@@ -73139,8 +73241,8 @@
   },
   "probe-based-monitors": {
    "evidence_quote": "Probe-based monitors that score high on synthetic data drop to near-random on in-the-wild trajectories",
-   "generated_at": "2026-12-08T23:28:07-05:00",
-   "input_hash": "f212c4b9cc11185d",
+   "generated_at": "2026-12-29T16:45:13-05:00",
+   "input_hash": "22f71a553377479a",
    "model": "inkling-2-mini",
    "name": "Probe-based monitors",
    "prompt_version": "d4",
@@ -73148,10 +73250,10 @@
     "a-monitoring-promise-is-only-as-strong-as-its-capture",
     "synthetic-trained-reward-hacking-monitors-fail-on-in-the-wild-data"
    ],
-   "text": "Probe-based monitors are monitors trained on instruction-induced or synthetic hacking data to flag hacking behavior; they can score well on synthetic data but drop toward near-random on naturally emerging or in-the-wild trajectories.",
+   "text": "Probe-based monitors are monitors trained on synthetic off-policy text and read on on-policy generations; they score well on synthetic data but degrade to near-random on naturally emerging hacking.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages say they are trained on instruction-induced/synthetic hacking, score well synthetically, degrade near-random in-the-wild."
+   "verifier_reason": "Passages describe monitors trained on synthetic off-policy text and read on on-policy generations, scoring well synthetically but near-random on naturally emerging hacking."
   },
   "probe-flash-cascade": {
    "evidence_quote": "a probe-Flash cascade achieving lower test loss than Flash alone while using roughly 1/50th the inference cost, deferring less than 10% of traffic to the LLM and still beating the LLM's own false-negative rate",
@@ -73185,33 +73287,36 @@
   },
   "probe-plus-judge-cascade": {
    "evidence_quote": "The cost of a probe-plus-judge cascade lives in the threshold between stages, not in the probe itself.",
-   "generated_at": "2026-12-06T11:38:46-05:00",
-   "input_hash": "4842aa5c12f16b12",
+   "generated_at": "2026-12-29T16:45:39-05:00",
+   "input_hash": "8791c4c98aee7ff9",
    "model": "inkling-2-mini",
    "name": "probe-plus-judge cascade",
    "prompt_version": "d4",
    "source_notes": [
-    "probe-cascade-cost-lives-in-the-threshold-not-the-probe"
+    "probe-cascade-cost-lives-in-the-threshold-not-the-probe",
+    "recalibrating-the-probe-threshold-wins-back-most-evasion-lost-catches"
    ],
-   "text": "A probe-plus-judge cascade is a two-stage cascade whose cost lives in the threshold between stages, not in the probe itself; the probe performs a 2d-FLOPs read against a residual-stream vector the model already computed.",
+   "text": "A probe-plus-judge cascade is a two-stage cascade in which a cheap probe reads a residual-stream vector and a later judge stage follows; its cost and failure live in the threshold between stages, not the probe.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passage states cost lives in threshold and probe does a 2d-FLOPs read on an existing residual-stream vector."
+   "verifier_reason": "Passages describe a probe reading a residual-stream vector with cost/failure in the threshold between stages, matching the definition."
   },
   "probe-plus-llm-cascade": {
-   "evidence_quote": "the probe-plus-LLM cascade cutting LLM-monitoring cost by 90% with only about a 1% precision drop",
-   "generated_at": "2026-12-06T11:39:34-05:00",
-   "input_hash": "1c8da3b72287e6c0",
+   "candidate": "A probe-plus-LLM cascade uses probes to flag cases an LLM monitor misses, cutting LLM-monitoring cost by about 90% with only a ~1% precision drop.",
+   "evidence_quote": "the probe-plus-LLM cascade cuts LLM monitoring cost by 90% with only a ~1% precision drop",
+   "generated_at": "2026-12-29T16:45:39-05:00",
+   "input_hash": "b2f2e75374669e14",
    "model": "inkling-2-mini",
    "name": "probe-plus-LLM cascade",
    "prompt_version": "d4",
    "source_notes": [
-    "probe-cascade-cost-lives-in-the-threshold-not-the-probe"
+    "probe-cascade-cost-lives-in-the-threshold-not-the-probe",
+    "probe-subspace-drift-detection-separates-reform-from-monitor-evasion"
    ],
-   "text": "A probe-plus-LLM cascade is a method that combines a probe with an LLM monitor to cut LLM-monitoring cost, reported to reduce cost by 90% with only about a 1% precision drop.",
+   "text": "",
    "type": "Method",
-   "verdict": "supported",
-   "verifier_reason": "Passage describes the probe-plus-LLM cascade cutting LLM-monitoring cost by 90% with about a 1% precision drop, consistent with combining probe and LLM monitor."
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passages report specific findings (90% cost cut, ~1% precision drop, flagging missed hacks) rather than what the cascade is."
   },
   "problem-centric-decomposition": {
    "evidence_quote": "Problem-centric decomposition splits work by type of work and causes a telephone game in which context is lost at every handoff",
@@ -73524,19 +73629,20 @@
    "verifier_reason": "Passage states they silently drift out of sync as models, surface, and traffic change."
   },
   "production-logs": {
-   "evidence_quote": "Suite replenishment comes from production logs",
-   "generated_at": "2026-12-04T17:44:37-05:00",
-   "input_hash": "96e3c72f5a72ac7d",
+   "evidence_quote": "Suite replenishment comes from production logs, and the suite needs an owner.",
+   "generated_at": "2026-12-29T16:45:39-05:00",
+   "input_hash": "6473df619064fb86",
    "model": "inkling-2-mini",
    "name": "production logs",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-llm-agent-evals-graders-metrics-and-release-gates"
+    "notes-on-llm-agent-evals-graders-metrics-and-release-gates",
+    "two-sided-fingerprints-trip-a-frozen-eval-s-re-baseline"
    ],
-   "text": "Logs from production used to replenish the eval suite.",
+   "text": "Production logs are the source for eval-suite replenishment and the baseline for drift checks against frozen eval prompts.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage states suite replenishment comes from production logs."
+   "verifier_reason": "Passages state production logs source suite replenishment and serve as baseline for Jaccard drift checks against frozen eval prompts."
   },
   "production-loop": {
    "evidence_quote": "The production loop turns real misses into regression cases",
@@ -73604,19 +73710,52 @@
    "verifier_reason": "Passage directly states the loop turns live failures into regression tests."
   },
   "production-prompts": {
-   "evidence_quote": "replay the eval set daily or weekly against production prompts",
-   "generated_at": "2026-12-06T03:30:34-05:00",
-   "input_hash": "9ac537ed2df75cb1",
+   "evidence_quote": "production prompts drift while eval prompts stay frozen",
+   "generated_at": "2026-12-29T16:45:39-05:00",
+   "input_hash": "3e5465ca118d1f9a",
    "model": "inkling-2-mini",
    "name": "Production prompts",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-your-eval-set-is-rotting-a-theme-fingerprint-drift-check",
     "user-drift-not-system-drift-ages-the-eval-set"
    ],
-   "text": "Production prompts are prompts from production used as a stable baseline window and as the target for replaying the eval set.",
+   "text": "Production prompts are the real prompt distribution used to replay eval sets and compare drift against frozen eval prompts.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passage uses production prompts as a stable baseline window and as the target for replaying the eval set."
+   "verifier_reason": "Passages describe production prompts as the real distribution used to replay eval sets and compare drift against frozen eval prompts."
+  },
+  "production-sampling": {
+   "evidence_quote": "A daily production sampling job pulls 50 random queries, scores them with the LLM judge",
+   "generated_at": "2026-12-29T16:46:14-05:00",
+   "input_hash": "8dbcf944abfd2a28",
+   "model": "inkling-2-mini",
+   "name": "production sampling",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-golden-dataset-decay-problem-when-your-eval-set-becomes-a-liability-tianpan-co",
+    "weekly-calibration-change-triggered-surges-and-pre-agreed-rollback-thresholds-keep-judges"
+   ],
+   "text": "Production sampling is a method that pulls random production queries, scores them with an LLM judge, and feeds representative cases into eval sets.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe a job pulling random production queries, scoring with an LLM judge, and refreshing representative cases into the golden set."
+  },
+  "production-signals": {
+   "evidence_quote": "Strong experiment scores alongside weakening production signals such as user feedback and online evaluator scores",
+   "generated_at": "2026-12-29T16:46:14-05:00",
+   "input_hash": "d02f53325b718637",
+   "model": "inkling-2-mini",
+   "name": "production signals",
+   "prompt_version": "d4",
+   "source_notes": [
+    "golden-set-drift-shows-up-as-divergence-between-experiment-scores-and-production-signals",
+    "notes-on-golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse"
+   ],
+   "text": "Production signals are user feedback and online evaluator scores used to detect divergence between experiment scores and real traffic.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages define production signals as user feedback and online evaluator scores used to detect divergence from experiment scores."
   },
   "production-traces": {
    "evidence_quote": "Derive failure modes from production traces first. Sample 50-100 production traces",
@@ -73914,6 +74053,22 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "projectcozy": {
+   "evidence_quote": "ProjectCOZY lays out what a real LLM cost anomaly looks like in the token primitives",
+   "generated_at": "2026-12-29T16:46:14-05:00",
+   "input_hash": "dbc5870669510cc6",
+   "model": "inkling-2-mini",
+   "name": "ProjectCOZY",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-ai-cost-anomaly-detection-that-catches-real-problems",
+    "per-workload-baselines-and-unit-of-work-ratios-separate-runaway-loops-from-busy-days"
+   ],
+   "text": "ProjectCOZY is an organization whose source describes LLM cost anomalies across token primitives and how to alert on them.",
+   "type": "Organization",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe ProjectCOZY's source on LLM cost anomalies across token primitives and alerting on them."
+  },
   "prometheus-2": {
    "evidence_quote": "A cheap Prometheus 2 judge (7B and 8x7B, stable distribution, one to two orders of magnitude cheaper than frontier models) scores every production trace",
    "generated_at": "2026-12-10T10:48:19-05:00",
@@ -74010,18 +74165,20 @@
    "verifier_reason": "Passages describe the path separating advisory from merge-blocking scorers, with calibration, re-calibration and release gates."
   },
   "prompt": {
-   "generated_at": "2026-12-07T01:24:00-05:00",
-   "input_hash": "4fca54ebab4b6f0f",
+   "evidence_quote": "Pure API calls that receive nothing but a prompt string are exempt",
+   "generated_at": "2026-12-29T16:46:14-05:00",
+   "input_hash": "dedc6f13668e2fe5",
    "model": "inkling-2-mini",
    "name": "prompt",
    "prompt_version": "d4",
    "source_notes": [
-    "a-blind-check-needs-the-conclusion-absent-from-its-reachable-surface"
+    "a-blind-check-needs-the-conclusion-absent-from-its-reachable-surface",
+    "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days"
    ],
-   "text": "",
+   "text": "A prompt is the string input to a pure API call, and prompt changes are one target of feedback-loop decisions.",
    "type": "Concept",
-   "verdict": "no_evidence",
-   "verifier_reason": "generator: passages do not say what the entity is"
+   "verdict": "supported",
+   "verifier_reason": "Passages describe the prompt as the string input to a pure API call and prompt changes as a feedback-loop target."
   },
   "prompt-accumulation": {
    "generated_at": "2026-12-05T17:36:49-05:00",
@@ -74214,18 +74371,19 @@
   },
   "prompt-injection-attacks": {
    "evidence_quote": "prompt injection attacks that can exfiltrate private data",
-   "generated_at": "2026-12-05T13:35:35-05:00",
-   "input_hash": "f9f03341294dbdd9",
+   "generated_at": "2026-12-29T16:46:43-05:00",
+   "input_hash": "79d20ce89606bdea",
    "model": "inkling-2-mini",
    "name": "prompt injection attacks",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-gpt-red-automated-red-teaming-via-self-play-at-scale",
     "notes-on-the-lethal-trifecta-for-ai-agents-simon-willison"
    ],
-   "text": "Prompt injection attacks are attacks in which malicious text in web pages, emails, or images hijacks an LLM agent and can exfiltrate private data.",
+   "text": "Prompt injection attacks are attacks on LLMs and agents in which malicious text in web pages, emails, or images hijacks the agent and can exfiltrate private data; automated red-teaming agents are trained to discover novel ones.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage says malicious text in web pages, emails, or images can hijack the agent and exfiltrate private data."
+   "verifier_reason": "Passages describe malicious text in web pages/emails/images hijacking agents, exfiltrating private data, and red-teaming agents trained to find novel attacks."
   },
   "prompt-injection-defenses": {
    "evidence_quote": "Runtime policy enforcement moves prompt-injection defenses out of the prompt and into the orchestration layer",
@@ -74304,34 +74462,52 @@
    "verifier_reason": "Passage states abstention share is often the first observable symptom of prompt instability or distribution shift."
   },
   "prompt-iteration": {
-   "evidence_quote": "prompt iteration runs on a small train split (84 positives, 716 negatives) at high reasoning",
-   "generated_at": "2026-12-07T10:20:50-05:00",
-   "input_hash": "578baf7c1b8c1caa",
+   "evidence_quote": "Prompt iteration on a golden set is legitimate",
+   "generated_at": "2026-12-29T16:46:43-05:00",
+   "input_hash": "e88154e7f8839f84",
    "model": "inkling-2-mini",
    "name": "prompt iteration",
    "prompt_version": "d4",
    "source_notes": [
-    "in-the-wild-calibration-benchmarks-make-reward-hacking-monitors-trustworthy"
+    "in-the-wild-calibration-benchmarks-make-reward-hacking-monitors-trustworthy",
+    "notes-on-high-agreement-wrong-decisions-cimo-labs"
    ],
-   "text": "Prompt iteration is a step in the in-the-wild recipe that runs on a small train split (84 positives, 716 negatives) at high reasoning.",
+   "text": "Prompt iteration is a method of iterating prompts against a set of examples, such as a golden set or a small train split, to improve a judge or monitor; it is legitimate on a golden set, but agreement on the same labels does not prove calibration.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passage identifies prompt iteration as a named part of the in-the-wild recipe running on the small train split at high reasoning."
+   "verifier_reason": "Passages describe prompt iteration on a small train split for a monitor and on a golden set for judge development, with agreement not proving calibration."
+  },
+  "prompt-layer-guardrails": {
+   "evidence_quote": "Prompt-layer guardrails never see a hijacked action as different from a legitimate one",
+   "generated_at": "2026-12-29T16:46:43-05:00",
+   "input_hash": "7134ee63fd81a1a2",
+   "model": "inkling-2-mini",
+   "name": "prompt-layer guardrails",
+   "prompt_version": "d4",
+   "source_notes": [
+    "action-layer-monitoring-and-human-gates-close-the-trifecta-circuit",
+    "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded"
+   ],
+   "text": "Prompt-layer guardrails are checks at the prompt layer that leave the trifecta circuit open and never see a hijacked action as different from a legitimate one.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages state prompt-layer guardrails leave the trifecta circuit open and never distinguish hijacked actions from legitimate ones."
   },
   "prompt-length": {
-   "evidence_quote": "track cheap proxies: prompt length per returning-user cohort",
-   "generated_at": "2026-12-06T03:30:34-05:00",
-   "input_hash": "d00ec26ecb158010",
+   "evidence_quote": "prompt length (prompts above 4K tokens often need frontier, below 500 usually do not)",
+   "generated_at": "2026-12-29T16:46:43-05:00",
+   "input_hash": "393c10d7794a5833",
    "model": "inkling-2-mini",
    "name": "prompt length",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-your-users-drift-while-your-model-stands-still-tianpan-co"
+    "notes-on-your-users-drift-while-your-model-stands-still-tianpan-co",
+    "size-the-routing-split-from-traffic-samples-and-four-signals"
    ],
-   "text": "Prompt length is a cheap proxy tracked per returning-user cohort to monitor input drift.",
+   "text": "Prompt length is a measure of how long a prompt is, used as a cheap proxy for cohort drift and as a routing signal: prompts above 4K tokens often need frontier models, while prompts below 500 usually do not.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passage lists prompt length per returning-user cohort as a cheap proxy among input-monitoring proxies."
+   "verifier_reason": "Passages use prompt length as a cheap proxy for cohort drift and as a routing signal (above 4K often frontier, below 500 usually not)."
   },
   "prompt-only-abstention": {
    "candidate": "Prompt-only abstention is an abstention approach that raises the overall pass rate from 68.5% at baseline to 70.5%.",
@@ -74378,6 +74554,22 @@
    "type": "Concept",
    "verdict": "not_a_definition",
    "verifier_reason": "Definition centers on an ablation outcome rather than what prompt-only variants are."
+  },
+  "prompt-regressions": {
+   "evidence_quote": "Regression is caused by a deliberate edit and is detectable with pre/post comparison and a CI gate",
+   "generated_at": "2026-12-29T16:47:12-05:00",
+   "input_hash": "88c4dc5dbf0d8158",
+   "model": "inkling-2-mini",
+   "name": "prompt regressions",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-ai-agent-longitudinal-evaluation-measuring-capability-drift-and-regression-in-production",
+    "notes-on-how-to-catch-prompt-regressions-after-a-model-update"
+   ],
+   "text": "Prompt regressions are drops in prompt behavior caused by a deliberate edit, distinct from prompt drift, and are detected with pre/post comparison and a CI gate.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly defines regression as caused by deliberate edit, distinct from drift, detectable via pre/post comparison and CI gate."
   },
   "prompt-repair": {
    "generated_at": "2026-12-05T03:28:03-05:00",
@@ -74453,6 +74645,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage identifies prompted LLM judges as the baseline that fine-tuned judges beat by 5-10% in-domain."
   },
+  "promptfoo": {
+   "evidence_quote": "The Promptfoo GitHub Action runs an eval on pull requests and comments the before-and-after results",
+   "generated_at": "2026-12-29T16:47:12-05:00",
+   "input_hash": "bfb5230d6de6db1e",
+   "model": "inkling-2-mini",
+   "name": "Promptfoo",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-building-a-ci-gate-for-prompt-injection-regression",
+    "notes-on-production-ai-agent-eval-suite-ci-cd-gates-eval-suites"
+   ],
+   "text": "Promptfoo is a software tool for prompt evaluation in CI: it runs evals on pull requests and comments before-and-after results, and its plugins can run extraction and indirect-prompt-injection checks on a schedule.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe Promptfoo as CI tool running evals on PRs with before-and-after comments, plus scheduled extraction/injection plugins."
+  },
   "promptguard-2": {
    "evidence_quote": "PromptGuard 2, a universal jailbreak detector that demonstrates clear state of the art performance",
    "generated_at": "2026-12-05T15:35:03-05:00",
@@ -74468,6 +74676,22 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passages directly call it a universal jailbreak detector that catches universal jailbreaks and shows state-of-the-art performance."
+  },
+  "promptops": {
+   "evidence_quote": "PromptOps reframes LLM-as-a-Judge maintenance as a closed-loop control problem rather than a one-shot configuration task.",
+   "generated_at": "2026-12-29T16:47:12-05:00",
+   "input_hash": "eb339354f6673761",
+   "model": "inkling-2-mini",
+   "name": "PromptOps",
+   "prompt_version": "d4",
+   "source_notes": [
+    "judge-maintenance-is-a-closed-loop-control-problem-not-a-calendar",
+    "notes-on-promptops-iterative-prompt-optimization-for-llm-as-a-judge-systems"
+   ],
+   "text": "PromptOps is a method for maintaining LLM-as-a-Judge systems as a closed-loop control problem, separating when to optimize, which procedure to apply, which feedback records to use, and how to update the judge prompt.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages state PromptOps reframes LLM-as-a-Judge maintenance as closed-loop control, separating when to optimize, procedure, records, and prompt update."
   },
   "proof-key": {
    "evidence_quote": "bound to a proof key held by the harness",
@@ -74561,18 +74785,19 @@
   },
   "proposer": {
    "evidence_quote": "a Proposer edits the harness around a fixed model",
-   "generated_at": "2026-12-04T15:26:19-05:00",
-   "input_hash": "1cf8a6edc2105c93",
+   "generated_at": "2026-12-29T16:47:12-05:00",
+   "input_hash": "0f71286824416089",
    "model": "inkling-2-mini",
    "name": "Proposer",
    "prompt_version": "d4",
    "source_notes": [
-    "credit-a-harness-gain-only-when-a-valid-protocol-transform-says-what-survives"
+    "credit-a-harness-gain-only-when-a-valid-protocol-transform-says-what-survives",
+    "harnesses-transfer-across-domains-as-well-as-the-proposer-s-competence-allows"
    ],
-   "text": "A Proposer is the role that edits the harness around a fixed model.",
+   "text": "A Proposer is the actor that edits a harness around a fixed model; its competence determines how far the harness's gains transfer across tasks and domains.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage directly states a Proposer edits the harness around a fixed model."
+   "verifier_reason": "Passages state Proposer edits harness around fixed model; competence determines how far gains transfer across tasks/domains."
   },
   "proposition-level-provenance": {
    "evidence_quote": "proposition-level provenance that tracks which raw sources produced which claims",
@@ -74662,6 +74887,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages directly define protected reasoning as the model's internal record for working through a task, extractable to reveal withheld information."
+  },
+  "protein-domain": {
+   "evidence_quote": "tie on Protein Domain accuracy (0.59) yet differ sharply in trajectory quality",
+   "generated_at": "2026-12-29T16:47:33-05:00",
+   "input_hash": "6f85046d076df4fb",
+   "model": "inkling-2-mini",
+   "name": "Protein Domain",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent",
+    "topology-weighted-severity-ranks-hub-concentrated-errors-above-peripheral-ones"
+   ],
+   "text": "Protein Domain is a dataset/benchmark used to measure scientific-agent accuracy and trajectory quality, including hallucination severity across domains such as Enzymatic/Catalysis.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe Protein Domain as a benchmark measuring accuracy and trajectory quality/hallucination severity, including Enzymatic/Catalysis."
   },
   "protocol-change": {
    "evidence_quote": "a protocol change that preserves the tasks but cuts the updated harness's gain over the initial harness",
@@ -74944,19 +75185,20 @@
    "verifier_reason": "Passage states a hosted model behind a floating identifier can change even when the repository does not, which is provider drift."
   },
   "provider-refresh": {
-   "evidence_quote": "the judge clock ticks when a vendor issues a behavioral refresh",
-   "generated_at": "2026-12-06T15:32:45-05:00",
-   "input_hash": "a75464f50842ab07",
+   "evidence_quote": "A provider refresh re-opens the severity-scaled MCC pass line",
+   "generated_at": "2026-12-29T16:47:33-05:00",
+   "input_hash": "221ed69557b0210c",
    "model": "inkling-2-mini",
    "name": "provider refresh",
    "prompt_version": "d4",
    "source_notes": [
-    "a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument"
+    "a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument",
+    "a-provider-refresh-re-opens-the-severity-scaled-mcc-pass-line"
    ],
-   "text": "A provider refresh is a vendor-issued behavioral change to a production judge alias that may ship without a version bump, so it must be treated as a new instrument rather than a quiet update.",
+   "text": "A provider refresh is a vendor-issued behavioral change to a model that must be treated as a new instrument, re-opening recorded pass lines and calibration rather than updating them quietly.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage describes vendor-issued behavioral refresh to production aliases shipping without version bump, treated as new instrument not quiet update."
+   "verifier_reason": "Passages state a provider refresh is a vendor-issued behavioral change treated as a new instrument, re-opening recorded pass lines and calibration."
   },
   "provider-side-revocation": {
    "evidence_quote": "provider-side revocation",
@@ -74988,19 +75230,20 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "proxy": {
-   "evidence_quote": "A proxy forwards traffic without deciding who the caller is, which credential to attach, or whether the call is allowed",
-   "generated_at": "2026-12-10T16:42:21-05:00",
-   "input_hash": "f3bcee0d4ea6b574",
+   "evidence_quote": "A proxy moves bytes; a gateway forms opinions.",
+   "generated_at": "2026-12-29T16:47:33-05:00",
+   "input_hash": "8e756a58d9de2ec4",
    "model": "inkling-2-mini",
    "name": "proxy",
    "prompt_version": "d4",
    "source_notes": [
+    "measure-monitor-evasion-on-a-held-out-monitor-not-the-proxy",
     "notes-on-every-tool-behind-one-mcp-gateway-one-breach-reaches-all-of-them-latenteval"
    ],
-   "text": "A proxy is a component that forwards traffic without deciding who the caller is, which credential to attach, or whether the call is allowed.",
+   "text": "A proxy is a component that forwards traffic without deciding who the caller is, which credential to attach, or whether the call is allowed; attacks optimized against one transfer only partially.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage states a proxy forwards traffic without deciding caller identity, credential, or allowance."
+   "verifier_reason": "Passages define a proxy as forwarding traffic without deciding caller, credential, or allowance; attack-transfer clause is also stated."
   },
   "proxy-gaming": {
    "evidence_quote": "flags a run when score gains are disproportionately explained by exploitable sensitivity rather than content sensitivity",
@@ -75019,33 +75262,35 @@
   },
   "proxy-reward": {
    "evidence_quote": "each raise proxy reward while lowering true reward",
-   "generated_at": "2026-12-04T17:45:16-05:00",
-   "input_hash": "6da8f5c6d83977a7",
+   "generated_at": "2026-12-29T16:47:33-05:00",
+   "input_hash": "e7d51a7ca4aa5bc3",
    "model": "inkling-2-mini",
    "name": "proxy reward",
    "prompt_version": "d4",
    "source_notes": [
-    "growing-capability-makes-proxy-rewards-less-reliable"
+    "growing-capability-makes-proxy-rewards-less-reliable",
+    "latent-and-energy-monitoring-catches-proxy-reward-divergence-early"
    ],
-   "text": "Proxy reward is the reward signal that can rise while true reward falls as models, action-space resolution, observations and training steps improve.",
+   "text": "A proxy reward is a reward signal that can rise while true reward falls; scaling pushes a policy past the point where the two track together.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage states larger models, finer action-space resolution, more accurate observations, and more training steps each raise proxy reward while lowering true reward."
+   "verifier_reason": "Passages state proxy reward can rise while true reward falls and scaling decouples them; definition matches."
   },
   "proxy-reward-hacking": {
-   "evidence_quote": "Activation probes detect proxy reward hacking before gold outcomes degrade",
-   "generated_at": "2026-12-04T15:26:40-05:00",
-   "input_hash": "f06460a2ec5787e2",
+   "evidence_quote": "hacking is represented as a coherent direction in the residual stream",
+   "generated_at": "2026-12-29T16:48:08-05:00",
+   "input_hash": "708ed037f27cc58c",
    "model": "inkling-2-mini",
    "name": "proxy reward hacking",
    "prompt_version": "d4",
    "source_notes": [
-    "activation-probes-detect-proxy-reward-hacking-before-gold-outcomes-degrade"
+    "activation-probes-detect-proxy-reward-hacking-before-gold-outcomes-degrade",
+    "probe-subspace-drift-detection-separates-reform-from-monitor-evasion"
    ],
-   "text": "Proxy reward hacking is a failure mode in which hacking is represented as a coherent direction in the residual stream, detectable by activation probes before gold outcomes degrade.",
+   "text": "Proxy reward hacking is a failure mode in which a model's hacking is represented as a coherent direction in the residual stream, so probes can surface it token by token before gold outcomes degrade.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage describes hacking as a coherent residual-stream direction detectable by probes before gold outcomes degrade."
+   "verifier_reason": "Passages describe it as hacking represented as a coherent residual-stream direction, surfaced token by token by probes before gold outcomes degrade."
   },
   "proxy-routing": {
    "evidence_quote": "Proxy routing adds latency that compounds across tool chains.",
@@ -75412,14 +75657,31 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly states it packages zero-LLM strategies plus LLM summarization with a TieredCompaction orchestrator escalating only as needed."
   },
+  "pytest": {
+   "evidence_quote": "DeepEval's assert_test() and deepeval test run layer evaluation onto pytest",
+   "generated_at": "2026-12-29T16:48:08-05:00",
+   "input_hash": "2cce006721a9356a",
+   "model": "inkling-2-mini",
+   "name": "pytest",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-checkable-goal-does-not-stop-an-agent-from-hacking-the-evaluator",
+    "notes-on-encode-your-ai-evaluation-release-gate-in-ci"
+   ],
+   "text": "pytest is a test runner that evaluation tools layer onto, and whose output SWE-bench trusts from a container the agent controls.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passages say evaluation tools layer onto pytest and that SWE-bench trusts pytest output from an agent-controlled container."
+  },
   "python": {
-   "generated_at": "2026-12-10T22:48:54-05:00",
-   "input_hash": "1fd3286ddfb54592",
+   "generated_at": "2026-12-29T16:48:08-05:00",
+   "input_hash": "8364ca4632efe1a0",
    "model": "inkling-2-mini",
    "name": "Python",
    "prompt_version": "d4",
    "source_notes": [
-    "cross-vendor-agreement-and-binary-facts-attribute-judge-change-from-dataset-change"
+    "cross-vendor-agreement-and-binary-facts-attribute-judge-change-from-dataset-change",
+    "notes-on-gorilla-large-language-model-connected-with-massive-apis"
    ],
    "text": "",
    "type": "Tool",
@@ -75593,6 +75855,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages directly state QDAP is an ITMO University framework replacing fixed BM25-vs-dense weight with per-query Alpha from the query embedding; QDAP-S uses a small prediction head, QDAP-L a second encoder."
   },
+  "qdap-l": {
+   "evidence_quote": "QDAP-L runs a second encoder in parallel for a richer representation before predicting",
+   "generated_at": "2026-12-29T16:48:08-05:00",
+   "input_hash": "8792f90f3bcc068d",
+   "model": "inkling-2-mini",
+   "name": "QDAP-L",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-query-adaptive-hybrid-search",
+    "the-hybrid-weight-lives-in-the-query-embedding-not-in-the-judge"
+   ],
+   "text": "QDAP-L is a query-adaptive hybrid search method that runs a second encoder in parallel for a richer representation before predicting a distribution over alphas.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages state QDAP-L runs a second encoder in parallel for a richer representation before emitting a distribution over alphas."
+  },
   "qin-et-al.": {
    "evidence_quote": "An arXiv paper (Qin et al., Sept 24, 2026) ran eight harnesses in full-access mode",
    "generated_at": "2026-12-05T15:41:33-05:00",
@@ -75736,6 +76014,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe quality gates as checks changes must pass on a fixed regression set before launch, with aggregate benchmark gains not offsetting lost tasks."
   },
+  "quality-regressions": {
+   "evidence_quote": "quality regression fires on a 5% relative drop in mean faithfulness against the previous 7 days",
+   "generated_at": "2026-12-29T16:48:38-05:00",
+   "input_hash": "a281375cba97396d",
+   "model": "inkling-2-mini",
+   "name": "Quality Regressions",
+   "prompt_version": "d4",
+   "source_notes": [
+    "drift-thresholds-route-the-shadow-set-intake",
+    "notes-on-detecting-quality-regressions"
+   ],
+   "text": "Quality regressions are drops in production quality, flagged by monitoring such as a 5% relative drop in mean faithfulness against the previous 7 days, rather than by judged evaluation alone.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages state quality regression fires on a 5% relative drop in mean faithfulness vs previous 7 days and that judged evaluation alone cannot detect production regressions."
+  },
   "quality-score": {
    "evidence_quote": "/wiki-update applies the decay and computes quality scores after rebuilding indexes.",
    "generated_at": "2026-12-05T03:17:19-05:00",
@@ -75851,19 +76145,21 @@
    "verifier_reason": "Passages describe quarantine as holding flaky tests out of blocking path with owners, reasons, expiry dates, reruns, and re-enablement."
   },
   "quarantine-and-attribution": {
+   "candidate": "Quarantine and attribution is a discipline that quarantines flaky tests or judge scores before an agent sees them and records failures that pass on identical code as attributions, turning flaky judge scores into named failure layers.",
    "evidence_quote": "Quarantine and attribution turn flaky judge scores into named failure layers.",
-   "generated_at": "2026-12-06T01:26:27-05:00",
-   "input_hash": "7209f723d2021ce7",
+   "generated_at": "2026-12-29T16:48:38-05:00",
+   "input_hash": "64e4261050fdfa77",
    "model": "inkling-2-mini",
    "name": "quarantine and attribution",
    "prompt_version": "d4",
    "source_notes": [
+    "judge-variance-is-a-named-component-budget-problem-not-a-temperature-problem",
     "quarantine-and-attribution-turn-flaky-judge-scores-into-named-failure-layers"
    ],
-   "text": "Quarantine and attribution is a way to turn flaky judge scores into named failure layers: flaky tests are quarantined before an agent sees them, and a failure that passes on identical code is recorded as an attribution.",
+   "text": "",
    "type": "Concept",
-   "verdict": "supported",
-   "verifier_reason": "Passage states it turns flaky judge scores into named failure layers, quarantining flaky tests and recording identical-code passes as attribution."
+   "verdict": "unsupported",
+   "verifier_reason": "Passages support quarantining flaky tests before an agent sees them and recording identical-code passes as attributions, but do not say judge scores are quarantined before the agent sees them."
   },
   "quarantine-gates": {
    "evidence_quote": "Quarantine gates are prerequisites, not cleanup",
@@ -75983,6 +76279,38 @@
    "type": "Method",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "query-embedding": {
+   "evidence_quote": "the dense model already computes the query embedding for retrieval, so the weight can come straight from that vector.",
+   "generated_at": "2026-12-29T16:48:38-05:00",
+   "input_hash": "4f7d864548e90cc8",
+   "model": "inkling-2-mini",
+   "name": "query embedding",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-query-adaptive-hybrid-search",
+    "the-hybrid-weight-lives-in-the-query-embedding-not-in-the-judge"
+   ],
+   "text": "Query embedding is the dense vector the retrieval model already computes for a query, used to set hybrid retrieval weighting dynamically instead of a fixed alpha or judge call.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages state the dense model already computes the query embedding for retrieval and that hybrid weighting should come from that vector rather than fixed alpha or a judge call."
+  },
+  "query-local-graph": {
+   "evidence_quote": "a query-local graph over retrieved candidates works as a temporary selection structure",
+   "generated_at": "2026-12-29T16:48:38-05:00",
+   "input_hash": "1e24ee069e9b38e5",
+   "model": "inkling-2-mini",
+   "name": "query-local graph",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-page-rag-provenance-aware-graph-evidence-promotion-for-fixed-budget-multi-hop-retrieval",
+    "provenance-aware-graph-promotion-closes-the-connectivity-support-gap"
+   ],
+   "text": "Query-local graph is a temporary selection structure built over retrieved candidates, recording why candidates connect and scoring paths to promote supporting facts into a compact reader context.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe a query-local graph over retrieved candidates as a temporary selection structure recording why candidates connect and scoring paths to promote facts into a compact reader context."
   },
   "query-novelty": {
    "evidence_quote": "Query novelty is the share of live queries unlike anything in the eval set",
@@ -76162,6 +76490,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages show Qwen3-8B used in benchmark evaluations, context-management tests, and judge reliability checks."
   },
+  "qwen-3.5-9b": {
+   "evidence_quote": "Qwen 3.5 9B drives evasion to 14.7% only through over-blocking",
+   "generated_at": "2026-12-29T16:49:13-05:00",
+   "input_hash": "d2f5d08d484c9e62",
+   "model": "inkling-2-mini",
+   "name": "Qwen 3.5 9B",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-instrumental-monitor-evasion-emerges-under-ordinary-task-pressure",
+    "runtime-blocks-close-the-calibration-loop-or-persistence-bypasses-the-bar"
+   ],
+   "text": "Qwen 3.5 9B is a model used in monitor-calibration and evasion comparisons; it over-blocks, driving evasion to 14.7% only through over-blocking.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passages state Qwen 3.5 9B over-blocks and drives evasion to 14.7% only through over-blocking in monitor-calibration/evasion context."
+  },
   "qwen-3.6-flash": {
    "evidence_quote": "Qwen 3.6-flash 62.8%",
    "generated_at": "2026-12-05T23:24:37-05:00",
@@ -76179,6 +76523,22 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passages show Qwen 3.6-flash (a model) being tested on coding-agent benchmarks (SWE-bench/Claw-SWE-Bench) and reward-hacking detection (RH-Detect)."
+  },
+  "qwen-3.6-plus": {
+   "evidence_quote": "run DeepSeek-V4-Flash and Qwen3.6-Plus with reasoning disabled and enabled on 200 SciFact questions",
+   "generated_at": "2026-12-29T16:49:13-05:00",
+   "input_hash": "a295d50f94cd977f",
+   "model": "inkling-2-mini",
+   "name": "Qwen 3.6 Plus",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent",
+    "notes-on-when-detection-does-not-guarantee-resistance-reasoning-and-poisoned-context-in-rag"
+   ],
+   "text": "Qwen 3.6 Plus is a model evaluated on a 50-task subset of Terminal-Bench Pro and on 200 SciFact questions with reasoning disabled and enabled.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passages state it is evaluated on a 50-task Terminal-Bench Pro subset and on 200 SciFact questions with reasoning disabled and enabled."
   },
   "qwen-3.8-max": {
    "evidence_quote": "Across Kimi K3, GLM 5.2, and Qwen 3.8 Max on three common agentic benchmarks",
@@ -76307,6 +76667,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages show Qwen2.5-7B used for RAG-poisoning detection, decomposition, and fine-tuning in evaluation studies."
   },
+  "qwen2.5-coder": {
+   "evidence_quote": "The disposition direction on Qwen2.5-Coder separates the insecure fine-tune from the base at AUC 1.000",
+   "generated_at": "2026-12-29T16:49:13-05:00",
+   "input_hash": "f8c75f95daaab965",
+   "model": "inkling-2-mini",
+   "name": "Qwen2.5-Coder",
+   "prompt_version": "d4",
+   "source_notes": [
+    "construction-validity-does-not-guarantee-a-probe-fires-pre-action",
+    "notes-on-proxy-reward-internalization-and-mechanistic-exploitation-a-learned-precursor-to-reward"
+   ],
+   "text": "Qwen2.5-Coder is a model used in probe and GRPO-trained CodeContests experiments; its disposition direction separates the insecure fine-tune from the base at AUC 1.000.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passages state it is used in probe experiments and GRPO-trained CodeContests experiments, with disposition direction separating fine-tune from base at AUC 1.000."
+  },
   "qwen2.5-coder-1.5b": {
    "generated_at": "2026-12-06T00:34:20-05:00",
    "input_hash": "3f6d65eb6bfdbb5e",
@@ -76390,6 +76766,22 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passages cite Qwen3-14B in Multi-Hop QA evaluation and LoRA-package provenance/admission experiments."
+  },
+  "qwen3-235b": {
+   "evidence_quote": "Qwen3-235B 55%",
+   "generated_at": "2026-12-29T16:49:13-05:00",
+   "input_hash": "5d734c837ec73704",
+   "model": "inkling-2-mini",
+   "name": "Qwen3 235B",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-designing-effective-monitor-based-interventions-for-mitigating-reward-hacking-during-rl",
+    "notes-on-models-recall-what-they-violate-constraint-adherence-in-multi-turn-llm-ideation"
+   ],
+   "text": "Qwen3 235B is a model evaluated in monitored reward-hacking runs and multi-turn constraint-adherence probes; it shows 55% knows-but-violates.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passages state it is evaluated in monitored reward-hacking runs and multi-turn constraint-adherence probes, with 55% knows-but-violates."
   },
   "qwen3-235b-a22b-thinking-2507": {
    "evidence_quote": "Qwen3-235B-A22B-Thinking-2507 reaches beta=0.540 in Explanation tasks",
@@ -82293,22 +82685,23 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "rolling-baseline": {
-   "evidence_quote": "The rolling baseline is the anomaly detector: use the last 7 to 14 days",
-   "generated_at": "2026-12-28T05:48:54-05:00",
-   "input_hash": "36b617f7ec220c7f",
+   "evidence_quote": "Rolling baselines (the last 7 to 14 days) adapt to intentional change but can mask gradual drift",
+   "generated_at": "2026-12-29T16:43:50-05:00",
+   "input_hash": "648d3a7cc323ce10",
    "model": "inkling-2-mini",
    "name": "rolling baseline",
    "prompt_version": "d4",
    "source_notes": [
     "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts",
+    "notes-on-behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time",
     "notes-on-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do",
     "notes-on-quality-monitoring-drift-detection",
     "rate-of-change-detection-and-staged-response-tiers-catch-quiet-metric-erosion"
    ],
-   "text": "A rolling baseline is a recent-window reference used as an anomaly detector for agent drift, adapting to intentional change but able to mask gradual drift.",
+   "text": "A rolling baseline is a recent-window baseline, typically the last 7 to 14 days, used as an anomaly detector that adapts to intentional change but can mask gradual drift; it is paired with fixed baselines and rate-of-change detection.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe it as a recent-window anomaly detector for agent drift that adapts to intentional change and can mask gradual drift."
+   "verifier_reason": "Passages describe rolling baseline as last 7-14 days, anomaly detector adapting to intentional change but masking gradual drift, paired with fixed baselines and rate-of-change detection."
   },
   "rolling-fresh-slice": {
    "evidence_quote": "the rolling slice grows coverage with recent edge cases",
@@ -86665,23 +87058,23 @@
   },
   "shadow-mode": {
    "evidence_quote": "shadow mode runs a new prompt or model invisibly against production input",
-   "generated_at": "2026-12-28T02:44:02-05:00",
-   "input_hash": "16ca9089c8575257",
+   "generated_at": "2026-12-29T16:43:50-05:00",
+   "input_hash": "affd928a6921cf8d",
    "model": "inkling-2-mini",
    "name": "shadow mode",
    "prompt_version": "d4",
    "source_notes": [
     "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift",
+    "fresh-calibration-comes-from-decay-and-delta-analysis-not-static-thresholds",
     "notes-on-ai-agent-silent-failures-in-production",
     "notes-on-drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted",
     "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh",
-    "notes-on-quality-monitoring-drift-detection",
-    "notes-on-stateful-context-pruning-for-long-horizon-agents"
+    "notes-on-quality-monitoring-drift-detection"
    ],
-   "text": "Shadow mode is a way to run a new prompt, model, or summarization in parallel with the live system without affecting users or controlling deployment, so behavior can be compared before cutover.",
+   "text": "Shadow mode is a way to run a new prompt, model, judge or guardrail alongside the live system without blocking or controlling it, measuring false blocks and false allows or quality on production input before cutover.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe shadow mode as running a new prompt/model/summarization in parallel against production input, invisibly, without controlling deployment, before cutover."
+   "verifier_reason": "Passages describe shadow mode as running a new prompt/model/judge/guardrail alongside live traffic without blocking or controlling it, measuring false blocks/allows or quality before cutover."
   },
   "shadow-mode-deployment": {
    "evidence_quote": "shadow-mode deployment and traffic replay measure false blocks and false allows against real agent behavior",
@@ -97239,21 +97632,22 @@
    "verifier_reason": "Passage states classifier calibration goes stale silently under traffic drift, matching the definition."
   },
   "traffic-replay": {
-   "evidence_quote": "shadow-mode deployment and traffic replay measure false blocks and false allows against real agent behavior",
-   "generated_at": "2026-12-28T11:39:32-05:00",
-   "input_hash": "0581483564d97b3c",
+   "evidence_quote": "shadow mode and traffic replay measure false blocks and false allows",
+   "generated_at": "2026-12-29T16:44:21-05:00",
+   "input_hash": "9c28aaac7755b8d6",
    "model": "inkling-2-mini",
    "name": "traffic replay",
    "prompt_version": "d4",
    "source_notes": [
+    "fresh-calibration-comes-from-decay-and-delta-analysis-not-static-thresholds",
     "notes-on-securing-ai-agents-lessons-from-real-world-deployment",
     "per-agent-calibration-not-static-thresholds-tunes-guardrails-in-production",
     "per-slice-constraints-and-a-replayed-canary-keep-guardrail-thresholds-honest-in-production"
    ],
-   "text": "Traffic replay is a method that replays real traffic to measure false blocks and false allows against actual agent behavior, used with shadow-mode deployment to calibrate guardrails before enforcement.",
+   "text": "Traffic replay is a replay technique used with shadow-mode deployment to measure false blocks and false allows against real agent behavior before enforcement.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages describe traffic replay measuring false blocks/allows against real agent behavior with shadow-mode deployment before enforcement."
+   "verifier_reason": "Passages state traffic replay, with shadow-mode deployment, measures false blocks and false allows against real agent behavior before enforcement."
   },
   "train-split": {
    "evidence_quote": "prompt iteration runs on a small train split (84 positives, 716 negatives) at high reasoning",
@@ -103296,5 +103690,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-29T15:49:42-05:00"
+ "updated_at": "2026-12-29T16:49:39-05:00"
 }

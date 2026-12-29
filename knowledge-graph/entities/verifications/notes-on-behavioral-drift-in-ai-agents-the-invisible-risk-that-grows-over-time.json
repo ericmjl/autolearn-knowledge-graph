@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1049,
+ "completion_tokens": 336,
+ "reasoning_tokens": 173,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 5.7,
+ "completion_tokens_all": 336,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Score decay",
+   "relation": "part_of",
+   "target": "Continuous-evaluation framework",
+   "verdict": "supported",
+   "reason": "Quote lists score decay as a component of the continuous-evaluation framework."
+  },
+  {
+   "id": 1,
+   "source": "Score delta analysis",
+   "relation": "part_of",
+   "target": "Continuous-evaluation framework",
+   "verdict": "supported",
+   "reason": "Quote lists score delta analysis as a component of the framework."
+  },
+  {
+   "id": 2,
+   "source": "Rolling baselines",
+   "relation": "part_of",
+   "target": "Continuous-evaluation framework",
+   "verdict": "supported",
+   "reason": "Quote lists rolling baselines as a component of the framework."
+  },
+  {
+   "id": 3,
+   "source": "Alert thresholds",
+   "relation": "part_of",
+   "target": "Continuous-evaluation framework",
+   "verdict": "supported",
+   "reason": "Quote lists explicit alert thresholds as a component of the framework."
+  }
+ ]
+}

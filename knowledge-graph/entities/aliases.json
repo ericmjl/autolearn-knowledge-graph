@@ -2318,7 +2318,8 @@
    "type": "Concept",
    "aliases": [
     "behavioral drift",
-    "behavioural drift"
+    "behavioural drift",
+    "Behavioral drift"
    ],
    "status": "auto"
   },
@@ -5269,7 +5270,9 @@
   "continuous-evaluation": {
    "name": "Continuous evaluation",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "Continuous-evaluation framework"
+   ],
    "status": "auto"
   },
   "cost-accuracy-frontier": {
@@ -65908,7 +65911,9 @@
   "silent-provider-update": {
    "name": "silent provider update",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "silent provider updates"
+   ],
    "status": "auto"
   },
   "static-eval-suite": {
@@ -67100,6 +67105,78 @@
   "exact-match-coverage": {
    "name": "exact-match coverage",
    "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fresh-calibration": {
+   "name": "Fresh calibration",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "delta-analysis": {
+   "name": "delta analysis",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "weekly-evaluation": {
+   "name": "weekly evaluation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "false-blocks": {
+   "name": "false blocks",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "false-allows": {
+   "name": "false allows",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "model-version-pinning": {
+   "name": "model version pinning",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "certification-tier": {
+   "name": "certification tier",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "silent-model-provider-updates": {
+   "name": "Silent model provider updates",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "accuracy-drift": {
+   "name": "Accuracy drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "score-decay": {
+   "name": "Score decay",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "score-delta-analysis": {
+   "name": "Score delta analysis",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "safety-and-security-drift": {
+   "name": "Safety and security drift",
+   "type": "Concept",
    "aliases": [],
    "status": "auto"
   }
@@ -104307,6 +104384,96 @@
    "string": 0.833,
    "cosine": 0.854,
    "note": "sae-probes-hold-recall-across-drift-only-with-a-frozen-chunked-sidecar",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Fresh calibration",
+   "b": "re-calibration",
+   "b_id": "re-calibration",
+   "string": 0.903,
+   "cosine": 0.838,
+   "note": "fresh-calibration-comes-from-decay-and-delta-analysis-not-static-thresholds",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "delta analysis",
+   "b": "Log analysis",
+   "b_id": "log-analysis",
+   "string": 0.75,
+   "cosine": 0.748,
+   "note": "fresh-calibration-comes-from-decay-and-delta-analysis-not-static-thresholds",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "weekly evaluation",
+   "b": "Weekly recalibration",
+   "b_id": "weekly-recalibration",
+   "string": 0.811,
+   "cosine": 0.789,
+   "note": "fresh-calibration-comes-from-decay-and-delta-analysis-not-static-thresholds",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "model version pinning",
+   "b": "immutable version pinning",
+   "b_id": "immutable-version-pinning",
+   "string": 0.783,
+   "cosine": 0.844,
+   "note": "fresh-calibration-comes-from-decay-and-delta-analysis-not-static-thresholds",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "certification tier",
+   "b": "Verification Trap",
+   "b_id": "verification-trap",
+   "string": 0.8,
+   "cosine": 0.628,
+   "note": "fresh-calibration-comes-from-decay-and-delta-analysis-not-static-thresholds",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Silent model provider updates",
+   "b": "silent provider update",
+   "b_id": "silent-provider-update",
+   "string": 0.88,
+   "cosine": 0.906,
+   "note": "notes-on-behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Score decay",
+   "b": "Step decay",
+   "b_id": "step-decay",
+   "string": 0.762,
+   "cosine": 0.831,
+   "note": "notes-on-behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Score delta analysis",
+   "b": "delta analysis",
+   "b_id": "delta-analysis",
+   "string": 0.812,
+   "cosine": 0.893,
+   "note": "notes-on-behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Safety and security drift",
+   "b": "security and safety",
+   "b_id": "security-and-safety",
+   "string": 0.75,
+   "cosine": 0.81,
+   "note": "notes-on-behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

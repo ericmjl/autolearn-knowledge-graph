@@ -1,0 +1,62 @@
+{
+ "note": "fresh-calibration-comes-from-decay-and-delta-analysis-not-static-thresholds",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1035,
+ "completion_tokens": 1175,
+ "reasoning_tokens": 946,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.1,
+ "completion_tokens_all": 1175,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Fresh calibration",
+   "relation": "depends_on",
+   "target": "delta analysis",
+   "verdict": "supported",
+   "reason": "Quote says fresh calibration comes from delta analysis."
+  },
+  {
+   "id": 1,
+   "source": "Fresh calibration",
+   "relation": "depends_on",
+   "target": "decay",
+   "verdict": "supported",
+   "reason": "Quote says fresh calibration comes from decay."
+  },
+  {
+   "id": 2,
+   "source": "weekly evaluation",
+   "relation": "contrasts_with",
+   "target": "continuous evaluation",
+   "verdict": "supported",
+   "reason": "Weekly and continuous evaluation are set as distinct cadence options."
+  },
+  {
+   "id": 3,
+   "source": "shadow mode",
+   "relation": "measured_by",
+   "target": "false blocks",
+   "verdict": "wrong_direction",
+   "reason": "Shadow mode measures false blocks, not is measured by them."
+  },
+  {
+   "id": 4,
+   "source": "traffic replay",
+   "relation": "measured_by",
+   "target": "false allows",
+   "verdict": "wrong_direction",
+   "reason": "Traffic replay measures false allows, not is measured by them."
+  },
+  {
+   "id": 5,
+   "source": "silent provider updates",
+   "relation": "contrasts_with",
+   "target": "model version pinning",
+   "verdict": "co_mention",
+   "reason": "Quote links trigger and mitigation, not contrast/alternatives."
+  }
+ ]
+}

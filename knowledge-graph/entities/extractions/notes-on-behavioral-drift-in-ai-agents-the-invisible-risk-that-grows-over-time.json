@@ -1,0 +1,115 @@
+{
+ "note": "notes-on-behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "1a0a22923e922868",
+ "extracted_at": "2026-12-29T16:10:51-05:00",
+ "prompt_tokens": 1790,
+ "completion_tokens": 4585,
+ "reasoning_tokens": 3798,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 104.0,
+ "completion_tokens_all": 4585,
+ "entities": [
+  {
+   "name": "Behavioral drift",
+   "type": "Concept",
+   "quote": "behavioral drift in production agents is a gradual, invisible change in behavior"
+  },
+  {
+   "name": "Silent model provider updates",
+   "type": "Concept",
+   "quote": "The primary trigger is silent model provider updates, which change the underlying model without any agent-side code change."
+  },
+  {
+   "name": "Calibration drift",
+   "type": "Concept",
+   "quote": "Calibration drift precedes accuracy drift."
+  },
+  {
+   "name": "Accuracy drift",
+   "type": "Concept",
+   "quote": "Calibration drift precedes accuracy drift."
+  },
+  {
+   "name": "Score decay",
+   "type": "Method",
+   "quote": "Score decay enforces evaluation cadence."
+  },
+  {
+   "name": "Score delta analysis",
+   "type": "Method",
+   "quote": "Score delta analysis is the leading-indicator detector."
+  },
+  {
+   "name": "Rolling baselines",
+   "type": "Method",
+   "quote": "rolling baselines"
+  },
+  {
+   "name": "Alert thresholds",
+   "type": "Concept",
+   "quote": "explicit alert thresholds"
+  },
+  {
+   "name": "Continuous-evaluation framework",
+   "type": "Method",
+   "quote": "plus a continuous-evaluation framework: score decay that prunes stale scores"
+  },
+  {
+   "name": "Weekly evaluation",
+   "type": "Method",
+   "quote": "weekly evaluation (the recommended minimum for production) keeps scores stable."
+  },
+  {
+   "name": "Safety and security drift",
+   "type": "Concept",
+   "quote": "safety and security drift always requires immediate investigation regardless of magnitude"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Score decay",
+   "relation": "part_of",
+   "target": "Continuous-evaluation framework",
+   "quote": "plus a continuous-evaluation framework: score decay that prunes stale scores, score delta analysis across evaluation windows as the leading-indicator detector, rolling baselines, and explicit alert thresholds",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists score decay as a component of the continuous-evaluation framework."
+  },
+  {
+   "source": "Score delta analysis",
+   "relation": "part_of",
+   "target": "Continuous-evaluation framework",
+   "quote": "plus a continuous-evaluation framework: score decay that prunes stale scores, score delta analysis across evaluation windows as the leading-indicator detector, rolling baselines, and explicit alert thresholds",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists score delta analysis as a component of the framework."
+  },
+  {
+   "source": "Rolling baselines",
+   "relation": "part_of",
+   "target": "Continuous-evaluation framework",
+   "quote": "plus a continuous-evaluation framework: score decay that prunes stale scores, score delta analysis across evaluation windows as the leading-indicator detector, rolling baselines, and explicit alert thresholds",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists rolling baselines as a component of the framework."
+  },
+  {
+   "source": "Alert thresholds",
+   "relation": "part_of",
+   "target": "Continuous-evaluation framework",
+   "quote": "plus a continuous-evaluation framework: score decay that prunes stale scores, score delta analysis across evaluation windows as the leading-indicator detector, rolling baselines, and explicit alert thresholds",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists explicit alert thresholds as a component of the framework."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

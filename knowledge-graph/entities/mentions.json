@@ -31329,6 +31329,114 @@
   "how": "alias"
  },
  {
+  "note": "fresh-calibration-comes-from-decay-and-delta-analysis-not-static-thresholds",
+  "kind": "evergreen",
+  "surface": "Fresh calibration",
+  "type": "Concept",
+  "quote": "Fresh calibration comes from decay and delta analysis, not static thresholds.",
+  "id": "fresh-calibration",
+  "how": "new"
+ },
+ {
+  "note": "fresh-calibration-comes-from-decay-and-delta-analysis-not-static-thresholds",
+  "kind": "evergreen",
+  "surface": "delta analysis",
+  "type": "Method",
+  "quote": "Score delta analysis compares windows and flags significant drops before they reach production",
+  "id": "delta-analysis",
+  "how": "new"
+ },
+ {
+  "note": "fresh-calibration-comes-from-decay-and-delta-analysis-not-static-thresholds",
+  "kind": "evergreen",
+  "surface": "decay",
+  "type": "Concept",
+  "quote": "Scores decay at 1 point per week after a 7-day grace period",
+  "id": "decay",
+  "how": "alias"
+ },
+ {
+  "note": "fresh-calibration-comes-from-decay-and-delta-analysis-not-static-thresholds",
+  "kind": "evergreen",
+  "surface": "weekly evaluation",
+  "type": "Method",
+  "quote": "weekly evaluation is the minimum cadence for production agents",
+  "id": "weekly-evaluation",
+  "how": "new"
+ },
+ {
+  "note": "fresh-calibration-comes-from-decay-and-delta-analysis-not-static-thresholds",
+  "kind": "evergreen",
+  "surface": "continuous evaluation",
+  "type": "Method",
+  "quote": "continuous evaluation (suite re-run on every deployment) fits critical deployments",
+  "id": "continuous-evaluation",
+  "how": "alias"
+ },
+ {
+  "note": "fresh-calibration-comes-from-decay-and-delta-analysis-not-static-thresholds",
+  "kind": "evergreen",
+  "surface": "shadow mode",
+  "type": "Method",
+  "quote": "shadow mode and traffic replay measure false blocks and false allows",
+  "id": "shadow-mode",
+  "how": "alias"
+ },
+ {
+  "note": "fresh-calibration-comes-from-decay-and-delta-analysis-not-static-thresholds",
+  "kind": "evergreen",
+  "surface": "traffic replay",
+  "type": "Method",
+  "quote": "shadow mode and traffic replay measure false blocks and false allows",
+  "id": "traffic-replay",
+  "how": "alias"
+ },
+ {
+  "note": "fresh-calibration-comes-from-decay-and-delta-analysis-not-static-thresholds",
+  "kind": "evergreen",
+  "surface": "false blocks",
+  "type": "Metric",
+  "quote": "shadow mode and traffic replay measure false blocks and false allows",
+  "id": "false-blocks",
+  "how": "new"
+ },
+ {
+  "note": "fresh-calibration-comes-from-decay-and-delta-analysis-not-static-thresholds",
+  "kind": "evergreen",
+  "surface": "false allows",
+  "type": "Metric",
+  "quote": "shadow mode and traffic replay measure false blocks and false allows",
+  "id": "false-allows",
+  "how": "new"
+ },
+ {
+  "note": "fresh-calibration-comes-from-decay-and-delta-analysis-not-static-thresholds",
+  "kind": "evergreen",
+  "surface": "model version pinning",
+  "type": "Method",
+  "quote": "model version pinning is the mitigation for stability-critical agents",
+  "id": "model-version-pinning",
+  "how": "new"
+ },
+ {
+  "note": "fresh-calibration-comes-from-decay-and-delta-analysis-not-static-thresholds",
+  "kind": "evergreen",
+  "surface": "silent provider updates",
+  "type": "Concept",
+  "quote": "silent provider updates are the primary trigger",
+  "id": "silent-provider-update",
+  "how": "alias"
+ },
+ {
+  "note": "fresh-calibration-comes-from-decay-and-delta-analysis-not-static-thresholds",
+  "kind": "evergreen",
+  "surface": "certification tier",
+  "type": "Concept",
+  "quote": "drops a score below certification tier",
+  "id": "certification-tier",
+  "how": "new"
+ },
+ {
   "note": "fresh-human-labels-and-kappa-keep-a-calibrated-judge-honest",
   "kind": "evergreen",
   "surface": "calibrated judge",
@@ -58842,6 +58950,105 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time",
+  "kind": "source-note",
+  "surface": "Behavioral drift",
+  "type": "Concept",
+  "quote": "behavioral drift in production agents is a gradual, invisible change in behavior",
+  "id": "behavior-drift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time",
+  "kind": "source-note",
+  "surface": "Silent model provider updates",
+  "type": "Concept",
+  "quote": "The primary trigger is silent model provider updates, which change the underlying model without any agent-side code change.",
+  "id": "silent-model-provider-updates",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time",
+  "kind": "source-note",
+  "surface": "Calibration drift",
+  "type": "Concept",
+  "quote": "Calibration drift precedes accuracy drift.",
+  "id": "calibration-drift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time",
+  "kind": "source-note",
+  "surface": "Accuracy drift",
+  "type": "Concept",
+  "quote": "Calibration drift precedes accuracy drift.",
+  "id": "accuracy-drift",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time",
+  "kind": "source-note",
+  "surface": "Score decay",
+  "type": "Method",
+  "quote": "Score decay enforces evaluation cadence.",
+  "id": "score-decay",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time",
+  "kind": "source-note",
+  "surface": "Score delta analysis",
+  "type": "Method",
+  "quote": "Score delta analysis is the leading-indicator detector.",
+  "id": "score-delta-analysis",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time",
+  "kind": "source-note",
+  "surface": "Rolling baselines",
+  "type": "Method",
+  "quote": "rolling baselines",
+  "id": "rolling-baseline",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time",
+  "kind": "source-note",
+  "surface": "Alert thresholds",
+  "type": "Concept",
+  "quote": "explicit alert thresholds",
+  "id": "alert-thresholds",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time",
+  "kind": "source-note",
+  "surface": "Continuous-evaluation framework",
+  "type": "Method",
+  "quote": "plus a continuous-evaluation framework: score decay that prunes stale scores",
+  "id": "continuous-evaluation",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time",
+  "kind": "source-note",
+  "surface": "Weekly evaluation",
+  "type": "Method",
+  "quote": "weekly evaluation (the recommended minimum for production) keeps scores stable.",
+  "id": "weekly-evaluation",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time",
+  "kind": "source-note",
+  "surface": "Safety and security drift",
+  "type": "Concept",
+  "quote": "safety and security drift always requires immediate investigation regardless of magnitude",
+  "id": "safety-and-security-drift",
+  "how": "new"
+ },
+ {
   "note": "notes-on-bench-benchmarking-ai-agents-for-the-real-world",
   "kind": "source-note",
   "surface": "𝜏-bench",
@@ -69288,7 +69495,7 @@
   "type": "Method",
   "quote": "SAE probes (probe classifiers over sparse autoencoder feature activations from a frozen Llama 3.1 8B sidecar)",
   "id": "sae-probe",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-deploying-interpretability-to-production-with-rakuten-sae-probes-for-pii-detection",
@@ -69306,7 +69513,7 @@
   "type": "Method",
   "quote": "attention probes also faulted on OOD performance despite sweeps",
   "id": "attention-probes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-deploying-interpretability-to-production-with-rakuten-sae-probes-for-pii-detection",
@@ -69324,7 +69531,7 @@
   "type": "Organization",
   "quote": "Rakuten deployed SAE probes for production guardrails",
   "id": "rakuten",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-deploying-interpretability-to-production-with-rakuten-sae-probes-for-pii-detection",
@@ -152646,7 +152853,7 @@
   "type": "Method",
   "quote": "SAE probes beat raw activation probes in format, length, and class-distribution shift",
   "id": "raw-activation-probes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "sae-probes-hold-recall-across-drift-only-with-a-frozen-chunked-sidecar",
@@ -152655,7 +152862,7 @@
   "type": "Method",
   "quote": "The architecture from the Rakuten deployment is frozen-sidecar, chunked, and cheap",
   "id": "frozen-sidecar",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "sae-probes-hold-recall-across-drift-only-with-a-frozen-chunked-sidecar",
@@ -152673,7 +152880,7 @@
   "type": "Method",
   "quote": "a random-forest classifier over sparse autoencoder feature activations predicts token-level PII",
   "id": "random-forest-classifier",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "sae-probes-hold-recall-across-drift-only-with-a-frozen-chunked-sidecar",
@@ -152709,7 +152916,7 @@
   "type": "Tool",
   "quote": "GPT-5 Mini and Claude Opus 4.1 guardrails",
   "id": "claude-opus-4.7",
-  "how": "auto-merge string=0.93 cos=0.94"
+  "how": "alias"
  },
  {
   "note": "sae-probes-hold-recall-across-drift-only-with-a-frozen-chunked-sidecar",
@@ -152727,7 +152934,7 @@
   "type": "Metric",
   "quote": "on exact-match coverage",
   "id": "exact-match-coverage",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "safety-classifiers-fail-unattended-agents-need-a-real-sandbox",

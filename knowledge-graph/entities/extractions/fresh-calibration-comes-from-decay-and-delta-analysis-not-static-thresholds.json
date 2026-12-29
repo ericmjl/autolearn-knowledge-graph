@@ -1,0 +1,137 @@
+{
+ "note": "fresh-calibration-comes-from-decay-and-delta-analysis-not-static-thresholds",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "209d722ece1ca9fc",
+ "extracted_at": "2026-12-29T16:13:02-05:00",
+ "prompt_tokens": 1647,
+ "completion_tokens": 5210,
+ "reasoning_tokens": 4352,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 231.7,
+ "completion_tokens_all": 17210,
+ "entities": [
+  {
+   "name": "Fresh calibration",
+   "type": "Concept",
+   "quote": "Fresh calibration comes from decay and delta analysis, not static thresholds."
+  },
+  {
+   "name": "delta analysis",
+   "type": "Method",
+   "quote": "Score delta analysis compares windows and flags significant drops before they reach production"
+  },
+  {
+   "name": "decay",
+   "type": "Concept",
+   "quote": "Scores decay at 1 point per week after a 7-day grace period"
+  },
+  {
+   "name": "weekly evaluation",
+   "type": "Method",
+   "quote": "weekly evaluation is the minimum cadence for production agents"
+  },
+  {
+   "name": "continuous evaluation",
+   "type": "Method",
+   "quote": "continuous evaluation (suite re-run on every deployment) fits critical deployments"
+  },
+  {
+   "name": "shadow mode",
+   "type": "Method",
+   "quote": "shadow mode and traffic replay measure false blocks and false allows"
+  },
+  {
+   "name": "traffic replay",
+   "type": "Method",
+   "quote": "shadow mode and traffic replay measure false blocks and false allows"
+  },
+  {
+   "name": "false blocks",
+   "type": "Metric",
+   "quote": "shadow mode and traffic replay measure false blocks and false allows"
+  },
+  {
+   "name": "false allows",
+   "type": "Metric",
+   "quote": "shadow mode and traffic replay measure false blocks and false allows"
+  },
+  {
+   "name": "model version pinning",
+   "type": "Method",
+   "quote": "model version pinning is the mitigation for stability-critical agents"
+  },
+  {
+   "name": "silent provider updates",
+   "type": "Concept",
+   "quote": "silent provider updates are the primary trigger"
+  },
+  {
+   "name": "certification tier",
+   "type": "Concept",
+   "quote": "drops a score below certification tier"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Fresh calibration",
+   "relation": "depends_on",
+   "target": "delta analysis",
+   "quote": "Fresh calibration comes from decay and delta analysis, not static thresholds.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says fresh calibration comes from delta analysis."
+  },
+  {
+   "source": "Fresh calibration",
+   "relation": "depends_on",
+   "target": "decay",
+   "quote": "Fresh calibration comes from decay and delta analysis, not static thresholds.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says fresh calibration comes from decay."
+  },
+  {
+   "source": "weekly evaluation",
+   "relation": "contrasts_with",
+   "target": "continuous evaluation",
+   "quote": "weekly evaluation is the minimum cadence for production agents, monthly costs about 4 points between cycles, and continuous evaluation (suite re-run on every deployment) fits critical deployments",
+   "verifier": "supported",
+   "verifier_reason": "Weekly and continuous evaluation are set as distinct cadence options."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "shadow mode",
+   "relation": "measured_by",
+   "target": "false blocks",
+   "quote": "shadow mode and traffic replay measure false blocks and false allows",
+   "verifier": "wrong_direction",
+   "verifier_reason": "Shadow mode measures false blocks, not is measured by them."
+  },
+  {
+   "source": "traffic replay",
+   "relation": "measured_by",
+   "target": "false allows",
+   "quote": "shadow mode and traffic replay measure false blocks and false allows",
+   "verifier": "wrong_direction",
+   "verifier_reason": "Traffic replay measures false allows, not is measured by them."
+  },
+  {
+   "source": "silent provider updates",
+   "relation": "contrasts_with",
+   "target": "model version pinning",
+   "quote": "silent provider updates are the primary trigger, and model version pinning is the mitigation for stability-critical agents",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote links trigger and mitigation, not contrast/alternatives."
+  }
+ ]
+}
