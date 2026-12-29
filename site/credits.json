@@ -2610,6 +2610,13 @@
   "publication": "AI Testing Reviews",
   "date": "2026-07-07"
  },
+ "how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai": {
+  "title": "How to Diagnose Custom LLM QA Failures in 7 Steps | Divinci AI",
+  "url": "https://divinci.ai/blog/how-to-diagnose-custom-llm-qa-failures-in-7-steps/",
+  "authors": "Mike Mooring",
+  "publication": "Divinci AI",
+  "date": "2026-05-31"
+ },
  "how-to-evaluate-a-rag-system-retrieval-metrics-generation-metrics-ci-gates": {
   "title": "How to Evaluate a RAG System (Retrieval Metrics, Generation Metrics, CI Gates)",
   "url": "https://changegamer.ai/articles/evaluating-rag-systems",
