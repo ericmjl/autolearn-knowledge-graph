@@ -3667,6 +3667,13 @@
   "publication": "RAG Eval",
   "date": "2026-07-27"
  },
+ "monitoring-reasoning-models-for-misbehavior-and-the-risks-of-promoting-obfuscation": {
+  "title": "Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation",
+  "url": "https://arxiv.org/abs/2503.11926",
+  "authors": "Baker, Bowen, Huizinga, Joost, Gao, Leo, Dou, Zehao, Guan, Melody Y, Madry, Aleksander, Zaremba, Wojciech, Pachocki, Jakub, Farhi, David",
+  "publication": "arXiv.org",
+  "date": "2025-03-14"
+ },
  "monitoringbench-semi-automated-red-teaming-for-agent-monitoring": {
   "title": "MonitoringBench: Semi-Automated Red-Teaming for Agent Monitoring",
   "url": "https://arxiv.org/abs/2605.09684?context=cs.AI",
