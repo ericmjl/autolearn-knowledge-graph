@@ -36,6 +36,7 @@
 - [[notes-on-sandbox-warm-pool-sizing-for-bursty-agent-workloads|Sandbox Warm Pool Sizing for Bursty Agent Workloads]]
 - [[notes-on-the-political-economy-of-multi-agent-governance|The political economy of multi-agent governance]]
 - [[notes-on-ai-agent-cost-enforcement-before-vs-after-2026|AI Agent Cost Enforcement: Before vs. After [2026]]]
+- [[notes-on-ai-cost-anomaly-detection-that-catches-real-problems|AI Cost Anomaly Detection That Catches Real Problems]]
 
 ## Notes
 

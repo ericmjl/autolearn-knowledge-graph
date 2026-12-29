@@ -47910,6 +47910,93 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property.md"
+    },
+    {
+      "id": "input-context",
+      "type": "Concept",
+      "label": "Input Context",
+      "created_at": "2026-12-29T15:06:28.862899Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "attention-aggregation-detects-intrinsic-hallucinations-that-sampling-based-methods-miss",
+        "notes-on-ai-cost-anomaly-detection-that-catches-real-problems",
+        "notes-on-counting-the-prompt-the-model-actually-saw",
+        "notes-on-drift-detection-patterns-for-production-agents-latentmesh",
+        "notes-on-the-map-of-misbelief-tracing-intrinsic-and-extrinsic-hallucinations-through-attention",
+        "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering",
+        "notes-on-trueforge-context-compaction-explained",
+        "sliced-structural-signals-and-canary-replay-catch-drift-before-scores-move"
+      ]
+    },
+    {
+      "id": "context-bloat",
+      "type": "Concept",
+      "label": "Context Bloat",
+      "created_at": "2026-12-29T15:06:28.862899Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
+        "count-tokens-by-category-and-per-tool-to-catch-context-bloat-early",
+        "notes-on-ai-cost-anomaly-detection-that-catches-real-problems",
+        "notes-on-introducing-advanced-tool-use-for-claude",
+        "notes-on-mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it",
+        "notes-on-stateful-context-pruning-for-long-horizon-agents",
+        "per-workload-baselines-and-unit-of-work-ratios-separate-runaway-loops-from-busy-days",
+        "tool-definitions-are-a-three-layer-problem-discovery-execution-and-invocation"
+      ]
+    },
+    {
+      "id": "raw-ai-cost-anomaly-detection-that-catches-real-problems",
+      "type": "RawArticle",
+      "label": "AI Cost Anomaly Detection That Catches Real Problems",
+      "title": "AI Cost Anomaly Detection That Catches Real Problems",
+      "url": "https://projectcozy.me/blog/ai-cost-anomaly-detection",
+      "hash_sha256": "b65f1eb2454e25da",
+      "fetched_at": "2026-12-29T15:00:54Z",
+      "fetch_status": "ok",
+      "domain": "projectcozy.me",
+      "path": "raw/ai-cost-anomaly-detection-that-catches-real-problems.md",
+      "created_at": "2026-12-29T15:06:28Z"
+    },
+    {
+      "id": "notes-on-ai-cost-anomaly-detection-that-catches-real-problems",
+      "type": "SourceNote",
+      "label": "Notes on: AI Cost Anomaly Detection That Catches Real Problems",
+      "title": "Notes on: AI Cost Anomaly Detection That Catches Real Problems",
+      "raw": "ai-cost-anomaly-detection-that-catches-real-problems",
+      "url": "https://projectcozy.me/blog/ai-cost-anomaly-detection",
+      "created_at": "2026-12-29T15:01:26Z",
+      "updated_at": "2026-12-29T15:01:26Z",
+      "path": "source-notes/notes-on-ai-cost-anomaly-detection-that-catches-real-problems.md"
+    },
+    {
+      "id": "per-workload-baselines-and-unit-of-work-ratios-separate-runaway-loops-from-busy-days",
+      "type": "EvergreenNote",
+      "label": "Per-workload baselines and unit-of-work ratios separate runaway loops from busy days",
+      "title": "Per-workload baselines and unit-of-work ratios separate runaway loops from busy days",
+      "slug": "per-workload-baselines-and-unit-of-work-ratios-separate-runaway-loops-from-busy-days",
+      "inputs": [
+        "notes-on-ai-cost-anomaly-detection-that-catches-real-problems",
+        "spend-ratios-and-multi-metric-alerting-not-absolute-cost-expose-runaway-agents"
+      ],
+      "provenance_urls": [
+        "https://projectcozy.me/blog/ai-cost-anomaly-detection",
+        "https://tianpan.co/blog/2026/04/17/ai-oncall-alerting-nondeterministic-systems",
+        "https://runcycles.io/blog/ai-agent-silent-failures-why-200-ok-is-the-most-dangerous-response",
+        "https://dev.to/opsveritas/your-agent-returned-200-and-did-nothing-detecting-silent-failures-with-token-counts-1nc2",
+        "https://stackoverflow.blog/2026/10/08/a-green-exit-code-is-not-evidence-that-the-work-happened/",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://dev.to/oolongtea2026/the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing-55co"
+      ],
+      "created_at": "2026-12-29T15:05:11Z",
+      "updated_at": "2026-12-29T15:05:11Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/per-workload-baselines-and-unit-of-work-ratios-separate-runaway-loops-from-busy-days.md"
     }
   ],
   "edges": [
@@ -73263,6 +73350,195 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-context-compaction-cost-measure-summary-drift-before-tokens-saved",
+      "target": "token-savings",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-carta-coordinating-session-admission-context-compaction-and-cache-eviction-for-memory",
+      "target": "token-savings",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-guard-explained-improve-agent-harnesses-without-hiding-regressions",
+      "target": "agent-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-guard-explained-improve-agent-harnesses-without-hiding-regressions",
+      "target": "token-savings",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-harness-and-connector-choices-across-1-800-agent-trials-composio-research",
+      "target": "token-savings",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability",
+      "target": "token-savings",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research",
+      "target": "attack-success",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research",
+      "target": "context-management",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research",
+      "target": "tool-use",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research",
+      "target": "harness-gains",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research",
+      "target": "agents-fail",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research",
+      "target": "harness-evolution",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research",
+      "target": "model-capability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research",
+      "target": "token-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research",
+      "target": "tool-schemas",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research",
+      "target": "deterministic-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "hard-invariants-and-holdout-acceptance-cases-keep-a-gain-over-hurt-gate-honest",
+      "target": "token-savings",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property",
+      "target": "context-management",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property",
+      "target": "agents-fail",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property",
+      "target": "harness-evolution",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property",
+      "target": "model-capability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property",
+      "target": "token-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property",
+      "target": "tool-schemas",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property",
+      "target": "deterministic-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property",
+      "target": "harness-choice",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "monitorability-is-a-trainable-attribute-of-a-policy",
+      "target": "token-savings",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand",
+      "target": "token-savings",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -73661,6 +73937,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-ai-agents-that-matter-kapoor-stroebl-siegel-nadgir-narayanan",
       "target": "raw-ai-agents-that-matter-kapoor-stroebl-siegel-nadgir-narayanan"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-ai-cost-anomaly-detection-that-catches-real-problems",
+      "target": "raw-ai-cost-anomaly-detection-that-catches-real-problems"
     },
     {
       "type": "SUMMARIZES",
@@ -84781,6 +85062,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "per-workload-baselines-and-unit-of-work-ratios-separate-runaway-loops-from-busy-days",
+      "target": "notes-on-ai-cost-anomaly-detection-that-catches-real-problems"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "per-workload-baselines-and-unit-of-work-ratios-separate-runaway-loops-from-busy-days",
+      "target": "spend-ratios-and-multi-metric-alerting-not-absolute-cost-expose-runaway-agents"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "perturbation-triples-let-stealthy-attacks-degrade-kg-rag-by-minimal-edits",
       "target": "notes-on-rag-safety-exploring-knowledge-poisoning-attacks-to-retrieval-augmented-generation"
     },
@@ -88422,190 +88713,106 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-agent-context-compaction-cost-measure-summary-drift-before-tokens-saved",
-      "target": "token-savings",
+      "source": "notes-on-ai-cost-anomaly-detection-that-catches-real-problems",
+      "target": "context-bloat",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-carta-coordinating-session-admission-context-compaction-and-cache-eviction-for-memory",
-      "target": "token-savings",
+      "source": "notes-on-counting-the-prompt-the-model-actually-saw",
+      "target": "input-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-guard-explained-improve-agent-harnesses-without-hiding-regressions",
-      "target": "agent-harness",
+      "source": "notes-on-introducing-advanced-tool-use-for-claude",
+      "target": "context-bloat",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-guard-explained-improve-agent-harnesses-without-hiding-regressions",
-      "target": "token-savings",
+      "source": "notes-on-mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it",
+      "target": "context-bloat",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-harness-and-connector-choices-across-1-800-agent-trials-composio-research",
-      "target": "token-savings",
+      "source": "notes-on-stateful-context-pruning-for-long-horizon-agents",
+      "target": "context-bloat",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability",
-      "target": "token-savings",
+      "source": "notes-on-the-map-of-misbelief-tracing-intrinsic-and-extrinsic-hallucinations-through-attention",
+      "target": "input-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research",
-      "target": "attack-success",
+      "source": "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering",
+      "target": "input-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research",
-      "target": "context-management",
+      "source": "notes-on-trueforge-context-compaction-explained",
+      "target": "input-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research",
-      "target": "tool-use",
+      "source": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
+      "target": "context-bloat",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research",
-      "target": "harness-gains",
+      "source": "attention-aggregation-detects-intrinsic-hallucinations-that-sampling-based-methods-miss",
+      "target": "input-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research",
-      "target": "agents-fail",
+      "source": "count-tokens-by-category-and-per-tool-to-catch-context-bloat-early",
+      "target": "context-bloat",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research",
-      "target": "harness-evolution",
+      "source": "per-workload-baselines-and-unit-of-work-ratios-separate-runaway-loops-from-busy-days",
+      "target": "input-tokens",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research",
-      "target": "model-capability",
+      "source": "per-workload-baselines-and-unit-of-work-ratios-separate-runaway-loops-from-busy-days",
+      "target": "context-bloat",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research",
-      "target": "token-cost",
+      "source": "per-workload-baselines-and-unit-of-work-ratios-separate-runaway-loops-from-busy-days",
+      "target": "output-tokens",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research",
-      "target": "tool-schemas",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research",
-      "target": "deterministic-code",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "hard-invariants-and-holdout-acceptance-cases-keep-a-gain-over-hurt-gate-honest",
-      "target": "token-savings",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property",
-      "target": "context-management",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property",
-      "target": "agents-fail",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property",
-      "target": "harness-evolution",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property",
-      "target": "model-capability",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property",
-      "target": "token-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property",
-      "target": "tool-schemas",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property",
-      "target": "deterministic-code",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property",
-      "target": "harness-choice",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "monitorability-is-a-trainable-attribute-of-a-policy",
-      "target": "token-savings",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand",
-      "target": "token-savings",
+      "source": "tool-definitions-are-a-three-layer-problem-discovery-execution-and-invocation",
+      "target": "context-bloat",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
