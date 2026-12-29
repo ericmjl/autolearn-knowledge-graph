@@ -1,0 +1,116 @@
+{
+ "note": "notes-on-ai-cost-anomaly-detection-that-catches-real-problems",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "e9db7023e6636268",
+ "extracted_at": "2026-12-29T10:11:19-05:00",
+ "prompt_tokens": 1705,
+ "completion_tokens": 4204,
+ "reasoning_tokens": 3483,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 236.5,
+ "completion_tokens_all": 16204,
+ "entities": [
+  {
+   "name": "LLM cost anomaly",
+   "type": "Concept",
+   "quote": "ProjectCOZY lays out what a real LLM cost anomaly looks like in the token primitives"
+  },
+  {
+   "name": "ProjectCOZY",
+   "type": "Organization",
+   "quote": "ProjectCOZY lays out what a real LLM cost anomaly looks like in the token primitives"
+  },
+  {
+   "name": "rate-of-change thresholds",
+   "type": "Method",
+   "quote": "Rate-of-change thresholds beat absolute ceilings."
+  },
+  {
+   "name": "absolute ceilings",
+   "type": "Concept",
+   "quote": "Rate-of-change thresholds beat absolute ceilings."
+  },
+  {
+   "name": "median",
+   "type": "Metric",
+   "quote": "Use the median, not the mean."
+  },
+  {
+   "name": "mean",
+   "type": "Metric",
+   "quote": "Use the median, not the mean."
+  },
+  {
+   "name": "runaway loop",
+   "type": "Concept",
+   "quote": "A runaway loop shows rising request count with flat cost per request and rising input per request"
+  },
+  {
+   "name": "cost per unit of work",
+   "type": "Method",
+   "quote": "Cost per unit of work separates runaway loops from legitimate growth."
+  },
+  {
+   "name": "turn-ceiling tail",
+   "type": "Concept",
+   "quote": "The turn-ceiling tail catches loops early."
+  },
+  {
+   "name": "slow drift",
+   "type": "Concept",
+   "quote": "Rate-of-change detection is blind to slow drift."
+  },
+  {
+   "name": "monthly comparison",
+   "type": "Method",
+   "quote": "catching these needs a monthly comparison of cost per unit of work against the figure from three months ago"
+  }
+ ],
+ "relations": [
+  {
+   "source": "rate-of-change thresholds",
+   "relation": "improves_on",
+   "target": "absolute ceilings",
+   "quote": "Rate-of-change thresholds beat absolute ceilings.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says rate-of-change thresholds beat absolute ceilings."
+  },
+  {
+   "source": "median",
+   "relation": "contrasts_with",
+   "target": "mean",
+   "quote": "Use the median, not the mean.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets median against mean as alternatives."
+  },
+  {
+   "source": "monthly comparison",
+   "relation": "depends_on",
+   "target": "cost per unit of work",
+   "quote": "catching these needs a monthly comparison of cost per unit of work against the figure from three months ago",
+   "verifier": "supported",
+   "verifier_reason": "Monthly comparison is of cost per unit of work, requiring it."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "cost per unit of work",
+   "relation": "contrasts_with",
+   "target": "runaway loop",
+   "quote": "Cost per unit of work separates runaway loops from legitimate growth.",
+   "verifier": "co_mention",
+   "verifier_reason": "Cost separates runaway loops from legitimate growth, not contrasted with runaway loop."
+  }
+ ]
+}

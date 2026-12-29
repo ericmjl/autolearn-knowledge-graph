@@ -1,0 +1,54 @@
+{
+ "note": "per-workload-baselines-and-unit-of-work-ratios-separate-runaway-loops-from-busy-days",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1007,
+ "completion_tokens": 869,
+ "reasoning_tokens": 659,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 21.0,
+ "completion_tokens_all": 869,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "rolling median",
+   "relation": "depends_on",
+   "target": "four primitives",
+   "verdict": "supported",
+   "reason": "Rolling median is computed after logging the four primitives."
+  },
+  {
+   "id": 1,
+   "source": "ProjectCOZY",
+   "relation": "uses",
+   "target": "four primitives",
+   "verdict": "co_mention",
+   "reason": "Anomalies have shapes across four primitives; ProjectCOZY does not use them."
+  },
+  {
+   "id": 2,
+   "source": "runaway loop",
+   "relation": "contrasts_with",
+   "target": "busy day",
+   "verdict": "supported",
+   "reason": "Quote separates a runaway loop from a busy day."
+  },
+  {
+   "id": 3,
+   "source": "monthly human comparison",
+   "relation": "uses",
+   "target": "cost per unit of work",
+   "verdict": "co_mention",
+   "reason": "Cost per unit of work is the metric compared, not actively used by the comparison."
+  },
+  {
+   "id": 4,
+   "source": "rate-of-change detection",
+   "relation": "contrasts_with",
+   "target": "human review",
+   "verdict": "supported",
+   "reason": "Rate-of-change detection is blind where human review catches the increase."
+  }
+ ]
+}

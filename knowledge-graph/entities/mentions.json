@@ -34620,7 +34620,7 @@
   "type": "Concept",
   "quote": "Harness evaluation is a conditional, per-pair measurement, not a model property",
   "id": "harness-evaluation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property",
@@ -34629,7 +34629,7 @@
   "type": "Concept",
   "quote": "Harness evaluation is a conditional, per-pair measurement, not a model property",
   "id": "model-property",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property",
@@ -34638,7 +34638,7 @@
   "type": "Concept",
   "quote": "the rerun noise of that measurement is where the harness-cost confound lives",
   "id": "rerun-noise",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property",
@@ -34647,7 +34647,7 @@
   "type": "Concept",
   "quote": "the rerun noise of that measurement is where the harness-cost confound lives",
   "id": "harness-cost-confound",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property",
@@ -34683,7 +34683,7 @@
   "type": "Concept",
   "quote": "Harness evolution deserves the same control. Reported gains must beat a same-budget task-level search control",
   "id": "same-budget-task-level-search-control",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property",
@@ -34692,7 +34692,7 @@
   "type": "Method",
   "quote": "writing inference-time scaffolds that offload shaky reasoning into deterministic code",
   "id": "inference-time-scaffolds",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property",
@@ -34701,7 +34701,7 @@
   "type": "Concept",
   "quote": "writing inference-time scaffolds that offload shaky reasoning into deterministic code",
   "id": "deterministic-code",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property",
@@ -34710,7 +34710,7 @@
   "type": "Concept",
   "quote": "harness choice is set by pairing-specific failures and token cost",
   "id": "harness-choice",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property",
@@ -34719,7 +34719,7 @@
   "type": "Concept",
   "quote": "harness choice is set by pairing-specific failures and token cost",
   "id": "pairing-specific-failures",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "harness-evolution-gains-decompose-into-shortcuts-compute-and-small-residual-transfer",
@@ -53548,6 +53548,105 @@
   "quote": "Current agent benchmarks and evaluation practices narrowly focus on accuracy without attention to other metrics.",
   "id": "accuracy",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-cost-anomaly-detection-that-catches-real-problems",
+  "kind": "source-note",
+  "surface": "LLM cost anomaly",
+  "type": "Concept",
+  "quote": "ProjectCOZY lays out what a real LLM cost anomaly looks like in the token primitives",
+  "id": "llm-cost-anomaly",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-cost-anomaly-detection-that-catches-real-problems",
+  "kind": "source-note",
+  "surface": "ProjectCOZY",
+  "type": "Organization",
+  "quote": "ProjectCOZY lays out what a real LLM cost anomaly looks like in the token primitives",
+  "id": "projectcozy",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-cost-anomaly-detection-that-catches-real-problems",
+  "kind": "source-note",
+  "surface": "rate-of-change thresholds",
+  "type": "Method",
+  "quote": "Rate-of-change thresholds beat absolute ceilings.",
+  "id": "rate-of-change-thresholds",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-cost-anomaly-detection-that-catches-real-problems",
+  "kind": "source-note",
+  "surface": "absolute ceilings",
+  "type": "Concept",
+  "quote": "Rate-of-change thresholds beat absolute ceilings.",
+  "id": "absolute-ceilings",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-cost-anomaly-detection-that-catches-real-problems",
+  "kind": "source-note",
+  "surface": "median",
+  "type": "Metric",
+  "quote": "Use the median, not the mean.",
+  "id": "median",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-cost-anomaly-detection-that-catches-real-problems",
+  "kind": "source-note",
+  "surface": "mean",
+  "type": "Metric",
+  "quote": "Use the median, not the mean.",
+  "id": "mean",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-cost-anomaly-detection-that-catches-real-problems",
+  "kind": "source-note",
+  "surface": "runaway loop",
+  "type": "Concept",
+  "quote": "A runaway loop shows rising request count with flat cost per request and rising input per request",
+  "id": "runaway-loop",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-cost-anomaly-detection-that-catches-real-problems",
+  "kind": "source-note",
+  "surface": "cost per unit of work",
+  "type": "Method",
+  "quote": "Cost per unit of work separates runaway loops from legitimate growth.",
+  "id": "cost-per-unit-of-work",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-cost-anomaly-detection-that-catches-real-problems",
+  "kind": "source-note",
+  "surface": "turn-ceiling tail",
+  "type": "Concept",
+  "quote": "The turn-ceiling tail catches loops early.",
+  "id": "turn-ceiling-tail",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-cost-anomaly-detection-that-catches-real-problems",
+  "kind": "source-note",
+  "surface": "slow drift",
+  "type": "Concept",
+  "quote": "Rate-of-change detection is blind to slow drift.",
+  "id": "slow-drift",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-cost-anomaly-detection-that-catches-real-problems",
+  "kind": "source-note",
+  "surface": "monthly comparison",
+  "type": "Method",
+  "quote": "catching these needs a monthly comparison of cost per unit of work against the figure from three months ago",
+  "id": "monthly-comparison",
+  "how": "new"
  },
  {
   "note": "notes-on-ai-engineering-evals-regression-gates-in-ci",
@@ -131532,7 +131631,7 @@
   "type": "Concept",
   "quote": "What makes harness design evaluation distinct from model capability evaluation?",
   "id": "harness-design-evaluation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research",
@@ -131541,7 +131640,7 @@
   "type": "Concept",
   "quote": "What makes harness design evaluation distinct from model capability evaluation?",
   "id": "model-capability-evaluation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research",
@@ -131577,7 +131676,7 @@
   "type": "Tool",
   "quote": "EvoSafeHarness achieves 82.8% utility at zero attack success",
   "id": "evosafeharness",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research",
@@ -131613,7 +131712,7 @@
   "type": "Metric",
   "quote": "higher RSI-Index scores",
   "id": "rsi-index",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research",
@@ -141981,6 +142080,114 @@
   "type": "Metric",
   "quote": "MiCP holds coverage at or above 1-alpha",
   "id": "coverage",
+  "how": "alias"
+ },
+ {
+  "note": "per-workload-baselines-and-unit-of-work-ratios-separate-runaway-loops-from-busy-days",
+  "kind": "evergreen",
+  "surface": "ProjectCOZY",
+  "type": "Tool",
+  "quote": "In the ProjectCOZY source, each anomaly has a distinct shape across four primitives",
+  "id": "projectcozy",
+  "how": "alias"
+ },
+ {
+  "note": "per-workload-baselines-and-unit-of-work-ratios-separate-runaway-loops-from-busy-days",
+  "kind": "evergreen",
+  "surface": "per-workload rolling baseline",
+  "type": "Concept",
+  "quote": "Per-workload rolling baselines and unit-of-work ratios separate a runaway loop from a busy day.",
+  "id": "per-workload-rolling-baseline",
+  "how": "new"
+ },
+ {
+  "note": "per-workload-baselines-and-unit-of-work-ratios-separate-runaway-loops-from-busy-days",
+  "kind": "evergreen",
+  "surface": "rolling median",
+  "type": "Metric",
+  "quote": "log the four primitives per workload per hour, compute the rolling median",
+  "id": "rolling-median",
+  "how": "new"
+ },
+ {
+  "note": "per-workload-baselines-and-unit-of-work-ratios-separate-runaway-loops-from-busy-days",
+  "kind": "evergreen",
+  "surface": "four primitives",
+  "type": "Concept",
+  "quote": "each anomaly has a distinct shape across four primitives (input tokens, output tokens, cached input, request count)",
+  "id": "four-primitives",
+  "how": "new"
+ },
+ {
+  "note": "per-workload-baselines-and-unit-of-work-ratios-separate-runaway-loops-from-busy-days",
+  "kind": "evergreen",
+  "surface": "cost per unit of work",
+  "type": "Metric",
+  "quote": "Cost per unit of work is the discriminator between growth and defect.",
+  "id": "cost-per-unit-of-work",
+  "how": "alias"
+ },
+ {
+  "note": "per-workload-baselines-and-unit-of-work-ratios-separate-runaway-loops-from-busy-days",
+  "kind": "evergreen",
+  "surface": "runaway loop",
+  "type": "Concept",
+  "quote": "a runaway loop shows rising request count with roughly flat cost per request and rising input per request",
+  "id": "runaway-loop",
+  "how": "alias"
+ },
+ {
+  "note": "per-workload-baselines-and-unit-of-work-ratios-separate-runaway-loops-from-busy-days",
+  "kind": "evergreen",
+  "surface": "busy day",
+  "type": "Concept",
+  "quote": "separate a runaway loop from a busy day",
+  "id": "busy-day",
+  "how": "new"
+ },
+ {
+  "note": "per-workload-baselines-and-unit-of-work-ratios-separate-runaway-loops-from-busy-days",
+  "kind": "evergreen",
+  "surface": "turn ceiling",
+  "type": "Concept",
+  "quote": "the share of runs hitting the turn ceiling trips an alert before token numbers move",
+  "id": "turn-ceiling",
+  "how": "new"
+ },
+ {
+  "note": "per-workload-baselines-and-unit-of-work-ratios-separate-runaway-loops-from-busy-days",
+  "kind": "evergreen",
+  "surface": "rate-of-change detection",
+  "type": "Method",
+  "quote": "Rate-of-change detection is blind to anything that grows smoothly",
+  "id": "rate-of-change-detection",
+  "how": "new"
+ },
+ {
+  "note": "per-workload-baselines-and-unit-of-work-ratios-separate-runaway-loops-from-busy-days",
+  "kind": "evergreen",
+  "surface": "human review",
+  "type": "Method",
+  "quote": "only a human review catches it",
+  "id": "human-review",
+  "how": "alias"
+ },
+ {
+  "note": "per-workload-baselines-and-unit-of-work-ratios-separate-runaway-loops-from-busy-days",
+  "kind": "evergreen",
+  "surface": "monthly human comparison",
+  "type": "Method",
+  "quote": "treat slow drift with a monthly human comparison of cost per unit of work against the figure from three months ago",
+  "id": "monthly-human-comparison",
+  "how": "new"
+ },
+ {
+  "note": "per-workload-baselines-and-unit-of-work-ratios-separate-runaway-loops-from-busy-days",
+  "kind": "evergreen",
+  "surface": "absolute floor",
+  "type": "Concept",
+  "quote": "alert when the hour exceeds three times that median plus an absolute floor",
+  "id": "absolute-floor",
   "how": "alias"
  },
  {

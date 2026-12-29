@@ -66676,6 +66676,102 @@
    "type": "Metric",
    "aliases": [],
    "status": "auto"
+  },
+  "llm-cost-anomaly": {
+   "name": "LLM cost anomaly",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "projectcozy": {
+   "name": "ProjectCOZY",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rate-of-change-thresholds": {
+   "name": "rate-of-change thresholds",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "absolute-ceilings": {
+   "name": "absolute ceilings",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "runaway-loop": {
+   "name": "runaway loop",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cost-per-unit-of-work": {
+   "name": "cost per unit of work",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "turn-ceiling-tail": {
+   "name": "turn-ceiling tail",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "slow-drift": {
+   "name": "slow drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "monthly-comparison": {
+   "name": "monthly comparison",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-workload-rolling-baseline": {
+   "name": "per-workload rolling baseline",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rolling-median": {
+   "name": "rolling median",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "four-primitives": {
+   "name": "four primitives",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "busy-day": {
+   "name": "busy day",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "turn-ceiling": {
+   "name": "turn ceiling",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rate-of-change-detection": {
+   "name": "rate-of-change detection",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "monthly-human-comparison": {
+   "name": "monthly human comparison",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -103551,6 +103647,86 @@
    "string": 0.759,
    "cosine": 0.583,
    "note": "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "rate-of-change thresholds",
+   "b": "rate-of-change trajectory",
+   "b_id": "rate-of-change-trajectory",
+   "string": 0.776,
+   "cosine": 0.849,
+   "note": "notes-on-ai-cost-anomaly-detection-that-catches-real-problems",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "cost per unit of work",
+   "b": "cost per accepted unit of work",
+   "b_id": "cost-per-accepted-unit-of-work",
+   "string": 0.833,
+   "cosine": 0.88,
+   "note": "notes-on-ai-cost-anomaly-detection-that-catches-real-problems",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "monthly comparison",
+   "b": "honest comparison",
+   "b_id": "honest-comparison",
+   "string": 0.8,
+   "cosine": 0.762,
+   "note": "notes-on-ai-cost-anomaly-detection-that-catches-real-problems",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "per-workload rolling baseline",
+   "b": "rolling baseline",
+   "b_id": "rolling-baseline",
+   "string": 0.711,
+   "cosine": 0.866,
+   "note": "per-workload-baselines-and-unit-of-work-ratios-separate-runaway-loops-from-busy-days",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "rolling median",
+   "b": "rolling-mean",
+   "b_id": "rolling-mean",
+   "string": 0.923,
+   "cosine": 0.799,
+   "note": "per-workload-baselines-and-unit-of-work-ratios-separate-runaway-loops-from-busy-days",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "turn ceiling",
+   "b": "turn-ceiling tail",
+   "b_id": "turn-ceiling-tail",
+   "string": 0.828,
+   "cosine": 0.906,
+   "note": "per-workload-baselines-and-unit-of-work-ratios-separate-runaway-loops-from-busy-days",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "rate-of-change detection",
+   "b": "rate-of-change trajectory",
+   "b_id": "rate-of-change-trajectory",
+   "string": 0.816,
+   "cosine": 0.844,
+   "note": "per-workload-baselines-and-unit-of-work-ratios-separate-runaway-loops-from-busy-days",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "monthly human comparison",
+   "b": "monthly comparison",
+   "b_id": "monthly-comparison",
+   "string": 0.857,
+   "cosine": 0.918,
+   "note": "per-workload-baselines-and-unit-of-work-ratios-separate-runaway-loops-from-busy-days",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

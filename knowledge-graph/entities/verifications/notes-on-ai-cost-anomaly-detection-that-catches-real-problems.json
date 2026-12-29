@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-ai-cost-anomaly-detection-that-catches-real-problems",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 952,
+ "completion_tokens": 647,
+ "reasoning_tokens": 483,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.3,
+ "completion_tokens_all": 647,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "rate-of-change thresholds",
+   "relation": "improves_on",
+   "target": "absolute ceilings",
+   "verdict": "supported",
+   "reason": "Quote says rate-of-change thresholds beat absolute ceilings."
+  },
+  {
+   "id": 1,
+   "source": "median",
+   "relation": "contrasts_with",
+   "target": "mean",
+   "verdict": "supported",
+   "reason": "Quote sets median against mean as alternatives."
+  },
+  {
+   "id": 2,
+   "source": "cost per unit of work",
+   "relation": "contrasts_with",
+   "target": "runaway loop",
+   "verdict": "co_mention",
+   "reason": "Cost separates runaway loops from legitimate growth, not contrasted with runaway loop."
+  },
+  {
+   "id": 3,
+   "source": "monthly comparison",
+   "relation": "depends_on",
+   "target": "cost per unit of work",
+   "verdict": "supported",
+   "reason": "Monthly comparison is of cost per unit of work, requiring it."
+  }
+ ]
+}
