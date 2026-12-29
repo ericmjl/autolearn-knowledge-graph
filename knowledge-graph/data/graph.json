@@ -48271,6 +48271,91 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/sae-probes-hold-recall-across-drift-only-with-a-frozen-chunked-sidecar.md"
+    },
+    {
+      "id": "evaluation-scores",
+      "type": "Concept",
+      "label": "Evaluation Scores",
+      "created_at": "2026-12-29T21:08:25.648661Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "notes-on-a-benchmark-for-evaluating-outcome-driven-constraint-violations-in-autonomous-ai-agents",
+        "notes-on-agent-observability-patterns-for-production-ai-agents-mlflow",
+        "notes-on-agent-observability-the-complete-guide-for-2026-articles-braintrust",
+        "notes-on-behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time",
+        "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
+        "notes-on-multi-agent-simulation-how-to-test-complex-agentic-workflows-in-a-sandbox-before-they",
+        "notes-on-online-vs-offline-evaluation-for-llm-apps-honeyhive",
+        "notes-on-policy-graded-evaluation-of-coding-agents-agentpatterns-ai"
+      ]
+    },
+    {
+      "id": "evaluation-suite",
+      "type": "Concept",
+      "label": "Evaluation Suite",
+      "created_at": "2026-12-29T21:08:25.648661Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "a-production-judge-needs-three-gates-and-a-feedback-loop-not-one-check",
+        "eval-driven-model-routing-keeps-agents-on-the-cost-accuracy-frontier",
+        "fresh-calibration-comes-from-decay-and-delta-analysis-not-static-thresholds",
+        "notes-on-ai-agent-evaluations-task-suites-and-pass-criteria",
+        "notes-on-behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time",
+        "notes-on-how-to-set-llm-drift-alert-thresholds-from-repeated-baseline-evaluations",
+        "notes-on-integrating-evaluation-into-ai-workflows-2026-guide-mlflow",
+        "notes-on-model-routing-as-an-eval-problem-mercor-enterprise"
+      ]
+    },
+    {
+      "id": "raw-behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time",
+      "type": "RawArticle",
+      "label": "Behavioral Drift in AI Agents: The Invisible Risk That Grows Over Time",
+      "title": "Behavioral Drift in AI Agents: The Invisible Risk That Grows Over Time",
+      "url": "https://trust.armalo.ai/blog/behavioral-drift-detection-ai-agents",
+      "hash_sha256": "15a31b3cfbcc3d42",
+      "fetched_at": "2026-12-29T21:01:40Z",
+      "fetch_status": "ok",
+      "domain": "trust.armalo.ai",
+      "path": "raw/behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time.md",
+      "created_at": "2026-12-29T21:08:25Z"
+    },
+    {
+      "id": "notes-on-behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time",
+      "type": "SourceNote",
+      "label": "Notes on: Behavioral Drift in AI Agents: The Invisible Risk That Grows Over Time",
+      "title": "Notes on: Behavioral Drift in AI Agents: The Invisible Risk That Grows Over Time",
+      "raw": "behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time",
+      "url": "https://trust.armalo.ai/blog/behavioral-drift-detection-ai-agents",
+      "created_at": "2026-12-29T21:02:13Z",
+      "updated_at": "2026-12-29T21:02:13Z",
+      "path": "source-notes/notes-on-behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time.md"
+    },
+    {
+      "id": "fresh-calibration-comes-from-decay-and-delta-analysis-not-static-thresholds",
+      "type": "EvergreenNote",
+      "label": "Fresh calibration comes from decay and delta analysis, not static thresholds",
+      "title": "Fresh calibration comes from decay and delta analysis, not static thresholds",
+      "slug": "fresh-calibration-comes-from-decay-and-delta-analysis-not-static-thresholds",
+      "inputs": [
+        "notes-on-behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time",
+        "per-agent-calibration-not-static-thresholds-tunes-guardrails-in-production"
+      ],
+      "provenance_urls": [
+        "https://trust.armalo.ai/blog/behavioral-drift-detection-ai-agents",
+        "https://www.uber.com/re/en/blog/securing-ai-agents/",
+        "https://eugeneyan.com/writing/evals/",
+        "https://galileo.ai/blog/llm-evaluation-step-by-step-guide",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502"
+      ],
+      "created_at": "2026-12-29T21:07:13Z",
+      "updated_at": "2026-12-29T21:07:13Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/fresh-calibration-comes-from-decay-and-delta-analysis-not-static-thresholds.md"
     }
   ],
   "edges": [
@@ -74058,6 +74143,41 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-deploying-interpretability-to-production-with-rakuten-sae-probes-for-pii-detection",
+      "target": "lower-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-deploying-interpretability-to-production-with-rakuten-sae-probes-for-pii-detection",
+      "target": "guardrails",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-deploying-interpretability-to-production-with-rakuten-sae-probes-for-pii-detection",
+      "target": "context-length",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-deploying-interpretability-to-production-with-rakuten-sae-probes-for-pii-detection",
+      "target": "inference-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "sae-probes-hold-recall-across-drift-only-with-a-frozen-chunked-sidecar",
+      "target": "guardrails",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -74666,6 +74786,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-before-you-ship-your-agent-a-five-step-path-to-evaluations-you-can-trust-microsoft",
       "target": "raw-before-you-ship-your-agent-a-five-step-path-to-evaluations-you-can-trust-microsoft"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time",
+      "target": "raw-behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time"
     },
     {
       "type": "SUMMARIZES",
@@ -83056,6 +83181,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "fresh-calibration-comes-from-decay-and-delta-analysis-not-static-thresholds",
+      "target": "notes-on-behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "fresh-calibration-comes-from-decay-and-delta-analysis-not-static-thresholds",
+      "target": "per-agent-calibration-not-static-thresholds-tunes-guardrails-in-production"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "fresh-human-labels-and-kappa-keep-a-calibrated-judge-honest",
       "target": "notes-on-llm-as-a-judge-fails-when-the-rubric-can-drift-selfship"
     },
@@ -89307,36 +89442,148 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-deploying-interpretability-to-production-with-rakuten-sae-probes-for-pii-detection",
-      "target": "lower-cost",
+      "source": "notes-on-a-benchmark-for-evaluating-outcome-driven-constraint-violations-in-autonomous-ai-agents",
+      "target": "evaluation-scores",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-deploying-interpretability-to-production-with-rakuten-sae-probes-for-pii-detection",
-      "target": "guardrails",
+      "source": "notes-on-agent-observability-patterns-for-production-ai-agents-mlflow",
+      "target": "evaluation-scores",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-deploying-interpretability-to-production-with-rakuten-sae-probes-for-pii-detection",
-      "target": "context-length",
+      "source": "notes-on-agent-observability-the-complete-guide-for-2026-articles-braintrust",
+      "target": "evaluation-scores",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-deploying-interpretability-to-production-with-rakuten-sae-probes-for-pii-detection",
-      "target": "inference-cost",
+      "source": "notes-on-ai-agent-evaluations-task-suites-and-pass-criteria",
+      "target": "evaluation-suite",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "sae-probes-hold-recall-across-drift-only-with-a-frozen-chunked-sidecar",
-      "target": "guardrails",
+      "source": "notes-on-behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time",
+      "target": "evaluation-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time",
+      "target": "evaluation-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time",
+      "target": "evaluation-framework",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time",
+      "target": "continuous-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time",
+      "target": "production-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-set-llm-drift-alert-thresholds-from-repeated-baseline-evaluations",
+      "target": "evaluation-suite",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-integrating-evaluation-into-ai-workflows-2026-guide-mlflow",
+      "target": "evaluation-suite",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
+      "target": "evaluation-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-model-routing-as-an-eval-problem-mercor-enterprise",
+      "target": "evaluation-suite",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-agent-simulation-how-to-test-complex-agentic-workflows-in-a-sandbox-before-they",
+      "target": "evaluation-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-online-vs-offline-evaluation-for-llm-apps-honeyhive",
+      "target": "evaluation-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-policy-graded-evaluation-of-coding-agents-agentpatterns-ai",
+      "target": "evaluation-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-production-judge-needs-three-gates-and-a-feedback-loop-not-one-check",
+      "target": "evaluation-suite",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "eval-driven-model-routing-keeps-agents-on-the-cost-accuracy-frontier",
+      "target": "evaluation-suite",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "fresh-calibration-comes-from-decay-and-delta-analysis-not-static-thresholds",
+      "target": "continuous-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "fresh-calibration-comes-from-decay-and-delta-analysis-not-static-thresholds",
+      "target": "evaluation-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "fresh-calibration-comes-from-decay-and-delta-analysis-not-static-thresholds",
+      "target": "production-agents",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

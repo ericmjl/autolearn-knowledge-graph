@@ -407,6 +407,7 @@
 - [[notes-on-monitoring-reasoning-models-for-misbehavior-and-the-risks-of-promoting-obfuscation|Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation]]
 - [[notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai|How to Diagnose Custom LLM QA Failures in 7 Steps | Divinci AI]]
 - [[notes-on-deploying-interpretability-to-production-with-rakuten-sae-probes-for-pii-detection|Deploying Interpretability to Production with Rakuten: SAE Probes for PII Detection]]
+- [[notes-on-behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time|Behavioral Drift in AI Agents: The Invisible Risk That Grows Over Time]]
 
 ## Notes
 
@@ -848,6 +849,7 @@
 - [[harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property|Harness evaluation is a conditional, per-pair measurement, not a model property]]
 - [[a-weak-monitor-can-watch-a-strong-model-if-training-never-pressures-the-trace|A weak monitor can watch a strong model, if training never pressures the trace]]
 - [[per-slice-calibration-and-quarterly-re-validation-keep-the-escalation-band-honest|Per-slice calibration and quarterly re-validation keep the escalation band honest]]
+- [[fresh-calibration-comes-from-decay-and-delta-analysis-not-static-thresholds|Fresh calibration comes from decay and delta analysis, not static thresholds]]
 
 ## Open questions
 
