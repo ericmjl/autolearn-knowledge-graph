@@ -408,6 +408,7 @@
 - [[notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai|How to Diagnose Custom LLM QA Failures in 7 Steps | Divinci AI]]
 - [[notes-on-deploying-interpretability-to-production-with-rakuten-sae-probes-for-pii-detection|Deploying Interpretability to Production with Rakuten: SAE Probes for PII Detection]]
 - [[notes-on-behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time|Behavioral Drift in AI Agents: The Invisible Risk That Grows Over Time]]
+- [[notes-on-your-agent-passes-evals-and-fails-in-production-here-s-why-2026|Your Agent Passes Evals and Fails in Production. Here's Why. (2026)]]
 
 ## Notes
 
@@ -850,6 +851,7 @@
 - [[a-weak-monitor-can-watch-a-strong-model-if-training-never-pressures-the-trace|A weak monitor can watch a strong model, if training never pressures the trace]]
 - [[per-slice-calibration-and-quarterly-re-validation-keep-the-escalation-band-honest|Per-slice calibration and quarterly re-validation keep the escalation band honest]]
 - [[fresh-calibration-comes-from-decay-and-delta-analysis-not-static-thresholds|Fresh calibration comes from decay and delta analysis, not static thresholds]]
+- [[static-eval-sets-age-in-six-modes-review-gated-promotion-repairs-them|Static eval sets age in six modes; review-gated promotion repairs them]]
 
 ## Open questions
 

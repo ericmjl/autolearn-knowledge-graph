@@ -48356,6 +48356,65 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/fresh-calibration-comes-from-decay-and-delta-analysis-not-static-thresholds.md"
+    },
+    {
+      "id": "raw-your-agent-passes-evals-and-fails-in-production-here-s-why-2026",
+      "type": "RawArticle",
+      "label": "Your Agent Passes Evals and Fails in Production. Here's Why. (2026)",
+      "title": "Your Agent Passes Evals and Fails in Production. Here's Why. (2026)",
+      "url": "https://futureagi.com/blog/agent-passes-evals-fails-production-2026/",
+      "hash_sha256": "b48c202416467a47",
+      "fetched_at": "2026-12-29T22:00:54Z",
+      "fetch_status": "ok",
+      "domain": "futureagi.com",
+      "path": "raw/your-agent-passes-evals-and-fails-in-production-here-s-why-2026.md",
+      "created_at": "2026-12-29T22:06:48Z"
+    },
+    {
+      "id": "notes-on-your-agent-passes-evals-and-fails-in-production-here-s-why-2026",
+      "type": "SourceNote",
+      "label": "Notes on: Your Agent Passes Evals and Fails in Production. Here's Why. (2026)",
+      "title": "Notes on: Your Agent Passes Evals and Fails in Production. Here's Why. (2026)",
+      "raw": "your-agent-passes-evals-and-fails-in-production-here-s-why-2026",
+      "url": "https://futureagi.com/blog/agent-passes-evals-fails-production-2026/",
+      "created_at": "2026-12-29T22:01:21Z",
+      "updated_at": "2026-12-29T22:01:21Z",
+      "path": "source-notes/notes-on-your-agent-passes-evals-and-fails-in-production-here-s-why-2026.md"
+    },
+    {
+      "id": "static-eval-sets-age-in-six-modes-review-gated-promotion-repairs-them",
+      "type": "EvergreenNote",
+      "label": "Static eval sets age in six modes; review-gated promotion repairs them",
+      "title": "Static eval sets age in six modes; review-gated promotion repairs them",
+      "slug": "static-eval-sets-age-in-six-modes-review-gated-promotion-repairs-them",
+      "inputs": [
+        "notes-on-your-agent-passes-evals-and-fails-in-production-here-s-why-2026",
+        "failure-mining-converts-observed-agent-failures-into-owned-regression-cases",
+        "weekly-intake-monthly-promotion-quarterly-re-balance-keep-eval-sets-honest"
+      ],
+      "provenance_urls": [
+        "https://futureagi.com/blog/agent-passes-evals-fails-production-2026/",
+        "https://dev.to/raju_dandigam/your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk-1moc",
+        "https://latitude.so/blog/evaluating-multi-turn-agent-conversations",
+        "https://www.langchain.com/articles/llm-evaluation-framework",
+        "https://strandsagents.com/docs/user-guide/evals-sdk/evaluators/faithfulness_evaluator/",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model",
+        "https://www.kunalganglani.com/blog/ai-engineering-evals-gates",
+        "https://tianpan.co/blog/2026/04/28/gold-eval-drift-shadow-eval-distribution-shift",
+        "https://stackoverflow.blog/2026/10/07/evals-as-a-deployment-gate-and-how-to-know-when-they-drift/",
+        "https://www.langchain.com/blog/agent-evaluation-readiness-checklist",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2026-12-29T22:05:41Z",
+      "updated_at": "2026-12-29T22:05:41Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/static-eval-sets-age-in-six-modes-review-gated-promotion-repairs-them.md"
     }
   ],
   "edges": [
@@ -74178,6 +74237,153 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-a-benchmark-for-evaluating-outcome-driven-constraint-violations-in-autonomous-ai-agents",
+      "target": "evaluation-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-observability-patterns-for-production-ai-agents-mlflow",
+      "target": "evaluation-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-observability-the-complete-guide-for-2026-articles-braintrust",
+      "target": "evaluation-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-agent-evaluations-task-suites-and-pass-criteria",
+      "target": "evaluation-suite",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time",
+      "target": "evaluation-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time",
+      "target": "evaluation-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time",
+      "target": "evaluation-framework",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time",
+      "target": "continuous-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time",
+      "target": "production-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-set-llm-drift-alert-thresholds-from-repeated-baseline-evaluations",
+      "target": "evaluation-suite",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-integrating-evaluation-into-ai-workflows-2026-guide-mlflow",
+      "target": "evaluation-suite",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
+      "target": "evaluation-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-model-routing-as-an-eval-problem-mercor-enterprise",
+      "target": "evaluation-suite",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-agent-simulation-how-to-test-complex-agentic-workflows-in-a-sandbox-before-they",
+      "target": "evaluation-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-online-vs-offline-evaluation-for-llm-apps-honeyhive",
+      "target": "evaluation-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-policy-graded-evaluation-of-coding-agents-agentpatterns-ai",
+      "target": "evaluation-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-production-judge-needs-three-gates-and-a-feedback-loop-not-one-check",
+      "target": "evaluation-suite",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "eval-driven-model-routing-keeps-agents-on-the-cost-accuracy-frontier",
+      "target": "evaluation-suite",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "fresh-calibration-comes-from-decay-and-delta-analysis-not-static-thresholds",
+      "target": "continuous-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "fresh-calibration-comes-from-decay-and-delta-analysis-not-static-thresholds",
+      "target": "evaluation-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "fresh-calibration-comes-from-decay-and-delta-analysis-not-static-thresholds",
+      "target": "production-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -78401,6 +78607,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for",
       "target": "raw-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-your-agent-passes-evals-and-fails-in-production-here-s-why-2026",
+      "target": "raw-your-agent-passes-evals-and-fails-in-production-here-s-why-2026"
     },
     {
       "type": "SUMMARIZES",
@@ -88008,6 +88219,21 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "static-eval-sets-age-in-six-modes-review-gated-promotion-repairs-them",
+      "target": "notes-on-your-agent-passes-evals-and-fails-in-production-here-s-why-2026"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "static-eval-sets-age-in-six-modes-review-gated-promotion-repairs-them",
+      "target": "failure-mining-converts-observed-agent-failures-into-owned-regression-cases"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "static-eval-sets-age-in-six-modes-review-gated-promotion-repairs-them",
+      "target": "weekly-intake-monthly-promotion-quarterly-re-balance-keep-eval-sets-honest"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "static-eval-thresholds-decay-self-calibrating-eval-recommends-adjustments-for-human",
       "target": "notes-on-self-calibrating-eval-the-end-of-manual-threshold-tuning"
     },
@@ -89442,148 +89668,64 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-a-benchmark-for-evaluating-outcome-driven-constraint-violations-in-autonomous-ai-agents",
-      "target": "evaluation-scores",
+      "source": "notes-on-your-agent-passes-evals-and-fails-in-production-here-s-why-2026",
+      "target": "tool-calls",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-agent-observability-patterns-for-production-ai-agents-mlflow",
-      "target": "evaluation-scores",
+      "source": "notes-on-your-agent-passes-evals-and-fails-in-production-here-s-why-2026",
+      "target": "every-eval",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-agent-observability-the-complete-guide-for-2026-articles-braintrust",
-      "target": "evaluation-scores",
+      "source": "notes-on-your-agent-passes-evals-and-fails-in-production-here-s-why-2026",
+      "target": "eval-set",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-ai-agent-evaluations-task-suites-and-pass-criteria",
-      "target": "evaluation-suite",
+      "source": "notes-on-your-agent-passes-evals-and-fails-in-production-here-s-why-2026",
+      "target": "retrieval-corpus",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time",
-      "target": "evaluation-scores",
+      "source": "notes-on-your-agent-passes-evals-and-fails-in-production-here-s-why-2026",
+      "target": "your-agent",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time",
-      "target": "evaluation-runs",
+      "source": "notes-on-your-agent-passes-evals-and-fails-in-production-here-s-why-2026",
+      "target": "eval-suite",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time",
-      "target": "evaluation-framework",
+      "source": "static-eval-sets-age-in-six-modes-review-gated-promotion-repairs-them",
+      "target": "tool-calls",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time",
-      "target": "continuous-evaluation",
+      "source": "static-eval-sets-age-in-six-modes-review-gated-promotion-repairs-them",
+      "target": "retrieval-corpus",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time",
-      "target": "production-agents",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-how-to-set-llm-drift-alert-thresholds-from-repeated-baseline-evaluations",
-      "target": "evaluation-suite",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-integrating-evaluation-into-ai-workflows-2026-guide-mlflow",
-      "target": "evaluation-suite",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
-      "target": "evaluation-scores",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-model-routing-as-an-eval-problem-mercor-enterprise",
-      "target": "evaluation-suite",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-multi-agent-simulation-how-to-test-complex-agentic-workflows-in-a-sandbox-before-they",
-      "target": "evaluation-scores",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-online-vs-offline-evaluation-for-llm-apps-honeyhive",
-      "target": "evaluation-scores",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-policy-graded-evaluation-of-coding-agents-agentpatterns-ai",
-      "target": "evaluation-scores",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-production-judge-needs-three-gates-and-a-feedback-loop-not-one-check",
-      "target": "evaluation-suite",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "eval-driven-model-routing-keeps-agents-on-the-cost-accuracy-frontier",
-      "target": "evaluation-suite",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "fresh-calibration-comes-from-decay-and-delta-analysis-not-static-thresholds",
-      "target": "continuous-evaluation",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "fresh-calibration-comes-from-decay-and-delta-analysis-not-static-thresholds",
-      "target": "evaluation-runs",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "fresh-calibration-comes-from-decay-and-delta-analysis-not-static-thresholds",
-      "target": "production-agents",
+      "source": "static-eval-sets-age-in-six-modes-review-gated-promotion-repairs-them",
+      "target": "eval-set",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
