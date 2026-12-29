@@ -50983,7 +50983,9 @@
   "static-eval-set": {
    "name": "static eval set",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "Static eval sets"
+   ],
    "status": "auto"
   },
   "controlled-loop": {
@@ -67177,6 +67179,84 @@
   "safety-and-security-drift": {
    "name": "Safety and security drift",
    "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "offline-pass-prod-fail-gap": {
+   "name": "offline-pass-prod-fail gap",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "six-drift-modes": {
+   "name": "six drift modes",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agent-step-compounding": {
+   "name": "agent-step compounding",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "error-feed-judge": {
+   "name": "Error Feed Judge",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "four-dimensional-trace-score": {
+   "name": "four-dimensional trace score",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "promote-back-loop": {
+   "name": "promote-back loop",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "static-offline-evals": {
+   "name": "static offline evals",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ci-and-production-scoring": {
+   "name": "CI and production scoring",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "contextrelevance": {
+   "name": "ContextRelevance",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reviewed-promote-back-loop": {
+   "name": "reviewed promote-back loop",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "five-step-engineer-owned-loop": {
+   "name": "five-step engineer-owned loop",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "four-dimensional-judge": {
+   "name": "four-dimensional judge",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-step-success": {
+   "name": "per-step success",
+   "type": "Metric",
    "aliases": [],
    "status": "auto"
   }
@@ -104474,6 +104554,56 @@
    "string": 0.75,
    "cosine": 0.81,
    "note": "notes-on-behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "static offline evals",
+   "b": "offline evals",
+   "b_id": "offline-evals",
+   "string": 0.774,
+   "cosine": 0.905,
+   "note": "notes-on-your-agent-passes-evals-and-fails-in-production-here-s-why-2026",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "ContextRelevance",
+   "b": "Context Relevance",
+   "b_id": "context-relevance",
+   "string": 0.97,
+   "cosine": 0.791,
+   "note": "notes-on-your-agent-passes-evals-and-fails-in-production-here-s-why-2026",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "reviewed promote-back loop",
+   "b": "promote-back loop",
+   "b_id": "promote-back-loop",
+   "string": 0.791,
+   "cosine": 0.911,
+   "note": "static-eval-sets-age-in-six-modes-review-gated-promotion-repairs-them",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "four-dimensional judge",
+   "b": "four dimensions",
+   "b_id": "four-dimensions",
+   "string": 0.778,
+   "cosine": 0.826,
+   "note": "static-eval-sets-age-in-six-modes-review-gated-promotion-repairs-them",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "per-step success",
+   "b": "step success rate",
+   "b_id": "step-success-rate",
+   "string": 0.727,
+   "cosine": 0.877,
+   "note": "static-eval-sets-age-in-six-modes-review-gated-promotion-repairs-them",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

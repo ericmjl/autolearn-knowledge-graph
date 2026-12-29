@@ -31335,7 +31335,7 @@
   "type": "Concept",
   "quote": "Fresh calibration comes from decay and delta analysis, not static thresholds.",
   "id": "fresh-calibration",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "fresh-calibration-comes-from-decay-and-delta-analysis-not-static-thresholds",
@@ -31344,7 +31344,7 @@
   "type": "Method",
   "quote": "Score delta analysis compares windows and flags significant drops before they reach production",
   "id": "delta-analysis",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "fresh-calibration-comes-from-decay-and-delta-analysis-not-static-thresholds",
@@ -31362,7 +31362,7 @@
   "type": "Method",
   "quote": "weekly evaluation is the minimum cadence for production agents",
   "id": "weekly-evaluation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "fresh-calibration-comes-from-decay-and-delta-analysis-not-static-thresholds",
@@ -31398,7 +31398,7 @@
   "type": "Metric",
   "quote": "shadow mode and traffic replay measure false blocks and false allows",
   "id": "false-blocks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "fresh-calibration-comes-from-decay-and-delta-analysis-not-static-thresholds",
@@ -31407,7 +31407,7 @@
   "type": "Metric",
   "quote": "shadow mode and traffic replay measure false blocks and false allows",
   "id": "false-allows",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "fresh-calibration-comes-from-decay-and-delta-analysis-not-static-thresholds",
@@ -31416,7 +31416,7 @@
   "type": "Method",
   "quote": "model version pinning is the mitigation for stability-critical agents",
   "id": "model-version-pinning",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "fresh-calibration-comes-from-decay-and-delta-analysis-not-static-thresholds",
@@ -31434,7 +31434,7 @@
   "type": "Concept",
   "quote": "drops a score below certification tier",
   "id": "certification-tier",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "fresh-human-labels-and-kappa-keep-a-calibrated-judge-honest",
@@ -58965,7 +58965,7 @@
   "type": "Concept",
   "quote": "The primary trigger is silent model provider updates, which change the underlying model without any agent-side code change.",
   "id": "silent-model-provider-updates",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time",
@@ -58983,7 +58983,7 @@
   "type": "Concept",
   "quote": "Calibration drift precedes accuracy drift.",
   "id": "accuracy-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time",
@@ -58992,7 +58992,7 @@
   "type": "Method",
   "quote": "Score decay enforces evaluation cadence.",
   "id": "score-decay",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time",
@@ -59001,7 +59001,7 @@
   "type": "Method",
   "quote": "Score delta analysis is the leading-indicator detector.",
   "id": "score-delta-analysis",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time",
@@ -59046,7 +59046,7 @@
   "type": "Concept",
   "quote": "safety and security drift always requires immediate investigation regardless of magnitude",
   "id": "safety-and-security-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-bench-benchmarking-ai-agents-for-the-real-world",
@@ -137412,6 +137412,105 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-your-agent-passes-evals-and-fails-in-production-here-s-why-2026",
+  "kind": "source-note",
+  "surface": "Future AGI",
+  "type": "Organization",
+  "quote": "Future AGI argues that the offline-pass-prod-fail gap is an architecture problem",
+  "id": "future-agi",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-agent-passes-evals-and-fails-in-production-here-s-why-2026",
+  "kind": "source-note",
+  "surface": "offline-pass-prod-fail gap",
+  "type": "Concept",
+  "quote": "Future AGI argues that the offline-pass-prod-fail gap is an architecture problem",
+  "id": "offline-pass-prod-fail-gap",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-agent-passes-evals-and-fails-in-production-here-s-why-2026",
+  "kind": "source-note",
+  "surface": "six drift modes",
+  "type": "Concept",
+  "quote": "six drift modes age the set (dataset, tool-API, prompt, retrieval-corpus, user-distribution, agent-step compounding)",
+  "id": "six-drift-modes",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-agent-passes-evals-and-fails-in-production-here-s-why-2026",
+  "kind": "source-note",
+  "surface": "agent-step compounding",
+  "type": "Concept",
+  "quote": "agent-step compounding is structural (8 tool calls at 0.95 per-step = 0.66 session success)",
+  "id": "agent-step-compounding",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-agent-passes-evals-and-fails-in-production-here-s-why-2026",
+  "kind": "source-note",
+  "surface": "HDBSCAN",
+  "type": "Method",
+  "quote": "cluster failing traces with HDBSCAN",
+  "id": "hdbscan",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-agent-passes-evals-and-fails-in-production-here-s-why-2026",
+  "kind": "source-note",
+  "surface": "Error Feed Judge",
+  "type": "Tool",
+  "quote": "The Error Feed Judge writes Factual grounding, Privacy and safety, Instruction adherence, and Optimal plan execution",
+  "id": "error-feed-judge",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-agent-passes-evals-and-fails-in-production-here-s-why-2026",
+  "kind": "source-note",
+  "surface": "four-dimensional trace score",
+  "type": "Method",
+  "quote": "Use a four-dimensional trace score on failing traces",
+  "id": "four-dimensional-trace-score",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-agent-passes-evals-and-fails-in-production-here-s-why-2026",
+  "kind": "source-note",
+  "surface": "promote-back loop",
+  "type": "Method",
+  "quote": "The promote-back loop is engineer-owned and weekly",
+  "id": "promote-back-loop",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-agent-passes-evals-and-fails-in-production-here-s-why-2026",
+  "kind": "source-note",
+  "surface": "static offline evals",
+  "type": "Concept",
+  "quote": "Static offline evals cannot catch any of the six drift modes",
+  "id": "static-offline-evals",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-agent-passes-evals-and-fails-in-production-here-s-why-2026",
+  "kind": "source-note",
+  "surface": "CI and production scoring",
+  "type": "Concept",
+  "quote": "The CI gate and production scoring are configured separately on sampled spans",
+  "id": "ci-and-production-scoring",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-agent-passes-evals-and-fails-in-production-here-s-why-2026",
+  "kind": "source-note",
+  "surface": "ContextRelevance",
+  "type": "Metric",
+  "quote": "a drop in ContextRelevance with stable groundedness means the retriever moved",
+  "id": "contextrelevance",
+  "how": "new"
+ },
+ {
   "note": "notes-on-your-agent-returned-200-and-did-nothing-detecting-silent-failures-with-token-counts",
   "kind": "source-note",
   "surface": "silent failures",
@@ -158803,6 +158902,69 @@
   "quote": "the summary is treated as a generated artifact to verify",
   "id": "generated-artifact",
   "how": "alias"
+ },
+ {
+  "note": "static-eval-sets-age-in-six-modes-review-gated-promotion-repairs-them",
+  "kind": "evergreen",
+  "surface": "Static eval sets",
+  "type": "Concept",
+  "quote": "Static eval sets age in six named modes; a reviewed promote-back loop repairs them.",
+  "id": "static-eval-set",
+  "how": "alias"
+ },
+ {
+  "note": "static-eval-sets-age-in-six-modes-review-gated-promotion-repairs-them",
+  "kind": "evergreen",
+  "surface": "reviewed promote-back loop",
+  "type": "Method",
+  "quote": "Static eval sets age in six named modes; a reviewed promote-back loop repairs them.",
+  "id": "reviewed-promote-back-loop",
+  "how": "new"
+ },
+ {
+  "note": "static-eval-sets-age-in-six-modes-review-gated-promotion-repairs-them",
+  "kind": "evergreen",
+  "surface": "five-step engineer-owned loop",
+  "type": "Method",
+  "quote": "The repair is a five-step engineer-owned loop.",
+  "id": "five-step-engineer-owned-loop",
+  "how": "new"
+ },
+ {
+  "note": "static-eval-sets-age-in-six-modes-review-gated-promotion-repairs-them",
+  "kind": "evergreen",
+  "surface": "HDBSCAN",
+  "type": "Method",
+  "quote": "failing traces get clustered with HDBSCAN",
+  "id": "hdbscan",
+  "how": "alias"
+ },
+ {
+  "note": "static-eval-sets-age-in-six-modes-review-gated-promotion-repairs-them",
+  "kind": "evergreen",
+  "surface": "four-dimensional judge",
+  "type": "Method",
+  "quote": "scored with a four-dimensional judge (factual grounding, privacy and safety, instruction adherence, optimal plan execution, each 1 to 5)",
+  "id": "four-dimensional-judge",
+  "how": "new"
+ },
+ {
+  "note": "static-eval-sets-age-in-six-modes-review-gated-promotion-repairs-them",
+  "kind": "evergreen",
+  "surface": "agent-step compounding",
+  "type": "Concept",
+  "quote": "agent-step compounding is structural: eight tool calls at 0.95 per-step success land at 0.66 per session",
+  "id": "agent-step-compounding",
+  "how": "alias"
+ },
+ {
+  "note": "static-eval-sets-age-in-six-modes-review-gated-promotion-repairs-them",
+  "kind": "evergreen",
+  "surface": "per-step success",
+  "type": "Metric",
+  "quote": "eight tool calls at 0.95 per-step success land at 0.66 per session",
+  "id": "per-step-success",
+  "how": "new"
  },
  {
   "note": "static-eval-thresholds-decay-self-calibrating-eval-recommends-adjustments-for-human",

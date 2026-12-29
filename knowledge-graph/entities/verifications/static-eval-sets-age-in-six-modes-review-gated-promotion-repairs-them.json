@@ -1,0 +1,46 @@
+{
+ "note": "static-eval-sets-age-in-six-modes-review-gated-promotion-repairs-them",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1016,
+ "completion_tokens": 850,
+ "reasoning_tokens": 682,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.3,
+ "completion_tokens_all": 850,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "reviewed promote-back loop",
+   "relation": "improves_on",
+   "target": "Static eval sets",
+   "verdict": "supported",
+   "reason": "Quote says the loop repairs static eval sets, implying improvement."
+  },
+  {
+   "id": 1,
+   "source": "five-step engineer-owned loop",
+   "relation": "uses",
+   "target": "HDBSCAN",
+   "verdict": "supported",
+   "reason": "Quote says failing traces are clustered with HDBSCAN in the loop."
+  },
+  {
+   "id": 2,
+   "source": "five-step engineer-owned loop",
+   "relation": "uses",
+   "target": "four-dimensional judge",
+   "verdict": "supported",
+   "reason": "Quote says traces are scored with a four-dimensional judge."
+  },
+  {
+   "id": 3,
+   "source": "agent-step compounding",
+   "relation": "measured_by",
+   "target": "per-step success",
+   "verdict": "co_mention",
+   "reason": "Per-step success is an input statistic, not a measurement of the compounding."
+  }
+ ]
+}

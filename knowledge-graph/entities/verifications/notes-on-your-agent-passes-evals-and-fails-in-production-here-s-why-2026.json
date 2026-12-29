@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-your-agent-passes-evals-and-fails-in-production-here-s-why-2026",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 981,
+ "completion_tokens": 616,
+ "reasoning_tokens": 440,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.7,
+ "completion_tokens_all": 616,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "HDBSCAN",
+   "relation": "part_of",
+   "target": "promote-back loop",
+   "verdict": "wrong_type",
+   "reason": "Quote says HDBSCAN is used in a step of the loop, not that it is part of it."
+  },
+  {
+   "id": 1,
+   "source": "four-dimensional trace score",
+   "relation": "uses",
+   "target": "Error Feed Judge",
+   "verdict": "co_mention",
+   "reason": "Both names appear, but no use relation is asserted."
+  },
+  {
+   "id": 2,
+   "source": "agent-step compounding",
+   "relation": "part_of",
+   "target": "six drift modes",
+   "verdict": "supported",
+   "reason": "Agent-step compounding is listed among the six drift modes."
+  },
+  {
+   "id": 3,
+   "source": "static offline evals",
+   "relation": "contrasts_with",
+   "target": "six drift modes",
+   "verdict": "supported",
+   "reason": "Static offline evals are set against the six drift modes as unable to catch them."
+  }
+ ]
+}

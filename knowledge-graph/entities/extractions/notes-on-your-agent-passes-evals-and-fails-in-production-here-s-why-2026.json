@@ -1,0 +1,116 @@
+{
+ "note": "notes-on-your-agent-passes-evals-and-fails-in-production-here-s-why-2026",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "422b9230913d2429",
+ "extracted_at": "2026-12-29T17:09:11-05:00",
+ "prompt_tokens": 1612,
+ "completion_tokens": 3968,
+ "reasoning_tokens": 3174,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 99.9,
+ "completion_tokens_all": 3968,
+ "entities": [
+  {
+   "name": "Future AGI",
+   "type": "Organization",
+   "quote": "Future AGI argues that the offline-pass-prod-fail gap is an architecture problem"
+  },
+  {
+   "name": "offline-pass-prod-fail gap",
+   "type": "Concept",
+   "quote": "Future AGI argues that the offline-pass-prod-fail gap is an architecture problem"
+  },
+  {
+   "name": "six drift modes",
+   "type": "Concept",
+   "quote": "six drift modes age the set (dataset, tool-API, prompt, retrieval-corpus, user-distribution, agent-step compounding)"
+  },
+  {
+   "name": "agent-step compounding",
+   "type": "Concept",
+   "quote": "agent-step compounding is structural (8 tool calls at 0.95 per-step = 0.66 session success)"
+  },
+  {
+   "name": "HDBSCAN",
+   "type": "Method",
+   "quote": "cluster failing traces with HDBSCAN"
+  },
+  {
+   "name": "Error Feed Judge",
+   "type": "Tool",
+   "quote": "The Error Feed Judge writes Factual grounding, Privacy and safety, Instruction adherence, and Optimal plan execution"
+  },
+  {
+   "name": "four-dimensional trace score",
+   "type": "Method",
+   "quote": "Use a four-dimensional trace score on failing traces"
+  },
+  {
+   "name": "promote-back loop",
+   "type": "Method",
+   "quote": "The promote-back loop is engineer-owned and weekly"
+  },
+  {
+   "name": "static offline evals",
+   "type": "Concept",
+   "quote": "Static offline evals cannot catch any of the six drift modes"
+  },
+  {
+   "name": "CI and production scoring",
+   "type": "Concept",
+   "quote": "The CI gate and production scoring are configured separately on sampled spans"
+  },
+  {
+   "name": "ContextRelevance",
+   "type": "Metric",
+   "quote": "a drop in ContextRelevance with stable groundedness means the retriever moved"
+  }
+ ],
+ "relations": [
+  {
+   "source": "agent-step compounding",
+   "relation": "part_of",
+   "target": "six drift modes",
+   "quote": "six drift modes age the set (dataset, tool-API, prompt, retrieval-corpus, user-distribution, agent-step compounding)",
+   "verifier": "supported",
+   "verifier_reason": "Agent-step compounding is listed among the six drift modes."
+  },
+  {
+   "source": "static offline evals",
+   "relation": "contrasts_with",
+   "target": "six drift modes",
+   "quote": "Static offline evals cannot catch any of the six drift modes",
+   "verifier": "supported",
+   "verifier_reason": "Static offline evals are set against the six drift modes as unable to catch them."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "HDBSCAN",
+   "relation": "part_of",
+   "target": "promote-back loop",
+   "quote": "The promote-back loop is engineer-owned and weekly. Five steps: cluster failing traces with HDBSCAN",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says HDBSCAN is used in a step of the loop, not that it is part of it."
+  },
+  {
+   "source": "four-dimensional trace score",
+   "relation": "uses",
+   "target": "Error Feed Judge",
+   "quote": "Use a four-dimensional trace score on failing traces. The Error Feed Judge writes Factual grounding",
+   "verifier": "co_mention",
+   "verifier_reason": "Both names appear, but no use relation is asserted."
+  }
+ ]
+}
