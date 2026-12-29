@@ -467,6 +467,7 @@
 - [[a-weak-monitor-can-watch-a-strong-model-if-training-never-pressures-the-trace|A weak monitor can watch a strong model, if training never pressures the trace]]
 - [[co-evolving-the-attacker-with-the-live-defender-closes-the-multi-turn-gap|Co-evolving the attacker with the live defender closes the multi-turn gap]]
 - [[sae-probes-hold-recall-across-drift-only-with-a-frozen-chunked-sidecar|SAE probes hold recall across drift only with a frozen chunked sidecar]]
+- [[slice-floors-sized-to-the-detectable-regression-then-budget-by-traffic|Slice floors sized to the detectable regression, then budget by traffic]]
 
 ## Open questions
 

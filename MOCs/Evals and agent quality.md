@@ -409,6 +409,7 @@
 - [[notes-on-deploying-interpretability-to-production-with-rakuten-sae-probes-for-pii-detection|Deploying Interpretability to Production with Rakuten: SAE Probes for PII Detection]]
 - [[notes-on-behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time|Behavioral Drift in AI Agents: The Invisible Risk That Grows Over Time]]
 - [[notes-on-your-agent-passes-evals-and-fails-in-production-here-s-why-2026|Your Agent Passes Evals and Fails in Production. Here's Why. (2026)]]
+- [[notes-on-stratified-eval-sets-for-rare-high-risk-cases-sourcex|Stratified Eval Sets for Rare High-Risk Cases | SourceX]]
 
 ## Notes
 

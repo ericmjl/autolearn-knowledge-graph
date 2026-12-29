@@ -93,6 +93,7 @@
 - [[velocity-ceilings-and-halt-with-handoff-beat-step-budgets|Velocity ceilings and halt-with-handoff beat step budgets]]
 - [[bursts-size-the-pool-on-p99-and-success-rate-not-the-median|Bursts size the pool on P99 and success rate, not the median]]
 - [[pre-execution-budget-ceilings-not-dashboards-stop-agent-spend-at-the-wall|Pre-execution budget ceilings, not dashboards, stop agent spend at the wall]]
+- [[slice-floors-sized-to-the-detectable-regression-then-budget-by-traffic|Slice floors sized to the detectable regression, then budget by traffic]]
 
 ## Open questions
 

@@ -48415,6 +48415,64 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/static-eval-sets-age-in-six-modes-review-gated-promotion-repairs-them.md"
+    },
+    {
+      "id": "raw-stratified-eval-sets-for-rare-high-risk-cases-sourcex",
+      "type": "RawArticle",
+      "label": "Stratified Eval Sets for Rare High-Risk Cases | SourceX",
+      "title": "Stratified Eval Sets for Rare High-Risk Cases | SourceX",
+      "url": "https://sourcex.si/ai-data/evaluation/stratified-eval-sets-rare-high-risk-cases",
+      "hash_sha256": "a02e5d930601b796",
+      "fetched_at": "2026-12-29T23:01:34Z",
+      "fetch_status": "ok",
+      "domain": "sourcex.si",
+      "path": "raw/stratified-eval-sets-for-rare-high-risk-cases-sourcex.md",
+      "created_at": "2026-12-29T23:08:07Z"
+    },
+    {
+      "id": "notes-on-stratified-eval-sets-for-rare-high-risk-cases-sourcex",
+      "type": "SourceNote",
+      "label": "Notes on: Stratified Eval Sets for Rare High-Risk Cases | SourceX",
+      "title": "Notes on: Stratified Eval Sets for Rare High-Risk Cases | SourceX",
+      "raw": "stratified-eval-sets-for-rare-high-risk-cases-sourcex",
+      "url": "https://sourcex.si/ai-data/evaluation/stratified-eval-sets-rare-high-risk-cases",
+      "created_at": "2026-12-29T23:02:07Z",
+      "updated_at": "2026-12-29T23:02:07Z",
+      "path": "source-notes/notes-on-stratified-eval-sets-for-rare-high-risk-cases-sourcex.md"
+    },
+    {
+      "id": "slice-floors-sized-to-the-detectable-regression-then-budget-by-traffic",
+      "type": "EvergreenNote",
+      "label": "Slice floors sized to the detectable regression, then budget by traffic",
+      "title": "Slice floors sized to the detectable regression, then budget by traffic",
+      "slug": "slice-floors-sized-to-the-detectable-regression-then-budget-by-traffic",
+      "inputs": [
+        "notes-on-stratified-eval-sets-for-rare-high-risk-cases-sourcex",
+        "recency-sliced-scores-expose-the-drift-the-aggregate-hides"
+      ],
+      "provenance_urls": [
+        "https://sourcex.si/ai-data/evaluation/stratified-eval-sets-rare-high-risk-cases",
+        "https://tianpan.co/blog/2026-05-17-eval-set-staleness-frozen-photograph",
+        "https://tianpan.co/blog/2026-07-02-your-users-drift-while-your-model-stands-still",
+        "https://oneuptime.com/blog/post/2026-08-31-maintain-stale-llm-golden-dataset/view",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/",
+        "https://www.ratkonikolic.com/p/evaluation-how-do-you-know-any-of",
+        "https://arxiv.org/html/2604.22891v4",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model",
+        "https://www.shiftquality.com/post/tutorial-6-monitor-for-prompt-drift"
+      ],
+      "created_at": "2026-12-29T23:06:54Z",
+      "updated_at": "2026-12-29T23:06:54Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/slice-floors-sized-to-the-detectable-regression-then-budget-by-traffic.md"
     }
   ],
   "edges": [
@@ -74384,6 +74442,69 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-agent-passes-evals-and-fails-in-production-here-s-why-2026",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-agent-passes-evals-and-fails-in-production-here-s-why-2026",
+      "target": "every-eval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-agent-passes-evals-and-fails-in-production-here-s-why-2026",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-agent-passes-evals-and-fails-in-production-here-s-why-2026",
+      "target": "retrieval-corpus",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-agent-passes-evals-and-fails-in-production-here-s-why-2026",
+      "target": "your-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-agent-passes-evals-and-fails-in-production-here-s-why-2026",
+      "target": "eval-suite",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "static-eval-sets-age-in-six-modes-review-gated-promotion-repairs-them",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "static-eval-sets-age-in-six-modes-review-gated-promotion-repairs-them",
+      "target": "retrieval-corpus",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "static-eval-sets-age-in-six-modes-review-gated-promotion-repairs-them",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -77892,6 +78013,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-stop-summarizing-your-context-start-querying-it",
       "target": "raw-stop-summarizing-your-context-start-querying-it"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-stratified-eval-sets-for-rare-high-risk-cases-sourcex",
+      "target": "raw-stratified-eval-sets-for-rare-high-risk-cases-sourcex"
     },
     {
       "type": "SUMMARIZES",
@@ -87980,6 +88106,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "slice-floors-sized-to-the-detectable-regression-then-budget-by-traffic",
+      "target": "notes-on-stratified-eval-sets-for-rare-high-risk-cases-sourcex"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "slice-floors-sized-to-the-detectable-regression-then-budget-by-traffic",
+      "target": "recency-sliced-scores-expose-the-drift-the-aggregate-hides"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "slice-gates-and-graduating-traces-keep-the-deployment-gate-live",
       "target": "notes-on-what-is-slice-based-evaluation-why-aggregate-accuracy-numbers-lie-alpesh-nakrani"
     },
@@ -89668,63 +89804,7 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-your-agent-passes-evals-and-fails-in-production-here-s-why-2026",
-      "target": "tool-calls",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-your-agent-passes-evals-and-fails-in-production-here-s-why-2026",
-      "target": "every-eval",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-your-agent-passes-evals-and-fails-in-production-here-s-why-2026",
-      "target": "eval-set",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-your-agent-passes-evals-and-fails-in-production-here-s-why-2026",
-      "target": "retrieval-corpus",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-your-agent-passes-evals-and-fails-in-production-here-s-why-2026",
-      "target": "your-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-your-agent-passes-evals-and-fails-in-production-here-s-why-2026",
-      "target": "eval-suite",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "static-eval-sets-age-in-six-modes-review-gated-promotion-repairs-them",
-      "target": "tool-calls",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "static-eval-sets-age-in-six-modes-review-gated-promotion-repairs-them",
-      "target": "retrieval-corpus",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "static-eval-sets-age-in-six-modes-review-gated-promotion-repairs-them",
+      "source": "notes-on-stratified-eval-sets-for-rare-high-risk-cases-sourcex",
       "target": "eval-set",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
