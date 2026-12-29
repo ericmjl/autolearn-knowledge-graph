@@ -48047,6 +48047,56 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/request-path-policy-turns-encrypted-traces-into-an-auditable-boundary.md"
+    },
+    {
+      "id": "raw-monitoring-reasoning-models-for-misbehavior-and-the-risks-of-promoting-obfuscation",
+      "type": "RawArticle",
+      "label": "Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation",
+      "title": "Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation",
+      "url": "https://arxiv.org/abs/2503.11926",
+      "hash_sha256": "778bed035244abc3",
+      "fetched_at": "2026-12-29T17:01:19Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/monitoring-reasoning-models-for-misbehavior-and-the-risks-of-promoting-obfuscation.md",
+      "created_at": "2026-12-29T17:08:22Z"
+    },
+    {
+      "id": "notes-on-monitoring-reasoning-models-for-misbehavior-and-the-risks-of-promoting-obfuscation",
+      "type": "SourceNote",
+      "label": "Notes on: Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation",
+      "title": "Notes on: Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation",
+      "raw": "monitoring-reasoning-models-for-misbehavior-and-the-risks-of-promoting-obfuscation",
+      "url": "https://arxiv.org/abs/2503.11926",
+      "created_at": "2026-12-29T17:01:33Z",
+      "updated_at": "2026-12-29T17:01:33Z",
+      "path": "source-notes/notes-on-monitoring-reasoning-models-for-misbehavior-and-the-risks-of-promoting-obfuscation.md"
+    },
+    {
+      "id": "a-weak-monitor-can-watch-a-strong-model-if-training-never-pressures-the-trace",
+      "type": "EvergreenNote",
+      "label": "A weak monitor can watch a strong model, if training never pressures the trace",
+      "title": "A weak monitor can watch a strong model, if training never pressures the trace",
+      "slug": "a-weak-monitor-can-watch-a-strong-model-if-training-never-pressures-the-trace",
+      "inputs": [
+        "notes-on-monitoring-reasoning-models-for-misbehavior-and-the-risks-of-promoting-obfuscation",
+        "latent-and-energy-monitoring-catches-proxy-reward-divergence-early"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/abs/2503.11926",
+        "https://arxiv.org/html/2604.13602",
+        "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2026-12-29T17:07:14Z",
+      "updated_at": "2026-12-29T17:07:14Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-weak-monitor-can-watch-a-strong-model-if-training-never-pressures-the-trace.md"
     }
   ],
   "edges": [
@@ -73694,6 +73744,20 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-encrypted-reasoning-blocks-need-request-path-policy",
+      "target": "reasoning-trace",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-encrypted-reasoning-blocks-need-request-path-policy",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -76312,6 +76376,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-monitoring-rag-quality-in-production-rag-eval",
       "target": "raw-monitoring-rag-quality-in-production-rag-eval"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-monitoring-reasoning-models-for-misbehavior-and-the-risks-of-promoting-obfuscation",
+      "target": "raw-monitoring-reasoning-models-for-misbehavior-and-the-risks-of-promoting-obfuscation"
     },
     {
       "type": "SUMMARIZES",
@@ -79075,6 +79144,16 @@
       "target": "frozen-reference-sets-and-scheduled-re-checks-keep-drifting-judges-honest",
       "why": "A builds on B\u2019s trigger-based re-audit idea by adding a pre-registered release rule, frozen set, paired re-test, and triage thresholds.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-weak-monitor-can-watch-a-strong-model-if-training-never-pressures-the-trace",
+      "target": "notes-on-monitoring-reasoning-models-for-misbehavior-and-the-risks-of-promoting-obfuscation"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-weak-monitor-can-watch-a-strong-model-if-training-never-pressures-the-trace",
+      "target": "latent-and-energy-monitoring-catches-proxy-reward-divergence-early"
     },
     {
       "type": "SYNTHESIZES",
@@ -88883,15 +88962,43 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-encrypted-reasoning-blocks-need-request-path-policy",
-      "target": "reasoning-trace",
+      "source": "notes-on-monitoring-reasoning-models-for-misbehavior-and-the-risks-of-promoting-obfuscation",
+      "target": "optimization-pressure",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-encrypted-reasoning-blocks-need-request-path-policy",
-      "target": "routing",
+      "source": "notes-on-monitoring-reasoning-models-for-misbehavior-and-the-risks-of-promoting-obfuscation",
+      "target": "where-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-monitoring-reasoning-models-for-misbehavior-and-the-risks-of-promoting-obfuscation",
+      "target": "reasoning-models",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-monitoring-reasoning-models-for-misbehavior-and-the-risks-of-promoting-obfuscation",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-weak-monitor-can-watch-a-strong-model-if-training-never-pressures-the-trace",
+      "target": "optimization-pressure",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-weak-monitor-can-watch-a-strong-model-if-training-never-pressures-the-trace",
+      "target": "chain-of-thought",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

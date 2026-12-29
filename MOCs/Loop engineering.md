@@ -224,6 +224,7 @@
 - [[notes-on-gateadapt-measurement-gated-admission-for-self-modifying-agent-harnesses|GateAdapt: Measurement-Gated Admission for Self-Modifying Agent Harnesses]]
 - [[notes-on-guard-explained-improve-agent-harnesses-without-hiding-regressions|GUARD Explained: Improve Agent Harnesses Without Hiding Regressions]]
 - [[notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research|What makes harness design evaluation distinct from model capability evaluation? · research question answered from AI papers]]
+- [[notes-on-monitoring-reasoning-models-for-misbehavior-and-the-risks-of-promoting-obfuscation|Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation]]
 
 ## Notes
 
@@ -461,6 +462,7 @@
 - [[freshness-is-a-machine-checked-precondition-of-the-write|Freshness is a machine-checked precondition of the write]]
 - [[harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property|Harness evaluation is a conditional, per-pair measurement, not a model property]]
 - [[per-workload-baselines-and-unit-of-work-ratios-separate-runaway-loops-from-busy-days|Per-workload baselines and unit-of-work ratios separate runaway loops from busy days]]
+- [[a-weak-monitor-can-watch-a-strong-model-if-training-never-pressures-the-trace|A weak monitor can watch a strong model, if training never pressures the trace]]
 
 ## Open questions
 

@@ -404,6 +404,7 @@
 - [[notes-on-how-to-evaluate-a-rag-system-retrieval-metrics-generation-metrics-ci-gates|How to Evaluate a RAG System (Retrieval Metrics, Generation Metrics, CI Gates)]]
 - [[notes-on-bayesjudge-uncertainty-aware-bayesian-meta-evaluation-of-human-and-llm-judgments|BayesJudge: Uncertainty-Aware Bayesian Meta-Evaluation of Human and LLM Judgments]]
 - [[notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research|What makes harness design evaluation distinct from model capability evaluation? · research question answered from AI papers]]
+- [[notes-on-monitoring-reasoning-models-for-misbehavior-and-the-risks-of-promoting-obfuscation|Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation]]
 
 ## Notes
 
@@ -843,6 +844,7 @@
 - [[freshness-is-a-machine-checked-precondition-of-the-write|Freshness is a machine-checked precondition of the write]]
 - [[hard-invariants-and-holdout-acceptance-cases-keep-a-gain-over-hurt-gate-honest|Hard invariants and holdout acceptance cases keep a gain-over-hurt gate honest]]
 - [[harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property|Harness evaluation is a conditional, per-pair measurement, not a model property]]
+- [[a-weak-monitor-can-watch-a-strong-model-if-training-never-pressures-the-trace|A weak monitor can watch a strong model, if training never pressures the trace]]
 
 ## Open questions
 
