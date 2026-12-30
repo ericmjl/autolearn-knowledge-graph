@@ -1,0 +1,54 @@
+{
+ "note": "prefill-stage-signals-attribute-failure-before-the-model-writes-it",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1145,
+ "completion_tokens": 875,
+ "reasoning_tokens": 654,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.8,
+ "completion_tokens_all": 875,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "MASPrism",
+   "relation": "uses",
+   "target": "negative log-likelihood",
+   "verdict": "supported",
+   "reason": "Quote says MASPrism uses token-level negative log-likelihood to identify steps."
+  },
+  {
+   "id": 1,
+   "source": "Qwen3-0.6B",
+   "relation": "evaluated_on",
+   "target": "Who&When",
+   "verdict": "supported",
+   "reason": "Quote says Qwen3-0.6B method is evaluated on Who&When subsets."
+  },
+  {
+   "id": 2,
+   "source": "Qwen3-0.6B",
+   "relation": "evaluated_on",
+   "target": "TRAIL",
+   "verdict": "supported",
+   "reason": "Quote says Qwen3-0.6B method is evaluated on TRAIL subsets."
+  },
+  {
+   "id": 3,
+   "source": "Qwen3-0.6B",
+   "relation": "improves_on",
+   "target": "Gemini-2.5-Pro",
+   "verdict": "supported",
+   "reason": "Quote reports relative improvement over Gemini-2.5-Pro on TRAIL."
+  },
+  {
+   "id": 4,
+   "source": "Qwen3-0.6B",
+   "relation": "measured_by",
+   "target": "Top-1",
+   "verdict": "supported",
+   "reason": "Quote reports a 33.41% Top-1 gain, indicating Top-1 measurement."
+  }
+ ]
+}

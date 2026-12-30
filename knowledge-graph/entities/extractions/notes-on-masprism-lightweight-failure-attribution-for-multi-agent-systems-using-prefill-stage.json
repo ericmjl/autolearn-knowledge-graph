@@ -1,0 +1,128 @@
+{
+ "note": "notes-on-masprism-lightweight-failure-attribution-for-multi-agent-systems-using-prefill-stage",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "1f06e9d6ce923ab0",
+ "extracted_at": "2026-12-29T21:07:22-05:00",
+ "prompt_tokens": 1440,
+ "completion_tokens": 2807,
+ "reasoning_tokens": 1831,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 45.4,
+ "completion_tokens_all": 2807,
+ "entities": [
+  {
+   "name": "MASPrism",
+   "type": "Method",
+   "quote": "MASPrism attributes failure in long multi-agent execution traces without decoding"
+  },
+  {
+   "name": "prefill-stage signals",
+   "type": "Concept",
+   "quote": "it mines prefill-stage signals from a small language model"
+  },
+  {
+   "name": "Qwen3-0.6B",
+   "type": "Tool",
+   "quote": "Using Qwen3-0.6B as the SLM, MASPrism achieves the best performance"
+  },
+  {
+   "name": "Gemini-2.5-Pro",
+   "type": "Tool",
+   "quote": "On TRAIL, MASPrism outperforms strong proprietary LLMs including Gemini-2.5-Pro"
+  },
+  {
+   "name": "Who&When-HC",
+   "type": "Dataset",
+   "quote": "improving Top-1 accuracy on Who&When-HC by 33.41% over the best baseline"
+  },
+  {
+   "name": "TRAIL",
+   "type": "Dataset",
+   "quote": "On TRAIL, MASPrism outperforms strong proprietary LLMs including Gemini-2.5-Pro"
+  },
+  {
+   "name": "Top-1 accuracy",
+   "type": "Metric",
+   "quote": "improving Top-1 accuracy on Who&When-HC by 33.41% over the best baseline"
+  },
+  {
+   "name": "single-pass prompting baseline",
+   "type": "Method",
+   "quote": "achieving a 6.69x speedup over the single-pass prompting baseline"
+  }
+ ],
+ "relations": [
+  {
+   "source": "MASPrism",
+   "relation": "uses",
+   "target": "prefill-stage signals",
+   "quote": "MASPrism attributes failure in long multi-agent execution traces without decoding: it mines prefill-stage signals from a small language model",
+   "verifier": "supported",
+   "verifier_reason": "Quote says MASPrism mines prefill-stage signals.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "MASPrism",
+   "relation": "uses",
+   "target": "Qwen3-0.6B",
+   "quote": "Using Qwen3-0.6B as the SLM, MASPrism achieves the best performance on three of the four evaluated subsets",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says \"Using Qwen3-0.6B as the SLM\".",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "MASPrism",
+   "relation": "evaluated_on",
+   "target": "Who&When-HC",
+   "quote": "Using Qwen3-0.6B as the SLM, MASPrism achieves the best performance on three of the four evaluated subsets across Who&When and TRAIL, improving Top-1 accuracy on Who&When-HC by 33.41% over the best baseline",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports performance on Who&When-HC subset."
+  },
+  {
+   "source": "MASPrism",
+   "relation": "evaluated_on",
+   "target": "TRAIL",
+   "quote": "On TRAIL, MASPrism outperforms strong proprietary LLMs including Gemini-2.5-Pro, with up to 89.50% relative improvement",
+   "verifier": "supported",
+   "verifier_reason": "Quote says \"On TRAIL, MASPrism outperforms...\"."
+  },
+  {
+   "source": "MASPrism",
+   "relation": "measured_by",
+   "target": "Top-1 accuracy",
+   "quote": "Using Qwen3-0.6B as the SLM, MASPrism achieves the best performance on three of the four evaluated subsets across Who&When and TRAIL, improving Top-1 accuracy on Who&When-HC by 33.41% over the best baseline",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Top-1 accuracy improvement."
+  },
+  {
+   "source": "MASPrism",
+   "relation": "improves_on",
+   "target": "Gemini-2.5-Pro",
+   "quote": "On TRAIL, MASPrism outperforms strong proprietary LLMs including Gemini-2.5-Pro",
+   "verifier": "supported",
+   "verifier_reason": "Quote says MASPrism outperforms Gemini-2.5-Pro."
+  },
+  {
+   "source": "MASPrism",
+   "relation": "improves_on",
+   "target": "single-pass prompting baseline",
+   "quote": "MASPrism processes each trace in 2.66 seconds on average, achieving a 6.69x speedup over the single-pass prompting baseline",
+   "verifier": "supported",
+   "verifier_reason": "Quote claims 6.69x speedup over the baseline."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

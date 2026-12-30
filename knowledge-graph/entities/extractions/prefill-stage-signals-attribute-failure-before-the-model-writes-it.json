@@ -1,0 +1,120 @@
+{
+ "note": "prefill-stage-signals-attribute-failure-before-the-model-writes-it",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f8051a5c09c807bd",
+ "extracted_at": "2026-12-29T21:07:50-05:00",
+ "prompt_tokens": 1330,
+ "completion_tokens": 4463,
+ "reasoning_tokens": 3528,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 73.2,
+ "completion_tokens_all": 4463,
+ "entities": [
+  {
+   "name": "MASPrism",
+   "type": "Method",
+   "quote": "In the MASPrism source, token-level negative log-likelihood and attention weights from one prefill pass identify symptom-like steps and earlier candidate sources"
+  },
+  {
+   "name": "prefill-stage signals",
+   "type": "Concept",
+   "quote": "prefill-stage signals do it without decoding"
+  },
+  {
+   "name": "Qwen3-0.6B",
+   "type": "Tool",
+   "quote": "With Qwen3-0.6B the method takes the top spot on three of the four evaluated Who&When and TRAIL subsets"
+  },
+  {
+   "name": "Who&When",
+   "type": "Dataset",
+   "quote": "three of the four evaluated Who&When and TRAIL subsets"
+  },
+  {
+   "name": "TRAIL",
+   "type": "Dataset",
+   "quote": "three of the four evaluated Who&When and TRAIL subsets"
+  },
+  {
+   "name": "Gemini-2.5-Pro",
+   "type": "Tool",
+   "quote": "up to 89.50% relative improvement over proprietary LLMs including Gemini-2.5-Pro on TRAIL"
+  },
+  {
+   "name": "single-pass prompting",
+   "type": "Method",
+   "quote": "6.69x faster than single-pass prompting"
+  },
+  {
+   "name": "negative log-likelihood",
+   "type": "Metric",
+   "quote": "token-level negative log-likelihood and attention weights from one prefill pass"
+  },
+  {
+   "name": "Top-1",
+   "type": "Metric",
+   "quote": "a 33.41% Top-1 gain on Who&When-HC over the best baseline"
+  },
+  {
+   "name": "step-level traces",
+   "type": "Concept",
+   "quote": "Instrument long runs with step-level traces"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Qwen3-0.6B",
+   "relation": "evaluated_on",
+   "target": "Who&When",
+   "quote": "With Qwen3-0.6B the method takes the top spot on three of the four evaluated Who&When and TRAIL subsets",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Qwen3-0.6B method is evaluated on Who&When subsets."
+  },
+  {
+   "source": "Qwen3-0.6B",
+   "relation": "evaluated_on",
+   "target": "TRAIL",
+   "quote": "With Qwen3-0.6B the method takes the top spot on three of the four evaluated Who&When and TRAIL subsets",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Qwen3-0.6B method is evaluated on TRAIL subsets."
+  },
+  {
+   "source": "Qwen3-0.6B",
+   "relation": "improves_on",
+   "target": "Gemini-2.5-Pro",
+   "quote": "With Qwen3-0.6B the method takes the top spot on three of the four evaluated Who&When and TRAIL subsets: a 33.41% Top-1 gain on Who&When-HC over the best baseline, up to 89.50% relative improvement over proprietary LLMs including Gemini-2.5-Pro on TRAIL",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports relative improvement over Gemini-2.5-Pro on TRAIL."
+  },
+  {
+   "source": "Qwen3-0.6B",
+   "relation": "measured_by",
+   "target": "Top-1",
+   "quote": "With Qwen3-0.6B the method takes the top spot on three of the four evaluated Who&When and TRAIL subsets: a 33.41% Top-1 gain on Who&When-HC over the best baseline",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports a 33.41% Top-1 gain, indicating Top-1 measurement."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "MASPrism",
+   "relation": "uses",
+   "target": "negative log-likelihood",
+   "quote": "In the MASPrism source, token-level negative log-likelihood and attention weights from one prefill pass identify symptom-like steps and earlier candidate sources",
+   "verifier": "supported",
+   "verifier_reason": "Quote says MASPrism uses token-level negative log-likelihood to identify steps.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

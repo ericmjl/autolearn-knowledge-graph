@@ -67551,6 +67551,72 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "masprism": {
+   "name": "MASPrism",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "prefill-stage-signals": {
+   "name": "prefill-stage signals",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "qwen3-0.6b": {
+   "name": "Qwen3-0.6B",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "who-when-hc": {
+   "name": "Who&When-HC",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "trail": {
+   "name": "TRAIL",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "top-1-accuracy": {
+   "name": "Top-1 accuracy",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "single-pass-prompting-baseline": {
+   "name": "single-pass prompting baseline",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "single-pass-prompting": {
+   "name": "single-pass prompting",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "negative-log-likelihood": {
+   "name": "negative log-likelihood",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "top-1": {
+   "name": "Top-1",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "step-level-traces": {
+   "name": "step-level traces",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -105056,6 +105122,76 @@
    "string": 0.917,
    "cosine": 0.772,
    "note": "notes-on-a-closer-look-at-claim-decomposition",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "MASPrism",
+   "b": "PRISM",
+   "b_id": "prism",
+   "string": 0.769,
+   "cosine": 0.665,
+   "note": "notes-on-masprism-lightweight-failure-attribution-for-multi-agent-systems-using-prefill-stage",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Qwen3-0.6B",
+   "b": "Qwen3 30B",
+   "b_id": "qwen3-30b",
+   "string": 0.842,
+   "cosine": 0.884,
+   "note": "notes-on-masprism-lightweight-failure-attribution-for-multi-agent-systems-using-prefill-stage",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Who&When-HC",
+   "b": "Who&When",
+   "b_id": "who-when",
+   "string": 0.842,
+   "cosine": 0.875,
+   "note": "notes-on-masprism-lightweight-failure-attribution-for-multi-agent-systems-using-prefill-stage",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Top-1 accuracy",
+   "b": "step accuracy",
+   "b_id": "step-accuracy",
+   "string": 0.815,
+   "cosine": 0.782,
+   "note": "notes-on-masprism-lightweight-failure-attribution-for-multi-agent-systems-using-prefill-stage",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "single-pass prompting",
+   "b": "single-pass prompting baseline",
+   "b_id": "single-pass-prompting-baseline",
+   "string": 0.824,
+   "cosine": 0.908,
+   "note": "prefill-stage-signals-attribute-failure-before-the-model-writes-it",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Top-1",
+   "b": "Top-1 accuracy",
+   "b_id": "top-1-accuracy",
+   "string": 0.667,
+   "cosine": 0.865,
+   "note": "prefill-stage-signals-attribute-failure-before-the-model-writes-it",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "step-level traces",
+   "b": "high-level trace patterns",
+   "b_id": "high-level-trace-patterns",
+   "string": 0.75,
+   "cosine": 0.785,
+   "note": "prefill-stage-signals-attribute-failure-before-the-model-writes-it",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

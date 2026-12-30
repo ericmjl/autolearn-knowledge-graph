@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-masprism-lightweight-failure-attribution-for-multi-agent-systems-using-prefill-stage",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1214,
+ "completion_tokens": 774,
+ "reasoning_tokens": 489,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 13.1,
+ "completion_tokens_all": 774,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "MASPrism",
+   "relation": "uses",
+   "target": "prefill-stage signals",
+   "verdict": "supported",
+   "reason": "Quote says MASPrism mines prefill-stage signals."
+  },
+  {
+   "id": 1,
+   "source": "MASPrism",
+   "relation": "uses",
+   "target": "Qwen3-0.6B",
+   "verdict": "supported",
+   "reason": "Quote explicitly says \"Using Qwen3-0.6B as the SLM\"."
+  },
+  {
+   "id": 2,
+   "source": "MASPrism",
+   "relation": "evaluated_on",
+   "target": "Who&When-HC",
+   "verdict": "supported",
+   "reason": "Quote reports performance on Who&When-HC subset."
+  },
+  {
+   "id": 3,
+   "source": "MASPrism",
+   "relation": "evaluated_on",
+   "target": "TRAIL",
+   "verdict": "supported",
+   "reason": "Quote says \"On TRAIL, MASPrism outperforms...\"."
+  },
+  {
+   "id": 4,
+   "source": "MASPrism",
+   "relation": "measured_by",
+   "target": "Top-1 accuracy",
+   "verdict": "supported",
+   "reason": "Quote reports Top-1 accuracy improvement."
+  },
+  {
+   "id": 5,
+   "source": "MASPrism",
+   "relation": "improves_on",
+   "target": "Gemini-2.5-Pro",
+   "verdict": "supported",
+   "reason": "Quote says MASPrism outperforms Gemini-2.5-Pro."
+  },
+  {
+   "id": 6,
+   "source": "MASPrism",
+   "relation": "improves_on",
+   "target": "single-pass prompting baseline",
+   "verdict": "supported",
+   "reason": "Quote claims 6.69x speedup over the baseline."
+  }
+ ]
+}

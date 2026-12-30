@@ -22479,7 +22479,7 @@
   "type": "Concept",
   "quote": "A support gate counts fully supported material claims against total material claims",
   "id": "support-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "coverage-only-fires-when-the-decomposition-behind-it-is-grounded",
@@ -22488,7 +22488,7 @@
   "type": "Concept",
   "quote": "A support gate counts fully supported material claims against total material claims",
   "id": "material-claims",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "coverage-only-fires-when-the-decomposition-behind-it-is-grounded",
@@ -22497,7 +22497,7 @@
   "type": "Metric",
   "quote": "DecompScore, the count of subclaims supported by the original sentence, separates methods",
   "id": "decompscore",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "coverage-only-fires-when-the-decomposition-behind-it-is-grounded",
@@ -22506,7 +22506,7 @@
   "type": "Method",
   "quote": "42.3 for the Russell/neo-Davidsonian approach built from manually atomized examples",
   "id": "russell-neo-davidsonian-approach",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "coverage-only-fires-when-the-decomposition-behind-it-is-grounded",
@@ -22515,7 +22515,7 @@
   "type": "Method",
   "quote": "29.2 for PredPatt",
   "id": "predpatt",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "coverage-only-fires-when-the-decomposition-behind-it-is-grounded",
@@ -22524,7 +22524,7 @@
   "type": "Method",
   "quote": "27.1 for CoNLL-U",
   "id": "conll-u",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "coverage-only-fires-when-the-decomposition-behind-it-is-grounded",
@@ -22533,7 +22533,7 @@
   "type": "Method",
   "quote": "20.0 for the WiCE Claim-Split method",
   "id": "wice-claim-split-method",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "coverage-only-fires-when-the-decomposition-behind-it-is-grounded",
@@ -22542,7 +22542,7 @@
   "type": "Method",
   "quote": "In-context examples drive decomposition more than prompt wording",
   "id": "in-context-examples",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "coverage-only-fires-when-the-decomposition-behind-it-is-grounded",
@@ -22551,7 +22551,7 @@
   "type": "Method",
   "quote": "In-context examples drive decomposition more than prompt wording",
   "id": "prompt-wording",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "coverage-only-fires-when-the-decomposition-behind-it-is-grounded",
@@ -22560,7 +22560,7 @@
   "type": "Concept",
   "quote": "High atomicity and coverage beat high coherence alone",
   "id": "high-atomicity-and-coverage",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "coverage-only-fires-when-the-decomposition-behind-it-is-grounded",
@@ -22569,7 +22569,7 @@
   "type": "Concept",
   "quote": "High atomicity and coverage beat high coherence alone",
   "id": "high-coherence-alone",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "coverage-only-fires-when-the-decomposition-behind-it-is-grounded",
@@ -22578,7 +22578,7 @@
   "type": "Method",
   "quote": "Filtering subclaims that do not cohere with the original claim raises FActScore in 80 of 84 cases",
   "id": "filtering-subclaims-that-do-not-cohere",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "covert-channels-defeat-microvm-isolation-containment-lives-in-placement-and-monitoring",
@@ -46185,7 +46185,7 @@
   "type": "Method",
   "quote": "The R-ND approach (Russell/neo-Davidsonian atomization with manually decomposed in-context examples) attains DecompScore 42.3",
   "id": "r-nd",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-a-closer-look-at-claim-decomposition",
@@ -46221,7 +46221,7 @@
   "type": "Concept",
   "quote": "Methods with higher atomicity and coverage achieve higher DecompScore",
   "id": "atomicity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-a-closer-look-at-claim-decomposition",
@@ -46248,7 +46248,7 @@
   "type": "Concept",
   "quote": "Decomposition introduces measurement error",
   "id": "measurement-error",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-a-closer-look-at-claim-decomposition",
@@ -46257,7 +46257,7 @@
   "type": "Paper",
   "quote": "Notes on: A Closer Look at Claim Decomposition",
   "id": "closer-look-at-claim-decomposition",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-a-closer-look-at-claim-decomposition",
@@ -46266,7 +46266,7 @@
   "type": "Method",
   "quote": "LLM-based decomposition methods differ widely from each other in atomicity, coverage and coherence",
   "id": "llm-based-decomposition-methods",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-a-deep-dive-into-mcp-and-the-future-of-ai-tooling-andreessen-horowitz",
@@ -100296,6 +100296,78 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-masprism-lightweight-failure-attribution-for-multi-agent-systems-using-prefill-stage",
+  "kind": "source-note",
+  "surface": "MASPrism",
+  "type": "Method",
+  "quote": "MASPrism attributes failure in long multi-agent execution traces without decoding",
+  "id": "masprism",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-masprism-lightweight-failure-attribution-for-multi-agent-systems-using-prefill-stage",
+  "kind": "source-note",
+  "surface": "prefill-stage signals",
+  "type": "Concept",
+  "quote": "it mines prefill-stage signals from a small language model",
+  "id": "prefill-stage-signals",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-masprism-lightweight-failure-attribution-for-multi-agent-systems-using-prefill-stage",
+  "kind": "source-note",
+  "surface": "Qwen3-0.6B",
+  "type": "Tool",
+  "quote": "Using Qwen3-0.6B as the SLM, MASPrism achieves the best performance",
+  "id": "qwen3-0.6b",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-masprism-lightweight-failure-attribution-for-multi-agent-systems-using-prefill-stage",
+  "kind": "source-note",
+  "surface": "Gemini-2.5-Pro",
+  "type": "Tool",
+  "quote": "On TRAIL, MASPrism outperforms strong proprietary LLMs including Gemini-2.5-Pro",
+  "id": "gemini-2.5-pro",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-masprism-lightweight-failure-attribution-for-multi-agent-systems-using-prefill-stage",
+  "kind": "source-note",
+  "surface": "Who&When-HC",
+  "type": "Dataset",
+  "quote": "improving Top-1 accuracy on Who&When-HC by 33.41% over the best baseline",
+  "id": "who-when-hc",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-masprism-lightweight-failure-attribution-for-multi-agent-systems-using-prefill-stage",
+  "kind": "source-note",
+  "surface": "TRAIL",
+  "type": "Dataset",
+  "quote": "On TRAIL, MASPrism outperforms strong proprietary LLMs including Gemini-2.5-Pro",
+  "id": "trail",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-masprism-lightweight-failure-attribution-for-multi-agent-systems-using-prefill-stage",
+  "kind": "source-note",
+  "surface": "Top-1 accuracy",
+  "type": "Metric",
+  "quote": "improving Top-1 accuracy on Who&When-HC by 33.41% over the best baseline",
+  "id": "top-1-accuracy",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-masprism-lightweight-failure-attribution-for-multi-agent-systems-using-prefill-stage",
+  "kind": "source-note",
+  "surface": "single-pass prompting baseline",
+  "type": "Method",
+  "quote": "achieving a 6.69x speedup over the single-pass prompting baseline",
+  "id": "single-pass-prompting-baseline",
+  "how": "new"
+ },
+ {
   "note": "notes-on-mastering-rag-8-failure-modes-to-evaluate-before-going-to-production-splunk",
   "kind": "source-note",
   "surface": "RAG",
@@ -144736,6 +144808,96 @@
   "quote": "Predictable arrivals inside the expiry window turn pre-warming into a free startup path",
   "id": "predictable-arrivals",
   "how": "alias"
+ },
+ {
+  "note": "prefill-stage-signals-attribute-failure-before-the-model-writes-it",
+  "kind": "evergreen",
+  "surface": "MASPrism",
+  "type": "Method",
+  "quote": "In the MASPrism source, token-level negative log-likelihood and attention weights from one prefill pass identify symptom-like steps and earlier candidate sources",
+  "id": "masprism",
+  "how": "alias"
+ },
+ {
+  "note": "prefill-stage-signals-attribute-failure-before-the-model-writes-it",
+  "kind": "evergreen",
+  "surface": "prefill-stage signals",
+  "type": "Concept",
+  "quote": "prefill-stage signals do it without decoding",
+  "id": "prefill-stage-signals",
+  "how": "alias"
+ },
+ {
+  "note": "prefill-stage-signals-attribute-failure-before-the-model-writes-it",
+  "kind": "evergreen",
+  "surface": "Qwen3-0.6B",
+  "type": "Tool",
+  "quote": "With Qwen3-0.6B the method takes the top spot on three of the four evaluated Who&When and TRAIL subsets",
+  "id": "qwen3-0.6b",
+  "how": "alias"
+ },
+ {
+  "note": "prefill-stage-signals-attribute-failure-before-the-model-writes-it",
+  "kind": "evergreen",
+  "surface": "Who&When",
+  "type": "Dataset",
+  "quote": "three of the four evaluated Who&When and TRAIL subsets",
+  "id": "who-when",
+  "how": "alias"
+ },
+ {
+  "note": "prefill-stage-signals-attribute-failure-before-the-model-writes-it",
+  "kind": "evergreen",
+  "surface": "TRAIL",
+  "type": "Dataset",
+  "quote": "three of the four evaluated Who&When and TRAIL subsets",
+  "id": "trail",
+  "how": "alias"
+ },
+ {
+  "note": "prefill-stage-signals-attribute-failure-before-the-model-writes-it",
+  "kind": "evergreen",
+  "surface": "Gemini-2.5-Pro",
+  "type": "Tool",
+  "quote": "up to 89.50% relative improvement over proprietary LLMs including Gemini-2.5-Pro on TRAIL",
+  "id": "gemini-2.5-pro",
+  "how": "alias"
+ },
+ {
+  "note": "prefill-stage-signals-attribute-failure-before-the-model-writes-it",
+  "kind": "evergreen",
+  "surface": "single-pass prompting",
+  "type": "Method",
+  "quote": "6.69x faster than single-pass prompting",
+  "id": "single-pass-prompting",
+  "how": "new"
+ },
+ {
+  "note": "prefill-stage-signals-attribute-failure-before-the-model-writes-it",
+  "kind": "evergreen",
+  "surface": "negative log-likelihood",
+  "type": "Metric",
+  "quote": "token-level negative log-likelihood and attention weights from one prefill pass",
+  "id": "negative-log-likelihood",
+  "how": "new"
+ },
+ {
+  "note": "prefill-stage-signals-attribute-failure-before-the-model-writes-it",
+  "kind": "evergreen",
+  "surface": "Top-1",
+  "type": "Metric",
+  "quote": "a 33.41% Top-1 gain on Who&When-HC over the best baseline",
+  "id": "top-1",
+  "how": "new"
+ },
+ {
+  "note": "prefill-stage-signals-attribute-failure-before-the-model-writes-it",
+  "kind": "evergreen",
+  "surface": "step-level traces",
+  "type": "Concept",
+  "quote": "Instrument long runs with step-level traces",
+  "id": "step-level-traces",
+  "how": "new"
  },
  {
   "note": "prefix-level-trust-tracking-locates-the-onset-seam-where-step-local-signals-cannot",
