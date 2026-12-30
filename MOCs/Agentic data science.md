@@ -54,6 +54,7 @@ Agents that do data analysis and exploration: notebooks, dataframes, SQL, plotti
 - [[notes-on-a-closer-look-at-claim-decomposition|A Closer Look at Claim Decomposition]]
 - [[notes-on-diagnosing-and-mitigating-context-rot-in-long-horizon-search|Diagnosing and Mitigating Context Rot in Long-horizon Search]]
 - [[notes-on-root-cause-attribution-is-a-search-problem-continual-search-for-long-horizon-agent|Root-Cause Attribution Is a Search Problem: Continual Search for Long-Horizon Agent Failures]]
+- [[notes-on-github-cameraphp-interactive-contradiction-resolution-lab-a-deterministic-laboratory-for|GitHub - cameraphp/interactive-contradiction-resolution-lab: A deterministic laboratory for detecting, classifying, and resolving contradictions in LLM-maintained knowledge bases, with human approval gates, auditable diffs, hash-chained logs, prompt-injection tests, and regression linting.]]
 
 ## Notes
 
@@ -85,6 +86,7 @@ Agents that do data analysis and exploration: notebooks, dataframes, SQL, plotti
 - [[clustered-production-traces-and-expected-behavior-labels-feed-the-golden-set|Clustered production traces and expected-behavior labels feed the golden set]]
 - [[a-semantic-check-beside-a-mad-baseline-catches-drift-shape-watch-misses|A semantic check beside a MAD baseline catches drift shape-watch misses]]
 - [[coverage-only-fires-when-the-decomposition-behind-it-is-grounded|Coverage only fires when the decomposition behind it is grounded]]
+- [[unresolved-wiki-contradictions-close-through-exact-human-approved-diffs-and-regression|Unresolved wiki contradictions close through exact human-approved diffs and regression lint]]
 
 ## Open questions
 

@@ -870,6 +870,7 @@
 - [[position-bias-in-debate-appears-only-when-debaters-differ-in-temperature|Position bias in debate appears only when debaters differ in temperature]]
 - [[oracle-label-budgets-follow-the-square-root-law-not-a-fixed-quota|Oracle label budgets follow the square-root law, not a fixed quota]]
 - [[safety-critical-sufficiency-gates-are-proved-by-refusal-behavior-not-citations|Safety-critical sufficiency gates are proved by refusal behavior, not citations]]
+- [[unresolved-wiki-contradictions-close-through-exact-human-approved-diffs-and-regression|Unresolved wiki contradictions close through exact human-approved diffs and regression lint]]
 
 ## Open questions
 

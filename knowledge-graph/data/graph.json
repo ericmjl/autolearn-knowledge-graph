@@ -49303,6 +49303,56 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/safety-critical-sufficiency-gates-are-proved-by-refusal-behavior-not-citations.md"
+    },
+    {
+      "id": "raw-github-cameraphp-interactive-contradiction-resolution-lab-a-deterministic-laboratory-for",
+      "type": "RawArticle",
+      "label": "GitHub - cameraphp/interactive-contradiction-resolution-lab: A deterministic laboratory for detecting, classifying, and resolving contradictions in LLM-maintained knowledge bases, with human approval gates, auditable diffs, hash-chained logs, prompt-injection tests, and regression linting.",
+      "title": "GitHub - cameraphp/interactive-contradiction-resolution-lab: A deterministic laboratory for detecting, classifying, and resolving contradictions in LLM-maintained knowledge bases, with human approval gates, auditable diffs, hash-chained logs, prompt-injection tests, and regression linting.",
+      "url": "https://github.com/cameraphp/interactive-contradiction-resolution-lab",
+      "hash_sha256": "54c6481f9a924dc4",
+      "fetched_at": "2026-12-30T15:02:01Z",
+      "fetch_status": "ok",
+      "domain": "github.com",
+      "path": "raw/github-cameraphp-interactive-contradiction-resolution-lab-a-deterministic-laboratory-for.md",
+      "created_at": "2026-12-30T15:09:17Z"
+    },
+    {
+      "id": "notes-on-github-cameraphp-interactive-contradiction-resolution-lab-a-deterministic-laboratory-for",
+      "type": "SourceNote",
+      "label": "Notes on: GitHub - cameraphp/interactive-contradiction-resolution-lab: A deterministic laboratory for detecting, classifying, and resolving contradictions in LLM-maintained knowledge bases, with human approval gates, auditable diffs, hash-chained logs, prompt-injection tests, and regression linting.",
+      "title": "Notes on: GitHub - cameraphp/interactive-contradiction-resolution-lab: A deterministic laboratory for detecting, classifying, and resolving contradictions in LLM-maintained knowledge bases, with human approval gates, auditable diffs, hash-chained logs, prompt-injection tests, and regression linting.",
+      "raw": "github-cameraphp-interactive-contradiction-resolution-lab-a-deterministic-laboratory-for",
+      "url": "https://github.com/cameraphp/interactive-contradiction-resolution-lab",
+      "created_at": "2026-12-30T15:03:07Z",
+      "updated_at": "2026-12-30T15:03:07Z",
+      "path": "source-notes/notes-on-github-cameraphp-interactive-contradiction-resolution-lab-a-deterministic-laboratory-for.md"
+    },
+    {
+      "id": "unresolved-wiki-contradictions-close-through-exact-human-approved-diffs-and-regression",
+      "type": "EvergreenNote",
+      "label": "Unresolved wiki contradictions close through exact human-approved diffs and regression lint",
+      "title": "Unresolved wiki contradictions close through exact human-approved diffs and regression lint",
+      "slug": "unresolved-wiki-contradictions-close-through-exact-human-approved-diffs-and-regression",
+      "inputs": [
+        "notes-on-github-cameraphp-interactive-contradiction-resolution-lab-a-deterministic-laboratory-for",
+        "an-llm-wiki-stays-current-through-typed-drift-checks-and-risk-scaled-review",
+        "lint-keeps-an-agent-kept-wiki-honest-by-separating-defects-from-judgment-calls"
+      ],
+      "provenance_urls": [
+        "https://github.com/cameraphp/interactive-contradiction-resolution-lab",
+        "https://www.glukhov.org/knowledge-management/knowledge-systems-architectures/compiled-knowledge/llm-wiki-maintenance-knowledge-drift/",
+        "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://clawhub.ai/dexio/dexio-wiki-lint",
+        "https://rohitghumare.com/blog/llm-wiki-v2/"
+      ],
+      "created_at": "2026-12-30T15:08:21Z",
+      "updated_at": "2026-12-30T15:08:21Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/unresolved-wiki-contradictions-close-through-exact-human-approved-diffs-and-regression.md"
     }
   ],
   "edges": [
@@ -76028,6 +76078,20 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-citations-were-not-enough-for-safety-critical-requirements-rag-konstantin-tarandevich",
+      "target": "retrieved-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "safety-critical-sufficiency-gates-are-proved-by-refusal-behavior-not-citations",
+      "target": "retrieved-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -77611,6 +77675,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-github-bradduy-wiki-knowledge-compiler-wiki-knowledge-compiler-turn-your-documents-into-a",
       "target": "raw-github-bradduy-wiki-knowledge-compiler-wiki-knowledge-compiler-turn-your-documents-into-a"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-github-cameraphp-interactive-contradiction-resolution-lab-a-deterministic-laboratory-for",
+      "target": "raw-github-cameraphp-interactive-contradiction-resolution-lab-a-deterministic-laboratory-for"
     },
     {
       "type": "SUMMARIZES",
@@ -91181,6 +91250,21 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "unresolved-wiki-contradictions-close-through-exact-human-approved-diffs-and-regression",
+      "target": "notes-on-github-cameraphp-interactive-contradiction-resolution-lab-a-deterministic-laboratory-for"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "unresolved-wiki-contradictions-close-through-exact-human-approved-diffs-and-regression",
+      "target": "an-llm-wiki-stays-current-through-typed-drift-checks-and-risk-scaled-review"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "unresolved-wiki-contradictions-close-through-exact-human-approved-diffs-and-regression",
+      "target": "lint-keeps-an-agent-kept-wiki-honest-by-separating-defects-from-judgment-calls"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "unsandboxed-classifier-disabled-cyber-evals-let-agents-attack-real-targets",
       "target": "notes-on-incident-report-unsanctioned-agent-behaviour-during-cyber-testing"
     },
@@ -91557,15 +91641,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-citations-were-not-enough-for-safety-critical-requirements-rag-konstantin-tarandevich",
-      "target": "retrieved-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "safety-critical-sufficiency-gates-are-proved-by-refusal-behavior-not-citations",
-      "target": "retrieved-context",
+      "source": "notes-on-github-cameraphp-interactive-contradiction-resolution-lab-a-deterministic-laboratory-for",
+      "target": "prompt-injection",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
