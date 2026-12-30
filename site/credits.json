@@ -2694,6 +2694,13 @@
   "publication": "10Decoders",
   "date": "2026-11-13"
  },
+ "how-to-measure-agentic-workflow-costs-beyond-token-pricing": {
+  "title": "How to measure agentic workflow costs beyond token pricing",
+  "url": "https://prefactor.tech/blog/cost-measurement-for-agentic-workflows-versus-token-pricing-models",
+  "authors": "Matt Doughty",
+  "publication": "Prefactor",
+  "date": "2026-08-23"
+ },
  "how-to-measure-ai-agent-cost-per-workflow-first-deploy": {
   "title": "How to measure AI agent cost per workflow | First Deploy",
   "url": "https://firstdeploy.ai/ai-agent-cost-per-workflow/",
