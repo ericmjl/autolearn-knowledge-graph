@@ -4129,6 +4129,13 @@
   "publication": "AgentPatterns.ai",
   "date": "2026-08-05"
  },
+ "polished-but-unresolved-identifying-late-stage-pressure-states-in-long-horizon-tool-use": {
+  "title": "Polished but Unresolved: Identifying Late-Stage Pressure States in Long-Horizon Tool-Use Agents",
+  "url": "https://arxiv.org/html/2609.00823",
+  "authors": "Email chen, Yiliu, Sjz",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "pre-warm-sandboxes-openai-api": {
   "title": "Pre-warm sandboxes | OpenAI API",
   "url": "https://developers.openai.com/api/docs/guides/agents-api/environments/prewarmed",
