@@ -5088,6 +5088,13 @@
   "publication": "SysLabs | Xenlabs Services LLP",
   "date": "2026-10-02"
  },
+ "task-ambiguity-in-humans-and-language-models": {
+  "title": "Task Ambiguity in Humans and Language Models",
+  "url": "https://arxiv.org/abs/2212.10711",
+  "authors": "Tamkin, Alex, Handa, Kunal, Shrestha, Avash, Goodman, Noah",
+  "publication": "arXiv.org",
+  "date": "2022-12-20"
+ },
  "task-specific-llm-evals-that-do-don-t-work": {
   "title": "Task-Specific LLM Evals that Do & Don't Work",
   "url": "https://eugeneyan.com/writing/evals/",
