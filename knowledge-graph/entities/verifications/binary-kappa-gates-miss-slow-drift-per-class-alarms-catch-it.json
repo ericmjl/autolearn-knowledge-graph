@@ -1,0 +1,78 @@
+{
+ "note": "binary-kappa-gates-miss-slow-drift-per-class-alarms-catch-it",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1165,
+ "completion_tokens": 1321,
+ "reasoning_tokens": 991,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 22.2,
+ "completion_tokens_all": 1321,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "slow calibration drift",
+   "relation": "part_of",
+   "target": "binary kappa gate",
+   "verdict": "co_mention",
+   "reason": "Drift is described as hidden inside the gate, not as a component of it."
+  },
+  {
+   "id": 1,
+   "source": "per-class alarms",
+   "relation": "improves_on",
+   "target": "binary kappa gate",
+   "verdict": "co_mention",
+   "reason": "Per-class alarms are called the fix, but not explicitly better than the gate."
+  },
+  {
+   "id": 2,
+   "source": "weekly gate",
+   "relation": "measured_by",
+   "target": "Cohen's kappa",
+   "verdict": "supported",
+   "reason": "The gate treats judges below 0.7 Cohen's kappa as broken."
+  },
+  {
+   "id": 3,
+   "source": "weekly gate",
+   "relation": "uses",
+   "target": "200 labeled traces",
+   "verdict": "supported",
+   "reason": "The audit runs 200 labeled traces per rubric each week."
+  },
+  {
+   "id": 4,
+   "source": "marginal label mix",
+   "relation": "part_of",
+   "target": "calibration set",
+   "verdict": "supported",
+   "reason": "The marginal label mix is identified as being in the calibration set."
+  },
+  {
+   "id": 5,
+   "source": "Wilson confidence intervals",
+   "relation": "depends_on",
+   "target": "per-class precision",
+   "verdict": "supported",
+   "reason": "Wilson confidence intervals are computed on per-class precision."
+  },
+  {
+   "id": 6,
+   "source": "per-class alarms",
+   "relation": "part_of",
+   "target": "between-week tripwire",
+   "verdict": "supported",
+   "reason": "Per-class alarms are added as part of the between-week tripwire."
+  },
+  {
+   "id": 7,
+   "source": "rolling window",
+   "relation": "part_of",
+   "target": "between-week tripwire",
+   "verdict": "supported",
+   "reason": "The rolling window is added as part of the between-week tripwire."
+  }
+ ]
+}

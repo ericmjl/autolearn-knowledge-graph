@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-why-cohen-s-kappa-drifts-week-to-week-and-what-to-do-about-it",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1010,
+ "completion_tokens": 1279,
+ "reasoning_tokens": 1031,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 38.3,
+ "completion_tokens_all": 1279,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "kappa",
+   "relation": "depends_on",
+   "target": "Pe",
+   "verdict": "supported",
+   "reason": "Quote says kappa's week-to-week movement comes from Pe."
+  },
+  {
+   "id": 1,
+   "source": "Pe",
+   "relation": "depends_on",
+   "target": "calibration set",
+   "verdict": "supported",
+   "reason": "Quote explicitly says Pe depends on label mix in calibration set."
+  },
+  {
+   "id": 2,
+   "source": "LLM-as-judge",
+   "relation": "uses",
+   "target": "calibration set",
+   "verdict": "co_mention",
+   "reason": "Only noun phrase \"an LLM-as-judge calibration set\"; no use asserted."
+  },
+  {
+   "id": 3,
+   "source": "rolling 4-week window",
+   "relation": "uses",
+   "target": "calibration set",
+   "verdict": "co_mention",
+   "reason": "Calibration set is sampled over the window; window does not use it."
+  },
+  {
+   "id": 4,
+   "source": "per-class precision",
+   "relation": "uses",
+   "target": "Wilson intervals",
+   "verdict": "supported",
+   "reason": "Wilson confidence intervals are put around per-class precision."
+  },
+  {
+   "id": 5,
+   "source": "marginal label distribution shifts",
+   "relation": "contrasts_with",
+   "target": "labeller behavior",
+   "verdict": "supported",
+   "reason": "Quote contrasts marginal label distribution shifts with labeller behavior."
+  }
+ ]
+}

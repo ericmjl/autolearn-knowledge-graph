@@ -14742,6 +14742,114 @@
   "how": "alias"
  },
  {
+  "note": "binary-kappa-gates-miss-slow-drift-per-class-alarms-catch-it",
+  "kind": "evergreen",
+  "surface": "slow calibration drift",
+  "type": "Concept",
+  "quote": "Slow calibration drift hides inside a binary kappa gate, and per-class alarms are the fix.",
+  "id": "slow-calibration-drift",
+  "how": "new"
+ },
+ {
+  "note": "binary-kappa-gates-miss-slow-drift-per-class-alarms-catch-it",
+  "kind": "evergreen",
+  "surface": "binary kappa gate",
+  "type": "Concept",
+  "quote": "Slow calibration drift hides inside a binary kappa gate, and per-class alarms are the fix.",
+  "id": "binary-kappa-gate",
+  "how": "new"
+ },
+ {
+  "note": "binary-kappa-gates-miss-slow-drift-per-class-alarms-catch-it",
+  "kind": "evergreen",
+  "surface": "per-class alarms",
+  "type": "Method",
+  "quote": "Slow calibration drift hides inside a binary kappa gate, and per-class alarms are the fix.",
+  "id": "per-class-alarms",
+  "how": "new"
+ },
+ {
+  "note": "binary-kappa-gates-miss-slow-drift-per-class-alarms-catch-it",
+  "kind": "evergreen",
+  "surface": "Cohen's kappa",
+  "type": "Metric",
+  "quote": "the audit runs 200 labeled traces per rubric each week and treats any judge below 0.7 Cohen's kappa as broken",
+  "id": "cohen-s-kappa",
+  "how": "alias"
+ },
+ {
+  "note": "binary-kappa-gates-miss-slow-drift-per-class-alarms-catch-it",
+  "kind": "evergreen",
+  "surface": "weekly gate",
+  "type": "Concept",
+  "quote": "In the weekly gate note, the audit runs 200 labeled traces per rubric each week and treats any judge below 0.7 Cohen's kappa as broken.",
+  "id": "weekly-gate",
+  "how": "new"
+ },
+ {
+  "note": "binary-kappa-gates-miss-slow-drift-per-class-alarms-catch-it",
+  "kind": "evergreen",
+  "surface": "200 labeled traces",
+  "type": "Dataset",
+  "quote": "the audit runs 200 labeled traces per rubric each week and treats any judge below 0.7 Cohen's kappa as broken",
+  "id": "200-labeled-traces",
+  "how": "new"
+ },
+ {
+  "note": "binary-kappa-gates-miss-slow-drift-per-class-alarms-catch-it",
+  "kind": "evergreen",
+  "surface": "marginal label mix",
+  "type": "Concept",
+  "quote": "the usual cause of a kappa move with unchanged labellers is the marginal label mix in the calibration set",
+  "id": "marginal-label-mix",
+  "how": "new"
+ },
+ {
+  "note": "binary-kappa-gates-miss-slow-drift-per-class-alarms-catch-it",
+  "kind": "evergreen",
+  "surface": "calibration set",
+  "type": "Dataset",
+  "quote": "the usual cause of a kappa move with unchanged labellers is the marginal label mix in the calibration set",
+  "id": "calibration-set",
+  "how": "alias"
+ },
+ {
+  "note": "binary-kappa-gates-miss-slow-drift-per-class-alarms-catch-it",
+  "kind": "evergreen",
+  "surface": "Wilson confidence intervals",
+  "type": "Method",
+  "quote": "Wilson confidence intervals on per-class precision when the set holds under 100 traces",
+  "id": "wilson-confidence-intervals",
+  "how": "new"
+ },
+ {
+  "note": "binary-kappa-gates-miss-slow-drift-per-class-alarms-catch-it",
+  "kind": "evergreen",
+  "surface": "per-class precision",
+  "type": "Metric",
+  "quote": "Wilson confidence intervals on per-class precision when the set holds under 100 traces",
+  "id": "per-class-precision",
+  "how": "new"
+ },
+ {
+  "note": "binary-kappa-gates-miss-slow-drift-per-class-alarms-catch-it",
+  "kind": "evergreen",
+  "surface": "rolling window",
+  "type": "Method",
+  "quote": "add per-class alarms and the rolling window as the between-week tripwire",
+  "id": "rolling-window",
+  "how": "new"
+ },
+ {
+  "note": "binary-kappa-gates-miss-slow-drift-per-class-alarms-catch-it",
+  "kind": "evergreen",
+  "surface": "between-week tripwire",
+  "type": "Concept",
+  "quote": "add per-class alarms and the rolling window as the between-week tripwire",
+  "id": "between-week-tripwire",
+  "how": "new"
+ },
+ {
   "note": "binary-rubrics-do-not-exempt-judges-from-self-preference-bias",
   "kind": "evergreen",
   "surface": "self-preference bias",
@@ -87855,7 +87963,7 @@
   "type": "Organization",
   "quote": "Zenodo documented a regression in Claude Opus 4.6 where the model returned zero-byte responses in 900 of 900 test cases.",
   "id": "zenodo",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-detect-silent-failures-in-ai-agent-responses",
@@ -87873,7 +87981,7 @@
   "type": "Concept",
   "quote": "At Prefactor, validation checks each span against the activity schema for the task, scores the result, and writes the outcome to the audit trail.",
   "id": "activity-schema",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-detect-silent-failures-in-ai-agent-responses",
@@ -87891,7 +87999,7 @@
   "type": "Concept",
   "quote": "Score distribution shifts reveal regressions that per-span checks miss.",
   "id": "score-distribution-shifts",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-detect-silent-failures-in-ai-agent-responses",
@@ -87909,7 +88017,7 @@
   "type": "Concept",
   "quote": "Zero-byte responses with a completed span are failures, not successes.",
   "id": "zero-byte-responses",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-detect-silent-failures-in-ai-agent-responses",
@@ -87918,7 +88026,7 @@
   "type": "Method",
   "quote": "Instrumentation at each step boundary isolates where failures originate.",
   "id": "instrumentation-at-each-step-boundary",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai",
@@ -138249,6 +138357,87 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-why-cohen-s-kappa-drifts-week-to-week-and-what-to-do-about-it",
+  "kind": "source-note",
+  "surface": "kappa",
+  "type": "Metric",
+  "quote": "Whether kappas moves week to week comes from Pe",
+  "id": "kappa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-why-cohen-s-kappa-drifts-week-to-week-and-what-to-do-about-it",
+  "kind": "source-note",
+  "surface": "Pe",
+  "type": "Metric",
+  "quote": "Whether kappas moves week to week comes from Pe, the expected agreement by chance",
+  "id": "pe",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-why-cohen-s-kappa-drifts-week-to-week-and-what-to-do-about-it",
+  "kind": "source-note",
+  "surface": "calibration set",
+  "type": "Dataset",
+  "quote": "the label mix in the calibration set",
+  "id": "calibration-set",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-why-cohen-s-kappa-drifts-week-to-week-and-what-to-do-about-it",
+  "kind": "source-note",
+  "surface": "LLM-as-judge",
+  "type": "Method",
+  "quote": "an LLM-as-judge calibration set",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-why-cohen-s-kappa-drifts-week-to-week-and-what-to-do-about-it",
+  "kind": "source-note",
+  "surface": "rolling 4-week window",
+  "type": "Method",
+  "quote": "Sample the calibration set over a rolling 4-week window",
+  "id": "rolling-4-week-window",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-why-cohen-s-kappa-drifts-week-to-week-and-what-to-do-about-it",
+  "kind": "source-note",
+  "surface": "per-class precision",
+  "type": "Metric",
+  "quote": "put Wilson confidence intervals around per-class precision",
+  "id": "per-class-precision",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-why-cohen-s-kappa-drifts-week-to-week-and-what-to-do-about-it",
+  "kind": "source-note",
+  "surface": "Wilson intervals",
+  "type": "Method",
+  "quote": "put Wilson confidence intervals around per-class precision",
+  "id": "wilson-interval",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-why-cohen-s-kappa-drifts-week-to-week-and-what-to-do-about-it",
+  "kind": "source-note",
+  "surface": "marginal label distribution shifts",
+  "type": "Concept",
+  "quote": "marginal label distribution shifts, not labeller behavior, is usually the cause",
+  "id": "marginal-label-distribution-shifts",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-why-cohen-s-kappa-drifts-week-to-week-and-what-to-do-about-it",
+  "kind": "source-note",
+  "surface": "labeller behavior",
+  "type": "Concept",
+  "quote": "marginal label distribution shifts, not labeller behavior, is usually the cause",
+  "id": "labeller-behavior",
+  "how": "new"
+ },
+ {
   "note": "notes-on-why-did-your-llm-golden-dataset-go-stale-a-maintenance-and-sampling-workflow",
   "kind": "source-note",
   "surface": "golden set",
@@ -161682,7 +161871,7 @@
   "type": "Method",
   "quote": "Span-level output validation turns silent failures into visible anomalies that a completed span hides.",
   "id": "span-level-output-validation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "span-level-output-validation-turns-silent-failures-into-visible-anomalies",
@@ -161718,7 +161907,7 @@
   "type": "Method",
   "quote": "Schema conformance asks whether required fields exist with the right types before the next step runs.",
   "id": "schema-conformance",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "span-level-output-validation-turns-silent-failures-into-visible-anomalies",
@@ -161727,7 +161916,7 @@
   "type": "Concept",
   "quote": "Semantic plausibility comes later, via a scoring layer such as a secondary model call or a rule-based check against the task's constraints.",
   "id": "semantic-plausibility",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "span-level-output-validation-turns-silent-failures-into-visible-anomalies",
@@ -161745,7 +161934,7 @@
   "type": "Method",
   "quote": "Distribution tracking catches what per-span checks miss.",
   "id": "distribution-tracking",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "span-level-output-validation-turns-silent-failures-into-visible-anomalies",
@@ -161763,7 +161952,7 @@
   "type": "Concept",
   "quote": "Silent tool failures run 3% to 15% of the time in production agents",
   "id": "silent-tool-failures",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "span-level-output-validation-turns-silent-failures-into-visible-anomalies",
@@ -161772,7 +161961,7 @@
   "type": "Concept",
   "quote": "token counts and content length trip on HTTP 200 success",
   "id": "token-counts-and-content-length",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability",

@@ -1,0 +1,155 @@
+{
+ "note": "binary-kappa-gates-miss-slow-drift-per-class-alarms-catch-it",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ef87910260760fea",
+ "extracted_at": "2026-12-30T15:09:05-05:00",
+ "prompt_tokens": 1330,
+ "completion_tokens": 5258,
+ "reasoning_tokens": 4086,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 149.3,
+ "completion_tokens_all": 5258,
+ "entities": [
+  {
+   "name": "slow calibration drift",
+   "type": "Concept",
+   "quote": "Slow calibration drift hides inside a binary kappa gate, and per-class alarms are the fix."
+  },
+  {
+   "name": "binary kappa gate",
+   "type": "Concept",
+   "quote": "Slow calibration drift hides inside a binary kappa gate, and per-class alarms are the fix."
+  },
+  {
+   "name": "per-class alarms",
+   "type": "Method",
+   "quote": "Slow calibration drift hides inside a binary kappa gate, and per-class alarms are the fix."
+  },
+  {
+   "name": "Cohen's kappa",
+   "type": "Metric",
+   "quote": "the audit runs 200 labeled traces per rubric each week and treats any judge below 0.7 Cohen's kappa as broken"
+  },
+  {
+   "name": "weekly gate",
+   "type": "Concept",
+   "quote": "In the weekly gate note, the audit runs 200 labeled traces per rubric each week and treats any judge below 0.7 Cohen's kappa as broken."
+  },
+  {
+   "name": "200 labeled traces",
+   "type": "Dataset",
+   "quote": "the audit runs 200 labeled traces per rubric each week and treats any judge below 0.7 Cohen's kappa as broken"
+  },
+  {
+   "name": "marginal label mix",
+   "type": "Concept",
+   "quote": "the usual cause of a kappa move with unchanged labellers is the marginal label mix in the calibration set"
+  },
+  {
+   "name": "calibration set",
+   "type": "Dataset",
+   "quote": "the usual cause of a kappa move with unchanged labellers is the marginal label mix in the calibration set"
+  },
+  {
+   "name": "Wilson confidence intervals",
+   "type": "Method",
+   "quote": "Wilson confidence intervals on per-class precision when the set holds under 100 traces"
+  },
+  {
+   "name": "per-class precision",
+   "type": "Metric",
+   "quote": "Wilson confidence intervals on per-class precision when the set holds under 100 traces"
+  },
+  {
+   "name": "rolling window",
+   "type": "Method",
+   "quote": "add per-class alarms and the rolling window as the between-week tripwire"
+  },
+  {
+   "name": "between-week tripwire",
+   "type": "Concept",
+   "quote": "add per-class alarms and the rolling window as the between-week tripwire"
+  }
+ ],
+ "relations": [
+  {
+   "source": "weekly gate",
+   "relation": "measured_by",
+   "target": "Cohen's kappa",
+   "quote": "In the weekly gate note, the audit runs 200 labeled traces per rubric each week and treats any judge below 0.7 Cohen's kappa as broken.",
+   "verifier": "supported",
+   "verifier_reason": "The gate treats judges below 0.7 Cohen's kappa as broken."
+  },
+  {
+   "source": "weekly gate",
+   "relation": "uses",
+   "target": "200 labeled traces",
+   "quote": "In the weekly gate note, the audit runs 200 labeled traces per rubric each week and treats any judge below 0.7 Cohen's kappa as broken.",
+   "verifier": "supported",
+   "verifier_reason": "The audit runs 200 labeled traces per rubric each week.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "marginal label mix",
+   "relation": "part_of",
+   "target": "calibration set",
+   "quote": "the usual cause of a kappa move with unchanged labellers is the marginal label mix in the calibration set",
+   "verifier": "supported",
+   "verifier_reason": "The marginal label mix is identified as being in the calibration set."
+  },
+  {
+   "source": "Wilson confidence intervals",
+   "relation": "depends_on",
+   "target": "per-class precision",
+   "quote": "Wilson confidence intervals on per-class precision when the set holds under 100 traces",
+   "verifier": "supported",
+   "verifier_reason": "Wilson confidence intervals are computed on per-class precision."
+  },
+  {
+   "source": "per-class alarms",
+   "relation": "part_of",
+   "target": "between-week tripwire",
+   "quote": "add per-class alarms and the rolling window as the between-week tripwire",
+   "verifier": "supported",
+   "verifier_reason": "Per-class alarms are added as part of the between-week tripwire."
+  },
+  {
+   "source": "rolling window",
+   "relation": "part_of",
+   "target": "between-week tripwire",
+   "quote": "add per-class alarms and the rolling window as the between-week tripwire",
+   "verifier": "supported",
+   "verifier_reason": "The rolling window is added as part of the between-week tripwire."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "slow calibration drift",
+   "relation": "part_of",
+   "target": "binary kappa gate",
+   "quote": "Slow calibration drift hides inside a binary kappa gate, and per-class alarms are the fix.",
+   "verifier": "co_mention",
+   "verifier_reason": "Drift is described as hidden inside the gate, not as a component of it."
+  },
+  {
+   "source": "per-class alarms",
+   "relation": "improves_on",
+   "target": "binary kappa gate",
+   "quote": "Slow calibration drift hides inside a binary kappa gate, and per-class alarms are the fix.",
+   "verifier": "co_mention",
+   "verifier_reason": "Per-class alarms are called the fix, but not explicitly better than the gate."
+  }
+ ]
+}

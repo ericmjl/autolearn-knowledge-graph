@@ -68980,6 +68980,90 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "slow-calibration-drift": {
+   "name": "slow calibration drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "binary-kappa-gate": {
+   "name": "binary kappa gate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-class-alarms": {
+   "name": "per-class alarms",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "weekly-gate": {
+   "name": "weekly gate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "200-labeled-traces": {
+   "name": "200 labeled traces",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "marginal-label-mix": {
+   "name": "marginal label mix",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "wilson-confidence-intervals": {
+   "name": "Wilson confidence intervals",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-class-precision": {
+   "name": "per-class precision",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rolling-window": {
+   "name": "rolling window",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "between-week-tripwire": {
+   "name": "between-week tripwire",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pe": {
+   "name": "Pe",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rolling-4-week-window": {
+   "name": "rolling 4-week window",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "marginal-label-distribution-shifts": {
+   "name": "marginal label distribution shifts",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "labeller-behavior": {
+   "name": "labeller behavior",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -107455,6 +107539,66 @@
    "string": 0.865,
    "cosine": 0.899,
    "note": "span-level-output-validation-turns-silent-failures-into-visible-anomalies",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "slow calibration drift",
+   "b": "Calibration drift",
+   "b_id": "calibration-drift",
+   "string": 0.872,
+   "cosine": 0.897,
+   "note": "binary-kappa-gates-miss-slow-drift-per-class-alarms-catch-it",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "weekly gate",
+   "b": "weekly strata",
+   "b_id": "weekly-strata",
+   "string": 0.75,
+   "cosine": 0.759,
+   "note": "binary-kappa-gates-miss-slow-drift-per-class-alarms-catch-it",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Wilson confidence intervals",
+   "b": "Confidence Intervals",
+   "b_id": "confidence-intervals",
+   "string": 0.844,
+   "cosine": 0.841,
+   "note": "binary-kappa-gates-miss-slow-drift-per-class-alarms-catch-it",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "rolling window",
+   "b": "sliding windows",
+   "b_id": "sliding-windows",
+   "string": 0.786,
+   "cosine": 0.796,
+   "note": "binary-kappa-gates-miss-slow-drift-per-class-alarms-catch-it",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "rolling 4-week window",
+   "b": "rolling window",
+   "b_id": "rolling-window",
+   "string": 0.8,
+   "cosine": 0.752,
+   "note": "notes-on-why-cohen-s-kappa-drifts-week-to-week-and-what-to-do-about-it",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "labeller behavior",
+   "b": "durable behavior",
+   "b_id": "durable-behavior",
+   "string": 0.788,
+   "cosine": 0.713,
+   "note": "notes-on-why-cohen-s-kappa-drifts-week-to-week-and-what-to-do-about-it",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
