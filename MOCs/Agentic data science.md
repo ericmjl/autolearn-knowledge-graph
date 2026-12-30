@@ -51,6 +51,7 @@ Agents that do data analysis and exploration: notebooks, dataframes, SQL, plotti
 - [[notes-on-ai-agent-audit-log-integrity-is-append-only-enough-fullmakt|AI Agent Audit Log Integrity: Is Append-Only Enough? — Fullmakt]]
 - [[notes-on-how-to-stop-an-ai-agent-from-acting-on-stale-data|How to Stop an AI Agent From Acting on Stale Data]]
 - [[notes-on-deploying-interpretability-to-production-with-rakuten-sae-probes-for-pii-detection|Deploying Interpretability to Production with Rakuten: SAE Probes for PII Detection]]
+- [[notes-on-a-closer-look-at-claim-decomposition|A Closer Look at Claim Decomposition]]
 
 ## Notes
 
@@ -81,6 +82,7 @@ Agents that do data analysis and exploration: notebooks, dataframes, SQL, plotti
 - [[early-diversity-monitoring-trips-before-aggregates-move-but-restoration-cannot-be-relied|Early diversity monitoring trips before aggregates move, but restoration cannot be relied on]]
 - [[clustered-production-traces-and-expected-behavior-labels-feed-the-golden-set|Clustered production traces and expected-behavior labels feed the golden set]]
 - [[a-semantic-check-beside-a-mad-baseline-catches-drift-shape-watch-misses|A semantic check beside a MAD baseline catches drift shape-watch misses]]
+- [[coverage-only-fires-when-the-decomposition-behind-it-is-grounded|Coverage only fires when the decomposition behind it is grounded]]
 
 ## Open questions
 

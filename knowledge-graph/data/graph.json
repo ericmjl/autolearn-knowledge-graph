@@ -48522,6 +48522,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/retrieval-time-absence-signals-do-not-make-agents-abstain.md"
+    },
+    {
+      "id": "raw-a-closer-look-at-claim-decomposition",
+      "type": "RawArticle",
+      "label": "A Closer Look at Claim Decomposition",
+      "title": "A Closer Look at Claim Decomposition",
+      "url": "https://arxiv.org/html/2403.11903",
+      "hash_sha256": "9fa5caca2f0ad0cd",
+      "fetched_at": "2026-12-30T01:01:43Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/a-closer-look-at-claim-decomposition.md",
+      "created_at": "2026-12-30T01:07:22Z"
+    },
+    {
+      "id": "notes-on-a-closer-look-at-claim-decomposition",
+      "type": "SourceNote",
+      "label": "Notes on: A Closer Look at Claim Decomposition",
+      "title": "Notes on: A Closer Look at Claim Decomposition",
+      "raw": "a-closer-look-at-claim-decomposition",
+      "url": "https://arxiv.org/html/2403.11903",
+      "created_at": "2026-12-30T01:02:38Z",
+      "updated_at": "2026-12-30T01:02:38Z",
+      "path": "source-notes/notes-on-a-closer-look-at-claim-decomposition.md"
+    },
+    {
+      "id": "coverage-only-fires-when-the-decomposition-behind-it-is-grounded",
+      "type": "EvergreenNote",
+      "label": "Coverage only fires when the decomposition behind it is grounded",
+      "title": "Coverage only fires when the decomposition behind it is grounded",
+      "slug": "coverage-only-fires-when-the-decomposition-behind-it-is-grounded",
+      "inputs": [
+        "notes-on-a-closer-look-at-claim-decomposition",
+        "sequential-support-gates-keep-agreeing-sources-from-shipping-unsupported-answers"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2403.11903",
+        "https://hokstadconsulting.com/blog/rag-abstention-thresholds-balancing-errors-refusals",
+        "https://arxiv.org/html/2607.10491",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://arxiv.org/abs/2005.11401"
+      ],
+      "created_at": "2026-12-30T01:06:15Z",
+      "updated_at": "2026-12-30T01:06:15Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/coverage-only-fires-when-the-decomposition-behind-it-is-grounded.md"
     }
   ],
   "edges": [
@@ -74561,6 +74609,34 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via",
+      "target": "token-budget",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via",
+      "target": "hybrid-retrieval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "retrieval-time-absence-signals-do-not-make-agents-abstain",
+      "target": "hybrid-retrieval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -74589,6 +74665,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-a-benchmark-for-evaluating-outcome-driven-constraint-violations-in-autonomous-ai-agents",
       "target": "raw-a-benchmark-for-evaluating-outcome-driven-constraint-violations-in-autonomous-ai-agents"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-a-closer-look-at-claim-decomposition",
+      "target": "raw-a-closer-look-at-claim-decomposition"
     },
     {
       "type": "SUMMARIZES",
@@ -82259,6 +82340,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "coverage-only-fires-when-the-decomposition-behind-it-is-grounded",
+      "target": "notes-on-a-closer-look-at-claim-decomposition"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "coverage-only-fires-when-the-decomposition-behind-it-is-grounded",
+      "target": "sequential-support-gates-keep-agreeing-sources-from-shipping-unsupported-answers"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "covert-channels-defeat-microvm-isolation-containment-lives-in-placement-and-monitoring",
       "target": "notes-on-openai-s-isolated-red-team-ai-agents-built-a-hidden-cpu-cache-channel-to-talk-with-no"
     },
@@ -89872,34 +89963,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via",
-      "target": "token-budget",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via",
-      "target": "routing",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via",
-      "target": "hybrid-retrieval",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "retrieval-time-absence-signals-do-not-make-agents-abstain",
-      "target": "hybrid-retrieval",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }
