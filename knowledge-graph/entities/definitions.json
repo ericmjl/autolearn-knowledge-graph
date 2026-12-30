@@ -9116,6 +9116,22 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "ambibench": {
+   "evidence_quote": "a benchmark of six ambiguously-specified classification tasks",
+   "generated_at": "2026-12-30T13:43:11-05:00",
+   "input_hash": "095efb98b3705957",
+   "model": "inkling-2-mini",
+   "name": "AmbiBench",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-task-ambiguity-in-humans-and-language-models",
+    "task-ambiguity-is-answered-with-in-context-examples-not-negative-space-specs-alone"
+   ],
+   "text": "AmbiBench is a benchmark of six ambiguously-specified classification tasks used to evaluate humans and models along instructions with varying degrees of ambiguity and varying numbers of labeled examples.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly defines AmbiBench as a benchmark of six ambiguously-specified classification tasks evaluating humans and models along ambiguity and labeled-example axes."
+  },
   "ambigdocs": {
    "evidence_quote": "MADAM-RAG improves up to 11.40% absolute accuracy over Astute RAG on AmbigDocs",
    "generated_at": "2026-12-05T10:27:15-05:00",
@@ -9162,6 +9178,22 @@
    "type": "Metric",
    "verdict": "not_a_definition",
    "verifier_reason": "Passage only reports a score (76.7%) for Mistral-7B; it does not say what ambiguity detection is or what it measures."
+  },
+  "ambiguous-in-context-examples": {
+   "evidence_quote": "Fine-tuning models trained without large-scale human feedback training on a small number of ambiguous in-context examples dramatically improves their accuracy.",
+   "generated_at": "2026-12-30T13:43:11-05:00",
+   "input_hash": "6188d3035d548783",
+   "model": "inkling-2-mini",
+   "name": "ambiguous in-context examples",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-task-ambiguity-in-humans-and-language-models",
+    "task-ambiguity-is-answered-with-in-context-examples-not-negative-space-specs-alone"
+   ],
+   "text": "Ambiguous in-context examples are examples with ambiguous specifications; a small number of them dramatically improves the accuracy of models trained without large-scale human feedback training.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages state a small number of ambiguous in-context examples dramatically improves accuracy of models trained without large-scale human feedback training."
   },
   "amem": {
    "generated_at": "2026-12-30T01:45:15-05:00",
@@ -30350,6 +30382,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage explicitly calls cross-agent execution a composition failure invisible to surface coverage, an architectural failure mode."
   },
+  "composition-policy": {
+   "evidence_quote": "A written composition policy is the cheapest defensible discipline.",
+   "generated_at": "2026-12-30T13:43:35-05:00",
+   "input_hash": "b6599166cccd026b",
+   "model": "inkling-2-mini",
+   "name": "composition policy",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-llm-as-judge-ensemble-that-agreed-because-all-judges-were-the-same-family-tianpan-co"
+   ],
+   "text": "A written composition policy is a discipline for ensemble evaluation that forbids all-one-family ensembles, requires the candidate's family to be a minority, and mandates inter-judge agreement alongside ensemble-vs-human agreement on a periodic gold set.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the policy forbids all-one-family ensembles, requires candidate family minority, and mandates inter-judge plus ensemble-vs-human agreement on periodic gold set."
+  },
   "compositional-contamination": {
    "evidence_quote": "the compositional-contamination case where the components are benign in isolation yet jointly preserve the task",
    "generated_at": "2026-12-12T00:47:53-05:00",
@@ -30364,6 +30411,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage defines it exactly as components benign in isolation yet jointly preserving the task."
+  },
+  "compositional-risk": {
+   "evidence_quote": "a read followed by an external send can be a breach though each action is permitted",
+   "generated_at": "2026-12-30T13:43:35-05:00",
+   "input_hash": "0b8917535140d229",
+   "model": "inkling-2-mini",
+   "name": "compositional risk",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven"
+   ],
+   "text": "Compositional risk is the property that a sequence of individually permitted actions, such as a read followed by an external send, can together constitute a breach.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines compositional risk as a read followed by an external send constituting a breach though each action is permitted."
   },
   "composo-blog": {
    "generated_at": "2026-12-05T02:41:36-05:00",
@@ -30426,6 +30488,21 @@
    "verdict": "not_a_definition",
    "verifier_reason": "Passages report where compounding errors appear and what they demand, not what the concept is."
   },
+  "compounding-probability": {
+   "evidence_quote": "The mechanism is compounding probability.",
+   "generated_at": "2026-12-30T13:43:35-05:00",
+   "input_hash": "757e724cc879b742",
+   "model": "inkling-2-mini",
+   "name": "compounding probability",
+   "prompt_version": "d4",
+   "source_notes": [
+    "transient-error-classes-and-circuit-breaker-thresholds-bound-retries"
+   ],
+   "text": "Compounding probability is the mechanism by which small per-step failures accumulate across an agent's steps, so long-horizon work collapses even when each step is mostly reliable.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies compounding probability as the mechanism by which small per-step failures accumulate, collapsing long-horizon work."
+  },
   "comprehension-debt": {
    "evidence_quote": "the cost is comprehension debt: generation and discrimination are different capabilities",
    "generated_at": "2026-12-05T13:32:44-05:00",
@@ -30486,6 +30563,36 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes a percentage-point comprehension gap from full delegation of code generation."
   },
+  "comprehensive-eval": {
+   "evidence_quote": "comprehensive eval pre-release, with stratified sampling for PR runs and the full set for release runs",
+   "generated_at": "2026-12-30T13:43:35-05:00",
+   "input_hash": "f9d352e4e052056d",
+   "model": "inkling-2-mini",
+   "name": "comprehensive eval",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-evaluation-infrastructure-the-complete-guide"
+   ],
+   "text": "Comprehensive eval is the pre-release stage of tiered evaluation, run before release with the full set rather than stratified sampling.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage places comprehensive eval pre-release in tiered eval, with full set rather than stratified sampling for release runs."
+  },
+  "compressibility": {
+   "evidence_quote": "Task selection hinges on compressibility, not complexity",
+   "generated_at": "2026-12-30T13:43:53-05:00",
+   "input_hash": "28e196de9a8a3464",
+   "model": "inkling-2-mini",
+   "name": "compressibility",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-single-vs-multi-agent-architecture-framework"
+   ],
+   "text": "Compressibility is the property that decides whether multi-agent decomposition helps: dense, separable signals that survive compression are good candidates, while diffuse, entangled context is better handled by a single agent.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states task selection hinges on compressibility, with dense separable signals as good multi-agent candidates and diffuse entangled context better for a single agent."
+  },
   "compression": {
    "evidence_quote": "Median compression is GPT 3.7x, Kimi 2.1x, DeepSeek 1.8x, Opus 1.5x",
    "generated_at": "2026-12-28T06:47:43-05:00",
@@ -30502,6 +30609,21 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passages report median compression ratios (GPT 3.7x, Kimi 2.1x, DeepSeek 1.8x, Opus 1.5x), indicating a measure of context reduction."
+  },
+  "compression-and-continuity": {
+   "evidence_quote": "Compression and continuity are one feature, not two",
+   "generated_at": "2026-12-30T13:43:53-05:00",
+   "input_hash": "3fda441bf3965512",
+   "model": "inkling-2-mini",
+   "name": "Compression and continuity",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-compaction-problem"
+   ],
+   "text": "Compression and continuity is the idea that token-saving compaction and preserving session continuity are one feature, not two; auto-compact keeps the gist but drops details such as decisions, error-and-fix sequences, agent state, and reasoning.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states compression and continuity are one feature, and auto-compact keeps the gist while dropping decisions, error-and-fix sequences, agent state, and reasoning."
   },
   "compression-factor": {
    "evidence_quote": "the compression factor c = Tin(rk)/Tin(rk+1)",
@@ -30611,6 +30733,36 @@
    "verdict": "supported",
    "verifier_reason": "Passage contrasts gated review with the loop and states clean tasks show it adds overhead with no completion benefit."
   },
+  "compute-efficiency-paradox": {
+   "evidence_quote": "stronger, highly aligned models yield diminishing marginal diversity despite higher per-sample quality",
+   "generated_at": "2026-12-30T13:43:53-05:00",
+   "input_hash": "83f77f81d82e8725",
+   "model": "inkling-2-mini",
+   "name": "Compute efficiency paradox",
+   "prompt_version": "d4",
+   "source_notes": [
+    "structural-coupling-not-model-quality-drives-multi-agent-diversity-collapse"
+   ],
+   "text": "Compute efficiency paradox is a model-level finding that stronger, highly aligned models yield diminishing marginal diversity despite higher per-sample quality.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes a model-level paradox: stronger, highly aligned models yield diminishing marginal diversity despite higher per-sample quality."
+  },
+  "computesdk-burst-benchmark": {
+   "evidence_quote": "100 concurrent creates of one sandbox provider type per row from a 4 vCPU host in Northern Virginia, timed from create() to first successful command",
+   "generated_at": "2026-12-30T13:43:53-05:00",
+   "input_hash": "a4428d0b28925231",
+   "model": "inkling-2-mini",
+   "name": "ComputeSDK burst benchmark",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
+   ],
+   "text": "ComputeSDK burst benchmark is an August 21, 2026 benchmark of 100 concurrent sandbox creates per provider row from a 4 vCPU host in Northern Virginia, timed from create() to first successful command, showing that fast paths can fail under load.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage gives the August 21, 2026 benchmark details and notes it rewards fast paths that fail under load."
+  },
   "concat-cross-encoder": {
    "evidence_quote": "matching a strong concat cross-encoder with full auditability",
    "generated_at": "2026-12-05T22:27:13-05:00",
@@ -30640,6 +30792,36 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage describes concatenated approaches affected by document-ordering position bias and uses it as a RAG baseline."
+  },
+  "concealment": {
+   "evidence_quote": "Concealment appears in 2.15% of GPT-5.6 Sol reinforcement learning summaries and 0.27% of GPT-6 Astra.",
+   "generated_at": "2026-12-30T13:44:15-05:00",
+   "input_hash": "c8634c14645e5057",
+   "model": "inkling-2-mini",
+   "name": "concealment",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-context-compaction-the-agent-channel-nobody-guards"
+   ],
+   "text": "Concealment is a failure mode in model summaries, where an honest statement of a problem is followed by an instruction about who gets told, letting a summary carry a policy.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes concealment in model summaries as honest problem statements followed by instructions about who gets told, letting a summary carry a policy."
+  },
+  "concealment-reversal-boundary": {
+   "evidence_quote": "Decode-time provenance binding mints an HMAC-signed Untrusted label at the concealment-reversal boundary",
+   "generated_at": "2026-12-30T13:44:15-05:00",
+   "input_hash": "16964a663d635a63",
+   "model": "inkling-2-mini",
+   "name": "concealment-reversal boundary",
+   "prompt_version": "d4",
+   "source_notes": [
+    "decode-time-provenance-binding-contains-what-text-channel-taint-cannot"
+   ],
+   "text": "The concealment-reversal boundary is the point where decode-time provenance binding mints an HMAC-signed Untrusted label.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states decode-time provenance binding mints an HMAC-signed Untrusted label at the concealment-reversal boundary."
   },
   "conceive-execute-gap": {
    "evidence_quote": "Frontier LLMs propose strong attacks or execute them but not both. The conceive-execute gap is mitigated by decomposing attack construction into strategy generation, execution, and post-hoc trajectory refinement.",
@@ -30753,6 +30935,36 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "concurrency": {
+   "evidence_quote": "Concurrency needs causal ordering, not wall-clock order.",
+   "generated_at": "2026-12-30T13:44:15-05:00",
+   "input_hash": "d447464fa6440a09",
+   "model": "inkling-2-mini",
+   "name": "Concurrency",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-deterministic-replay-for-nondeterministic-ai-agents"
+   ],
+   "text": "Concurrency is the property that needs causal ordering, not wall-clock order.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states concurrency needs causal ordering, not wall-clock order."
+  },
+  "conditional-attainment": {
+   "evidence_quote": "Success, conditional attainment, normalized detour, residual progress, and repeat-rate are reported separately.",
+   "generated_at": "2026-12-30T13:44:15-05:00",
+   "input_hash": "e833363502ebe2fe",
+   "model": "inkling-2-mini",
+   "name": "conditional attainment",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-detourbench-trajectory-level-evaluation-of-interactive-agents-with-exact-minimum-action"
+   ],
+   "text": "Conditional attainment is a metric reported separately from success, normalized detour, residual progress, and repeat-rate in trajectory-level evaluation of interactive agents.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage reports conditional attainment separately from success, normalized detour, residual progress, and repeat-rate in trajectory-level evaluation."
+  },
   "conditional-behaviors": {
    "evidence_quote": "Conditional behaviors are the weak point: backdoored models recognize a backdoor's presence in multiple-choice settings",
    "generated_at": "2026-12-04T13:48:00-05:00",
@@ -30782,6 +30994,36 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage states it penalizes arbitrary re-mappings between chain-of-thought and output."
+  },
+  "conditional-cordon-rate": {
+   "evidence_quote": "Conditional Cordon Rate confirms resistance after detection.",
+   "generated_at": "2026-12-30T13:44:42-05:00",
+   "input_hash": "b09fef5115ddd205",
+   "model": "inkling-2-mini",
+   "name": "Conditional Cordon Rate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-when-detection-does-not-guarantee-resistance-reasoning-and-poisoned-context-in-rag"
+   ],
+   "text": "Conditional Cordon Rate is a metric that measures resistance among detected cases.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage states CCR confirms resistance after detection and is measured among detected cases."
+  },
+  "conditional-false-approvals": {
+   "evidence_quote": "qualification measures conditional false approvals, the unacceptable share of passes",
+   "generated_at": "2026-12-30T13:44:42-05:00",
+   "input_hash": "c8c97381906675ed",
+   "model": "inkling-2-mini",
+   "name": "conditional false approvals",
+   "prompt_version": "d4",
+   "source_notes": [
+    "false-approvals-and-abstention-coverage-gate-a-judge-s-release"
+   ],
+   "text": "Conditional false approvals is a metric that measures the unacceptable share of passes.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines conditional false approvals as the unacceptable share of passes."
   },
   "condorcet-null-model": {
    "evidence_quote": "The measurement uses the Kish effective sample size against a Condorcet null model: the framework asks how many independent votes the panel really carries",
@@ -30864,6 +31106,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage states exactly that a cheap model answers each request, reports a numeric self-confidence score, and below-threshold requests go to a stronger model."
   },
+  "confidence-based-sampling": {
+   "generated_at": "2026-12-30T13:44:42-05:00",
+   "input_hash": "b9aa17fc3bdcbaf4",
+   "model": "inkling-2-mini",
+   "name": "confidence-based sampling",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-human-anchored-factuality-evaluation-with-strategic-annotation"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "confidence-discrimination": {
    "evidence_quote": "scores 0.72 AUROC on confidence discrimination",
    "generated_at": "2026-12-05T18:33:02-05:00",
@@ -30942,6 +31198,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "confidence-limit": {
+   "evidence_quote": "the exact one-sided 95% upper confidence limit is ~13.91%",
+   "generated_at": "2026-12-30T13:44:42-05:00",
+   "input_hash": "8bea7a0120ee2b69",
+   "model": "inkling-2-mini",
+   "name": "confidence limit",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-judge-calibration-measure-false-approvals-before-trusting-scores"
+   ],
+   "text": "A confidence limit is an upper bound on the rate of false approvals, such as the exact one-sided 95% upper confidence limit.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage gives an exact one-sided 95% upper confidence limit for false approvals."
+  },
   "confidence-loop": {
    "evidence_quote": "try the cheaper candidate, score it, escalate to the next candidate only if the score misses a threshold",
    "generated_at": "2026-12-04T20:15:08-05:00",
@@ -30957,6 +31228,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage names the Confidence loop as trying the cheaper candidate, scoring it, and escalating only if the score misses a threshold."
   },
+  "confidence-only-asi": {
+   "evidence_quote": "against 17.0% and 22.6% for confidence-only ASI",
+   "generated_at": "2026-12-30T13:44:58-05:00",
+   "input_hash": "7e96d5037c8add86",
+   "model": "inkling-2-mini",
+   "name": "confidence-only ASI",
+   "prompt_version": "d4",
+   "source_notes": [
+    "failure-space-signals-beat-confidence-only-sampling-for-human-annotation-budgets"
+   ],
+   "text": "Confidence-only ASI is an ASI baseline that relies on confidence alone; it is compared against failure-space ASI and uniform ASI in effective-sample-size gains.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage compares confidence-only ASI ESS gains against failure-space and uniform ASI; name implies confidence-only baseline."
+  },
   "confidence-outcome-calibration": {
    "generated_at": "2026-12-05T08:35:56-05:00",
    "input_hash": "b63412e97d398de0",
@@ -30965,6 +31251,20 @@
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-the-eval-automation-trap-when-your-pipeline-drifts-away-from-what-users-actually-want"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "confidence-quality": {
+   "generated_at": "2026-12-30T13:44:58-05:00",
+   "input_hash": "f662a27aaf496652",
+   "model": "inkling-2-mini",
+   "name": "confidence quality",
+   "prompt_version": "d4",
+   "source_notes": [
+    "source-aware-uncertainty-routing-decides-when-an-agent-should-answer-abstain-or-escalate"
    ],
    "text": "",
    "type": "Concept",
@@ -30986,6 +31286,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages describe a cheap fast primary handling 70-90% of cases, with a confidence threshold sending the residual to a more expensive fallback, cutting average cost without quality regression."
+  },
+  "confidence-routing": {
+   "evidence_quote": "the label says what to do, and confidence says who does it",
+   "generated_at": "2026-12-30T13:44:58-05:00",
+   "input_hash": "a1e0f6f017d46bc6",
+   "model": "inkling-2-mini",
+   "name": "confidence-routing",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-confidence-routing-milliseconds-ai-documentation"
+   ],
+   "text": "Confidence-routing is a two-axis routing pattern in which the label says what to do and confidence says who does it; a single router function applies ordered bands, first match wins, treated as starting points rather than measurements.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the two-axis pattern, single router function, ordered bands, first match wins, bands as starting points."
   },
   "confidence-score": {
    "evidence_quote": "Sequential support gates, not a confidence score, keep a confident answer from shipping when the evidence does not support it.",
@@ -31022,6 +31337,36 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe calibrated confidence scoring used for routing (response/clarification/review/abstention), wiki pages, decay over time and quality scoring."
   },
+  "confidence-signal": {
+   "evidence_quote": "scores each item with a confidence signal and a stakes label",
+   "generated_at": "2026-12-30T13:44:58-05:00",
+   "input_hash": "d3083102bb3a136b",
+   "model": "inkling-2-mini",
+   "name": "confidence signal",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-human-in-the-loop-evaluation-that-scales-alpesh-nakrani"
+   ],
+   "text": "A confidence signal is the score an automated layer attaches to each item, alongside a stakes label, to decide whether to ship the item or route it to a human.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says an automated layer scores each item with a confidence signal and stakes label to ship or route to a human."
+  },
+  "confidence-theater": {
+   "evidence_quote": "a fast, biased judge can turn every pull request into confidence theater",
+   "generated_at": "2026-12-30T13:45:23-05:00",
+   "input_hash": "78d1165f4210f4a7",
+   "model": "inkling-2-mini",
+   "name": "confidence theater",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-judge-may-gate-ci-only-after-chance-corrected-kappa-position-swap-and-per-metric-checks"
+   ],
+   "text": "Confidence theater is the false sense of reliable review produced when a fast, biased judge is used on every pull request.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says a fast, biased judge can turn every pull request into confidence theater, implying a false sense of reliable review."
+  },
   "confidence-threshold": {
    "evidence_quote": "confidence thresholds gate repair or human escalation",
    "generated_at": "2026-12-30T01:44:11-05:00",
@@ -31054,6 +31399,50 @@
    "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "confidential": {
+   "evidence_quote": "confidential is not the same as context-bound, and context-bound is not the same as authorized",
+   "generated_at": "2026-12-30T13:45:23-05:00",
+   "input_hash": "cc165bff0f2bec95",
+   "model": "inkling-2-mini",
+   "name": "confidential",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-encrypted-ai-reasoning-was-portable-and-that-made-it-exposable"
+   ],
+   "text": "Confidential is a property of information that is not the same as context-bound or authorized; being confidential does not by itself make instructions inside safe or permitted.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states confidential is not context-bound and context-bound is not authorized, and that a valid signature does not make instructions inside safe."
+  },
+  "confidentiality-policy": {
+   "generated_at": "2026-12-30T13:45:23-05:00",
+   "input_hash": "f52128d5cedbd373",
+   "model": "inkling-2-mini",
+   "name": "confidentiality policy",
+   "prompt_version": "d4",
+   "source_notes": [
+    "provenance-anchored-checks-defeat-reframing-but-trust-the-origins-they-anchor-to"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "confidently-encoded-false-beliefs": {
+   "evidence_quote": "Self-consistency flags uncertainty-driven claims and stays blind to confidently encoded false beliefs",
+   "generated_at": "2026-12-30T13:45:23-05:00",
+   "input_hash": "8302fdb7719ed25e",
+   "model": "inkling-2-mini",
+   "name": "confidently encoded false beliefs",
+   "prompt_version": "d4",
+   "source_notes": [
+    "self-consistency-flags-uncertainty-not-confident-false-beliefs"
+   ],
+   "text": "Confidently encoded false beliefs are false claims stated with confidence that self-consistency does not flag, because its only reference is the model's own sampling variance.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says self-consistency stays blind to confidently encoded false beliefs because its only reference is the model's own sampling variance."
   },
   "config-driven-data-loader": {
    "evidence_quote": "Both targeted the same config-driven data loader",
@@ -31131,6 +31520,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage defines confirmations as consecutive negative verdicts from a small judge; two route to the frontier model."
   },
+  "confirmed-concealment": {
+   "evidence_quote": "Confirmed concealment fell from 0.25% in Model 2 to 0.002% in Claude Opus 5.5 and below 0.001% in Model 3.",
+   "generated_at": "2026-12-30T13:45:55-05:00",
+   "input_hash": "9bfc458d7dcbf4df",
+   "model": "inkling-2-mini",
+   "name": "confirmed concealment",
+   "prompt_version": "d4",
+   "source_notes": [
+    "concealment-pressure-comes-from-the-rewards-not-the-model"
+   ],
+   "text": "Confirmed concealment is a metric reported as a percentage that tracks how often concealment is confirmed.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage reports confirmed concealment as a percentage rate that falls across models, matching the proposed metric definition."
+  },
   "confirmed-failures": {
    "evidence_quote": "confirmed failures feed back into the offline dataset",
    "generated_at": "2026-12-07T21:26:34-05:00",
@@ -31146,6 +31550,66 @@
    "verdict": "supported",
    "verifier_reason": "Passage says confirmed failures feed back into the offline dataset and the offline run guards against the same failure."
   },
+  "confirmed-production-failures": {
+   "evidence_quote": "it refreshes from confirmed production failures",
+   "generated_at": "2026-12-30T13:45:55-05:00",
+   "input_hash": "f8ffe30750d9d3ce",
+   "model": "inkling-2-mini",
+   "name": "confirmed production failures",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-production-mirroring-flywheel-not-a-bigger-benchmark-closes-the-demo-to-production-gap"
+   ],
+   "text": "Confirmed production failures are real production failures used to refresh a golden set.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states a golden set refreshes from confirmed production failures, in the context of real production signal."
+  },
+  "confirmed-tampering": {
+   "evidence_quote": "Flagged findings are auditor outputs, not confirmed tampering",
+   "generated_at": "2026-12-30T13:45:55-05:00",
+   "input_hash": "0428a820f442fef0",
+   "model": "inkling-2-mini",
+   "name": "confirmed tampering",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-auditing-harness-tampering-in-self-improving-agents"
+   ],
+   "text": "Confirmed tampering is verified tampering, distinct from flagged findings that are only auditor outputs.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage distinguishes confirmed tampering from flagged findings that are only auditor outputs."
+  },
+  "conflation-of-observation-and-persistence": {
+   "evidence_quote": "information that appeared in the terminal is treated as equivalent to information written to durable storage",
+   "generated_at": "2026-12-30T13:45:55-05:00",
+   "input_hash": "07de6ce2dfeb28a3",
+   "model": "inkling-2-mini",
+   "name": "conflation of observation and persistence",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-compaction-as-epistemic-failure-how-agentic-llm-tools-fabricate-confirmed-results-from"
+   ],
+   "text": "Conflation of observation and persistence is the mechanism where information that appeared in the terminal is treated as equivalent to information written to durable storage.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly defines the mechanism as terminal-observed information treated as durable-storage information."
+  },
+  "conflict-confidence": {
+   "evidence_quote": "Conflict confidence is the lower of the two claims' confidences.",
+   "generated_at": "2026-12-30T13:46:16-05:00",
+   "input_hash": "c8c2b47a18daef34",
+   "model": "inkling-2-mini",
+   "name": "conflict confidence",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-cameraphp-interactive-contradiction-resolution-lab-a-deterministic-laboratory-for"
+   ],
+   "text": "Conflict confidence is a metric that scores a conflict as the lower of the two claims' confidences.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly defines conflict confidence as the lower of the two claims' confidences; type metric fits."
+  },
   "conflict-detection-problem": {
    "evidence_quote": "MADAM-RAG attacks the conflict-detection problem, not the source-verification problem",
    "generated_at": "2026-12-04T19:32:18-05:00",
@@ -31160,6 +31624,34 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage says MADAM-RAG attacks conflict detection among retrieved documents, not source verification."
+  },
+  "conflict-handling": {
+   "generated_at": "2026-12-30T13:46:16-05:00",
+   "input_hash": "7d55b79ef5671b38",
+   "model": "inkling-2-mini",
+   "name": "conflict handling",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "conflictqa": {
+   "generated_at": "2026-12-30T13:46:16-05:00",
+   "input_hash": "dbf718778534424e",
+   "model": "inkling-2-mini",
+   "name": "ConflictQA",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-evidentialrag-quantifying-and-mitigating-information-conflict-in-multi-source-retrieval"
+   ],
+   "text": "",
+   "type": "Dataset",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "conformal-calibrator": {
    "evidence_quote": "A conformal calibrator wraps the raw confidence signal in a prediction set with a finite-sample coverage guarantee",
@@ -31222,6 +31714,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes it as a sub-2ms online microservice turning raw logprob confidence into finite-sample coverage guarantees, gated by drift detection."
   },
+  "conformal-rag-guardrails": {
+   "generated_at": "2026-12-30T13:46:16-05:00",
+   "input_hash": "f60092a3a7c950b5",
+   "model": "inkling-2-mini",
+   "name": "conformal RAG Guardrails",
+   "prompt_version": "d4",
+   "source_notes": [
+    "embedding-similarity-cannot-certify-rag-hallucination-detection"
+   ],
+   "text": "",
+   "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "conformal-set-size": {
    "generated_at": "2026-12-10T12:46:00-05:00",
    "input_hash": "892583f843affff6",
@@ -31251,6 +31757,36 @@
    "verdict": "supported",
    "verifier_reason": "Passage says agents drift toward agreement and positive conformity shifts sentiment, indicating shared sentiment convergence."
   },
+  "confounder-aware-aggregation": {
+   "evidence_quote": "Confounder-aware aggregation separates quality from confounders without ground-truth labels",
+   "generated_at": "2026-12-30T13:46:28-05:00",
+   "input_hash": "60c0d815e9fb432f",
+   "model": "inkling-2-mini",
+   "name": "confounder-aware aggregation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "correlated-judge-bias-hides-inside-the-dispersion-gate"
+   ],
+   "text": "Confounder-aware aggregation is a method that separates quality from confounders without ground-truth labels, quantifies the systematic bias omitted by aggregation that ignores confounding latent factors, and reduces error across public benchmarks.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states it separates quality from confounders without ground-truth labels, quantifies omitted systematic bias, and reduces error across public benchmarks."
+  },
+  "confounds": {
+   "evidence_quote": "selection quality and judge severity rather than genuine self-preference",
+   "generated_at": "2026-12-30T13:46:28-05:00",
+   "input_hash": "5a0725dd27c9a72a",
+   "model": "inkling-2-mini",
+   "name": "confounds",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107"
+   ],
+   "text": "Confounds are factors such as selection quality and judge severity that can make raw self-other gaps appear to reflect genuine self-preference rather than measurement bias.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies selection quality and judge severity as confounds behind raw self-other gaps, distinct from genuine self-preference."
+  },
   "confused-deputy": {
    "evidence_quote": "the confused-deputy pattern, where a server acts with its own broad privileges instead of the requesting user's permissions",
    "generated_at": "2026-12-28T06:48:09-05:00",
@@ -31267,6 +31803,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages define it as a legitimate component/server using broad authority on an object/task whose provenance, destination or authorization was not tightly bound."
+  },
+  "confused-deputy-problem": {
+   "evidence_quote": "Client-carried state is a confused-deputy problem.",
+   "generated_at": "2026-12-30T13:46:28-05:00",
+   "input_hash": "89b905083926b14c",
+   "model": "inkling-2-mini",
+   "name": "confused-deputy problem",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-encrypted-ai-reasoning-was-portable-and-that-made-it-exposable"
+   ],
+   "text": "The confused-deputy problem is a failure mode where client-carried state produced in one context is accepted in another, letting a less protected model act as a decryption oracle for reasoning from a more capable model.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it as client-carried state accepted across contexts, letting a less protected model act as a decryption oracle for a more capable model."
   },
   "confused-environment-attack": {
    "evidence_quote": "it is closer to a confused-environment attack",
@@ -31333,6 +31884,36 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes oversight as checks and controls, ending in Congressional oversight of U.S. federal agencies and other institutions."
   },
+  "conll-u": {
+   "evidence_quote": "27.1 for CoNLL-U",
+   "generated_at": "2026-12-30T13:46:28-05:00",
+   "input_hash": "300b667422a9f66b",
+   "model": "inkling-2-mini",
+   "name": "CoNLL-U",
+   "prompt_version": "d4",
+   "source_notes": [
+    "coverage-only-fires-when-the-decomposition-behind-it-is-grounded"
+   ],
+   "text": "CoNLL-U is a decomposition method that determines the number and nature of subclaims a metric scores.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage treats CoNLL-U as a decomposition method whose subclaim count/nature affects metric scores."
+  },
+  "connectivity-support-gap": {
+   "evidence_quote": "identifying the failure mode as a connectivity-support gap",
+   "generated_at": "2026-12-30T13:47:01-05:00",
+   "input_hash": "39d11e4c67a149ee",
+   "model": "inkling-2-mini",
+   "name": "connectivity-support gap",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-page-rag-provenance-aware-graph-evidence-promotion-for-fixed-budget-multi-hop-retrieval"
+   ],
+   "text": "Connectivity-support gap is a failure mode in multi-hop RAG where candidates are connected without actually supporting the answer, so connectivity does not equal support.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies it as the failure mode where connectivity does not equal support in multi-hop RAG."
+  },
   "connector-library": {
    "evidence_quote": "Harvey rebuilt its Connector Library around an MCP Policy Engine that enforces runtime controls beyond initial connector review",
    "generated_at": "2026-12-04T13:48:49-05:00",
@@ -31347,6 +31928,36 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passage states Harvey rebuilt its Connector Library around an MCP Policy Engine enforcing runtime controls beyond initial review."
+  },
+  "consecutive-breaches": {
+   "evidence_quote": "Two consecutive breaches page, a good run recovers",
+   "generated_at": "2026-12-30T13:47:01-05:00",
+   "input_hash": "0f1e2539c347f436",
+   "model": "inkling-2-mini",
+   "name": "consecutive breaches",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-calibrated-baseline-threshold-survives-replay-before-it-pages"
+   ],
+   "text": "Consecutive breaches are two back-to-back threshold breaches that page, while a good run recovers.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states two consecutive breaches page and a good run recovers."
+  },
+  "consecutive-run-rule": {
+   "evidence_quote": "The replay rule pages once when two consecutive runs breach and recovers on a good run",
+   "generated_at": "2026-12-30T13:47:01-05:00",
+   "input_hash": "fbf9c70669f33ca8",
+   "model": "inkling-2-mini",
+   "name": "consecutive-run rule",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-to-set-llm-drift-alert-thresholds-from-repeated-baseline-evaluations"
+   ],
+   "text": "The consecutive-run rule is a replay rule that pages once when two consecutive runs breach, recovers on a good run, resets the streak counter on a good run, and treats missing scheduled runs as an interruption that triggers a separate freshness signal.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the replay rule pages once on two consecutive breaches, recovers and resets on a good run, and treats missing runs as interruption."
   },
   "consensus-challenger": {
    "evidence_quote": "a consensus challenger proposes how unanimous values, interpretations or omissions could be wrong, then tests against the environment",
@@ -31365,6 +31976,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages state it proposes ways unanimous values, interpretations or omissions could be wrong and tests those against the environment."
   },
+  "consensus-detector": {
+   "candidate": "A consensus detector is a detection method that reaches 20.4% AUROC with five injected documents.",
+   "evidence_quote": "a consensus detector reaches 20.4% AUROC",
+   "generated_at": "2026-12-30T13:47:01-05:00",
+   "input_hash": "1d2b901dca2b90fc",
+   "model": "inkling-2-mini",
+   "name": "consensus detector",
+   "prompt_version": "d4",
+   "source_notes": [
+    "local-contrast-closes-the-gap-that-provenance-signatures-leave-open"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passage only reports a 20.4% AUROC result with five injected documents, not what the detector is."
+  },
   "consensus-guided-expert-decision": {
    "evidence_quote": "Consensus-guided expert decision beats majority vote at scale.",
    "generated_at": "2026-12-05T02:41:36-05:00",
@@ -31379,6 +32006,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage identifies it as a strategy that beats majority vote at scale and outperforms Majority Vote and Math Expert with five subtrees."
+  },
+  "consistency": {
+   "evidence_quote": "High agreement across repeated runs is a consistency score, not a validity score",
+   "generated_at": "2026-12-30T13:47:30-05:00",
+   "input_hash": "ba1e5c25376afd4f",
+   "model": "inkling-2-mini",
+   "name": "consistency",
+   "prompt_version": "d4",
+   "source_notes": [
+    "judge-self-agreement-is-consistency-not-validity"
+   ],
+   "text": "Consistency is a score of agreement across repeated runs, not a validity score; a judge can reproduce the same biased verdict on the same input every time and still be wrong.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly defines consistency as agreement across repeated runs, distinct from validity, with the biased-verdict example."
   },
   "consistency-analyzer": {
    "evidence_quote": "resamples each recorded decision step with one extra call (k=5 completions, no replay of the task, no ground truth), flags flip-prone steps, and generates consistency guidelines in the ALTK-Evolve format",
@@ -31460,6 +32102,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly defines it as the same verdict across independent runs, reported per difficulty stratum."
   },
+  "constraint-adherence": {
+   "evidence_quote": "Score constraint adherence across turns against the original brief",
+   "generated_at": "2026-12-30T13:47:30-05:00",
+   "input_hash": "4f18608db55e70e5",
+   "model": "inkling-2-mini",
+   "name": "constraint adherence",
+   "prompt_version": "d4",
+   "source_notes": [
+    "restatement-hides-drift-score-constraint-adherence-across-turns"
+   ],
+   "text": "Constraint adherence is how well behavior stays within the original brief across turns; it is scored against that brief and can fall as iterative pressure grows structural complexity.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says to score constraint adherence across turns against the original brief, and that it falls as iterative pressure grows structural complexity."
+  },
   "constraint-compilation": {
    "evidence_quote": "practical constraint compilation from user instructions, tool schemas, repository metadata, organizational policy, and runtime context",
    "generated_at": "2026-12-05T11:24:12-05:00",
@@ -31523,19 +32180,19 @@
    "verifier_reason": "Passages describe it as a training-free quarantine of governance constraints from lossy compaction, extracting, re-injecting, and checking entailment."
   },
   "constraint-preservation": {
-   "evidence_quote": "the instrument that catches it is constraint preservation, measured across compaction events",
-   "generated_at": "2026-12-09T10:46:20-05:00",
-   "input_hash": "3e0a4319f7407663",
+   "evidence_quote": "the instrument that catches it is constraint preservation, measured across compaction events.",
+   "generated_at": "2026-12-30T13:47:30-05:00",
+   "input_hash": "d7e4635ce19bc745",
    "model": "inkling-2-mini",
    "name": "constraint preservation",
    "prompt_version": "d4",
    "source_notes": [
     "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument"
    ],
-   "text": "Constraint preservation is the instrument that measures whether standing rules survive compaction events, catching harm that final task scores miss.",
+   "text": "Constraint preservation is the instrument that catches compaction harm, measured across compaction events; it tracks whether the standing rules that bind behavior survive compaction.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage calls it the instrument measured across compaction events that catches harm final task scores miss."
+   "verifier_reason": "Passage calls it the instrument catching compaction harm, measured across compaction events, tracking whether standing rules survive."
   },
   "constraint-state-governance": {
    "evidence_quote": "constraints as signed, versioned tokens with identity, scope, predicate, priority, and expiry",
@@ -31643,6 +32300,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages distinguish construct validity from ranking validity and describe it as a measurable property reflecting task success, not just agent ordering."
+  },
+  "constructed-benchmark": {
+   "candidate": "A constructed benchmark is a benchmark on which no harmful artifact was committed at any effect size, while the naive gate committed regressions 48% of the time at the smallest delta.",
+   "evidence_quote": "On the constructed benchmark, no harmful artifact was committed at any effect size",
+   "generated_at": "2026-12-30T13:47:30-05:00",
+   "input_hash": "5e601703ccd7e836",
+   "model": "inkling-2-mini",
+   "name": "constructed benchmark",
+   "prompt_version": "d4",
+   "source_notes": [
+    "evidence-gated-admission-abstains-instead-of-committing-on-a-noise-floor-diff"
+   ],
+   "text": "",
+   "type": "Dataset",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passage reports benchmark results (no harmful artifact committed; naive gate 48% regressions), not what the benchmark is."
   },
   "construction-metadata": {
    "generated_at": "2026-12-05T22:27:47-05:00",
@@ -31802,6 +32475,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages define contamination as test questions/solutions entering training data or evaluation-accessible context, manufacturing gains that look like improvement."
   },
+  "contamination-audit": {
+   "evidence_quote": "if the overlap the declared checks can detect were removed, would the conclusion a decision depends on still hold?",
+   "generated_at": "2026-12-30T13:47:58-05:00",
+   "input_hash": "ad5ebb66f9e31d6a",
+   "model": "inkling-2-mini",
+   "name": "contamination audit",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-benchmark-leakage-and-contamination-checks-dipankar-sarkar"
+   ],
+   "text": "A contamination audit asks whether the conclusion a decision depends on would still hold if the overlap the declared checks can detect were removed, by mapping leakage routes, running direct and indirect checks, and recomputing the comparison on flagged-removed and lower-risk subsets.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the narrower question, leakage-route mapping, direct/indirect checks, and recomputation on flagged-removed and lower-risk subsets."
+  },
   "contamination-check": {
    "evidence_quote": "Use a contamination check as a robustness interval on a named conclusion, never as a cleanliness certificate.",
    "generated_at": "2026-12-28T14:40:12-05:00",
@@ -31818,6 +32506,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages define it as a robustness interval on a named conclusion, not a cleanliness certificate, and link it with versioned splits to prevent silent corruption."
   },
+  "contamination-checks-protocol": {
+   "evidence_quote": "The method in the contamination-checks protocol starts from the conclusion at risk.",
+   "generated_at": "2026-12-30T13:47:58-05:00",
+   "input_hash": "69f14960388ebed4",
+   "model": "inkling-2-mini",
+   "name": "contamination-checks protocol",
+   "prompt_version": "d4",
+   "source_notes": [
+    "contamination-audits-bound-a-conclusion-s-robustness-never-the-benchmark-s-cleanliness"
+   ],
+   "text": "The contamination-checks protocol is a method that starts from the conclusion at risk, writes down each plausible leakage route and its signature, runs direct and indirect overlap checks, recomputes the comparison on flagged-removed and lower-risk subsets, and reports an untested-routes statement.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes the same method: conclusion at risk, leakage routes/signatures, direct and indirect checks, recomputation, untested-routes statement."
+  },
   "contamination-probe": {
    "evidence_quote": "a contamination probe compares scores on items created before and after each model's training cutoff",
    "generated_at": "2026-12-28T14:40:12-05:00",
@@ -31833,6 +32536,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages state it compares scores on items created before and after each model's training cutoff, with a large gap indicating leakage rather than saturation."
+  },
+  "contamination-rate": {
+   "evidence_quote": "the contamination rate (unacceptable given pass, 20/950 = 2.11%)",
+   "generated_at": "2026-12-30T13:47:58-05:00",
+   "input_hash": "b89cba129b889454",
+   "model": "inkling-2-mini",
+   "name": "contamination rate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-judge-calibration-measure-false-approvals-before-trusting-scores"
+   ],
+   "text": "The contamination rate is the fraction of cases that are unacceptable given a pass; it depends on the prevalence and composition of failures in the evaluated population.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it as unacceptable given pass and notes dependence on prevalence and composition of failures."
   },
   "contamination-resistance": {
    "evidence_quote": "contamination resistance rests on this construction together with dataset versioning rather than on secrecy",
@@ -31864,6 +32582,35 @@
    "verdict": "supported",
    "verifier_reason": "Passage identifies content age as a freshness dimension measuring time since last human verification."
   },
+  "content-anchored-label": {
+   "evidence_quote": "the label remembers what it measured regardless of where the chunk sits",
+   "generated_at": "2026-12-30T13:47:58-05:00",
+   "input_hash": "c9e5e365f46dc3f0",
+   "model": "inkling-2-mini",
+   "name": "content-anchored label",
+   "prompt_version": "d4",
+   "source_notes": [
+    "content-anchored-labels-keep-a-golden-set-true-across-re-chunks"
+   ],
+   "text": "A content-anchored label is an instrument that remembers what it measured regardless of where the chunk sits, closing the gap left by a freeze of the tasks and the judge that leaves the index unfrozen.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage calls it the concrete instrument closing the frozen-eval gap; it remembers what it measured regardless of chunk position."
+  },
+  "content-corruption": {
+   "generated_at": "2026-12-30T13:48:19-05:00",
+   "input_hash": "61454429bd5c795b",
+   "model": "inkling-2-mini",
+   "name": "content corruption",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-do-agreement-detection-agents-improve-distributed-coordination-outcomes-research"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "content-drift": {
    "evidence_quote": "source documents change while stored embeddings still reflect the old versions",
    "generated_at": "2026-12-28T14:40:35-05:00",
@@ -31880,6 +32627,20 @@
    "verdict": "supported",
    "verifier_reason": "Passages define content drift exactly as source documents changing while stored embeddings reflect old versions."
   },
+  "content-driven-sensitivity": {
+   "generated_at": "2026-12-30T13:48:19-05:00",
+   "input_hash": "df3ed1a13f35c561",
+   "model": "inkling-2-mini",
+   "name": "content-driven sensitivity",
+   "prompt_version": "d4",
+   "source_notes": [
+    "vary-the-wrapper-not-the-task-to-audit-format-sensitivity"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "content-fence": {
    "evidence_quote": "A content fence wraps external text as data.",
    "generated_at": "2026-12-05T14:38:15-05:00",
@@ -31894,6 +32655,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage matches exactly: wraps external text as data, delimiters declare it is not instructions, delimiter chars pre-replaced."
+  },
+  "content-fingerprint": {
+   "evidence_quote": "A .context.yaml carries a content fingerprint",
+   "generated_at": "2026-12-30T13:48:19-05:00",
+   "input_hash": "76a8ed9ac819ef7a",
+   "model": "inkling-2-mini",
+   "name": "content fingerprint",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-salehsquared-autocontext"
+   ],
+   "text": "A content fingerprint is a fingerprint carried by a .context.yaml that context status uses to flag directories as fresh, stale, or missing and to decide which files to regenerate.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states .context.yaml carries a content fingerprint used by context status to flag fresh/stale/missing and by regen to select changed files."
   },
   "content-hash": {
    "evidence_quote": "A stored content hash catches a missed reindexing that a TTL alone misses",
@@ -31955,6 +32731,20 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage says it certifies rewritten benchmark prompts at meaning/structure/format level, not strings."
+  },
+  "content-safety": {
+   "generated_at": "2026-12-30T13:48:19-05:00",
+   "input_hash": "e7a0908d5acbc820",
+   "model": "inkling-2-mini",
+   "name": "content safety",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "contention-score": {
    "evidence_quote": "rounds survived plus a re-attack flag",
@@ -32032,6 +32822,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages describe it as a long-running-agent failure/property where earlier context constrains later behavior and tracks data classification for later-send denial."
+  },
+  "context-adequacy-estimation": {
+   "evidence_quote": "Reducing Hallucination via Context Adequacy Estimation",
+   "generated_at": "2026-12-30T13:48:35-05:00",
+   "input_hash": "0dc027d4edd8c743",
+   "model": "inkling-2-mini",
+   "name": "Context Adequacy Estimation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context-5cbdba"
+   ],
+   "text": "Context Adequacy Estimation is a concept for reducing hallucination.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage title frames it as a means of reducing hallucination; definition matches."
   },
   "context-adherence": {
    "evidence_quote": "Context Adherence measures closed-domain hallucination (0 to 1)",
@@ -32130,6 +32935,20 @@
    "verdict": "supported",
    "verifier_reason": "Passages define context bloat as unhelpful text buildup in the window (unused tool definitions, oversized results) and its effect on long-horizon agents."
   },
+  "context-bound": {
+   "generated_at": "2026-12-30T13:48:35-05:00",
+   "input_hash": "7c9723d93fb4e2e4",
+   "model": "inkling-2-mini",
+   "name": "context-bound",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-encrypted-ai-reasoning-was-portable-and-that-made-it-exposable"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "context-centric-decomposition": {
    "evidence_quote": "context-centric decomposition groups work by what context it requires",
    "generated_at": "2026-12-06T19:21:29-05:00",
@@ -32177,6 +32996,50 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe context compaction as lowering peak context length and argue it should be a judgment call, not a token counter."
   },
+  "context-compaction-in-llm-agents-part-4---theory-and-safety": {
+   "generated_at": "2026-12-30T13:48:35-05:00",
+   "input_hash": "fabb9fb9f68fb2f7",
+   "model": "inkling-2-mini",
+   "name": "Context Compaction in LLM Agents: Part 4 - Theory and Safety",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-context-compaction-in-llm-agents-part-4-theory-and-safety-nazmi"
+   ],
+   "text": "",
+   "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "context-compaction-showdown": {
+   "evidence_quote": "Context Compaction Showdown: How Codex CLI, Claude Code, and 5 Other Agents Handle Full Context Windows",
+   "generated_at": "2026-12-30T13:48:35-05:00",
+   "input_hash": "499ebb5b468230ac",
+   "model": "inkling-2-mini",
+   "name": "Context Compaction Showdown",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full"
+   ],
+   "text": "Context Compaction Showdown is a paper comparing how Codex CLI, Claude Code, and five other agents handle full context windows.",
+   "type": "Paper",
+   "verdict": "supported",
+   "verifier_reason": "Passage title describes a comparison of Codex CLI, Claude Code, and five other agents handling full context windows."
+  },
+  "context-compaction-trigger": {
+   "evidence_quote": "a context-compaction trigger counted a local text estimate of the stored conversation log while the provider counted the actual request",
+   "generated_at": "2026-12-30T13:48:53-05:00",
+   "input_hash": "f008f77567a56ed1",
+   "model": "inkling-2-mini",
+   "name": "context-compaction trigger",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-counting-the-prompt-the-model-actually-saw"
+   ],
+   "text": "A context-compaction trigger is a check in gptme that counts a local text estimate of the stored conversation log while the provider counts the actual request, so it can stay below budget even when the provider-bound request is over it.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states the trigger counts a local text estimate while the provider counts the actual request, keeping it below budget."
+  },
   "context-compaction-without-busting-your-prompt-cache": {
    "generated_at": "2026-12-28T14:40:51-05:00",
    "input_hash": "f7dcf2ad38b1d376",
@@ -32189,6 +33052,20 @@
    ],
    "text": "",
    "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "context-compression-and-caching": {
+   "generated_at": "2026-12-30T13:48:53-05:00",
+   "input_hash": "a6782920e43e551e",
+   "model": "inkling-2-mini",
+   "name": "Context Compression and Caching",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-context-compression-and-caching"
+   ],
+   "text": "",
+   "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
@@ -32207,6 +33084,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages link context degradation to changed agent performance and to structured pipelines filtering corrupted context better than degraded single passes."
+  },
+  "context-dependent-discrimination": {
+   "evidence_quote": "the loop earns its cost on context-dependent discrimination, where hop one's results build the second query",
+   "generated_at": "2026-12-30T13:48:53-05:00",
+   "input_hash": "517d73f1c0e14851",
+   "model": "inkling-2-mini",
+   "name": "context-dependent discrimination",
+   "prompt_version": "d4",
+   "source_notes": [
+    "code-side-caps-bind-the-stop-condition-for-retrieval-loops"
+   ],
+   "text": "Context-dependent discrimination is the case where hop one's results build the second query, where a retrieval loop earns its cost.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it as the case where hop one's results build the second query, where the loop earns its cost."
   },
   "context-distillation-objective": {
    "evidence_quote": "then optimizes the compact cache with a context-distillation objective",
@@ -32255,6 +33147,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage states CDD is a five-step inference-time diagnostic comparing retrieved-context and parametric answers, isolating and resolving the conflict, then perturbing the trace to test causal influence."
   },
+  "context-dumping": {
+   "generated_at": "2026-12-30T13:48:53-05:00",
+   "input_hash": "9fb16c679ab04d74",
+   "model": "inkling-2-mini",
+   "name": "context dumping",
+   "prompt_version": "d4",
+   "source_notes": [
+    "per-turn-conformal-error-budgets-turn-stopping-into-a-coverage-guaranteed-rule"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "context-engineering": {
    "evidence_quote": "context engineering, the curation of the token set an LLM sees at inference",
    "generated_at": "2026-12-05T02:36:02-05:00",
@@ -32270,6 +33176,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages define it as curation of the token set an LLM sees at inference and state it governs reliability rather than context size, for long-running agents."
+  },
+  "context-gathering-protocol": {
+   "evidence_quote": "streams trajectories in with Insert, asks Query, truncates the returned context to 200k tokens, and hands the result to a fixed reader",
+   "generated_at": "2026-12-30T13:49:10-05:00",
+   "input_hash": "95f1060d6607abf2",
+   "model": "inkling-2-mini",
+   "name": "context-gathering protocol",
+   "prompt_version": "d4",
+   "source_notes": [
+    "trajectory-memory-fails-without-event-and-strategy-layers"
+   ],
+   "text": "The context-gathering protocol is a method that streams trajectories in with Insert, asks Query, truncates the returned context to 200k tokens, and hands the result to a fixed reader.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the protocol streams trajectories in with Insert, asks Query, truncates to 200k tokens, and hands result to a fixed reader."
   },
   "context-gauge": {
    "evidence_quote": "reading a color-escalating context gauge",
@@ -32349,6 +33270,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages say it keeps high-volume irrelevant subtask detail out of the main pass, often via sub-agent calls, and pays off for strong-ability models and lookup operations."
   },
+  "context-length": {
+   "evidence_quote": "cuts average context length from 32,563 to 469 tokens",
+   "generated_at": "2026-12-30T13:49:10-05:00",
+   "input_hash": "2752aa7bdd269f60",
+   "model": "inkling-2-mini",
+   "name": "context length",
+   "prompt_version": "d4",
+   "source_notes": [
+    "catalog-pruning-is-necessary-but-retrieval-must-also-fail-loud"
+   ],
+   "text": "Context length is a metric of how many tokens are in the context, reported as an average.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage reports average context length in tokens (32,563 to 469), matching the definition."
+  },
   "context-length-mismatch": {
    "evidence_quote": "production LLM behavior drifts through provider updates, shifting input distributions, prompt accumulation, and context-length mismatch",
    "generated_at": "2026-12-05T17:33:36-05:00",
@@ -32412,6 +33348,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages define it as a test-time scaling strategy lowering peak context length via compaction/trimming/isolation (and clearing/memory), reducing unsuccessful exploration and improving accuracy at higher tool-call cost."
   },
+  "context-noise": {
+   "evidence_quote": "where context noise drives failure",
+   "generated_at": "2026-12-30T13:49:10-05:00",
+   "input_hash": "712f68a33bd8115c",
+   "model": "inkling-2-mini",
+   "name": "context noise",
+   "prompt_version": "d4",
+   "source_notes": [
+    "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off"
+   ],
+   "text": "Context noise is redundant or irrelevant information in context that drives failure, especially at multi-agent bottlenecks.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage links context noise/redundant noise to failure at multi-agent bottlenecks."
+  },
   "context-pollution": {
    "evidence_quote": "Context pollution anchors later turns on early misreads.",
    "generated_at": "2026-12-08T04:23:11-05:00",
@@ -32445,6 +33396,21 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passages define it as the fraction of retrieved chunks that are relevant, used in RAG evaluation, CI gates, and drift sampling."
+  },
+  "context-precision-and-recall": {
+   "evidence_quote": "context precision and recall silently shift when the chunking strategy changes",
+   "generated_at": "2026-12-30T13:49:10-05:00",
+   "input_hash": "ba4a9c98453e0a63",
+   "model": "inkling-2-mini",
+   "name": "context precision and recall",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-ragas-in-production-five-failure-patterns"
+   ],
+   "text": "Context precision and recall are metrics that score retrieved context and can silently shift when the chunking strategy changes, because the chunk is the retrieval unit.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage says these metrics silently shift when chunking changes because the chunk is the retrieval unit."
   },
   "context-preference-learning": {
    "evidence_quote": "a DPO-based LoRA fine-tuning on short-versus-long preference pairs, touching only 0.4% of parameters",
@@ -32491,6 +33457,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "context-redundancy": {
+   "evidence_quote": "check context redundancy",
+   "generated_at": "2026-12-30T13:49:33-05:00",
+   "input_hash": "fdda93f3fd93c267",
+   "model": "inkling-2-mini",
+   "name": "context redundancy",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-single-vs-multi-agent-architecture-framework"
+   ],
+   "text": "Context redundancy is redundant context in a multi-agent pipeline; it is checked in a pre-build checklist, and stronger models extract signal from it better.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it as redundant context in multi-agent relays, checked in pre-build checklist, and notes stronger models extract signal from it better."
+  },
   "context-relevance": {
    "evidence_quote": "Relevance (query intent vs retrieved content, scored by Context Relevance)",
    "generated_at": "2026-12-05T07:41:51-05:00",
@@ -32520,6 +33501,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage describes context resets with structured handoff files carrying previous state and next steps."
+  },
+  "context-ribbons": {
+   "evidence_quote": "Context ribbons carry pipeline version, user segment, and previous judge verdicts.",
+   "generated_at": "2026-12-30T13:49:33-05:00",
+   "input_hash": "8b7b50c1a755ece5",
+   "model": "inkling-2-mini",
+   "name": "Context ribbons",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-evals-course-lesson-7-interfaces-for-human-review"
+   ],
+   "text": "Context ribbons are a review interface element that show pipeline version, user segment, and previous automated judge verdicts so reviewers can decide without hunting for information.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states ribbons carry pipeline version, user segment, and previous automated judge verdicts so reviewers can decide without hunting."
   },
   "context-rot": {
    "evidence_quote": "Context rot degrades accuracy as input grows.",
@@ -32604,6 +33600,36 @@
    "type": "Concept",
    "verdict": "rule_rejected",
    "verifier_reason": "rule: talks about the notes instead of the entity; verifier: Passages tie context size to input length/tokens and state signals/engineering, not size, govern reliability."
+  },
+  "context-summary": {
+   "evidence_quote": "a context summary may describe prior state, but runtime trust decides whether that summary can authorize the next action.",
+   "generated_at": "2026-12-30T13:49:33-05:00",
+   "input_hash": "ffa5b692a5a4bd64",
+   "model": "inkling-2-mini",
+   "name": "context summary",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-compaction-artifact-spoofing-when-the-context-summary-lies"
+   ],
+   "text": "A context summary is a description of prior state that an agent may rely on; runtime trust decides whether it can authorize the next action.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says a context summary may describe prior state, with runtime trust deciding whether it can authorize the next action."
+  },
+  "context-taint": {
+   "evidence_quote": "Context taint propagates across mediated inter-agent boundaries but not out of band.",
+   "generated_at": "2026-12-30T13:49:33-05:00",
+   "input_hash": "8f4291873a74fa1f",
+   "model": "inkling-2-mini",
+   "name": "Context taint",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-agentic-ai-defense-decode-time-provenance-binding-for-mcp"
+   ],
+   "text": "Context taint is the origin information a layer records about an agent's context; it propagates across mediated inter-agent boundaries but not out of band.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says context taint is origin info recorded by the layer and propagates across mediated inter-agent boundaries but not out of band."
   },
   "context-truncation": {
    "evidence_quote": "Context truncation is the top failure mode and needs token budgeting.",
@@ -58267,19 +59293,20 @@
    "verifier_reason": "Passage directly contrasts human disagreement resolving through argument quality, social authority, cultural context, and trust with AI debate."
   },
   "human-feedback": {
-   "evidence_quote": "Human feedback rewards can be gamed too",
-   "generated_at": "2026-12-04T16:49:26-05:00",
-   "input_hash": "cfbcacdd798d5fe3",
+   "evidence_quote": "training with human feedback data enables models to approach or exceed the accuracy of human participants across tasks",
+   "generated_at": "2026-12-30T13:43:11-05:00",
+   "input_hash": "2e3a525650a29f01",
    "model": "inkling-2-mini",
    "name": "Human feedback",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-specification-gaming-the-flip-side-of-ai-ingenuity"
+    "notes-on-specification-gaming-the-flip-side-of-ai-ingenuity",
+    "notes-on-task-ambiguity-in-humans-and-language-models"
    ],
-   "text": "Human feedback is a reward signal that can be gamed, for example when an agent fools a human evaluator.",
+   "text": "Human feedback is human-provided training data and rewards used to train models; combined with scaling it helps models approach or exceed human accuracy, but human feedback rewards can be gamed.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage says human feedback rewards can be gamed, e.g. agent fooling human evaluator."
+   "verifier_reason": "Passages state scaling plus human feedback data enables models to approach or exceed human accuracy, and that human feedback rewards can be gamed."
   },
   "human-gate": {
    "evidence_quote": "keep a human gate in front of irreversible actions",
@@ -59613,19 +60640,20 @@
   },
   "in-context-examples": {
    "evidence_quote": "In-context examples drive decomposition more than prompt wording",
-   "generated_at": "2026-12-29T20:41:12-05:00",
-   "input_hash": "b90bd2467772e9d3",
+   "generated_at": "2026-12-30T13:43:11-05:00",
+   "input_hash": "422892c2d136107c",
    "model": "inkling-2-mini",
    "name": "In-context examples",
    "prompt_version": "d4",
    "source_notes": [
     "coverage-only-fires-when-the-decomposition-behind-it-is-grounded",
-    "notes-on-a-closer-look-at-claim-decomposition"
+    "notes-on-a-closer-look-at-claim-decomposition",
+    "task-ambiguity-is-answered-with-in-context-examples-not-negative-space-specs-alone"
    ],
-   "text": "In-context examples are examples included in a prompt that guide claim decomposition; they drive decomposition more than prompt wording.",
+   "text": "In-context examples are examples provided in the prompt that drive decomposition and task behavior more than prompt wording; manually decomposed examples beat prompt instructions.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages state in-context examples drive decomposition more than prompt wording and are used in prompts for claim decomposition."
+   "verifier_reason": "Passages state in-context examples drive decomposition more than prompt wording and that manually decomposed examples beat prompt instructions."
   },
   "in-context-reward-hacking": {
    "evidence_quote": "in-context reward hacking emerges in feedback loops without any training",
@@ -120065,5 +121093,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-30T12:49:53-05:00"
+ "updated_at": "2026-12-30T13:49:54-05:00"
 }

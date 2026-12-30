@@ -88710,7 +88710,7 @@
   "type": "Concept",
   "quote": "measuring AI performance in software engineering needs three layers (utilization, impact, cost) tracked together",
   "id": "ai-performance",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-measure-ai-performance-in-software-engineering",
@@ -88719,7 +88719,7 @@
   "type": "Concept",
   "quote": "measuring AI performance in software engineering needs three layers (utilization, impact, cost) tracked together",
   "id": "utilization",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-measure-ai-performance-in-software-engineering",
@@ -88728,7 +88728,7 @@
   "type": "Concept",
   "quote": "measuring AI performance in software engineering needs three layers (utilization, impact, cost) tracked together",
   "id": "impact",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-measure-ai-performance-in-software-engineering",
@@ -88746,7 +88746,7 @@
   "type": "Metric",
   "quote": "High time savings with flat throughput signals reinvestment, not failure.",
   "id": "time-savings",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-measure-ai-performance-in-software-engineering",
@@ -88782,7 +88782,7 @@
   "type": "Concept",
   "quote": "daily users ship 2.4 PRs/week vs 1.5 for non-users",
   "id": "daily-users",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-measure-ai-performance-in-software-engineering",
@@ -88791,7 +88791,7 @@
   "type": "Concept",
   "quote": "daily users ship 2.4 PRs/week vs 1.5 for non-users",
   "id": "non-users",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-measure-ai-performance-in-software-engineering",
@@ -88800,7 +88800,7 @@
   "type": "Method",
   "quote": "Same-engineer analysis is the gold standard for isolating AI impact",
   "id": "same-engineer-analysis",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-measure-ai-performance-in-software-engineering",
@@ -88809,7 +88809,7 @@
   "type": "Concept",
   "quote": "Comparing engineers against their own pre-AI baseline eliminates confounders",
   "id": "pre-ai-baseline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-read-and-interpret-classical-llm-metrics-vs-llm-judge-metrics",
@@ -125253,6 +125253,69 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-task-ambiguity-in-humans-and-language-models",
+  "kind": "source-note",
+  "surface": "Task Ambiguity in Humans and Language Models",
+  "type": "Paper",
+  "quote": "Notes on: Task Ambiguity in Humans and Language Models",
+  "id": "task-ambiguity-in-humans-and-language-models",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-task-ambiguity-in-humans-and-language-models",
+  "kind": "source-note",
+  "surface": "AmbiBench",
+  "type": "Dataset",
+  "quote": "The authors propose AmbiBench, a benchmark of six ambiguously-specified classification tasks",
+  "id": "ambibench",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-task-ambiguity-in-humans-and-language-models",
+  "kind": "source-note",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "dramatically improves their accuracy",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-task-ambiguity-in-humans-and-language-models",
+  "kind": "source-note",
+  "surface": "fine-tuning",
+  "type": "Method",
+  "quote": "Fine-tuning models trained without large-scale human feedback training on a small number of ambiguous in-context examples dramatically improves their accuracy.",
+  "id": "fine-tuning",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-task-ambiguity-in-humans-and-language-models",
+  "kind": "source-note",
+  "surface": "ambiguous in-context examples",
+  "type": "Concept",
+  "quote": "Fine-tuning models trained without large-scale human feedback training on a small number of ambiguous in-context examples dramatically improves their accuracy.",
+  "id": "ambiguous-in-context-examples",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-task-ambiguity-in-humans-and-language-models",
+  "kind": "source-note",
+  "surface": "human feedback",
+  "type": "Concept",
+  "quote": "training with human feedback data enables models to approach or exceed the accuracy of human participants across tasks",
+  "id": "human-feedback",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-task-ambiguity-in-humans-and-language-models",
+  "kind": "source-note",
+  "surface": "model scaling",
+  "type": "Concept",
+  "quote": "The combination of model scaling (to 175B parameters) and training with human feedback data enables models to approach or exceed the accuracy of human participants across tasks.",
+  "id": "model-scaling",
+  "how": "new"
+ },
+ {
   "note": "notes-on-task-specific-llm-evals-that-do-don-t-work",
   "kind": "source-note",
   "surface": "Off-the-shelf evals",
@@ -151845,7 +151908,7 @@
   "type": "Concept",
   "quote": "Self-reported speed is not realized value.",
   "id": "realized-value",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "realized-value-in-ai-assisted-work-needs-three-layers-not-a-speed-report",
@@ -151854,7 +151917,7 @@
   "type": "Concept",
   "quote": "Self-reported speed is not realized value.",
   "id": "self-reported-speed",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "realized-value-in-ai-assisted-work-needs-three-layers-not-a-speed-report",
@@ -151863,7 +151926,7 @@
   "type": "Paper",
   "quote": "Developers in the DX 400-company analysis report about 3.9 hours saved per week",
   "id": "dx-400-company-analysis",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "realized-value-in-ai-assisted-work-needs-three-layers-not-a-speed-report",
@@ -151890,7 +151953,7 @@
   "type": "Metric",
   "quote": "quality gates on Change Failure Rate, Change Confidence, and code maintainability",
   "id": "change-confidence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "realized-value-in-ai-assisted-work-needs-three-layers-not-a-speed-report",
@@ -151908,7 +151971,7 @@
   "type": "Method",
   "quote": "The instrument that closes that gap is cohorts by usage frequency, a per-engineer pre-AI baseline, and quality gates",
   "id": "cohorts-by-usage-frequency",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "realized-value-in-ai-assisted-work-needs-three-layers-not-a-speed-report",
@@ -151917,7 +151980,7 @@
   "type": "Method",
   "quote": "The sharpest impact measure is same-engineer comparison against the pre-AI baseline",
   "id": "same-engineer-comparison",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "realized-value-in-ai-assisted-work-needs-three-layers-not-a-speed-report",
@@ -151935,7 +151998,7 @@
   "type": "Concept",
   "quote": "Measure the full SDLC rather than the code-generation step",
   "id": "full-sdlc",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "realized-value-in-ai-assisted-work-needs-three-layers-not-a-speed-report",
@@ -151944,7 +152007,7 @@
   "type": "Concept",
   "quote": "Measure the full SDLC rather than the code-generation step",
   "id": "code-generation-step",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "reasoning-safeguards-are-per-call-boundary-checks-not-class-level-invariants",
@@ -164932,6 +164995,96 @@
   "quote": "no single stage holds all three trifecta factors",
   "id": "trifecta-factors",
   "how": "alias"
+ },
+ {
+  "note": "task-ambiguity-is-answered-with-in-context-examples-not-negative-space-specs-alone",
+  "kind": "evergreen",
+  "surface": "Task ambiguity",
+  "type": "Concept",
+  "quote": "Task ambiguity is answered with in-context examples, not negative-space specs alone",
+  "id": "task-ambiguity",
+  "how": "new"
+ },
+ {
+  "note": "task-ambiguity-is-answered-with-in-context-examples-not-negative-space-specs-alone",
+  "kind": "evergreen",
+  "surface": "in-context examples",
+  "type": "Method",
+  "quote": "Task ambiguity is answered with in-context examples, not negative-space specs alone",
+  "id": "in-context-examples",
+  "how": "alias"
+ },
+ {
+  "note": "task-ambiguity-is-answered-with-in-context-examples-not-negative-space-specs-alone",
+  "kind": "evergreen",
+  "surface": "negative-space specs",
+  "type": "Concept",
+  "quote": "Task ambiguity is answered with in-context examples, not negative-space specs alone",
+  "id": "negative-space-specs",
+  "how": "new"
+ },
+ {
+  "note": "task-ambiguity-is-answered-with-in-context-examples-not-negative-space-specs-alone",
+  "kind": "evergreen",
+  "surface": "AmbiBench",
+  "type": "Dataset",
+  "quote": "According to the AmbiBench source note, agents deduce intended behavior from context, instructions, and examples",
+  "id": "ambibench",
+  "how": "alias"
+ },
+ {
+  "note": "task-ambiguity-is-answered-with-in-context-examples-not-negative-space-specs-alone",
+  "kind": "evergreen",
+  "surface": "ambiguous in-context examples",
+  "type": "Method",
+  "quote": "Models trained without large human-feedback training gain dramatically when fine-tuned on a small number of ambiguous in-context examples.",
+  "id": "ambiguous-in-context-examples",
+  "how": "alias"
+ },
+ {
+  "note": "task-ambiguity-is-answered-with-in-context-examples-not-negative-space-specs-alone",
+  "kind": "evergreen",
+  "surface": "human-feedback training",
+  "type": "Method",
+  "quote": "at 175B parameters, combined with human-feedback training, models approach or exceed human accuracy",
+  "id": "human-feedback-training",
+  "how": "new"
+ },
+ {
+  "note": "task-ambiguity-is-answered-with-in-context-examples-not-negative-space-specs-alone",
+  "kind": "evergreen",
+  "surface": "spec-writing gap",
+  "type": "Concept",
+  "quote": "the failure is a spec-writing gap",
+  "id": "spec-writing-gap",
+  "how": "new"
+ },
+ {
+  "note": "task-ambiguity-is-answered-with-in-context-examples-not-negative-space-specs-alone",
+  "kind": "evergreen",
+  "surface": "underspecified task",
+  "type": "Concept",
+  "quote": "an underspecified task leaves the model free to fill the gap with its own reading",
+  "id": "underspecified-task",
+  "how": "new"
+ },
+ {
+  "note": "task-ambiguity-is-answered-with-in-context-examples-not-negative-space-specs-alone",
+  "kind": "evergreen",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "models approach or exceed human accuracy",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "task-ambiguity-is-answered-with-in-context-examples-not-negative-space-specs-alone",
+  "kind": "evergreen",
+  "surface": "six ambiguously-specified classification tasks",
+  "type": "Dataset",
+  "quote": "Humans and models are scored on six ambiguously-specified classification tasks",
+  "id": "six-ambiguously-specified-classification-tasks",
+  "how": "new"
  },
  {
   "note": "task-properties-not-agent-count-decide-when-multi-agent-complexity-pays",

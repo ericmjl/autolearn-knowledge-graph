@@ -1,0 +1,22 @@
+{
+ "note": "notes-on-task-ambiguity-in-humans-and-language-models",
+ "verifier_version": "v2",
+ "candidates": 1,
+ "prompt_tokens": 864,
+ "completion_tokens": 201,
+ "reasoning_tokens": 150,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 5.1,
+ "completion_tokens_all": 201,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "fine-tuning",
+   "relation": "uses",
+   "target": "ambiguous in-context examples",
+   "verdict": "supported",
+   "reason": "Quote says models are fine-tuned on ambiguous in-context examples."
+  }
+ ]
+}

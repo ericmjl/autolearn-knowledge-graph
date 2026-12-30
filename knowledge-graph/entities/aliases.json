@@ -68853,6 +68853,66 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "task-ambiguity-in-humans-and-language-models": {
+   "name": "Task Ambiguity in Humans and Language Models",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ambibench": {
+   "name": "AmbiBench",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ambiguous-in-context-examples": {
+   "name": "ambiguous in-context examples",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "model-scaling": {
+   "name": "model scaling",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "task-ambiguity": {
+   "name": "Task ambiguity",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "negative-space-specs": {
+   "name": "negative-space specs",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "human-feedback-training": {
+   "name": "human-feedback training",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "spec-writing-gap": {
+   "name": "spec-writing gap",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "underspecified-task": {
+   "name": "underspecified task",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "six-ambiguously-specified-classification-tasks": {
+   "name": "six ambiguously-specified classification tasks",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -107238,6 +107298,56 @@
    "string": 0.857,
    "cosine": 0.902,
    "note": "realized-value-in-ai-assisted-work-needs-three-layers-not-a-speed-report",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "AmbiBench",
+   "b": "BixBench",
+   "b_id": "bixbench",
+   "string": 0.824,
+   "cosine": 0.645,
+   "note": "notes-on-task-ambiguity-in-humans-and-language-models",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "ambiguous in-context examples",
+   "b": "In-context examples",
+   "b_id": "in-context-examples",
+   "string": 0.783,
+   "cosine": 0.903,
+   "note": "notes-on-task-ambiguity-in-humans-and-language-models",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Task ambiguity",
+   "b": "ambiguity",
+   "b_id": "ambiguity",
+   "string": 0.783,
+   "cosine": 0.862,
+   "note": "task-ambiguity-is-answered-with-in-context-examples-not-negative-space-specs-alone",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "negative-space specs",
+   "b": "negative space",
+   "b_id": "negative-space",
+   "string": 0.848,
+   "cosine": 0.877,
+   "note": "task-ambiguity-is-answered-with-in-context-examples-not-negative-space-specs-alone",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "human-feedback training",
+   "b": "Human feedback",
+   "b_id": "human-feedback",
+   "string": 0.757,
+   "cosine": 0.889,
+   "note": "task-ambiguity-is-answered-with-in-context-examples-not-negative-space-specs-alone",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

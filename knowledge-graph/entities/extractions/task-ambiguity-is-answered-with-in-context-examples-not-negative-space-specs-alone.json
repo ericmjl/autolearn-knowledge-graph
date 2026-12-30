@@ -1,0 +1,94 @@
+{
+ "note": "task-ambiguity-is-answered-with-in-context-examples-not-negative-space-specs-alone",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "b373ded60dbf49b4",
+ "extracted_at": "2026-12-30T13:11:25-05:00",
+ "prompt_tokens": 1288,
+ "completion_tokens": 4347,
+ "reasoning_tokens": 3743,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 211.2,
+ "completion_tokens_all": 16347,
+ "entities": [
+  {
+   "name": "Task ambiguity",
+   "type": "Concept",
+   "quote": "Task ambiguity is answered with in-context examples, not negative-space specs alone"
+  },
+  {
+   "name": "in-context examples",
+   "type": "Method",
+   "quote": "Task ambiguity is answered with in-context examples, not negative-space specs alone"
+  },
+  {
+   "name": "negative-space specs",
+   "type": "Concept",
+   "quote": "Task ambiguity is answered with in-context examples, not negative-space specs alone"
+  },
+  {
+   "name": "AmbiBench",
+   "type": "Dataset",
+   "quote": "According to the AmbiBench source note, agents deduce intended behavior from context, instructions, and examples"
+  },
+  {
+   "name": "ambiguous in-context examples",
+   "type": "Method",
+   "quote": "Models trained without large human-feedback training gain dramatically when fine-tuned on a small number of ambiguous in-context examples."
+  },
+  {
+   "name": "human-feedback training",
+   "type": "Method",
+   "quote": "at 175B parameters, combined with human-feedback training, models approach or exceed human accuracy"
+  },
+  {
+   "name": "spec-writing gap",
+   "type": "Concept",
+   "quote": "the failure is a spec-writing gap"
+  },
+  {
+   "name": "underspecified task",
+   "type": "Concept",
+   "quote": "an underspecified task leaves the model free to fill the gap with its own reading"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "models approach or exceed human accuracy"
+  },
+  {
+   "name": "six ambiguously-specified classification tasks",
+   "type": "Dataset",
+   "quote": "Humans and models are scored on six ambiguously-specified classification tasks"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Task ambiguity",
+   "relation": "depends_on",
+   "target": "in-context examples",
+   "quote": "Task ambiguity is answered with in-context examples, not negative-space specs alone",
+   "verifier": "supported",
+   "verifier_reason": "Quote says task ambiguity is answered with in-context examples, implying dependence on them."
+  },
+  {
+   "source": "in-context examples",
+   "relation": "contrasts_with",
+   "target": "negative-space specs",
+   "quote": "Task ambiguity is answered with in-context examples, not negative-space specs alone",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts in-context examples with negative-space specs (\"not ... alone\")."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 2
+ },
+ "rejected_by_verifier": []
+}

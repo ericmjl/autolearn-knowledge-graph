@@ -1,0 +1,30 @@
+{
+ "note": "task-ambiguity-is-answered-with-in-context-examples-not-negative-space-specs-alone",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 893,
+ "completion_tokens": 483,
+ "reasoning_tokens": 381,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 7.4,
+ "completion_tokens_all": 483,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Task ambiguity",
+   "relation": "depends_on",
+   "target": "in-context examples",
+   "verdict": "supported",
+   "reason": "Quote says task ambiguity is answered with in-context examples, implying dependence on them."
+  },
+  {
+   "id": 1,
+   "source": "in-context examples",
+   "relation": "contrasts_with",
+   "target": "negative-space specs",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts in-context examples with negative-space specs (\"not ... alone\")."
+  }
+ ]
+}

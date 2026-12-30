@@ -1,0 +1,73 @@
+{
+ "note": "notes-on-task-ambiguity-in-humans-and-language-models",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f2134310e01de6a7",
+ "extracted_at": "2026-12-30T13:09:14-05:00",
+ "prompt_tokens": 1394,
+ "completion_tokens": 3866,
+ "reasoning_tokens": 3423,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 83.6,
+ "completion_tokens_all": 3866,
+ "entities": [
+  {
+   "name": "Task Ambiguity in Humans and Language Models",
+   "type": "Paper",
+   "quote": "Notes on: Task Ambiguity in Humans and Language Models"
+  },
+  {
+   "name": "AmbiBench",
+   "type": "Dataset",
+   "quote": "The authors propose AmbiBench, a benchmark of six ambiguously-specified classification tasks"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "dramatically improves their accuracy"
+  },
+  {
+   "name": "fine-tuning",
+   "type": "Method",
+   "quote": "Fine-tuning models trained without large-scale human feedback training on a small number of ambiguous in-context examples dramatically improves their accuracy."
+  },
+  {
+   "name": "ambiguous in-context examples",
+   "type": "Concept",
+   "quote": "Fine-tuning models trained without large-scale human feedback training on a small number of ambiguous in-context examples dramatically improves their accuracy."
+  },
+  {
+   "name": "human feedback",
+   "type": "Concept",
+   "quote": "training with human feedback data enables models to approach or exceed the accuracy of human participants across tasks"
+  },
+  {
+   "name": "model scaling",
+   "type": "Concept",
+   "quote": "The combination of model scaling (to 175B parameters) and training with human feedback data enables models to approach or exceed the accuracy of human participants across tasks."
+  }
+ ],
+ "relations": [
+  {
+   "source": "fine-tuning",
+   "relation": "uses",
+   "target": "ambiguous in-context examples",
+   "quote": "Fine-tuning models trained without large-scale human feedback training on a small number of ambiguous in-context examples dramatically improves their accuracy.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says models are fine-tuned on ambiguous in-context examples.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 7,
+  "relations": 1
+ },
+ "rejected_by_verifier": []
+}
