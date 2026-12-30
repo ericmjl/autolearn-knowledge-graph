@@ -1,0 +1,46 @@
+{
+ "note": "a-floor-monitor-readout-pushes-the-behavioral-gate-to-out-of-band-held-out-signals",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 990,
+ "completion_tokens": 689,
+ "reasoning_tokens": 528,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.4,
+ "completion_tokens_all": 689,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "floor-level monitor readout",
+   "relation": "contrasts_with",
+   "target": "behavioral gate",
+   "verdict": "supported",
+   "reason": "Quote sets readout and behavioral gate in opposition."
+  },
+  {
+   "id": 1,
+   "source": "behavioral gate",
+   "relation": "depends_on",
+   "target": "out-of-band held-out signals",
+   "verdict": "supported",
+   "reason": "Gate is pushed to out-of-band held-out signals."
+  },
+  {
+   "id": 2,
+   "source": "held-out tasks",
+   "relation": "contrasts_with",
+   "target": "verifier exploits",
+   "verdict": "supported",
+   "reason": "Held-out tasks catch overfitting but not verifier exploits."
+  },
+  {
+   "id": 3,
+   "source": "low-readout run",
+   "relation": "depends_on",
+   "target": "pass^k",
+   "verdict": "supported",
+   "reason": "Low-readout run needs pass^k before being treated as controlled."
+  }
+ ]
+}

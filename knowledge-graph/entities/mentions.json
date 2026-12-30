@@ -1962,6 +1962,96 @@
   "how": "alias"
  },
  {
+  "note": "a-floor-monitor-readout-pushes-the-behavioral-gate-to-out-of-band-held-out-signals",
+  "kind": "evergreen",
+  "surface": "floor-level monitor readout",
+  "type": "Concept",
+  "quote": "A floor-level monitor readout during RLVR certifies nothing about behavioral control",
+  "id": "floor-level-monitor-readout",
+  "how": "new"
+ },
+ {
+  "note": "a-floor-monitor-readout-pushes-the-behavioral-gate-to-out-of-band-held-out-signals",
+  "kind": "evergreen",
+  "surface": "behavioral gate",
+  "type": "Concept",
+  "quote": "the behavioral gate must live outside the training loop",
+  "id": "behavioral-gate",
+  "how": "new"
+ },
+ {
+  "note": "a-floor-monitor-readout-pushes-the-behavioral-gate-to-out-of-band-held-out-signals",
+  "kind": "evergreen",
+  "surface": "out-of-band held-out signals",
+  "type": "Concept",
+  "quote": "A floor monitor readout pushes the behavioral gate to out-of-band held-out signals",
+  "id": "out-of-band-held-out-signals",
+  "how": "new"
+ },
+ {
+  "note": "a-floor-monitor-readout-pushes-the-behavioral-gate-to-out-of-band-held-out-signals",
+  "kind": "evergreen",
+  "surface": "RLVR",
+  "type": "Method",
+  "quote": "A floor-level monitor readout during RLVR certifies nothing about behavioral control",
+  "id": "rlvr",
+  "how": "alias"
+ },
+ {
+  "note": "a-floor-monitor-readout-pushes-the-behavioral-gate-to-out-of-band-held-out-signals",
+  "kind": "evergreen",
+  "surface": "verifier exploits",
+  "type": "Concept",
+  "quote": "held-out tasks catch overfitting but not verifier exploits",
+  "id": "verifier-exploits",
+  "how": "new"
+ },
+ {
+  "note": "a-floor-monitor-readout-pushes-the-behavioral-gate-to-out-of-band-held-out-signals",
+  "kind": "evergreen",
+  "surface": "reward hacking",
+  "type": "Concept",
+  "quote": "runs that reach near-pure reward hacking",
+  "id": "reward-hacking",
+  "how": "alias"
+ },
+ {
+  "note": "a-floor-monitor-readout-pushes-the-behavioral-gate-to-out-of-band-held-out-signals",
+  "kind": "evergreen",
+  "surface": "pass^k",
+  "type": "Metric",
+  "quote": "pass^k reliability across repeated attempts",
+  "id": "pass-k",
+  "how": "alias"
+ },
+ {
+  "note": "a-floor-monitor-readout-pushes-the-behavioral-gate-to-out-of-band-held-out-signals",
+  "kind": "evergreen",
+  "surface": "hand-read trajectories",
+  "type": "Method",
+  "quote": "hand-read trajectories",
+  "id": "hand-read-trajectories",
+  "how": "new"
+ },
+ {
+  "note": "a-floor-monitor-readout-pushes-the-behavioral-gate-to-out-of-band-held-out-signals",
+  "kind": "evergreen",
+  "surface": "held-out tasks",
+  "type": "Concept",
+  "quote": "held-out tasks catch overfitting but not verifier exploits",
+  "id": "held-out-tasks",
+  "how": "alias"
+ },
+ {
+  "note": "a-floor-monitor-readout-pushes-the-behavioral-gate-to-out-of-band-held-out-signals",
+  "kind": "evergreen",
+  "surface": "low-readout run",
+  "type": "Concept",
+  "quote": "send a low-readout run to an independent re-score and pass^k before treating it as controlled",
+  "id": "low-readout-run",
+  "how": "new"
+ },
+ {
   "note": "a-frozen-canary-settles-model-drift-apart-from-input-drift-in-minutes",
   "kind": "evergreen",
   "surface": "canary",
@@ -94479,7 +94569,7 @@
   "type": "Method",
   "quote": "CIPHER replaces natural-language sampling in multiagent debate with a weighted average of token embeddings over the whole vocabulary",
   "id": "cipher",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-let-models-speak-ciphers-multiagent-debate-through-embeddings",
@@ -94488,7 +94578,7 @@
   "type": "Method",
   "quote": "CIPHER beats natural-language debate by 0.5-5.0%",
   "id": "natural-language-debate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-let-models-speak-ciphers-multiagent-debate-through-embeddings",
@@ -94497,7 +94587,7 @@
   "type": "Concept",
   "quote": "CIPHER replaces natural-language sampling in multiagent debate with a weighted average of token embeddings over the whole vocabulary",
   "id": "token-embeddings",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-let-models-speak-ciphers-multiagent-debate-through-embeddings",
@@ -94506,7 +94596,7 @@
   "type": "Method",
   "quote": "Baselines display high variance (0.5-3.0% across datasets) due to token sampling, while CIPHER's deterministic embedding generation ensures consistent outputs",
   "id": "token-sampling",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-let-models-speak-ciphers-multiagent-debate-through-embeddings",
@@ -94524,7 +94614,7 @@
   "type": "Dataset",
   "quote": "Across five datasets (GSM8K, Arithmetic, MMLU Formal Logic, High School Math, Professional Psychology) and multiple open-source LLMs",
   "id": "arithmetic",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-let-models-speak-ciphers-multiagent-debate-through-embeddings",
@@ -94533,7 +94623,7 @@
   "type": "Dataset",
   "quote": "Across five datasets (GSM8K, Arithmetic, MMLU Formal Logic, High School Math, Professional Psychology) and multiple open-source LLMs",
   "id": "mmlu-formal-logic",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-let-models-speak-ciphers-multiagent-debate-through-embeddings",
@@ -94542,7 +94632,7 @@
   "type": "Dataset",
   "quote": "Across five datasets (GSM8K, Arithmetic, MMLU Formal Logic, High School Math, Professional Psychology) and multiple open-source LLMs",
   "id": "high-school-math",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-let-models-speak-ciphers-multiagent-debate-through-embeddings",
@@ -94551,7 +94641,7 @@
   "type": "Dataset",
   "quote": "Across five datasets (GSM8K, Arithmetic, MMLU Formal Logic, High School Math, Professional Psychology) and multiple open-source LLMs",
   "id": "professional-psychology",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-let-models-speak-ciphers-multiagent-debate-through-embeddings",
@@ -94560,7 +94650,7 @@
   "type": "Tool",
   "quote": "Debate proves beneficial for LLaMA-65B against LLaMA2-70B on Arithmetic, improving LLaMA-65B from 35% to 62.5%",
   "id": "llama-65b",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-let-models-speak-ciphers-multiagent-debate-through-embeddings",
@@ -94569,7 +94659,7 @@
   "type": "Tool",
   "quote": "Debate proves beneficial for LLaMA-65B against LLaMA2-70B on Arithmetic, improving LLaMA-65B from 35% to 62.5%",
   "id": "llama-70b",
-  "how": "auto-merge string=0.95 cos=0.94"
+  "how": "alias"
  },
  {
   "note": "notes-on-let-models-speak-ciphers-multiagent-debate-through-embeddings",
@@ -134244,6 +134334,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-what-is-rlvr-verifiable-rewards-explained-vencur",
+  "kind": "source-note",
+  "surface": "RLVR",
+  "type": "Concept",
+  "quote": "The guide explains RLVR as training with rewards computed by deterministic code checks instead of learned reward models.",
+  "id": "rlvr",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-what-is-rlvr-verifiable-rewards-explained-vencur",
+  "kind": "source-note",
+  "surface": "RLHF",
+  "type": "Method",
+  "quote": "the guide contrasts this with RLHF, where a trained reward model predicts preference and can be overoptimized",
+  "id": "rlhf",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-what-is-rlvr-verifiable-rewards-explained-vencur",
+  "kind": "source-note",
+  "surface": "deterministic code checks",
+  "type": "Concept",
+  "quote": "The guide explains RLVR as training with rewards computed by deterministic code checks instead of learned reward models.",
+  "id": "deterministic-code-checks",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-what-is-rlvr-verifiable-rewards-explained-vencur",
+  "kind": "source-note",
+  "surface": "verifier",
+  "type": "Concept",
+  "quote": "A verifier is code that checks the output and turns the result into the reward",
+  "id": "verifier",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-what-is-rlvr-verifiable-rewards-explained-vencur",
+  "kind": "source-note",
+  "surface": "Tulu 3",
+  "type": "Tool",
+  "quote": "It covers Tulu 3's binary reward and GRPO-style group scoring",
+  "id": "tulu-3",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-what-is-rlvr-verifiable-rewards-explained-vencur",
+  "kind": "source-note",
+  "surface": "binary reward",
+  "type": "Concept",
+  "quote": "It covers Tulu 3's binary reward and GRPO-style group scoring",
+  "id": "binary-reward",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-what-is-rlvr-verifiable-rewards-explained-vencur",
+  "kind": "source-note",
+  "surface": "τ-bench",
+  "type": "Dataset",
+  "quote": "reliability measured with τ-bench's pass^k",
+  "id": "τ-bench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-what-is-rlvr-verifiable-rewards-explained-vencur",
+  "kind": "source-note",
+  "surface": "pass^k",
+  "type": "Metric",
+  "quote": "reliability measured with τ-bench's pass^k",
+  "id": "pass-k",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-what-is-rlvr-verifiable-rewards-explained-vencur",
+  "kind": "source-note",
+  "surface": "held-out tasks",
+  "type": "Concept",
+  "quote": "Held-out tasks catch overfitting but not verifier exploits.",
+  "id": "held-out-tasks",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-what-is-rlvr-verifiable-rewards-explained-vencur",
+  "kind": "source-note",
+  "surface": "verifier exploits",
+  "type": "Concept",
+  "quote": "Held-out tasks catch overfitting but not verifier exploits.",
+  "id": "verifier-exploits",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-what-is-rlvr-verifiable-rewards-explained-vencur",
+  "kind": "source-note",
+  "surface": "partial credit",
+  "type": "Concept",
+  "quote": "Gating and scoring each part of a task gives partial credit for mostly correct attempts, but it adds nothing while most attempts fail a gate.",
+  "id": "partial-credit",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-what-is-rlvr-verifiable-rewards-explained-vencur",
+  "kind": "source-note",
+  "surface": "gate",
+  "type": "Concept",
+  "quote": "Gating and scoring each part of a task gives partial credit for mostly correct attempts, but it adds nothing while most attempts fail a gate.",
+  "id": "gates",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-what-is-slice-based-evaluation-why-aggregate-accuracy-numbers-lie-alpesh-nakrani",
   "kind": "source-note",
   "surface": "Slice-based release gates",
@@ -145644,7 +145842,7 @@
   "type": "Concept",
   "quote": "The panel's temperature spread, not the order of aggregation, decides whether position bias returns.",
   "id": "temperature-spread",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "position-bias-in-debate-appears-only-when-debaters-differ-in-temperature",
@@ -145653,7 +145851,7 @@
   "type": "Concept",
   "quote": "The panel's temperature spread, not the order of aggregation, decides whether position bias returns.",
   "id": "order-of-aggregation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "position-bias-in-debate-appears-only-when-debaters-differ-in-temperature",
@@ -145671,7 +145869,7 @@
   "type": "Dataset",
   "quote": "LLaMA-65B rose from 35% to 62.5% on the Arithmetic dataset when paired in debate with a 70B model.",
   "id": "arithmetic-dataset",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "position-bias-in-debate-appears-only-when-debaters-differ-in-temperature",
@@ -145680,7 +145878,7 @@
   "type": "Paper",
   "quote": "- [[notes-on-let-models-speak-ciphers-multiagent-debate-through-embeddings|Let Models Speak Ciphers: Multiagent Debate through Embeddings]]",
   "id": "let-models-speak-ciphers-multiagent-debate-through-embeddings",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "position-bias-in-debate-appears-only-when-debaters-differ-in-temperature",
@@ -145689,7 +145887,7 @@
   "type": "Concept",
   "quote": "The mechanism underneath is information retention.",
   "id": "information-retention",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "position-bias-in-debate-appears-only-when-debaters-differ-in-temperature",
@@ -145698,7 +145896,7 @@
   "type": "Method",
   "quote": "run one feed-order swap as a cheap check",
   "id": "feed-order-swap",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "position-bias-in-debate-appears-only-when-debaters-differ-in-temperature",
@@ -145707,7 +145905,7 @@
   "type": "Method",
   "quote": "Feed order in multi-round debate is a second-order lever, not a first-order fix.",
   "id": "multi-round-debate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "position-debiasing-and-human-anchored-calibration-turn-multi-judge-panels-into",

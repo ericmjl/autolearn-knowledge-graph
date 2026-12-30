@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-what-is-rlvr-verifiable-rewards-explained-vencur",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1146,
+ "completion_tokens": 1691,
+ "reasoning_tokens": 1413,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 34.5,
+ "completion_tokens_all": 1691,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "RLVR",
+   "relation": "uses",
+   "target": "deterministic code checks",
+   "verdict": "supported",
+   "reason": "Quote says RLVR rewards are computed by deterministic code checks."
+  },
+  {
+   "id": 1,
+   "source": "RLVR",
+   "relation": "contrasts_with",
+   "target": "RLHF",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts RLVR with RLHF."
+  },
+  {
+   "id": 2,
+   "source": "RLVR",
+   "relation": "uses",
+   "target": "verifier",
+   "verdict": "supported",
+   "reason": "Verifier is defined as the code checking output and producing reward."
+  },
+  {
+   "id": 3,
+   "source": "Tulu 3",
+   "relation": "uses",
+   "target": "binary reward",
+   "verdict": "supported",
+   "reason": "Quote references Tulu 3's binary reward."
+  },
+  {
+   "id": 4,
+   "source": "pass^k",
+   "relation": "part_of",
+   "target": "τ-bench",
+   "verdict": "supported",
+   "reason": "Quote calls pass^k τ-bench's reliability measure."
+  },
+  {
+   "id": 5,
+   "source": "held-out tasks",
+   "relation": "contrasts_with",
+   "target": "verifier exploits",
+   "verdict": "supported",
+   "reason": "Quote contrasts held-out tasks' catch of overfitting vs not verifier exploits."
+  },
+  {
+   "id": 6,
+   "source": "partial credit",
+   "relation": "depends_on",
+   "target": "gate",
+   "verdict": "supported",
+   "reason": "Quote ties partial credit to gating and notes it adds nothing when attempts fail a gate."
+  }
+ ]
+}

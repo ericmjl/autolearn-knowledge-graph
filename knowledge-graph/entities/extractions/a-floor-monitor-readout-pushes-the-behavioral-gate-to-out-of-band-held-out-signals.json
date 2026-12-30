@@ -1,0 +1,110 @@
+{
+ "note": "a-floor-monitor-readout-pushes-the-behavioral-gate-to-out-of-band-held-out-signals",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "1be913888f03ef52",
+ "extracted_at": "2026-12-30T05:11:32-05:00",
+ "prompt_tokens": 1447,
+ "completion_tokens": 4344,
+ "reasoning_tokens": 3621,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 228.8,
+ "completion_tokens_all": 16344,
+ "entities": [
+  {
+   "name": "floor-level monitor readout",
+   "type": "Concept",
+   "quote": "A floor-level monitor readout during RLVR certifies nothing about behavioral control"
+  },
+  {
+   "name": "behavioral gate",
+   "type": "Concept",
+   "quote": "the behavioral gate must live outside the training loop"
+  },
+  {
+   "name": "out-of-band held-out signals",
+   "type": "Concept",
+   "quote": "A floor monitor readout pushes the behavioral gate to out-of-band held-out signals"
+  },
+  {
+   "name": "RLVR",
+   "type": "Method",
+   "quote": "A floor-level monitor readout during RLVR certifies nothing about behavioral control"
+  },
+  {
+   "name": "verifier exploits",
+   "type": "Concept",
+   "quote": "held-out tasks catch overfitting but not verifier exploits"
+  },
+  {
+   "name": "reward hacking",
+   "type": "Concept",
+   "quote": "runs that reach near-pure reward hacking"
+  },
+  {
+   "name": "pass^k",
+   "type": "Metric",
+   "quote": "pass^k reliability across repeated attempts"
+  },
+  {
+   "name": "hand-read trajectories",
+   "type": "Method",
+   "quote": "hand-read trajectories"
+  },
+  {
+   "name": "held-out tasks",
+   "type": "Concept",
+   "quote": "held-out tasks catch overfitting but not verifier exploits"
+  },
+  {
+   "name": "low-readout run",
+   "type": "Concept",
+   "quote": "send a low-readout run to an independent re-score and pass^k before treating it as controlled"
+  }
+ ],
+ "relations": [
+  {
+   "source": "floor-level monitor readout",
+   "relation": "contrasts_with",
+   "target": "behavioral gate",
+   "quote": "A floor-level monitor readout during RLVR certifies nothing about behavioral control, so the behavioral gate must live outside the training loop.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets readout and behavioral gate in opposition."
+  },
+  {
+   "source": "behavioral gate",
+   "relation": "depends_on",
+   "target": "out-of-band held-out signals",
+   "quote": "A floor monitor readout pushes the behavioral gate to out-of-band held-out signals",
+   "verifier": "supported",
+   "verifier_reason": "Gate is pushed to out-of-band held-out signals."
+  },
+  {
+   "source": "held-out tasks",
+   "relation": "contrasts_with",
+   "target": "verifier exploits",
+   "quote": "held-out tasks catch overfitting but not verifier exploits",
+   "verifier": "supported",
+   "verifier_reason": "Held-out tasks catch overfitting but not verifier exploits."
+  },
+  {
+   "source": "low-readout run",
+   "relation": "depends_on",
+   "target": "pass^k",
+   "quote": "send a low-readout run to an independent re-score and pass^k before treating it as controlled",
+   "verifier": "supported",
+   "verifier_reason": "Low-readout run needs pass^k before being treated as controlled."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

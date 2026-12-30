@@ -68165,6 +68165,60 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "floor-level-monitor-readout": {
+   "name": "floor-level monitor readout",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "behavioral-gate": {
+   "name": "behavioral gate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "out-of-band-held-out-signals": {
+   "name": "out-of-band held-out signals",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "verifier-exploits": {
+   "name": "verifier exploits",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hand-read-trajectories": {
+   "name": "hand-read trajectories",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "low-readout-run": {
+   "name": "low-readout run",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "deterministic-code-checks": {
+   "name": "deterministic code checks",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tulu-3": {
+   "name": "Tulu 3",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "binary-reward": {
+   "name": "binary reward",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -106090,6 +106144,36 @@
    "string": 0.778,
    "cosine": 0.859,
    "note": "position-bias-in-debate-appears-only-when-debaters-differ-in-temperature",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "behavioral gate",
+   "b": "Behavioral signals",
+   "b_id": "behavioral-signals",
+   "string": 0.812,
+   "cosine": 0.772,
+   "note": "a-floor-monitor-readout-pushes-the-behavioral-gate-to-out-of-band-held-out-signals",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "hand-read trajectories",
+   "b": "band trajectories",
+   "b_id": "band-trajectories",
+   "string": 0.811,
+   "cosine": 0.767,
+   "note": "a-floor-monitor-readout-pushes-the-behavioral-gate-to-out-of-band-held-out-signals",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "deterministic code checks",
+   "b": "deterministic checks",
+   "b_id": "deterministic-checks",
+   "string": 0.884,
+   "cosine": 0.935,
+   "note": "notes-on-what-is-rlvr-verifiable-rewards-explained-vencur",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

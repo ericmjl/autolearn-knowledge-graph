@@ -1,0 +1,150 @@
+{
+ "note": "notes-on-what-is-rlvr-verifiable-rewards-explained-vencur",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f97af696c9aa54a8",
+ "extracted_at": "2026-12-30T05:08:59-05:00",
+ "prompt_tokens": 1556,
+ "completion_tokens": 4499,
+ "reasoning_tokens": 3422,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 78.9,
+ "completion_tokens_all": 4499,
+ "entities": [
+  {
+   "name": "RLVR",
+   "type": "Concept",
+   "quote": "The guide explains RLVR as training with rewards computed by deterministic code checks instead of learned reward models."
+  },
+  {
+   "name": "RLHF",
+   "type": "Method",
+   "quote": "the guide contrasts this with RLHF, where a trained reward model predicts preference and can be overoptimized"
+  },
+  {
+   "name": "deterministic code checks",
+   "type": "Concept",
+   "quote": "The guide explains RLVR as training with rewards computed by deterministic code checks instead of learned reward models."
+  },
+  {
+   "name": "verifier",
+   "type": "Concept",
+   "quote": "A verifier is code that checks the output and turns the result into the reward"
+  },
+  {
+   "name": "Tulu 3",
+   "type": "Tool",
+   "quote": "It covers Tulu 3's binary reward and GRPO-style group scoring"
+  },
+  {
+   "name": "binary reward",
+   "type": "Concept",
+   "quote": "It covers Tulu 3's binary reward and GRPO-style group scoring"
+  },
+  {
+   "name": "τ-bench",
+   "type": "Dataset",
+   "quote": "reliability measured with τ-bench's pass^k"
+  },
+  {
+   "name": "pass^k",
+   "type": "Metric",
+   "quote": "reliability measured with τ-bench's pass^k"
+  },
+  {
+   "name": "held-out tasks",
+   "type": "Concept",
+   "quote": "Held-out tasks catch overfitting but not verifier exploits."
+  },
+  {
+   "name": "verifier exploits",
+   "type": "Concept",
+   "quote": "Held-out tasks catch overfitting but not verifier exploits."
+  },
+  {
+   "name": "partial credit",
+   "type": "Concept",
+   "quote": "Gating and scoring each part of a task gives partial credit for mostly correct attempts, but it adds nothing while most attempts fail a gate."
+  },
+  {
+   "name": "gate",
+   "type": "Concept",
+   "quote": "Gating and scoring each part of a task gives partial credit for mostly correct attempts, but it adds nothing while most attempts fail a gate."
+  }
+ ],
+ "relations": [
+  {
+   "source": "RLVR",
+   "relation": "uses",
+   "target": "deterministic code checks",
+   "quote": "The guide explains RLVR as training with rewards computed by deterministic code checks instead of learned reward models.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says RLVR rewards are computed by deterministic code checks.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "RLVR",
+   "relation": "contrasts_with",
+   "target": "RLHF",
+   "quote": "RLVR rewards come from deterministic code checks, not learned reward models. A verifier is code that checks the output and turns the result into the reward; the guide contrasts this with RLHF, where a trained reward model predicts preference and can be overoptimized.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts RLVR with RLHF."
+  },
+  {
+   "source": "RLVR",
+   "relation": "uses",
+   "target": "verifier",
+   "quote": "RLVR rewards come from deterministic code checks, not learned reward models. A verifier is code that checks the output and turns the result into the reward; the guide contrasts this with RLHF, where a trained reward model predicts preference and can be overoptimized.",
+   "verifier": "supported",
+   "verifier_reason": "Verifier is defined as the code checking output and producing reward.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Tulu 3",
+   "relation": "uses",
+   "target": "binary reward",
+   "quote": "It covers Tulu 3's binary reward and GRPO-style group scoring",
+   "verifier": "supported",
+   "verifier_reason": "Quote references Tulu 3's binary reward.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "pass^k",
+   "relation": "part_of",
+   "target": "τ-bench",
+   "quote": "reliability measured with τ-bench's pass^k",
+   "verifier": "supported",
+   "verifier_reason": "Quote calls pass^k τ-bench's reliability measure."
+  },
+  {
+   "source": "held-out tasks",
+   "relation": "contrasts_with",
+   "target": "verifier exploits",
+   "quote": "Held-out tasks catch overfitting but not verifier exploits.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts held-out tasks' catch of overfitting vs not verifier exploits."
+  },
+  {
+   "source": "partial credit",
+   "relation": "depends_on",
+   "target": "gate",
+   "quote": "Gating and scoring each part of a task gives partial credit for mostly correct attempts, but it adds nothing while most attempts fail a gate.",
+   "verifier": "supported",
+   "verifier_reason": "Quote ties partial credit to gating and notes it adds nothing when attempts fail a gate."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}
