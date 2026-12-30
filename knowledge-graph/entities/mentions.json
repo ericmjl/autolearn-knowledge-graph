@@ -65520,6 +65520,96 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-citations-were-not-enough-for-safety-critical-requirements-rag-konstantin-tarandevich",
+  "kind": "source-note",
+  "surface": "Citations Were Not Enough for Safety-Critical Requirements RAG",
+  "type": "Paper",
+  "quote": "Citations Were Not Enough for Safety-Critical Requirements RAG",
+  "id": "citations-were-not-enough-for-safety-critical-requirements-rag",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-citations-were-not-enough-for-safety-critical-requirements-rag-konstantin-tarandevich",
+  "kind": "source-note",
+  "surface": "Konstantin Tarandevich",
+  "type": "Person",
+  "quote": "| Konstantin Tarandevich",
+  "id": "konstantin-tarandevich",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-citations-were-not-enough-for-safety-critical-requirements-rag-konstantin-tarandevich",
+  "kind": "source-note",
+  "surface": "13,244 sanitized automotive requirement records",
+  "type": "Dataset",
+  "quote": "A free-text selective-answering RAG over 13,244 sanitized automotive requirement records",
+  "id": "13-244-sanitized-automotive-requirement-records",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-citations-were-not-enough-for-safety-critical-requirements-rag-konstantin-tarandevich",
+  "kind": "source-note",
+  "surface": "selective-answering RAG",
+  "type": "Method",
+  "quote": "A free-text selective-answering RAG over 13,244 sanitized automotive requirement records",
+  "id": "selective-answering-rag",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-citations-were-not-enough-for-safety-critical-requirements-rag-konstantin-tarandevich",
+  "kind": "source-note",
+  "surface": "sufficiency rater",
+  "type": "Method",
+  "quote": "On the development-validation split the sufficiency rater reached AUROC 0.5625",
+  "id": "sufficiency-rater",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-citations-were-not-enough-for-safety-critical-requirements-rag-konstantin-tarandevich",
+  "kind": "source-note",
+  "surface": "AUROC",
+  "type": "Metric",
+  "quote": "the sufficiency rater reached AUROC 0.5625",
+  "id": "auroc",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-citations-were-not-enough-for-safety-critical-requirements-rag-konstantin-tarandevich",
+  "kind": "source-note",
+  "surface": "false-sufficient rate",
+  "type": "Metric",
+  "quote": "with a false-sufficient rate of 0.6875",
+  "id": "false-sufficient-rate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-citations-were-not-enough-for-safety-critical-requirements-rag-konstantin-tarandevich",
+  "kind": "source-note",
+  "surface": "citations",
+  "type": "Concept",
+  "quote": "Citations, schemas, exact-quote checks, admissibility rules and deterministic guards are necessary",
+  "id": "citations",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-citations-were-not-enough-for-safety-critical-requirements-rag-konstantin-tarandevich",
+  "kind": "source-note",
+  "surface": "refusal behavior",
+  "type": "Concept",
+  "quote": "it is proven by refusal behavior under insufficient evidence",
+  "id": "refusal-behavior",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-citations-were-not-enough-for-safety-critical-requirements-rag-konstantin-tarandevich",
+  "kind": "source-note",
+  "surface": "abstention",
+  "type": "Concept",
+  "quote": "abstention must be a first-class requirement",
+  "id": "abstention",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-classifier-context-rot-monitor-performance-degrades-with-context-length",
   "kind": "source-note",
   "surface": "Classifier context rot",
@@ -88305,7 +88395,7 @@
   "type": "Person",
   "quote": "Matt Doughty argues that raw token pricing misses the cost drivers of agentic workflows",
   "id": "matt-doughty",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
@@ -88332,7 +88422,7 @@
   "type": "Tool",
   "quote": "Prefactor wraps the SDK so each span carries the behavior label alongside the token count",
   "id": "prefactor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
@@ -88341,7 +88431,7 @@
   "type": "Concept",
   "quote": "raw token pricing misses the cost drivers of agentic workflows",
   "id": "token-pricing",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
@@ -88350,7 +88440,7 @@
   "type": "Concept",
   "quote": "Iteration count drives cost per outcome.",
   "id": "iteration-count",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
@@ -88359,7 +88449,7 @@
   "type": "Concept",
   "quote": "Planning horizon is a prompt configuration choice.",
   "id": "planning-horizon",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
@@ -88368,7 +88458,7 @@
   "type": "Concept",
   "quote": "Tool call overhead compounds per run.",
   "id": "tool-call-overhead",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
@@ -88377,7 +88467,7 @@
   "type": "Concept",
   "quote": "Span-level instrumentation attributes cost to behavior.",
   "id": "span-level-instrumentation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
@@ -88386,7 +88476,7 @@
   "type": "Metric",
   "quote": "Per-outcome cost is total tokens across all spans for a completed task divided by successful outcomes",
   "id": "per-outcome-cost",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
@@ -88395,7 +88485,7 @@
   "type": "Metric",
   "quote": "iteration efficiency is the ratio of task-completing runs to total runs weighted by token cost",
   "id": "iteration-efficiency",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
@@ -155907,6 +155997,96 @@
   "how": "alias"
  },
  {
+  "note": "safety-critical-sufficiency-gates-are-proved-by-refusal-behavior-not-citations",
+  "kind": "evergreen",
+  "surface": "sufficiency gate",
+  "type": "Concept",
+  "quote": "A sufficiency gate is proved at the operating point where evidence is missing, not at its headline accuracy.",
+  "id": "sufficiency-gates",
+  "how": "alias"
+ },
+ {
+  "note": "safety-critical-sufficiency-gates-are-proved-by-refusal-behavior-not-citations",
+  "kind": "evergreen",
+  "surface": "refusal behavior",
+  "type": "Concept",
+  "quote": "That refusal behavior is the safety question.",
+  "id": "refusal-behavior",
+  "how": "alias"
+ },
+ {
+  "note": "safety-critical-sufficiency-gates-are-proved-by-refusal-behavior-not-citations",
+  "kind": "evergreen",
+  "surface": "automatic sufficiency rater",
+  "type": "Method",
+  "quote": "The automatic sufficiency rater failed the gate: AUROC 0.5625 with one-sided lower bound 0.4537 and a false-sufficient rate of 0.6875",
+  "id": "automatic-sufficiency-rater",
+  "how": "new"
+ },
+ {
+  "note": "safety-critical-sufficiency-gates-are-proved-by-refusal-behavior-not-citations",
+  "kind": "evergreen",
+  "surface": "AUROC",
+  "type": "Metric",
+  "quote": "The automatic sufficiency rater failed the gate: AUROC 0.5625 with one-sided lower bound 0.4537 and a false-sufficient rate of 0.6875",
+  "id": "auroc",
+  "how": "alias"
+ },
+ {
+  "note": "safety-critical-sufficiency-gates-are-proved-by-refusal-behavior-not-citations",
+  "kind": "evergreen",
+  "surface": "false-sufficient rate",
+  "type": "Metric",
+  "quote": "The automatic sufficiency rater failed the gate: AUROC 0.5625 with one-sided lower bound 0.4537 and a false-sufficient rate of 0.6875",
+  "id": "false-sufficient-rate",
+  "how": "alias"
+ },
+ {
+  "note": "safety-critical-sufficiency-gates-are-proved-by-refusal-behavior-not-citations",
+  "kind": "evergreen",
+  "surface": "coverage",
+  "type": "Metric",
+  "quote": "Report the false-sufficient rate next to coverage, treat abstention as a first-class requirement",
+  "id": "coverage",
+  "how": "alias"
+ },
+ {
+  "note": "safety-critical-sufficiency-gates-are-proved-by-refusal-behavior-not-citations",
+  "kind": "evergreen",
+  "surface": "Citations",
+  "type": "Concept",
+  "quote": "Citations, schemas, exact-quote checks, admissibility rules and deterministic guards are necessary but do not prove grounding; they catch malformed output, not missing evidence.",
+  "id": "citations",
+  "how": "alias"
+ },
+ {
+  "note": "safety-critical-sufficiency-gates-are-proved-by-refusal-behavior-not-citations",
+  "kind": "evergreen",
+  "surface": "three-condition diagnostic",
+  "type": "Method",
+  "quote": "Measure the gate against the three-condition diagnostic: oracle, retrieved, and evidence-removed.",
+  "id": "three-condition-diagnostic",
+  "how": "new"
+ },
+ {
+  "note": "safety-critical-sufficiency-gates-are-proved-by-refusal-behavior-not-citations",
+  "kind": "evergreen",
+  "surface": "selective risk",
+  "type": "Metric",
+  "quote": "on retrieved context it published 28 answers with ten harmful (35.7% selective risk)",
+  "id": "selective-risk",
+  "how": "alias"
+ },
+ {
+  "note": "safety-critical-sufficiency-gates-are-proved-by-refusal-behavior-not-citations",
+  "kind": "evergreen",
+  "surface": "STOP decision",
+  "type": "Concept",
+  "quote": "A frozen five-condition development gate ended in a STOP decision",
+  "id": "stop-decision",
+  "how": "new"
+ },
+ {
   "note": "same-model-verification-inherits-the-agent-s-blind-spots",
   "kind": "evergreen",
   "surface": "same-model verification",
@@ -160980,7 +161160,7 @@
   "type": "Concept",
   "quote": "Span-level per-outcome cost is the early signal for agent reliability",
   "id": "agent-reliability",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability",
@@ -161007,7 +161187,7 @@
   "type": "Metric",
   "quote": "per-outcome cost, iteration efficiency, and model routing accuracy are the three metrics that matter",
   "id": "model-routing-accuracy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability",
@@ -161034,7 +161214,7 @@
   "type": "Organization",
   "quote": "Klarna's agent handled 2.3 million conversations in November 2025",
   "id": "klarna",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability",
@@ -161043,7 +161223,7 @@
   "type": "Organization",
   "quote": "Morgan Stanley's DevGen.AI processed 9 million lines of legacy code by January 2026",
   "id": "morgan-stanley",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability",
@@ -161061,7 +161241,7 @@
   "type": "Organization",
   "quote": "General Mills assesses more than 5,000 daily shipments",
   "id": "general-mills",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability",
@@ -161070,7 +161250,7 @@
   "type": "Tool",
   "quote": "Morgan Stanley's DevGen.AI processed 9 million lines of legacy code by January 2026",
   "id": "devgen.ai",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability",
@@ -161079,7 +161259,7 @@
   "type": "Tool",
   "quote": "Salesforce's Agentforce delivered 2.4 billion agentic work units by February 2026",
   "id": "agentforce",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "sparse-harness-evolution-gains-need-floors-and-rendered-context-audits",

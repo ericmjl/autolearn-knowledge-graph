@@ -1,0 +1,54 @@
+{
+ "note": "safety-critical-sufficiency-gates-are-proved-by-refusal-behavior-not-citations",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1137,
+ "completion_tokens": 623,
+ "reasoning_tokens": 416,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 9.9,
+ "completion_tokens_all": 623,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "automatic sufficiency rater",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "Quote reports the rater's AUROC as its score/gate metric."
+  },
+  {
+   "id": 1,
+   "source": "automatic sufficiency rater",
+   "relation": "measured_by",
+   "target": "false-sufficient rate",
+   "verdict": "supported",
+   "reason": "Quote reports the rater's false-sufficient rate as a metric."
+  },
+  {
+   "id": 2,
+   "source": "sufficiency gate",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "Quote ties the gate failure to AUROC 0.5625."
+  },
+  {
+   "id": 3,
+   "source": "sufficiency gate",
+   "relation": "measured_by",
+   "target": "false-sufficient rate",
+   "verdict": "supported",
+   "reason": "Quote lists false-sufficient rate alongside the gate failure."
+  },
+  {
+   "id": 4,
+   "source": "refusal behavior",
+   "relation": "contrasts_with",
+   "target": "Citations",
+   "verdict": "co_mention",
+   "reason": "Citations are contrasted with grounding, not with refusal behavior."
+  }
+ ]
+}

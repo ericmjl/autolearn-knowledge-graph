@@ -1,0 +1,119 @@
+{
+ "note": "safety-critical-sufficiency-gates-are-proved-by-refusal-behavior-not-citations",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "3fdfe5fa7c48b9dc",
+ "extracted_at": "2026-12-30T09:08:05-05:00",
+ "prompt_tokens": 1454,
+ "completion_tokens": 4545,
+ "reasoning_tokens": 3530,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 88.1,
+ "completion_tokens_all": 4545,
+ "entities": [
+  {
+   "name": "sufficiency gate",
+   "type": "Concept",
+   "quote": "A sufficiency gate is proved at the operating point where evidence is missing, not at its headline accuracy."
+  },
+  {
+   "name": "refusal behavior",
+   "type": "Concept",
+   "quote": "That refusal behavior is the safety question."
+  },
+  {
+   "name": "automatic sufficiency rater",
+   "type": "Method",
+   "quote": "The automatic sufficiency rater failed the gate: AUROC 0.5625 with one-sided lower bound 0.4537 and a false-sufficient rate of 0.6875"
+  },
+  {
+   "name": "AUROC",
+   "type": "Metric",
+   "quote": "The automatic sufficiency rater failed the gate: AUROC 0.5625 with one-sided lower bound 0.4537 and a false-sufficient rate of 0.6875"
+  },
+  {
+   "name": "false-sufficient rate",
+   "type": "Metric",
+   "quote": "The automatic sufficiency rater failed the gate: AUROC 0.5625 with one-sided lower bound 0.4537 and a false-sufficient rate of 0.6875"
+  },
+  {
+   "name": "coverage",
+   "type": "Metric",
+   "quote": "Report the false-sufficient rate next to coverage, treat abstention as a first-class requirement"
+  },
+  {
+   "name": "Citations",
+   "type": "Concept",
+   "quote": "Citations, schemas, exact-quote checks, admissibility rules and deterministic guards are necessary but do not prove grounding; they catch malformed output, not missing evidence."
+  },
+  {
+   "name": "three-condition diagnostic",
+   "type": "Method",
+   "quote": "Measure the gate against the three-condition diagnostic: oracle, retrieved, and evidence-removed."
+  },
+  {
+   "name": "selective risk",
+   "type": "Metric",
+   "quote": "on retrieved context it published 28 answers with ten harmful (35.7% selective risk)"
+  },
+  {
+   "name": "STOP decision",
+   "type": "Concept",
+   "quote": "A frozen five-condition development gate ended in a STOP decision"
+  }
+ ],
+ "relations": [
+  {
+   "source": "automatic sufficiency rater",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "The automatic sufficiency rater failed the gate: AUROC 0.5625 with one-sided lower bound 0.4537 and a false-sufficient rate of 0.6875",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports the rater's AUROC as its score/gate metric."
+  },
+  {
+   "source": "automatic sufficiency rater",
+   "relation": "measured_by",
+   "target": "false-sufficient rate",
+   "quote": "The automatic sufficiency rater failed the gate: AUROC 0.5625 with one-sided lower bound 0.4537 and a false-sufficient rate of 0.6875",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports the rater's false-sufficient rate as a metric."
+  },
+  {
+   "source": "sufficiency gate",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "The automatic sufficiency rater failed the gate: AUROC 0.5625 with one-sided lower bound 0.4537 and a false-sufficient rate of 0.6875",
+   "verifier": "supported",
+   "verifier_reason": "Quote ties the gate failure to AUROC 0.5625."
+  },
+  {
+   "source": "sufficiency gate",
+   "relation": "measured_by",
+   "target": "false-sufficient rate",
+   "quote": "The automatic sufficiency rater failed the gate: AUROC 0.5625 with one-sided lower bound 0.4537 and a false-sufficient rate of 0.6875",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists false-sufficient rate alongside the gate failure."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "refusal behavior",
+   "relation": "contrasts_with",
+   "target": "Citations",
+   "quote": "That refusal behavior is the safety question. Citations, schemas, exact-quote checks, admissibility rules and deterministic guards are necessary but do not prove grounding; they catch malformed output, not missing evidence.",
+   "verifier": "co_mention",
+   "verifier_reason": "Citations are contrasted with grounding, not with refusal behavior."
+  }
+ ]
+}

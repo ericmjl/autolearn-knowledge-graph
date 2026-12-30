@@ -68532,6 +68532,72 @@
    "type": "Tool",
    "aliases": [],
    "status": "auto"
+  },
+  "citations-were-not-enough-for-safety-critical-requirements-rag": {
+   "name": "Citations Were Not Enough for Safety-Critical Requirements RAG",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "konstantin-tarandevich": {
+   "name": "Konstantin Tarandevich",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "13-244-sanitized-automotive-requirement-records": {
+   "name": "13,244 sanitized automotive requirement records",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "selective-answering-rag": {
+   "name": "selective-answering RAG",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sufficiency-rater": {
+   "name": "sufficiency rater",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "false-sufficient-rate": {
+   "name": "false-sufficient rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "citations": {
+   "name": "citations",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "refusal-behavior": {
+   "name": "refusal behavior",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "automatic-sufficiency-rater": {
+   "name": "automatic sufficiency rater",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "three-condition-diagnostic": {
+   "name": "three-condition diagnostic",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stop-decision": {
+   "name": "STOP decision",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -106697,6 +106763,66 @@
    "string": 0.8,
    "cosine": 0.75,
    "note": "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "sufficiency rater",
+   "b": "Sufficiency gates",
+   "b_id": "sufficiency-gates",
+   "string": 0.909,
+   "cosine": 0.79,
+   "note": "notes-on-citations-were-not-enough-for-safety-critical-requirements-rag-konstantin-tarandevich",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "false-sufficient rate",
+   "b": "false positive rate",
+   "b_id": "false-positive-rate",
+   "string": 0.75,
+   "cosine": 0.828,
+   "note": "notes-on-citations-were-not-enough-for-safety-critical-requirements-rag-konstantin-tarandevich",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "citations",
+   "b": "Imitation",
+   "b_id": "imitation",
+   "string": 0.824,
+   "cosine": 0.685,
+   "note": "notes-on-citations-were-not-enough-for-safety-critical-requirements-rag-konstantin-tarandevich",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "refusal behavior",
+   "b": "real user behavior",
+   "b_id": "real-user-behavior",
+   "string": 0.765,
+   "cosine": 0.713,
+   "note": "notes-on-citations-were-not-enough-for-safety-critical-requirements-rag-konstantin-tarandevich",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "automatic sufficiency rater",
+   "b": "sufficiency rater",
+   "b_id": "sufficiency-rater",
+   "string": 0.773,
+   "cosine": 0.909,
+   "note": "safety-critical-sufficiency-gates-are-proved-by-refusal-behavior-not-citations",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "STOP decision",
+   "b": "abstain decision",
+   "b_id": "abstain-decision",
+   "string": 0.759,
+   "cosine": 0.835,
+   "note": "safety-critical-sufficiency-gates-are-proved-by-refusal-behavior-not-citations",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

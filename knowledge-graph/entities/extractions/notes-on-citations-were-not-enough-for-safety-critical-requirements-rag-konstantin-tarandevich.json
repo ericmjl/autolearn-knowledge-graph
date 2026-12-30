@@ -1,0 +1,121 @@
+{
+ "note": "notes-on-citations-were-not-enough-for-safety-critical-requirements-rag-konstantin-tarandevich",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "7ce8b96d06c765aa",
+ "extracted_at": "2026-12-30T09:07:46-05:00",
+ "prompt_tokens": 1767,
+ "completion_tokens": 3438,
+ "reasoning_tokens": 2596,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 68.5,
+ "completion_tokens_all": 3438,
+ "entities": [
+  {
+   "name": "Citations Were Not Enough for Safety-Critical Requirements RAG",
+   "type": "Paper",
+   "quote": "Citations Were Not Enough for Safety-Critical Requirements RAG"
+  },
+  {
+   "name": "Konstantin Tarandevich",
+   "type": "Person",
+   "quote": "| Konstantin Tarandevich"
+  },
+  {
+   "name": "13,244 sanitized automotive requirement records",
+   "type": "Dataset",
+   "quote": "A free-text selective-answering RAG over 13,244 sanitized automotive requirement records"
+  },
+  {
+   "name": "selective-answering RAG",
+   "type": "Method",
+   "quote": "A free-text selective-answering RAG over 13,244 sanitized automotive requirement records"
+  },
+  {
+   "name": "sufficiency rater",
+   "type": "Method",
+   "quote": "On the development-validation split the sufficiency rater reached AUROC 0.5625"
+  },
+  {
+   "name": "AUROC",
+   "type": "Metric",
+   "quote": "the sufficiency rater reached AUROC 0.5625"
+  },
+  {
+   "name": "false-sufficient rate",
+   "type": "Metric",
+   "quote": "with a false-sufficient rate of 0.6875"
+  },
+  {
+   "name": "citations",
+   "type": "Concept",
+   "quote": "Citations, schemas, exact-quote checks, admissibility rules and deterministic guards are necessary"
+  },
+  {
+   "name": "refusal behavior",
+   "type": "Concept",
+   "quote": "it is proven by refusal behavior under insufficient evidence"
+  },
+  {
+   "name": "abstention",
+   "type": "Concept",
+   "quote": "abstention must be a first-class requirement"
+  }
+ ],
+ "relations": [
+  {
+   "source": "selective-answering RAG",
+   "relation": "uses",
+   "target": "13,244 sanitized automotive requirement records",
+   "quote": "A free-text selective-answering RAG over 13,244 sanitized automotive requirement records",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the RAG is over the 13,244 records, indicating it uses them.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "sufficiency rater",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "the sufficiency rater reached AUROC 0.5625",
+   "verifier": "supported",
+   "verifier_reason": "Quote states the rater reached AUROC 0.5625, a measured metric."
+  },
+  {
+   "source": "sufficiency rater",
+   "relation": "measured_by",
+   "target": "false-sufficient rate",
+   "quote": "On the development-validation split the sufficiency rater reached AUROC 0.5625 (one-sided lower bound 0.4537) with a false-sufficient rate of 0.6875",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports a false-sufficient rate of 0.6875 for the rater."
+  },
+  {
+   "source": "citations",
+   "relation": "contrasts_with",
+   "target": "refusal behavior",
+   "quote": "Grounded answer generation is not proven by citations; it is proven by refusal behavior under insufficient evidence",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts citations with refusal behavior as what proves grounding."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Citations Were Not Enough for Safety-Critical Requirements RAG",
+   "relation": "proposed_by",
+   "target": "Konstantin Tarandevich",
+   "quote": "Notes on: Citations Were Not Enough for Safety-Critical Requirements RAG | Konstantin Tarandevich",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote only lists the title and author; no introduction/proposal asserted."
+  }
+ ]
+}

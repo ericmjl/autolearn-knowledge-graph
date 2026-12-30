@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-citations-were-not-enough-for-safety-critical-requirements-rag-konstantin-tarandevich",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1061,
+ "completion_tokens": 809,
+ "reasoning_tokens": 589,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.3,
+ "completion_tokens_all": 809,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Citations Were Not Enough for Safety-Critical Requirements RAG",
+   "relation": "proposed_by",
+   "target": "Konstantin Tarandevich",
+   "verdict": "co_mention",
+   "reason": "Quote only lists the title and author; no introduction/proposal asserted."
+  },
+  {
+   "id": 1,
+   "source": "selective-answering RAG",
+   "relation": "uses",
+   "target": "13,244 sanitized automotive requirement records",
+   "verdict": "supported",
+   "reason": "Quote says the RAG is over the 13,244 records, indicating it uses them."
+  },
+  {
+   "id": 2,
+   "source": "sufficiency rater",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "Quote states the rater reached AUROC 0.5625, a measured metric."
+  },
+  {
+   "id": 3,
+   "source": "sufficiency rater",
+   "relation": "measured_by",
+   "target": "false-sufficient rate",
+   "verdict": "supported",
+   "reason": "Quote reports a false-sufficient rate of 0.6875 for the rater."
+  },
+  {
+   "id": 4,
+   "source": "citations",
+   "relation": "contrasts_with",
+   "target": "refusal behavior",
+   "verdict": "supported",
+   "reason": "Quote contrasts citations with refusal behavior as what proves grounding."
+  }
+ ]
+}
