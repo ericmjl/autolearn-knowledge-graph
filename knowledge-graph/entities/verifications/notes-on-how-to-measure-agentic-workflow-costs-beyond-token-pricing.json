@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 1022,
+ "completion_tokens": 793,
+ "reasoning_tokens": 656,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 13.4,
+ "completion_tokens_all": 793,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "span-level instrumentation",
+   "relation": "uses",
+   "target": "OpenTelemetry",
+   "verdict": "co_mention",
+   "reason": "Quote mentions both but only says OpenTelemetry was designed for the instrumentation layer."
+  },
+  {
+   "id": 1,
+   "source": "Prefactor",
+   "relation": "uses",
+   "target": "OpenTelemetry",
+   "verdict": "supported",
+   "reason": "Prefactor wraps the SDK, carrying behavior labels on spans."
+  },
+  {
+   "id": 2,
+   "source": "span-level instrumentation",
+   "relation": "improves_on",
+   "target": "token pricing",
+   "verdict": "supported",
+   "reason": "Quote contrasts span-level instrumentation with raw token pricing as the better spend-control approach."
+  }
+ ]
+}

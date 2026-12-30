@@ -1,0 +1,115 @@
+{
+ "note": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "6879847a62c50800",
+ "extracted_at": "2026-12-30T08:12:18-05:00",
+ "prompt_tokens": 1955,
+ "completion_tokens": 5746,
+ "reasoning_tokens": 4941,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 270.4,
+ "completion_tokens_all": 17746,
+ "entities": [
+  {
+   "name": "Matt Doughty",
+   "type": "Person",
+   "quote": "Matt Doughty argues that raw token pricing misses the cost drivers of agentic workflows"
+  },
+  {
+   "name": "Gartner",
+   "type": "Organization",
+   "quote": "Gartner predicts AI inference costs per agentic workflow will increase more than fivefold through 2028."
+  },
+  {
+   "name": "OpenTelemetry",
+   "type": "Tool",
+   "quote": "the instrumentation layer OpenTelemetry was designed for"
+  },
+  {
+   "name": "Prefactor",
+   "type": "Tool",
+   "quote": "Prefactor wraps the SDK so each span carries the behavior label alongside the token count"
+  },
+  {
+   "name": "token pricing",
+   "type": "Concept",
+   "quote": "raw token pricing misses the cost drivers of agentic workflows"
+  },
+  {
+   "name": "iteration count",
+   "type": "Concept",
+   "quote": "Iteration count drives cost per outcome."
+  },
+  {
+   "name": "planning horizon",
+   "type": "Concept",
+   "quote": "Planning horizon is a prompt configuration choice."
+  },
+  {
+   "name": "tool call overhead",
+   "type": "Concept",
+   "quote": "Tool call overhead compounds per run."
+  },
+  {
+   "name": "span-level instrumentation",
+   "type": "Concept",
+   "quote": "Span-level instrumentation attributes cost to behavior."
+  },
+  {
+   "name": "per-outcome cost",
+   "type": "Metric",
+   "quote": "Per-outcome cost is total tokens across all spans for a completed task divided by successful outcomes"
+  },
+  {
+   "name": "iteration efficiency",
+   "type": "Metric",
+   "quote": "iteration efficiency is the ratio of task-completing runs to total runs weighted by token cost"
+  },
+  {
+   "name": "routing accuracy",
+   "type": "Metric",
+   "quote": "model routing accuracy measures whether routing logic sends tasks to the designed model"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Prefactor",
+   "relation": "uses",
+   "target": "OpenTelemetry",
+   "quote": "the instrumentation layer OpenTelemetry was designed for. Prefactor wraps the SDK so each span carries the behavior label alongside the token count",
+   "verifier": "supported",
+   "verifier_reason": "Prefactor wraps the SDK, carrying behavior labels on spans.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "span-level instrumentation",
+   "relation": "improves_on",
+   "target": "token pricing",
+   "quote": "Matt Doughty argues that raw token pricing misses the cost drivers of agentic workflows: iteration count, model switching, planning horizon, and tool call overhead. Production cases show the same pattern, and the way to control spend is span-level instrumentation that attributes cost to behavior rather than raw consumption.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts span-level instrumentation with raw token pricing as the better spend-control approach."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "span-level instrumentation",
+   "relation": "uses",
+   "target": "OpenTelemetry",
+   "quote": "Span-level instrumentation attributes cost to behavior. Each discrete agent action (planning call, tool invocation, sub-agent delegation, retry) should produce a span with its own token count, model identifier, latency, and behavior label, the instrumentation layer OpenTelemetry was designed for.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions both but only says OpenTelemetry was designed for the instrumentation layer."
+  }
+ ]
+}

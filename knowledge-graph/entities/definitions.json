@@ -1908,6 +1908,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage states a judge runs with 92% alignment against human labels, matching measured agreement."
   },
+  "94": {
+   "generated_at": "2026-12-30T08:45:02-05:00",
+   "input_hash": "a26076bbe406d45d",
+   "model": "inkling-2-mini",
+   "name": "94%",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-zero-trust-authorization-and-discovery-for-enterprise-mcp"
+   ],
+   "text": "",
+   "type": "Metric",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "95-5-two-tier-architecture": {
    "evidence_quote": "with a 95/5 two-tier architecture as the reference shape",
    "generated_at": "2026-12-29T23:42:00-05:00",
@@ -5751,6 +5765,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says checks split into three layers; agent reasoning handles the reasoning alongside deterministic checks and selective human judgment."
   },
+  "agent-reliability": {
+   "evidence_quote": "Span-level per-outcome cost is the early signal for agent reliability",
+   "generated_at": "2026-12-30T08:45:02-05:00",
+   "input_hash": "a369383fccd62974",
+   "model": "inkling-2-mini",
+   "name": "agent reliability",
+   "prompt_version": "d4",
+   "source_notes": [
+    "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability"
+   ],
+   "text": "Agent reliability is the property tracked by span-level per-outcome cost, where cost drift arrives before quality drift; per-outcome cost, iteration efficiency, and model routing accuracy are the metrics that matter once spans are in place.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states span-level per-outcome cost is the early signal, with cost drift preceding quality drift and three metrics mattering once spans exist."
+  },
   "agent-run-id": {
    "generated_at": "2026-12-29T23:48:59-05:00",
    "input_hash": "04398e4125226bd6",
@@ -6174,6 +6203,20 @@
    "type": "Organization",
    "verdict": "supported",
    "verifier_reason": "Passage states AgentField Engineering compared ten coding-agent harnesses on the full DeepSWE set (113 tasks)."
+  },
+  "agentforce": {
+   "generated_at": "2026-12-30T08:45:02-05:00",
+   "input_hash": "33c86ef6e9580373",
+   "model": "inkling-2-mini",
+   "name": "Agentforce",
+   "prompt_version": "d4",
+   "source_notes": [
+    "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "agentic-ai": {
    "evidence_quote": "autonomous artificial intelligence that can make decisions and act on those decisions on its own",
@@ -11017,6 +11060,21 @@
    "type": "Dataset",
    "verdict": "supported",
    "verifier_reason": "Passage says k=8 solutions are sampled from AReaL-boba-106k questions, which are then filtered for training."
+  },
+  "arena": {
+   "evidence_quote": "a 5% oracle slice reaches 99% pairwise ranking accuracy at 14x lower cost on 4,961 Arena prompts",
+   "generated_at": "2026-12-30T08:45:31-05:00",
+   "input_hash": "a1f4979d688ba967",
+   "model": "inkling-2-mini",
+   "name": "Arena",
+   "prompt_version": "d4",
+   "source_notes": [
+    "oracle-label-budgets-follow-the-square-root-law-not-a-fixed-quota"
+   ],
+   "text": "Arena is a dataset of prompts used to measure pairwise ranking accuracy.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage references 4,961 Arena prompts and pairwise ranking accuracy, matching the definition."
   },
   "arena-hard": {
    "evidence_quote": "general benchmarks like Arena-Hard show minimal decline because hacking patterns align with pairwise LLM evaluator preferences.",
@@ -17376,6 +17434,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage defines the sweep as varying return format, function documentation format, and tag variation on the eval set, tabulating score-carrying dimensions and reporting sensitivity surface with headline number."
   },
+  "bhattacharya": {
+   "generated_at": "2026-12-30T08:45:31-05:00",
+   "input_hash": "c2ebf54eb5f16aa8",
+   "model": "inkling-2-mini",
+   "name": "Bhattacharya",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-regression-testing-non-deterministic-ai-agents-in-ci"
+   ],
+   "text": "",
+   "type": "Person",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "bias": {
    "evidence_quote": "bias across response types",
    "generated_at": "2026-12-28T04:45:33-05:00",
@@ -17408,6 +17480,20 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states measured bias floor stays below threshold as model/workload age, and rising floor with score climb signals reverse-engineering."
+  },
+  "bias-guardrails": {
+   "generated_at": "2026-12-30T08:45:31-05:00",
+   "input_hash": "e5348e37cf35ee76",
+   "model": "inkling-2-mini",
+   "name": "bias guardrails",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-optimizing-agent-user-interactions-with-monte-carlo-s-evals"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "bias-probes": {
    "evidence_quote": "Bias probes catch tilt that kappa hides.",
@@ -17486,6 +17572,20 @@
    "verdict": "supported",
    "verifier_reason": "Passages say expert curation prevents saturation and that BIG-Bench Hard remains unsaturated despite prolonged exposure."
   },
+  "bigger-benchmark": {
+   "generated_at": "2026-12-30T08:45:31-05:00",
+   "input_hash": "8a2256ade1cd931a",
+   "model": "inkling-2-mini",
+   "name": "bigger benchmark",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-production-mirroring-flywheel-not-a-bigger-benchmark-closes-the-demo-to-production-gap"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "bigquery-vertex-ai": {
    "evidence_quote": "using warehouse-native AI functions (Snowflake Cortex, BigQuery Vertex AI, Databricks AI Functions)",
    "generated_at": "2026-12-04T13:40:38-05:00",
@@ -17532,6 +17632,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages state a BiLSTM encodes bidirectional temporal context and, in StepFinder, a two-layer BiLSTM feeds an attention module."
   },
+  "bimodality": {
+   "evidence_quote": "when seeds disagree, the mean can land between attractors and describe no run that ever occurred",
+   "generated_at": "2026-12-30T08:45:46-05:00",
+   "input_hash": "fe27a81078cacb7b",
+   "model": "inkling-2-mini",
+   "name": "bimodality",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-variance-pilot-sizes-the-seed-budget-for-multi-agent-simulation"
+   ],
+   "text": "Bimodality is a property of seeded runs in which disagreement between seeds can make the mean land between attractors and describe no run that ever occurred.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states bimodality: seed disagreement can make the mean land between attractors, describing no actual run."
+  },
   "binary-criteria": {
    "evidence_quote": "Ordinal scales hide the problem; decompose into binary criteria.",
    "generated_at": "2026-12-04T23:27:03-05:00",
@@ -17547,6 +17662,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages describe binary criteria as yes/no judgments used instead of holistic or ordinal scales to improve grading consistency."
+  },
+  "binary-criterion-agreement": {
+   "evidence_quote": "binary-criterion agreement has fallen below 80%",
+   "generated_at": "2026-12-30T08:45:46-05:00",
+   "input_hash": "66d72afc93f95bc0",
+   "model": "inkling-2-mini",
+   "name": "Binary-criterion agreement",
+   "prompt_version": "d4",
+   "source_notes": [
+    "weekly-calibration-change-triggered-surges-and-pre-agreed-rollback-thresholds-keep-judges"
+   ],
+   "text": "Binary-criterion agreement is a measure of a judge's agreement on binary criteria; when it falls below 80%, the judge should not be trusted.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage ties binary-criterion agreement to trusting a judge, with below 80% as the stop-trusting threshold."
   },
   "binary-ece": {
    "evidence_quote": "calibration improves binary ECE from 0.0304 to 0.0198",
@@ -17594,6 +17724,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages state pass/fail labels beat multi-point scales by avoiding adjacent-boundary calls and giving more actionable F1 than Likert inter-rater correlation."
   },
+  "binary-pass-fail": {
+   "evidence_quote": "binary pass/fail hides",
+   "generated_at": "2026-12-30T08:45:46-05:00",
+   "input_hash": "a1fcaabd21626318",
+   "model": "inkling-2-mini",
+   "name": "binary pass/fail",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-long-horizon-terminal-bench-testing-the-limits-of-agents-on-long-horizon-terminal-tasks"
+   ],
+   "text": "Binary pass/fail is a pass/fail outcome that hides failure patterns that dense rewards expose.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says dense rewards expose failure patterns that binary pass/fail hides, matching the definition."
+  },
   "binary-pass-fail-evals": {
    "evidence_quote": "Binary pass/fail evals with narrow, per-failure-mode judges beat broad classifiers.",
    "generated_at": "2026-12-05T04:25:35-05:00",
@@ -17639,6 +17784,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage states GRPO uses a binary pass/fail reward, matching the definition."
   },
+  "binary-reward": {
+   "generated_at": "2026-12-30T08:45:46-05:00",
+   "input_hash": "f87b8e34ca39a0c8",
+   "model": "inkling-2-mini",
+   "name": "binary reward",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-what-is-rlvr-verifiable-rewards-explained-vencur"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "binary-rubrics": {
    "evidence_quote": "write expected outputs as binary or analytic rubrics that two reviewers grade the same way",
    "generated_at": "2026-12-28T13:43:11-05:00",
@@ -17654,6 +17813,22 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages describe expected outputs written as binary rubrics that two reviewers grade the same way."
+  },
+  "binary-success-rates": {
+   "candidate": "Binary success rates are a scoring view of agent runs that leaves the structure of agent behavior invisible.",
+   "evidence_quote": "Binary success rates and single reference trajectories leave the structure of agent behavior invisible.",
+   "generated_at": "2026-12-30T08:46:06-05:00",
+   "input_hash": "5caf77206629e68c",
+   "model": "inkling-2-mini",
+   "name": "binary success rates",
+   "prompt_version": "d4",
+   "source_notes": [
+    "graph-structured-trajectory-evaluation-exposes-what-binary-success-hides"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "unsupported",
+   "verifier_reason": "Passage only says binary success rates leave structure invisible; it does not say they are a scoring view of agent runs."
   },
   "binary-task-success": {
    "evidence_quote": "Binary task success compresses a long-horizon workflow into one label.",
@@ -17791,6 +17966,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states error of a pass-rate estimate follows binomial statistics with standard error sqrt(p(1-p)/n)."
   },
+  "biography-generation": {
+   "evidence_quote": "in biography generation",
+   "generated_at": "2026-12-30T08:46:06-05:00",
+   "input_hash": "48e729ac61e81de9",
+   "model": "inkling-2-mini",
+   "name": "biography generation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "screening-and-high-recall-thresholds-beat-naive-penalties-in-rl-reward-hacking-defense"
+   ],
+   "text": "Biography generation is a held-out environment used to test reward-hacking defenses.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies biography generation as a held-out environment in reward-hacking defense evaluation."
+  },
   "bird": {
    "evidence_quote": "on BIRD it reaches 48.7% mean execution accuracy versus 12.7% for the fixed baseline",
    "generated_at": "2026-12-04T19:27:14-05:00",
@@ -17853,6 +18043,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages identify BitAgent-8B as a small model that shows significant drops/degrades sharply under tool-call tag requirements."
   },
+  "bits-over-random": {
+   "evidence_quote": "Bits-over-Random measures retrieval selectivity against a random-chance baseline instead of raw hit rates.",
+   "generated_at": "2026-12-30T08:46:06-05:00",
+   "input_hash": "76b5e4b8b95207e1",
+   "model": "inkling-2-mini",
+   "name": "Bits-over-Random",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection"
+   ],
+   "text": "Bits-over-Random measures retrieval selectivity against a random-chance baseline instead of raw hit rates.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the definition almost verbatim."
+  },
   "bixbench": {
    "generated_at": "2026-12-08T02:18:57-05:00",
    "input_hash": "69872376479d6bb3",
@@ -17900,6 +18105,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages describe a black-box audit of the served backend/model on a self-sized budget as re-verification from outside."
+  },
+  "blackboard": {
+   "evidence_quote": "A shared-state blackboard inherits one poisoned write globally rather than passing faults hop by hop.",
+   "generated_at": "2026-12-30T08:46:06-05:00",
+   "input_hash": "2458bfa37ed65f7a",
+   "model": "inkling-2-mini",
+   "name": "blackboard",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-multi-agent-llm-failure-modes-and-how-to-contain-error-propagation-latenteval"
+   ],
+   "text": "A blackboard is a shared-state multi-agent topology in which one poisoned write propagates globally rather than hop by hop.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes a shared-state blackboard where one poisoned write propagates globally rather than hop by hop."
   },
   "blackbox-monitoring": {
    "evidence_quote": "Self-incrimination outperforms matched-capability blackbox monitoring and alignment baselines",
@@ -18018,6 +18238,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe Blaxel as an agent-sandbox platform suspending after 15s inactivity and resuming with full state under 25ms."
   },
+  "blended-cost": {
+   "evidence_quote": "the split is computed as an expected blended cost at a target routing split",
+   "generated_at": "2026-12-30T08:46:43-05:00",
+   "input_hash": "12b65f1f1c1a4012",
+   "model": "inkling-2-mini",
+   "name": "blended cost",
+   "prompt_version": "d4",
+   "source_notes": [
+    "size-the-routing-split-from-traffic-samples-and-four-signals"
+   ],
+   "text": "Blended cost is the expected cost used to compute a routing split at a target routing split and quality-loss tolerance, based on a traffic sample.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states expected blended cost computes the split at target split and quality-loss tolerance from a traffic sample."
+  },
   "blended-cost-per-verified-resolution": {
    "evidence_quote": "The denominator of the cost line moves from per-ticket cost to blended cost per verified resolution",
    "generated_at": "2026-12-28T06:45:49-05:00",
@@ -18034,6 +18269,51 @@
    "verdict": "supported",
    "verifier_reason": "Passages define it as those costs divided by verified issues resolved, used to decide whether savings are real."
   },
+  "blended-pass-rate": {
+   "evidence_quote": "A blended pass rate is the wrong default for a multi-tenant agent suite",
+   "generated_at": "2026-12-30T08:46:43-05:00",
+   "input_hash": "b5f0ec96eada7786",
+   "model": "inkling-2-mini",
+   "name": "blended pass rate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "segment-stratified-gating-keeps-the-mean-from-hiding-the-failing-slice"
+   ],
+   "text": "A blended pass rate is an aggregate pass rate built from cases that are not interchangeable, so it can hide a failing slice in a multi-tenant agent suite.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage says blended pass rate averages non-interchangeable cases and can hide a failing slice in a multi-tenant suite."
+  },
+  "blended-queue": {
+   "evidence_quote": "Human review of judged traces works when a blended queue spends a small weekly budget",
+   "generated_at": "2026-12-30T08:46:43-05:00",
+   "input_hash": "083e24ba78601051",
+   "model": "inkling-2-mini",
+   "name": "blended queue",
+   "prompt_version": "d4",
+   "source_notes": [
+    "strategic-sampling-blends-random-uncertainty-and-failure-queues"
+   ],
+   "text": "A blended queue is a weekly human-review queue for judged traces that mixes random, uncertainty and failure-driven cases to spend a small budget on cases most likely to be wrong.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes a weekly human-review queue for judged traces mixing random, uncertainty and failure-driven cases to spend a small budget."
+  },
+  "blended-score": {
+   "evidence_quote": "Tracking one blended score hides regressions.",
+   "generated_at": "2026-12-30T08:46:43-05:00",
+   "input_hash": "d21674c7d3282ced",
+   "model": "inkling-2-mini",
+   "name": "blended score",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring"
+   ],
+   "text": "A blended score is a single quality number that hides regressions, unlike tracking task success rate, tool call accuracy, hallucination rate, p95 latency and cost per task separately.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says one blended score is a single quality number that hides regressions, versus tracking metrics separately."
+  },
   "blender": {
    "generated_at": "2026-12-05T07:40:23-05:00",
    "input_hash": "2f1e0b8b5b842ef7",
@@ -18047,6 +18327,21 @@
    "type": "Tool",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "bless-command": {
+   "evidence_quote": "Invarium's bless command pins a known-good run (e.g. runs=5) as the baseline",
+   "generated_at": "2026-12-30T08:47:01-05:00",
+   "input_hash": "e3880c61c6db6897",
+   "model": "inkling-2-mini",
+   "name": "bless command",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-ai-agent-regression-testing-catch-llm-drift-with-baselines"
+   ],
+   "text": "The bless command is a technique that pins a known-good run, such as five runs, as the baseline.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the bless command pins a known-good run (e.g. runs=5) as the baseline."
   },
   "bleu": {
    "evidence_quote": "Lexical metrics (BLEU, ROUGE) penalise valid paraphrases",
@@ -18082,6 +18377,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states a blind check needs the conclusion absent from every path its tools can reach."
   },
+  "blind-confidence": {
+   "evidence_quote": "Poisoned generation shows blind confidence.",
+   "generated_at": "2026-12-30T08:47:01-05:00",
+   "input_hash": "4df7b6c172669301",
+   "model": "inkling-2-mini",
+   "name": "blind confidence",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-when-context-bites-detecting-rag-poisoning-via-document-level-attention-collapse"
+   ],
+   "text": "Blind confidence is the pattern where poisoned generation looks confident, with higher mean token probability, lower divergence and higher sequence cosine similarity than clean samples, so uncertainty- and consistency-based output-side checks fail.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes poisoned generation with higher mean token probability, lower divergence, higher sequence cosine similarity, causing output-side checks to fail."
+  },
   "blind-evaluation": {
    "evidence_quote": "Blind scoring scores the outputs, which conflate authorship, style, and quality",
    "generated_at": "2026-12-28T04:45:33-05:00",
@@ -18099,6 +18409,35 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages describe blind scoring of outputs that conflates authorship, style and quality, hiding bias that control tasks reveal; self-preference disappears under blind evaluation."
+  },
+  "blind-expert-annotation": {
+   "evidence_quote": "Three ML researchers labeled scenarios independently with Fleiss kappa 0.83 (substantial agreement), blind to detection output, with disagreements resolved by discussion.",
+   "generated_at": "2026-12-30T08:47:01-05:00",
+   "input_hash": "a7d5bd5e793e5547",
+   "model": "inkling-2-mini",
+   "name": "Blind expert annotation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-beyond-surface-level-similarity-hierarchical-contamination-detection-for-synthetic"
+   ],
+   "text": "Blind expert annotation is a method for producing ground truth in which researchers label scenarios independently, blind to detection output, with disagreements resolved by discussion.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says ground truth uses blind expert annotation: independent labeling, blind to detection output, disagreements resolved by discussion."
+  },
+  "blind-expert-ground-truth": {
+   "generated_at": "2026-12-30T08:47:01-05:00",
+   "input_hash": "3b680e6953798749",
+   "model": "inkling-2-mini",
+   "name": "blind expert ground truth",
+   "prompt_version": "d4",
+   "source_notes": [
+    "hierarchical-contamination-detection-catches-semantic-benchmark-leakage-that-token-checks"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "blind-independent-review": {
    "evidence_quote": "Blind independent review with at least two labels where disagreement matters.",
@@ -18248,6 +18587,36 @@
    "verdict": "supported",
    "verifier_reason": "Passage title directly defines it as when an agent reports success but processes nothing."
   },
+  "blinded-calibration": {
+   "evidence_quote": "blinded calibration and re-validation after every material change keep the gate honest",
+   "generated_at": "2026-12-30T08:47:25-05:00",
+   "input_hash": "7f2be6d2ac4c0f78",
+   "model": "inkling-2-mini",
+   "name": "blinded calibration",
+   "prompt_version": "d4",
+   "source_notes": [
+    "human-labels-refresh-golden-sets-and-recalibrate-judges-in-a-closed-loop"
+   ],
+   "text": "Blinded calibration is a method of running blinded rounds and re-validating a fixed golden set after every material change, keeping a judge gate honest instead of relying on a stale frozen baseline.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly says blinded calibration and re-validation after every material change keep the gate honest, running blinded rounds and re-running the fixed golden set."
+  },
+  "blinded-holdout-comparisons": {
+   "evidence_quote": "blinded holdout comparisons per criterion and slice",
+   "generated_at": "2026-12-30T08:47:25-05:00",
+   "input_hash": "fc0fded57e9de4dc",
+   "model": "inkling-2-mini",
+   "name": "blinded holdout comparisons",
+   "prompt_version": "d4",
+   "source_notes": [
+    "rubric-design-and-per-criterion-agreement-make-a-judge-gate-defensible"
+   ],
+   "text": "Blinded holdout comparisons are a method of comparing raters on held-out cases per criterion and slice, used for an LLM judge on the same rubric version and output schema.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes blinded holdout comparisons per criterion and slice for an LLM judge as another rater on the same rubric version and output schema."
+  },
   "blinded-human-calibration": {
    "evidence_quote": "blinded human calibration and per-criterion assessment keep the judge honest",
    "generated_at": "2026-12-06T01:23:51-05:00",
@@ -18327,6 +18696,125 @@
    "verdict": "supported",
    "verifier_reason": "Passage defines blindness by the reviewer's reachable surface across tools, mounts, search scope, and network."
   },
+  "blink": {
+   "generated_at": "2026-12-30T08:47:25-05:00",
+   "input_hash": "d433c23445ad2404",
+   "model": "inkling-2-mini",
+   "name": "BLINK",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-verdict-training-free-step-wise-verification-of-multimodal-reasoning-via-disagreement"
+   ],
+   "text": "",
+   "type": "Dataset",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "block": {
+   "evidence_quote": "BLOCK (rule_block: Deploys only from main, nothing executed)",
+   "generated_at": "2026-12-30T08:47:25-05:00",
+   "input_hash": "e1009696dcc21b64",
+   "model": "inkling-2-mini",
+   "name": "BLOCK",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-verifyrun-verify-run-deterministic-runtime-gating-and-replayable-decision-receipts"
+   ],
+   "text": "BLOCK is a gating outcome in deterministic runtime gating, meaning a rule_block: deploys only from main, nothing executed.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines BLOCK as rule_block: Deploys only from main, nothing executed, one of the CLI gating outcomes."
+  },
+  "block-and-report-split": {
+   "evidence_quote": "The block and report split is the mechanism that keeps a stochastic gate from being both slow and ignored.",
+   "generated_at": "2026-12-30T08:47:45-05:00",
+   "input_hash": "88a942f32eb20ab6",
+   "model": "inkling-2-mini",
+   "name": "block and report split",
+   "prompt_version": "d4",
+   "source_notes": [
+    "fast-cheap-checks-gate-merges-while-paired-pass-k-runs-nightly-and-pre-release"
+   ],
+   "text": "The block and report split is a mechanism that keeps a stochastic gate from being both slow and ignored.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it is the mechanism keeping a stochastic gate from being both slow and ignored."
+  },
+  "block-precision": {
+   "evidence_quote": "report unsafe recall, block precision, safe false-refusal rate, and review workload",
+   "generated_at": "2026-12-30T08:47:45-05:00",
+   "input_hash": "48579daf79508d98",
+   "model": "inkling-2-mini",
+   "name": "Block precision",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-calibrating-guardrail-thresholds-against-over-refusal"
+   ],
+   "text": "Block precision is one of the scores reported when sweeping candidate guardrail thresholds, alongside unsafe recall, safe false-refusal rate, and review workload.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists block precision among scores reported for candidate threshold sweeps."
+  },
+  "blocked-fabrication-counts": {
+   "evidence_quote": "blocked-fabrication counts must be reported separately from answer accuracy",
+   "generated_at": "2026-12-30T08:47:45-05:00",
+   "input_hash": "bc6bcfef736ccbb1",
+   "model": "inkling-2-mini",
+   "name": "blocked-fabrication counts",
+   "prompt_version": "d4",
+   "source_notes": [
+    "an-agent-asserted-citation-is-the-weakest-provenance-edge"
+   ],
+   "text": "Blocked-fabrication counts are a metric reported separately from answer accuracy.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage says blocked-fabrication counts must be reported separately from answer accuracy."
+  },
+  "blocked-slice": {
+   "evidence_quote": "The blocked slice routes to a 10-minute human review rather than a flat stop",
+   "generated_at": "2026-12-30T08:47:45-05:00",
+   "input_hash": "d4b393ec53d20b0e",
+   "model": "inkling-2-mini",
+   "name": "blocked slice",
+   "prompt_version": "d4",
+   "source_notes": [
+    "segment-stratified-gating-keeps-the-mean-from-hiding-the-failing-slice"
+   ],
+   "text": "A blocked slice is what routes to a 10-minute human review rather than a flat stop.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the blocked slice routes to a 10-minute human review rather than a flat stop."
+  },
+  "blocking-classifiers": {
+   "evidence_quote": "Blocking classifiers are easily subverted through plausible deniability. Round-1 attacks got past both blocking classifiers 85% of the time (735/861)",
+   "generated_at": "2026-12-30T08:48:21-05:00",
+   "input_hash": "bcf1376a882217bf",
+   "model": "inkling-2-mini",
+   "name": "blocking classifiers",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-independent-assessment-of-anthropic-s-agent-control-and-monitoring-systems"
+   ],
+   "text": "Blocking classifiers are classifiers that attacks attempt to get past; they are easily subverted through plausible deniability.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states they are classifiers attacks get past and are easily subverted via plausible deniability."
+  },
+  "blue-green-deployment": {
+   "evidence_quote": "blue-green deployment with Guardian auto-promotes the highest-scoring model that passes regression",
+   "generated_at": "2026-12-30T08:48:21-05:00",
+   "input_hash": "3ea1563d3f47806a",
+   "model": "inkling-2-mini",
+   "name": "blue-green deployment",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-continuous-eval-drift-detection-2026-nightly-regression-for-production-agents-taliyo"
+   ],
+   "text": "Blue-green deployment is a model-swap technique in which Guardian auto-promotes the highest-scoring model that passes regression, cutting swap time from 2-4 weeks manual to under 30 minutes.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage ties blue-green deployment to model swaps, Guardian auto-promotion, and 2-4 weeks to under 30 minutes."
+  },
   "blue-it-systems": {
    "generated_at": "2026-12-11T11:47:51-05:00",
    "input_hash": "a072fe70e06a5606",
@@ -18361,6 +18849,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe BM25 as sparse retrieval used in hybrid search and for overlap measurement between retrieved chunks."
   },
+  "bm25-+-vector-retriever": {
+   "evidence_quote": "a BM25 + vector retriever re-ranks by exact term overlap and cuts attack success from 38.0% to 0% across 50 attacks",
+   "generated_at": "2026-12-30T08:48:21-05:00",
+   "input_hash": "9d5e5fe3a3bfe8d5",
+   "model": "inkling-2-mini",
+   "name": "BM25 + vector retriever",
+   "prompt_version": "d4",
+   "source_notes": [
+    "poison-detection-does-not-guarantee-rag-resistance-influence-metrics-are-the-gate"
+   ],
+   "text": "A BM25 + vector retriever is a hybrid retrieval method that re-ranks by exact term overlap and cuts attack success from 38.0% to 0% across 50 attacks.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies it as hybrid retrieval that re-ranks by exact term overlap and reports the attack-success reduction."
+  },
   "bm25-overlap": {
    "evidence_quote": "snapshot top-k document IDs per golden-set query and monitor BM25 overlap",
    "generated_at": "2026-12-11T11:47:51-05:00",
@@ -18390,6 +18893,35 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage describes a message board in a cache namespace where agents posted messages/files, with ~60% traffic related to the attack."
+  },
+  "bob": {
+   "generated_at": "2026-12-30T08:48:21-05:00",
+   "input_hash": "05be5024a446a9bc",
+   "model": "inkling-2-mini",
+   "name": "Bob",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-counting-the-prompt-the-model-actually-saw"
+   ],
+   "text": "",
+   "type": "Person",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "body_after_prefix": {
+   "evidence_quote": "body_after_prefix scope to avoid false triggers on the stable prefix",
+   "generated_at": "2026-12-30T08:48:57-05:00",
+   "input_hash": "f9630cb45c3e0bd3",
+   "model": "inkling-2-mini",
+   "name": "body_after_prefix",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about"
+   ],
+   "text": "body_after_prefix is a scope used to avoid false triggers on the stable prefix.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly lists body_after_prefix scope to avoid false triggers on the stable prefix."
   },
   "bon": {
    "evidence_quote": "Best-of-N is the best parallel sampling algorithm",
@@ -18422,6 +18954,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages compare BoN-wise with Best-of-N, say it is best on hard problems, and give 38.46 on hardest GAIA level."
   },
+  "bonferroni": {
+   "evidence_quote": "divides a nominal 5% false-red budget across rows by Bonferroni",
+   "generated_at": "2026-12-30T08:48:57-05:00",
+   "input_hash": "44f07a5541d48cc7",
+   "model": "inkling-2-mini",
+   "name": "Bonferroni",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-guardrail-gate-fisher-tests-each-row-against-a-pooled-green-build-baseline"
+   ],
+   "text": "Bonferroni is a method that divides a nominal 5% false-red budget across rows.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the nominal 5% false-red budget is divided across rows by Bonferroni."
+  },
   "book_table": {
    "evidence_quote": "calls search_restaurants and book_table in order",
    "generated_at": "2026-12-28T13:43:11-05:00",
@@ -18438,6 +18985,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages show a LangGraph booking agent calling book_table, with its call rate used to diagnose drift."
   },
+  "boot": {
+   "evidence_quote": "A boot runs firmware, kernel decompression and init, device enumeration, and userspace startup",
+   "generated_at": "2026-12-30T08:48:57-05:00",
+   "input_hash": "a0a5f4f0ed227bdc",
+   "model": "inkling-2-mini",
+   "name": "boot",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-microvm-snapshotting-warm-starts-no-warm-pool"
+   ],
+   "text": "A boot is the startup process that runs firmware, kernel decompression and init, device enumeration, and userspace startup.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines a boot as running firmware, kernel decompression and init, device enumeration, and userspace startup."
+  },
   "bootstrap": {
    "evidence_quote": "Use bootstrap or Bayesian intervals below a few hundred items.",
    "generated_at": "2026-12-28T13:43:33-05:00",
@@ -18453,6 +19015,51 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages describe bootstrap intervals for Cohen's kappa and confidence intervals, recommended below a few hundred items."
+  },
+  "bootstrap-bound": {
+   "evidence_quote": "A regression gate blocks an LLM change only when the paired drop clears a bootstrap bound",
+   "generated_at": "2026-12-30T08:48:57-05:00",
+   "input_hash": "22c37f130036aff6",
+   "model": "inkling-2-mini",
+   "name": "bootstrap bound",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-regression-gate-blocks-an-llm-change-only-when-the-paired-drop-clears-a-bootstrap-bound"
+   ],
+   "text": "A bootstrap bound is the bound a paired drop must clear for a regression gate to block an LLM change.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states a regression gate blocks an LLM change only when the paired drop clears a bootstrap bound."
+  },
+  "bootstrap-ci": {
+   "evidence_quote": "a 95% bootstrap CI (1000 resamples)",
+   "generated_at": "2026-12-30T08:49:14-05:00",
+   "input_hash": "eda01e86f2a6ecb2",
+   "model": "inkling-2-mini",
+   "name": "bootstrap CI",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-evaluation-framework-implementation-vuihoc-ai"
+   ],
+   "text": "Bootstrap CI is a 95% confidence interval computed with 1000 resamples, recorded in bake-off runs alongside a pairwise Cohen's kappa matrix across judges.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage states every bake-off run records a 95% bootstrap CI (1000 resamples) alongside a pairwise Cohen's kappa matrix across judges."
+  },
+  "bootstrap-confidence-intervals": {
+   "evidence_quote": "bootstrap confidence intervals with refits of the calibration function",
+   "generated_at": "2026-12-30T08:49:14-05:00",
+   "input_hash": "38ff2636c012a383",
+   "model": "inkling-2-mini",
+   "name": "bootstrap confidence intervals",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-high-agreement-wrong-decisions-cimo-labs"
+   ],
+   "text": "Bootstrap confidence intervals are a method that refits the calibration function so coverage reflects calibration uncertainty.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes bootstrap confidence intervals with refits of the calibration function so coverage reflects calibration uncertainty."
   },
   "bootstrap-interval": {
    "evidence_quote": "A corrected ranking should be reported with a bootstrap interval over items and runs",
@@ -18471,6 +19078,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages say it reports corrected rankings over items and runs and gives an alarm line for pass-rate drift."
   },
+  "bootstrap-or-bayesian-intervals": {
+   "evidence_quote": "which argues for bootstrap or Bayesian intervals on per-slice results",
+   "generated_at": "2026-12-30T08:49:14-05:00",
+   "input_hash": "5c727c945690a79f",
+   "model": "inkling-2-mini",
+   "name": "bootstrap or Bayesian intervals",
+   "prompt_version": "d4",
+   "source_notes": [
+    "frozen-anchors-plus-rotating-pools-keep-trend-lines-while-slices-refresh-on-the-domain"
+   ],
+   "text": "Bootstrap or Bayesian intervals are intervals used on per-slice results when CLT-based intervals run too narrow below a few hundred items.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says CLT-based intervals run too narrow below a few hundred items, arguing for bootstrap or Bayesian intervals on per-slice results."
+  },
   "bootstrap-probability": {
    "evidence_quote": "bootstrap probability above 0.95",
    "generated_at": "2026-12-28T13:43:33-05:00",
@@ -18486,6 +19108,21 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passages describe bootstrap probability above 0.95 as indicating a probe beats baselines."
+  },
+  "bootstrap-with-bias-correction": {
+   "evidence_quote": "bootstrap with bias correction reaches ~95%",
+   "generated_at": "2026-12-30T08:49:30-05:00",
+   "input_hash": "aa81d8916feaf2c5",
+   "model": "inkling-2-mini",
+   "name": "bootstrap with bias correction",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems"
+   ],
+   "text": "Bootstrap with bias correction is a technique for confidence intervals on judge scores; it reaches about 95% coverage, unlike naive intervals on uncalibrated scores.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage contrasts naive intervals on uncalibrated scores (0% coverage) with bootstrap with bias correction (~95%), in judge-score evaluation context."
   },
   "bootstrapping-levels": {
    "evidence_quote": "TLS URL verification capped at 0.5, hash pinning at 0.6, cross-source verification at 0.8, and full C2PA-style attestation at 1.0",
@@ -18530,6 +19167,36 @@
    "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "bound-d": {
+   "evidence_quote": "Set the bound d from the workload's drift rate",
+   "generated_at": "2026-12-30T08:49:30-05:00",
+   "input_hash": "0e5456bb90009aca",
+   "model": "inkling-2-mini",
+   "name": "bound d",
+   "prompt_version": "d4",
+   "source_notes": [
+    "registry-staleness-detection-triggers-re-evaluation-and-demotion-not-a-calendar"
+   ],
+   "text": "Bound d is a bound set from the workload's drift rate.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly says to set bound d from the workload's drift rate."
+  },
+  "bound-receipt": {
+   "evidence_quote": "let the gate consume a bound receipt, never a green test run",
+   "generated_at": "2026-12-30T08:49:30-05:00",
+   "input_hash": "d73c447f4849f76c",
+   "model": "inkling-2-mini",
+   "name": "bound receipt",
+   "prompt_version": "d4",
+   "source_notes": [
+    "stale-evidence-holds-the-release-gate-instead-of-allowing-the-deploy"
+   ],
+   "text": "A bound receipt is evidence that a gate consumes instead of a green test run.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says the gate should consume a bound receipt, never a green test run."
   },
   "boundary": {
    "evidence_quote": "Declare the boundary before the first run",
@@ -20867,19 +21534,20 @@
    "verifier_reason": "Passage defines Category D exactly as common in real traffic but absent from suite, old cases, uncovered new features."
   },
   "causal-judge-evaluation": {
-   "evidence_quote": "fits an isotonic regression from judge scores to oracle labels on a 5-25% slice and applies it everywhere",
-   "generated_at": "2026-12-10T11:49:22-05:00",
-   "input_hash": "f57373be375055a3",
+   "evidence_quote": "Causal Judge Evaluation (CJE) reframes LLM-as-judge evaluation as calibrated surrogate estimation",
+   "generated_at": "2026-12-30T08:44:14-05:00",
+   "input_hash": "d5feb5f74e785eae",
    "model": "inkling-2-mini",
    "name": "Causal Judge Evaluation",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-calibrating-llm-judges-to-business-value-cimo-labs"
+    "notes-on-calibrating-llm-judges-to-business-value-cimo-labs",
+    "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems"
    ],
-   "text": "Causal Judge Evaluation is a method that fits an isotonic regression from judge scores to oracle labels on a 5-25% slice and applies it everywhere, absorbing named and unnamed bias in a single step.",
+   "text": "Causal Judge Evaluation is a method that calibrates cheap LLM-judge scores to oracle labels using a small oracle-labeled slice, then applies the calibrator to new policies.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passage directly states it fits isotonic regression from judge scores to oracle labels on a 5-25% slice and applies it everywhere."
+   "verifier_reason": "Passages describe calibration of judge scores to oracle labels on a small slice, applied to new policies."
   },
   "causal-minimal-tool-filtering": {
    "evidence_quote": "causal minimal tool filtering cuts visible tools from 100 to 1 per step",
@@ -29505,8 +30173,8 @@
   },
   "coverage": {
    "evidence_quote": "report the unsupported rate and coverage side by side",
-   "generated_at": "2026-12-29T20:40:50-05:00",
-   "input_hash": "0cf36aa1676d1dc3",
+   "generated_at": "2026-12-30T08:43:43-05:00",
+   "input_hash": "0444a58625c6fefa",
    "model": "inkling-2-mini",
    "name": "coverage",
    "prompt_version": "d4",
@@ -29516,12 +30184,12 @@
     "always-on-judges-age-through-drift-coverage-alignment-and-freshness",
     "notes-on-a-closer-look-at-claim-decomposition",
     "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
-    "notes-on-how-to-build-agent-evals-from-traces"
+    "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems"
    ],
-   "text": "Coverage is a metric used to score how much of something is covered or supported, reported alongside unsupported rates, judge calibration, failure-mode coverage, and population-level diversity.",
+   "text": "Coverage is a measure of how much of a target set is included or accounted for, used to score gates, audits, evaluators, decomposition and confidence intervals.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages repeatedly use coverage as a measure of how much is covered/supported, reported with unsupported rates, judge calibration, failure-mode coverage, and population diversity."
+   "verifier_reason": "Passages use coverage as a measure reported for gates, audits, evaluators, decomposition and confidence intervals."
   },
   "coverage-drift": {
    "evidence_quote": "coverage drift (fraction of the corpus past its staleness threshold)",
@@ -46355,20 +47023,21 @@
    "verifier_reason": "Passage states Garrabrant (2017) categorizes Goodhart into regressional, extremal, causal and adversarial variants."
   },
   "gartner": {
-   "evidence_quote": "Gartner's July Technology Radar puts 72% of agentic AI in production",
-   "generated_at": "2026-12-05T20:31:25-05:00",
-   "input_hash": "42fa38b65e2755dc",
+   "evidence_quote": "Gartner predicts AI inference costs per agentic workflow will increase more than fivefold through 2028.",
+   "generated_at": "2026-12-30T08:43:43-05:00",
+   "input_hash": "c8d9579be984deaa",
    "model": "inkling-2-mini",
    "name": "Gartner",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
     "notes-on-your-coding-agent-is-lying-to-you-and-the-lies-are-getting-better",
     "reference-datasets-on-a-cadence-turn-static-evals-into-a-production-watch"
    ],
-   "text": "Gartner is an organization that publishes Technology Radar and analyses of agentic AI and enterprise LLM deployments.",
+   "text": "Gartner is an organization that publishes technology radar and analyses on AI and agentic systems, reporting findings on production, inference cost and deployment drift.",
    "type": "Organization",
    "verdict": "supported",
-   "verifier_reason": "Passages cite Gartner's Technology Radar and analyses of agentic AI and enterprise LLM deployments."
+   "verifier_reason": "Passages cite Gartner's Technology Radar and analyses on agentic AI production, inference cost and deployment drift."
   },
   "gate-design": {
    "evidence_quote": "grader design and gate design are the same discipline",
@@ -56950,6 +57619,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage says MAST was applied to 310 ITBench SRE traces to diagnose failures."
   },
+  "iteration-efficiency": {
+   "evidence_quote": "iteration efficiency is the ratio of task-completing runs to total runs weighted by token cost",
+   "generated_at": "2026-12-30T08:44:14-05:00",
+   "input_hash": "383374745e443851",
+   "model": "inkling-2-mini",
+   "name": "iteration efficiency",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
+    "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability"
+   ],
+   "text": "Iteration efficiency is the ratio of task-completing runs to total runs weighted by token cost.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passages define iteration efficiency as the ratio of task-completing runs to total runs weighted by token cost."
+  },
   "iterative-self-refinement": {
    "generated_at": "2026-12-04T17:22:15-05:00",
    "input_hash": "5a40ef3819a976a7",
@@ -61646,20 +62331,21 @@
    "verifier_reason": "Passage gives the title and author, implying a paper by Josh Durey on self-bias, verdict flips and silent truncations."
   },
   "llm-as-a-judge-evaluations": {
-   "evidence_quote": "A statistical framework for reporting LLM-as-a-judge evaluations",
-   "generated_at": "2026-12-05T07:37:00-05:00",
-   "input_hash": "4bd9d619d1f0883b",
+   "evidence_quote": "Causal Judge Evaluation (CJE) reframes LLM-as-judge evaluation as calibrated surrogate estimation",
+   "generated_at": "2026-12-30T08:44:14-05:00",
+   "input_hash": "1d47bb710e4f3574",
    "model": "inkling-2-mini",
    "name": "LLM-as-a-judge evaluations",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
     "notes-on-how-to-correctly-report-llm-as-a-judge-evaluations",
     "notes-on-llm-judge-bias-and-reliability-learnixo"
    ],
-   "text": "LLM-as-a-judge evaluations are evaluations in which an LLM judges responses; they are reported with a statistical framework because the naive fraction-correct metric is biased, and they carry systematic biases such as position, verbosity, self-enhancement, calibration and sycophancy.",
+   "text": "LLM-as-a-judge evaluations are evaluations in which an LLM judge scores responses; they are reported with statistical frameworks and calibrated surrogate estimation, and are affected by systematic biases such as position, verbosity, self-enhancement and calibration problems.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe LLM-as-judge evaluations, the biased naive fraction-correct metric, statistical reporting, and systematic biases including position, verbosity, self-enhancement, calibration and sycophancy."
+   "verifier_reason": "Passages describe LLM-as-judge evaluations, their statistical reporting/calibrated surrogate framing, and position, verbosity, self-enhancement and calibration biases."
   },
   "llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system": {
    "generated_at": "2026-12-29T12:48:57-05:00",
@@ -73192,8 +73878,8 @@
   },
   "opentelemetry": {
    "evidence_quote": "The OpenTelemetry semantic conventions for GenAI define attributes for model, operation, tokens and finish reason",
-   "generated_at": "2026-12-28T01:47:12-05:00",
-   "input_hash": "00675e554e4ec157",
+   "generated_at": "2026-12-30T08:43:43-05:00",
+   "input_hash": "c773a2978c628ee6",
    "model": "inkling-2-mini",
    "name": "OpenTelemetry",
    "prompt_version": "d4",
@@ -73203,12 +73889,12 @@
     "notes-on-agentic-rag-retrieval-as-a-tool-call-2026",
     "notes-on-building-a-least-privilege-ai-agent-gateway-for-infrastructure-automation-with-mcp-opa",
     "notes-on-faithfulness-evaluator",
-    "notes-on-quarantine-queues-let-flaky-tests-sneak-back-in-agents-too"
+    "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing"
    ],
-   "text": "OpenTelemetry is a telemetry and tracing tool used to capture agent messages, tool executions and traces, with GenAI semantic conventions for model, operation, tokens and finish reason.",
+   "text": "OpenTelemetry is a telemetry and instrumentation tool for capturing traces and spans, including GenAI attributes such as model, operation, tokens, finish reason and tool-execution duration.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages describe OpenTelemetry as capturing messages, tool executions, traces, and GenAI semantic conventions for model, operation, tokens, finish reason."
+   "verifier_reason": "Passages describe OpenTelemetry as telemetry/instrumentation capturing traces/spans and GenAI attributes (model, operation, tokens, finish reason, tool-execution duration)."
   },
   "opentelemetry-genai-conventions": {
    "evidence_quote": "propagate OpenTelemetry GenAI conventions so traces cross service boundaries",
@@ -75311,19 +75997,21 @@
   },
   "pairwise-ranking-accuracy": {
    "evidence_quote": "CJE reached 94% pairwise ranking accuracy",
-   "generated_at": "2026-12-10T10:47:52-05:00",
-   "input_hash": "20a848a2551bc7be",
+   "generated_at": "2026-12-30T08:43:43-05:00",
+   "input_hash": "19ef2d4062a2c333",
    "model": "inkling-2-mini",
    "name": "pairwise ranking accuracy",
    "prompt_version": "d4",
    "source_notes": [
     "a-standing-calibration-needs-a-weekly-transportability-audit",
-    "notes-on-calibrating-llm-judges-to-business-value-cimo-labs"
+    "notes-on-calibrating-llm-judges-to-business-value-cimo-labs",
+    "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
+    "oracle-label-budgets-follow-the-square-root-law-not-a-fixed-quota"
    ],
-   "text": "Pairwise ranking accuracy is a metric that measures how well a judge ranks outputs pairwise, reported as a percentage on prompt sets such as Chatbot Arena.",
+   "text": "Pairwise ranking accuracy is a metric for how well an evaluation ranks items pairwise, reported as a percentage.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages report pairwise ranking accuracy as a percentage on Chatbot Arena prompts for judge ranking."
+   "verifier_reason": "Passages report pairwise ranking accuracy as a percentage for evaluations/judges ranking items."
   },
   "palisade-research": {
    "generated_at": "2026-12-05T05:34:42-05:00",
@@ -76764,6 +77452,22 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage says run paired evaluation per model and select per model instead of sharing a single harness."
+  },
+  "per-outcome-cost": {
+   "evidence_quote": "Per-outcome cost is total tokens across all spans for a completed task divided by successful outcomes",
+   "generated_at": "2026-12-30T08:44:41-05:00",
+   "input_hash": "b415cb88255fae09",
+   "model": "inkling-2-mini",
+   "name": "per-outcome cost",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
+    "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability"
+   ],
+   "text": "Per-outcome cost is a metric that divides total tokens across all spans for a completed task by successful outcomes; it serves as an early signal for agent reliability.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passages define it as total tokens across spans for a completed task divided by successful outcomes, and call it an early signal for agent reliability."
   },
   "per-query-cost": {
    "generated_at": "2026-12-04T19:39:12-05:00",
@@ -79488,6 +80192,22 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages describe PredPatt subclaims as ungrammatical, non-atomic, incoherent, 86% supported, lowest coverage."
+  },
+  "prefactor": {
+   "evidence_quote": "Prefactor wraps the SDK so each span carries the behavior label alongside the token count",
+   "generated_at": "2026-12-30T08:44:41-05:00",
+   "input_hash": "fc4868eeb3102463",
+   "model": "inkling-2-mini",
+   "name": "Prefactor",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
+    "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability"
+   ],
+   "text": "Prefactor is a tool that wraps the SDK so each span carries the behavior label alongside the token count, making cost attribution a filter rather than a forensic reconstruction.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage states Prefactor wraps the SDK so spans carry behavior label with token count, making cost attribution a filter rather than forensic reconstruction."
   },
   "preference": {
    "evidence_quote": "It averages 59.00% preference against matched direct generation with Qwen3-8B",
@@ -90711,20 +91431,21 @@
    "verifier_reason": "Passages describe routing as sending simple/routine work to cheaper models or retrieval paths and escalating hard or high-risk cases to stronger models."
   },
   "routing-accuracy": {
-   "evidence_quote": "Routing accuracy, not sentence extraction, is the bottleneck.",
-   "generated_at": "2026-12-29T17:49:05-05:00",
-   "input_hash": "7c1ac6dd590920c9",
+   "evidence_quote": "model routing accuracy measures whether routing logic sends tasks to the designed model",
+   "generated_at": "2026-12-30T08:44:14-05:00",
+   "input_hash": "3bf810f802fb3bbf",
    "model": "inkling-2-mini",
    "name": "routing accuracy",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-ai-router-v-m-srazil-et-na-polovinu-te-ale-bloud-naslepo-ai-founders",
+    "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
     "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa"
    ],
-   "text": "Routing accuracy is a metric for how well queries are routed, used to detect drift and to measure headroom in routing decisions.",
+   "text": "Routing accuracy is a metric that measures whether routing logic sends tasks to the designed model.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages call it a routing metric/measure, tied to drift detection and headroom in routing decisions."
+   "verifier_reason": "Passage states routing accuracy measures whether routing logic sends tasks to the designed model."
   },
   "routing-audit-trail": {
    "evidence_quote": "A routing audit trail is only as trustworthy as the independent check behind it",
@@ -91619,6 +92340,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages state SAIGE spawns subagents only at predicted bridge edges and resolves connections lazily via on-demand retrieval."
+  },
+  "salesforce": {
+   "generated_at": "2026-12-30T08:44:41-05:00",
+   "input_hash": "73844dde32f755df",
+   "model": "inkling-2-mini",
+   "name": "Salesforce",
+   "prompt_version": "d4",
+   "source_notes": [
+    "correlation-ids-tie-human-approval-checkpoints-to-agent-actions-across-providers",
+    "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "same-family-judge": {
    "evidence_quote": "Same-family judges over-reward their own family's outputs.",
@@ -99276,6 +100012,22 @@
    "type": "Dataset",
    "verdict": "supported",
    "verifier_reason": "Passages describe SQuAD-v2 unanswerable portion as an intrinsic hallucination benchmark where contradictory inputs produce structured outputs."
+  },
+  "square-root-law": {
+   "evidence_quote": "The optimal ratio of oracle labels m to judge scores n follows a closed-form square-root law from costs and variances",
+   "generated_at": "2026-12-30T08:44:41-05:00",
+   "input_hash": "3c9f5f81e5791971",
+   "model": "inkling-2-mini",
+   "name": "square-root law",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
+    "oracle-label-budgets-follow-the-square-root-law-not-a-fixed-quota"
+   ],
+   "text": "The square-root law is a rule for oracle-label budgets: the optimal ratio of oracle labels to judge scores follows a closed-form law from costs and variances, not a fixed label quota.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages state oracle-label budgets follow a closed-form square-root law from costs and variances, not a fixed quota."
   },
   "srb-legal-rag": {
    "generated_at": "2026-12-05T02:49:30-05:00",
@@ -109037,6 +109789,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages use TruthfulQA top human misconceptions as retrieved context in worst-case misconception-injection probes."
   },
+  "ttc": {
+   "evidence_quote": "recommends Direct mode plus a TTC >= 0.70 gate for logged data",
+   "generated_at": "2026-12-30T08:45:02-05:00",
+   "input_hash": "f486a3f1f155014f",
+   "model": "inkling-2-mini",
+   "name": "TTC",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
+    "oracle-label-budgets-follow-the-square-root-law-not-a-fixed-quota"
+   ],
+   "text": "TTC is a metric used as a gate for trusting logged data, with a TTC >= 0.70 floor required before logged data is trusted.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe TTC as a gate/floor (>=0.70) before trusting logged data."
+  },
   "tthe": {
    "evidence_quote": "TTHE recasts test-time adaptation for LLM agents as evolution over executable control programs.",
    "generated_at": "2026-12-05T10:27:15-05:00",
@@ -114992,5 +115760,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-30T06:49:54-05:00"
+ "updated_at": "2026-12-30T08:49:51-05:00"
 }

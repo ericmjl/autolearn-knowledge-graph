@@ -1,0 +1,133 @@
+{
+ "note": "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "a609719f5c20fdce",
+ "extracted_at": "2026-12-30T08:09:30-05:00",
+ "prompt_tokens": 1572,
+ "completion_tokens": 4201,
+ "reasoning_tokens": 3334,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 105.1,
+ "completion_tokens_all": 4201,
+ "entities": [
+  {
+   "name": "agent reliability",
+   "type": "Concept",
+   "quote": "Span-level per-outcome cost is the early signal for agent reliability"
+  },
+  {
+   "name": "per-outcome cost",
+   "type": "Metric",
+   "quote": "per-outcome cost, iteration efficiency, and model routing accuracy are the three metrics that matter"
+  },
+  {
+   "name": "iteration efficiency",
+   "type": "Metric",
+   "quote": "Iteration efficiency, the ratio of task-completing runs to total runs weighted by token cost"
+  },
+  {
+   "name": "model routing accuracy",
+   "type": "Metric",
+   "quote": "per-outcome cost, iteration efficiency, and model routing accuracy are the three metrics that matter"
+  },
+  {
+   "name": "OpenTelemetry",
+   "type": "Tool",
+   "quote": "the instrumentation layer OpenTelemetry was designed for"
+  },
+  {
+   "name": "Prefactor",
+   "type": "Paper",
+   "quote": "In the Prefactor source, a degrading agent retries more"
+  },
+  {
+   "name": "Klarna",
+   "type": "Organization",
+   "quote": "Klarna's agent handled 2.3 million conversations in November 2025"
+  },
+  {
+   "name": "Morgan Stanley",
+   "type": "Organization",
+   "quote": "Morgan Stanley's DevGen.AI processed 9 million lines of legacy code by January 2026"
+  },
+  {
+   "name": "Salesforce",
+   "type": "Organization",
+   "quote": "Salesforce's Agentforce delivered 2.4 billion agentic work units by February 2026"
+  },
+  {
+   "name": "General Mills",
+   "type": "Organization",
+   "quote": "General Mills assesses more than 5,000 daily shipments"
+  },
+  {
+   "name": "DevGen.AI",
+   "type": "Tool",
+   "quote": "Morgan Stanley's DevGen.AI processed 9 million lines of legacy code by January 2026"
+  },
+  {
+   "name": "Agentforce",
+   "type": "Tool",
+   "quote": "Salesforce's Agentforce delivered 2.4 billion agentic work units by February 2026"
+  }
+ ],
+ "relations": [
+  {
+   "source": "agent reliability",
+   "relation": "measured_by",
+   "target": "per-outcome cost",
+   "quote": "Span-level per-outcome cost is the early signal for agent reliability",
+   "verifier": "supported",
+   "verifier_reason": "Quote states per-outcome cost is the early signal for agent reliability."
+  },
+  {
+   "source": "DevGen.AI",
+   "relation": "part_of",
+   "target": "Morgan Stanley",
+   "quote": "Morgan Stanley's DevGen.AI processed 9 million lines of legacy code by January 2026",
+   "verifier": "supported",
+   "verifier_reason": "Possessive \"Morgan Stanley's DevGen.AI\" marks DevGen.AI as part of Morgan Stanley."
+  },
+  {
+   "source": "Agentforce",
+   "relation": "part_of",
+   "target": "Salesforce",
+   "quote": "Salesforce's Agentforce delivered 2.4 billion agentic work units by February 2026",
+   "verifier": "supported",
+   "verifier_reason": "Possessive \"Salesforce's Agentforce\" marks Agentforce as part of Salesforce."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "agent reliability",
+    "relation": "measured_by",
+    "target": "iteration efficiency",
+    "quote": "per-outcome cost, iteration efficiency, and model routing accuracy are the three metrics that matter"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "agent reliability",
+    "relation": "measured_by",
+    "target": "model routing accuracy",
+    "quote": "per-outcome cost, iteration efficiency, and model routing accuracy are the three metrics that matter"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

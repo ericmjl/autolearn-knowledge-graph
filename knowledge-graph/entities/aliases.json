@@ -68436,6 +68436,102 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "matt-doughty": {
+   "name": "Matt Doughty",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "prefactor": {
+   "name": "Prefactor",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "token-pricing": {
+   "name": "token pricing",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "iteration-count": {
+   "name": "iteration count",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "planning-horizon": {
+   "name": "planning horizon",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tool-call-overhead": {
+   "name": "tool call overhead",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "span-level-instrumentation": {
+   "name": "span-level instrumentation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-outcome-cost": {
+   "name": "per-outcome cost",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "iteration-efficiency": {
+   "name": "iteration efficiency",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agent-reliability": {
+   "name": "agent reliability",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "model-routing-accuracy": {
+   "name": "model routing accuracy",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "klarna": {
+   "name": "Klarna",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "morgan-stanley": {
+   "name": "Morgan Stanley",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "general-mills": {
+   "name": "General Mills",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "devgen.ai": {
+   "name": "DevGen.AI",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agentforce": {
+   "name": "Agentforce",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -106511,6 +106607,96 @@
    "string": 0.821,
    "cosine": 0.772,
    "note": "oracle-label-budgets-follow-the-square-root-law-not-a-fixed-quota",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Prefactor",
+   "b": "PROCTOR",
+   "b_id": "proctor",
+   "string": 0.75,
+   "cosine": 0.651,
+   "note": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "token pricing",
+   "b": "token sharing",
+   "b_id": "token-sharing",
+   "string": 0.769,
+   "cosine": 0.798,
+   "note": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "planning horizon",
+   "b": "long-horizon agents",
+   "b_id": "long-horizon-agents",
+   "string": 0.786,
+   "cosine": 0.728,
+   "note": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "tool call overhead",
+   "b": "tool-call trap",
+   "b_id": "tool-call-trap",
+   "string": 0.75,
+   "cosine": 0.828,
+   "note": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "span-level instrumentation",
+   "b": "online instrumentation",
+   "b_id": "online-instrumentation",
+   "string": 0.792,
+   "cosine": 0.694,
+   "note": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "per-outcome cost",
+   "b": "per-ticket cost",
+   "b_id": "per-ticket-cost",
+   "string": 0.774,
+   "cosine": 0.758,
+   "note": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "agent reliability",
+   "b": "Judge reliability",
+   "b_id": "judge-reliability",
+   "string": 0.824,
+   "cosine": 0.766,
+   "note": "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "model routing accuracy",
+   "b": "routing accuracy",
+   "b_id": "routing-accuracy",
+   "string": 0.842,
+   "cosine": 0.9,
+   "note": "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Agentforce",
+   "b": "AgenTracer",
+   "b_id": "agentracer",
+   "string": 0.8,
+   "cosine": 0.75,
+   "note": "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

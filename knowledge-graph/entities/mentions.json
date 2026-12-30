@@ -64923,7 +64923,7 @@
   "type": "Concept",
   "quote": "Notes on: Causal Judge Evaluation: Calibrated Surrogate Metrics for LLM Systems",
   "id": "calibrated-surrogate-metrics",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
@@ -64932,7 +64932,7 @@
   "type": "Paper",
   "quote": "# Notes on: Causal Judge Evaluation: Calibrated Surrogate Metrics for LLM Systems",
   "id": "causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
@@ -64950,7 +64950,7 @@
   "type": "Concept",
   "quote": "Causal Judge Evaluation (CJE) reframes LLM-as-judge evaluation as calibrated surrogate estimation",
   "id": "calibrated-surrogate-estimation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
@@ -64959,7 +64959,7 @@
   "type": "Method",
   "quote": "calibration plus Direct evaluation achieves 99% pairwise ranking accuracy",
   "id": "direct-evaluation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
@@ -64977,7 +64977,7 @@
   "type": "Method",
   "quote": "bootstrap with bias correction reaches ~95%",
   "id": "bootstrap-with-bias-correction",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
@@ -64995,7 +64995,7 @@
   "type": "Method",
   "quote": "importance-weighted OPE fails even after weight stabilization lifts ESS above 80%",
   "id": "importance-weighted-ope",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
@@ -65004,7 +65004,7 @@
   "type": "Metric",
   "quote": "importance-weighted OPE fails even after weight stabilization lifts ESS above 80%",
   "id": "ess",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
@@ -65013,7 +65013,7 @@
   "type": "Method",
   "quote": "recommends Direct mode plus a TTC >= 0.70 gate for logged data",
   "id": "direct-mode",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
@@ -65022,7 +65022,7 @@
   "type": "Metric",
   "quote": "recommends Direct mode plus a TTC >= 0.70 gate for logged data",
   "id": "ttc",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
@@ -65031,7 +65031,7 @@
   "type": "Method",
   "quote": "a small oracle-labeled slice trains a mean-preserving calibrator",
   "id": "mean-preserving-calibrator",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
@@ -65040,7 +65040,7 @@
   "type": "Concept",
   "quote": "The optimal ratio of oracle labels m to judge scores n follows a closed-form square-root law from costs and variances",
   "id": "square-root-law",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
@@ -65049,7 +65049,7 @@
   "type": "Method",
   "quote": "Teacher forcing is unreliable and rarely supported by providers.",
   "id": "teacher-forcing",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
@@ -65058,7 +65058,7 @@
   "type": "Metric",
   "quote": "raw ESS is 26% rather than the theoretical 100%",
   "id": "raw-ess",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
@@ -65067,7 +65067,7 @@
   "type": "Concept",
   "quote": "Even for a clone policy (identical to logger), raw ESS is 26% rather than the theoretical 100%",
   "id": "clone-policy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
@@ -88296,6 +88296,114 @@
   "type": "Paper",
   "quote": "How to Evaluate Your Enterprise RAG Pipeline: The 5 Quality Checks That Diagnose Retrieval, Context, and Generation Failures | 10decoders",
   "id": "how-to-evaluate-your-enterprise-rag-pipeline",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
+  "kind": "source-note",
+  "surface": "Matt Doughty",
+  "type": "Person",
+  "quote": "Matt Doughty argues that raw token pricing misses the cost drivers of agentic workflows",
+  "id": "matt-doughty",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
+  "kind": "source-note",
+  "surface": "Gartner",
+  "type": "Organization",
+  "quote": "Gartner predicts AI inference costs per agentic workflow will increase more than fivefold through 2028.",
+  "id": "gartner",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
+  "kind": "source-note",
+  "surface": "OpenTelemetry",
+  "type": "Tool",
+  "quote": "the instrumentation layer OpenTelemetry was designed for",
+  "id": "opentelemetry",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
+  "kind": "source-note",
+  "surface": "Prefactor",
+  "type": "Tool",
+  "quote": "Prefactor wraps the SDK so each span carries the behavior label alongside the token count",
+  "id": "prefactor",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
+  "kind": "source-note",
+  "surface": "token pricing",
+  "type": "Concept",
+  "quote": "raw token pricing misses the cost drivers of agentic workflows",
+  "id": "token-pricing",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
+  "kind": "source-note",
+  "surface": "iteration count",
+  "type": "Concept",
+  "quote": "Iteration count drives cost per outcome.",
+  "id": "iteration-count",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
+  "kind": "source-note",
+  "surface": "planning horizon",
+  "type": "Concept",
+  "quote": "Planning horizon is a prompt configuration choice.",
+  "id": "planning-horizon",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
+  "kind": "source-note",
+  "surface": "tool call overhead",
+  "type": "Concept",
+  "quote": "Tool call overhead compounds per run.",
+  "id": "tool-call-overhead",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
+  "kind": "source-note",
+  "surface": "span-level instrumentation",
+  "type": "Concept",
+  "quote": "Span-level instrumentation attributes cost to behavior.",
+  "id": "span-level-instrumentation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
+  "kind": "source-note",
+  "surface": "per-outcome cost",
+  "type": "Metric",
+  "quote": "Per-outcome cost is total tokens across all spans for a completed task divided by successful outcomes",
+  "id": "per-outcome-cost",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
+  "kind": "source-note",
+  "surface": "iteration efficiency",
+  "type": "Metric",
+  "quote": "iteration efficiency is the ratio of task-completing runs to total runs weighted by token cost",
+  "id": "iteration-efficiency",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
+  "kind": "source-note",
+  "surface": "routing accuracy",
+  "type": "Metric",
+  "quote": "model routing accuracy measures whether routing logic sends tasks to the designed model",
+  "id": "routing-accuracy",
   "how": "alias"
  },
  {
@@ -142863,7 +142971,7 @@
   "type": "Concept",
   "quote": "their budget follows a square-root law, not a fixed label quota",
   "id": "fixed-label-quota",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "oracle-label-budgets-follow-the-square-root-law-not-a-fixed-quota",
@@ -142872,7 +142980,7 @@
   "type": "Concept",
   "quote": "Fresh per-policy oracle labels buy transport validity",
   "id": "fresh-per-policy-oracle-labels",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "oracle-label-budgets-follow-the-square-root-law-not-a-fixed-quota",
@@ -142881,7 +142989,7 @@
   "type": "Concept",
   "quote": "Fresh per-policy oracle labels buy transport validity",
   "id": "transport-validity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "oracle-label-budgets-follow-the-square-root-law-not-a-fixed-quota",
@@ -142890,7 +142998,7 @@
   "type": "Method",
   "quote": "The audit runs a mean-residual test on a small oracle slice in each target policy",
   "id": "mean-residual-test",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "oracle-label-budgets-follow-the-square-root-law-not-a-fixed-quota",
@@ -142899,7 +143007,7 @@
   "type": "Concept",
   "quote": "The audit runs a mean-residual test on a small oracle slice in each target policy",
   "id": "oracle-slice",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "oracle-label-budgets-follow-the-square-root-law-not-a-fixed-quota",
@@ -142908,7 +143016,7 @@
   "type": "Dataset",
   "quote": "a 5% oracle slice reaches 99% pairwise ranking accuracy at 14x lower cost on 4,961 Arena prompts",
   "id": "arena",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "oracle-label-budgets-follow-the-square-root-law-not-a-fixed-quota",
@@ -142935,7 +143043,7 @@
   "type": "Concept",
   "quote": "Calibration variance spans 0% at 100% oracle fraction to over 50% at 5%",
   "id": "calibration-variance",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "oracle-label-budgets-follow-the-square-root-law-not-a-fixed-quota",
@@ -142944,7 +143052,7 @@
   "type": "Metric",
   "quote": "when the calibration share of total variance omega satisfies omega/(1-omega) above the ratio of oracle spend to surrogate spend",
   "id": "omega",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "oracle-label-budgets-follow-the-square-root-law-not-a-fixed-quota",
@@ -142953,7 +143061,7 @@
   "type": "Concept",
   "quote": "a failed mean residual must recalibrate or refuse the level claim for that cell",
   "id": "level-claim",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "orchestrator-guided-search-keeps-competing-approaches-alive",
@@ -160864,6 +160972,114 @@
   "quote": "reach 0.96 pooled AUROC",
   "id": "pooled-auroc",
   "how": "alias"
+ },
+ {
+  "note": "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability",
+  "kind": "evergreen",
+  "surface": "agent reliability",
+  "type": "Concept",
+  "quote": "Span-level per-outcome cost is the early signal for agent reliability",
+  "id": "agent-reliability",
+  "how": "new"
+ },
+ {
+  "note": "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability",
+  "kind": "evergreen",
+  "surface": "per-outcome cost",
+  "type": "Metric",
+  "quote": "per-outcome cost, iteration efficiency, and model routing accuracy are the three metrics that matter",
+  "id": "per-outcome-cost",
+  "how": "alias"
+ },
+ {
+  "note": "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability",
+  "kind": "evergreen",
+  "surface": "iteration efficiency",
+  "type": "Metric",
+  "quote": "Iteration efficiency, the ratio of task-completing runs to total runs weighted by token cost",
+  "id": "iteration-efficiency",
+  "how": "alias"
+ },
+ {
+  "note": "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability",
+  "kind": "evergreen",
+  "surface": "model routing accuracy",
+  "type": "Metric",
+  "quote": "per-outcome cost, iteration efficiency, and model routing accuracy are the three metrics that matter",
+  "id": "model-routing-accuracy",
+  "how": "new"
+ },
+ {
+  "note": "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability",
+  "kind": "evergreen",
+  "surface": "OpenTelemetry",
+  "type": "Tool",
+  "quote": "the instrumentation layer OpenTelemetry was designed for",
+  "id": "opentelemetry",
+  "how": "alias"
+ },
+ {
+  "note": "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability",
+  "kind": "evergreen",
+  "surface": "Prefactor",
+  "type": "Paper",
+  "quote": "In the Prefactor source, a degrading agent retries more",
+  "id": "prefactor",
+  "how": "alias"
+ },
+ {
+  "note": "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability",
+  "kind": "evergreen",
+  "surface": "Klarna",
+  "type": "Organization",
+  "quote": "Klarna's agent handled 2.3 million conversations in November 2025",
+  "id": "klarna",
+  "how": "new"
+ },
+ {
+  "note": "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability",
+  "kind": "evergreen",
+  "surface": "Morgan Stanley",
+  "type": "Organization",
+  "quote": "Morgan Stanley's DevGen.AI processed 9 million lines of legacy code by January 2026",
+  "id": "morgan-stanley",
+  "how": "new"
+ },
+ {
+  "note": "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability",
+  "kind": "evergreen",
+  "surface": "Salesforce",
+  "type": "Organization",
+  "quote": "Salesforce's Agentforce delivered 2.4 billion agentic work units by February 2026",
+  "id": "salesforce",
+  "how": "alias"
+ },
+ {
+  "note": "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability",
+  "kind": "evergreen",
+  "surface": "General Mills",
+  "type": "Organization",
+  "quote": "General Mills assesses more than 5,000 daily shipments",
+  "id": "general-mills",
+  "how": "new"
+ },
+ {
+  "note": "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability",
+  "kind": "evergreen",
+  "surface": "DevGen.AI",
+  "type": "Tool",
+  "quote": "Morgan Stanley's DevGen.AI processed 9 million lines of legacy code by January 2026",
+  "id": "devgen.ai",
+  "how": "new"
+ },
+ {
+  "note": "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability",
+  "kind": "evergreen",
+  "surface": "Agentforce",
+  "type": "Tool",
+  "quote": "Salesforce's Agentforce delivered 2.4 billion agentic work units by February 2026",
+  "id": "agentforce",
+  "how": "new"
  },
  {
   "note": "sparse-harness-evolution-gains-need-floors-and-rendered-context-audits",

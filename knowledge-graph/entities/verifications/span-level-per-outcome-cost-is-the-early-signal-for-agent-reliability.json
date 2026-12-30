@@ -1,0 +1,38 @@
+{
+ "note": "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 928,
+ "completion_tokens": 526,
+ "reasoning_tokens": 382,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.4,
+ "completion_tokens_all": 526,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "agent reliability",
+   "relation": "measured_by",
+   "target": "per-outcome cost",
+   "verdict": "supported",
+   "reason": "Quote states per-outcome cost is the early signal for agent reliability."
+  },
+  {
+   "id": 1,
+   "source": "DevGen.AI",
+   "relation": "part_of",
+   "target": "Morgan Stanley",
+   "verdict": "supported",
+   "reason": "Possessive \"Morgan Stanley's DevGen.AI\" marks DevGen.AI as part of Morgan Stanley."
+  },
+  {
+   "id": 2,
+   "source": "Agentforce",
+   "relation": "part_of",
+   "target": "Salesforce",
+   "verdict": "supported",
+   "reason": "Possessive \"Salesforce's Agentforce\" marks Agentforce as part of Salesforce."
+  }
+ ]
+}
