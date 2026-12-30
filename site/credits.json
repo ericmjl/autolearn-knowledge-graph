@@ -5788,6 +5788,13 @@
   "publication": "workos.com",
   "date": "2026-09-15"
  },
+ "when-a-coding-agent-says-done-how-do-you-accept-it-a-2026-survey-of-the-verification-layer": {
+  "title": "When a Coding Agent Says Done: How Do You Accept It — A 2026 Survey of the Verification Layer",
+  "url": "https://redreamality.com/blog/coding-agent-done-claims-verification-survey/",
+  "authors": "Remy",
+  "publication": "Redreamality",
+  "date": "2026-10-11"
+ },
  "when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and": {
   "title": "When Agent Evaluation Becomes Unreliable: An Empirical Study of Oracle Failures and Configuration-Dependent Measurement in an LLM Agent Benchmark",
   "url": "https://www.alphaxiv.org/abs/2610.16067",
