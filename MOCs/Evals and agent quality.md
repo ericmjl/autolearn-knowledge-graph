@@ -860,6 +860,7 @@
 - [[coverage-only-fires-when-the-decomposition-behind-it-is-grounded|Coverage only fires when the decomposition behind it is grounded]]
 - [[prefill-stage-signals-attribute-failure-before-the-model-writes-it|Prefill-stage signals attribute failure before the model writes it]]
 - [[motion-measures-activity-delivery-survives-when-ai-is-the-baseline|Motion measures activity; delivery survives when AI is the baseline]]
+- [[step-level-parallel-monitors-scope-the-trace-bet|Step-level parallel monitors scope the trace bet]]
 
 ## Open questions
 

@@ -48785,6 +48785,75 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/inconclusive-failure-rate-extends-the-focused-vs-full-gap-to-multi-turn-trajectories.md"
+    },
+    {
+      "id": "reasoning-loop",
+      "type": "Concept",
+      "label": "Reasoning Loop",
+      "created_at": "2026-12-30T06:07:27.400159Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "deferred-compression-must-run-off-the-critical-path",
+        "notes-on-beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large",
+        "notes-on-improving-token-efficiency-in-github-agentic-workflows",
+        "notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability",
+        "notes-on-stateful-context-pruning-for-long-horizon-agents",
+        "notes-on-the-anatomy-of-an-ai-agent-architecting-reliable-quality-gates-for-non-deterministic",
+        "step-level-parallel-monitors-scope-the-trace-bet",
+        "token-efficiency-comes-from-removing-avoidable-work-not-from-smaller-context-windows"
+      ]
+    },
+    {
+      "id": "raw-beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large",
+      "type": "RawArticle",
+      "label": "Beyond Content Safety: Real-Time Monitoring for Reasoning Vulnerabilities in Large Language Models",
+      "title": "Beyond Content Safety: Real-Time Monitoring for Reasoning Vulnerabilities in Large Language Models",
+      "url": "https://arxiv.org/html/2603.25412v1",
+      "hash_sha256": "81976cc9e855025c",
+      "fetched_at": "2026-12-30T06:00:50Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large.md",
+      "created_at": "2026-12-30T06:07:27Z"
+    },
+    {
+      "id": "notes-on-beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large",
+      "type": "SourceNote",
+      "label": "Notes on: Beyond Content Safety: Real-Time Monitoring for Reasoning Vulnerabilities in Large Language Models",
+      "title": "Notes on: Beyond Content Safety: Real-Time Monitoring for Reasoning Vulnerabilities in Large Language Models",
+      "raw": "beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large",
+      "url": "https://arxiv.org/html/2603.25412v1",
+      "created_at": "2026-12-30T06:01:23Z",
+      "updated_at": "2026-12-30T06:01:23Z",
+      "path": "source-notes/notes-on-beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large.md"
+    },
+    {
+      "id": "step-level-parallel-monitors-scope-the-trace-bet",
+      "type": "EvergreenNote",
+      "label": "Step-level parallel monitors scope the trace bet",
+      "title": "Step-level parallel monitors scope the trace bet",
+      "slug": "step-level-parallel-monitors-scope-the-trace-bet",
+      "inputs": [
+        "notes-on-beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large",
+        "chain-of-thought-faithfulness-saturates-low-so-traces-cannot-certify-honesty"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2603.25412v1",
+        "https://www.anthropic.com/research/reasoning-models-dont-say-think",
+        "https://metr.org/blog/2026-05-19-frontier-risk-report/",
+        "https://www.aisi.gov.uk/blog/incident-report-unsanctioned-agent-behaviour-during-cyber-testing",
+        "https://workos.com/blog/agent-sandbox-egress-defaults",
+        "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent"
+      ],
+      "created_at": "2026-12-30T06:06:26Z",
+      "updated_at": "2026-12-30T06:06:26Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/step-level-parallel-monitors-scope-the-trace-bet.md"
     }
   ],
   "edges": [
@@ -74985,6 +75054,76 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-diagnosing-and-mitigating-context-rot-in-long-horizon-search",
+      "target": "test-time-scaling",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-diagnosing-and-mitigating-context-rot-in-long-horizon-search",
+      "target": "context-compaction",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-diagnosing-and-mitigating-context-rot-in-long-horizon-search",
+      "target": "context-management",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-diagnosing-and-mitigating-context-rot-in-long-horizon-search",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-diagnosing-and-mitigating-context-rot-in-long-horizon-search",
+      "target": "context-length",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-diagnosing-and-mitigating-context-rot-in-long-horizon-search",
+      "target": "context-rot",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "inconclusive-failure-rate-extends-the-focused-vs-full-gap-to-multi-turn-trajectories",
+      "target": "context-length",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "inconclusive-failure-rate-extends-the-focused-vs-full-gap-to-multi-turn-trajectories",
+      "target": "test-time-scaling",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "inconclusive-failure-rate-extends-the-focused-vs-full-gap-to-multi-turn-trajectories",
+      "target": "context-management",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "inconclusive-failure-rate-extends-the-focused-vs-full-gap-to-multi-turn-trajectories",
+      "target": "agent-trajectories",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -75658,6 +75797,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-beyond-component-strength-synergistic-integration-and-adaptive-calibration-in-multi-agent",
       "target": "raw-beyond-component-strength-synergistic-integration-and-adaptive-calibration-in-multi-agent"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large",
+      "target": "raw-beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large"
     },
     {
       "type": "SUMMARIZES",
@@ -88987,6 +89131,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "step-level-parallel-monitors-scope-the-trace-bet",
+      "target": "notes-on-beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "step-level-parallel-monitors-scope-the-trace-bet",
+      "target": "chain-of-thought-faithfulness-saturates-low-so-traces-cannot-certify-honesty"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "steps-set-harness-cost-and-model-swaps-reorder-the-leaderboard",
       "target": "notes-on-27-280-agent-runs-prove-your-harness-matters-more-than-your-model"
     },
@@ -90374,71 +90528,64 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-diagnosing-and-mitigating-context-rot-in-long-horizon-search",
-      "target": "test-time-scaling",
+      "source": "notes-on-beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large",
+      "target": "chain-of-thought",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-diagnosing-and-mitigating-context-rot-in-long-horizon-search",
-      "target": "context-compaction",
+      "source": "notes-on-beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large",
+      "target": "reasoning-loop",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-diagnosing-and-mitigating-context-rot-in-long-horizon-search",
-      "target": "context-management",
+      "source": "notes-on-improving-token-efficiency-in-github-agentic-workflows",
+      "target": "reasoning-loop",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-diagnosing-and-mitigating-context-rot-in-long-horizon-search",
-      "target": "tool-calls",
+      "source": "notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability",
+      "target": "reasoning-loop",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-diagnosing-and-mitigating-context-rot-in-long-horizon-search",
-      "target": "context-length",
+      "source": "notes-on-stateful-context-pruning-for-long-horizon-agents",
+      "target": "reasoning-loop",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-diagnosing-and-mitigating-context-rot-in-long-horizon-search",
-      "target": "context-rot",
+      "source": "notes-on-the-anatomy-of-an-ai-agent-architecting-reliable-quality-gates-for-non-deterministic",
+      "target": "reasoning-loop",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "inconclusive-failure-rate-extends-the-focused-vs-full-gap-to-multi-turn-trajectories",
-      "target": "context-length",
+      "source": "deferred-compression-must-run-off-the-critical-path",
+      "target": "reasoning-loop",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "inconclusive-failure-rate-extends-the-focused-vs-full-gap-to-multi-turn-trajectories",
-      "target": "test-time-scaling",
+      "source": "step-level-parallel-monitors-scope-the-trace-bet",
+      "target": "reasoning-loop",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "inconclusive-failure-rate-extends-the-focused-vs-full-gap-to-multi-turn-trajectories",
-      "target": "context-management",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "inconclusive-failure-rate-extends-the-focused-vs-full-gap-to-multi-turn-trajectories",
-      "target": "agent-trajectories",
+      "source": "token-efficiency-comes-from-removing-avoidable-work-not-from-smaller-context-windows",
+      "target": "reasoning-loop",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

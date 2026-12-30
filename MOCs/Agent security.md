@@ -150,6 +150,7 @@
 - [[notes-on-guard-explained-improve-agent-harnesses-without-hiding-regressions|GUARD Explained: Improve Agent Harnesses Without Hiding Regressions]]
 - [[notes-on-encrypted-reasoning-blocks-need-request-path-policy|Encrypted Reasoning Blocks Need Request-Path Policy]]
 - [[notes-on-playing-the-long-game-adversarial-self-play-for-multi-turn-safety|Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety]]
+- [[notes-on-beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large|Beyond Content Safety: Real-Time Monitoring for Reasoning Vulnerabilities in Large Language Models]]
 
 ## Notes
 
