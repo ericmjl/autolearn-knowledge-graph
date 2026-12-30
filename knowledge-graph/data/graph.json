@@ -49018,6 +49018,58 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/position-bias-in-debate-appears-only-when-debaters-differ-in-temperature.md"
+    },
+    {
+      "id": "raw-what-is-rlvr-verifiable-rewards-explained-vencur",
+      "type": "RawArticle",
+      "label": "What is RLVR? Verifiable rewards explained | Vencur",
+      "title": "What is RLVR? Verifiable rewards explained | Vencur",
+      "url": "https://getvencur.com/blog/rlvr-explained/",
+      "hash_sha256": "957d8db57d9b1ab5",
+      "fetched_at": "2026-12-30T10:01:25Z",
+      "fetch_status": "ok",
+      "domain": "getvencur.com",
+      "path": "raw/what-is-rlvr-verifiable-rewards-explained-vencur.md",
+      "created_at": "2026-12-30T10:06:51Z"
+    },
+    {
+      "id": "notes-on-what-is-rlvr-verifiable-rewards-explained-vencur",
+      "type": "SourceNote",
+      "label": "Notes on: What is RLVR? Verifiable rewards explained | Vencur",
+      "title": "Notes on: What is RLVR? Verifiable rewards explained | Vencur",
+      "raw": "what-is-rlvr-verifiable-rewards-explained-vencur",
+      "url": "https://getvencur.com/blog/rlvr-explained/",
+      "created_at": "2026-12-30T10:02:03Z",
+      "updated_at": "2026-12-30T10:02:03Z",
+      "path": "source-notes/notes-on-what-is-rlvr-verifiable-rewards-explained-vencur.md"
+    },
+    {
+      "id": "a-floor-monitor-readout-pushes-the-behavioral-gate-to-out-of-band-held-out-signals",
+      "type": "EvergreenNote",
+      "label": "A floor monitor readout pushes the behavioral gate to out-of-band held-out signals",
+      "title": "A floor monitor readout pushes the behavioral gate to out-of-band held-out signals",
+      "slug": "a-floor-monitor-readout-pushes-the-behavioral-gate-to-out-of-band-held-out-signals",
+      "inputs": [
+        "notes-on-what-is-rlvr-verifiable-rewards-explained-vencur",
+        "a-zero-training-time-monitor-readout-cannot-identify-the-behavioral-regime"
+      ],
+      "provenance_urls": [
+        "https://getvencur.com/blog/rlvr-explained/",
+        "https://arxiv.org/html/2610.03458",
+        "https://arxiv.org/html/2609.19101v2",
+        "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://www.goodfire.com/research/reward-hacking-activation-monitors"
+      ],
+      "created_at": "2026-12-30T10:05:42Z",
+      "updated_at": "2026-12-30T10:05:42Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-floor-monitor-readout-pushes-the-behavioral-gate-to-out-of-band-held-out-signals.md"
     }
   ],
   "edges": [
@@ -79519,6 +79571,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-what-is-rlvr-verifiable-rewards-explained-vencur",
+      "target": "raw-what-is-rlvr-verifiable-rewards-explained-vencur"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-what-is-slice-based-evaluation-why-aggregate-accuracy-numbers-lie-alpesh-nakrani",
       "target": "raw-what-is-slice-based-evaluation-why-aggregate-accuracy-numbers-lie-alpesh-nakrani"
     },
@@ -80147,6 +80204,16 @@
       "target": "stratified-search-plus-proposer-hidden-selection-tasks-keep-harness-evolution-honest",
       "why": "Note A builds on Note B's proposer-hidden/stratified-selection discipline and adds the verifier-drift/co-evolution gate and the combined two-gate requirement.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-floor-monitor-readout-pushes-the-behavioral-gate-to-out-of-band-held-out-signals",
+      "target": "notes-on-what-is-rlvr-verifiable-rewards-explained-vencur"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-floor-monitor-readout-pushes-the-behavioral-gate-to-out-of-band-held-out-signals",
+      "target": "a-zero-training-time-monitor-readout-cannot-identify-the-behavioral-regime"
     },
     {
       "type": "SYNTHESIZES",
@@ -90909,6 +90976,34 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-what-is-rlvr-verifiable-rewards-explained-vencur",
+      "target": "unit-tests",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-what-is-rlvr-verifiable-rewards-explained-vencur",
+      "target": "deterministic-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-what-is-rlvr-verifiable-rewards-explained-vencur",
+      "target": "overfitting",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-floor-monitor-readout-pushes-the-behavioral-gate-to-out-of-band-held-out-signals",
+      "target": "overfitting",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }

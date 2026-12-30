@@ -416,6 +416,7 @@
 - [[notes-on-measuring-ai-productivity-why-your-numbers-are-flat-and-your-rework-is-up-unblocked|Measuring AI productivity: Why your numbers are flat and your rework is up | Unblocked]]
 - [[notes-on-root-cause-attribution-is-a-search-problem-continual-search-for-long-horizon-agent|Root-Cause Attribution Is a Search Problem: Continual Search for Long-Horizon Agent Failures]]
 - [[notes-on-let-models-speak-ciphers-multiagent-debate-through-embeddings|Let Models Speak Ciphers: Multiagent Debate through Embeddings]]
+- [[notes-on-what-is-rlvr-verifiable-rewards-explained-vencur|What is RLVR? Verifiable rewards explained | Vencur]]
 
 ## Notes
 
