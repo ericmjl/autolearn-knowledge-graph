@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-measuring-ai-productivity-why-your-numbers-are-flat-and-your-rework-is-up-unblocked",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1094,
+ "completion_tokens": 1391,
+ "reasoning_tokens": 1185,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 25.4,
+ "completion_tokens_all": 1391,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Brandon Waselnuk",
+   "relation": "uses",
+   "target": "DX",
+   "verdict": "supported",
+   "reason": "Essay draws on DX (400-organization study)."
+  },
+  {
+   "id": 1,
+   "source": "motion-versus-delivery gap",
+   "relation": "proposed_by",
+   "target": "Brandon Waselnuk",
+   "verdict": "supported",
+   "reason": "Brandon's essay argues/reveals the motion-versus-delivery gap."
+  },
+  {
+   "id": 2,
+   "source": "Faros",
+   "relation": "uses",
+   "target": "review time",
+   "verdict": "co_mention",
+   "reason": "Faros measured review time; not a use of it."
+  },
+  {
+   "id": 3,
+   "source": "CircleCI",
+   "relation": "uses",
+   "target": "main-branch throughput",
+   "verdict": "co_mention",
+   "reason": "CircleCI found main-branch throughput dropped; metric reported."
+  },
+  {
+   "id": 4,
+   "source": "Brandon Waselnuk",
+   "relation": "uses",
+   "target": "Unblocked",
+   "verdict": "co_mention",
+   "reason": "Unblocked modifies the essay; no use of Unblocked asserted."
+  }
+ ]
+}

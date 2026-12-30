@@ -67617,6 +67617,108 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "motion-measures-activity": {
+   "name": "Motion measures activity",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "delivery": {
+   "name": "delivery",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dx-study": {
+   "name": "DX study",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "circleci": {
+   "name": "CircleCI",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "faros": {
+   "name": "Faros",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "baseline-metrics": {
+   "name": "baseline metrics",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cycle-time": {
+   "name": "cycle time",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rework": {
+   "name": "rework",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "defect-escape-rate": {
+   "name": "defect escape rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pr-throughput": {
+   "name": "PR throughput",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "main-branch-merge-success": {
+   "name": "main-branch merge success",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "brandon-waselnuk": {
+   "name": "Brandon Waselnuk",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "unblocked": {
+   "name": "Unblocked",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dx": {
+   "name": "DX",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rework-within-30-days-of-merge": {
+   "name": "rework within 30 days of merge",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "motion-versus-delivery-gap": {
+   "name": "motion-versus-delivery gap",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "main-branch-throughput": {
+   "name": "main-branch throughput",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -105192,6 +105294,56 @@
    "string": 0.75,
    "cosine": 0.785,
    "note": "prefill-stage-signals-attribute-failure-before-the-model-writes-it",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Faros",
+   "b": "ARMO",
+   "b_id": "armo",
+   "string": 0.75,
+   "cosine": 0.74,
+   "note": "motion-measures-activity-delivery-survives-when-ai-is-the-baseline",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "baseline metrics",
+   "b": "online metrics",
+   "b_id": "online-metrics",
+   "string": 0.786,
+   "cosine": 0.821,
+   "note": "motion-measures-activity-delivery-survives-when-ai-is-the-baseline",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "rework",
+   "b": "rework rate",
+   "b_id": "rework-rate",
+   "string": 0.706,
+   "cosine": 0.876,
+   "note": "motion-measures-activity-delivery-survives-when-ai-is-the-baseline",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "defect escape rate",
+   "b": "escape rate",
+   "b_id": "escape-rate",
+   "string": 0.759,
+   "cosine": 0.892,
+   "note": "motion-measures-activity-delivery-survives-when-ai-is-the-baseline",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "PR throughput",
+   "b": "throughput",
+   "b_id": "throughput",
+   "string": 0.87,
+   "cosine": 0.887,
+   "note": "motion-measures-activity-delivery-survives-when-ai-is-the-baseline",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

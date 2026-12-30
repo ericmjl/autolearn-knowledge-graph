@@ -1,0 +1,78 @@
+{
+ "note": "motion-measures-activity-delivery-survives-when-ai-is-the-baseline",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1232,
+ "completion_tokens": 1102,
+ "reasoning_tokens": 790,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.2,
+ "completion_tokens_all": 1102,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Motion measures activity",
+   "relation": "contrasts_with",
+   "target": "delivery",
+   "verdict": "supported",
+   "reason": "Quote sets motion/activity against delivery as distinct concepts."
+  },
+  {
+   "id": 1,
+   "source": "DX study",
+   "relation": "measured_by",
+   "target": "PR throughput",
+   "verdict": "co_mention",
+   "reason": "DX study reports PR throughput as a finding, not as its measurement basis."
+  },
+  {
+   "id": 2,
+   "source": "CircleCI",
+   "relation": "measured_by",
+   "target": "main-branch merge success",
+   "verdict": "co_mention",
+   "reason": "CircleCI reports main-branch merge success; it is not measured by it."
+  },
+  {
+   "id": 3,
+   "source": "Faros",
+   "relation": "measured_by",
+   "target": "review time",
+   "verdict": "co_mention",
+   "reason": "Faros reports review time; it is not measured by review time."
+  },
+  {
+   "id": 4,
+   "source": "cycle time",
+   "relation": "part_of",
+   "target": "baseline metrics",
+   "verdict": "supported",
+   "reason": "Cycle time is explicitly listed among the four baseline metrics."
+  },
+  {
+   "id": 5,
+   "source": "review time",
+   "relation": "part_of",
+   "target": "baseline metrics",
+   "verdict": "supported",
+   "reason": "Review time is explicitly listed among the four baseline metrics."
+  },
+  {
+   "id": 6,
+   "source": "rework",
+   "relation": "part_of",
+   "target": "baseline metrics",
+   "verdict": "supported",
+   "reason": "Rework is explicitly listed among the four baseline metrics."
+  },
+  {
+   "id": 7,
+   "source": "defect escape rate",
+   "relation": "part_of",
+   "target": "baseline metrics",
+   "verdict": "supported",
+   "reason": "Defect escape rate is explicitly listed among the four baseline metrics."
+  }
+ ]
+}

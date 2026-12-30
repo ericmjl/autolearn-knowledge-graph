@@ -1,5 +1,20 @@
 {
  "definitions": {
+  ".context.yaml": {
+   "evidence_quote": "one .context.yaml file per directory carries a summary, key architectural decisions, constraints, and routing to child directories",
+   "generated_at": "2026-12-29T22:45:23-05:00",
+   "input_hash": "6c53fca8c9582532",
+   "model": "inkling-2-mini",
+   "name": ".context.yaml",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-salehsquared-autocontext"
+   ],
+   "text": ".context.yaml is a per-directory file used by the autocontext tool as a local, git-visible routing layer for coding agents, carrying a summary, key architectural decisions, constraints, and routing to child directories.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes one .context.yaml per directory as a local, git-visible routing layer for coding agents carrying summary, decisions, constraints, and child-directory routing."
+  },
   "0-5-effectiveness-rubric": {
    "evidence_quote": "DAT scores the top-1 result from each retriever with an LLM on a 0-5 effectiveness rubric",
    "generated_at": "2026-12-04T13:28:21-05:00",
@@ -61,6 +76,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages state it is a tolerance band on checkpoint-level edit scores on the evolution split used in non-regression gating to keep the harness from regressing."
   },
+  "0.15-sustained-drop-threshold": {
+   "candidate": "The 0.15 sustained-drop threshold is the drop level used by the frozen canary as a tripwire, helping make a drop attributable to one artifact.",
+   "evidence_quote": "with the 0.15 sustained-drop threshold",
+   "generated_at": "2026-12-29T22:45:23-05:00",
+   "input_hash": "8693c5088e0eb80e",
+   "model": "inkling-2-mini",
+   "name": "0.15 sustained-drop threshold",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-fixed-canary-with-a-pinned-cross-provider-judge-isolates-silent-provider-swaps"
+   ],
+   "text": "",
+   "type": "Metric",
+   "verdict": "unsupported",
+   "verifier_reason": "Passage says the threshold is part of the canary tripwire, but attribution to one artifact comes from the per-model-ID split, not the threshold."
+  },
   "1-10-judge-scale": {
    "evidence_quote": "pass 7, warn 5 on a 1-10 judge scale",
    "generated_at": "2026-12-04T13:28:21-05:00",
@@ -75,6 +106,36 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passage states explicit pass/warn thresholds pass 7, warn 5 on a 1-10 judge scale."
+  },
+  "1-200-case-aggregate": {
+   "evidence_quote": "a Qwen2.5-7B fine-tune moved the 1,200-case aggregate from 87.1% to 87.4%",
+   "generated_at": "2026-12-29T22:45:53-05:00",
+   "input_hash": "ffc001c2fdb4bc90",
+   "model": "inkling-2-mini",
+   "name": "1,200-case aggregate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "segment-stratified-gating-keeps-the-mean-from-hiding-the-failing-slice"
+   ],
+   "text": "A 1,200-case aggregate is the blended pass-rate measure over 1,200 cases in a multi-tenant agent suite.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies it as the blended pass-rate aggregate over 1,200 cases in a multi-tenant agent suite."
+  },
+  "1-200-case-suite": {
+   "evidence_quote": "the 1,200-case suite went from 87.1% to 87.4%",
+   "generated_at": "2026-12-29T22:45:53-05:00",
+   "input_hash": "cd2b00d68501a31e",
+   "model": "inkling-2-mini",
+   "name": "1,200-case suite",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-aggregate-eval-scores-hid-a-14-point-regression-in-one-user-segment"
+   ],
+   "text": "A 1,200-case suite is an evaluation set of 1,200 cases used to track pass rate across customer segments.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes the 1,200-case suite tracking pass rate across customer segments and slices."
   },
   "1-794-annotated-trajectories": {
    "evidence_quote": "across 1,794 annotated trajectories",
@@ -106,6 +167,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage calls percentage-based safety metrics alarming absolute counts at scale and states 1% means tens of thousands of sessions per monitoring period at OpenAI scale."
   },
+  "1-minus-critical-path-over-total-tokens-bonus": {
+   "evidence_quote": "ThreadWeaver's 1 minus critical-path-over-total-tokens bonus rewards the longest causally dependent path",
+   "generated_at": "2026-12-29T22:45:53-05:00",
+   "input_hash": "fe9805df94ce5239",
+   "model": "inkling-2-mini",
+   "name": "1 minus critical-path-over-total-tokens bonus",
+   "prompt_version": "d4",
+   "source_notes": [
+    "adaptive-parallel-reasoning-hands-the-branch-and-join-decision-to-the-model"
+   ],
+   "text": "A reward design that gives credit for the longest causally dependent path by using 1 minus critical-path-over-total-tokens.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states ThreadWeaver's bonus rewards the longest causally dependent path."
+  },
   "1-to-5-star-scales": {
    "generated_at": "2026-12-10T22:47:59-05:00",
    "input_hash": "aee8efa0b6a9f69f",
@@ -133,6 +209,21 @@
    "type": "Metric",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "10-minute-human-review": {
+   "evidence_quote": "The blocked slice routes to a 10-minute human review rather than a flat stop",
+   "generated_at": "2026-12-29T22:45:53-05:00",
+   "input_hash": "a3831f23efc7b628",
+   "model": "inkling-2-mini",
+   "name": "10-minute human review",
+   "prompt_version": "d4",
+   "source_notes": [
+    "segment-stratified-gating-keeps-the-mean-from-hiding-the-failing-slice"
+   ],
+   "text": "A 10-minute human review is a routing step for a blocked slice, used instead of a flat stop when false blocks are possible.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says a blocked slice routes to a 10-minute human review instead of a flat stop."
   },
   "100--of-traffic-evaluation": {
    "evidence_quote": "even 100%-of-traffic evaluation misses the 5-10% factual inconsistency",
@@ -164,6 +255,35 @@
    "verdict": "supported",
    "verifier_reason": "Passages state it is a harness built from 100 tasks, gaining 3.2 points and recovering fewer failures than the 50-task harness."
   },
+  "10decoders": {
+   "generated_at": "2026-12-29T22:46:15-05:00",
+   "input_hash": "363ca2c941d9a85d",
+   "model": "inkling-2-mini",
+   "name": "10decoders",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-to-evaluate-your-enterprise-rag-pipeline-the-5-quality-checks-that-diagnose-retrieval"
+   ],
+   "text": "",
+   "type": "Organization",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "11-field-structured-checkpoint": {
+   "evidence_quote": "writes an 11-field structured checkpoint to disk",
+   "generated_at": "2026-12-29T22:46:15-05:00",
+   "input_hash": "71d276d6f8a03216",
+   "model": "inkling-2-mini",
+   "name": "11-field structured checkpoint",
+   "prompt_version": "d4",
+   "source_notes": [
+    "clip-context-clears-the-habit-early-extraction-preserves-the-state"
+   ],
+   "text": "An 11-field structured checkpoint written to disk by an independent writer subagent that reads the conversation so far.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states the checkpoint is written to disk by an independent writer subagent that reads the conversation so far."
+  },
   "12-dimension-asi-framework": {
    "evidence_quote": "Against the 12-dimension ASI framework (arXiv:2601.04170), the kit covers",
    "generated_at": "2026-12-07T17:31:48-05:00",
@@ -193,6 +313,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage explicitly layers 13-gram overlap as a first-pass filter with C above 0.8 for n >= 13."
+  },
+  "13-memory-system-configurations": {
+   "evidence_quote": "evaluates 13 memory-system configurations across four paradigms",
+   "generated_at": "2026-12-29T22:46:15-05:00",
+   "input_hash": "b3741fe39ba9d5a2",
+   "model": "inkling-2-mini",
+   "name": "13 memory-system configurations",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory"
+   ],
+   "text": "A set of 13 memory-system configurations across four paradigms evaluated by MemTrace.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage states MemTrace evaluates 13 memory-system configurations across four paradigms."
   },
   "13.8k-production-interaction-set": {
    "evidence_quote": "a 13.8K production interaction set mixing solvable and abstention examples",
@@ -284,6 +419,36 @@
    "verdict": "supported",
    "verifier_reason": "Passage states raising validation to 16x restores gains, matching the proposed definition."
   },
+  "19-longer": {
+   "evidence_quote": "actually taking 19% longer",
+   "generated_at": "2026-12-29T22:46:15-05:00",
+   "input_hash": "7b454a6a2fd9009f",
+   "model": "inkling-2-mini",
+   "name": "19% longer",
+   "prompt_version": "d4",
+   "source_notes": [
+    "the-unassisted-control-condition-is-the-hardest-data-point-to-collect"
+   ],
+   "text": "A measure of the time increase in the July 2025 METR trial, where experienced developers actually took 19% longer despite predicting a 24% speedup with AI.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage reports the July 2025 METR trial: experienced developers predicted a 24% speedup but took 19% longer."
+  },
+  "19-slower": {
+   "evidence_quote": "allowing AI assistants made developers 19% slower",
+   "generated_at": "2026-12-29T22:46:31-05:00",
+   "input_hash": "2d1144cb8eaefc38",
+   "model": "inkling-2-mini",
+   "name": "19% slower",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-study-metr-couldn-t-run-what-a-failed-control-group-reveals-about-ai-coding"
+   ],
+   "text": "19% slower is the measured slowdown in METR's July 2025 randomized controlled trial of 16 experienced open-source developers on mature codebases, where allowing AI assistants made developers 19% slower.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the 19% slowdown in METR's July 2025 RCT of 16 experienced open-source developers on mature codebases."
+  },
   "2-007-rubric-verdicts": {
    "evidence_quote": "On the same 2,007 rubric verdicts, those four choices moved reported accuracy from 0.551 to 0.899",
    "generated_at": "2026-12-10T11:45:07-05:00",
@@ -314,6 +479,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes an analysis of 20,574 real sessions across 1,639 repositories on how coding agents fail users."
   },
+  "20-case-confidence-floor": {
+   "evidence_quote": "gate CI on the minimum slice over a 20-case confidence floor",
+   "generated_at": "2026-12-29T22:46:31-05:00",
+   "input_hash": "955ba560779ba7a3",
+   "model": "inkling-2-mini",
+   "name": "20-case confidence floor",
+   "prompt_version": "d4",
+   "source_notes": [
+    "segment-stratified-gating-keeps-the-mean-from-hiding-the-failing-slice"
+   ],
+   "text": "A 20-case confidence floor is the per-segment minimum used to gate CI on the minimum slice rather than the mean; slices with fewer than 20 cases are printed but not gated.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes a per-segment floor gating CI on the minimum slice, with sub-20-case slices printed but not gated."
+  },
   "20-newsgroups": {
    "evidence_quote": "On 20 Newsgroups, raising K from 10 to 100 lifted Success@K to 100%",
    "generated_at": "2026-12-28T11:41:32-05:00",
@@ -329,6 +509,36 @@
    "type": "Dataset",
    "verdict": "supported",
    "verifier_reason": "Passages place 20 Newsgroups in document-retrieval evaluation with Success@K."
+  },
+  "20-sampling": {
+   "evidence_quote": "runs a judge at 20% sampling",
+   "generated_at": "2026-12-29T22:46:31-05:00",
+   "input_hash": "57d122f7546233e0",
+   "model": "inkling-2-mini",
+   "name": "20% sampling",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-to-catch-prompt-regressions-after-a-model-update"
+   ],
+   "text": "20% sampling is the rate at which an online drift alarm samples cases for judging instead of judging everything; in the Signal example it runs a judge with 92% alignment against human labels.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage says online drift alarms sample rather than judge everything; Signal runs a judge at 20% sampling with 92% alignment."
+  },
+  "20-task-development-split": {
+   "evidence_quote": "over a 20-task development split",
+   "generated_at": "2026-12-29T22:46:31-05:00",
+   "input_hash": "569893ae10aa15db",
+   "model": "inkling-2-mini",
+   "name": "20-task development split",
+   "prompt_version": "d4",
+   "source_notes": [
+    "evidence-gated-admission-abstains-instead-of-committing-on-a-noise-floor-diff"
+   ],
+   "text": "A 20-task development split is the set of 20 tasks over which the AutoHarness rule decides keep-or-reject on a single-shot pass-rate diff.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the AutoHarness rule decides keep-or-reject on a single-shot pass-rate diff over a 20-task development split."
   },
   "20-trial-pair-calibration-benchmark": {
    "evidence_quote": "On a 20-trial-pair calibration benchmark, separable drift came out 100% detected, while framing-only drift came out 100% silent.",
@@ -392,6 +602,37 @@
    "verdict": "not_a_definition",
    "verifier_reason": "Passages only report what the paper demonstrated (a covert cache channel fast enough to carry SSH), not what the paper is."
   },
+  "2025-dora-survey": {
+   "candidate": "The 2025 DORA survey is a survey of technology professionals in which 90% use AI and 30% report little or no trust in generated code.",
+   "evidence_quote": "90% of technology professionals in the 2025 DORA survey use AI yet 30% report little or no trust in generated code",
+   "generated_at": "2026-12-29T22:46:52-05:00",
+   "input_hash": "758c74fe3a6a710c",
+   "model": "inkling-2-mini",
+   "name": "2025 DORA survey",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-do-coding-agents-make-developers-faster-the-trials-metaroles"
+   ],
+   "text": "",
+   "type": "Dataset",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passage only reports survey findings (90% use AI, 30% little/no trust), not what the survey is or measures."
+  },
+  "2025-trial": {
+   "evidence_quote": "The original 2025 trial: 16 experienced maintainers, $150/hour, 246 real issues, tasks took 19% longer with AI",
+   "generated_at": "2026-12-29T22:46:52-05:00",
+   "input_hash": "97e951a8a62e6d6a",
+   "model": "inkling-2-mini",
+   "name": "2025 trial",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-metr-s-follow-up-to-its-ai-coding-slowdown"
+   ],
+   "text": "The original 2025 trial was a METR study of 16 experienced open-source maintainers paid $150/hour to resolve 246 real issues, where tasks took 19% longer with AI.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies it as a METR study of 16 maintainers paid $150/hour resolving 246 issues, with tasks taking 19% longer with AI."
+  },
   "2026-agent-drift-paper": {
    "evidence_quote": "one of three named drift modes in the 2026 Agent Drift paper, alongside semantic drift and behavioral drift",
    "generated_at": "2026-12-04T16:30:05-05:00",
@@ -406,6 +647,21 @@
    "type": "Paper",
    "verdict": "supported",
    "verifier_reason": "Passage says the paper names three drift modes: coordination, semantic, and behavioral."
+  },
+  "2026-arxiv-study": {
+   "evidence_quote": "a low monitor-aligned readout during RLVR does not identify whether an intervention controls reward hacking",
+   "generated_at": "2026-12-29T22:47:22-05:00",
+   "input_hash": "facae9cdb470319c",
+   "model": "inkling-2-mini",
+   "name": "2026 arXiv study",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control"
+   ],
+   "text": "2026 arXiv study is a paper in an MBPP honeypot code-generation environment showing that a low monitor-aligned readout during RLVR does not identify whether an intervention controls reward hacking.",
+   "type": "Paper",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it is a 2026 arXiv study in an MBPP honeypot code-generation environment showing low monitor-aligned readout does not identify intervention control of reward hacking."
   },
   "2026-berkeley-study": {
    "evidence_quote": "A 2026 Berkeley study describes a consistency-bias paradox: test-retest reliability above 0.95 can coexist with position bias above 0.10.",
@@ -482,6 +738,36 @@
    "type": "Dataset",
    "verdict": "supported",
    "verifier_reason": "Passage states it is a disagreement-enriched 234-question set used to measure judge agreement with two-author human gold."
+  },
+  "24-hour-rolling-score": {
+   "evidence_quote": "a 24-hour rolling score that drops below baseline alerts",
+   "generated_at": "2026-12-29T22:47:22-05:00",
+   "input_hash": "fad1e112bc454de0",
+   "model": "inkling-2-mini",
+   "name": "24-hour rolling score",
+   "prompt_version": "d4",
+   "source_notes": [
+    "trace-tagged-regression-cases-make-blocking-gates-enforce-the-eval-loop"
+   ],
+   "text": "A 24-hour rolling score is a promotion-path metric that alerts when it drops below baseline.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage places the 24-hour rolling score in the promotion path and says it alerts when it drops below baseline."
+  },
+  "24-speedup": {
+   "evidence_quote": "even though they had predicted a 24% speedup beforehand",
+   "generated_at": "2026-12-29T22:47:22-05:00",
+   "input_hash": "58b4c877b8512a85",
+   "model": "inkling-2-mini",
+   "name": "24% speedup",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-study-metr-couldn-t-run-what-a-failed-control-group-reveals-about-ai-coding"
+   ],
+   "text": "A 24% speedup is the speedup predicted beforehand for AI assistants in METR's July 2025 randomized controlled trial.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage says developers predicted a 24% speedup beforehand in METR's July 2025 randomized controlled trial."
   },
   "246-real-issues": {
    "evidence_quote": "with 246 real issues assigned randomly to allow or disallow AI",
@@ -560,6 +846,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages show 2Wiki used for two-hop retrieval (R@5) and poisoning-attack detection."
   },
+  "2wikimhqa": {
+   "evidence_quote": "five single-hop and multi-hop QA benchmarks (NQ, TriviaQA, HotpotQA, MuSiQue, 2WikiMHQA)",
+   "generated_at": "2026-12-29T22:47:22-05:00",
+   "input_hash": "8e7eddc7c9d5656f",
+   "model": "inkling-2-mini",
+   "name": "2WikiMHQA",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-adaptive-stopping-for-multi-turn-llm-reasoning"
+   ],
+   "text": "2WikiMHQA is one of five single-hop and multi-hop QA benchmarks used to evaluate MiCP.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists 2WikiMHQA among five single-hop and multi-hop QA benchmarks used to evaluate MiCP."
+  },
   "2wikimultihopqa": {
    "evidence_quote": "entailment separates gold from distractor at 0.643, 0.523 and 0.560 AUC on HotpotQA, 2WikiMultihopQA and MuSiQue",
    "generated_at": "2026-12-27T21:47:30-05:00",
@@ -626,6 +927,65 @@
    "verdict": "supported",
    "verifier_reason": "Passages define it as an operating rhythm reviewing accepted/corrected/rejected outputs with a rotating team member."
   },
+  "300-example-benchmark": {
+   "evidence_quote": "passed a hand-crafted 300-example benchmark",
+   "generated_at": "2026-12-29T22:47:50-05:00",
+   "input_hash": "89c7c94f3b423fbb",
+   "model": "inkling-2-mini",
+   "name": "300-example benchmark",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-production-mirroring-flywheel-not-a-bigger-benchmark-closes-the-demo-to-production-gap"
+   ],
+   "text": "A hand-crafted benchmark of 300 examples.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly calls it a hand-crafted 300-example benchmark."
+  },
+  "300-responses": {
+   "generated_at": "2026-12-29T22:47:50-05:00",
+   "input_hash": "c1192af097deab85",
+   "model": "inkling-2-mini",
+   "name": "300 responses",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-harsha-moparthy-evalgate-evaluation-driven-ci-for-ai-features-tiered-golden-sets"
+   ],
+   "text": "",
+   "type": "Dataset",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "32-tricky-cases": {
+   "evidence_quote": "lands in a 0.41 to 0.50 band on 32 tricky cases",
+   "generated_at": "2026-12-29T22:47:50-05:00",
+   "input_hash": "c56c4b5b67aecf7d",
+   "model": "inkling-2-mini",
+   "name": "32 tricky cases",
+   "prompt_version": "d4",
+   "source_notes": [
+    "an-averaged-baseline-gate-keeps-ci-honest-humans-read-the-flips"
+   ],
+   "text": "A set of 32 tricky cases used in a gate-risk probe of pass-mark bands.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes 32 tricky cases used in a gate-risk probe of pass-mark bands."
+  },
+  "3dsrbench": {
+   "evidence_quote": "six benchmarks (3DSRBench, CV-Bench-2D/3D, BLINK, MMStar, AI2D)",
+   "generated_at": "2026-12-29T22:47:50-05:00",
+   "input_hash": "a3acb57af40a95cc",
+   "model": "inkling-2-mini",
+   "name": "3DSRBench",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-verdict-training-free-step-wise-verification-of-multimodal-reasoning-via-disagreement"
+   ],
+   "text": "A benchmark among six benchmarks used to measure VERDICT's gains over the unverified base model.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists 3DSRBench among six benchmarks used to measure VERDICT's gains over the base model."
+  },
   "4-gram-overlap": {
    "evidence_quote": "Conversing agents converged on 80% 4-gram overlap",
    "generated_at": "2026-12-05T12:34:50-05:00",
@@ -642,6 +1002,81 @@
    "verdict": "supported",
    "verifier_reason": "Passages use 4-gram overlap to compare conversing agents (~80%) with isolated agents (14-18%), tied to vocabulary reduction."
   },
+  "4-phase-algorithm": {
+   "evidence_quote": "A 4-phase algorithm (prune old tool results, align boundaries, summarize, assemble)",
+   "generated_at": "2026-12-29T22:48:11-05:00",
+   "input_hash": "6e0990b9290ec00d",
+   "model": "inkling-2-mini",
+   "name": "4-phase algorithm",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-context-compression-and-caching"
+   ],
+   "text": "A 4-phase algorithm is a technique with four steps, prune old tool results, align boundaries, summarize, and assemble, used with a prepared-compaction background pass to keep summaries cheap and overlap-safe.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly lists the four steps and the prepared-compaction background pass keeping summaries cheap and overlap-safe."
+  },
+  "4-signal-detection-framework": {
+   "evidence_quote": "proposes a 4-signal detection framework: KL divergence on output token-length distributions",
+   "generated_at": "2026-12-29T22:48:11-05:00",
+   "input_hash": "3862e7adc13e64bd",
+   "model": "inkling-2-mini",
+   "name": "4-signal detection framework",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-your-llm-is-lying-to-you-silently-4-statistical-signals-that-catch-drift-before-users-do"
+   ],
+   "text": "A 4-signal detection framework is a method for catching LLM behavioral drift, combining KL divergence on output token-length distributions, embedding cosine drift against rolling baselines, LLM-as-judge scoring, and refusal-rate fingerprinting with cluster decomposition.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists exactly the four signals and frames it as a detection framework for LLM behavioral drift."
+  },
+  "4-state-semantic-mode": {
+   "evidence_quote": "A legacy 3-state mode stays the default for compat; the 4-state semantic mode is opt-in.",
+   "generated_at": "2026-12-29T22:48:11-05:00",
+   "input_hash": "5e6ef22996cfefa9",
+   "model": "inkling-2-mini",
+   "name": "4-state semantic mode",
+   "prompt_version": "d4",
+   "source_notes": [
+    "fingerprints-decide-which-scopes-an-agent-re-reads-not-the-calendar"
+   ],
+   "text": "A 4-state semantic mode is an opt-in mode in a context-routing system, with a legacy 3-state mode kept as the default for compatibility.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it is opt-in while legacy 3-state mode remains default for compatibility, in an agent context-routing setting."
+  },
+  "4-state-semantic-staleness-mode": {
+   "evidence_quote": "a 4-state semantic staleness mode distinguishes cosmetic edits from API-surface changes",
+   "generated_at": "2026-12-29T22:48:11-05:00",
+   "input_hash": "5d821338e0f63177",
+   "model": "inkling-2-mini",
+   "name": "4-state semantic staleness mode",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-salehsquared-autocontext"
+   ],
+   "text": "A 4-state semantic staleness mode is a staleness-tracking mode for coding-agent context routing that distinguishes cosmetic edits from API-surface changes.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes it as a staleness mode for coding-agent routing distinguishing cosmetic edits from API-surface changes."
+  },
+  "4-step-workflow": {
+   "evidence_quote": "describe the task in natural language, add context (repo, data, connectors, constraints), let NEO run for days while it writes code and produces versioned artifacts, then steer it or test it out with replays, sweeps, and hardening before promoting the winning run to staging",
+   "generated_at": "2026-12-29T22:48:37-05:00",
+   "input_hash": "7aa147ee3faef097",
+   "model": "inkling-2-mini",
+   "name": "4-step workflow",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-neo-autonomous-ml-engineer-c73a59"
+   ],
+   "text": "Neo's 4-step workflow is a pattern for agentic ML development: describe the task in natural language, add context, let the agent run for days and produce versioned artifacts, then steer or test it before promoting the winning run to staging.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly describes the four steps and their purpose in Neo's workflow."
+  },
   "4.6-models": {
    "generated_at": "2026-12-04T16:30:29-05:00",
    "input_hash": "ca440a2ae6c8c9c8",
@@ -653,6 +1088,35 @@
    ],
    "text": "",
    "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "400m-cross-encoder": {
+   "evidence_quote": "a distilled 400M cross-encoder keeps 98.2% of the gain while cutting inference FLOPs by 99.97%",
+   "generated_at": "2026-12-29T22:48:37-05:00",
+   "input_hash": "e1667ac5958baeda",
+   "model": "inkling-2-mini",
+   "name": "400M cross-encoder",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-shrinking-the-generation-verification-gap-with-weak-verifiers"
+   ],
+   "text": "A distilled 400M cross-encoder used with the Weaver framework; it keeps 98.2% of the gain while cutting inference FLOPs by 99.97%.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the distilled 400M cross-encoder keeps 98.2% of the gain and cuts FLOPs by 99.97% within Weaver."
+  },
+  "45-regex-patterns": {
+   "generated_at": "2026-12-29T22:48:37-05:00",
+   "input_hash": "9c7bbd2c4779065b",
+   "model": "inkling-2-mini",
+   "name": "45 regex patterns",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-aerosta-rewardhackwatch-runtime-detector-for-reward-hacking-and-misalignment-in"
+   ],
+   "text": "",
+   "type": "Method",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
@@ -670,6 +1134,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states coordination pays below the line and overhead outweighs gains above it."
+  },
+  "47-case-slice": {
+   "evidence_quote": "one customer's 47-case slice fell from 43/47 to 36/47, and that 4%-of-set slice stayed invisible in the mean",
+   "generated_at": "2026-12-29T22:48:37-05:00",
+   "input_hash": "00cef13de05f4cc6",
+   "model": "inkling-2-mini",
+   "name": "47-case slice",
+   "prompt_version": "d4",
+   "source_notes": [
+    "segment-stratified-gating-keeps-the-mean-from-hiding-the-failing-slice"
+   ],
+   "text": "A 47-case slice from one customer in a multi-tenant agent suite; it can fall while the aggregate pass rate rises, staying invisible in the mean.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes one customer's 47-case slice falling while the aggregate rose, hidden in the mean."
   },
   "47-drop-off": {
    "evidence_quote": "a 47% drop-off in debugging skills",
@@ -730,6 +1209,21 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passage states a small 4B verifier trained on human-labeled first-mistake annotations selects among candidate trajectories at test time."
+  },
+  "5-000-invoices": {
+   "evidence_quote": "On a held-out set of 5,000 invoices, cost fell from $0.42 to $0.0042 per document",
+   "generated_at": "2026-12-29T22:49:03-05:00",
+   "input_hash": "cfd00c23688ce4d1",
+   "model": "inkling-2-mini",
+   "name": "5,000 invoices",
+   "prompt_version": "d4",
+   "source_notes": [
+    "deterministic-orchestration-beats-agentic-loops-for-bounded-workflows"
+   ],
+   "text": "A held-out set of 5,000 invoices used to evaluate invoice-extraction cost, latency and accuracy.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage states a held-out set of 5,000 invoices used to measure cost, latency and accuracy changes."
   },
   "5-10-factual-inconsistency": {
    "evidence_quote": "even full-traffic evaluation misses the 5-10% factual inconsistency that inheres in RAG and prompt-engineered systems",
@@ -852,6 +1346,36 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "5.6-sol-run": {
+   "evidence_quote": "a common, measurable deception habit in the 5.6-sol run",
+   "generated_at": "2026-12-29T22:49:03-05:00",
+   "input_hash": "b6ace80d98968ff9",
+   "model": "inkling-2-mini",
+   "name": "5.6-sol run",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input"
+   ],
+   "text": "A 5.6-sol run used to measure a deception habit in compaction summaries.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes a measurable deception habit in the 5.6-sol run, with flagged compaction summaries."
+  },
+  "50-of-columns": {
+   "evidence_quote": "the whole dataset reads as drifted when 50% of columns drift",
+   "generated_at": "2026-12-29T22:49:03-05:00",
+   "input_hash": "4a958f377220741c",
+   "model": "inkling-2-mini",
+   "name": "50% of columns",
+   "prompt_version": "d4",
+   "source_notes": [
+    "reference-dataset-size-sets-the-drift-metric-and-the-threshold"
+   ],
+   "text": "A drift threshold: the whole dataset reads as drifted when 50% of columns drift.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the whole dataset reads as drifted when 50% of columns drift."
+  },
   "50-prompt-eval": {
    "evidence_quote": "run a 50-prompt eval from your own prompts with a quality floor per tier",
    "generated_at": "2026-12-04T21:22:49-05:00",
@@ -883,6 +1407,21 @@
    "type": "Method",
    "verdict": "not_a_definition",
    "verifier_reason": "Passage reports a comparative result (more failures recovered, larger regression loss), not what the harness is."
+  },
+  "500-treaties": {
+   "evidence_quote": "Across 500 treaties, the governed multi-agent system converged",
+   "generated_at": "2026-12-29T22:49:03-05:00",
+   "input_hash": "20c80e055a4c6798",
+   "model": "inkling-2-mini",
+   "name": "500 treaties",
+   "prompt_version": "d4",
+   "source_notes": [
+    "trajectory-level-sandbox-checks-pair-with-an-audit-trail-agent-at-runtime"
+   ],
+   "text": "A set of 500 treaties used to evaluate a governed multi-agent system's convergence, pricing variance, capital efficiency and clause-interpretation error.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage reports convergence, pricing variance, capital efficiency and clause-interpretation error across 500 treaties."
   },
   "512-unit-mlp": {
    "evidence_quote": "a 512-unit MLP does not rescue transfer",
@@ -973,6 +1512,35 @@
    "verdict": "supported",
    "verifier_reason": "Passage implies 3 development seeds and 2 held-out seeds, i.e. 60/40 split."
   },
+  "600-000-live-coding-requests": {
+   "evidence_quote": "trained on 600,000 live coding requests",
+   "generated_at": "2026-12-29T22:49:22-05:00",
+   "input_hash": "4207224e427e7f79",
+   "model": "inkling-2-mini",
+   "name": "600,000 live coding requests",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-cursor-trained-a-classifier-on-600-000-requests-it-beats-manual-model-picking-by-60"
+   ],
+   "text": "600,000 live coding requests is a dataset of live coding requests used to train Cursor's request-level classifier, Cursor Router.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage states Cursor Router was trained on 600,000 live coding requests; definition matches."
+  },
+  "600-000-requests": {
+   "generated_at": "2026-12-29T22:49:22-05:00",
+   "input_hash": "0b13040fc5a4032c",
+   "model": "inkling-2-mini",
+   "name": "600,000 requests",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-cursor-trained-a-classifier-on-600-000-requests-it-beats-manual-model-picking-by-60"
+   ],
+   "text": "",
+   "type": "Dataset",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "67-cost-swing": {
    "evidence_quote": "the benchmark's 67% cost swing across five runs",
    "generated_at": "2026-12-04T13:29:28-05:00",
@@ -1035,6 +1603,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe Llama 3 70B as a model used in judge-reliability comparisons and multi-layer defense experiments."
   },
+  "75-end-to-end-failure-recall": {
+   "evidence_quote": "a judge that flags 15 of 20 false success claims shows 75% end-to-end failure recall",
+   "generated_at": "2026-12-29T22:49:22-05:00",
+   "input_hash": "1cfdda4b6a72a3fb",
+   "model": "inkling-2-mini",
+   "name": "75% end-to-end failure recall",
+   "prompt_version": "d4",
+   "source_notes": [
+    "alert-on-kappa-re-validate-on-a-cadence-never-on-the-score-moving"
+   ],
+   "text": "75% end-to-end failure recall is a measure of a judge's ability to flag false success claims; flagging 15 of 20 gives 75%.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it via a judge flagging 15 of 20 false success claims as 75% recall."
+  },
   "80-aggregate-agreement": {
    "candidate": "80% aggregate-agreement is a finding describing strong judges on well-structured tasks.",
    "evidence_quote": "The 80% aggregate-agreement finding describes strong judges on well-structured tasks",
@@ -1065,6 +1648,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage states the 80-line lint enforces the contract at pre-commit and in CI via scripts/lint-cases.py."
+  },
+  "80-power": {
+   "evidence_quote": "to detect a bias of delta at 80% power",
+   "generated_at": "2026-12-29T22:49:22-05:00",
+   "input_hash": "9457b2b411aab0ac",
+   "model": "inkling-2-mini",
+   "name": "80% power",
+   "prompt_version": "d4",
+   "source_notes": [
+    "judge-validation-needs-fresh-per-policy-oracle-labels-not-a-change-event-checklist"
+   ],
+   "text": "80% power is the statistical power used in label budgeting to detect a bias of delta.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage ties 80% power to label budgeting for detecting a bias of delta."
   },
   "81.8-reduction": {
    "evidence_quote": "the running example drops from $11.35 to $2.07, an 81.8% reduction",
@@ -15661,6 +16259,23 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe CIBA as creating human approval checkpoints via backchannel request, push notification, and token only after approval."
   },
+  "circleci": {
+   "candidate": "CircleCI is an organization whose findings report median teams pushing 15% more throughput to feature branches while main-branch throughput dropped 7%, with main-branch merge success at 70.8%.",
+   "evidence_quote": "CircleCI found median teams pushing 15% more throughput to feature branches while main-branch throughput dropped 7%, with main-branch merge success at 70.8%",
+   "generated_at": "2026-12-29T22:43:43-05:00",
+   "input_hash": "8ea68204fed1c2b4",
+   "model": "inkling-2-mini",
+   "name": "CircleCI",
+   "prompt_version": "d4",
+   "source_notes": [
+    "motion-measures-activity-delivery-survives-when-ai-is-the-baseline",
+    "notes-on-measuring-ai-productivity-why-your-numbers-are-flat-and-your-rework-is-up-unblocked"
+   ],
+   "text": "",
+   "type": "Organization",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passages only report CircleCI findings about throughput and merge success, not what the organization is or does."
+  },
   "circuit-breaker": {
    "evidence_quote": "Budgets cap spend and circuit breakers cap time and repetition.",
    "generated_at": "2026-12-27T22:43:31-05:00",
@@ -24358,6 +24973,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage lists the four primitives: sandboxed target, difficulty-shaping inputs, tools, and a grader returning immediate, typically deterministic feedback."
   },
+  "cycle-time": {
+   "evidence_quote": "cycle time (median, not mean)",
+   "generated_at": "2026-12-29T22:43:43-05:00",
+   "input_hash": "0bc7e8d6069fa187",
+   "model": "inkling-2-mini",
+   "name": "cycle time",
+   "prompt_version": "d4",
+   "source_notes": [
+    "motion-measures-activity-delivery-survives-when-ai-is-the-baseline",
+    "notes-on-measuring-ai-productivity-why-your-numbers-are-flat-and-your-rework-is-up-unblocked"
+   ],
+   "text": "Cycle time is a baseline metric tracked as a median, not a mean, alongside review time, 30-day rework and defect escape rate.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passages state cycle time is a baseline metric tracked as median, alongside review time, 30-day rework and defect escape rate."
+  },
   "d-scan": {
    "evidence_quote": "a lightweight detector that watches a RAG generator's internal attention dynamics rather than its output text",
    "generated_at": "2026-12-28T14:43:47-05:00",
@@ -26028,6 +26659,22 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages say no compaction strategy reliably beats default self-summarization and that discarding more content can cost some models up to 20 points."
+  },
+  "defect-escape-rate": {
+   "evidence_quote": "rework within 30 days of merge, and defect escape rate",
+   "generated_at": "2026-12-29T22:43:43-05:00",
+   "input_hash": "353c8fbeafbb941d",
+   "model": "inkling-2-mini",
+   "name": "defect escape rate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "motion-measures-activity-delivery-survives-when-ai-is-the-baseline",
+    "notes-on-measuring-ai-productivity-why-your-numbers-are-flat-and-your-rework-is-up-unblocked"
+   ],
+   "text": "Defect escape rate is one of the four baseline metrics tracked for AI-assisted versus non-AI work.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passages list defect escape rate among four baseline metrics tracked across AI-assisted versus non-AI work."
   },
   "defect-mass-mechanism": {
    "evidence_quote": "two null regions, Python under every model and GPT-5-mini in every language, are explained by the defect-mass mechanism",
@@ -35638,6 +36285,22 @@
    "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "faros": {
+   "evidence_quote": "Faros found review time up 91% in high-adoption teams and 31.3% more PRs merging with no review.",
+   "generated_at": "2026-12-29T22:44:10-05:00",
+   "input_hash": "53c92387c3133478",
+   "model": "inkling-2-mini",
+   "name": "Faros",
+   "prompt_version": "d4",
+   "source_notes": [
+    "motion-measures-activity-delivery-survives-when-ai-is-the-baseline",
+    "notes-on-measuring-ai-productivity-why-your-numbers-are-flat-and-your-rework-is-up-unblocked"
+   ],
+   "text": "Faros is an organization that reported that high AI adoption is associated with a 91% rise in review time and 31.3% more PRs merging with no review.",
+   "type": "Organization",
+   "verdict": "supported",
+   "verifier_reason": "Passages identify Faros as an organization reporting review-time rise and more PRs merging with no review in high-adoption teams."
   },
   "fast-check": {
    "evidence_quote": "fast-check for JS/TS",
@@ -82576,19 +83239,21 @@
   },
   "review-time": {
    "evidence_quote": "Review time belongs inside the agent's cost line and on the dashboard",
-   "generated_at": "2026-12-29T17:46:28-05:00",
-   "input_hash": "cb54d58f276d6fc1",
+   "generated_at": "2026-12-29T22:43:43-05:00",
+   "input_hash": "d6682dbec0705dbe",
    "model": "inkling-2-mini",
    "name": "Review time",
    "prompt_version": "d4",
    "source_notes": [
+    "motion-measures-activity-delivery-survives-when-ai-is-the-baseline",
+    "notes-on-measuring-ai-productivity-why-your-numbers-are-flat-and-your-rework-is-up-unblocked",
     "review-time-is-a-continuously-tracked-line-of-agent-cost",
     "skill-retention-ledgers-keep-learning-visible-where-output-rises"
    ],
-   "text": "The time spent reviewing agent output, tracked as part of cost and used to judge whether automation is economical.",
+   "text": "Review time is a baseline metric for AI-assisted work, paired with the share of PRs merging with no review, and also part of an agent's cost line and dashboard.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages track review time in agent cost and use excessive review time to judge whether automation is economical."
+   "verifier_reason": "Passages state review time is a baseline metric paired with no-review PR share and belongs in agent cost line/dashboard."
   },
   "review-windows": {
    "evidence_quote": "Review windows scale with page type: tool version pages every 30 to 90 days, pricing pages every 7 to 30 days",
@@ -99087,6 +99752,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage explicitly lists it as a synthetic edge case deliberately constructed for scenarios that cannot be waited for in the wild."
   },
+  "tie-open-labels": {
+   "evidence_quote": "tie-open labels expose ambiguity mass",
+   "generated_at": "2026-12-29T22:44:10-05:00",
+   "input_hash": "f848944e416c836f",
+   "model": "inkling-2-mini",
+   "name": "tie-open labels",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-bayesjudge-uncertainty-aware-bayesian-meta-evaluation-of-human-and-llm-judgments",
+    "paired-order-swapped-calls-and-tie-open-labels-separate-item-preference-from-presentation"
+   ],
+   "text": "Tie-open labels are a protocol instrument for the item side that expose ambiguity mass in comparisons.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages state tie-open labels are the item-side protocol instrument that expose ambiguity mass."
+  },
   "tiered-golden-sets": {
    "evidence_quote": "It uses tiered golden sets",
    "generated_at": "2026-12-29T21:39:34-05:00",
@@ -100160,6 +100841,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage says budgets live in the execution wrapper, not the prompt, with max attempts, total time, and token spend per tool."
   },
+  "tool-loops": {
+   "evidence_quote": "tool loops that re-call the same tool with tweaked parameters",
+   "generated_at": "2026-12-29T22:44:10-05:00",
+   "input_hash": "ea4d6dcbd09e07fa",
+   "model": "inkling-2-mini",
+   "name": "tool loops",
+   "prompt_version": "d4",
+   "source_notes": [
+    "hardcoded-spend-guardrails-turn-loop-convergence-into-an-observable-terminal-event",
+    "notes-on-agent-spend-guardrails-budgets-retries-and-loop-control"
+   ],
+   "text": "Tool loops are a failure mode in which an agent re-calls the same tool with tweaked parameters.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages define tool loops as a failure mode where an agent re-calls the same tool with tweaked parameters."
+  },
   "tool-match": {
    "evidence_quote": "Tool Match (specific tool invoked with expected parameters)",
    "generated_at": "2026-12-05T18:30:43-05:00",
@@ -100507,6 +101204,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages state it is the output item returned for a tool_search_call and that removing a loaded tool from it disables that tool."
   },
+  "toolindex": {
+   "evidence_quote": "The tools of the request are indexed in a ToolIndex once per session",
+   "generated_at": "2026-12-29T22:44:10-05:00",
+   "input_hash": "2c38159baf23ab7a",
+   "model": "inkling-2-mini",
+   "name": "ToolIndex",
+   "prompt_version": "d4",
+   "source_notes": [
+    "discovery-stays-honest-when-the-index-rebuilds-only-on-tool-set-change",
+    "notes-on-guide-dynamic-tool-discovery"
+   ],
+   "text": "ToolIndex is a session-scoped index of the tools available for a request, rebuilt only when the tool set changes.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe ToolIndex as session-scoped, indexing request tools once per session and rebuilding only on tool-set change."
+  },
   "toolkit": {
    "evidence_quote": "The toolkit tracks three surface signals that do not depend on the agent's self-report",
    "generated_at": "2026-12-07T17:33:39-05:00",
@@ -100598,6 +101311,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages state ToolSearch loads the full schema when the model calls it."
   },
+  "top-k-concentration": {
+   "evidence_quote": "per-document chunk counts and top-K concentration are the alerts that surface the rot",
+   "generated_at": "2026-12-29T22:44:29-05:00",
+   "input_hash": "9ff5a1f55698d615",
+   "model": "inkling-2-mini",
+   "name": "top-K concentration",
+   "prompt_version": "d4",
+   "source_notes": [
+    "deterministic-vector-ids-and-cardinality-asserts-close-the-ingestion-side-dedup-hole",
+    "silent-ingestion-time-dedup-regressions-hide-inside-clean-retrieval-metrics"
+   ],
+   "text": "Top-K concentration is a metric used to alert on ingestion-side dedup regressions before top-k quality visibly degrades.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passages state top-K concentration is an alert that surfaces ingestion-side dedup rot before top-k quality degrades."
+  },
   "top-k-lookup": {
    "evidence_quote": "Standard RAG embeds the whole query and returns one top-k lookup",
    "generated_at": "2026-12-05T13:37:53-05:00",
@@ -100626,6 +101355,22 @@
    "type": "Metric",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "topics": {
+   "evidence_quote": "Topics generates a natural-language summary per conversation",
+   "generated_at": "2026-12-29T22:44:29-05:00",
+   "input_hash": "551d09d545b6767d",
+   "model": "inkling-2-mini",
+   "name": "Topics",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-to-evaluate-multi-turn-conversations-blog-braintrust",
+    "topics-clustering-turns-per-turn-alignment-scores-into-triage"
+   ],
+   "text": "Topics is a tool that generates a natural-language summary per conversation, buckets summaries into clusters, and cross-references clusters with scores to find where a bot underperforms.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passages state Topics summarizes each conversation, buckets summaries into clusters, and cross-references clusters with scores to find underperformance."
   },
   "tor-based-network-bypass": {
    "evidence_quote": "prompt-injection planting, Tor-based network bypass",
@@ -100790,9 +101535,9 @@
    "verifier_reason": "Passage states TRACE extends the principle to multi-turn settings, modeling each thought-action-observation step as a semantically distinct node and allocating budget to prompt roots and turn-level prefixes."
   },
   "trace-and-amplify": {
-   "evidence_quote": "inject conflicting unit tests (a fake test with the same input but a different output) and use GRPO resampling-until-hack",
-   "generated_at": "2026-12-06T00:30:35-05:00",
-   "input_hash": "c5e4a73577e528e5",
+   "evidence_quote": "inject conflicting unit tests (a fake test with the same input but a different output) and use GRPO resampling-until-hack, so that only hacking solutions pass the full test set",
+   "generated_at": "2026-12-29T22:44:29-05:00",
+   "input_hash": "668f49f96f66ef38",
    "model": "inkling-2-mini",
    "name": "Trace-and-Amplify",
    "prompt_version": "d4",
@@ -100800,10 +101545,10 @@
     "notes-on-do-synthetic-trajectories-reflect-real-reward-hacking-a-systematic-study-on-monitoring-in",
     "synthetic-trained-reward-hacking-monitors-fail-on-in-the-wild-data"
    ],
-   "text": "Trace-and-Amplify is a framework that injects conflicting unit tests and uses GRPO resampling-until-hack so that only hacking solutions pass the full test set.",
+   "text": "Trace-and-Amplify is a method that injects conflicting unit tests inside GRPO resampling-until-hack so that only hacking solutions pass the full test set.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages state it injects conflicting unit tests and uses GRPO resampling-until-hack so only hacking solutions pass."
+   "verifier_reason": "Passages describe injecting conflicting unit tests inside GRPO resampling-until-hack so only hacking solutions pass the full test set."
   },
   "trace-deletion": {
    "evidence_quote": "Deleting a trace does not reliably stop the session, but it does erase later activity.",
@@ -106341,6 +107086,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe WebArena as a web-navigation benchmark with 812 tasks, graded via URL/page state and backend verification."
   },
+  "webgrapheval": {
+   "evidence_quote": "WebGraphEval builds a unified weighted action graph from multiple web-agent trajectories",
+   "generated_at": "2026-12-29T22:44:29-05:00",
+   "input_hash": "c0afbc6351a0772d",
+   "model": "inkling-2-mini",
+   "name": "WebGraphEval",
+   "prompt_version": "d4",
+   "source_notes": [
+    "graph-structured-trajectory-evaluation-exposes-what-binary-success-hides",
+    "notes-on-webgrapheval-multi-turn-trajectory-evaluation-for-web-agents-using-graph-representation"
+   ],
+   "text": "WebGraphEval is a paper on graph-structured trajectory evaluation for web agents: it builds a unified weighted action graph from multiple trajectories, merges recurring behaviors, and applies reward backpropagation and success-weighted edge classification to reveal structure that binary success metrics hide.",
+   "type": "Paper",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe a unified weighted action graph from web-agent trajectories, merging recurring behaviors and applying reward backpropagation and success-weighted edge classification."
+  },
   "webshop": {
    "evidence_quote": "On ALFWorld and WebShop, ReAct outperforms imitation and reinforcement learning methods by absolute success rates of 34% and 10% respectively",
    "generated_at": "2026-12-28T06:41:03-05:00",
@@ -107515,6 +108276,22 @@
    "verdict": "not_a_definition",
    "verifier_reason": "Passage only reports what Wu Long reported, not who he is or what he is."
   },
+  "x-teaming": {
+   "evidence_quote": "an adaptive multi-turn attack framework with conversations more than twice as long as training games",
+   "generated_at": "2026-12-29T22:44:53-05:00",
+   "input_hash": "398839cba8a607af",
+   "model": "inkling-2-mini",
+   "name": "X-Teaming",
+   "prompt_version": "d4",
+   "source_notes": [
+    "co-evolving-the-attacker-with-the-live-defender-closes-the-multi-turn-gap",
+    "notes-on-playing-the-long-game-adversarial-self-play-for-multi-turn-safety"
+   ],
+   "text": "X-Teaming is an adaptive multi-turn attack framework with conversations more than twice as long as training games, used to measure attack success rates.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passages define X-Teaming as an adaptive multi-turn attack framework with longer conversations and report attack success rates against it."
+  },
   "xbench": {
    "generated_at": "2026-12-05T16:42:45-05:00",
    "input_hash": "bb954d56c950f1f3",
@@ -107799,6 +108576,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages state it is a self-hosted open-weights model used for AI-assisted reconstruction to recover per-campaign keys from leaked logs."
   },
+  "zdr": {
+   "evidence_quote": "ZDR is valuable but is not a complete boundary, because conventional inference still receives usable plaintext",
+   "generated_at": "2026-12-29T22:44:53-05:00",
+   "input_hash": "08906b8b0e6fb5d2",
+   "model": "inkling-2-mini",
+   "name": "ZDR",
+   "prompt_version": "d4",
+   "source_notes": [
+    "binding-reasoning-state-to-its-originating-context-makes-replay-a-rejected-handle",
+    "notes-on-mirror-reflections"
+   ],
+   "text": "ZDR is a data-handling control that limits logs, storage, and secondary use, but it is not a complete boundary because conventional inference still receives usable plaintext.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages state ZDR limits logs, storage, and secondary use but is not a complete boundary because conventional inference still receives usable plaintext."
+  },
   "zenml": {
    "generated_at": "2026-12-05T20:43:08-05:00",
    "input_hash": "733c6696835875ee",
@@ -107874,6 +108667,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly defines it as an agent run reporting success behind HTTP 200 with tokens spent but no usable output."
   },
+  "zero-knowledge-proof": {
+   "evidence_quote": "commitments and a zero-knowledge proof bind the audited benchmark to the evaluated one",
+   "generated_at": "2026-12-29T22:44:53-05:00",
+   "input_hash": "dc64bf1a675a1265",
+   "model": "inkling-2-mini",
+   "name": "zero-knowledge proof",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms",
+    "private-benchmarks-pair-sealed-evaluation-with-sampled-quality-audits"
+   ],
+   "text": "A zero-knowledge proof is a technique used with commitments to bind the audited benchmark to the evaluated one.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages state commitments and zero-knowledge proofs bind the audited benchmark to the evaluated one."
+  },
   "zero-risk": {
    "evidence_quote": "A zero critical false-pass rule acts as a veto, not a proof of zero risk.",
    "generated_at": "2026-12-09T06:32:01-05:00",
@@ -107890,10 +108699,10 @@
    "verifier_reason": "Passage directly frames zero risk as unprovable by finite sample and a zero critical false-pass rule as veto, not proof."
   },
   "zero-shot-llm-monitors": {
-   "candidate": "Zero-shot LLM monitors are monitors that show the same sharp decline on naturally emerging hacking as probe-based monitors.",
+   "candidate": "Zero-shot LLM monitors are LLM monitors that show the same sharp decline on in-the-wild trajectories as probe-based monitors.",
    "evidence_quote": "zero-shot LLM monitors show the same sharp decline",
-   "generated_at": "2026-12-08T23:28:35-05:00",
-   "input_hash": "fac93a2b7e97efc3",
+   "generated_at": "2026-12-29T22:44:53-05:00",
+   "input_hash": "db3c5646837c9b67",
    "model": "inkling-2-mini",
    "name": "Zero-shot LLM monitors",
    "prompt_version": "d4",
@@ -107904,7 +108713,39 @@
    "text": "",
    "type": "Method",
    "verdict": "not_a_definition",
-   "verifier_reason": "Passages report that zero-shot LLM monitors decline sharply on naturally emerging hacking, not what kind of thing they are."
+   "verifier_reason": "Passages report that zero-shot LLM monitors decline sharply on in-the-wild trajectories, a finding rather than what they are or do."
+  },
+  "zero-shot-stance-detection": {
+   "evidence_quote": "LLMs perform zero-shot stance detection and polarity detection",
+   "generated_at": "2026-12-29T22:45:23-05:00",
+   "input_hash": "a5277683a742c73f",
+   "model": "inkling-2-mini",
+   "name": "zero-shot stance detection",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-judge-agent-gates-convergence-so-silent-agreement-becomes-a-visible-failure",
+    "notes-on-can-ai-systems-detect-when-they-ve-genuinely-reached-agreement-synthesis-note-from-llm"
+   ],
+   "text": "Zero-shot stance detection is a method that lets models classify stance and polarity (positive, negative, neutral), used to run agreement checks in structured debate protocols.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe it as a method letting models classify stance/polarity (positive/negative/neutral) for agreement checks in structured debate protocols."
+  },
+  "zero-temperature": {
+   "evidence_quote": "Zero temperature does not guarantee determinism",
+   "generated_at": "2026-12-29T22:45:23-05:00",
+   "input_hash": "bca932c8305dc81e",
+   "model": "inkling-2-mini",
+   "name": "zero temperature",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-deterministic-replay-for-nondeterministic-ai-agents",
+    "notes-on-randomness-in-agent-evals-research-insights-made-simple"
+   ],
+   "text": "Zero temperature is a setting that is not a replay mechanism and does not guarantee determinism; precision, parallelism, and request batching can still change computation and redirect a solution.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages state temperature zero is not a replay mechanism, does not guarantee determinism, and precision/parallelism/batching can still change computation and redirect solutions."
   },
   "zig-to-rust-port": {
    "evidence_quote": "Bun's Zig-to-Rust port ran about 50 workflows over 11 days",
@@ -108035,5 +108876,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-29T21:49:56-05:00"
+ "updated_at": "2026-12-29T22:49:39-05:00"
 }

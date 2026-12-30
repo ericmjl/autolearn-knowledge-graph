@@ -1,0 +1,144 @@
+{
+ "note": "notes-on-measuring-ai-productivity-why-your-numbers-are-flat-and-your-rework-is-up-unblocked",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "949d41f1dcc2de84",
+ "extracted_at": "2026-12-29T22:12:33-05:00",
+ "prompt_tokens": 1884,
+ "completion_tokens": 8540,
+ "reasoning_tokens": 7311,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 272.4,
+ "completion_tokens_all": 20540,
+ "entities": [
+  {
+   "name": "Brandon Waselnuk",
+   "type": "Person",
+   "quote": "Brandon Waselnuk's Unblocked essay argues that AI usage up ~65% while PR throughput rose only 7.76% reveals a motion-versus-delivery gap"
+  },
+  {
+   "name": "Unblocked",
+   "type": "Organization",
+   "quote": "Brandon Waselnuk's Unblocked essay argues that AI usage up ~65% while PR throughput rose only 7.76% reveals a motion-versus-delivery gap"
+  },
+  {
+   "name": "DX",
+   "type": "Organization",
+   "quote": "Drawing on DX (400-organization study), METR (349-worker survey and the February 2026 57-developer follow-up)"
+  },
+  {
+   "name": "METR",
+   "type": "Organization",
+   "quote": "METR (349-worker survey and the February 2026 57-developer follow-up)"
+  },
+  {
+   "name": "Faros",
+   "type": "Organization",
+   "quote": "Faros (91% review-time rise, 31.3% of PRs merged with no review)"
+  },
+  {
+   "name": "CircleCI",
+   "type": "Organization",
+   "quote": "CircleCI (15% more feature-branch throughput while main-branch dropped 7%, 70.8% main merge success)"
+  },
+  {
+   "name": "cycle time",
+   "type": "Metric",
+   "quote": "the author proposes four baseline metrics: cycle time (median, not mean), review time, rework within 30 days of merge, and defect escape rate"
+  },
+  {
+   "name": "review time",
+   "type": "Metric",
+   "quote": "Faros measured that review time was up 91% in teams with high AI adoption, so throughput charts counting when the PR opens are misleading."
+  },
+  {
+   "name": "rework within 30 days of merge",
+   "type": "Metric",
+   "quote": "For each engineer, track cycle time (median, not mean), review time, rework within 30 days of merge, and defect escape rate, segmented at the team level between AI-assisted and non-AI work"
+  },
+  {
+   "name": "defect escape rate",
+   "type": "Metric",
+   "quote": "For each engineer, track cycle time (median, not mean), review time, rework within 30 days of merge, and defect escape rate, segmented at the team level between AI-assisted and non-AI work"
+  },
+  {
+   "name": "motion-versus-delivery gap",
+   "type": "Concept",
+   "quote": "Brandon Waselnuk's Unblocked essay argues that AI usage up ~65% while PR throughput rose only 7.76% reveals a motion-versus-delivery gap"
+  },
+  {
+   "name": "main-branch throughput",
+   "type": "Metric",
+   "quote": "CircleCI found the median team pushed 15% more throughput to feature branches while main-branch throughput dropped 7%"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Brandon Waselnuk",
+   "relation": "uses",
+   "target": "DX",
+   "quote": "Brandon Waselnuk's Unblocked essay argues that AI usage up ~65% while PR throughput rose only 7.76% reveals a motion-versus-delivery gap: dashboards counting PR opens cannot distinguish shipping from thrash. Drawing on DX (400-organization study)",
+   "verifier": "supported",
+   "verifier_reason": "Essay draws on DX (400-organization study).",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "motion-versus-delivery gap",
+   "relation": "proposed_by",
+   "target": "Brandon Waselnuk",
+   "quote": "Brandon Waselnuk's Unblocked essay argues that AI usage up ~65% while PR throughput rose only 7.76% reveals a motion-versus-delivery gap",
+   "verifier": "supported",
+   "verifier_reason": "Brandon's essay argues/reveals the motion-versus-delivery gap."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Unblocked",
+    "relation": "proposed_by",
+    "target": "Brandon Waselnuk",
+    "quote": "Brandon Waselnuk's Unblocked essay argues that AI usage up ~65% while PR throughput rose only 7.76% reveals a motion-versus-delivery gap"
+   },
+   "reason": "proposed_by source is Organization"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Faros",
+   "relation": "uses",
+   "target": "review time",
+   "quote": "Faros measured that review time was up 91% in teams with high AI adoption, so throughput charts counting when the PR opens are misleading.",
+   "verifier": "co_mention",
+   "verifier_reason": "Faros measured review time; not a use of it.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "CircleCI",
+   "relation": "uses",
+   "target": "main-branch throughput",
+   "quote": "CircleCI found the median team pushed 15% more throughput to feature branches while main-branch throughput dropped 7%",
+   "verifier": "co_mention",
+   "verifier_reason": "CircleCI found main-branch throughput dropped; metric reported.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "Brandon Waselnuk",
+   "relation": "uses",
+   "target": "Unblocked",
+   "quote": "Brandon Waselnuk's Unblocked essay argues that AI usage up ~65% while PR throughput rose only 7.76% reveals a motion-versus-delivery gap",
+   "verifier": "co_mention",
+   "verifier_reason": "Unblocked modifies the essay; no use of Unblocked asserted."
+  }
+ ]
+}
