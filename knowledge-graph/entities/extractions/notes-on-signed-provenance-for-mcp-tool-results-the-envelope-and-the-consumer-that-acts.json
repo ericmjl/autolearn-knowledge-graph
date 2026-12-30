@@ -1,0 +1,402 @@
+{
+ "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "6f26cb2ffcaa8148",
+ "extracted_at": "2026-12-30T16:19:02-05:00",
+ "seconds": 689.5,
+ "chunks": 5,
+ "chunk_errors": [],
+ "completion_tokens_all": 30171,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "MCP",
+   "type": "Tool",
+   "quote": "Signed provenance for MCP tool results: the envelope, and the consumer that acts"
+  },
+  {
+   "name": "Signed provenance",
+   "type": "Concept",
+   "quote": "Signed provenance for MCP tool results: the envelope, and the consumer that acts"
+  },
+  {
+   "name": "the consumer that acts",
+   "type": "Concept",
+   "quote": "Signed provenance for MCP tool results: the envelope, and the consumer that acts"
+  },
+  {
+   "name": "mcp-signed-trust-envelope",
+   "type": "Paper",
+   "quote": "Link: <https://purplehootie.com/posts/mcp-signed-trust-envelope/>"
+  },
+  {
+   "name": "ES256",
+   "type": "Method",
+   "quote": "an HMAC-free ES256 signature"
+  },
+  {
+   "name": "signed trust envelope",
+   "type": "Concept",
+   "quote": "a signed trust envelope for MCP tool results"
+  },
+  {
+   "name": "Biba taint floor",
+   "type": "Concept",
+   "quote": "a local Biba taint floor"
+  },
+  {
+   "name": "portable envelope",
+   "type": "Concept",
+   "quote": "the portable envelope"
+  },
+  {
+   "name": "independent consumer",
+   "type": "Concept",
+   "quote": "an independent consumer had to be written"
+  },
+  {
+   "name": "stock MCP clients",
+   "type": "Tool",
+   "quote": "stock MCP clients ignore or strip _meta"
+  },
+  {
+   "name": "envelope",
+   "type": "Concept",
+   "quote": "A signed envelope adds nothing inside one trusted gateway."
+  },
+  {
+   "name": "taint floor",
+   "type": "Concept",
+   "quote": "The taint floor is a local, crypto-free control that detects but does not block by default."
+  },
+  {
+   "name": "Biba-style rule",
+   "type": "Concept",
+   "quote": "A Biba-style rule takes min(integrity rank of sources consumed) against each tool's required integrity floor"
+  },
+  {
+   "name": "jcs.py",
+   "type": "Tool",
+   "quote": "The hashed payload is exactly {\"content\", \"structuredContent\"} (jcs.py)"
+  },
+  {
+   "name": "isError",
+   "type": "Concept",
+   "quote": "the isError flag is unsigned and attacker-malleable in transit"
+  },
+  {
+   "name": "Retry logic",
+   "type": "Concept",
+   "quote": "Retry logic reads isError, and routers, cost accounting, rate limiters and policy hooks read _meta."
+  },
+  {
+   "name": "TrustVerifier.verify()",
+   "type": "Tool",
+   "quote": "TrustVerifier.verify() takes tool_name, server_id and result_id as optional keyword arguments"
+  },
+  {
+   "name": "DEFAULT_TAINT_TTL_SECONDS",
+   "type": "Concept",
+   "quote": "trust_tier < 2 taints the principal for one hour (DEFAULT_TAINT_TTL_SECONDS = 3600)"
+  },
+  {
+   "name": "notify mode",
+   "type": "Concept",
+   "quote": "The shipped default is notify mode - the gateway forwards the call anyway with a notice on the audit event"
+  },
+  {
+   "name": "_meta",
+   "type": "Concept",
+   "quote": "routers, cost accounting, rate limiters and policy hooks read _meta."
+  },
+  {
+   "name": "harness",
+   "type": "Tool",
+   "quote": "The harness always passes its own tool_name and result_id"
+  },
+  {
+   "name": "fast-agent",
+   "type": "Tool",
+   "quote": "fast-agent 0.9.22 actively strips _meta from tool results before any hook can look"
+  },
+  {
+   "name": "ToolRunnerHooks",
+   "type": "Method",
+   "quote": "wired into fast-agent's ToolRunnerHooks before/after_tool_call"
+  },
+  {
+   "name": "after_tool_call",
+   "type": "Method",
+   "quote": "fast-agent swallows exceptions thrown from after_tool_call and continues with the original result"
+  },
+  {
+   "name": "pinned anchor",
+   "type": "Concept",
+   "quote": "independent consumer verifying against a pinned anchor over a real socket"
+  },
+  {
+   "name": "predicate",
+   "type": "Method",
+   "quote": "The deny condition is a predicate, not an allowlist of scary reasons"
+  },
+  {
+   "name": "allowlist",
+   "type": "Concept",
+   "quote": "The deny condition is a predicate, not an allowlist of scary reasons"
+  },
+  {
+   "name": "Federated trust",
+   "type": "Concept",
+   "quote": "Federated trust composes integrity as a minimum, not an average."
+  },
+  {
+   "name": "effective_integrity",
+   "type": "Concept",
+   "quote": "effective_integrity is min(mapped_foreign_label, issuer_authorization_ceiling, certificate_assurance_ceiling, derivation_floor)"
+  },
+  {
+   "name": "signature",
+   "type": "Concept",
+   "quote": "A valid signature says nothing about governance."
+  },
+  {
+   "name": "governance",
+   "type": "Concept",
+   "quote": "A valid signature says nothing about governance."
+  },
+  {
+   "name": "provenance",
+   "type": "Concept",
+   "quote": "The signature proves provenance and tamper-evidence of content, not truth"
+  },
+  {
+   "name": "tamper-evidence",
+   "type": "Concept",
+   "quote": "The signature proves provenance and tamper-evidence of content, not truth"
+  },
+  {
+   "name": "AI-derived output",
+   "type": "Concept",
+   "quote": "AI-derived output starts at the lowest parent integrity and takes the max parent confidentiality"
+  },
+  {
+   "name": "human endorsement",
+   "type": "Concept",
+   "quote": "a human endorsement must be a new signed event rather than erasing the public parent"
+  },
+  {
+   "name": "operating model",
+   "type": "Concept",
+   "quote": "the operating model is the hard part"
+  },
+  {
+   "name": "trust tier",
+   "type": "Concept",
+   "quote": "that the operator assigned the right trust tier"
+  }
+ ],
+ "relations": [
+  {
+   "source": "signed trust envelope",
+   "relation": "uses",
+   "target": "ES256",
+   "quote": "a signed trust envelope for MCP tool results: an HMAC-free ES256 signature",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly describes the envelope as an HMAC-free ES256 signature.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Biba taint floor",
+   "relation": "contrasts_with",
+   "target": "portable envelope",
+   "quote": "separates two controls - a local Biba taint floor (deny-by-default on low-integrity content) and the portable envelope",
+   "verifier": "supported",
+   "verifier_reason": "Quote separates the local Biba taint floor from the portable envelope."
+  },
+  {
+   "source": "independent consumer",
+   "relation": "contrasts_with",
+   "target": "stock MCP clients",
+   "quote": "an independent consumer had to be written because stock MCP clients ignore or strip _meta",
+   "verifier": "supported",
+   "verifier_reason": "Independent consumer is set against stock MCP clients that ignore/strip _meta."
+  },
+  {
+   "source": "envelope",
+   "relation": "uses",
+   "target": "jcs.py",
+   "quote": "The envelope signs only the content payload. The hashed payload is exactly {\"content\", \"structuredContent\"} (jcs.py)",
+   "verifier": "supported",
+   "verifier_reason": "Hashed payload is given as jcs.py-canonicalized content/structuredContent.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "taint floor",
+   "relation": "uses",
+   "target": "Biba-style rule",
+   "quote": "The taint floor is a local, crypto-free control that detects but does not block by default. A Biba-style rule takes min(integrity rank of sources consumed) against each tool's required integrity floor",
+   "verifier": "supported",
+   "verifier_reason": "Taint floor is described via a Biba-style min-integrity-rank rule.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "TrustVerifier.verify()",
+   "relation": "uses",
+   "target": "envelope",
+   "quote": "TrustVerifier.verify() takes tool_name, server_id and result_id as optional keyword arguments and silently falls back to the envelope's own unsigned hint for anything omitted",
+   "verifier": "supported",
+   "verifier_reason": "verify() falls back to the envelope's own unsigned hint.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Retry logic",
+   "relation": "uses",
+   "target": "isError",
+   "quote": "Retry logic reads isError, and routers, cost accounting, rate limiters and policy hooks read _meta.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states retry logic reads isError.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "after_tool_call",
+   "relation": "part_of",
+   "target": "ToolRunnerHooks",
+   "quote": "wired into fast-agent's ToolRunnerHooks before/after_tool_call",
+   "verifier": "supported",
+   "verifier_reason": "before/after_tool_call are named as ToolRunnerHooks entry points."
+  },
+  {
+   "source": "fast-agent",
+   "relation": "uses",
+   "target": "after_tool_call",
+   "quote": "fast-agent swallows exceptions thrown from after_tool_call and continues with the original result",
+   "verifier": "supported",
+   "verifier_reason": "fast-agent handles/swallows exceptions from after_tool_call.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "independent consumer",
+   "relation": "uses",
+   "target": "pinned anchor",
+   "quote": "independent consumer verifying against a pinned anchor over a real socket",
+   "verifier": "supported",
+   "verifier_reason": "Independent consumer verifies against a pinned anchor.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "predicate",
+   "relation": "contrasts_with",
+   "target": "allowlist",
+   "quote": "The deny condition is a predicate, not an allowlist of scary reasons",
+   "verifier": "supported",
+   "verifier_reason": "Deny condition is explicitly a predicate, not an allowlist."
+  },
+  {
+   "source": "MCP",
+   "relation": "contrasts_with",
+   "target": "fast-agent",
+   "quote": "Claude, Codex and the stock MCP clients ignore _meta outright; fast-agent 0.9.22 actively strips _meta from tool results",
+   "verifier": "supported",
+   "verifier_reason": "Stock MCP clients ignore _meta; fast-agent strips it."
+  },
+  {
+   "source": "signature",
+   "relation": "contrasts_with",
+   "target": "governance",
+   "quote": "A valid signature says nothing about governance.",
+   "verifier": "supported",
+   "verifier_reason": "Valid signature says nothing about governance."
+  },
+  {
+   "source": "signature",
+   "relation": "contrasts_with",
+   "target": "operating model",
+   "quote": "The signature is the easy half; the operating model is the hard part.",
+   "verifier": "supported",
+   "verifier_reason": "Signature is easy half; operating model is hard part."
+  },
+  {
+   "source": "signature",
+   "relation": "contrasts_with",
+   "target": "trust tier",
+   "quote": "The signature proves provenance and tamper-evidence of content, not truth: it does not show that an internal server is uncompromised, that the operator assigned the right trust tier",
+   "verifier": "supported",
+   "verifier_reason": "Signature does not show right trust tier assignment."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "JCS",
+    "type": "Method",
+    "quote": "JCS-canonicalized content"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "entity",
+   "item": {
+    "name": "_meta",
+    "type": "Concept",
+    "quote": "carried in result._meta"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "entity",
+   "item": {
+    "name": "fail-open",
+    "type": "Concept",
+    "quote": "The enforcement hook that can throw fails open"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "signed trust envelope",
+    "relation": "uses",
+    "target": "JCS",
+    "quote": "a signed trust envelope for MCP tool results: an HMAC-free ES256 signature over JCS-canonicalized content"
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "signed trust envelope",
+    "relation": "uses",
+    "target": "_meta",
+    "quote": "a signed trust envelope for MCP tool results: an HMAC-free ES256 signature over JCS-canonicalized content plus label, nonce, and MCP call identity, carried in result._meta"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 44,
+  "relations": 18
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "fast-agent",
+   "relation": "uses",
+   "target": "ToolRunnerHooks",
+   "quote": "wired into fast-agent's ToolRunnerHooks before/after_tool_call",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote wires something into fast-agent's ToolRunnerHooks; does not say fast-agent uses it."
+  }
+ ]
+}

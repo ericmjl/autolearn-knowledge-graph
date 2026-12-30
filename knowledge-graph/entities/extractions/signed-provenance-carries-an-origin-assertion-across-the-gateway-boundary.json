@@ -1,0 +1,136 @@
+{
+ "note": "signed-provenance-carries-an-origin-assertion-across-the-gateway-boundary",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "dad21d26aaabc5b1",
+ "extracted_at": "2026-12-30T16:09:48-05:00",
+ "prompt_tokens": 1634,
+ "completion_tokens": 6667,
+ "reasoning_tokens": 5507,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 143.8,
+ "completion_tokens_all": 6667,
+ "entities": [
+  {
+   "name": "signed input",
+   "type": "Concept",
+   "quote": "the signed input binds content, label, nonce, server_id, result_id and tool_name over JCS-canonicalized JSON"
+  },
+  {
+   "name": "JCS-canonicalized JSON",
+   "type": "Tool",
+   "quote": "the signed input binds content, label, nonce, server_id, result_id and tool_name over JCS-canonicalized JSON"
+  },
+  {
+   "name": "decode-time binding",
+   "type": "Method",
+   "quote": "The decode-time binding in the decode-time binding note solves the same problem inside one gateway: a lineage store recomputed at every critical tool blocks the 24-adaptive-payload attacks outright, while keyword and regex scanners leak on 62.5% each."
+  },
+  {
+   "name": "lineage store",
+   "type": "Tool",
+   "quote": "The decode-time binding in the decode-time binding note solves the same problem inside one gateway: a lineage store recomputed at every critical tool blocks the 24-adaptive-payload attacks outright, while keyword and regex scanners leak on 62.5% each."
+  },
+  {
+   "name": "24-adaptive-payload attacks",
+   "type": "Concept",
+   "quote": "The decode-time binding in the decode-time binding note solves the same problem inside one gateway: a lineage store recomputed at every critical tool blocks the 24-adaptive-payload attacks outright, while keyword and regex scanners leak on 62.5% each."
+  },
+  {
+   "name": "keyword and regex scanners",
+   "type": "Method",
+   "quote": "The decode-time binding in the decode-time binding note solves the same problem inside one gateway: a lineage store recomputed at every critical tool blocks the 24-adaptive-payload attacks outright, while keyword and regex scanners leak on 62.5% each."
+  },
+  {
+   "name": "envelope",
+   "type": "Concept",
+   "quote": "The envelope and the binding answer the same question at different depths."
+  },
+  {
+   "name": "binding",
+   "type": "Concept",
+   "quote": "The envelope and the binding answer the same question at different depths."
+  },
+  {
+   "name": "taint floor",
+   "type": "Concept",
+   "quote": "The taint floor in the signed-envelope source detects but does not block in its shipped notify mode, so a poisoned steer still reaches the tool; the envelope's consumer is the layer that turns a verdict into a refusal"
+  },
+  {
+   "name": "MCP",
+   "type": "Tool",
+   "quote": "stock MCP clients ignore or strip _meta in transit"
+  },
+  {
+   "name": "signed provenance",
+   "type": "Concept",
+   "quote": "Signed provenance carries an origin assertion across the gateway boundary"
+  },
+  {
+   "name": "independent consumer",
+   "type": "Concept",
+   "quote": "an independent consumer that has to be written and wired"
+  }
+ ],
+ "relations": [
+  {
+   "source": "signed input",
+   "relation": "uses",
+   "target": "JCS-canonicalized JSON",
+   "quote": "In the signed-envelope source, the signed input binds content, label, nonce, server_id, result_id and tool_name over JCS-canonicalized JSON",
+   "verifier": "supported",
+   "verifier_reason": "Signed input binds fields over JCS-canonicalized JSON.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "decode-time binding",
+   "relation": "uses",
+   "target": "lineage store",
+   "quote": "The decode-time binding in the decode-time binding note solves the same problem inside one gateway: a lineage store recomputed at every critical tool blocks the 24-adaptive-payload attacks outright",
+   "verifier": "supported",
+   "verifier_reason": "Decode-time binding uses a lineage store recomputed at critical tools.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "envelope",
+   "relation": "contrasts_with",
+   "target": "binding",
+   "quote": "The envelope and the binding answer the same question at different depths.",
+   "verifier": "supported",
+   "verifier_reason": "Envelope and binding are set against each other at different depths."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "decode-time binding",
+    "relation": "improves_on",
+    "target": "keyword and regex scanners",
+    "quote": "a lineage store recomputed at every critical tool blocks the 24-adaptive-payload attacks outright, while keyword and regex scanners leak on 62.5% each"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "taint floor",
+   "relation": "contrasts_with",
+   "target": "envelope",
+   "quote": "The taint floor in the signed-envelope source detects but does not block in its shipped notify mode, so a poisoned steer still reaches the tool; the envelope's consumer is the layer that turns a verdict into a refusal",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote contrasts taint floor with envelope's consumer, not envelope itself."
+  }
+ ]
+}

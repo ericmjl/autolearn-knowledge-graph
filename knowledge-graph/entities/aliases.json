@@ -69064,6 +69064,222 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "signed-provenance": {
+   "name": "Signed provenance",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "consumer-that-acts": {
+   "name": "the consumer that acts",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mcp-signed-trust-envelope": {
+   "name": "mcp-signed-trust-envelope",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "es256": {
+   "name": "ES256",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "signed-trust-envelope": {
+   "name": "signed trust envelope",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "biba-taint-floor": {
+   "name": "Biba taint floor",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "portable-envelope": {
+   "name": "portable envelope",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "independent-consumer": {
+   "name": "independent consumer",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stock-mcp-clients": {
+   "name": "stock MCP clients",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "envelope": {
+   "name": "envelope",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "taint-floor": {
+   "name": "taint floor",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "biba-style-rule": {
+   "name": "Biba-style rule",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "jcs.py": {
+   "name": "jcs.py",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "iserror": {
+   "name": "isError",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "retry-logic": {
+   "name": "Retry logic",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "trustverifier.verify": {
+   "name": "TrustVerifier.verify()",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "default_taint_ttl_seconds": {
+   "name": "DEFAULT_TAINT_TTL_SECONDS",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "notify-mode": {
+   "name": "notify mode",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "_meta": {
+   "name": "_meta",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fast-agent": {
+   "name": "fast-agent",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "toolrunnerhooks": {
+   "name": "ToolRunnerHooks",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "after_tool_call": {
+   "name": "after_tool_call",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pinned-anchor": {
+   "name": "pinned anchor",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "predicate": {
+   "name": "predicate",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "federated-trust": {
+   "name": "Federated trust",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "effective_integrity": {
+   "name": "effective_integrity",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ai-derived-output": {
+   "name": "AI-derived output",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "human-endorsement": {
+   "name": "human endorsement",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "operating-model": {
+   "name": "operating model",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "trust-tier": {
+   "name": "trust tier",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "signed-input": {
+   "name": "signed input",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "jcs-canonicalized-json": {
+   "name": "JCS-canonicalized JSON",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "decode-time-binding": {
+   "name": "decode-time binding",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "lineage-store": {
+   "name": "lineage store",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "24-adaptive-payload-attacks": {
+   "name": "24-adaptive-payload attacks",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "keyword-and-regex-scanners": {
+   "name": "keyword and regex scanners",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -107599,6 +107815,136 @@
    "string": 0.788,
    "cosine": 0.713,
    "note": "notes-on-why-cohen-s-kappa-drifts-week-to-week-and-what-to-do-about-it",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Signed provenance",
+   "b": "provenance",
+   "b_id": "provenance",
+   "string": 0.741,
+   "cosine": 0.901,
+   "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "independent consumer",
+   "b": "independent means",
+   "b_id": "independent-means",
+   "string": 0.778,
+   "cosine": 0.794,
+   "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "envelope",
+   "b": "AEAD envelopes",
+   "b_id": "aead-envelopes",
+   "string": 0.762,
+   "cosine": 0.793,
+   "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "taint floor",
+   "b": "Biba taint floor",
+   "b_id": "biba-taint-floor",
+   "string": 0.815,
+   "cosine": 0.826,
+   "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Retry logic",
+   "b": "naive retry logic",
+   "b_id": "naive-retry-logic",
+   "string": 0.786,
+   "cosine": 0.895,
+   "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "fast-agent",
+   "b": "MAST",
+   "b_id": "mast",
+   "string": 0.75,
+   "cosine": 0.584,
+   "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "pinned anchor",
+   "b": "fixed anchor",
+   "b_id": "fixed-anchor",
+   "string": 0.8,
+   "cosine": 0.803,
+   "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "predicate",
+   "b": "gate predicate",
+   "b_id": "gate-predicate",
+   "string": 0.783,
+   "cosine": 0.836,
+   "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "operating model",
+   "b": "Model routing",
+   "b_id": "model-routing",
+   "string": 0.786,
+   "cosine": 0.793,
+   "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "signed input",
+   "b": "signed receipts",
+   "b_id": "signed-receipts",
+   "string": 0.769,
+   "cosine": 0.805,
+   "note": "signed-provenance-carries-an-origin-assertion-across-the-gateway-boundary",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "decode-time binding",
+   "b": "decode-time provenance binding",
+   "b_id": "decode-time-provenance-binding",
+   "string": 0.776,
+   "cosine": 0.911,
+   "note": "signed-provenance-carries-an-origin-assertion-across-the-gateway-boundary",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "lineage store",
+   "b": "indexed store",
+   "b_id": "indexed-store",
+   "string": 0.769,
+   "cosine": 0.723,
+   "note": "signed-provenance-carries-an-origin-assertion-across-the-gateway-boundary",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "keyword and regex scanners",
+   "b": "keyword scanner",
+   "b_id": "keyword-scanner",
+   "string": 0.75,
+   "cosine": 0.893,
+   "note": "signed-provenance-carries-an-origin-assertion-across-the-gateway-boundary",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

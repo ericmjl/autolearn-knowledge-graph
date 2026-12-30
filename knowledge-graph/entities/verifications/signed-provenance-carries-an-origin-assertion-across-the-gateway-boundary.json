@@ -1,0 +1,46 @@
+{
+ "note": "signed-provenance-carries-an-origin-assertion-across-the-gateway-boundary",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1032,
+ "completion_tokens": 821,
+ "reasoning_tokens": 654,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.8,
+ "completion_tokens_all": 821,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "signed input",
+   "relation": "uses",
+   "target": "JCS-canonicalized JSON",
+   "verdict": "supported",
+   "reason": "Signed input binds fields over JCS-canonicalized JSON."
+  },
+  {
+   "id": 1,
+   "source": "decode-time binding",
+   "relation": "uses",
+   "target": "lineage store",
+   "verdict": "supported",
+   "reason": "Decode-time binding uses a lineage store recomputed at critical tools."
+  },
+  {
+   "id": 2,
+   "source": "envelope",
+   "relation": "contrasts_with",
+   "target": "binding",
+   "verdict": "supported",
+   "reason": "Envelope and binding are set against each other at different depths."
+  },
+  {
+   "id": 3,
+   "source": "taint floor",
+   "relation": "contrasts_with",
+   "target": "envelope",
+   "verdict": "co_mention",
+   "reason": "Quote contrasts taint floor with envelope's consumer, not envelope itself."
+  }
+ ]
+}

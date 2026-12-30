@@ -1,0 +1,142 @@
+{
+ "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
+ "verifier_version": "v2",
+ "candidates": 16,
+ "prompt_tokens": 1483,
+ "completion_tokens": 2243,
+ "reasoning_tokens": 1622,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 29.3,
+ "completion_tokens_all": 2243,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "signed trust envelope",
+   "relation": "uses",
+   "target": "ES256",
+   "verdict": "supported",
+   "reason": "Quote explicitly describes the envelope as an HMAC-free ES256 signature."
+  },
+  {
+   "id": 1,
+   "source": "Biba taint floor",
+   "relation": "contrasts_with",
+   "target": "portable envelope",
+   "verdict": "supported",
+   "reason": "Quote separates the local Biba taint floor from the portable envelope."
+  },
+  {
+   "id": 2,
+   "source": "independent consumer",
+   "relation": "contrasts_with",
+   "target": "stock MCP clients",
+   "verdict": "supported",
+   "reason": "Independent consumer is set against stock MCP clients that ignore/strip _meta."
+  },
+  {
+   "id": 3,
+   "source": "envelope",
+   "relation": "uses",
+   "target": "jcs.py",
+   "verdict": "supported",
+   "reason": "Hashed payload is given as jcs.py-canonicalized content/structuredContent."
+  },
+  {
+   "id": 4,
+   "source": "taint floor",
+   "relation": "uses",
+   "target": "Biba-style rule",
+   "verdict": "supported",
+   "reason": "Taint floor is described via a Biba-style min-integrity-rank rule."
+  },
+  {
+   "id": 5,
+   "source": "TrustVerifier.verify()",
+   "relation": "uses",
+   "target": "envelope",
+   "verdict": "supported",
+   "reason": "verify() falls back to the envelope's own unsigned hint."
+  },
+  {
+   "id": 6,
+   "source": "Retry logic",
+   "relation": "uses",
+   "target": "isError",
+   "verdict": "supported",
+   "reason": "Quote states retry logic reads isError."
+  },
+  {
+   "id": 7,
+   "source": "fast-agent",
+   "relation": "uses",
+   "target": "ToolRunnerHooks",
+   "verdict": "co_mention",
+   "reason": "Quote wires something into fast-agent's ToolRunnerHooks; does not say fast-agent uses it."
+  },
+  {
+   "id": 8,
+   "source": "after_tool_call",
+   "relation": "part_of",
+   "target": "ToolRunnerHooks",
+   "verdict": "supported",
+   "reason": "before/after_tool_call are named as ToolRunnerHooks entry points."
+  },
+  {
+   "id": 9,
+   "source": "fast-agent",
+   "relation": "uses",
+   "target": "after_tool_call",
+   "verdict": "supported",
+   "reason": "fast-agent handles/swallows exceptions from after_tool_call."
+  },
+  {
+   "id": 10,
+   "source": "independent consumer",
+   "relation": "uses",
+   "target": "pinned anchor",
+   "verdict": "supported",
+   "reason": "Independent consumer verifies against a pinned anchor."
+  },
+  {
+   "id": 11,
+   "source": "predicate",
+   "relation": "contrasts_with",
+   "target": "allowlist",
+   "verdict": "supported",
+   "reason": "Deny condition is explicitly a predicate, not an allowlist."
+  },
+  {
+   "id": 12,
+   "source": "MCP",
+   "relation": "contrasts_with",
+   "target": "fast-agent",
+   "verdict": "supported",
+   "reason": "Stock MCP clients ignore _meta; fast-agent strips it."
+  },
+  {
+   "id": 13,
+   "source": "signature",
+   "relation": "contrasts_with",
+   "target": "governance",
+   "verdict": "supported",
+   "reason": "Valid signature says nothing about governance."
+  },
+  {
+   "id": 14,
+   "source": "signature",
+   "relation": "contrasts_with",
+   "target": "operating model",
+   "verdict": "supported",
+   "reason": "Signature is easy half; operating model is hard part."
+  },
+  {
+   "id": 15,
+   "source": "signature",
+   "relation": "contrasts_with",
+   "target": "trust tier",
+   "verdict": "supported",
+   "reason": "Signature does not show right trust tier assignment."
+  }
+ ]
+}

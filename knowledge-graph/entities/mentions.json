@@ -14748,7 +14748,7 @@
   "type": "Concept",
   "quote": "Slow calibration drift hides inside a binary kappa gate, and per-class alarms are the fix.",
   "id": "slow-calibration-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "binary-kappa-gates-miss-slow-drift-per-class-alarms-catch-it",
@@ -14757,7 +14757,7 @@
   "type": "Concept",
   "quote": "Slow calibration drift hides inside a binary kappa gate, and per-class alarms are the fix.",
   "id": "binary-kappa-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "binary-kappa-gates-miss-slow-drift-per-class-alarms-catch-it",
@@ -14766,7 +14766,7 @@
   "type": "Method",
   "quote": "Slow calibration drift hides inside a binary kappa gate, and per-class alarms are the fix.",
   "id": "per-class-alarms",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "binary-kappa-gates-miss-slow-drift-per-class-alarms-catch-it",
@@ -14784,7 +14784,7 @@
   "type": "Concept",
   "quote": "In the weekly gate note, the audit runs 200 labeled traces per rubric each week and treats any judge below 0.7 Cohen's kappa as broken.",
   "id": "weekly-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "binary-kappa-gates-miss-slow-drift-per-class-alarms-catch-it",
@@ -14793,7 +14793,7 @@
   "type": "Dataset",
   "quote": "the audit runs 200 labeled traces per rubric each week and treats any judge below 0.7 Cohen's kappa as broken",
   "id": "200-labeled-traces",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "binary-kappa-gates-miss-slow-drift-per-class-alarms-catch-it",
@@ -14802,7 +14802,7 @@
   "type": "Concept",
   "quote": "the usual cause of a kappa move with unchanged labellers is the marginal label mix in the calibration set",
   "id": "marginal-label-mix",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "binary-kappa-gates-miss-slow-drift-per-class-alarms-catch-it",
@@ -14820,7 +14820,7 @@
   "type": "Method",
   "quote": "Wilson confidence intervals on per-class precision when the set holds under 100 traces",
   "id": "wilson-confidence-intervals",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "binary-kappa-gates-miss-slow-drift-per-class-alarms-catch-it",
@@ -14829,7 +14829,7 @@
   "type": "Metric",
   "quote": "Wilson confidence intervals on per-class precision when the set holds under 100 traces",
   "id": "per-class-precision",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "binary-kappa-gates-miss-slow-drift-per-class-alarms-catch-it",
@@ -14838,7 +14838,7 @@
   "type": "Method",
   "quote": "add per-class alarms and the rolling window as the between-week tripwire",
   "id": "rolling-window",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "binary-kappa-gates-miss-slow-drift-per-class-alarms-catch-it",
@@ -14847,7 +14847,7 @@
   "type": "Concept",
   "quote": "add per-class alarms and the rolling window as the between-week tripwire",
   "id": "between-week-tripwire",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "binary-rubrics-do-not-exempt-judges-from-self-preference-bias",
@@ -121554,6 +121554,339 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
+  "kind": "source-note",
+  "surface": "MCP",
+  "type": "Tool",
+  "quote": "Signed provenance for MCP tool results: the envelope, and the consumer that acts",
+  "id": "mcp",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
+  "kind": "source-note",
+  "surface": "Signed provenance",
+  "type": "Concept",
+  "quote": "Signed provenance for MCP tool results: the envelope, and the consumer that acts",
+  "id": "signed-provenance",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
+  "kind": "source-note",
+  "surface": "the consumer that acts",
+  "type": "Concept",
+  "quote": "Signed provenance for MCP tool results: the envelope, and the consumer that acts",
+  "id": "consumer-that-acts",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
+  "kind": "source-note",
+  "surface": "mcp-signed-trust-envelope",
+  "type": "Paper",
+  "quote": "Link: <https://purplehootie.com/posts/mcp-signed-trust-envelope/>",
+  "id": "mcp-signed-trust-envelope",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
+  "kind": "source-note",
+  "surface": "ES256",
+  "type": "Method",
+  "quote": "an HMAC-free ES256 signature",
+  "id": "es256",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
+  "kind": "source-note",
+  "surface": "signed trust envelope",
+  "type": "Concept",
+  "quote": "a signed trust envelope for MCP tool results",
+  "id": "signed-trust-envelope",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
+  "kind": "source-note",
+  "surface": "Biba taint floor",
+  "type": "Concept",
+  "quote": "a local Biba taint floor",
+  "id": "biba-taint-floor",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
+  "kind": "source-note",
+  "surface": "portable envelope",
+  "type": "Concept",
+  "quote": "the portable envelope",
+  "id": "portable-envelope",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
+  "kind": "source-note",
+  "surface": "independent consumer",
+  "type": "Concept",
+  "quote": "an independent consumer had to be written",
+  "id": "independent-consumer",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
+  "kind": "source-note",
+  "surface": "stock MCP clients",
+  "type": "Tool",
+  "quote": "stock MCP clients ignore or strip _meta",
+  "id": "stock-mcp-clients",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
+  "kind": "source-note",
+  "surface": "envelope",
+  "type": "Concept",
+  "quote": "A signed envelope adds nothing inside one trusted gateway.",
+  "id": "envelope",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
+  "kind": "source-note",
+  "surface": "taint floor",
+  "type": "Concept",
+  "quote": "The taint floor is a local, crypto-free control that detects but does not block by default.",
+  "id": "taint-floor",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
+  "kind": "source-note",
+  "surface": "Biba-style rule",
+  "type": "Concept",
+  "quote": "A Biba-style rule takes min(integrity rank of sources consumed) against each tool's required integrity floor",
+  "id": "biba-style-rule",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
+  "kind": "source-note",
+  "surface": "jcs.py",
+  "type": "Tool",
+  "quote": "The hashed payload is exactly {\"content\", \"structuredContent\"} (jcs.py)",
+  "id": "jcs.py",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
+  "kind": "source-note",
+  "surface": "isError",
+  "type": "Concept",
+  "quote": "the isError flag is unsigned and attacker-malleable in transit",
+  "id": "iserror",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
+  "kind": "source-note",
+  "surface": "Retry logic",
+  "type": "Concept",
+  "quote": "Retry logic reads isError, and routers, cost accounting, rate limiters and policy hooks read _meta.",
+  "id": "retry-logic",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
+  "kind": "source-note",
+  "surface": "TrustVerifier.verify()",
+  "type": "Tool",
+  "quote": "TrustVerifier.verify() takes tool_name, server_id and result_id as optional keyword arguments",
+  "id": "trustverifier.verify",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
+  "kind": "source-note",
+  "surface": "DEFAULT_TAINT_TTL_SECONDS",
+  "type": "Concept",
+  "quote": "trust_tier < 2 taints the principal for one hour (DEFAULT_TAINT_TTL_SECONDS = 3600)",
+  "id": "default_taint_ttl_seconds",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
+  "kind": "source-note",
+  "surface": "notify mode",
+  "type": "Concept",
+  "quote": "The shipped default is notify mode - the gateway forwards the call anyway with a notice on the audit event",
+  "id": "notify-mode",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
+  "kind": "source-note",
+  "surface": "_meta",
+  "type": "Concept",
+  "quote": "routers, cost accounting, rate limiters and policy hooks read _meta.",
+  "id": "_meta",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
+  "kind": "source-note",
+  "surface": "harness",
+  "type": "Tool",
+  "quote": "The harness always passes its own tool_name and result_id",
+  "id": "harness",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
+  "kind": "source-note",
+  "surface": "fast-agent",
+  "type": "Tool",
+  "quote": "fast-agent 0.9.22 actively strips _meta from tool results before any hook can look",
+  "id": "fast-agent",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
+  "kind": "source-note",
+  "surface": "ToolRunnerHooks",
+  "type": "Method",
+  "quote": "wired into fast-agent's ToolRunnerHooks before/after_tool_call",
+  "id": "toolrunnerhooks",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
+  "kind": "source-note",
+  "surface": "after_tool_call",
+  "type": "Method",
+  "quote": "fast-agent swallows exceptions thrown from after_tool_call and continues with the original result",
+  "id": "after_tool_call",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
+  "kind": "source-note",
+  "surface": "pinned anchor",
+  "type": "Concept",
+  "quote": "independent consumer verifying against a pinned anchor over a real socket",
+  "id": "pinned-anchor",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
+  "kind": "source-note",
+  "surface": "predicate",
+  "type": "Method",
+  "quote": "The deny condition is a predicate, not an allowlist of scary reasons",
+  "id": "predicate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
+  "kind": "source-note",
+  "surface": "allowlist",
+  "type": "Concept",
+  "quote": "The deny condition is a predicate, not an allowlist of scary reasons",
+  "id": "allowlist",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
+  "kind": "source-note",
+  "surface": "Federated trust",
+  "type": "Concept",
+  "quote": "Federated trust composes integrity as a minimum, not an average.",
+  "id": "federated-trust",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
+  "kind": "source-note",
+  "surface": "effective_integrity",
+  "type": "Concept",
+  "quote": "effective_integrity is min(mapped_foreign_label, issuer_authorization_ceiling, certificate_assurance_ceiling, derivation_floor)",
+  "id": "effective_integrity",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
+  "kind": "source-note",
+  "surface": "signature",
+  "type": "Concept",
+  "quote": "A valid signature says nothing about governance.",
+  "id": "signatures",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
+  "kind": "source-note",
+  "surface": "governance",
+  "type": "Concept",
+  "quote": "A valid signature says nothing about governance.",
+  "id": "governance",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
+  "kind": "source-note",
+  "surface": "provenance",
+  "type": "Concept",
+  "quote": "The signature proves provenance and tamper-evidence of content, not truth",
+  "id": "provenance",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
+  "kind": "source-note",
+  "surface": "tamper-evidence",
+  "type": "Concept",
+  "quote": "The signature proves provenance and tamper-evidence of content, not truth",
+  "id": "tamper-evidence",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
+  "kind": "source-note",
+  "surface": "AI-derived output",
+  "type": "Concept",
+  "quote": "AI-derived output starts at the lowest parent integrity and takes the max parent confidentiality",
+  "id": "ai-derived-output",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
+  "kind": "source-note",
+  "surface": "human endorsement",
+  "type": "Concept",
+  "quote": "a human endorsement must be a new signed event rather than erasing the public parent",
+  "id": "human-endorsement",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
+  "kind": "source-note",
+  "surface": "operating model",
+  "type": "Concept",
+  "quote": "the operating model is the hard part",
+  "id": "operating-model",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
+  "kind": "source-note",
+  "surface": "trust tier",
+  "type": "Concept",
+  "quote": "that the operator assigned the right trust tier",
+  "id": "trust-tier",
+  "how": "new"
+ },
+ {
   "note": "notes-on-single-agent-llms-outperform-multi-agent-systems-on-multi-hop-reasoning-under-equal",
   "kind": "source-note",
   "surface": "SAS",
@@ -138372,7 +138705,7 @@
   "type": "Metric",
   "quote": "Whether kappas moves week to week comes from Pe, the expected agreement by chance",
   "id": "pe",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-why-cohen-s-kappa-drifts-week-to-week-and-what-to-do-about-it",
@@ -138399,7 +138732,7 @@
   "type": "Method",
   "quote": "Sample the calibration set over a rolling 4-week window",
   "id": "rolling-4-week-window",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-why-cohen-s-kappa-drifts-week-to-week-and-what-to-do-about-it",
@@ -138426,7 +138759,7 @@
   "type": "Concept",
   "quote": "marginal label distribution shifts, not labeller behavior, is usually the cause",
   "id": "marginal-label-distribution-shifts",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-why-cohen-s-kappa-drifts-week-to-week-and-what-to-do-about-it",
@@ -138435,7 +138768,7 @@
   "type": "Concept",
   "quote": "marginal label distribution shifts, not labeller behavior, is usually the cause",
   "id": "labeller-behavior",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-why-did-your-llm-golden-dataset-go-stale-a-maintenance-and-sampling-workflow",
@@ -160008,6 +160341,114 @@
   "type": "Tool",
   "quote": "The Task-Scoped Access Engine intersects the approved task template with the initiating principal's authority at dispatch",
   "id": "task-scoped-access-engine",
+  "how": "alias"
+ },
+ {
+  "note": "signed-provenance-carries-an-origin-assertion-across-the-gateway-boundary",
+  "kind": "evergreen",
+  "surface": "signed input",
+  "type": "Concept",
+  "quote": "the signed input binds content, label, nonce, server_id, result_id and tool_name over JCS-canonicalized JSON",
+  "id": "signed-input",
+  "how": "new"
+ },
+ {
+  "note": "signed-provenance-carries-an-origin-assertion-across-the-gateway-boundary",
+  "kind": "evergreen",
+  "surface": "JCS-canonicalized JSON",
+  "type": "Tool",
+  "quote": "the signed input binds content, label, nonce, server_id, result_id and tool_name over JCS-canonicalized JSON",
+  "id": "jcs-canonicalized-json",
+  "how": "new"
+ },
+ {
+  "note": "signed-provenance-carries-an-origin-assertion-across-the-gateway-boundary",
+  "kind": "evergreen",
+  "surface": "decode-time binding",
+  "type": "Method",
+  "quote": "The decode-time binding in the decode-time binding note solves the same problem inside one gateway: a lineage store recomputed at every critical tool blocks the 24-adaptive-payload attacks outright, while keyword and regex scanners leak on 62.5% each.",
+  "id": "decode-time-binding",
+  "how": "new"
+ },
+ {
+  "note": "signed-provenance-carries-an-origin-assertion-across-the-gateway-boundary",
+  "kind": "evergreen",
+  "surface": "lineage store",
+  "type": "Tool",
+  "quote": "The decode-time binding in the decode-time binding note solves the same problem inside one gateway: a lineage store recomputed at every critical tool blocks the 24-adaptive-payload attacks outright, while keyword and regex scanners leak on 62.5% each.",
+  "id": "lineage-store",
+  "how": "new"
+ },
+ {
+  "note": "signed-provenance-carries-an-origin-assertion-across-the-gateway-boundary",
+  "kind": "evergreen",
+  "surface": "24-adaptive-payload attacks",
+  "type": "Concept",
+  "quote": "The decode-time binding in the decode-time binding note solves the same problem inside one gateway: a lineage store recomputed at every critical tool blocks the 24-adaptive-payload attacks outright, while keyword and regex scanners leak on 62.5% each.",
+  "id": "24-adaptive-payload-attacks",
+  "how": "new"
+ },
+ {
+  "note": "signed-provenance-carries-an-origin-assertion-across-the-gateway-boundary",
+  "kind": "evergreen",
+  "surface": "keyword and regex scanners",
+  "type": "Method",
+  "quote": "The decode-time binding in the decode-time binding note solves the same problem inside one gateway: a lineage store recomputed at every critical tool blocks the 24-adaptive-payload attacks outright, while keyword and regex scanners leak on 62.5% each.",
+  "id": "keyword-and-regex-scanners",
+  "how": "new"
+ },
+ {
+  "note": "signed-provenance-carries-an-origin-assertion-across-the-gateway-boundary",
+  "kind": "evergreen",
+  "surface": "envelope",
+  "type": "Concept",
+  "quote": "The envelope and the binding answer the same question at different depths.",
+  "id": "envelope",
+  "how": "alias"
+ },
+ {
+  "note": "signed-provenance-carries-an-origin-assertion-across-the-gateway-boundary",
+  "kind": "evergreen",
+  "surface": "binding",
+  "type": "Concept",
+  "quote": "The envelope and the binding answer the same question at different depths.",
+  "id": "binding",
+  "how": "alias"
+ },
+ {
+  "note": "signed-provenance-carries-an-origin-assertion-across-the-gateway-boundary",
+  "kind": "evergreen",
+  "surface": "taint floor",
+  "type": "Concept",
+  "quote": "The taint floor in the signed-envelope source detects but does not block in its shipped notify mode, so a poisoned steer still reaches the tool; the envelope's consumer is the layer that turns a verdict into a refusal",
+  "id": "taint-floor",
+  "how": "alias"
+ },
+ {
+  "note": "signed-provenance-carries-an-origin-assertion-across-the-gateway-boundary",
+  "kind": "evergreen",
+  "surface": "MCP",
+  "type": "Tool",
+  "quote": "stock MCP clients ignore or strip _meta in transit",
+  "id": "mcp",
+  "how": "alias"
+ },
+ {
+  "note": "signed-provenance-carries-an-origin-assertion-across-the-gateway-boundary",
+  "kind": "evergreen",
+  "surface": "signed provenance",
+  "type": "Concept",
+  "quote": "Signed provenance carries an origin assertion across the gateway boundary",
+  "id": "signed-provenance",
+  "how": "alias"
+ },
+ {
+  "note": "signed-provenance-carries-an-origin-assertion-across-the-gateway-boundary",
+  "kind": "evergreen",
+  "surface": "independent consumer",
+  "type": "Concept",
+  "quote": "an independent consumer that has to be written and wired",
+  "id": "independent-consumer",
   "how": "alias"
  },
  {
