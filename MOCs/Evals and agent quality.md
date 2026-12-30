@@ -422,6 +422,7 @@
 - [[notes-on-how-to-measure-ai-performance-in-software-engineering|How to measure AI performance in software engineering]]
 - [[notes-on-task-ambiguity-in-humans-and-language-models|Task Ambiguity in Humans and Language Models]]
 - [[notes-on-how-to-detect-silent-failures-in-ai-agent-responses|How to detect silent failures in AI agent responses]]
+- [[notes-on-why-cohen-s-kappa-drifts-week-to-week-and-what-to-do-about-it|why Cohen's kappa drifts week to week (and what to do about it)]]
 
 ## Notes
 

@@ -229,6 +229,7 @@
 - [[notes-on-behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time|Behavioral Drift in AI Agents: The Invisible Risk That Grows Over Time]]
 - [[notes-on-measuring-ai-productivity-why-your-numbers-are-flat-and-your-rework-is-up-unblocked|Measuring AI productivity: Why your numbers are flat and your rework is up | Unblocked]]
 - [[notes-on-what-is-rlvr-verifiable-rewards-explained-vencur|What is RLVR? Verifiable rewards explained | Vencur]]
+- [[notes-on-why-cohen-s-kappa-drifts-week-to-week-and-what-to-do-about-it|why Cohen's kappa drifts week to week (and what to do about it)]]
 
 ## Notes
 
@@ -477,6 +478,7 @@
 - [[continual-search-beats-one-shot-attribution-on-long-execution-traces|Continual search beats one-shot attribution on long execution traces]]
 - [[a-floor-monitor-readout-pushes-the-behavioral-gate-to-out-of-band-held-out-signals|A floor monitor readout pushes the behavioral gate to out-of-band held-out signals]]
 - [[trajectory-memory-fails-without-event-and-strategy-layers|Trajectory memory fails without event and strategy layers]]
+- [[binary-kappa-gates-miss-slow-drift-per-class-alarms-catch-it|Binary kappa gates miss slow drift; per-class alarms catch it]]
 
 ## Open questions
 
