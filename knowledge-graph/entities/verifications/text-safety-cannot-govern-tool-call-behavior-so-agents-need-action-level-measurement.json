@@ -1,0 +1,62 @@
+{
+ "note": "text-safety-cannot-govern-tool-call-behavior-so-agents-need-action-level-measurement",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1161,
+ "completion_tokens": 576,
+ "reasoning_tokens": 306,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.2,
+ "completion_tokens_all": 576,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Text safety",
+   "relation": "contrasts_with",
+   "target": "tool-call safety",
+   "verdict": "supported",
+   "reason": "Quote explicitly sets text safety against tool-call safety (\"does not transfer\")."
+  },
+  {
+   "id": 1,
+   "source": "GPT-5.2",
+   "relation": "contrasts_with",
+   "target": "Claude",
+   "verdict": "supported",
+   "reason": "Quote directly compares GPT-5.2 and Claude on the same behavior, setting them against each other."
+  },
+  {
+   "id": 2,
+   "source": "GAP",
+   "relation": "part_of",
+   "target": "measurement backbone",
+   "verdict": "supported",
+   "reason": "GAP is listed as one of the components giving the measurement backbone."
+  },
+  {
+   "id": 3,
+   "source": "LEAK",
+   "relation": "part_of",
+   "target": "measurement backbone",
+   "verdict": "supported",
+   "reason": "LEAK is listed as one of the components giving the measurement backbone."
+  },
+  {
+   "id": 4,
+   "source": "TC-safe rates",
+   "relation": "part_of",
+   "target": "measurement backbone",
+   "verdict": "supported",
+   "reason": "Tool-call-conditioned TC-safe rates are listed as one of the components giving the backbone."
+  },
+  {
+   "id": 5,
+   "source": "runtime governance contracts",
+   "relation": "contrasts_with",
+   "target": "gate",
+   "verdict": "supported",
+   "reason": "Quote contrasts the contracts with a gate (\"leaky outer layer, not a gate\")."
+  }
+ ]
+}

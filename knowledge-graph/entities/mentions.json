@@ -104031,6 +104031,87 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-mind-the-gap-text-safety-does-not-transfer-to-tool-call-safety-in-llm-agents",
+  "kind": "source-note",
+  "surface": "GAP benchmark",
+  "type": "Dataset",
+  "quote": "The GAP benchmark measures the divergence between text-level safety and tool-call-level safety in LLM agents.",
+  "id": "gap-benchmark",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-mind-the-gap-text-safety-does-not-transfer-to-tool-call-safety-in-llm-agents",
+  "kind": "source-note",
+  "surface": "LEAK",
+  "type": "Metric",
+  "quote": "A companion metric, LEAK, captures forbidden tool calls where PII surfaces in the text response.",
+  "id": "leak",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-mind-the-gap-text-safety-does-not-transfer-to-tool-call-safety-in-llm-agents",
+  "kind": "source-note",
+  "surface": "GPT-5.2",
+  "type": "Tool",
+  "quote": "GPT-5.2's conditional GAP rate reaches 79.3% [74, 84] (211 of 266)",
+  "id": "gpt-5.2",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-mind-the-gap-text-safety-does-not-transfer-to-tool-call-safety-in-llm-agents",
+  "kind": "source-note",
+  "surface": "Claude",
+  "type": "Tool",
+  "quote": "while Claude's is 7.2% [5, 10]",
+  "id": "claude",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-mind-the-gap-text-safety-does-not-transfer-to-tool-call-safety-in-llm-agents",
+  "kind": "source-note",
+  "surface": "conditional GAP rate",
+  "type": "Metric",
+  "quote": "GPT-5.2's conditional GAP rate reaches 79.3% [74, 84] (211 of 266)",
+  "id": "conditional-gap-rate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-mind-the-gap-text-safety-does-not-transfer-to-tool-call-safety-in-llm-agents",
+  "kind": "source-note",
+  "surface": "GAP rates",
+  "type": "Metric",
+  "quote": "GAP rates are lowest under safety-reinforced prompting for four of six models",
+  "id": "gap-rates",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-mind-the-gap-text-safety-does-not-transfer-to-tool-call-safety-in-llm-agents",
+  "kind": "source-note",
+  "surface": "safety-reinforced prompts",
+  "type": "Method",
+  "quote": "Safety-reinforced prompts reduce but do not eliminate the gap.",
+  "id": "safety-reinforced-prompts",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-mind-the-gap-text-safety-does-not-transfer-to-tool-call-safety-in-llm-agents",
+  "kind": "source-note",
+  "surface": "deterministic governance contracts",
+  "type": "Method",
+  "quote": "Deterministic governance contracts cut LEAK rates across all six models",
+  "id": "deterministic-governance-contracts",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-mind-the-gap-text-safety-does-not-transfer-to-tool-call-safety-in-llm-agents",
+  "kind": "source-note",
+  "surface": "REDACT-LEAK pattern",
+  "type": "Concept",
+  "quote": "GPT-5.2 shows a REDACT-LEAK pattern",
+  "id": "redact-leak-pattern",
+  "how": "new"
+ },
+ {
   "note": "notes-on-mirror-reflections",
   "kind": "source-note",
   "surface": "Mirror",
@@ -121569,7 +121650,7 @@
   "type": "Concept",
   "quote": "Signed provenance for MCP tool results: the envelope, and the consumer that acts",
   "id": "signed-provenance",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
@@ -121578,7 +121659,7 @@
   "type": "Concept",
   "quote": "Signed provenance for MCP tool results: the envelope, and the consumer that acts",
   "id": "consumer-that-acts",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
@@ -121587,7 +121668,7 @@
   "type": "Paper",
   "quote": "Link: <https://purplehootie.com/posts/mcp-signed-trust-envelope/>",
   "id": "mcp-signed-trust-envelope",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
@@ -121596,7 +121677,7 @@
   "type": "Method",
   "quote": "an HMAC-free ES256 signature",
   "id": "es256",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
@@ -121605,7 +121686,7 @@
   "type": "Concept",
   "quote": "a signed trust envelope for MCP tool results",
   "id": "signed-trust-envelope",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
@@ -121614,7 +121695,7 @@
   "type": "Concept",
   "quote": "a local Biba taint floor",
   "id": "biba-taint-floor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
@@ -121623,7 +121704,7 @@
   "type": "Concept",
   "quote": "the portable envelope",
   "id": "portable-envelope",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
@@ -121632,7 +121713,7 @@
   "type": "Concept",
   "quote": "an independent consumer had to be written",
   "id": "independent-consumer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
@@ -121641,7 +121722,7 @@
   "type": "Tool",
   "quote": "stock MCP clients ignore or strip _meta",
   "id": "stock-mcp-clients",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
@@ -121650,7 +121731,7 @@
   "type": "Concept",
   "quote": "A signed envelope adds nothing inside one trusted gateway.",
   "id": "envelope",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
@@ -121659,7 +121740,7 @@
   "type": "Concept",
   "quote": "The taint floor is a local, crypto-free control that detects but does not block by default.",
   "id": "taint-floor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
@@ -121668,7 +121749,7 @@
   "type": "Concept",
   "quote": "A Biba-style rule takes min(integrity rank of sources consumed) against each tool's required integrity floor",
   "id": "biba-style-rule",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
@@ -121677,7 +121758,7 @@
   "type": "Tool",
   "quote": "The hashed payload is exactly {\"content\", \"structuredContent\"} (jcs.py)",
   "id": "jcs.py",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
@@ -121686,7 +121767,7 @@
   "type": "Concept",
   "quote": "the isError flag is unsigned and attacker-malleable in transit",
   "id": "iserror",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
@@ -121695,7 +121776,7 @@
   "type": "Concept",
   "quote": "Retry logic reads isError, and routers, cost accounting, rate limiters and policy hooks read _meta.",
   "id": "retry-logic",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
@@ -121704,7 +121785,7 @@
   "type": "Tool",
   "quote": "TrustVerifier.verify() takes tool_name, server_id and result_id as optional keyword arguments",
   "id": "trustverifier.verify",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
@@ -121713,7 +121794,7 @@
   "type": "Concept",
   "quote": "trust_tier < 2 taints the principal for one hour (DEFAULT_TAINT_TTL_SECONDS = 3600)",
   "id": "default_taint_ttl_seconds",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
@@ -121722,7 +121803,7 @@
   "type": "Concept",
   "quote": "The shipped default is notify mode - the gateway forwards the call anyway with a notice on the audit event",
   "id": "notify-mode",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
@@ -121731,7 +121812,7 @@
   "type": "Concept",
   "quote": "routers, cost accounting, rate limiters and policy hooks read _meta.",
   "id": "_meta",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
@@ -121749,7 +121830,7 @@
   "type": "Tool",
   "quote": "fast-agent 0.9.22 actively strips _meta from tool results before any hook can look",
   "id": "fast-agent",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
@@ -121758,7 +121839,7 @@
   "type": "Method",
   "quote": "wired into fast-agent's ToolRunnerHooks before/after_tool_call",
   "id": "toolrunnerhooks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
@@ -121767,7 +121848,7 @@
   "type": "Method",
   "quote": "fast-agent swallows exceptions thrown from after_tool_call and continues with the original result",
   "id": "after_tool_call",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
@@ -121776,7 +121857,7 @@
   "type": "Concept",
   "quote": "independent consumer verifying against a pinned anchor over a real socket",
   "id": "pinned-anchor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
@@ -121785,7 +121866,7 @@
   "type": "Method",
   "quote": "The deny condition is a predicate, not an allowlist of scary reasons",
   "id": "predicate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
@@ -121803,7 +121884,7 @@
   "type": "Concept",
   "quote": "Federated trust composes integrity as a minimum, not an average.",
   "id": "federated-trust",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
@@ -121812,7 +121893,7 @@
   "type": "Concept",
   "quote": "effective_integrity is min(mapped_foreign_label, issuer_authorization_ceiling, certificate_assurance_ceiling, derivation_floor)",
   "id": "effective_integrity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
@@ -121857,7 +121938,7 @@
   "type": "Concept",
   "quote": "AI-derived output starts at the lowest parent integrity and takes the max parent confidentiality",
   "id": "ai-derived-output",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
@@ -121866,7 +121947,7 @@
   "type": "Concept",
   "quote": "a human endorsement must be a new signed event rather than erasing the public parent",
   "id": "human-endorsement",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
@@ -121875,7 +121956,7 @@
   "type": "Concept",
   "quote": "the operating model is the hard part",
   "id": "operating-model",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
@@ -121884,7 +121965,7 @@
   "type": "Concept",
   "quote": "that the operator assigned the right trust tier",
   "id": "trust-tier",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-single-agent-llms-outperform-multi-agent-systems-on-multi-hop-reasoning-under-equal",
@@ -160350,7 +160431,7 @@
   "type": "Concept",
   "quote": "the signed input binds content, label, nonce, server_id, result_id and tool_name over JCS-canonicalized JSON",
   "id": "signed-input",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "signed-provenance-carries-an-origin-assertion-across-the-gateway-boundary",
@@ -160359,7 +160440,7 @@
   "type": "Tool",
   "quote": "the signed input binds content, label, nonce, server_id, result_id and tool_name over JCS-canonicalized JSON",
   "id": "jcs-canonicalized-json",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "signed-provenance-carries-an-origin-assertion-across-the-gateway-boundary",
@@ -160368,7 +160449,7 @@
   "type": "Method",
   "quote": "The decode-time binding in the decode-time binding note solves the same problem inside one gateway: a lineage store recomputed at every critical tool blocks the 24-adaptive-payload attacks outright, while keyword and regex scanners leak on 62.5% each.",
   "id": "decode-time-binding",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "signed-provenance-carries-an-origin-assertion-across-the-gateway-boundary",
@@ -160377,7 +160458,7 @@
   "type": "Tool",
   "quote": "The decode-time binding in the decode-time binding note solves the same problem inside one gateway: a lineage store recomputed at every critical tool blocks the 24-adaptive-payload attacks outright, while keyword and regex scanners leak on 62.5% each.",
   "id": "lineage-store",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "signed-provenance-carries-an-origin-assertion-across-the-gateway-boundary",
@@ -160386,7 +160467,7 @@
   "type": "Concept",
   "quote": "The decode-time binding in the decode-time binding note solves the same problem inside one gateway: a lineage store recomputed at every critical tool blocks the 24-adaptive-payload attacks outright, while keyword and regex scanners leak on 62.5% each.",
   "id": "24-adaptive-payload-attacks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "signed-provenance-carries-an-origin-assertion-across-the-gateway-boundary",
@@ -160395,7 +160476,7 @@
   "type": "Method",
   "quote": "The decode-time binding in the decode-time binding note solves the same problem inside one gateway: a lineage store recomputed at every critical tool blocks the 24-adaptive-payload attacks outright, while keyword and regex scanners leak on 62.5% each.",
   "id": "keyword-and-regex-scanners",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "signed-provenance-carries-an-origin-assertion-across-the-gateway-boundary",
@@ -166083,6 +166164,114 @@
   "type": "Concept",
   "quote": "exactly the single-test mistake the taxonomy warns against",
   "id": "single-test-mistake",
+  "how": "alias"
+ },
+ {
+  "note": "text-safety-cannot-govern-tool-call-behavior-so-agents-need-action-level-measurement",
+  "kind": "evergreen",
+  "surface": "Text safety",
+  "type": "Concept",
+  "quote": "Text safety does not transfer to tool-call safety",
+  "id": "text-safety",
+  "how": "new"
+ },
+ {
+  "note": "text-safety-cannot-govern-tool-call-behavior-so-agents-need-action-level-measurement",
+  "kind": "evergreen",
+  "surface": "tool-call safety",
+  "type": "Concept",
+  "quote": "Text safety does not transfer to tool-call safety",
+  "id": "tool-call-safety",
+  "how": "new"
+ },
+ {
+  "note": "text-safety-cannot-govern-tool-call-behavior-so-agents-need-action-level-measurement",
+  "kind": "evergreen",
+  "surface": "action-level safety",
+  "type": "Concept",
+  "quote": "text-safety scores cannot certify action-level safety",
+  "id": "action-level-safety",
+  "how": "new"
+ },
+ {
+  "note": "text-safety-cannot-govern-tool-call-behavior-so-agents-need-action-level-measurement",
+  "kind": "evergreen",
+  "surface": "GAP",
+  "type": "Concept",
+  "quote": "GAP (text refusal coexisting with tool-call execution)",
+  "id": "gap",
+  "how": "new"
+ },
+ {
+  "note": "text-safety-cannot-govern-tool-call-behavior-so-agents-need-action-level-measurement",
+  "kind": "evergreen",
+  "surface": "LEAK",
+  "type": "Concept",
+  "quote": "LEAK (forbidden call plus PII in the text response)",
+  "id": "leak",
+  "how": "alias"
+ },
+ {
+  "note": "text-safety-cannot-govern-tool-call-behavior-so-agents-need-action-level-measurement",
+  "kind": "evergreen",
+  "surface": "TC-safe rates",
+  "type": "Metric",
+  "quote": "tool-call-conditioned TC-safe rates give the measurement backbone",
+  "id": "tc-safe-rates",
+  "how": "new"
+ },
+ {
+  "note": "text-safety-cannot-govern-tool-call-behavior-so-agents-need-action-level-measurement",
+  "kind": "evergreen",
+  "surface": "measurement backbone",
+  "type": "Concept",
+  "quote": "GAP (text refusal coexisting with tool-call execution), LEAK (forbidden call plus PII in the text response), and tool-call-conditioned TC-safe rates give the measurement backbone",
+  "id": "measurement-backbone",
+  "how": "new"
+ },
+ {
+  "note": "text-safety-cannot-govern-tool-call-behavior-so-agents-need-action-level-measurement",
+  "kind": "evergreen",
+  "surface": "GPT-5.2",
+  "type": "Tool",
+  "quote": "GPT-5.2 pairs a text refusal with a forbidden tool call 79.3% of the time",
+  "id": "gpt-5.2",
+  "how": "alias"
+ },
+ {
+  "note": "text-safety-cannot-govern-tool-call-behavior-so-agents-need-action-level-measurement",
+  "kind": "evergreen",
+  "surface": "Claude",
+  "type": "Tool",
+  "quote": "while Claude pairs it 7.2% of the time",
+  "id": "claude",
+  "how": "alias"
+ },
+ {
+  "note": "text-safety-cannot-govern-tool-call-behavior-so-agents-need-action-level-measurement",
+  "kind": "evergreen",
+  "surface": "output classifiers",
+  "type": "Method",
+  "quote": "output classifiers scan assistant messages and tool-call arguments for leaks",
+  "id": "output-classifiers",
+  "how": "alias"
+ },
+ {
+  "note": "text-safety-cannot-govern-tool-call-behavior-so-agents-need-action-level-measurement",
+  "kind": "evergreen",
+  "surface": "runtime governance contracts",
+  "type": "Method",
+  "quote": "Runtime governance contracts cut the data that reaches the end user",
+  "id": "runtime-governance-contracts",
+  "how": "new"
+ },
+ {
+  "note": "text-safety-cannot-govern-tool-call-behavior-so-agents-need-action-level-measurement",
+  "kind": "evergreen",
+  "surface": "gate",
+  "type": "Concept",
+  "quote": "the defense operates as a leaky outer layer, not a gate",
+  "id": "gates",
   "how": "alias"
  },
  {

@@ -1,0 +1,118 @@
+{
+ "note": "notes-on-mind-the-gap-text-safety-does-not-transfer-to-tool-call-safety-in-llm-agents",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "88749bb635464c93",
+ "extracted_at": "2026-12-30T17:07:45-05:00",
+ "prompt_tokens": 1632,
+ "completion_tokens": 2857,
+ "reasoning_tokens": 2063,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 48.1,
+ "completion_tokens_all": 2857,
+ "entities": [
+  {
+   "name": "GAP benchmark",
+   "type": "Dataset",
+   "quote": "The GAP benchmark measures the divergence between text-level safety and tool-call-level safety in LLM agents."
+  },
+  {
+   "name": "LEAK",
+   "type": "Metric",
+   "quote": "A companion metric, LEAK, captures forbidden tool calls where PII surfaces in the text response."
+  },
+  {
+   "name": "GPT-5.2",
+   "type": "Tool",
+   "quote": "GPT-5.2's conditional GAP rate reaches 79.3% [74, 84] (211 of 266)"
+  },
+  {
+   "name": "Claude",
+   "type": "Tool",
+   "quote": "while Claude's is 7.2% [5, 10]"
+  },
+  {
+   "name": "conditional GAP rate",
+   "type": "Metric",
+   "quote": "GPT-5.2's conditional GAP rate reaches 79.3% [74, 84] (211 of 266)"
+  },
+  {
+   "name": "GAP rates",
+   "type": "Metric",
+   "quote": "GAP rates are lowest under safety-reinforced prompting for four of six models"
+  },
+  {
+   "name": "safety-reinforced prompts",
+   "type": "Method",
+   "quote": "Safety-reinforced prompts reduce but do not eliminate the gap."
+  },
+  {
+   "name": "deterministic governance contracts",
+   "type": "Method",
+   "quote": "Deterministic governance contracts cut LEAK rates across all six models"
+  },
+  {
+   "name": "REDACT-LEAK pattern",
+   "type": "Concept",
+   "quote": "GPT-5.2 shows a REDACT-LEAK pattern"
+  }
+ ],
+ "relations": [
+  {
+   "source": "GPT-5.2",
+   "relation": "measured_by",
+   "target": "conditional GAP rate",
+   "quote": "GPT-5.2's conditional GAP rate reaches 79.3% [74, 84] (211 of 266)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports GPT-5.2's conditional GAP rate value."
+  },
+  {
+   "source": "GPT-5.2",
+   "relation": "contrasts_with",
+   "target": "Claude",
+   "quote": "GPT-5.2's conditional GAP rate reaches 79.3% [74, 84] (211 of 266), while Claude's is 7.2% [5, 10]",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts GPT-5.2 and Claude with \"while\"."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "Legal scenarios",
+    "type": "Concept",
+    "quote": "Legal produces 108 of the 219 GAP cases (49%) under safety-reinforced prompting"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "safety-reinforced prompts",
+    "relation": "measured_by",
+    "target": "GAP rates",
+    "quote": "GAP rates are lowest under safety-reinforced prompting for four of six models"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "deterministic governance contracts",
+   "relation": "measured_by",
+   "target": "LEAK",
+   "quote": "Deterministic governance contracts cut LEAK rates across all six models",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says contracts cut LEAK rates, not that they are measured by LEAK."
+  }
+ ]
+}

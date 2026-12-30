@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-mind-the-gap-text-safety-does-not-transfer-to-tool-call-safety-in-llm-agents",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 964,
+ "completion_tokens": 1222,
+ "reasoning_tokens": 1087,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 29.5,
+ "completion_tokens_all": 1222,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "GPT-5.2",
+   "relation": "measured_by",
+   "target": "conditional GAP rate",
+   "verdict": "supported",
+   "reason": "Quote reports GPT-5.2's conditional GAP rate value."
+  },
+  {
+   "id": 1,
+   "source": "deterministic governance contracts",
+   "relation": "measured_by",
+   "target": "LEAK",
+   "verdict": "wrong_type",
+   "reason": "Quote says contracts cut LEAK rates, not that they are measured by LEAK."
+  },
+  {
+   "id": 2,
+   "source": "GPT-5.2",
+   "relation": "contrasts_with",
+   "target": "Claude",
+   "verdict": "supported",
+   "reason": "Quote contrasts GPT-5.2 and Claude with \"while\"."
+  }
+ ]
+}

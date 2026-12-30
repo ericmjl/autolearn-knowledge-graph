@@ -69280,6 +69280,90 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "gap-benchmark": {
+   "name": "GAP benchmark",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "leak": {
+   "name": "LEAK",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "conditional-gap-rate": {
+   "name": "conditional GAP rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gap-rates": {
+   "name": "GAP rates",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "safety-reinforced-prompts": {
+   "name": "safety-reinforced prompts",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "deterministic-governance-contracts": {
+   "name": "deterministic governance contracts",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "redact-leak-pattern": {
+   "name": "REDACT-LEAK pattern",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "text-safety": {
+   "name": "Text safety",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tool-call-safety": {
+   "name": "tool-call safety",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "action-level-safety": {
+   "name": "action-level safety",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gap": {
+   "name": "GAP",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tc-safe-rates": {
+   "name": "TC-safe rates",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "measurement-backbone": {
+   "name": "measurement backbone",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "runtime-governance-contracts": {
+   "name": "runtime governance contracts",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -107945,6 +108029,86 @@
    "string": 0.75,
    "cosine": 0.893,
    "note": "signed-provenance-carries-an-origin-assertion-across-the-gateway-boundary",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "GAP benchmark",
+   "b": "GIA benchmarks",
+   "b_id": "gia-benchmarks",
+   "string": 0.923,
+   "cosine": 0.781,
+   "note": "notes-on-mind-the-gap-text-safety-does-not-transfer-to-tool-call-safety-in-llm-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "LEAK",
+   "b": "peak",
+   "b_id": "peak",
+   "string": 0.75,
+   "cosine": 0.666,
+   "note": "notes-on-mind-the-gap-text-safety-does-not-transfer-to-tool-call-safety-in-llm-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "conditional GAP rate",
+   "b": "Conditional Cordon Rate",
+   "b_id": "conditional-cordon-rate",
+   "string": 0.791,
+   "cosine": 0.812,
+   "note": "notes-on-mind-the-gap-text-safety-does-not-transfer-to-tool-call-safety-in-llm-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Text safety",
+   "b": "content safety",
+   "b_id": "content-safety",
+   "string": 0.8,
+   "cosine": 0.834,
+   "note": "text-safety-cannot-govern-tool-call-behavior-so-agents-need-action-level-measurement",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "tool-call safety",
+   "b": "tool-call arguments",
+   "b_id": "tool-call-arguments",
+   "string": 0.765,
+   "cosine": 0.802,
+   "note": "text-safety-cannot-govern-tool-call-behavior-so-agents-need-action-level-measurement",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "GAP",
+   "b": "GRASP",
+   "b_id": "grasp",
+   "string": 0.75,
+   "cosine": 0.671,
+   "note": "text-safety-cannot-govern-tool-call-behavior-so-agents-need-action-level-measurement",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "measurement backbone",
+   "b": "Measurement stack",
+   "b_id": "measurement-stack",
+   "string": 0.811,
+   "cosine": 0.773,
+   "note": "text-safety-cannot-govern-tool-call-behavior-so-agents-need-action-level-measurement",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "runtime governance contracts",
+   "b": "deterministic governance contracts",
+   "b_id": "deterministic-governance-contracts",
+   "string": 0.8,
+   "cosine": 0.801,
+   "note": "text-safety-cannot-govern-tool-call-behavior-so-agents-need-action-level-measurement",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

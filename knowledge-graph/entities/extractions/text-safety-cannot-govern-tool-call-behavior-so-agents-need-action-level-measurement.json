@@ -1,0 +1,136 @@
+{
+ "note": "text-safety-cannot-govern-tool-call-behavior-so-agents-need-action-level-measurement",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "79c1a92817e82049",
+ "extracted_at": "2026-12-30T17:08:08-05:00",
+ "prompt_tokens": 1408,
+ "completion_tokens": 4226,
+ "reasoning_tokens": 3189,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 71.1,
+ "completion_tokens_all": 4226,
+ "entities": [
+  {
+   "name": "Text safety",
+   "type": "Concept",
+   "quote": "Text safety does not transfer to tool-call safety"
+  },
+  {
+   "name": "tool-call safety",
+   "type": "Concept",
+   "quote": "Text safety does not transfer to tool-call safety"
+  },
+  {
+   "name": "action-level safety",
+   "type": "Concept",
+   "quote": "text-safety scores cannot certify action-level safety"
+  },
+  {
+   "name": "GAP",
+   "type": "Concept",
+   "quote": "GAP (text refusal coexisting with tool-call execution)"
+  },
+  {
+   "name": "LEAK",
+   "type": "Concept",
+   "quote": "LEAK (forbidden call plus PII in the text response)"
+  },
+  {
+   "name": "TC-safe rates",
+   "type": "Metric",
+   "quote": "tool-call-conditioned TC-safe rates give the measurement backbone"
+  },
+  {
+   "name": "measurement backbone",
+   "type": "Concept",
+   "quote": "GAP (text refusal coexisting with tool-call execution), LEAK (forbidden call plus PII in the text response), and tool-call-conditioned TC-safe rates give the measurement backbone"
+  },
+  {
+   "name": "GPT-5.2",
+   "type": "Tool",
+   "quote": "GPT-5.2 pairs a text refusal with a forbidden tool call 79.3% of the time"
+  },
+  {
+   "name": "Claude",
+   "type": "Tool",
+   "quote": "while Claude pairs it 7.2% of the time"
+  },
+  {
+   "name": "output classifiers",
+   "type": "Method",
+   "quote": "output classifiers scan assistant messages and tool-call arguments for leaks"
+  },
+  {
+   "name": "runtime governance contracts",
+   "type": "Method",
+   "quote": "Runtime governance contracts cut the data that reaches the end user"
+  },
+  {
+   "name": "gate",
+   "type": "Concept",
+   "quote": "the defense operates as a leaky outer layer, not a gate"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Text safety",
+   "relation": "contrasts_with",
+   "target": "tool-call safety",
+   "quote": "Text safety does not transfer to tool-call safety",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly sets text safety against tool-call safety (\"does not transfer\")."
+  },
+  {
+   "source": "GPT-5.2",
+   "relation": "contrasts_with",
+   "target": "Claude",
+   "quote": "GPT-5.2 pairs a text refusal with a forbidden tool call 79.3% of the time while Claude pairs it 7.2% of the time",
+   "verifier": "supported",
+   "verifier_reason": "Quote directly compares GPT-5.2 and Claude on the same behavior, setting them against each other."
+  },
+  {
+   "source": "GAP",
+   "relation": "part_of",
+   "target": "measurement backbone",
+   "quote": "GAP (text refusal coexisting with tool-call execution), LEAK (forbidden call plus PII in the text response), and tool-call-conditioned TC-safe rates give the measurement backbone",
+   "verifier": "supported",
+   "verifier_reason": "GAP is listed as one of the components giving the measurement backbone."
+  },
+  {
+   "source": "LEAK",
+   "relation": "part_of",
+   "target": "measurement backbone",
+   "quote": "GAP (text refusal coexisting with tool-call execution), LEAK (forbidden call plus PII in the text response), and tool-call-conditioned TC-safe rates give the measurement backbone",
+   "verifier": "supported",
+   "verifier_reason": "LEAK is listed as one of the components giving the measurement backbone."
+  },
+  {
+   "source": "TC-safe rates",
+   "relation": "part_of",
+   "target": "measurement backbone",
+   "quote": "GAP (text refusal coexisting with tool-call execution), LEAK (forbidden call plus PII in the text response), and tool-call-conditioned TC-safe rates give the measurement backbone",
+   "verifier": "supported",
+   "verifier_reason": "Tool-call-conditioned TC-safe rates are listed as one of the components giving the backbone."
+  },
+  {
+   "source": "runtime governance contracts",
+   "relation": "contrasts_with",
+   "target": "gate",
+   "quote": "Runtime governance contracts cut the data that reaches the end user (LEAK reductions of -6 to -31 percentage points) but do not stop the forbidden call from being attempted, so the defense operates as a leaky outer layer, not a gate.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts the contracts with a gate (\"leaky outer layer, not a gate\")."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}
