@@ -49407,6 +49407,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/trajectory-memory-fails-without-event-and-strategy-layers.md"
+    },
+    {
+      "id": "raw-how-to-measure-ai-performance-in-software-engineering",
+      "type": "RawArticle",
+      "label": "How to measure AI performance in software engineering",
+      "title": "How to measure AI performance in software engineering",
+      "url": "https://getdx.com/blog/measure-ai-impact/",
+      "hash_sha256": "f22d8bce5e43e04d",
+      "fetched_at": "2026-12-30T17:01:08Z",
+      "fetch_status": "ok",
+      "domain": "getdx.com",
+      "path": "raw/how-to-measure-ai-performance-in-software-engineering.md",
+      "created_at": "2026-12-30T17:07:03Z"
+    },
+    {
+      "id": "notes-on-how-to-measure-ai-performance-in-software-engineering",
+      "type": "SourceNote",
+      "label": "Notes on: How to measure AI performance in software engineering",
+      "title": "Notes on: How to measure AI performance in software engineering",
+      "raw": "how-to-measure-ai-performance-in-software-engineering",
+      "url": "https://getdx.com/blog/measure-ai-impact/",
+      "created_at": "2026-12-30T17:01:57Z",
+      "updated_at": "2026-12-30T17:01:57Z",
+      "path": "source-notes/notes-on-how-to-measure-ai-performance-in-software-engineering.md"
+    },
+    {
+      "id": "realized-value-in-ai-assisted-work-needs-three-layers-not-a-speed-report",
+      "type": "EvergreenNote",
+      "label": "Realized value in AI-assisted work needs three layers, not a speed report",
+      "title": "Realized value in AI-assisted work needs three layers, not a speed report",
+      "slug": "realized-value-in-ai-assisted-work-needs-three-layers-not-a-speed-report",
+      "inputs": [
+        "notes-on-how-to-measure-ai-performance-in-software-engineering",
+        "surveys-overstate-ai-productivity-because-they-measure-speed-not-value"
+      ],
+      "provenance_urls": [
+        "https://getdx.com/blog/measure-ai-impact/",
+        "https://metr.org/blog/2026-05-11-ai-usage-survey/",
+        "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/",
+        "https://www.anthropic.com/research/AI-assistance-coding-skills",
+        "https://larsfaye.com/articles/agentic-coding-is-a-trap",
+        "https://x.com/karpathy/status/2015883857489522876"
+      ],
+      "created_at": "2026-12-30T17:05:51Z",
+      "updated_at": "2026-12-30T17:05:51Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/realized-value-in-ai-assisted-work-needs-three-layers-not-a-speed-report.md"
     }
   ],
   "edges": [
@@ -76153,6 +76202,41 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-longmemeval-v2-evaluating-long-term-agent-memory-toward-experienced-colleagues",
+      "target": "agent-memory",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-longmemeval-v2-evaluating-long-term-agent-memory-toward-experienced-colleagues",
+      "target": "agent-trajectories",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-longmemeval-v2-evaluating-long-term-agent-memory-toward-experienced-colleagues",
+      "target": "coding-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "trajectory-memory-fails-without-event-and-strategy-layers",
+      "target": "agent-memory",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "trajectory-memory-fails-without-event-and-strategy-layers",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -78096,6 +78180,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-how-to-measure-ai-agent-cost-per-workflow-first-deploy",
       "target": "raw-how-to-measure-ai-agent-cost-per-workflow-first-deploy"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-how-to-measure-ai-performance-in-software-engineering",
+      "target": "raw-how-to-measure-ai-performance-in-software-engineering"
     },
     {
       "type": "SUMMARIZES",
@@ -88691,6 +88780,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "realized-value-in-ai-assisted-work-needs-three-layers-not-a-speed-report",
+      "target": "notes-on-how-to-measure-ai-performance-in-software-engineering"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "realized-value-in-ai-assisted-work-needs-three-layers-not-a-speed-report",
+      "target": "surveys-overstate-ai-productivity-because-they-measure-speed-not-value"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "reasoning-safeguards-are-per-call-boundary-checks-not-class-level-invariants",
       "target": "notes-on-reasoning-models-openai-api"
     },
@@ -91714,41 +91813,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-longmemeval-v2-evaluating-long-term-agent-memory-toward-experienced-colleagues",
-      "target": "agent-memory",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-longmemeval-v2-evaluating-long-term-agent-memory-toward-experienced-colleagues",
-      "target": "agent-trajectories",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-longmemeval-v2-evaluating-long-term-agent-memory-toward-experienced-colleagues",
-      "target": "coding-agents",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "trajectory-memory-fails-without-event-and-strategy-layers",
-      "target": "agent-memory",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "trajectory-memory-fails-without-event-and-strategy-layers",
-      "target": "context-window",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }

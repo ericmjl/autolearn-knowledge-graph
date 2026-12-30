@@ -419,6 +419,7 @@
 - [[notes-on-what-is-rlvr-verifiable-rewards-explained-vencur|What is RLVR? Verifiable rewards explained | Vencur]]
 - [[notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems|Causal Judge Evaluation: Calibrated Surrogate Metrics for LLM Systems]]
 - [[notes-on-citations-were-not-enough-for-safety-critical-requirements-rag-konstantin-tarandevich|Citations Were Not Enough for Safety-Critical Requirements RAG | Konstantin Tarandevich]]
+- [[notes-on-how-to-measure-ai-performance-in-software-engineering|How to measure AI performance in software engineering]]
 
 ## Notes
 
@@ -871,6 +872,7 @@
 - [[oracle-label-budgets-follow-the-square-root-law-not-a-fixed-quota|Oracle label budgets follow the square-root law, not a fixed quota]]
 - [[safety-critical-sufficiency-gates-are-proved-by-refusal-behavior-not-citations|Safety-critical sufficiency gates are proved by refusal behavior, not citations]]
 - [[unresolved-wiki-contradictions-close-through-exact-human-approved-diffs-and-regression|Unresolved wiki contradictions close through exact human-approved diffs and regression lint]]
+- [[realized-value-in-ai-assisted-work-needs-three-layers-not-a-speed-report|Realized value in AI-assisted work needs three layers, not a speed report]]
 
 ## Open questions
 
