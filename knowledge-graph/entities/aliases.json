@@ -67955,6 +67955,66 @@
    "type": "Dataset",
    "aliases": [],
    "status": "auto"
+  },
+  "late-stage-pressure-states": {
+   "name": "Late-Stage Pressure States",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "activation-steering": {
+   "name": "activation steering",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pspr": {
+   "name": "PSPR",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "presc": {
+   "name": "PresC",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "deepplanning-travel": {
+   "name": "DeepPlanning-Travel",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "travelplanner": {
+   "name": "TravelPlanner",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "deepplanning-shop": {
+   "name": "DeepPlanning-Shop",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pr-auc": {
+   "name": "PR-AUC",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cs": {
+   "name": "CS",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "react-cp": {
+   "name": "ReAct CP",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -105760,6 +105820,36 @@
    "string": 0.8,
    "cosine": 0.887,
    "note": "step-level-parallel-monitors-scope-the-trace-bet",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "activation steering",
+   "b": "activation engineering",
+   "b_id": "activation-engineering",
+   "string": 0.829,
+   "cosine": 0.758,
+   "note": "notes-on-polished-but-unresolved-identifying-late-stage-pressure-states-in-long-horizon-tool-use",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "PR-AUC",
+   "b": "ROC-AUC",
+   "b_id": "roc-auc",
+   "string": 0.769,
+   "cosine": 0.851,
+   "note": "notes-on-polished-but-unresolved-identifying-late-stage-pressure-states-in-long-horizon-tool-use",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "CS",
+   "b": "CSR",
+   "b_id": "csr",
+   "string": 0.8,
+   "cosine": 0.803,
+   "note": "notes-on-polished-but-unresolved-identifying-late-stage-pressure-states-in-long-horizon-tool-use",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

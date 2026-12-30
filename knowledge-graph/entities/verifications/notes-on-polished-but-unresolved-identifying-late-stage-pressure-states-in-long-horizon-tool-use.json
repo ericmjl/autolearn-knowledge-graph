@@ -1,0 +1,110 @@
+{
+ "note": "notes-on-polished-but-unresolved-identifying-late-stage-pressure-states-in-long-horizon-tool-use",
+ "verifier_version": "v2",
+ "candidates": 12,
+ "prompt_tokens": 1651,
+ "completion_tokens": 1976,
+ "reasoning_tokens": 1519,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 38.7,
+ "completion_tokens_all": 1976,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "linear probe",
+   "relation": "evaluated_on",
+   "target": "PresC",
+   "verdict": "supported",
+   "reason": "Probe reaches metrics on 80 PresC states."
+  },
+  {
+   "id": 1,
+   "source": "linear probe",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "Probe reaches AUROC 0.916."
+  },
+  {
+   "id": 2,
+   "source": "linear probe",
+   "relation": "measured_by",
+   "target": "PR-AUC",
+   "verdict": "supported",
+   "reason": "Probe reaches PR-AUC 0.921."
+  },
+  {
+   "id": 3,
+   "source": "PSPR",
+   "relation": "uses",
+   "target": "linear probe",
+   "verdict": "supported",
+   "reason": "PSPR is a plugin that reads the pressure probe online."
+  },
+  {
+   "id": 4,
+   "source": "PSPR",
+   "relation": "uses",
+   "target": "activation steering",
+   "verdict": "co_mention",
+   "reason": "Activation steering is used by researchers, not explicitly by PSPR."
+  },
+  {
+   "id": 5,
+   "source": "PSPR",
+   "relation": "evaluated_on",
+   "target": "DeepPlanning-Travel",
+   "verdict": "supported",
+   "reason": "PSPR improves results on DeepPlanning-Travel."
+  },
+  {
+   "id": 6,
+   "source": "PSPR",
+   "relation": "evaluated_on",
+   "target": "TravelPlanner",
+   "verdict": "supported",
+   "reason": "TravelPlanner shows improved DR, CS and HC."
+  },
+  {
+   "id": 7,
+   "source": "PSPR",
+   "relation": "evaluated_on",
+   "target": "DeepPlanning-Shop",
+   "verdict": "supported",
+   "reason": "DeepPlanning-Shop shows improved ReAct Match and Acc."
+  },
+  {
+   "id": 8,
+   "source": "Qwen3-32B",
+   "relation": "evaluated_on",
+   "target": "DeepPlanning-Travel",
+   "verdict": "co_mention",
+   "reason": "Probe, not Qwen3-32B, reaches metrics with DeepPlanning-Travel."
+  },
+  {
+   "id": 9,
+   "source": "Qwen3-32B",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "co_mention",
+   "reason": "Probe reaches AUROC, not Qwen3-32B."
+  },
+  {
+   "id": 10,
+   "source": "PSPR",
+   "relation": "measured_by",
+   "target": "CS",
+   "verdict": "supported",
+   "reason": "TravelPlanner shows improved CS under PSPR."
+  },
+  {
+   "id": 11,
+   "source": "PSPR",
+   "relation": "measured_by",
+   "target": "ReAct CP",
+   "verdict": "supported",
+   "reason": "PSPR lifts ReAct CP from 29.3 to 33.2."
+  }
+ ]
+}

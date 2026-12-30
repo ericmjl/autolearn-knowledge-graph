@@ -1,0 +1,187 @@
+{
+ "note": "notes-on-polished-but-unresolved-identifying-late-stage-pressure-states-in-long-horizon-tool-use",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "fb4f6e5075762901",
+ "extracted_at": "2026-12-30T02:11:40-05:00",
+ "prompt_tokens": 1785,
+ "completion_tokens": 7260,
+ "reasoning_tokens": 5598,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 186.9,
+ "completion_tokens_all": 7260,
+ "entities": [
+  {
+   "name": "linear probe",
+   "type": "Method",
+   "quote": "They train a linear probe that separates pressure states from healthy commits and productive continuations at action boundaries"
+  },
+  {
+   "name": "activation steering",
+   "type": "Method",
+   "quote": "then use activation steering along the pressure direction and context interventions to relieve it"
+  },
+  {
+   "name": "PSPR",
+   "type": "Tool",
+   "quote": "build PSPR, a plugin that reads the pressure probe online"
+  },
+  {
+   "name": "PresC",
+   "type": "Dataset",
+   "quote": "on 80 PresC vs 80 low-pressure states"
+  },
+  {
+   "name": "DeepPlanning-Travel",
+   "type": "Dataset",
+   "quote": "On Qwen3-32B with DeepPlanning-Travel the probe reaches 0.841 AUROC"
+  },
+  {
+   "name": "TravelPlanner",
+   "type": "Dataset",
+   "quote": "on TravelPlanner with Qwen3-14B it reaches 0.921 AUROC"
+  },
+  {
+   "name": "DeepPlanning-Shop",
+   "type": "Dataset",
+   "quote": "on DeepPlanning-Shop, ReAct Match rises from 65.9 to 68.0"
+  },
+  {
+   "name": "Qwen3-32B",
+   "type": "Tool",
+   "quote": "On Qwen3-32B with DeepPlanning-Travel the probe reaches 0.841 AUROC"
+  },
+  {
+   "name": "AUROC",
+   "type": "Metric",
+   "quote": "reaches AUROC 0.916 and PR-AUC 0.921"
+  },
+  {
+   "name": "PR-AUC",
+   "type": "Metric",
+   "quote": "reaches AUROC 0.916 and PR-AUC 0.921"
+  },
+  {
+   "name": "CS",
+   "type": "Metric",
+   "quote": "TravelPlanner shows improved DR and CS and HC"
+  },
+  {
+   "name": "ReAct CP",
+   "type": "Metric",
+   "quote": "ReAct CP from 29.3 to 33.2"
+  }
+ ],
+ "relations": [
+  {
+   "source": "linear probe",
+   "relation": "evaluated_on",
+   "target": "PresC",
+   "quote": "A linear probe on first-token hidden states at action boundaries reaches AUROC 0.916 and PR-AUC 0.921 on 80 PresC vs 80 low-pressure states",
+   "verifier": "supported",
+   "verifier_reason": "Probe reaches metrics on 80 PresC states."
+  },
+  {
+   "source": "linear probe",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "A linear probe on first-token hidden states at action boundaries reaches AUROC 0.916 and PR-AUC 0.921 on 80 PresC vs 80 low-pressure states",
+   "verifier": "supported",
+   "verifier_reason": "Probe reaches AUROC 0.916."
+  },
+  {
+   "source": "linear probe",
+   "relation": "measured_by",
+   "target": "PR-AUC",
+   "quote": "A linear probe on first-token hidden states at action boundaries reaches AUROC 0.916 and PR-AUC 0.921 on 80 PresC vs 80 low-pressure states",
+   "verifier": "supported",
+   "verifier_reason": "Probe reaches PR-AUC 0.921."
+  },
+  {
+   "source": "PSPR",
+   "relation": "uses",
+   "target": "linear probe",
+   "quote": "They train a linear probe that separates pressure states from healthy commits and productive continuations at action boundaries, then use activation steering along the pressure direction and context interventions to relieve it, and build PSPR, a plugin that reads the pressure probe online",
+   "verifier": "supported",
+   "verifier_reason": "PSPR is a plugin that reads the pressure probe online.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "PSPR",
+   "relation": "evaluated_on",
+   "target": "DeepPlanning-Travel",
+   "quote": "PSPR improves results on DeepPlanning-Travel and generalizes.",
+   "verifier": "supported",
+   "verifier_reason": "PSPR improves results on DeepPlanning-Travel."
+  },
+  {
+   "source": "PSPR",
+   "relation": "evaluated_on",
+   "target": "TravelPlanner",
+   "quote": "PSPR improves results on DeepPlanning-Travel and generalizes. On Qwen3-32B PSPR lifts CoT CP from 25.2 to 28.1 and ReAct CP from 29.3 to 33.2; on DeepPlanning-Shop, ReAct Match rises from 65.9 to 68.0 and Acc from 19.0 to 23.0; TravelPlanner shows improved DR and CS and HC.",
+   "verifier": "supported",
+   "verifier_reason": "TravelPlanner shows improved DR, CS and HC."
+  },
+  {
+   "source": "PSPR",
+   "relation": "evaluated_on",
+   "target": "DeepPlanning-Shop",
+   "quote": "PSPR improves results on DeepPlanning-Travel and generalizes. On Qwen3-32B PSPR lifts CoT CP from 25.2 to 28.1 and ReAct CP from 29.3 to 33.2; on DeepPlanning-Shop, ReAct Match rises from 65.9 to 68.0 and Acc from 19.0 to 23.0; TravelPlanner shows improved DR and CS and HC.",
+   "verifier": "supported",
+   "verifier_reason": "DeepPlanning-Shop shows improved ReAct Match and Acc."
+  },
+  {
+   "source": "PSPR",
+   "relation": "measured_by",
+   "target": "CS",
+   "quote": "PSPR improves results on DeepPlanning-Travel and generalizes. On Qwen3-32B PSPR lifts CoT CP from 25.2 to 28.1 and ReAct CP from 29.3 to 33.2; on DeepPlanning-Shop, ReAct Match rises from 65.9 to 68.0 and Acc from 19.0 to 23.0; TravelPlanner shows improved DR and CS and HC.",
+   "verifier": "supported",
+   "verifier_reason": "TravelPlanner shows improved CS under PSPR."
+  },
+  {
+   "source": "PSPR",
+   "relation": "measured_by",
+   "target": "ReAct CP",
+   "quote": "On Qwen3-32B PSPR lifts CoT CP from 25.2 to 28.1 and ReAct CP from 29.3 to 33.2",
+   "verifier": "supported",
+   "verifier_reason": "PSPR lifts ReAct CP from 29.3 to 33.2."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 12
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "PSPR",
+   "relation": "uses",
+   "target": "activation steering",
+   "quote": "then use activation steering along the pressure direction and context interventions to relieve it, and build PSPR, a plugin that reads the pressure probe online",
+   "verifier": "co_mention",
+   "verifier_reason": "Activation steering is used by researchers, not explicitly by PSPR."
+  },
+  {
+   "source": "Qwen3-32B",
+   "relation": "evaluated_on",
+   "target": "DeepPlanning-Travel",
+   "quote": "On Qwen3-32B with DeepPlanning-Travel the probe reaches 0.841 AUROC and 0.823 PR-AUC",
+   "verifier": "co_mention",
+   "verifier_reason": "Probe, not Qwen3-32B, reaches metrics with DeepPlanning-Travel."
+  },
+  {
+   "source": "Qwen3-32B",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "On Qwen3-32B with DeepPlanning-Travel the probe reaches 0.841 AUROC and 0.823 PR-AUC",
+   "verifier": "co_mention",
+   "verifier_reason": "Probe reaches AUROC, not Qwen3-32B."
+  }
+ ]
+}

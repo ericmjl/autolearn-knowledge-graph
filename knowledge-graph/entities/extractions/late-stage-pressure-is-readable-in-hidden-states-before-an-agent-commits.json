@@ -1,0 +1,35 @@
+{
+ "note": "late-stage-pressure-is-readable-in-hidden-states-before-an-agent-commits",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "c2f3cb1d444b44dd",
+ "extracted_at": "2026-12-30T02:19:11-05:00",
+ "seconds": 626.0,
+ "chunks": 2,
+ "chunk_errors": [
+  {
+   "chunk": 0,
+   "error": "Expecting value: line 1 column 1 (char 0)"
+  }
+ ],
+ "completion_tokens_all": 24899,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Late-Stage Pressure States",
+   "type": "Concept",
+   "quote": "Polished but Unresolved: Identifying Late-Stage Pressure States in Long-Horizon Tool-Use Agents"
+  }
+ ],
+ "relations": [],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 1,
+  "relations": 0
+ },
+ "rejected_by_verifier": []
+}

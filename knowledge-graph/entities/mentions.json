@@ -40995,6 +40995,15 @@
   "how": "alias"
  },
  {
+  "note": "late-stage-pressure-is-readable-in-hidden-states-before-an-agent-commits",
+  "kind": "evergreen",
+  "surface": "Late-Stage Pressure States",
+  "type": "Concept",
+  "quote": "Polished but Unresolved: Identifying Late-Stage Pressure States in Long-Horizon Tool-Use Agents",
+  "id": "late-stage-pressure-states",
+  "how": "new"
+ },
+ {
   "note": "latent-and-energy-monitoring-catches-proxy-reward-divergence-early",
   "kind": "evergreen",
   "surface": "proxy reward",
@@ -60675,7 +60684,7 @@
   "type": "Paper",
   "quote": "Notes on: Beyond Content Safety: Real-Time Monitoring for Reasoning Vulnerabilities in Large Language Models",
   "id": "beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large-language-models",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large",
@@ -60684,7 +60693,7 @@
   "type": "Concept",
   "quote": "The authors define reasoning safety as a security dimension orthogonal to content safety.",
   "id": "reasoning-safety",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large",
@@ -60693,7 +60702,7 @@
   "type": "Concept",
   "quote": "The authors define reasoning safety as a security dimension orthogonal to content safety.",
   "id": "content-safety",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large",
@@ -60702,7 +60711,7 @@
   "type": "Method",
   "quote": "They then propose a Reasoning Safety Monitor: an off-the-shelf LLM running in parallel with the target model",
   "id": "reasoning-safety-monitor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large",
@@ -60729,7 +60738,7 @@
   "type": "Method",
   "quote": "the best PRM baseline 68.83%",
   "id": "prm-baseline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large",
@@ -60738,7 +60747,7 @@
   "type": "Dataset",
   "quote": "natural failures (OmniMath)",
   "id": "omnimath",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large",
@@ -60747,7 +60756,7 @@
   "type": "Dataset",
   "quote": "A 4,111-chain annotated corpus (OmniMath natural failures plus BadChain, Preemptive Answer, OverThink, Deadlock adversarial attacks)",
   "id": "4-111-chain-annotated-corpus",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large",
@@ -60756,7 +60765,7 @@
   "type": "Metric",
   "quote": "reaches 84.88% position accuracy",
   "id": "position-accuracy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large",
@@ -60765,7 +60774,7 @@
   "type": "Metric",
   "quote": "85.37% type accuracy",
   "id": "type-accuracy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large",
@@ -60774,7 +60783,7 @@
   "type": "Dataset",
   "quote": "On 450 chains the best monitor (Qwen3.5-35B-A3B) reaches 84.88% position accuracy",
   "id": "450-chains",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-beyond-memory-majority-latent-source-reasoning-for-multi-agent-memory-arbitration",
@@ -110617,6 +110626,114 @@
   "quote": "Grok 4.5 absorbed 167.3% cost inflation",
   "id": "grok-4.5",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-polished-but-unresolved-identifying-late-stage-pressure-states-in-long-horizon-tool-use",
+  "kind": "source-note",
+  "surface": "linear probe",
+  "type": "Method",
+  "quote": "They train a linear probe that separates pressure states from healthy commits and productive continuations at action boundaries",
+  "id": "linear-probe",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-polished-but-unresolved-identifying-late-stage-pressure-states-in-long-horizon-tool-use",
+  "kind": "source-note",
+  "surface": "activation steering",
+  "type": "Method",
+  "quote": "then use activation steering along the pressure direction and context interventions to relieve it",
+  "id": "activation-steering",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-polished-but-unresolved-identifying-late-stage-pressure-states-in-long-horizon-tool-use",
+  "kind": "source-note",
+  "surface": "PSPR",
+  "type": "Tool",
+  "quote": "build PSPR, a plugin that reads the pressure probe online",
+  "id": "pspr",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-polished-but-unresolved-identifying-late-stage-pressure-states-in-long-horizon-tool-use",
+  "kind": "source-note",
+  "surface": "PresC",
+  "type": "Dataset",
+  "quote": "on 80 PresC vs 80 low-pressure states",
+  "id": "presc",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-polished-but-unresolved-identifying-late-stage-pressure-states-in-long-horizon-tool-use",
+  "kind": "source-note",
+  "surface": "DeepPlanning-Travel",
+  "type": "Dataset",
+  "quote": "On Qwen3-32B with DeepPlanning-Travel the probe reaches 0.841 AUROC",
+  "id": "deepplanning-travel",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-polished-but-unresolved-identifying-late-stage-pressure-states-in-long-horizon-tool-use",
+  "kind": "source-note",
+  "surface": "TravelPlanner",
+  "type": "Dataset",
+  "quote": "on TravelPlanner with Qwen3-14B it reaches 0.921 AUROC",
+  "id": "travelplanner",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-polished-but-unresolved-identifying-late-stage-pressure-states-in-long-horizon-tool-use",
+  "kind": "source-note",
+  "surface": "DeepPlanning-Shop",
+  "type": "Dataset",
+  "quote": "on DeepPlanning-Shop, ReAct Match rises from 65.9 to 68.0",
+  "id": "deepplanning-shop",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-polished-but-unresolved-identifying-late-stage-pressure-states-in-long-horizon-tool-use",
+  "kind": "source-note",
+  "surface": "Qwen3-32B",
+  "type": "Tool",
+  "quote": "On Qwen3-32B with DeepPlanning-Travel the probe reaches 0.841 AUROC",
+  "id": "qwen3-32b",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-polished-but-unresolved-identifying-late-stage-pressure-states-in-long-horizon-tool-use",
+  "kind": "source-note",
+  "surface": "AUROC",
+  "type": "Metric",
+  "quote": "reaches AUROC 0.916 and PR-AUC 0.921",
+  "id": "auroc",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-polished-but-unresolved-identifying-late-stage-pressure-states-in-long-horizon-tool-use",
+  "kind": "source-note",
+  "surface": "PR-AUC",
+  "type": "Metric",
+  "quote": "reaches AUROC 0.916 and PR-AUC 0.921",
+  "id": "pr-auc",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-polished-but-unresolved-identifying-late-stage-pressure-states-in-long-horizon-tool-use",
+  "kind": "source-note",
+  "surface": "CS",
+  "type": "Metric",
+  "quote": "TravelPlanner shows improved DR and CS and HC",
+  "id": "cs",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-polished-but-unresolved-identifying-late-stage-pressure-states-in-long-horizon-tool-use",
+  "kind": "source-note",
+  "surface": "ReAct CP",
+  "type": "Metric",
+  "quote": "ReAct CP from 29.3 to 33.2",
+  "id": "react-cp",
+  "how": "new"
  },
  {
   "note": "notes-on-pre-warm-sandboxes-openai-api",
@@ -160800,7 +160917,7 @@
   "type": "Concept",
   "quote": "A step-level parallel monitor turns the trace bet into a scoped instrument",
   "id": "trace-bet",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "step-level-parallel-monitors-scope-the-trace-bet",
@@ -160809,7 +160926,7 @@
   "type": "Concept",
   "quote": "the monitor is an external LLM prompted with a nine-category taxonomy",
   "id": "nine-category-taxonomy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "step-level-parallel-monitors-scope-the-trace-bet",
@@ -160818,7 +160935,7 @@
   "type": "Dataset",
   "quote": "On a 450-chain benchmark it reaches 84.88% step-level localization",
   "id": "450-chain-benchmark",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "step-level-parallel-monitors-scope-the-trace-bet",
@@ -160845,7 +160962,7 @@
   "type": "Metric",
   "quote": "84.88% step-level localization",
   "id": "step-level-localization",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "step-level-parallel-monitors-scope-the-trace-bet",
@@ -160854,7 +160971,7 @@
   "type": "Metric",
   "quote": "85.37% error-type accuracy",
   "id": "error-type-accuracy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "step-level-parallel-monitors-scope-the-trace-bet",
@@ -160872,7 +160989,7 @@
   "type": "Concept",
   "quote": "BadChain concentrates on goal deviation at 60.8%",
   "id": "badchain",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "step-level-parallel-monitors-scope-the-trace-bet",
@@ -160881,7 +160998,7 @@
   "type": "Dataset",
   "quote": "across 4,111 annotated chains",
   "id": "4-111-annotated-chains",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "step-level-parallel-monitors-scope-the-trace-bet",
