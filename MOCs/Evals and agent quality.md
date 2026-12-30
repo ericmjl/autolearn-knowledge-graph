@@ -417,6 +417,7 @@
 - [[notes-on-root-cause-attribution-is-a-search-problem-continual-search-for-long-horizon-agent|Root-Cause Attribution Is a Search Problem: Continual Search for Long-Horizon Agent Failures]]
 - [[notes-on-let-models-speak-ciphers-multiagent-debate-through-embeddings|Let Models Speak Ciphers: Multiagent Debate through Embeddings]]
 - [[notes-on-what-is-rlvr-verifiable-rewards-explained-vencur|What is RLVR? Verifiable rewards explained | Vencur]]
+- [[notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems|Causal Judge Evaluation: Calibrated Surrogate Metrics for LLM Systems]]
 
 ## Notes
 
@@ -866,6 +867,7 @@
 - [[step-level-parallel-monitors-scope-the-trace-bet|Step-level parallel monitors scope the trace bet]]
 - [[continual-search-beats-one-shot-attribution-on-long-execution-traces|Continual search beats one-shot attribution on long execution traces]]
 - [[position-bias-in-debate-appears-only-when-debaters-differ-in-temperature|Position bias in debate appears only when debaters differ in temperature]]
+- [[oracle-label-budgets-follow-the-square-root-law-not-a-fixed-quota|Oracle label budgets follow the square-root law, not a fixed quota]]
 
 ## Open questions
 

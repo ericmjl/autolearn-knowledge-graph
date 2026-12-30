@@ -49137,6 +49137,56 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/registry-driven-discovery-keeps-a-least-privilege-gateway-s-catalog-current.md"
+    },
+    {
+      "id": "raw-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
+      "type": "RawArticle",
+      "label": "Causal Judge Evaluation: Calibrated Surrogate Metrics for LLM Systems",
+      "title": "Causal Judge Evaluation: Calibrated Surrogate Metrics for LLM Systems",
+      "url": "https://arxiv.org/html/2512.11150",
+      "hash_sha256": "91215659cef94080",
+      "fetched_at": "2026-12-30T12:01:05Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems.md",
+      "created_at": "2026-12-30T12:09:00Z"
+    },
+    {
+      "id": "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
+      "type": "SourceNote",
+      "label": "Notes on: Causal Judge Evaluation: Calibrated Surrogate Metrics for LLM Systems",
+      "title": "Notes on: Causal Judge Evaluation: Calibrated Surrogate Metrics for LLM Systems",
+      "raw": "causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
+      "url": "https://arxiv.org/html/2512.11150",
+      "created_at": "2026-12-30T12:01:47Z",
+      "updated_at": "2026-12-30T12:01:47Z",
+      "path": "source-notes/notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems.md"
+    },
+    {
+      "id": "oracle-label-budgets-follow-the-square-root-law-not-a-fixed-quota",
+      "type": "EvergreenNote",
+      "label": "Oracle label budgets follow the square-root law, not a fixed quota",
+      "title": "Oracle label budgets follow the square-root law, not a fixed quota",
+      "slug": "oracle-label-budgets-follow-the-square-root-law-not-a-fixed-quota",
+      "inputs": [
+        "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
+        "judge-validation-needs-fresh-per-policy-oracle-labels-not-a-change-event-checklist"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2512.11150",
+        "https://www.cimolabs.com/blog/agreement-not-calibration",
+        "https://datrick.com/llm-as-judge-calibration-code",
+        "https://arxiv.org/html/2606.19544v1",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-30T12:07:48Z",
+      "updated_at": "2026-12-30T12:07:48Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/oracle-label-budgets-follow-the-square-root-law-not-a-fixed-quota.md"
     }
   ],
   "edges": [
@@ -75610,6 +75660,83 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-agent-handoff-patterns-that-actually-work",
+      "target": "design-time",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-standard-rag-vs-agentic-rag-moving-retrieval-from-pipeline-stage-to-runtime-decision",
+      "target": "design-time",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-zero-trust-authorization-and-discovery-for-enterprise-mcp",
+      "target": "prompt-injection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-failure-mode-taxonomy-is-a-living-threat-modeling-tool-not-a-static-checklist",
+      "target": "design-time",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-registry-backed-gateway-rejects-unsigned-or-mis-versioned-servers-at-routing-time",
+      "target": "design-time",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-static-catalog-least-privilege-gateway-waits-on-the-registry-that-is-coming",
+      "target": "design-time",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-weekly-drift-cron-is-the-standing-floor-for-a-judge-audit",
+      "target": "design-time",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "end-to-end-red-team-injection-quantifies-async-monitoring-s-false-negative-gap",
+      "target": "design-time",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "fresh-human-labels-and-kappa-keep-a-calibrated-judge-honest",
+      "target": "design-time",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "judge-bias-audits-convert-a-biased-oracle-into-a-calibrated-instrument",
+      "target": "design-time",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "registry-driven-discovery-keeps-a-least-privilege-gateway-s-catalog-current",
+      "target": "design-time",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -76458,6 +76585,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-catching-a-silent-model-change-with-a-canary-probe-in-your-harness-blog-sygentai",
       "target": "raw-catching-a-silent-model-change-with-a-canary-probe-in-your-harness-blog-sygentai"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
+      "target": "raw-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems"
     },
     {
       "type": "SUMMARIZES",
@@ -86988,6 +87120,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "oracle-label-budgets-follow-the-square-root-law-not-a-fixed-quota",
+      "target": "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "oracle-label-budgets-follow-the-square-root-law-not-a-fixed-quota",
+      "target": "judge-validation-needs-fresh-per-policy-oracle-labels-not-a-change-event-checklist"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "orchestrator-guided-search-keeps-competing-approaches-alive",
       "target": "notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery"
     },
@@ -91089,78 +91231,22 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-multi-agent-handoff-patterns-that-actually-work",
-      "target": "design-time",
+      "source": "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
+      "target": "lower-cost",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-standard-rag-vs-agentic-rag-moving-retrieval-from-pipeline-stage-to-runtime-decision",
-      "target": "design-time",
+      "source": "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
+      "target": "judge-cost",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-zero-trust-authorization-and-discovery-for-enterprise-mcp",
-      "target": "prompt-injection",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-failure-mode-taxonomy-is-a-living-threat-modeling-tool-not-a-static-checklist",
-      "target": "design-time",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-registry-backed-gateway-rejects-unsigned-or-mis-versioned-servers-at-routing-time",
-      "target": "design-time",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-static-catalog-least-privilege-gateway-waits-on-the-registry-that-is-coming",
-      "target": "design-time",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-weekly-drift-cron-is-the-standing-floor-for-a-judge-audit",
-      "target": "design-time",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "end-to-end-red-team-injection-quantifies-async-monitoring-s-false-negative-gap",
-      "target": "design-time",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "fresh-human-labels-and-kappa-keep-a-calibrated-judge-honest",
-      "target": "design-time",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "judge-bias-audits-convert-a-biased-oracle-into-a-calibrated-instrument",
-      "target": "design-time",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "registry-driven-discovery-keeps-a-least-privilege-gateway-s-catalog-current",
-      "target": "design-time",
+      "source": "oracle-label-budgets-follow-the-square-root-law-not-a-fixed-quota",
+      "target": "lower-cost",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
