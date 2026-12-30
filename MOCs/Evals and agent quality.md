@@ -423,6 +423,7 @@
 - [[notes-on-task-ambiguity-in-humans-and-language-models|Task Ambiguity in Humans and Language Models]]
 - [[notes-on-how-to-detect-silent-failures-in-ai-agent-responses|How to detect silent failures in AI agent responses]]
 - [[notes-on-why-cohen-s-kappa-drifts-week-to-week-and-what-to-do-about-it|why Cohen's kappa drifts week to week (and what to do about it)]]
+- [[notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts|Signed provenance for MCP tool results: the envelope, and the consumer that acts]]
 
 ## Notes
 

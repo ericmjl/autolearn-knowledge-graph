@@ -89,6 +89,7 @@
 - [[notes-on-incident-report-prompt-cache-invalidation-for-claude-code-on-bedrock-invoke-litellm|Incident Report: Prompt Cache Invalidation for Claude Code on Bedrock Invoke | LiteLLM]]
 - [[notes-on-zero-trust-authorization-and-discovery-for-enterprise-mcp|Zero-Trust Authorization and Discovery for Enterprise MCP]]
 - [[notes-on-longmemeval-v2-evaluating-long-term-agent-memory-toward-experienced-colleagues|LongMemEval-V2: Evaluating Long-Term Agent Memory Toward Experienced Colleagues]]
+- [[notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts|Signed provenance for MCP tool results: the envelope, and the consumer that acts]]
 
 ## Notes
 
@@ -156,6 +157,7 @@
 - [[a-registry-backed-gateway-rejects-unsigned-or-mis-versioned-servers-at-routing-time|A registry-backed gateway rejects unsigned or mis-versioned servers at routing time]]
 - [[registry-driven-discovery-keeps-a-least-privilege-gateway-s-catalog-current|Registry-driven discovery keeps a least-privilege gateway's catalog current]]
 - [[trajectory-memory-fails-without-event-and-strategy-layers|Trajectory memory fails without event and strategy layers]]
+- [[signed-provenance-carries-an-origin-assertion-across-the-gateway-boundary|Signed provenance carries an origin assertion across the gateway boundary]]
 
 ## Open questions
 

@@ -1,0 +1,30 @@
+---
+type: "source-note"
+title: "Notes on: Signed provenance for MCP tool results: the envelope, and the consumer that acts"
+raw: "signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts"
+url: "https://purplehootie.com/posts/mcp-signed-trust-envelope/"
+created_at: "2026-12-30T21:01:56Z"
+updated_at: "2026-12-30T21:01:56Z"
+---
+
+# Notes on: Signed provenance for MCP tool results: the envelope, and the consumer that acts
+
+- Source: [[signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts]]
+- Link: <https://purplehootie.com/posts/mcp-signed-trust-envelope/>
+
+## What it says
+
+The author builds and tests a signed trust envelope for MCP tool results: an HMAC-free ES256 signature over JCS-canonicalized content plus label, nonce, and MCP call identity, carried in result._meta, verified by an out-of-tree consumer that refuses the action instead of trusting a gateway that self-authorizes. The experiment separates two controls - a local Biba taint floor (deny-by-default on low-integrity content) and the portable envelope (an origin assertion that survives an untrusted relay or a process boundary) - and reports that the enforcement seam itself only self-verifies, that an independent consumer had to be written because stock MCP clients ignore or strip _meta, and that neither the taint floor nor the envelope ships on by default.
+
+## Claims drawn from this source
+
+- **A signed envelope adds nothing inside one trusted gateway.** Within a single gateway, the invocation service already knows which server produced the result, so signing and verifying the result three lines later inside the same trust boundary adds precisely nothing; the envelope only earns its cost when the assertion must survive a process, host, gateway, or audit boundary.
+- **The taint floor is a local, crypto-free control that detects but does not block by default.** A Biba-style rule takes min(integrity rank of sources consumed) against each tool's required integrity floor, and the prototype collapses five tiers into a binary latch: trust_tier < 2 taints the principal for one hour (DEFAULT_TAINT_TTL_SECONDS = 3600). The shipped default is notify mode - the gateway forwards the call anyway with a notice on the audit event - so the poisoned steer still reaches the tool.
+- **The envelope signs only the content payload.** The hashed payload is exactly {"content", "structuredContent"} (jcs.py); the isError flag is unsigned and attacker-malleable in transit, so a man-in-the-middle flipping a success to an apparent error or the reverse does not break the signature. Retry logic reads isError, and routers, cost accounting, rate limiters and policy hooks read _meta.
+- **The safe verify path is not the default.** TrustVerifier.verify() takes tool_name, server_id and result_id as optional keyword arguments and silently falls back to the envelope's own unsigned hint for anything omitted, so the shortest call reconstructs the signed input entirely from values the presenter chose; a lifted envelope verifies clean at its claimed rank. The harness always passes its own tool_name and result_id, so the eight wire cases are honest, but the default path is unsafe.
+- **An independent consumer is required because stock clients ignore or strip _meta.** Claude, Codex and the stock MCP clients ignore _meta outright; fast-agent 0.9.22 actively strips _meta from tool results before any hook can look, so the envelope dies in transit and a producer can sign perfectly while the consumer never learns there was one. The article writes the consumer itself, wired into fast-agent's ToolRunnerHooks before/after_tool_call.
+- **Catching in-transit tamper is the consumer's job, not the gateway's.** The gateway ENFORCE seam verifies the same signature it just signed, so it structurally cannot catch a downstream man-in-the-middle; it only fails closed on a malformed or forged envelope arising at signing. In-transit tamper is caught by the independent consumer verifying against a pinned anchor over a real socket.
+- **The deny condition is a predicate, not an allowlist of scary reasons.** An earlier version denied only on a hand-maintained allowlist of four reason strings (signature_invalid, no_envelope, chain_validation_failed, content_hash_mismatch), silently treating stale or EKU-rejected verdicts as advisory; the fix deletes the list and denies on any non-accepted verdict (trust_enforce_denies = enforce and not verdict.accepted), with a test proving the old list would have waved through stale and EKU-rejected envelopes.
+- **The enforcement hook that can throw fails open.** fast-agent swallows exceptions thrown from after_tool_call and continues with the original result, so a hook that raises to block is a hook that fail-opens; the conformant containment is to mutate the result in place and return normally (raise to block a call in before_tool_call, mutate to neuter a result in after_tool_call). The first version of the article's own hook failed exactly this way - a log write that could throw disabled containment silently - and was fixed by redacting on any internal error and by asserting the post-condition.
+- **Federated trust composes integrity as a minimum, not an average.** For a foreign issuer, effective_integrity is min(mapped_foreign_label, issuer_authorization_ceiling, certificate_assurance_ceiling, derivation_floor): no averaging, a weak component cannot be outvoted by several strong ones. AI-derived output starts at the lowest parent integrity and takes the max parent confidentiality, and a human endorsement must be a new signed event rather than erasing the public parent.
+- **A valid signature says nothing about governance.** The signature proves provenance and tamper-evidence of content, not truth: it does not show that an internal server is uncompromised, that the operator assigned the right trust tier, that content contains no adversarial instruction, or that a later action was causally derived from the result. The signature is the easy half; the operating model is the hard part.

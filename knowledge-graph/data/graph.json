@@ -49609,6 +49609,74 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/binary-kappa-gates-miss-slow-drift-per-class-alarms-catch-it.md"
+    },
+    {
+      "id": "tool-name",
+      "type": "Concept",
+      "label": "Tool Name",
+      "created_at": "2026-12-30T21:06:39.357303Z",
+      "discovered": true,
+      "discovery_count": 9,
+      "source_notes": [
+        "notes-on-agent-observability-in-practice-from-trace-to-eval-in-a-production-loop-llm-pioneer-hub",
+        "notes-on-ai-agent-audit-log-integrity-is-append-only-enough-fullmakt",
+        "notes-on-mcp-server-registry-discovery-versioning-trust",
+        "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
+        "notes-on-zero-trust-authorization-and-discovery-for-enterprise-mcp",
+        "registry-driven-discovery-keeps-a-least-privilege-gateway-s-catalog-current",
+        "risk-graded-retention-keeps-agent-traces-useful-at-production-scale",
+        "signed-provenance-carries-an-origin-assertion-across-the-gateway-boundary",
+        "stability-of-the-loaded-tool-set-preserves-the-prompt-cache-prefix"
+      ]
+    },
+    {
+      "id": "raw-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
+      "type": "RawArticle",
+      "label": "Signed provenance for MCP tool results: the envelope, and the consumer that acts",
+      "title": "Signed provenance for MCP tool results: the envelope, and the consumer that acts",
+      "url": "https://purplehootie.com/posts/mcp-signed-trust-envelope/",
+      "hash_sha256": "e76621442edea151",
+      "fetched_at": "2026-12-30T21:01:12Z",
+      "fetch_status": "ok",
+      "domain": "purplehootie.com",
+      "path": "raw/signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts.md",
+      "created_at": "2026-12-30T21:06:39Z"
+    },
+    {
+      "id": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
+      "type": "SourceNote",
+      "label": "Notes on: Signed provenance for MCP tool results: the envelope, and the consumer that acts",
+      "title": "Notes on: Signed provenance for MCP tool results: the envelope, and the consumer that acts",
+      "raw": "signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
+      "url": "https://purplehootie.com/posts/mcp-signed-trust-envelope/",
+      "created_at": "2026-12-30T21:01:56Z",
+      "updated_at": "2026-12-30T21:01:56Z",
+      "path": "source-notes/notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts.md"
+    },
+    {
+      "id": "signed-provenance-carries-an-origin-assertion-across-the-gateway-boundary",
+      "type": "EvergreenNote",
+      "label": "Signed provenance carries an origin assertion across the gateway boundary",
+      "title": "Signed provenance carries an origin assertion across the gateway boundary",
+      "slug": "signed-provenance-carries-an-origin-assertion-across-the-gateway-boundary",
+      "inputs": [
+        "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
+        "decode-time-provenance-binding-contains-what-text-channel-taint-cannot"
+      ],
+      "provenance_urls": [
+        "https://purplehootie.com/posts/mcp-signed-trust-envelope/",
+        "https://arxiv.org/html/2610.31974",
+        "https://antigravitylab.net/en/articles/agents/antigravity-untrusted-input-taint-tracking-capability-downgrade",
+        "https://martinfowler.com/articles/agentic-ai-security.html",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2026-12-30T21:05:27Z",
+      "updated_at": "2026-12-30T21:05:27Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/signed-provenance-carries-an-origin-assertion-across-the-gateway-boundary.md"
     }
   ],
   "edges": [
@@ -79874,6 +79942,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
+      "target": "raw-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-single-agent-llms-outperform-multi-agent-systems-on-multi-hop-reasoning-under-equal",
       "target": "raw-single-agent-llms-outperform-multi-agent-systems-on-multi-hop-reasoning-under-equal"
     },
@@ -90160,6 +90233,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "signed-provenance-carries-an-origin-assertion-across-the-gateway-boundary",
+      "target": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "signed-provenance-carries-an-origin-assertion-across-the-gateway-boundary",
+      "target": "decode-time-provenance-binding-contains-what-text-channel-taint-cannot"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "signing-protects-transit-not-the-extraction-upstream",
       "target": "notes-on-signed-but-not-safe-requirement-integrity-in-multi-agent-llm-handoffs"
     },
@@ -92039,6 +92122,48 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-observability-in-practice-from-trace-to-eval-in-a-production-loop-llm-pioneer-hub",
+      "target": "tool-name",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-agent-audit-log-integrity-is-append-only-enough-fullmakt",
+      "target": "tool-name",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-mcp-server-registry-discovery-versioning-trust",
+      "target": "tool-name",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
+      "target": "tool-results",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-zero-trust-authorization-and-discovery-for-enterprise-mcp",
+      "target": "tool-name",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "risk-graded-retention-keeps-agent-traces-useful-at-production-scale",
+      "target": "tool-name",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }

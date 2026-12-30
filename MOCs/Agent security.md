@@ -300,6 +300,7 @@
 - [[request-path-policy-turns-encrypted-traces-into-an-auditable-boundary|Request-path policy turns encrypted traces into an auditable boundary]]
 - [[co-evolving-the-attacker-with-the-live-defender-closes-the-multi-turn-gap|Co-evolving the attacker with the live defender closes the multi-turn gap]]
 - [[late-stage-pressure-is-readable-in-hidden-states-before-an-agent-commits|Late-stage pressure is readable in hidden states before an agent commits]]
+- [[signed-provenance-carries-an-origin-assertion-across-the-gateway-boundary|Signed provenance carries an origin assertion across the gateway boundary]]
 
 ## Open questions
 
