@@ -3457,6 +3457,13 @@
   "publication": "Latitude",
   "date": "2026-06-25"
  },
+ "masprism-lightweight-failure-attribution-for-multi-agent-systems-using-prefill-stage": {
+  "title": "MASPrism: Lightweight Failure Attribution for Multi-Agent Systems Using Prefill-Stage Signals",
+  "url": "https://arxiv.org/abs/2605.07509",
+  "authors": "Liu, Yang, Feng, Hongjiang, Pu, Junsong, Chen, Zhuangbin",
+  "publication": "arXiv.org",
+  "date": "2026-05-08"
+ },
  "mastering-rag-8-failure-modes-to-evaluate-before-going-to-production-splunk": {
   "title": "Mastering RAG: 8 Failure Modes to Evaluate Before Going to Production | Splunk",
   "url": "https://www.splunk.com/en_us/blog/artificial-intelligence/rag-failure-modes.html",
