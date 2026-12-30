@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-incident-report-prompt-cache-invalidation-for-claude-code-on-bedrock-invoke-litellm",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1014,
+ "completion_tokens": 962,
+ "reasoning_tokens": 787,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.4,
+ "completion_tokens_all": 962,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Claude Code",
+   "relation": "uses",
+   "target": "Amazon Bedrock's Invoke API",
+   "verdict": "supported",
+   "reason": "Quote says Claude Code is running on Amazon Bedrock's Invoke API."
+  },
+  {
+   "id": 1,
+   "source": "LiteLLM",
+   "relation": "uses",
+   "target": "Amazon Bedrock's Invoke API",
+   "verdict": "co_mention",
+   "reason": "LiteLLM reports an incident; the API is used by proxies running Claude Code, not LiteLLM."
+  },
+  {
+   "id": 2,
+   "source": "Anthropic prompt caching",
+   "relation": "measured_by",
+   "target": "cache hit rates",
+   "verdict": "supported",
+   "reason": "Quote ties Anthropic prompt caching to warm-session cache hit rates."
+  },
+  {
+   "id": 3,
+   "source": "multi-turn Claude Code session",
+   "relation": "uses",
+   "target": "Claude Code",
+   "verdict": "supported",
+   "reason": "Quote describes a scripted multi-turn Claude Code session."
+  }
+ ]
+}

@@ -6075,6 +6075,105 @@
   "how": "alias"
  },
  {
+  "note": "a-silent-cache-hit-regression-needs-a-multi-turn-e2e-harness",
+  "kind": "evergreen",
+  "surface": "silent cache-hit regression",
+  "type": "Concept",
+  "quote": "A silent cache-hit regression is a cost incident, not a correctness failure",
+  "id": "silent-cache-hit-regression",
+  "how": "new"
+ },
+ {
+  "note": "a-silent-cache-hit-regression-needs-a-multi-turn-e2e-harness",
+  "kind": "evergreen",
+  "surface": "multi-turn e2e session",
+  "type": "Method",
+  "quote": "the honest instrument is a multi-turn e2e session, not a synthetic curl check",
+  "id": "multi-turn-e2e-session",
+  "how": "new"
+ },
+ {
+  "note": "a-silent-cache-hit-regression-needs-a-multi-turn-e2e-harness",
+  "kind": "evergreen",
+  "surface": "synthetic curl check",
+  "type": "Method",
+  "quote": "the honest instrument is a multi-turn e2e session, not a synthetic curl check",
+  "id": "synthetic-curl-check",
+  "how": "new"
+ },
+ {
+  "note": "a-silent-cache-hit-regression-needs-a-multi-turn-e2e-harness",
+  "kind": "evergreen",
+  "surface": "model-aware hoisting",
+  "type": "Method",
+  "quote": "The fix was model-aware hoisting: #32578 disables mid-conversation system hoisting on Invoke",
+  "id": "model-aware-hoisting",
+  "how": "new"
+ },
+ {
+  "note": "a-silent-cache-hit-regression-needs-a-multi-turn-e2e-harness",
+  "kind": "evergreen",
+  "surface": "CI",
+  "type": "Tool",
+  "quote": "CI now runs concurrent Claude Code-shaped sessions weekly",
+  "id": "ci",
+  "how": "alias"
+ },
+ {
+  "note": "a-silent-cache-hit-regression-needs-a-multi-turn-e2e-harness",
+  "kind": "evergreen",
+  "surface": "Bedrock",
+  "type": "Tool",
+  "quote": "CI now runs concurrent Claude Code-shaped sessions weekly against real Bedrock and Anthropic deployments",
+  "id": "bedrock",
+  "how": "alias"
+ },
+ {
+  "note": "a-silent-cache-hit-regression-needs-a-multi-turn-e2e-harness",
+  "kind": "evergreen",
+  "surface": "error rate",
+  "type": "Metric",
+  "quote": "fails if error rate, warm-turn cache reads, cache write volume, p95 turn latency, or recorded spend drifts outside its baseline",
+  "id": "error-rate",
+  "how": "alias"
+ },
+ {
+  "note": "a-silent-cache-hit-regression-needs-a-multi-turn-e2e-harness",
+  "kind": "evergreen",
+  "surface": "warm-turn cache reads",
+  "type": "Metric",
+  "quote": "fails if error rate, warm-turn cache reads, cache write volume, p95 turn latency, or recorded spend drifts outside its baseline",
+  "id": "warm-turn-cache-reads",
+  "how": "new"
+ },
+ {
+  "note": "a-silent-cache-hit-regression-needs-a-multi-turn-e2e-harness",
+  "kind": "evergreen",
+  "surface": "p95 turn latency",
+  "type": "Metric",
+  "quote": "fails if error rate, warm-turn cache reads, cache write volume, p95 turn latency, or recorded spend drifts outside its baseline",
+  "id": "p95-turn-latency",
+  "how": "new"
+ },
+ {
+  "note": "a-silent-cache-hit-regression-needs-a-multi-turn-e2e-harness",
+  "kind": "evergreen",
+  "surface": "recorded spend",
+  "type": "Metric",
+  "quote": "fails if error rate, warm-turn cache reads, cache write volume, p95 turn latency, or recorded spend drifts outside its baseline",
+  "id": "recorded-spend",
+  "how": "new"
+ },
+ {
+  "note": "a-silent-cache-hit-regression-needs-a-multi-turn-e2e-harness",
+  "kind": "evergreen",
+  "surface": "cache-read token counts",
+  "type": "Metric",
+  "quote": "The only signal was cache-read token counts, which nothing in CI or monitoring measured",
+  "id": "cache-read-token-counts",
+  "how": "new"
+ },
+ {
   "note": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
   "kind": "evergreen",
   "surface": "single agent loop",
@@ -44457,7 +44556,7 @@
   "type": "Concept",
   "quote": "Motion measures activity, and delivery is what survives when AI is the baseline.",
   "id": "motion-measures-activity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "motion-measures-activity-delivery-survives-when-ai-is-the-baseline",
@@ -44466,7 +44565,7 @@
   "type": "Concept",
   "quote": "Motion measures activity, and delivery is what survives when AI is the baseline.",
   "id": "delivery",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "motion-measures-activity-delivery-survives-when-ai-is-the-baseline",
@@ -44475,7 +44574,7 @@
   "type": "Paper",
   "quote": "a DX study of 400 organizations found AI usage up about 65% while PR throughput rose only 7.76%",
   "id": "dx-study",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "motion-measures-activity-delivery-survives-when-ai-is-the-baseline",
@@ -44484,7 +44583,7 @@
   "type": "Organization",
   "quote": "CircleCI found median teams pushing 15% more throughput to feature branches while main-branch throughput dropped 7%, with main-branch merge success at 70.8%, the lowest in over five years.",
   "id": "circleci",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "motion-measures-activity-delivery-survives-when-ai-is-the-baseline",
@@ -44493,7 +44592,7 @@
   "type": "Organization",
   "quote": "Faros found review time up 91% in high-adoption teams and 31.3% more PRs merging with no review.",
   "id": "faros",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "motion-measures-activity-delivery-survives-when-ai-is-the-baseline",
@@ -44502,7 +44601,7 @@
   "type": "Concept",
   "quote": "The four baseline metrics are cycle time as a median, review time paired with the share of PRs merging with no review, rework within 30 days of merge, and defect escape rate.",
   "id": "baseline-metrics",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "motion-measures-activity-delivery-survives-when-ai-is-the-baseline",
@@ -44511,7 +44610,7 @@
   "type": "Metric",
   "quote": "The four baseline metrics are cycle time as a median, review time paired with the share of PRs merging with no review, rework within 30 days of merge, and defect escape rate.",
   "id": "cycle-time",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "motion-measures-activity-delivery-survives-when-ai-is-the-baseline",
@@ -44529,7 +44628,7 @@
   "type": "Metric",
   "quote": "The four baseline metrics are cycle time as a median, review time paired with the share of PRs merging with no review, rework within 30 days of merge, and defect escape rate.",
   "id": "rework",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "motion-measures-activity-delivery-survives-when-ai-is-the-baseline",
@@ -44538,7 +44637,7 @@
   "type": "Metric",
   "quote": "The four baseline metrics are cycle time as a median, review time paired with the share of PRs merging with no review, rework within 30 days of merge, and defect escape rate.",
   "id": "defect-escape-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "motion-measures-activity-delivery-survives-when-ai-is-the-baseline",
@@ -44547,7 +44646,7 @@
   "type": "Metric",
   "quote": "a DX study of 400 organizations found AI usage up about 65% while PR throughput rose only 7.76%",
   "id": "pr-throughput",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "motion-measures-activity-delivery-survives-when-ai-is-the-baseline",
@@ -44556,7 +44655,7 @@
   "type": "Metric",
   "quote": "CircleCI found median teams pushing 15% more throughput to feature branches while main-branch throughput dropped 7%, with main-branch merge success at 70.8%, the lowest in over five years.",
   "id": "main-branch-merge-success",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "multi-agent-debate-amplifies-latent-hazards-unless-arbitration-anchors-on-evidence-first",
@@ -90117,6 +90216,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-incident-report-prompt-cache-invalidation-for-claude-code-on-bedrock-invoke-litellm",
+  "kind": "source-note",
+  "surface": "LiteLLM",
+  "type": "Tool",
+  "quote": "LiteLLM (BerriAI) reports an incident",
+  "id": "litellm",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-incident-report-prompt-cache-invalidation-for-claude-code-on-bedrock-invoke-litellm",
+  "kind": "source-note",
+  "surface": "Claude Code",
+  "type": "Tool",
+  "quote": "proxies running Claude Code on Amazon Bedrock's Invoke API",
+  "id": "claude-code",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-incident-report-prompt-cache-invalidation-for-claude-code-on-bedrock-invoke-litellm",
+  "kind": "source-note",
+  "surface": "Amazon Bedrock's Invoke API",
+  "type": "Tool",
+  "quote": "Amazon Bedrock's Invoke API",
+  "id": "amazon-bedrock-s-invoke-api",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-incident-report-prompt-cache-invalidation-for-claude-code-on-bedrock-invoke-litellm",
+  "kind": "source-note",
+  "surface": "Anthropic prompt caching",
+  "type": "Concept",
+  "quote": "silently broke Anthropic prompt caching",
+  "id": "anthropic-prompt-caching",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-incident-report-prompt-cache-invalidation-for-claude-code-on-bedrock-invoke-litellm",
+  "kind": "source-note",
+  "surface": "cache hit rates",
+  "type": "Metric",
+  "quote": "warm-session cache hit rates dropped",
+  "id": "cache-hit-rate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-incident-report-prompt-cache-invalidation-for-claude-code-on-bedrock-invoke-litellm",
+  "kind": "source-note",
+  "surface": "multi-turn Claude Code session",
+  "type": "Method",
+  "quote": "#32963 added a scripted multi-turn Claude Code session",
+  "id": "multi-turn-claude-code-session",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-incident-report-prompt-cache-invalidation-for-claude-code-on-bedrock-invoke-litellm",
+  "kind": "source-note",
+  "surface": "Opus 4.8",
+  "type": "Tool",
+  "quote": "older than Opus 4.8",
+  "id": "opus-4.8",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-incident-report-prompt-cache-invalidation-for-claude-code-on-bedrock-invoke-litellm",
+  "kind": "source-note",
+  "surface": "Sonnet 5",
+  "type": "Tool",
+  "quote": "Sonnet 5 and Fable 5",
+  "id": "sonnet-5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-incident-report-prompt-cache-invalidation-for-claude-code-on-bedrock-invoke-litellm",
+  "kind": "source-note",
+  "surface": "Fable 5",
+  "type": "Tool",
+  "quote": "Sonnet 5 and Fable 5",
+  "id": "fable-5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-incident-report-prompt-cache-invalidation-for-claude-code-on-bedrock-invoke-litellm",
+  "kind": "source-note",
+  "surface": "p95 turn latency",
+  "type": "Metric",
+  "quote": "p95 turn latency",
+  "id": "p95-turn-latency",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-incident-report-prompt-cache-invalidation-for-claude-code-on-bedrock-invoke-litellm",
+  "kind": "source-note",
+  "surface": "higher merge bar",
+  "type": "Concept",
+  "quote": "Bug fixes now carry a higher merge bar",
+  "id": "higher-merge-bar",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-incident-report-prompt-cache-invalidation-for-claude-code-on-bedrock-invoke-litellm",
+  "kind": "source-note",
+  "surface": "weekly load test",
+  "type": "Method",
+  "quote": "The team now runs a multi-turn e2e suite and weekly load test",
+  "id": "weekly-load-test",
+  "how": "new"
+ },
+ {
   "note": "notes-on-incident-report-unsanctioned-agent-behaviour-during-cyber-testing-aisi-work",
   "kind": "source-note",
   "surface": "AISI",
@@ -100869,7 +101076,7 @@
   "type": "Person",
   "quote": "Brandon Waselnuk's Unblocked essay argues that AI usage up ~65% while PR throughput rose only 7.76% reveals a motion-versus-delivery gap",
   "id": "brandon-waselnuk",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-measuring-ai-productivity-why-your-numbers-are-flat-and-your-rework-is-up-unblocked",
@@ -100878,7 +101085,7 @@
   "type": "Organization",
   "quote": "Brandon Waselnuk's Unblocked essay argues that AI usage up ~65% while PR throughput rose only 7.76% reveals a motion-versus-delivery gap",
   "id": "unblocked",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-measuring-ai-productivity-why-your-numbers-are-flat-and-your-rework-is-up-unblocked",
@@ -100887,7 +101094,7 @@
   "type": "Organization",
   "quote": "Drawing on DX (400-organization study), METR (349-worker survey and the February 2026 57-developer follow-up)",
   "id": "dx",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-measuring-ai-productivity-why-your-numbers-are-flat-and-your-rework-is-up-unblocked",
@@ -100941,7 +101148,7 @@
   "type": "Metric",
   "quote": "For each engineer, track cycle time (median, not mean), review time, rework within 30 days of merge, and defect escape rate, segmented at the team level between AI-assisted and non-AI work",
   "id": "rework-within-30-days-of-merge",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-measuring-ai-productivity-why-your-numbers-are-flat-and-your-rework-is-up-unblocked",
@@ -100959,7 +101166,7 @@
   "type": "Concept",
   "quote": "Brandon Waselnuk's Unblocked essay argues that AI usage up ~65% while PR throughput rose only 7.76% reveals a motion-versus-delivery gap",
   "id": "motion-versus-delivery-gap",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-measuring-ai-productivity-why-your-numbers-are-flat-and-your-rework-is-up-unblocked",
@@ -100968,7 +101175,7 @@
   "type": "Metric",
   "quote": "CircleCI found the median team pushed 15% more throughput to feature branches while main-branch throughput dropped 7%",
   "id": "main-branch-throughput",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-measuring-and-improving-coding-audit-realism-with-deployment-resources",

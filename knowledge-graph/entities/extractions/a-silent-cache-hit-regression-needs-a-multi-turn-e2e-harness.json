@@ -1,0 +1,153 @@
+{
+ "note": "a-silent-cache-hit-regression-needs-a-multi-turn-e2e-harness",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "21192e9638754a86",
+ "extracted_at": "2026-12-29T23:08:25-05:00",
+ "prompt_tokens": 1500,
+ "completion_tokens": 4922,
+ "reasoning_tokens": 3781,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 123.7,
+ "completion_tokens_all": 4922,
+ "entities": [
+  {
+   "name": "silent cache-hit regression",
+   "type": "Concept",
+   "quote": "A silent cache-hit regression is a cost incident, not a correctness failure"
+  },
+  {
+   "name": "multi-turn e2e session",
+   "type": "Method",
+   "quote": "the honest instrument is a multi-turn e2e session, not a synthetic curl check"
+  },
+  {
+   "name": "synthetic curl check",
+   "type": "Method",
+   "quote": "the honest instrument is a multi-turn e2e session, not a synthetic curl check"
+  },
+  {
+   "name": "model-aware hoisting",
+   "type": "Method",
+   "quote": "The fix was model-aware hoisting: #32578 disables mid-conversation system hoisting on Invoke"
+  },
+  {
+   "name": "CI",
+   "type": "Tool",
+   "quote": "CI now runs concurrent Claude Code-shaped sessions weekly"
+  },
+  {
+   "name": "Bedrock",
+   "type": "Tool",
+   "quote": "CI now runs concurrent Claude Code-shaped sessions weekly against real Bedrock and Anthropic deployments"
+  },
+  {
+   "name": "error rate",
+   "type": "Metric",
+   "quote": "fails if error rate, warm-turn cache reads, cache write volume, p95 turn latency, or recorded spend drifts outside its baseline"
+  },
+  {
+   "name": "warm-turn cache reads",
+   "type": "Metric",
+   "quote": "fails if error rate, warm-turn cache reads, cache write volume, p95 turn latency, or recorded spend drifts outside its baseline"
+  },
+  {
+   "name": "p95 turn latency",
+   "type": "Metric",
+   "quote": "fails if error rate, warm-turn cache reads, cache write volume, p95 turn latency, or recorded spend drifts outside its baseline"
+  },
+  {
+   "name": "recorded spend",
+   "type": "Metric",
+   "quote": "fails if error rate, warm-turn cache reads, cache write volume, p95 turn latency, or recorded spend drifts outside its baseline"
+  },
+  {
+   "name": "cache-read token counts",
+   "type": "Metric",
+   "quote": "The only signal was cache-read token counts, which nothing in CI or monitoring measured"
+  }
+ ],
+ "relations": [
+  {
+   "source": "multi-turn e2e session",
+   "relation": "contrasts_with",
+   "target": "synthetic curl check",
+   "quote": "the honest instrument is a multi-turn e2e session, not a synthetic curl check",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts the two as alternatives."
+  },
+  {
+   "source": "CI",
+   "relation": "uses",
+   "target": "Bedrock",
+   "quote": "CI now runs concurrent Claude Code-shaped sessions weekly against real Bedrock and Anthropic deployments",
+   "verifier": "supported",
+   "verifier_reason": "CI runs sessions against real Bedrock deployments.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "CI",
+   "relation": "measured_by",
+   "target": "error rate",
+   "quote": "CI now runs concurrent Claude Code-shaped sessions weekly against real Bedrock and Anthropic deployments and fails if error rate, warm-turn cache reads, cache write volume, p95 turn latency, or recorded spend drifts outside its baseline",
+   "verifier": "supported",
+   "verifier_reason": "CI fails if error rate drifts outside baseline."
+  },
+  {
+   "source": "CI",
+   "relation": "measured_by",
+   "target": "warm-turn cache reads",
+   "quote": "CI now runs concurrent Claude Code-shaped sessions weekly against real Bedrock and Anthropic deployments and fails if error rate, warm-turn cache reads, cache write volume, p95 turn latency, or recorded spend drifts outside its baseline",
+   "verifier": "supported",
+   "verifier_reason": "CI fails if warm-turn cache reads drift outside baseline."
+  },
+  {
+   "source": "CI",
+   "relation": "measured_by",
+   "target": "p95 turn latency",
+   "quote": "CI now runs concurrent Claude Code-shaped sessions weekly against real Bedrock and Anthropic deployments and fails if error rate, warm-turn cache reads, cache write volume, p95 turn latency, or recorded spend drifts outside its baseline",
+   "verifier": "supported",
+   "verifier_reason": "CI fails if p95 turn latency drifts outside baseline."
+  },
+  {
+   "source": "CI",
+   "relation": "measured_by",
+   "target": "recorded spend",
+   "quote": "CI now runs concurrent Claude Code-shaped sessions weekly against real Bedrock and Anthropic deployments and fails if error rate, warm-turn cache reads, cache write volume, p95 turn latency, or recorded spend drifts outside its baseline",
+   "verifier": "supported",
+   "verifier_reason": "CI fails if recorded spend drifts outside baseline."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "Claude Code",
+    "type": "Tool",
+    "quote": "CI now runs concurrent Claude Code-shaped sessions weekly"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "CI",
+    "relation": "uses",
+    "target": "Claude Code",
+    "quote": "CI now runs concurrent Claude Code-shaped sessions weekly"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

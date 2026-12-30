@@ -32253,7 +32253,9 @@
   "cache-hit-rate": {
    "name": "cache hit rate",
    "type": "Metric",
-   "aliases": [],
+   "aliases": [
+    "cache hit rates"
+   ],
    "status": "auto"
   },
   "messages-api": {
@@ -67717,6 +67719,90 @@
   "main-branch-throughput": {
    "name": "main-branch throughput",
    "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "silent-cache-hit-regression": {
+   "name": "silent cache-hit regression",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "multi-turn-e2e-session": {
+   "name": "multi-turn e2e session",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "synthetic-curl-check": {
+   "name": "synthetic curl check",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "model-aware-hoisting": {
+   "name": "model-aware hoisting",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "warm-turn-cache-reads": {
+   "name": "warm-turn cache reads",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "p95-turn-latency": {
+   "name": "p95 turn latency",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "recorded-spend": {
+   "name": "recorded spend",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cache-read-token-counts": {
+   "name": "cache-read token counts",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "litellm": {
+   "name": "LiteLLM",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "amazon-bedrock-s-invoke-api": {
+   "name": "Amazon Bedrock's Invoke API",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "anthropic-prompt-caching": {
+   "name": "Anthropic prompt caching",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "multi-turn-claude-code-session": {
+   "name": "multi-turn Claude Code session",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "higher-merge-bar": {
+   "name": "higher merge bar",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "weekly-load-test": {
+   "name": "weekly load test",
+   "type": "Method",
    "aliases": [],
    "status": "auto"
   }
@@ -105344,6 +105430,46 @@
    "string": 0.87,
    "cosine": 0.887,
    "note": "motion-measures-activity-delivery-survives-when-ai-is-the-baseline",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "multi-turn e2e session",
+   "b": "multi-turn session",
+   "b_id": "multi-turn-session",
+   "string": 0.9,
+   "cosine": 0.876,
+   "note": "a-silent-cache-hit-regression-needs-a-multi-turn-e2e-harness",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "synthetic curl check",
+   "b": "synthetic checks",
+   "b_id": "synthetic-checks",
+   "string": 0.857,
+   "cosine": 0.858,
+   "note": "a-silent-cache-hit-regression-needs-a-multi-turn-e2e-harness",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "p95 turn latency",
+   "b": "p95 latency",
+   "b_id": "p95-latency",
+   "string": 0.815,
+   "cosine": 0.887,
+   "note": "a-silent-cache-hit-regression-needs-a-multi-turn-e2e-harness",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "multi-turn Claude Code session",
+   "b": "multi-turn e2e session",
+   "b_id": "multi-turn-e2e-session",
+   "string": 0.808,
+   "cosine": 0.815,
+   "note": "notes-on-incident-report-prompt-cache-invalidation-for-claude-code-on-bedrock-invoke-litellm",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

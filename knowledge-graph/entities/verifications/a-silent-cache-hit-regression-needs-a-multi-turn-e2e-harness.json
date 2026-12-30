@@ -1,0 +1,62 @@
+{
+ "note": "a-silent-cache-hit-regression-needs-a-multi-turn-e2e-harness",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1153,
+ "completion_tokens": 820,
+ "reasoning_tokens": 601,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 21.1,
+ "completion_tokens_all": 820,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "multi-turn e2e session",
+   "relation": "contrasts_with",
+   "target": "synthetic curl check",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts the two as alternatives."
+  },
+  {
+   "id": 1,
+   "source": "CI",
+   "relation": "uses",
+   "target": "Bedrock",
+   "verdict": "supported",
+   "reason": "CI runs sessions against real Bedrock deployments."
+  },
+  {
+   "id": 2,
+   "source": "CI",
+   "relation": "measured_by",
+   "target": "error rate",
+   "verdict": "supported",
+   "reason": "CI fails if error rate drifts outside baseline."
+  },
+  {
+   "id": 3,
+   "source": "CI",
+   "relation": "measured_by",
+   "target": "warm-turn cache reads",
+   "verdict": "supported",
+   "reason": "CI fails if warm-turn cache reads drift outside baseline."
+  },
+  {
+   "id": 4,
+   "source": "CI",
+   "relation": "measured_by",
+   "target": "p95 turn latency",
+   "verdict": "supported",
+   "reason": "CI fails if p95 turn latency drifts outside baseline."
+  },
+  {
+   "id": 5,
+   "source": "CI",
+   "relation": "measured_by",
+   "target": "recorded spend",
+   "verdict": "supported",
+   "reason": "CI fails if recorded spend drifts outside baseline."
+  }
+ ]
+}

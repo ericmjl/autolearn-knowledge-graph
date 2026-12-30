@@ -1,0 +1,125 @@
+{
+ "note": "notes-on-incident-report-prompt-cache-invalidation-for-claude-code-on-bedrock-invoke-litellm",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "d750395a2199319e",
+ "extracted_at": "2026-12-29T23:09:18-05:00",
+ "prompt_tokens": 1951,
+ "completion_tokens": 7870,
+ "reasoning_tokens": 7132,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 176.6,
+ "completion_tokens_all": 7870,
+ "entities": [
+  {
+   "name": "LiteLLM",
+   "type": "Tool",
+   "quote": "LiteLLM (BerriAI) reports an incident"
+  },
+  {
+   "name": "Claude Code",
+   "type": "Tool",
+   "quote": "proxies running Claude Code on Amazon Bedrock's Invoke API"
+  },
+  {
+   "name": "Amazon Bedrock's Invoke API",
+   "type": "Tool",
+   "quote": "Amazon Bedrock's Invoke API"
+  },
+  {
+   "name": "Anthropic prompt caching",
+   "type": "Concept",
+   "quote": "silently broke Anthropic prompt caching"
+  },
+  {
+   "name": "cache hit rates",
+   "type": "Metric",
+   "quote": "warm-session cache hit rates dropped"
+  },
+  {
+   "name": "multi-turn Claude Code session",
+   "type": "Method",
+   "quote": "#32963 added a scripted multi-turn Claude Code session"
+  },
+  {
+   "name": "Opus 4.8",
+   "type": "Tool",
+   "quote": "older than Opus 4.8"
+  },
+  {
+   "name": "Sonnet 5",
+   "type": "Tool",
+   "quote": "Sonnet 5 and Fable 5"
+  },
+  {
+   "name": "Fable 5",
+   "type": "Tool",
+   "quote": "Sonnet 5 and Fable 5"
+  },
+  {
+   "name": "p95 turn latency",
+   "type": "Metric",
+   "quote": "p95 turn latency"
+  },
+  {
+   "name": "higher merge bar",
+   "type": "Concept",
+   "quote": "Bug fixes now carry a higher merge bar"
+  },
+  {
+   "name": "weekly load test",
+   "type": "Method",
+   "quote": "The team now runs a multi-turn e2e suite and weekly load test"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Claude Code",
+   "relation": "uses",
+   "target": "Amazon Bedrock's Invoke API",
+   "quote": "proxies running Claude Code on Amazon Bedrock's Invoke API",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Claude Code is running on Amazon Bedrock's Invoke API.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Anthropic prompt caching",
+   "relation": "measured_by",
+   "target": "cache hit rates",
+   "quote": "silently broke Anthropic prompt caching: warm-session cache hit rates dropped from roughly 90% to 25-45%",
+   "verifier": "supported",
+   "verifier_reason": "Quote ties Anthropic prompt caching to warm-session cache hit rates."
+  },
+  {
+   "source": "multi-turn Claude Code session",
+   "relation": "uses",
+   "target": "Claude Code",
+   "quote": "#32963 added a scripted multi-turn Claude Code session growing to roughly 250k tokens of context against real Bedrock",
+   "verifier": "supported",
+   "verifier_reason": "Quote describes a scripted multi-turn Claude Code session.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "LiteLLM",
+   "relation": "uses",
+   "target": "Amazon Bedrock's Invoke API",
+   "quote": "LiteLLM (BerriAI) reports an incident on July 4-10, 2026 affecting v1.91.0 and v1.91.1 where proxies running Claude Code on Amazon Bedrock's Invoke API",
+   "verifier": "co_mention",
+   "verifier_reason": "LiteLLM reports an incident; the API is used by proxies running Claude Code, not LiteLLM."
+  }
+ ]
+}
