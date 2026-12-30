@@ -6151,5 +6151,12 @@
   "authors": "Tian Pan",
   "publication": "Tianpan_Co",
   "date": "2026-07-02"
+ },
+ "zero-trust-authorization-and-discovery-for-enterprise-mcp": {
+  "title": "Zero-Trust Authorization and Discovery for Enterprise MCP",
+  "url": "https://arxiv.org/html/2609.22573",
+  "authors": "Huan Li Affiliation PayPal Inc, USA email huanli",
+  "publication": "arXiv",
+  "date": "2025-09-23"
  }
 }
