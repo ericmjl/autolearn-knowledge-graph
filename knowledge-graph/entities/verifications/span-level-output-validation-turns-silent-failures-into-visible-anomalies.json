@@ -1,0 +1,30 @@
+{
+ "note": "span-level-output-validation-turns-silent-failures-into-visible-anomalies",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 896,
+ "completion_tokens": 297,
+ "reasoning_tokens": 204,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 6.6,
+ "completion_tokens_all": 297,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Span-level output validation",
+   "relation": "improves_on",
+   "target": "Token counts and content length",
+   "verdict": "supported",
+   "reason": "Quote says span-level validation extends token counts/content length from count to content."
+  },
+  {
+   "id": 1,
+   "source": "Distribution tracking",
+   "relation": "contrasts_with",
+   "target": "Per-span checks",
+   "verdict": "supported",
+   "reason": "Quote sets distribution tracking against per-span checks, catching what they miss."
+  }
+ ]
+}

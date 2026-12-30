@@ -1,0 +1,119 @@
+{
+ "note": "span-level-output-validation-turns-silent-failures-into-visible-anomalies",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "e672495fa51f9700",
+ "extracted_at": "2026-12-30T14:08:36-05:00",
+ "prompt_tokens": 1464,
+ "completion_tokens": 3805,
+ "reasoning_tokens": 3018,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 74.9,
+ "completion_tokens_all": 3805,
+ "entities": [
+  {
+   "name": "Span-level output validation",
+   "type": "Method",
+   "quote": "Span-level output validation turns silent failures into visible anomalies that a completed span hides."
+  },
+  {
+   "name": "Silent failures",
+   "type": "Concept",
+   "quote": "Span-level output validation turns silent failures into visible anomalies that a completed span hides."
+  },
+  {
+   "name": "Claude Opus 4.6",
+   "type": "Tool",
+   "quote": "Zenodo documented a regression in Claude Opus 4.6 where the model returned zero-byte responses in 900 of 900 test cases"
+  },
+  {
+   "name": "Zenodo",
+   "type": "Organization",
+   "quote": "On August 22, 2025, Zenodo documented a regression in Claude Opus 4.6"
+  },
+  {
+   "name": "Schema conformance",
+   "type": "Method",
+   "quote": "Schema conformance asks whether required fields exist with the right types before the next step runs."
+  },
+  {
+   "name": "Semantic plausibility",
+   "type": "Concept",
+   "quote": "Semantic plausibility comes later, via a scoring layer such as a secondary model call or a rule-based check against the task's constraints."
+  },
+  {
+   "name": "Activity schema",
+   "type": "Concept",
+   "quote": "An activity schema tells the instrumentation layer when an empty answer is legitimate"
+  },
+  {
+   "name": "Distribution tracking",
+   "type": "Method",
+   "quote": "Distribution tracking catches what per-span checks miss."
+  },
+  {
+   "name": "Per-span checks",
+   "type": "Method",
+   "quote": "Distribution tracking catches what per-span checks miss."
+  },
+  {
+   "name": "Silent tool failures",
+   "type": "Concept",
+   "quote": "Silent tool failures run 3% to 15% of the time in production agents"
+  },
+  {
+   "name": "Token counts and content length",
+   "type": "Concept",
+   "quote": "token counts and content length trip on HTTP 200 success"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Span-level output validation",
+   "relation": "improves_on",
+   "target": "Token counts and content length",
+   "quote": "token counts and content length trip on HTTP 200 success. Span-level output validation extends that from the count to the content",
+   "verifier": "supported",
+   "verifier_reason": "Quote says span-level validation extends token counts/content length from count to content."
+  },
+  {
+   "source": "Distribution tracking",
+   "relation": "contrasts_with",
+   "target": "Per-span checks",
+   "quote": "Distribution tracking catches what per-span checks miss.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets distribution tracking against per-span checks, catching what they miss."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "Presence check",
+    "type": "Method",
+    "quote": "Presence asks whether the model returned anything at all."
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Semantic plausibility",
+    "relation": "uses",
+    "target": "Secondary model call",
+    "quote": "Semantic plausibility comes later, via a scoring layer such as a secondary model call or a rule-based check against the task's constraints."
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

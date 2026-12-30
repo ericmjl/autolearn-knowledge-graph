@@ -6598,7 +6598,8 @@
    "aliases": [
     "silent failures",
     "SILENT_FAILURE",
-    "silent-failure pattern"
+    "silent-failure pattern",
+    "Silent failures"
    ],
    "status": "auto"
   },
@@ -68913,6 +68914,72 @@
    "type": "Dataset",
    "aliases": [],
    "status": "auto"
+  },
+  "zenodo": {
+   "name": "Zenodo",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "activity-schema": {
+   "name": "activity schema",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "score-distribution-shifts": {
+   "name": "Score distribution shifts",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "zero-byte-responses": {
+   "name": "Zero-byte responses",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "instrumentation-at-each-step-boundary": {
+   "name": "Instrumentation at each step boundary",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "span-level-output-validation": {
+   "name": "Span-level output validation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "schema-conformance": {
+   "name": "Schema conformance",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "semantic-plausibility": {
+   "name": "Semantic plausibility",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "distribution-tracking": {
+   "name": "Distribution tracking",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "silent-tool-failures": {
+   "name": "Silent tool failures",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "token-counts-and-content-length": {
+   "name": "Token counts and content length",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -107348,6 +107415,46 @@
    "string": 0.757,
    "cosine": 0.889,
    "note": "task-ambiguity-is-answered-with-in-context-examples-not-negative-space-specs-alone",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Score distribution shifts",
+   "b": "distribution shift",
+   "b_id": "distribution-shift",
+   "string": 0.857,
+   "cosine": 0.874,
+   "note": "notes-on-how-to-detect-silent-failures-in-ai-agent-responses",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Span-level output validation",
+   "b": "Output validation",
+   "b_id": "output-validation",
+   "string": 0.756,
+   "cosine": 0.839,
+   "note": "span-level-output-validation-turns-silent-failures-into-visible-anomalies",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Distribution tracking",
+   "b": "Distributed tracing",
+   "b_id": "distributed-tracing",
+   "string": 0.85,
+   "cosine": 0.827,
+   "note": "span-level-output-validation-turns-silent-failures-into-visible-anomalies",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Silent tool failures",
+   "b": "quiet tool failure",
+   "b_id": "quiet-tool-failure",
+   "string": 0.865,
+   "cosine": 0.899,
+   "note": "span-level-output-validation-turns-silent-failures-into-visible-anomalies",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

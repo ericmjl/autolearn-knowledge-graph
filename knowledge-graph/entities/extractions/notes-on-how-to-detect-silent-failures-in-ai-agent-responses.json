@@ -1,0 +1,106 @@
+{
+ "note": "notes-on-how-to-detect-silent-failures-in-ai-agent-responses",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "64537e57c3775740",
+ "extracted_at": "2026-12-30T14:08:38-05:00",
+ "prompt_tokens": 1627,
+ "completion_tokens": 3777,
+ "reasoning_tokens": 3062,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 77.5,
+ "completion_tokens_all": 3777,
+ "entities": [
+  {
+   "name": "Silent failures",
+   "type": "Concept",
+   "quote": "Silent failures do not break control flow."
+  },
+  {
+   "name": "Claude Opus 4.6",
+   "type": "Tool",
+   "quote": "Zenodo documented a regression in Claude Opus 4.6 where the model returned zero-byte responses in 900 of 900 test cases."
+  },
+  {
+   "name": "Zenodo",
+   "type": "Organization",
+   "quote": "Zenodo documented a regression in Claude Opus 4.6 where the model returned zero-byte responses in 900 of 900 test cases."
+  },
+  {
+   "name": "Prefactor",
+   "type": "Organization",
+   "quote": "At Prefactor, validation checks each span against the activity schema for the task, scores the result, and writes the outcome to the audit trail."
+  },
+  {
+   "name": "activity schema",
+   "type": "Concept",
+   "quote": "At Prefactor, validation checks each span against the activity schema for the task, scores the result, and writes the outcome to the audit trail."
+  },
+  {
+   "name": "audit trail",
+   "type": "Concept",
+   "quote": "At Prefactor, validation checks each span against the activity schema for the task, scores the result, and writes the outcome to the audit trail."
+  },
+  {
+   "name": "Score distribution shifts",
+   "type": "Concept",
+   "quote": "Score distribution shifts reveal regressions that per-span checks miss."
+  },
+  {
+   "name": "per-span checks",
+   "type": "Method",
+   "quote": "Score distribution shifts reveal regressions that per-span checks miss."
+  },
+  {
+   "name": "Zero-byte responses",
+   "type": "Concept",
+   "quote": "Zero-byte responses with a completed span are failures, not successes."
+  },
+  {
+   "name": "Instrumentation at each step boundary",
+   "type": "Method",
+   "quote": "Instrumentation at each step boundary isolates where failures originate."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Prefactor",
+   "relation": "uses",
+   "target": "activity schema",
+   "quote": "At Prefactor, validation checks each span against the activity schema for the task, scores the result, and writes the outcome to the audit trail.",
+   "verifier": "supported",
+   "verifier_reason": "Validation checks each span against the activity schema, actively using it.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Prefactor",
+   "relation": "uses",
+   "target": "audit trail",
+   "quote": "At Prefactor, validation checks each span against the activity schema for the task, scores the result, and writes the outcome to the audit trail.",
+   "verifier": "supported",
+   "verifier_reason": "Outcome is written to the audit trail, actively using it.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Score distribution shifts",
+   "relation": "improves_on",
+   "target": "per-span checks",
+   "quote": "Score distribution shifts reveal regressions that per-span checks miss.",
+   "verifier": "supported",
+   "verifier_reason": "Score distribution shifts reveal regressions per-span checks miss, doing better."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

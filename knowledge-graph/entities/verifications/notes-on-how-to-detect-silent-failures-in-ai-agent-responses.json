@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-how-to-detect-silent-failures-in-ai-agent-responses",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 938,
+ "completion_tokens": 446,
+ "reasoning_tokens": 318,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 8.0,
+ "completion_tokens_all": 446,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Prefactor",
+   "relation": "uses",
+   "target": "activity schema",
+   "verdict": "supported",
+   "reason": "Validation checks each span against the activity schema, actively using it."
+  },
+  {
+   "id": 1,
+   "source": "Prefactor",
+   "relation": "uses",
+   "target": "audit trail",
+   "verdict": "supported",
+   "reason": "Outcome is written to the audit trail, actively using it."
+  },
+  {
+   "id": 2,
+   "source": "Score distribution shifts",
+   "relation": "improves_on",
+   "target": "per-span checks",
+   "verdict": "supported",
+   "reason": "Score distribution shifts reveal regressions per-span checks miss, doing better."
+  }
+ ]
+}
