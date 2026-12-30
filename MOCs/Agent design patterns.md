@@ -124,6 +124,7 @@
 - [[notes-on-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via|PassiveQA: A Three-Action Framework for Epistemically Calibrated Question Answering via Supervised Finetuning]]
 - [[notes-on-masprism-lightweight-failure-attribution-for-multi-agent-systems-using-prefill-stage|MASPrism: Lightweight Failure Attribution for Multi-Agent Systems Using Prefill-Stage Signals]]
 - [[notes-on-diagnosing-and-mitigating-context-rot-in-long-horizon-search|Diagnosing and Mitigating Context Rot in Long-horizon Search]]
+- [[notes-on-task-ambiguity-in-humans-and-language-models|Task Ambiguity in Humans and Language Models]]
 
 ## Notes
 
@@ -204,6 +205,7 @@
 - [[pre-execution-budget-ceilings-not-dashboards-stop-agent-spend-at-the-wall|Pre-execution budget ceilings, not dashboards, stop agent spend at the wall]]
 - [[request-path-policy-turns-encrypted-traces-into-an-auditable-boundary|Request-path policy turns encrypted traces into an auditable boundary]]
 - [[inconclusive-failure-rate-extends-the-focused-vs-full-gap-to-multi-turn-trajectories|Inconclusive-failure rate extends the focused-vs-full gap to multi-turn trajectories]]
+- [[task-ambiguity-is-answered-with-in-context-examples-not-negative-space-specs-alone|Task ambiguity is answered with in-context examples, not negative-space specs alone]]
 
 ## Open questions
 

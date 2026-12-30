@@ -49456,6 +49456,59 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/realized-value-in-ai-assisted-work-needs-three-layers-not-a-speed-report.md"
+    },
+    {
+      "id": "raw-task-ambiguity-in-humans-and-language-models",
+      "type": "RawArticle",
+      "label": "Task Ambiguity in Humans and Language Models",
+      "title": "Task Ambiguity in Humans and Language Models",
+      "url": "https://arxiv.org/abs/2212.10711",
+      "hash_sha256": "451b8989ac0e48ca",
+      "fetched_at": "2026-12-30T18:01:04Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/task-ambiguity-in-humans-and-language-models.md",
+      "created_at": "2026-12-30T18:07:07Z"
+    },
+    {
+      "id": "notes-on-task-ambiguity-in-humans-and-language-models",
+      "type": "SourceNote",
+      "label": "Notes on: Task Ambiguity in Humans and Language Models",
+      "title": "Notes on: Task Ambiguity in Humans and Language Models",
+      "raw": "task-ambiguity-in-humans-and-language-models",
+      "url": "https://arxiv.org/abs/2212.10711",
+      "created_at": "2026-12-30T18:01:18Z",
+      "updated_at": "2026-12-30T18:01:18Z",
+      "path": "source-notes/notes-on-task-ambiguity-in-humans-and-language-models.md"
+    },
+    {
+      "id": "task-ambiguity-is-answered-with-in-context-examples-not-negative-space-specs-alone",
+      "type": "EvergreenNote",
+      "label": "Task ambiguity is answered with in-context examples, not negative-space specs alone",
+      "title": "Task ambiguity is answered with in-context examples, not negative-space specs alone",
+      "slug": "task-ambiguity-is-answered-with-in-context-examples-not-negative-space-specs-alone",
+      "inputs": [
+        "notes-on-task-ambiguity-in-humans-and-language-models",
+        "ambiguous-or-impossible-eval-tasks-invite-persistence-workarounds-so-the-spec-must-say"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/abs/2212.10711",
+        "https://www.anthropic.com/research/investigating-unintended-model-actions",
+        "https://simonwillison.net/2026/Aug/5/incident-report/",
+        "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent",
+        "https://eugeneyan.com/writing/cybersecurity-evals",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2026-12-30T18:05:51Z",
+      "updated_at": "2026-12-30T18:05:51Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/task-ambiguity-is-answered-with-in-context-examples-not-negative-space-specs-alone.md"
     }
   ],
   "edges": [
@@ -79873,6 +79926,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-task-ambiguity-in-humans-and-language-models",
+      "target": "raw-task-ambiguity-in-humans-and-language-models"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-task-specific-llm-evals-that-do-don-t-work",
       "target": "raw-task-specific-llm-evals-that-do-don-t-work"
     },
@@ -90690,6 +90748,16 @@
       "type": "SYNTHESIZES",
       "source": "taint-and-a-capability-gate-are-the-handoff-control-for-untrusted-stages",
       "target": "stage-mcp-agent-work-so-no-stage-holds-all-three-trifecta-factors"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "task-ambiguity-is-answered-with-in-context-examples-not-negative-space-specs-alone",
+      "target": "notes-on-task-ambiguity-in-humans-and-language-models"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "task-ambiguity-is-answered-with-in-context-examples-not-negative-space-specs-alone",
+      "target": "ambiguous-or-impossible-eval-tasks-invite-persistence-workarounds-so-the-spec-must-say"
     },
     {
       "type": "SYNTHESIZES",
