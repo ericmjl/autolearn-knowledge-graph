@@ -3492,6 +3492,13 @@
   "publication": "IntuitionLabs",
   "date": "2026-09-05"
  },
+ "longmemeval-v2-evaluating-long-term-agent-memory-toward-experienced-colleagues": {
+  "title": "LongMemEval-V2: Evaluating Long-Term Agent Memory Toward Experienced Colleagues",
+  "url": "https://arxiv.org/html/2605.12493",
+  "authors": "Di Wu † † thanks Correspondence, Kwchang Ucla Edu",
+  "publication": "arXiv",
+  "date": "2026-04-23"
+ },
  "madrigal-s-failures-as-eval-suites-pattern-and-how-flow-already-provides-the": {
   "title": "Madrigal's \\\"Failures as Eval Suites\\\" Pattern and How Flow Already Provides the Infrastructure",
   "url": "https://dev.to/srijith/madrigals-failures-as-eval-suites-pattern-and-how-flow-already-provides-the-infrastructure-2oid",
