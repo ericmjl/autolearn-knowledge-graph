@@ -4542,6 +4542,13 @@
   "publication": "PyPI",
   "date": "2026-12-03"
  },
+ "root-cause-attribution-is-a-search-problem-continual-search-for-long-horizon-agent": {
+  "title": "Root-Cause Attribution Is a Search Problem: Continual Search for Long-Horizon Agent Failures",
+  "url": "https://arxiv.org/html/2609.13463",
+  "authors": "Harsh Raj Affiliation Scale AI",
+  "publication": "arXiv",
+  "date": "2026-08-21"
+ },
  "rope-routed-origin-policy-enforcement-against-indirect-prompt-injection": {
   "title": "ROPE: Routed Origin Policy Enforcement against Indirect Prompt Injection",
   "url": "http://arxiv.org/abs/2608.27496",
