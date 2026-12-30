@@ -48570,6 +48570,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/coverage-only-fires-when-the-decomposition-behind-it-is-grounded.md"
+    },
+    {
+      "id": "raw-masprism-lightweight-failure-attribution-for-multi-agent-systems-using-prefill-stage",
+      "type": "RawArticle",
+      "label": "MASPrism: Lightweight Failure Attribution for Multi-Agent Systems Using Prefill-Stage Signals",
+      "title": "MASPrism: Lightweight Failure Attribution for Multi-Agent Systems Using Prefill-Stage Signals",
+      "url": "https://arxiv.org/abs/2605.07509",
+      "hash_sha256": "32e9242f88c56139",
+      "fetched_at": "2026-12-30T02:01:17Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/masprism-lightweight-failure-attribution-for-multi-agent-systems-using-prefill-stage.md",
+      "created_at": "2026-12-30T02:05:53Z"
+    },
+    {
+      "id": "notes-on-masprism-lightweight-failure-attribution-for-multi-agent-systems-using-prefill-stage",
+      "type": "SourceNote",
+      "label": "Notes on: MASPrism: Lightweight Failure Attribution for Multi-Agent Systems Using Prefill-Stage Signals",
+      "title": "Notes on: MASPrism: Lightweight Failure Attribution for Multi-Agent Systems Using Prefill-Stage Signals",
+      "raw": "masprism-lightweight-failure-attribution-for-multi-agent-systems-using-prefill-stage",
+      "url": "https://arxiv.org/abs/2605.07509",
+      "created_at": "2026-12-30T02:01:30Z",
+      "updated_at": "2026-12-30T02:01:30Z",
+      "path": "source-notes/notes-on-masprism-lightweight-failure-attribution-for-multi-agent-systems-using-prefill-stage.md"
+    },
+    {
+      "id": "prefill-stage-signals-attribute-failure-before-the-model-writes-it",
+      "type": "EvergreenNote",
+      "label": "Prefill-stage signals attribute failure before the model writes it",
+      "title": "Prefill-stage signals attribute failure before the model writes it",
+      "slug": "prefill-stage-signals-attribute-failure-before-the-model-writes-it",
+      "inputs": [
+        "notes-on-masprism-lightweight-failure-attribution-for-multi-agent-systems-using-prefill-stage",
+        "early-step-position-bias-pushes-failure-attribution-toward-the-true-root-cause"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/abs/2605.07509",
+        "https://arxiv.org/html/2606.03467",
+        "https://arxiv.org/html/2604.22708v1",
+        "https://blog.langchain.dev/langgraph-multi-agent-workflows/",
+        "https://en.wikipedia.org/wiki/Multi-agent_system"
+      ],
+      "created_at": "2026-12-30T02:04:40Z",
+      "updated_at": "2026-12-30T02:04:40Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/prefill-stage-signals-attribute-failure-before-the-model-writes-it.md"
     }
   ],
   "edges": [
@@ -77108,6 +77156,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-masprism-lightweight-failure-attribution-for-multi-agent-systems-using-prefill-stage",
+      "target": "raw-masprism-lightweight-failure-attribution-for-multi-agent-systems-using-prefill-stage"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-mastering-rag-8-failure-modes-to-evaluate-before-going-to-production-splunk",
       "target": "raw-mastering-rag-8-failure-modes-to-evaluate-before-going-to-production-splunk"
     },
@@ -86394,6 +86447,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "prefill-stage-signals-attribute-failure-before-the-model-writes-it",
+      "target": "notes-on-masprism-lightweight-failure-attribution-for-multi-agent-systems-using-prefill-stage"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "prefill-stage-signals-attribute-failure-before-the-model-writes-it",
+      "target": "early-step-position-bias-pushes-failure-attribution-toward-the-true-root-cause"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "prefix-level-trust-tracking-locates-the-onset-seam-where-step-local-signals-cannot",
       "target": "notes-on-beyond-suspicious-steps-ontological-trust-in-long-horizon-agents"
     },
@@ -89963,6 +90026,27 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-masprism-lightweight-failure-attribution-for-multi-agent-systems-using-prefill-stage",
+      "target": "multi-agent-systems",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-masprism-lightweight-failure-attribution-for-multi-agent-systems-using-prefill-stage",
+      "target": "output-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "prefill-stage-signals-attribute-failure-before-the-model-writes-it",
+      "target": "output-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }

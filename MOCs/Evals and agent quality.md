@@ -412,6 +412,7 @@
 - [[notes-on-stratified-eval-sets-for-rare-high-risk-cases-sourcex|Stratified Eval Sets for Rare High-Risk Cases | SourceX]]
 - [[notes-on-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via|PassiveQA: A Three-Action Framework for Epistemically Calibrated Question Answering via Supervised Finetuning]]
 - [[notes-on-a-closer-look-at-claim-decomposition|A Closer Look at Claim Decomposition]]
+- [[notes-on-masprism-lightweight-failure-attribution-for-multi-agent-systems-using-prefill-stage|MASPrism: Lightweight Failure Attribution for Multi-Agent Systems Using Prefill-Stage Signals]]
 
 ## Notes
 
@@ -856,6 +857,7 @@
 - [[fresh-calibration-comes-from-decay-and-delta-analysis-not-static-thresholds|Fresh calibration comes from decay and delta analysis, not static thresholds]]
 - [[static-eval-sets-age-in-six-modes-review-gated-promotion-repairs-them|Static eval sets age in six modes; review-gated promotion repairs them]]
 - [[coverage-only-fires-when-the-decomposition-behind-it-is-grounded|Coverage only fires when the decomposition behind it is grounded]]
+- [[prefill-stage-signals-attribute-failure-before-the-model-writes-it|Prefill-stage signals attribute failure before the model writes it]]
 
 ## Open questions
 
