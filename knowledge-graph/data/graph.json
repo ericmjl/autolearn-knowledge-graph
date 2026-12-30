@@ -49677,6 +49677,58 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/signed-provenance-carries-an-origin-assertion-across-the-gateway-boundary.md"
+    },
+    {
+      "id": "raw-mind-the-gap-text-safety-does-not-transfer-to-tool-call-safety-in-llm-agents",
+      "type": "RawArticle",
+      "label": "Mind the GAP: Text Safety Does Not Transfer to Tool-Call Safety in LLM Agents",
+      "title": "Mind the GAP: Text Safety Does Not Transfer to Tool-Call Safety in LLM Agents",
+      "url": "https://arxiv.org/html/2602.16943",
+      "hash_sha256": "f25c6c5f8687d291",
+      "fetched_at": "2026-12-30T22:01:18Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/mind-the-gap-text-safety-does-not-transfer-to-tool-call-safety-in-llm-agents.md",
+      "created_at": "2026-12-30T22:06:15Z"
+    },
+    {
+      "id": "notes-on-mind-the-gap-text-safety-does-not-transfer-to-tool-call-safety-in-llm-agents",
+      "type": "SourceNote",
+      "label": "Notes on: Mind the GAP: Text Safety Does Not Transfer to Tool-Call Safety in LLM Agents",
+      "title": "Notes on: Mind the GAP: Text Safety Does Not Transfer to Tool-Call Safety in LLM Agents",
+      "raw": "mind-the-gap-text-safety-does-not-transfer-to-tool-call-safety-in-llm-agents",
+      "url": "https://arxiv.org/html/2602.16943",
+      "created_at": "2026-12-30T22:01:44Z",
+      "updated_at": "2026-12-30T22:01:44Z",
+      "path": "source-notes/notes-on-mind-the-gap-text-safety-does-not-transfer-to-tool-call-safety-in-llm-agents.md"
+    },
+    {
+      "id": "text-safety-cannot-govern-tool-call-behavior-so-agents-need-action-level-measurement",
+      "type": "EvergreenNote",
+      "label": "Text safety cannot govern tool-call behavior, so agents need action-level measurement",
+      "title": "Text safety cannot govern tool-call behavior, so agents need action-level measurement",
+      "slug": "text-safety-cannot-govern-tool-call-behavior-so-agents-need-action-level-measurement",
+      "inputs": [
+        "notes-on-mind-the-gap-text-safety-does-not-transfer-to-tool-call-safety-in-llm-agents",
+        "server-side-binding-controls-close-replayable-encrypted-reasoning"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2602.16943",
+        "https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign/",
+        "https://nsfocusglobal.com/ai-security-incident-case-encrypted-reasoning-blocks-of-proprietary-llms-can-be-stolen-via-cross-model-replay/",
+        "https://simonwillison.net/2026/Aug/11/stealing-reasoning-traces/",
+        "https://simonwillison.net/2026/Sep/17/compaction-summaries/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent",
+        "https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks",
+        "https://openai.com/index/combatting-adversarial-distillation/"
+      ],
+      "created_at": "2026-12-30T22:05:08Z",
+      "updated_at": "2026-12-30T22:05:08Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/text-safety-cannot-govern-tool-call-behavior-so-agents-need-action-level-measurement.md"
     }
   ],
   "edges": [
@@ -76486,6 +76538,48 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-observability-in-practice-from-trace-to-eval-in-a-production-loop-llm-pioneer-hub",
+      "target": "tool-name",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-agent-audit-log-integrity-is-append-only-enough-fullmakt",
+      "target": "tool-name",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-mcp-server-registry-discovery-versioning-trust",
+      "target": "tool-name",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
+      "target": "tool-results",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-zero-trust-authorization-and-discovery-for-enterprise-mcp",
+      "target": "tool-name",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "risk-graded-retention-keeps-agent-traces-useful-at-production-scale",
+      "target": "tool-name",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -79099,6 +79193,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-mimo-code-scaling-coding-agents-to-long-horizon-tasks",
       "target": "raw-mimo-code-scaling-coding-agents-to-long-horizon-tasks"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-mind-the-gap-text-safety-does-not-transfer-to-tool-call-safety-in-llm-agents",
+      "target": "raw-mind-the-gap-text-safety-does-not-transfer-to-tool-call-safety-in-llm-agents"
     },
     {
       "type": "SUMMARIZES",
@@ -91041,6 +91140,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "text-safety-cannot-govern-tool-call-behavior-so-agents-need-action-level-measurement",
+      "target": "notes-on-mind-the-gap-text-safety-does-not-transfer-to-tool-call-safety-in-llm-agents"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "text-safety-cannot-govern-tool-call-behavior-so-agents-need-action-level-measurement",
+      "target": "server-side-binding-controls-close-replayable-encrypted-reasoning"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "the-cost-of-an-agent-includes-review-and-ownership-not-just-its-tokens",
       "target": "notes-on-what-does-it-cost-to-run-an-ai-agent-in-production"
     },
@@ -92125,43 +92234,15 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-agent-observability-in-practice-from-trace-to-eval-in-a-production-loop-llm-pioneer-hub",
-      "target": "tool-name",
+      "source": "notes-on-mind-the-gap-text-safety-does-not-transfer-to-tool-call-safety-in-llm-agents",
+      "target": "tool-calls",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-ai-agent-audit-log-integrity-is-append-only-enough-fullmakt",
-      "target": "tool-name",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-mcp-server-registry-discovery-versioning-trust",
-      "target": "tool-name",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
-      "target": "tool-results",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-zero-trust-authorization-and-discovery-for-enterprise-mcp",
-      "target": "tool-name",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "risk-graded-retention-keeps-agent-traces-useful-at-production-scale",
-      "target": "tool-name",
+      "source": "text-safety-cannot-govern-tool-call-behavior-so-agents-need-action-level-measurement",
+      "target": "agents-need",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

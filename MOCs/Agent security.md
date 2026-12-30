@@ -153,6 +153,7 @@
 - [[notes-on-beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large|Beyond Content Safety: Real-Time Monitoring for Reasoning Vulnerabilities in Large Language Models]]
 - [[notes-on-polished-but-unresolved-identifying-late-stage-pressure-states-in-long-horizon-tool-use|Polished but Unresolved: Identifying Late-Stage Pressure States in Long-Horizon Tool-Use Agents]]
 - [[notes-on-zero-trust-authorization-and-discovery-for-enterprise-mcp|Zero-Trust Authorization and Discovery for Enterprise MCP]]
+- [[notes-on-mind-the-gap-text-safety-does-not-transfer-to-tool-call-safety-in-llm-agents|Mind the GAP: Text Safety Does Not Transfer to Tool-Call Safety in LLM Agents]]
 
 ## Notes
 
@@ -301,6 +302,7 @@
 - [[co-evolving-the-attacker-with-the-live-defender-closes-the-multi-turn-gap|Co-evolving the attacker with the live defender closes the multi-turn gap]]
 - [[late-stage-pressure-is-readable-in-hidden-states-before-an-agent-commits|Late-stage pressure is readable in hidden states before an agent commits]]
 - [[signed-provenance-carries-an-origin-assertion-across-the-gateway-boundary|Signed provenance carries an origin assertion across the gateway boundary]]
+- [[text-safety-cannot-govern-tool-call-behavior-so-agents-need-action-level-measurement|Text safety cannot govern tool-call behavior, so agents need action-level measurement]]
 
 ## Open questions
 
