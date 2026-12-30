@@ -4031,6 +4031,13 @@
   "publication": "AI Evals Academy",
   "date": "2026-01-01"
  },
+ "passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via": {
+  "title": "PassiveQA: A Three-Action Framework for Epistemically Calibrated Question Answering via Supervised Finetuning",
+  "url": "https://arxiv.org/html/2604.04565v1",
+  "authors": "Madhav S Baidya Affiliation Indian Institute",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "path-dependence-under-adaptive-ai-delegation-oscholar": {
   "title": "Path Dependence under Adaptive AI Delegation | Oscholar",
   "url": "https://oscholar.cn/paper/967057",
