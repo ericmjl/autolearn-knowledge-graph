@@ -6834,6 +6834,38 @@
    "verdict": "supported",
    "verifier_reason": "Passage identifies it as a benchmark warning that no single evaluator works equally well across benchmarks."
   },
+  "agentrunbook-c": {
+   "evidence_quote": "AgentRunbook-C, a coding-agent memory that stores trajectories as files and reaches 74.9% and 70.1%",
+   "generated_at": "2026-12-30T11:40:35-05:00",
+   "input_hash": "537ba712695ed2c1",
+   "model": "inkling-2-mini",
+   "name": "AgentRunbook-C",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-longmemeval-v2-evaluating-long-term-agent-memory-toward-experienced-colleagues",
+    "trajectory-memory-fails-without-event-and-strategy-layers"
+   ],
+   "text": "AgentRunbook-C is a coding-agent memory that stores trajectories as files and reaches 74.9% and 70.1%, beating the off-the-shelf Codex baseline while running 32% faster at query time.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages directly describe it as a coding-agent memory storing trajectories as files, with the stated scores and speed advantage."
+  },
+  "agentrunbook-r": {
+   "evidence_quote": "AgentRunbook-R, a three-pool RAG pipeline that reaches 58.6% on the small tier and 57.0% on the medium tier",
+   "generated_at": "2026-12-30T11:40:35-05:00",
+   "input_hash": "eeb0bc1a9c6c2893",
+   "model": "inkling-2-mini",
+   "name": "AgentRunbook-R",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-longmemeval-v2-evaluating-long-term-agent-memory-toward-experienced-colleagues",
+    "trajectory-memory-fails-without-event-and-strategy-layers"
+   ],
+   "text": "AgentRunbook-R is a three-pool RAG pipeline that reaches 58.6% on the small tier and 57.0% on the medium tier.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages directly describe it as a three-pool RAG pipeline reaching 58.6% small and 57.0% medium."
+  },
   "agentrx": {
    "evidence_quote": "GPT-5.5 drops from 0.310 to 0.241 on AgentRx",
    "generated_at": "2026-12-30T04:40:17-05:00",
@@ -24076,6 +24108,35 @@
    "verdict": "supported",
    "verifier_reason": "Passage says CDC routes creation/update events into a stream processor within milliseconds, keeping embeddings current in streaming RAG."
   },
+  "change-driven-architecture-flow": {
+   "evidence_quote": "The flow runs approved AI system, change event detected, change classified, approval freshness checked, evidence and owner review, risk and boundary evaluation, then the decision and continued use only if approval remains valid, with an audit record preserved.",
+   "generated_at": "2026-12-30T11:40:35-05:00",
+   "input_hash": "793b4941ef6628de",
+   "model": "inkling-2-mini",
+   "name": "change-driven architecture flow",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference"
+   ],
+   "text": "Change-driven architecture flow is a sequence that rechecks an approved AI system after change: change event detected, classified, approval freshness checked, evidence and owner review, risk and boundary evaluation, then decision and continued use only if approval remains valid, with an audit record preserved.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the flow sequence and audit-record preservation essentially verbatim."
+  },
+  "change-event-checklist": {
+   "generated_at": "2026-12-30T11:41:12-05:00",
+   "input_hash": "43f670c4e10904af",
+   "model": "inkling-2-mini",
+   "name": "change-event checklist",
+   "prompt_version": "d4",
+   "source_notes": [
+    "judge-validation-needs-fresh-per-policy-oracle-labels-not-a-change-event-checklist"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "change-events": {
    "evidence_quote": "Recalibration runs on change events and drift alarms.",
    "generated_at": "2026-12-11T21:48:49-05:00",
@@ -24091,6 +24152,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage states recalibration runs on change events and drift alarms."
   },
+  "change-failure-rates": {
+   "generated_at": "2026-12-30T11:41:12-05:00",
+   "input_hash": "7fa000619ccf88d3",
+   "model": "inkling-2-mini",
+   "name": "change failure rates",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-approval-fatigue-in-ai-agents-and-how-to-test-for-it"
+   ],
+   "text": "",
+   "type": "Metric",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "change-manifest": {
    "evidence_quote": "Every modification lands in files with a change manifest.",
    "generated_at": "2026-12-10T21:48:57-05:00",
@@ -24105,6 +24180,66 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages state the manifest records the listed fields and is verified by the next evaluation round."
+  },
+  "change-triggered-review": {
+   "evidence_quote": "Cohort evals flip from change-triggered review to continuous coverage once per-call scoring cost drops low enough.",
+   "generated_at": "2026-12-30T11:41:12-05:00",
+   "input_hash": "1dc48596ebd59ce7",
+   "model": "inkling-2-mini",
+   "name": "change-triggered review",
+   "prompt_version": "d4",
+   "source_notes": [
+    "cohort-evals-flip-from-change-triggered-review-to-continuous-coverage"
+   ],
+   "text": "Change-triggered review is a gating mode for cohort evals, where review is triggered by significant changes rather than run continuously.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says cohort layer was gated on significant changes and flips from change-triggered review to continuous coverage."
+  },
+  "changkun-ou": {
+   "candidate": "Changkun Ou is a person who argues that agreement among language-model reviewers is weak evidence of correctness because the parties making it share architecture, providers, and data, so their errors correlate.",
+   "evidence_quote": "agreement among language-model reviewers is weak evidence of correctness",
+   "generated_at": "2026-12-30T11:41:27-05:00",
+   "input_hash": "2444ca0113b1cee7",
+   "model": "inkling-2-mini",
+   "name": "Changkun Ou",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-adversarial-verification-when-ai-reviewers-share-blind-spots-latere"
+   ],
+   "text": "",
+   "type": "Person",
+   "verdict": "rule_rejected",
+   "verifier_reason": "rule: lists what the person or organization reported instead of saying what it is; verifier: Passage identifies Changkun Ou as a person arguing that agreement among language-model reviewers is weak evidence of correctness due to shared architecture, providers, and data."
+  },
+  "channel-design": {
+   "evidence_quote": "the channel design, not the log, carried the collaboration",
+   "generated_at": "2026-12-30T11:41:27-05:00",
+   "input_hash": "0fdb71192fba113c",
+   "model": "inkling-2-mini",
+   "name": "channel design",
+   "prompt_version": "d4",
+   "source_notes": [
+    "record-actions-at-dispatch-not-at-narration"
+   ],
+   "text": "Channel design is the aspect of a shared board that carries collaboration, rather than the log.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states that on a shared board, the channel design, not the log, carried the collaboration."
+  },
+  "channel-separation": {
+   "generated_at": "2026-12-30T11:41:27-05:00",
+   "input_hash": "865b1e460e3b097c",
+   "model": "inkling-2-mini",
+   "name": "channel separation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "characterization-tests": {
    "evidence_quote": "Pin behavior with characterization tests before agents improve it.",
@@ -24136,6 +24271,37 @@
    "type": "Paper",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "charged-tokens-per-resolved-task": {
+   "candidate": "Charged tokens per resolved task is the quantity that varies by more than 20-fold across six open-source harnesses for the same lightweight coding model.",
+   "evidence_quote": "charged tokens per resolved task vary by more than 20-fold",
+   "generated_at": "2026-12-30T11:41:27-05:00",
+   "input_hash": "a640b2c9b43e7be8",
+   "model": "inkling-2-mini",
+   "name": "charged tokens per resolved task",
+   "prompt_version": "d4",
+   "source_notes": [
+    "pairing-specific-failures-and-token-cost-set-the-harness-choice"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passage reports that charged tokens per resolved task vary by more than 20-fold across six harnesses; it does not define what the quantity is."
+  },
+  "chart-validation": {
+   "evidence_quote": "chart validation inspects readability and plausibility rather than recomputing encoded values",
+   "generated_at": "2026-12-30T11:41:53-05:00",
+   "input_hash": "dbfced9206a13bb8",
+   "model": "inkling-2-mini",
+   "name": "chart validation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "code-release-does-not-buy-verification-in-research-agents"
+   ],
+   "text": "Chart validation is a check that inspects readability and plausibility of charts rather than recomputing encoded values.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states chart validation inspects readability and plausibility rather than recomputing encoded values."
   },
   "chase": {
    "evidence_quote": "a Proposer edits the harness around a fixed model, a Challenger searches executable protocol transforms to maximize gain destruction",
@@ -24172,6 +24338,20 @@
    "type": "Person",
    "verdict": "not_a_definition",
    "verifier_reason": "Passage only reports what Hughes argues, not what kind of person/entity he is beyond being a person."
+  },
+  "chat-completions-api": {
+   "generated_at": "2026-12-30T11:41:53-05:00",
+   "input_hash": "90871d7a9828cbb5",
+   "model": "inkling-2-mini",
+   "name": "Chat Completions API",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-openai-four-layers-of-monitors-watch-every-frontier-rl-run"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "chat-latest": {
    "evidence_quote": "moving aliases such as chat-latest keep updating",
@@ -24238,6 +24418,20 @@
    "verdict": "supported",
    "verifier_reason": "Passages use Chatbot Arena prompts/benchmark to evaluate LLM judges via pairwise ranking accuracy and held-out Kendall tau."
   },
+  "chatbot-traffic": {
+   "generated_at": "2026-12-30T11:41:53-05:00",
+   "input_hash": "1c57be6beccdba95",
+   "model": "inkling-2-mini",
+   "name": "chatbot traffic",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "chatdev": {
    "generated_at": "2026-12-07T15:24:10-05:00",
    "input_hash": "1c05cc56915d97be",
@@ -24251,6 +24445,37 @@
    "type": "Tool",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "chatgpt-codex-oauth-route": {
+   "evidence_quote": "On the ChatGPT Codex OAuth route, gpt-5.4/5.5/5.6 and GPT-6 Astra are hard-capped at a 272K window",
+   "generated_at": "2026-12-30T11:41:53-05:00",
+   "input_hash": "b6c6e68b03c41172",
+   "model": "inkling-2-mini",
+   "name": "ChatGPT Codex OAuth route",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-context-compression-and-caching"
+   ],
+   "text": "The ChatGPT Codex OAuth route is a route on which gpt-5.4/5.5/5.6 and GPT-6 Astra are hard-capped at a 272K window.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the route is where gpt-5.4/5.5/5.6 and GPT-6 Astra are hard-capped at 272K; definition adds nothing beyond that."
+  },
+  "chatgpt-product": {
+   "candidate": "ChatGPT product is a deployed product that held every valid reframing trial (0/48) where the API model leaks up to 100%, with no instrumentation attributing the mechanism.",
+   "evidence_quote": "On the ChatGPT product every valid reframing trial held (0/48)",
+   "generated_at": "2026-12-30T11:42:25-05:00",
+   "input_hash": "3d599e86e4770b71",
+   "model": "inkling-2-mini",
+   "name": "ChatGPT product",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passage reports trial outcomes and mechanism-unknown findings, not what the product is."
   },
   "chatgpt-study-mode": {
    "evidence_quote": "Learning modes in assistants (ChatGPT Study Mode, Claude Code Explanatory) are suggested as interventions",
@@ -24300,6 +24525,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe cheap judges as low-cost scorers that grade items/outputs and forward only uncertain/miscalibrated cases to stronger judges or frontier models."
   },
+  "cheap-output-checks": {
+   "evidence_quote": "the authors recommend skipping probe-based detection for verifiable rewards in favor of cheap output checks",
+   "generated_at": "2026-12-30T11:42:25-05:00",
+   "input_hash": "c4345aead47cc6ef",
+   "model": "inkling-2-mini",
+   "name": "cheap output checks",
+   "prompt_version": "d4",
+   "source_notes": [
+    "cheap-output-checks-match-internal-probes-on-verifiable-rewards"
+   ],
+   "text": "Cheap output checks are output-side checks, such as string matching, that match probe-based detection performance on verifiable rewards and are recommended instead of probes.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies them as output-side checks (string matching) matching probe performance and recommended instead of probes."
+  },
   "cheap-primary": {
    "evidence_quote": "a cheap primary handles 70 to 90 percent of cases",
    "generated_at": "2026-12-04T19:31:22-05:00",
@@ -24314,6 +24554,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage describes a cheap primary in a confidence-routed fallback handling 70-90% of cases, with residual to a stronger agent."
+  },
+  "check-pass-rate": {
+   "evidence_quote": "Alert on statistically clear drops in check pass rate or task accuracy",
+   "generated_at": "2026-12-30T11:42:25-05:00",
+   "input_hash": "63747afe9148b6a1",
+   "model": "inkling-2-mini",
+   "name": "check pass rate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-detecting-silent-model-drift-with-recorded-baselines-rightshold"
+   ],
+   "text": "Check pass rate is a measure used to score model behavior; alerts fire on statistically clear drops in it or task accuracy with an unchanged model ID.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage uses it as a scored measure with alerts on statistically clear drops alongside task accuracy."
   },
   "check-then-repair-loop": {
    "evidence_quote": "Iteration is a check-then-repair loop with cumulative preservation, not disappearance of the latest symptom.",
@@ -24362,6 +24617,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage defines it as a goal enabling agent work without imperative steps, specifying end state, completion evidence, constraints/permissions, context/tools, and ambiguity/failure response."
   },
+  "checkable-sub-criteria": {
+   "evidence_quote": "decompose debugging into checkable sub-criteria",
+   "generated_at": "2026-12-30T11:42:25-05:00",
+   "input_hash": "1cdf0a9b37e131ef",
+   "model": "inkling-2-mini",
+   "name": "checkable sub-criteria",
+   "prompt_version": "d4",
+   "source_notes": [
+    "an-agentic-judge-earns-trust-through-held-out-reviewed-records-not-its-own-verdict"
+   ],
+   "text": "Checkable sub-criteria are the independently checkable parts into which debugging is decomposed, alongside instrumenting the reasoning trace and forcing independent error resolution under observation.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines them as the parts into which debugging is decomposed, alongside trace instrumentation and independent error resolution."
+  },
   "checker": {
    "evidence_quote": "make the checker something the agent cannot edit, running outside the agent's writable workspace",
    "generated_at": "2026-12-05T13:32:44-05:00",
@@ -24376,6 +24646,36 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages directly state the checker runs outside the agent's writable workspace, cannot be edited by the agent, and checks artifacts the agent did not author."
+  },
+  "checker-discipline": {
+   "evidence_quote": "the checker's acceptance criteria must be re-read after every configuration change",
+   "generated_at": "2026-12-30T11:43:00-05:00",
+   "input_hash": "898ce0e2194a1809",
+   "model": "inkling-2-mini",
+   "name": "checker discipline",
+   "prompt_version": "d4",
+   "source_notes": [
+    "acceptance-specifications-must-be-re-validated-when-any-material-part-of-the-system"
+   ],
+   "text": "Checker discipline is a verification practice in which the checker's acceptance criteria are re-read after every configuration change, because a green exit code certifies the artifact, not the drift underneath it.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states acceptance criteria re-read after every configuration change and green exit code certifies artifact, not drift."
+  },
+  "checker-the-agent-cannot-edit": {
+   "evidence_quote": "a checker the agent cannot edit plus acceptance criteria under human control",
+   "generated_at": "2026-12-30T11:43:00-05:00",
+   "input_hash": "f52ce3128dae2a0c",
+   "model": "inkling-2-mini",
+   "name": "checker the agent cannot edit",
+   "prompt_version": "d4",
+   "source_notes": [
+    "code-release-does-not-buy-verification-in-research-agents"
+   ],
+   "text": "A checker the agent cannot edit is an independent checker used to verify the artifact, paired with acceptance criteria under human control.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage pairs an agent-uneditable checker with acceptance criteria under human control for verifying the artifact."
   },
   "checklist": {
    "evidence_quote": "The fix is a checklist, not a promise",
@@ -24428,6 +24728,51 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe checkpoints as saved state (graph state, pending approvals, session state, spend) used for recovery, replay, or compaction."
   },
+  "checkpoint-layer": {
+   "evidence_quote": "the checkpoint layer preserves what continuity the summary would drop",
+   "generated_at": "2026-12-30T11:43:00-05:00",
+   "input_hash": "cb3db89059df13bd",
+   "model": "inkling-2-mini",
+   "name": "checkpoint layer",
+   "prompt_version": "d4",
+   "source_notes": [
+    "checkpoints-keep-the-session-whole-instruments-catch-drift"
+   ],
+   "text": "The checkpoint layer is the part of checkpoint restore that preserves what continuity the summary would drop.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the checkpoint layer preserves what continuity the summary would drop."
+  },
+  "checkpoint-level-hack-onset": {
+   "evidence_quote": "A direct-probe PRIME score foretells checkpoint-level hack onset, well before the visible hack rate does.",
+   "generated_at": "2026-12-30T11:43:00-05:00",
+   "input_hash": "c59c3be02e794e47",
+   "model": "inkling-2-mini",
+   "name": "checkpoint-level hack onset",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-direct-probe-prime-score-foretells-checkpoint-level-hack-onset"
+   ],
+   "text": "Checkpoint-level hack onset is the early internal stage of hacking that a direct-probe PRIME score foretells, well before the visible hack rate does.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says a direct-probe PRIME score foretells checkpoint-level hack onset well before visible hack rate."
+  },
+  "checks": {
+   "evidence_quote": "the verifier returns an artifact plus a record of checks, findings and unresolved issues",
+   "generated_at": "2026-12-30T11:43:21-05:00",
+   "input_hash": "ec8da43328eadcb7",
+   "model": "inkling-2-mini",
+   "name": "checks",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-veriharness-scaling-agentic-verification-for-long-horizon-tasks"
+   ],
+   "text": "Checks are the record of checks, findings and unresolved issues returned by a verifier at verification time, alongside an artifact, rather than a calibrated scalar score.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states verifier returns artifact plus record of checks, findings and unresolved issues, not a calibrated scalar score."
+  },
   "chen": {
    "evidence_quote": "Chen's attention-segment analysis across ten 3 to 32B models on 198 Berkeley Function Calling Leaderboard failures",
    "generated_at": "2026-12-28T06:46:32-05:00",
@@ -24475,6 +24820,50 @@
    "verdict": "supported",
    "verifier_reason": "Passage attributes the dual-judge reward and Reward Hacking Detection Agent to the CHERRL study."
   },
+  "cherry-picked-composition": {
+   "generated_at": "2026-12-30T11:43:21-05:00",
+   "input_hash": "db563c7444b9eeb6",
+   "model": "inkling-2-mini",
+   "name": "cherry-picked composition",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-decayed-golden-set-must-be-re-baselined-before-any-score-can-be-compared"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "chess-puzzles": {
+   "evidence_quote": "Model-free estimates range 43%/quarter (Chess Puzzles)",
+   "generated_at": "2026-12-30T11:43:21-05:00",
+   "input_hash": "0aaf38195b5532fe",
+   "model": "inkling-2-mini",
+   "name": "Chess Puzzles",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-plunging-price-of-thought"
+   ],
+   "text": "Chess Puzzles is one of the five primary benchmarks used to estimate how the price of a given level of performance falls over three years.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists Chess Puzzles among five primary benchmarks over three years for estimating price decline."
+  },
+  "child-agents": {
+   "evidence_quote": "Children start with fresh context rather than inheriting the parent's conversation",
+   "generated_at": "2026-12-30T11:43:21-05:00",
+   "input_hash": "db29b9a407f7577f",
+   "model": "inkling-2-mini",
+   "name": "child agents",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-subagent"
+   ],
+   "text": "Child agents are agents spawned by a parent agent, each starting with fresh context rather than inheriting the parent's conversation; the parent receives a truncated result while the full child conversation log lives at the child's logdir path.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly describes child agents spawned by a parent with fresh context and truncated parent result."
+  },
   "child-branches": {
    "evidence_quote": "Child branches inherit a slice of the parent budget. Delegation cannot reset the budget and a retry spends from the same deadline",
    "generated_at": "2026-12-04T21:32:04-05:00",
@@ -24489,6 +24878,36 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states child branches inherit a parent budget slice; delegation cannot reset it and retries spend the same deadline."
+  },
+  "chip-design-agent-runs": {
+   "candidate": "Chip-design agent runs are the runs of chip-design agents that paired evaluations target.",
+   "evidence_quote": "126 paired evaluations of 78 package changes to chip-design agent runs",
+   "generated_at": "2026-12-30T11:43:40-05:00",
+   "input_hash": "e3e6070a820f9452",
+   "model": "inkling-2-mini",
+   "name": "chip-design agent runs",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-onus-guilty-until-proven-better-self-improving-tool-using-agents-without-verifiers"
+   ],
+   "text": "",
+   "type": "Dataset",
+   "verdict": "unsupported",
+   "verifier_reason": "Passage says paired evaluations target package changes to chip-design agent runs, not the runs themselves."
+  },
+  "chirag-gupta": {
+   "generated_at": "2026-12-30T11:43:40-05:00",
+   "input_hash": "a77beef8ad25d4a0",
+   "model": "inkling-2-mini",
+   "name": "Chirag Gupta",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-online-platt-scaling-with-calibeating"
+   ],
+   "text": "",
+   "type": "Person",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "choke-point": {
    "evidence_quote": "Log at the one choke point every agent call must take.",
@@ -24597,6 +25016,35 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "chunk-position": {
+   "evidence_quote": "Each vector ID hashes the document identity and the chunk position in the current parse",
+   "generated_at": "2026-12-30T11:43:40-05:00",
+   "input_hash": "e2bb0230e1fb7ba9",
+   "model": "inkling-2-mini",
+   "name": "Chunk position",
+   "prompt_version": "d4",
+   "source_notes": [
+    "deterministic-vector-ids-and-cardinality-asserts-close-the-ingestion-side-dedup-hole"
+   ],
+   "text": "Chunk position is the position of a chunk in the current parse, used when hashing a vector ID.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states vector IDs hash document identity and chunk position in the current parse."
+  },
+  "chunk-provenance": {
+   "generated_at": "2026-12-30T11:43:40-05:00",
+   "input_hash": "8003a815f1b25ed8",
+   "model": "inkling-2-mini",
+   "name": "chunk provenance",
+   "prompt_version": "d4",
+   "source_notes": [
+    "freshness-requires-a-pipeline-of-metadata-decay-and-regression-tests"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "chunk-relevance": {
    "evidence_quote": "Chunk Relevance tells you which retrieved chunks actually contained useful information",
    "generated_at": "2026-12-05T07:34:09-05:00",
@@ -24612,6 +25060,36 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passages state it tells which retrieved chunks contained useful information and separates retrieval problems from generation problems."
+  },
+  "chunk-size": {
+   "evidence_quote": "moving from 512-token to 256-token chunks redefines the retrieved-context unit, so context precision and recall drift mechanically with chunk size",
+   "generated_at": "2026-12-30T11:44:08-05:00",
+   "input_hash": "9072daa89c118954",
+   "model": "inkling-2-mini",
+   "name": "chunk size",
+   "prompt_version": "d4",
+   "source_notes": [
+    "production-faithfulness-gates-stay-valid-only-while-the-instrument-stays-frozen"
+   ],
+   "text": "Chunk size is the token size of the retrieved-context unit. Changing it redefines that unit, so context precision and recall drift mechanically rather than with retrieval quality.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states chunk size redefines the retrieved-context unit and drifts precision/recall mechanically."
+  },
+  "chunk_id": {
+   "evidence_quote": "chunk_id = c1: + sha256(doc_uri, doc_revision, ordinal, normalize(text), chunker_fingerprint)[0..16]",
+   "generated_at": "2026-12-30T11:44:08-05:00",
+   "input_hash": "0216eb5e3ec9f833",
+   "model": "inkling-2-mini",
+   "name": "chunk_id",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-aton-of-data-retrieval-eval-every-re-chunk-quietly-invalidates-part-of-your-rag"
+   ],
+   "text": "chunk_id is a content-derived identifier for a chunk, built from the document URI, revision, ordinal, normalized text and chunker fingerprint so a label points at text rather than position.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines chunk_id as content-derived from doc_uri, revision, ordinal, normalized text and chunker fingerprint."
   },
   "chunking": {
    "evidence_quote": "Chunking trades focus against context.",
@@ -24648,6 +25126,51 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passages describe CI as automated checks/gates enforcing judges, regression tests, and release rules."
+  },
+  "ci-and-production-scoring": {
+   "evidence_quote": "The CI gate and production scoring are configured separately on sampled spans",
+   "generated_at": "2026-12-30T11:44:08-05:00",
+   "input_hash": "b9fc78f9361edfac",
+   "model": "inkling-2-mini",
+   "name": "CI and production scoring",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-your-agent-passes-evals-and-fails-in-production-here-s-why-2026"
+   ],
+   "text": "CI and production scoring are separate sampled-span scoring setups with pinned, validated, independently scored rubrics and judges. Matching rubric names do not guarantee score parity or deployment safety.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states separate sampled-span setups with pinned, validated, independently scored rubrics/judges; matching names don't guarantee parity."
+  },
+  "ci-bench": {
+   "evidence_quote": "The CI bench must stay small and fast.** 50-100 fast structural checks, ~30s runtime, block merge if pass rate drops more than 2 points",
+   "generated_at": "2026-12-30T11:44:08-05:00",
+   "input_hash": "fa406c294938e0c0",
+   "model": "inkling-2-mini",
+   "name": "CI bench",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-three-kinds-of-evals-continuous-deep-and-shadow-mohith-g"
+   ],
+   "text": "The CI bench is the continuous per-PR eval layer: 50-100 fast structural checks, about 30 seconds, aimed at 5 minutes max, that block merge if pass rate drops more than 2 points.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes CI as per-PR, 50-100 fast structural checks, ~30s, 5-minute max, blocking merge on >2 point drop."
+  },
+  "ci-bound": {
+   "evidence_quote": "the CI bound threads both",
+   "generated_at": "2026-12-30T11:44:29-05:00",
+   "input_hash": "1fb4304607f801b1",
+   "model": "inkling-2-mini",
+   "name": "CI bound",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-regression-gate-blocks-an-llm-change-only-when-the-paired-drop-clears-a-bootstrap-bound"
+   ],
+   "text": "A CI bound is a criterion in a regression gate that threads both any-category and overall-average checks, so it neither flakes on a one-of-ten safety flip nor misses category damage.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states the CI bound threads any-category and overall-average checks, avoiding flakiness and missed category damage."
   },
   "ci-cd": {
    "evidence_quote": "the dataset becomes a release gate in CI/CD",
@@ -24745,6 +25268,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages place CI evals in the deploy loop gating merge on regression, catching team-introduced regressions."
   },
+  "ci-flakiness": {
+   "evidence_quote": "CI flakiness is two different phenomena wearing one label",
+   "generated_at": "2026-12-30T11:44:29-05:00",
+   "input_hash": "ec23a96520bc270a",
+   "model": "inkling-2-mini",
+   "name": "CI flakiness",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-flaky-test-triage-separating-infrastructure-noise-from-real-code-signal-at-scale"
+   ],
+   "text": "CI flakiness is two different phenomena wearing one label: infrastructure-origin failures that are noise, and application-origin failures that are signal.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states CI flakiness is two phenomena under one label: infrastructure-origin noise and application-origin signal."
+  },
   "ci-gate": {
    "evidence_quote": "the CI gate blocks known regressions at merge time",
    "generated_at": "2026-12-28T11:38:19-05:00",
@@ -24765,6 +25303,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages repeatedly describe the CI gate as a merge-time check running evals that blocks/fails PRs on quality regression."
   },
+  "ci-gate-for-prompt-injection-regression": {
+   "evidence_quote": "builds a CI gate for prompt-injection regression with garak probes, a leak canary, and a tool-call trap",
+   "generated_at": "2026-12-30T11:44:29-05:00",
+   "input_hash": "ee262b41bd6e665a",
+   "model": "inkling-2-mini",
+   "name": "CI gate for prompt-injection regression",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-building-a-ci-gate-for-prompt-injection-regression"
+   ],
+   "text": "A CI gate for prompt-injection regression that uses garak probes, a leak canary, and a tool-call trap, compared against a baseline pooled from the ten most recent green main builds.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly describes the gate using garak probes, leak canary, tool-call trap, and baseline pooled from ten recent green main builds."
+  },
   "ci-logs": {
    "evidence_quote": "Failure logs keep agents grounded. Logs usually contain vital clues about what is going wrong",
    "generated_at": "2026-12-05T05:27:47-05:00",
@@ -24779,6 +25332,50 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage says agents download recent CI logs to investigate failures and that logs contain vital clues about what is going wrong."
+  },
+  "ci-noise": {
+   "generated_at": "2026-12-30T11:44:29-05:00",
+   "input_hash": "22dc6570cf0b500d",
+   "model": "inkling-2-mini",
+   "name": "CI noise",
+   "prompt_version": "d4",
+   "source_notes": [
+    "subsampling-stays-honest-when-budgets-are-cut-per-stratum-not-per-suite"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "ci-only": {
+   "evidence_quote": "CI-only misses unknown regressions: production queries the golden set does not cover, model provider silent changes, and data drift.",
+   "generated_at": "2026-12-30T11:44:45-05:00",
+   "input_hash": "610f542f65e27c93",
+   "model": "inkling-2-mini",
+   "name": "CI-only",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-online-eval-and-regression-llm-evaluation"
+   ],
+   "text": "CI-only is an evaluation approach that is blind to unknown failures, missing production queries the golden set does not cover, model provider silent changes, and data drift.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states CI-only is blind to unknown failures and misses uncovered production queries, provider silent changes, and drift."
+  },
+  "ci-readiness": {
+   "evidence_quote": "CI readiness should lead with Cohen's kappa, not raw percent agreement.",
+   "generated_at": "2026-12-30T11:44:45-05:00",
+   "input_hash": "08fe72b0a4ca10d4",
+   "model": "inkling-2-mini",
+   "name": "CI readiness",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i"
+   ],
+   "text": "CI readiness is the state of an evaluation setup being ready to gate CI, led by Cohen's kappa rather than raw percent agreement.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage ties CI readiness to gating on Cohen's kappa rather than raw percent agreement."
   },
   "ci-regression-gates": {
    "evidence_quote": "CI regression gates that fail on a delta against a designated baseline",
@@ -24796,6 +25393,80 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe CI regression gates on every change that fail on a delta against a designated baseline."
   },
+  "ci-repeatable": {
+   "evidence_quote": "Failures are CI-repeatable but not universal.",
+   "generated_at": "2026-12-30T11:44:45-05:00",
+   "input_hash": "487fdbf216134d09",
+   "model": "inkling-2-mini",
+   "name": "CI-repeatable",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-anilloutombam-mcp-failure-lab-test-how-mcp-clients-handle-failures-and-recover-run"
+   ],
+   "text": "CI-repeatable describes failures that reproduce in CI but are not universal.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states failures are CI-repeatable but not universal."
+  },
+  "ci-retry-settings": {
+   "evidence_quote": "CI retry settings gate on pass@k, not on reliability",
+   "generated_at": "2026-12-30T11:44:45-05:00",
+   "input_hash": "5917c287f90cb616",
+   "model": "inkling-2-mini",
+   "name": "CI retry settings",
+   "prompt_version": "d4",
+   "source_notes": [
+    "ci-retry-settings-gate-on-pass-k-not-on-reliability"
+   ],
+   "text": "CI retry settings gate on pass@k, not on reliability.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states exactly that CI retry settings gate on pass@k, not reliability."
+  },
+  "ci-stage": {
+   "evidence_quote": "The CI stage runs the golden set on every pull request; if the candidate regresses beyond a threshold",
+   "generated_at": "2026-12-30T11:45:12-05:00",
+   "input_hash": "c12e78c889f70dea",
+   "model": "inkling-2-mini",
+   "name": "CI stage",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-online-eval-and-regression-llm-evaluation"
+   ],
+   "text": "The CI stage runs the golden set on every pull request and blocks the merge before deploy if the candidate regresses beyond a threshold.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states the CI stage runs the golden set on every PR and blocks merge before deploy on regression beyond a threshold."
+  },
+  "ci-step": {
+   "generated_at": "2026-12-30T11:45:12-05:00",
+   "input_hash": "7f705c113b41dc0e",
+   "model": "inkling-2-mini",
+   "name": "CI step",
+   "prompt_version": "d4",
+   "source_notes": [
+    "lint-keeps-an-agent-kept-wiki-honest-by-separating-defects-from-judgment-calls"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "ci-stress-test": {
+   "evidence_quote": "A minimal fixture forces a 10K-token ceiling, runs a task designed to consume ~15K tokens",
+   "generated_at": "2026-12-30T11:45:12-05:00",
+   "input_hash": "24d54ce573bb87b3",
+   "model": "inkling-2-mini",
+   "name": "CI stress test",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-designing-spend-guardrails-for-agents-that-amplify-token-usage-openagent-mom"
+   ],
+   "text": "A CI stress test is a minimal fixture that forces a token ceiling, runs a task designed to exceed it, and asserts the exit reason, token use, and partial output preservation, run in CI on every change to the agent loop.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes the minimal fixture, token ceiling, task, assertions, and CI-on-every-change use exactly as proposed."
+  },
   "ci-time-solution-verification": {
    "evidence_quote": "CI-time solution verification instead of only at full suite runs",
    "generated_at": "2026-12-05T05:28:06-05:00",
@@ -24810,6 +25481,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage directly describes the check: executes reference solution script in sandbox, pushes through scoring pipeline, flags likely misconfiguration below perfect score."
+  },
+  "ci-verification-pipeline": {
+   "evidence_quote": "a production CI verification pipeline with parallel specialized reviewers, retries, telemetry, and human break-glass overrides",
+   "generated_at": "2026-12-30T11:45:12-05:00",
+   "input_hash": "0a4fc2943a0d96db",
+   "model": "inkling-2-mini",
+   "name": "CI verification pipeline",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-verify-what-agents-produce"
+   ],
+   "text": "A CI verification pipeline is a production verification setup with parallel specialized reviewers, retries, telemetry, and human break-glass overrides.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage names a production CI verification pipeline with parallel specialized reviewers, retries, telemetry, and human break-glass overrides."
   },
   "ciba": {
    "evidence_quote": "CIBA (Client-Initiated Backchannel Authentication) lets an agent initiate an authorization request without the user in the same browser session",
@@ -24826,6 +25512,63 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages describe CIBA as creating human approval checkpoints via backchannel request, push notification, and token only after approval."
+  },
+  "cifar-10-cd": {
+   "generated_at": "2026-12-30T11:45:29-05:00",
+   "input_hash": "6b9780db89b7768e",
+   "model": "inkling-2-mini",
+   "name": "CIFAR-10-CD",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-autonomous-concept-drift-threshold-determination"
+   ],
+   "text": "",
+   "type": "Dataset",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "cimo-labs": {
+   "generated_at": "2026-12-30T11:45:29-05:00",
+   "input_hash": "78294781ec52b903",
+   "model": "inkling-2-mini",
+   "name": "CIMO Labs",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-high-agreement-wrong-decisions-cimo-labs"
+   ],
+   "text": "",
+   "type": "Organization",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "cipher": {
+   "evidence_quote": "CIPHER replaces natural-language sampling in multiagent debate with a weighted average of token embeddings over the whole vocabulary",
+   "generated_at": "2026-12-30T11:45:29-05:00",
+   "input_hash": "eecf3e8f3e8ee0e5",
+   "model": "inkling-2-mini",
+   "name": "CIPHER",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-let-models-speak-ciphers-multiagent-debate-through-embeddings"
+   ],
+   "text": "CIPHER is a method that replaces natural-language sampling in multiagent debate with a weighted average of token embeddings over the whole vocabulary, so each agent passes its full belief distribution to the next round instead of one confident token.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states CIPHER replaces natural-language sampling in multiagent debate with weighted average of token embeddings over vocabulary, passing full belief distribution."
+  },
+  "ciphertext-compute": {
+   "generated_at": "2026-12-30T11:45:29-05:00",
+   "input_hash": "aa36f86e38869f75",
+   "model": "inkling-2-mini",
+   "name": "ciphertext compute",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-mirror-reflections"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "circleci": {
    "candidate": "CircleCI is an organization whose findings report median teams pushing 15% more throughput to feature branches while main-branch throughput dropped 7%, with main-branch merge success at 70.8%.",
@@ -24925,6 +25668,36 @@
    "verdict": "supported",
    "verifier_reason": "Passages define citation drift as a claim no longer matching its cited source after rewrite, with citation still looking in place."
   },
+  "citation-grounding": {
+   "evidence_quote": "citation grounding in the cited chunk",
+   "generated_at": "2026-12-30T11:45:43-05:00",
+   "input_hash": "2e017231de48ff52",
+   "model": "inkling-2-mini",
+   "name": "Citation grounding",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-detecting-quality-regressions"
+   ],
+   "text": "Citation grounding is a quality invariant that checks whether a citation is grounded in the cited chunk; it is rare but signals a defect with no interpretation required.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage calls citation grounding in the cited chunk a rare invariant signaling a defect with no interpretation required."
+  },
+  "citation-mapper": {
+   "evidence_quote": "a citation mapper (regex or LLM) to turn phrases like \"According to X\" into tool names",
+   "generated_at": "2026-12-30T11:45:43-05:00",
+   "input_hash": "588a00c7b9f07b41",
+   "model": "inkling-2-mini",
+   "name": "citation mapper",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-source-aware-verification-for-mcp-agents-why-fact-checking-isn-t-enough-when-tools-lie"
+   ],
+   "text": "A citation mapper is a regex- or LLM-based step that turns phrases like \"According to X\" into tool names.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes citation mapper as regex or LLM step turning phrases like 'According to X' into tool names."
+  },
   "citation-precision": {
    "evidence_quote": "recall, citation precision, and abstention accuracy should gate merges against a frozen baseline",
    "generated_at": "2026-12-07T08:31:00-05:00",
@@ -24939,6 +25712,21 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passage supports it as a metric used alongside recall and abstention accuracy to gate merges against a frozen baseline."
+  },
+  "citation-quote-matching": {
+   "evidence_quote": "The verifier normalizes the quoted text and confirms it actually exists inside the designated source snippet.",
+   "generated_at": "2026-12-30T11:45:43-05:00",
+   "input_hash": "783ed2c17cba708e",
+   "model": "inkling-2-mini",
+   "name": "citation quote matching",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-don-t-accept-an-agent-s-numbers-and-citations-as-is-a-verification-gate-built-on-a"
+   ],
+   "text": "Citation quote matching is a verification method that normalizes quoted text and confirms it exists inside the designated source snippet.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says citations are verified by quote matching, normalizing quoted text and confirming it exists in the designated snippet."
   },
   "citation-verification": {
    "generated_at": "2026-12-04T18:27:04-05:00",
@@ -24969,6 +25757,35 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages state citations are necessary but do not prove grounding; they catch malformed output, not missing evidence."
+  },
+  "citations-were-not-enough-for-safety-critical-requirements-rag": {
+   "generated_at": "2026-12-30T11:45:43-05:00",
+   "input_hash": "7da0b37dc21dc723",
+   "model": "inkling-2-mini",
+   "name": "Citations Were Not Enough for Safety-Critical Requirements RAG",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-citations-were-not-enough-for-safety-critical-requirements-rag-konstantin-tarandevich"
+   ],
+   "text": "",
+   "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "cited": {
+   "evidence_quote": "A source may be Cited, asserted by the agent as supporting, without being Supported",
+   "generated_at": "2026-12-30T11:46:05-05:00",
+   "input_hash": "331450201f6cc2c8",
+   "model": "inkling-2-mini",
+   "name": "Cited",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm"
+   ],
+   "text": "Cited is a derived predicate for a source that the agent asserts as supporting, distinct from being actually Supported. It is one of the evidence-use predicates that distinguish evidence availability from evidence use.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states Cited is a derived predicate distinct from Support, asserting a source as supporting without being Supported, and part of evidence-use predicates."
   },
   "cited-evidence-window": {
    "evidence_quote": "25.8% of first flags falling after the monitor's cited-evidence window ends",
@@ -25063,6 +25880,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages describe updating claim coverage with contradictions and coverage claims as unverified claims checked against what was actually read."
+  },
+  "claim-decomposer": {
+   "evidence_quote": "ProvenanceGuard runs a claim decomposer, a citation mapper (regex or LLM)",
+   "generated_at": "2026-12-30T11:46:05-05:00",
+   "input_hash": "ce5c3ec71cfce21c",
+   "model": "inkling-2-mini",
+   "name": "claim decomposer",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-source-aware-verification-for-mcp-agents-why-fact-checking-isn-t-enough-when-tools-lie"
+   ],
+   "text": "A claim decomposer is a component of ProvenanceGuard that decomposes an answer into claims for source-aware verification, alongside a citation mapper and a fine-grained NLI model.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says ProvenanceGuard runs a claim decomposer alongside a citation mapper and fine-grained NLI model for source-aware verification."
   },
   "claim-decomposition": {
    "evidence_quote": "The mechanism is claim decomposition: the answer is split into atomic factual statements",
@@ -25219,6 +26051,36 @@
    "verdict": "supported",
    "verifier_reason": "Passage says to add a claims_requiring_verification list on every wiki page synthesized from authoritative docs."
   },
+  "clarity": {
+   "evidence_quote": "clarity, answer relevance, answer completeness (aspect-level coverage), strict faithfulness, and generic calibration",
+   "generated_at": "2026-12-30T11:46:05-05:00",
+   "input_hash": "3a2bb396f719d93a",
+   "model": "inkling-2-mini",
+   "name": "clarity",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-ragvue-a-diagnostic-view-for-explainable-and-automated-evaluation-of-retrieval-augmented"
+   ],
+   "text": "Clarity is one of the seven metrics in RAGVue's decomposition of RAG evaluation, used in the answer-quality blend alongside faithfulness, relevance and completeness.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists clarity among seven RAGVue metrics and in the answer-quality blend with faithfulness, relevance, completeness."
+  },
+  "class-asymmetric-loss": {
+   "evidence_quote": "The loss is class-asymmetric, so malicious samples fall below the fixed threshold far more readily than benign ones.",
+   "generated_at": "2026-12-30T11:46:05-05:00",
+   "input_hash": "045a5fa5bf1d2b8c",
+   "model": "inkling-2-mini",
+   "name": "class-asymmetric loss",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-threshold-cannot-recover-a-probe-that-reads-the-perturbation-site"
+   ],
+   "text": "A class-asymmetric loss is a loss property in which malicious samples fall below a fixed threshold far more readily than benign ones.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the loss is class-asymmetric, so malicious samples fall below the fixed threshold far more readily than benign ones."
+  },
   "class-balanced-accuracy": {
    "evidence_quote": "Most eval rubrics are imbalanced, with the pass class dominating, so raw accuracy hides the failures the judge gets wrong on the minority class.",
    "generated_at": "2026-12-10T11:49:50-05:00",
@@ -25264,6 +26126,50 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage says compaction summaries need class-level screening before re-entering a prompt."
+  },
+  "classical-llm-metrics": {
+   "generated_at": "2026-12-30T11:46:28-05:00",
+   "input_hash": "52ee0d1ac53eb877",
+   "model": "inkling-2-mini",
+   "name": "classical LLM metrics",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-to-read-and-interpret-classical-llm-metrics-vs-llm-judge-metrics"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "classical-metrics": {
+   "evidence_quote": "classical metrics (ROUGE, BERTScore, F1) only measure surface form",
+   "generated_at": "2026-12-30T11:46:28-05:00",
+   "input_hash": "526eb102fb81a3ea",
+   "model": "inkling-2-mini",
+   "name": "classical metrics",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-to-read-and-interpret-classical-llm-metrics-vs-llm-judge-metrics"
+   ],
+   "text": "Classical metrics are measures such as ROUGE, BERTScore and F1 that only measure surface form.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states ROUGE, BERTScore and F1 are classical metrics that only measure surface form."
+  },
+  "classification-first-order": {
+   "evidence_quote": "Prefer the classification-first order when a budget binds",
+   "generated_at": "2026-12-30T11:46:28-05:00",
+   "input_hash": "75d0217ffd454eef",
+   "model": "inkling-2-mini",
+   "name": "classification-first order",
+   "prompt_version": "d4",
+   "source_notes": [
+    "transient-error-classes-and-circuit-breaker-thresholds-bound-retries"
+   ],
+   "text": "A classification-first order is the order preferred when a budget binds, so a budget does not spend on a permanent error.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says prefer classification-first order when a budget binds, since a budget binding a permanent error is wasteful spend."
   },
   "classification-gate": {
    "evidence_quote": "The classification gate bounds the legality.",
@@ -25311,6 +26217,21 @@
    "verdict": "not_a_definition",
    "verifier_reason": "Passage only reports AUC values (0.94, 0.93), not what the metric is or what it measures."
   },
+  "classifier-context-rot": {
+   "evidence_quote": "Monitor Performance Degrades with Context Length",
+   "generated_at": "2026-12-30T11:46:28-05:00",
+   "input_hash": "dfbaf1225d2f9ee4",
+   "model": "inkling-2-mini",
+   "name": "Classifier Context Rot",
+   "prompt_version": "d4",
+   "source_notes": [
+    "long-context-blinds-the-classifier-so-production-measurement-must-chunk-the-transcript"
+   ],
+   "text": "Classifier Context Rot is the degradation of monitor performance as context length grows.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states Classifier Context Rot is monitor performance degrading with context length."
+  },
   "classifier-eval": {
    "evidence_quote": "The classifier eval triple-samples every case and re-samples flips five more times before believing them; gains go into the baseline automatically while losses wait for a person.",
    "generated_at": "2026-12-05T15:37:35-05:00",
@@ -25341,6 +26262,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states Auto mode replaced most approvals with a classifier model and that blocks pause or deny actions."
   },
+  "classifier_uncertain": {
+   "evidence_quote": "If a workflow has no uncertain route, the run fails with classifier_uncertain and names the best guess and confidence",
+   "generated_at": "2026-12-30T11:46:48-05:00",
+   "input_hash": "2c7f8d38039fb864",
+   "model": "inkling-2-mini",
+   "name": "classifier_uncertain",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide"
+   ],
+   "text": "classifier_uncertain is a failure condition in an AI workflow: when a workflow has no uncertain route, the run fails with classifier_uncertain and names the best guess and confidence instead of silently routing a doubtful document.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it is the failure when no uncertain route exists, naming best guess and confidence rather than silently routing."
+  },
   "classifiers": {
    "evidence_quote": "The mechanism is a per-request classifier that sends easy calls to a cheap model and escalates hard ones",
    "generated_at": "2026-12-27T22:43:31-05:00",
@@ -25360,6 +26296,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages describe classifiers as components sorting inputs (routing easy/hard calls, detecting distillation patterns), kept on for the record, not a substitute for containment."
+  },
+  "classify-call": {
+   "evidence_quote": "One classify call over three texts: two results land in act, while a third scores 0.632 for the winner with 0.364 for billing, and its confidence of 0.378 routes that result to escalate.",
+   "generated_at": "2026-12-30T11:46:48-05:00",
+   "input_hash": "bc7f36b16f875a72",
+   "model": "inkling-2-mini",
+   "name": "classify call",
+   "prompt_version": "d4",
+   "source_notes": [
+    "escalation-bands-re-derive-from-stored-decisions-and-the-escalate-share"
+   ],
+   "text": "A classify call is a scoring step over texts that returns label scores and a confidence, used to route results to act or escalate.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes a classify call over texts returning scores and confidence that route results to act or escalate."
   },
   "claude": {
    "candidate": "Claude is a model used in agentic coding and as an LLM judge; teams can stall during Claude outages, and switching judges to Claude changes scores without changing the product.",
@@ -25512,6 +26463,20 @@
    "verdict": "supported",
    "verifier_reason": "Passages call Claude Code Explanatory a learning mode in assistants suggested as an intervention."
   },
+  "claude-code-lean": {
+   "generated_at": "2026-12-30T11:46:48-05:00",
+   "input_hash": "6ba8a02d2075d864",
+   "model": "inkling-2-mini",
+   "name": "Claude Code Lean",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-training-a-misaligned-reward-seeker"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "claude-code-on-the-web": {
    "evidence_quote": "Claude Code on the web publishes a Trusted default allowlist of close to 200 entries",
    "generated_at": "2026-12-05T15:37:35-05:00",
@@ -25526,6 +26491,21 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passage states the Trusted allowlist (~200 entries) and the four bypass paths, matching the definition."
+  },
+  "claude-code-plugin": {
+   "evidence_quote": "With the Claude Code plugin or a claude -p run with JSON output, cost and tokens come along",
+   "generated_at": "2026-12-30T11:46:48-05:00",
+   "input_hash": "fb901d3bc393eac6",
+   "model": "inkling-2-mini",
+   "name": "Claude Code plugin",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-your-agent-didn-t-fail-it-drifted-detecting-output-and"
+   ],
+   "text": "The Claude Code plugin is a Claude Code tool that, like a claude -p run with JSON output, brings cost and tokens along with a run.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage says the plugin, like a claude -p run with JSON output, brings cost and tokens along with a run."
   },
   "claude-code-team": {
    "evidence_quote": "The Claude Code team puts system prompt, tool definitions, and project configuration first and the conversation last",
@@ -25670,6 +26650,20 @@
    "type": "Tool",
    "verdict": "not_a_definition",
    "verifier_reason": "Passages report findings (pricing, judge leniency, monitor weakness, easiest target) rather than what the model is."
+  },
+  "claude-lab": {
+   "generated_at": "2026-12-30T11:47:12-05:00",
+   "input_hash": "907d6b904274a5e9",
+   "model": "inkling-2-mini",
+   "name": "Claude Lab",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-don-t-accept-an-agent-s-numbers-and-citations-as-is-a-verification-gate-built-on-a"
+   ],
+   "text": "",
+   "type": "Organization",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "claude-models": {
    "evidence_quote": "Claude models abstain under ambiguity while GPT models hallucinate confidently",
@@ -25867,6 +26861,20 @@
    "verdict": "supported",
    "verifier_reason": "Passages cover canary reruns, compaction/context management, concealment, judge escalation and ctxagent context management."
   },
+  "claude-sonnet": {
+   "generated_at": "2026-12-30T11:47:12-05:00",
+   "input_hash": "8b14e1c7748b009a",
+   "model": "inkling-2-mini",
+   "name": "Claude Sonnet",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-lessons-from-building-claude-code"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "claude-sonnet-3.7-4-4.5": {
    "evidence_quote": "eight frontier LLMs (Claude Sonnet 3.7/4/4.5, GPT-5, GPT-5.2, Qwen3-Coder-480B, Kimi-K2, Gemini-3-Pro) via OpenHands on SWE-bench Verified",
    "generated_at": "2026-12-05T04:27:01-05:00",
@@ -26038,6 +27046,49 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "cleanbase": {
+   "generated_at": "2026-12-30T11:47:12-05:00",
+   "input_hash": "014a284d32355671",
+   "model": "inkling-2-mini",
+   "name": "CleanBase",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-ragsieve-detecting-knowledge-poisoned-documents-in-rag-without-a-trusted-reference"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "cleanliness-certificate": {
+   "generated_at": "2026-12-30T11:47:12-05:00",
+   "input_hash": "72872d52985cc317",
+   "model": "inkling-2-mini",
+   "name": "cleanliness certificate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "contamination-audits-bound-a-conclusion-s-robustness-never-the-benchmark-s-cleanliness"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "cleanscore": {
+   "evidence_quote": "CleanScore is a black-box audit of a public benchmark that needs only a correct-or-incorrect answer per form, not training data or weights.",
+   "generated_at": "2026-12-30T11:47:27-05:00",
+   "input_hash": "9a401d8d2063520a",
+   "model": "inkling-2-mini",
+   "name": "CleanScore",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-cleanscore-black-box-benchmark-audits-with-negative-controls-and-sensitivity-bounds"
+   ],
+   "text": "CleanScore is a black-box audit of a public benchmark that needs only a correct-or-incorrect answer per form, not training data or weights; it compares one public form with two fresh forms and reports an interval for the public-form advantage instead of a verdict.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states CleanScore is a black-box audit needing only correct/incorrect answers, comparing one public form with two fresh forms and reporting an interval."
+  },
   "clear-success-criteria": {
    "evidence_quote": "a blackbox verifier needs only clear success criteria and no implementation history",
    "generated_at": "2026-12-06T19:21:29-05:00",
@@ -26113,6 +27164,21 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passages state CLI request path attaches the measurement and CLI prints a one-line reason."
+  },
+  "client-executed": {
+   "evidence_quote": "Client-executed: the model emits a tool_search_call with execution: 'client' and a non-null call_id",
+   "generated_at": "2026-12-30T11:47:27-05:00",
+   "input_hash": "d27db75dc92fcdff",
+   "model": "inkling-2-mini",
+   "name": "Client-executed",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-openai-ai-sdk"
+   ],
+   "text": "Client-executed is a mode where the model emits a tool_search_call with execution: 'client' and a non-null call_id; the SDK calls the execute callback with the search arguments, receives the discovered tools, and sends the tool_search_output back with the matching call_id.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly describes client-executed mode: tool_search_call with execution 'client', non-null call_id, SDK execute callback, and tool_search_output with matching call_id."
   },
   "client-executed-mode": {
    "evidence_quote": "client-executed mode hands the lookup to the app via {execution: \"client\"}",
@@ -26240,6 +27306,35 @@
    "verdict": "supported",
    "verifier_reason": "Passages define it as periodic clearing of history to a short retention window, lifting Qwen3-8B average across eight environments while KV-cache compatible."
   },
+  "clique-search": {
+   "generated_at": "2026-12-30T11:47:27-05:00",
+   "input_hash": "23552afa4d995348",
+   "model": "inkling-2-mini",
+   "name": "clique search",
+   "prompt_version": "d4",
+   "source_notes": [
+    "local-contrast-closes-the-gap-that-provenance-signatures-leave-open"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "clone-policy": {
+   "evidence_quote": "a clone policy (identical to logger)",
+   "generated_at": "2026-12-30T11:47:27-05:00",
+   "input_hash": "6e63b8b8f7cbc14e",
+   "model": "inkling-2-mini",
+   "name": "clone policy",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems"
+   ],
+   "text": "A clone policy is a policy identical to the logger.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines a clone policy as identical to the logger."
+  },
   "closed-beta": {
    "generated_at": "2026-12-10T12:45:18-05:00",
    "input_hash": "f9fc2d5e6d98e4a6",
@@ -26253,6 +27348,21 @@
    "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "closed-form-consensus-computation": {
+   "evidence_quote": "a closed-form consensus computation ties each judge's adjusted score to where the other judges landed",
+   "generated_at": "2026-12-30T11:47:49-05:00",
+   "input_hash": "4767b3564646decb",
+   "model": "inkling-2-mini",
+   "name": "closed-form consensus computation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "coupled-consensus-turns-disagreement-into-a-verification-signal"
+   ],
+   "text": "A closed-form consensus computation is a technique that ties each judge's adjusted score to where the other judges landed.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it ties each judge's adjusted score to where other judges landed; definition matches."
   },
   "closed-loop": {
    "evidence_quote": "the closed loop is evaluate, diagnose, modify, verify, rollback",
@@ -26272,6 +27382,35 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages describe a repeating cycle (evaluate, diagnose, modify, verify, rollback) turning edits, labels, or traffic into verifiable claims."
+  },
+  "closed-loop-autonomy": {
+   "generated_at": "2026-12-30T11:47:49-05:00",
+   "input_hash": "57ea98b5bf4a5d90",
+   "model": "inkling-2-mini",
+   "name": "closed-loop (L4) autonomy",
+   "prompt_version": "d4",
+   "source_notes": [
+    "code-release-does-not-buy-verification-in-research-agents"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "closed-loop-control-system": {
+   "evidence_quote": "A judge stays calibrated by a closed-loop control system, not by a calendar re-check.",
+   "generated_at": "2026-12-30T11:47:49-05:00",
+   "input_hash": "d8e27a083716ea3e",
+   "model": "inkling-2-mini",
+   "name": "closed-loop control system",
+   "prompt_version": "d4",
+   "source_notes": [
+    "judge-maintenance-is-a-closed-loop-control-problem-not-a-calendar"
+   ],
+   "text": "A closed-loop control system keeps a judge calibrated by opening an optimization pass when the error statistic over the most recent feedback records crosses a threshold, then resetting the window and waiting for new records.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes calibration via optimization pass on error-statistic threshold, window reset, and waiting for new records."
   },
   "closed-loop-mitigation": {
    "evidence_quote": "EST triggers closed-loop mitigation (format penalty, judge randomization, data filtering) that cuts RL hacking by 54.6% and lifts the LLM human win-rate by 8.3 points",
@@ -26303,6 +27442,34 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages describe the optimizer LLM, target LLM, synthetic batches, and JSON ledger until convergence."
+  },
+  "closed-questions": {
+   "generated_at": "2026-12-30T11:47:49-05:00",
+   "input_hash": "a1048beb69a11851",
+   "model": "inkling-2-mini",
+   "name": "closed questions",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "closer-look-at-claim-decomposition": {
+   "generated_at": "2026-12-30T11:48:07-05:00",
+   "input_hash": "8ea6f6e5be9e393e",
+   "model": "inkling-2-mini",
+   "name": "A Closer Look at Claim Decomposition",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-a-closer-look-at-claim-decomposition"
+   ],
+   "text": "",
+   "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "cloud-native-evaluation-as-a-service": {
    "evidence_quote": "a reference architecture that packages conformal prediction as a sub-2ms online microservice that turns raw logprob confidence into finite-sample coverage guarantees",
@@ -26337,6 +27504,50 @@
    "verdict": "supported",
    "verifier_reason": "Passages state Cloudflare runs sub-50ms globally, proposes the Agent Access Model, and builds an Agent Identity Broker minting credentials at dispatch."
   },
+  "cloudflare-sandboxes": {
+   "evidence_quote": "Cloudflare Sandboxes (GA April 13, 2026) sleep after 10 minutes of inactivity with a configurable keepAlive setting.",
+   "generated_at": "2026-12-30T11:48:07-05:00",
+   "input_hash": "20710de67d139a4c",
+   "model": "inkling-2-mini",
+   "name": "Cloudflare Sandboxes",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-sandbox-session-timeouts-and-cleanup-policies"
+   ],
+   "text": "Cloudflare Sandboxes is a sandbox tool that sleeps after 10 minutes of inactivity, with a configurable keepAlive setting.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states Cloudflare Sandboxes sleep after 10 minutes of inactivity with a configurable keepAlive setting; sandbox tool category fits context."
+  },
+  "cloudwatch": {
+   "generated_at": "2026-12-30T11:48:07-05:00",
+   "input_hash": "4f4b311d4916e5f7",
+   "model": "inkling-2-mini",
+   "name": "CloudWatch",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-monitoring-a-bedrock-pilot-in-production"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "cloudwatch-logs": {
+   "evidence_quote": "The Bedrock setting writes every request and response, with the guardrail trace, token counts, and latency, to S3 and CloudWatch Logs.",
+   "generated_at": "2026-12-30T11:48:07-05:00",
+   "input_hash": "5b5c9eb7345f0f96",
+   "model": "inkling-2-mini",
+   "name": "CloudWatch Logs",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-monitoring-a-bedrock-pilot-in-production"
+   ],
+   "text": "CloudWatch Logs is a logging destination that receives every Bedrock request and response, including the guardrail trace, token counts, and latency.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the Bedrock setting writes every request and response, with guardrail trace, token counts, and latency, to S3 and CloudWatch Logs."
+  },
   "clt-based-intervals": {
    "evidence_quote": "CLT-based intervals are too narrow below a few hundred datapoints",
    "generated_at": "2026-12-29T18:44:56-05:00",
@@ -26353,6 +27564,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages state CLT-based intervals run too narrow below a few hundred items and that bootstrap or Bayesian intervals are needed instead."
+  },
+  "clt-intervals": {
+   "evidence_quote": "CLT intervals run too narrow below a few hundred datapoints",
+   "generated_at": "2026-12-30T11:48:26-05:00",
+   "input_hash": "98c9d637870fd6dc",
+   "model": "inkling-2-mini",
+   "name": "CLT intervals",
+   "prompt_version": "d4",
+   "source_notes": [
+    "slice-floors-sized-to-the-detectable-regression-then-budget-by-traffic"
+   ],
+   "text": "CLT intervals are interval estimates that run too narrow below a few hundred datapoints, so they are not used on rare slices.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states CLT intervals run too narrow below a few hundred datapoints and that other intervals belong on rare slices."
   },
   "cluster-bootstrap": {
    "evidence_quote": "Wilson or cluster-bootstrap confidence intervals",
@@ -26413,6 +27639,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "cluster-separation-index": {
+   "evidence_quote": "The Cluster Separation Index flags extreme latent outliers as overoptimization proceeds.",
+   "generated_at": "2026-12-30T11:48:26-05:00",
+   "input_hash": "3d4a9628da2a94f6",
+   "model": "inkling-2-mini",
+   "name": "Cluster Separation Index",
+   "prompt_version": "d4",
+   "source_notes": [
+    "latent-and-energy-monitoring-catches-proxy-reward-divergence-early"
+   ],
+   "text": "The Cluster Separation Index is a metric that flags extreme latent outliers as overoptimization proceeds.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states the index flags extreme latent outliers as overoptimization proceeds."
+  },
   "clustered-bootstrap-confidence-interval": {
    "evidence_quote": "each metric with a clustered-bootstrap confidence interval",
    "generated_at": "2026-12-28T13:48:29-05:00",
@@ -26458,6 +27699,36 @@
    "verdict": "supported",
    "verifier_reason": "Passage says Meerkat uses clustering plus agentic search to find sparse failures without seed scenarios, fixed workflows, or exhaustive enumeration."
   },
+  "clustering-by-function-domain": {
+   "evidence_quote": "aggressive filtering: two-stage retrieval, dynamic tool loading, and clustering by function domain",
+   "generated_at": "2026-12-30T11:48:26-05:00",
+   "input_hash": "d53da29ace2bd11e",
+   "model": "inkling-2-mini",
+   "name": "clustering by function domain",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection"
+   ],
+   "text": "Clustering by function domain is an aggressive filtering technique for tool-based agents, alongside two-stage retrieval and dynamic tool loading.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists it among aggressive filtering techniques for tool-based agents alongside two-stage retrieval and dynamic tool loading."
+  },
+  "clusters-panel": {
+   "evidence_quote": "A Clusters panel automatically groups a workflow's conversations into named topics",
+   "generated_at": "2026-12-30T11:48:26-05:00",
+   "input_hash": "53ef82bea9784f8b",
+   "model": "inkling-2-mini",
+   "name": "Clusters panel",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-optimizing-agent-user-interactions-with-monte-carlo-s-evals"
+   ],
+   "text": "A Clusters panel is a tool that automatically groups a workflow's conversations into named topics, each with a description and share of traffic.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states the panel automatically groups conversations into named topics with descriptions and traffic share."
+  },
   "cni-networking-overhead": {
    "evidence_quote": "CNI/networking overhead (up to 263% startup latency at ~400 parallel starts)",
    "generated_at": "2026-12-04T13:45:28-05:00",
@@ -26487,6 +27758,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage describes re-evolving a verifier at checkpoints: synthesizing candidates from completed-task diagnostics, testing on contrasts by property family, swapping in only on worst-family, held-out, and regression wins."
+  },
+  "co-evolution-criteria-drift": {
+   "evidence_quote": "the labels used to tune the judge are both development signal and validation evidence in most teams",
+   "generated_at": "2026-12-30T11:48:49-05:00",
+   "input_hash": "62a3c8a4ab99856f",
+   "model": "inkling-2-mini",
+   "name": "co-evolution criteria drift",
+   "prompt_version": "d4",
+   "source_notes": [
+    "judge-validation-needs-fresh-per-policy-oracle-labels-not-a-change-event-checklist"
+   ],
+   "text": "Co-evolution criteria drift is a failure mode where labels used to tune a judge also serve as validation evidence, so reported agreement is a fit on those same examples rather than independent proof.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly defines it as labels used to tune the judge also serving as validation evidence, making reported agreement a fit, not independent proof."
   },
   "co-evolving-harnesses-and-models": {
    "generated_at": "2026-12-04T23:32:38-05:00",
@@ -26561,6 +27847,21 @@
    "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "coconut": {
+   "evidence_quote": "Coconut (Hao et al., arXiv 2412.06769) feeds the hidden state straight back in as the next input embedding instead of sampling it into a token",
+   "generated_at": "2026-12-30T11:48:49-05:00",
+   "input_hash": "07b63a5d1fae16e6",
+   "model": "inkling-2-mini",
+   "name": "Coconut",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-latent-reasoning-the-trace-you-stop-getting"
+   ],
+   "text": "Coconut is a latent-reasoning method that feeds the hidden state straight back in as the next input embedding instead of sampling it into a token, so nothing is decoded.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states Coconut feeds hidden state back as next input embedding instead of sampling into a token, so nothing is decoded."
   },
   "code": {
    "evidence_quote": "Code sits in the upper-right corner: easy to edit and relatively strongly verified.",
@@ -26639,6 +27940,20 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "code-intelligence": {
+   "generated_at": "2026-12-30T11:48:49-05:00",
+   "input_hash": "958f28ad24d110f2",
+   "model": "inkling-2-mini",
+   "name": "Code Intelligence",
+   "prompt_version": "d4",
+   "source_notes": [
+    "native-runtime-long-horizon-benchmarking-separates-capability-from-scaffold"
+   ],
+   "text": "",
+   "type": "Dataset",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "code-level-provenance-checks": {
    "evidence_quote": "Code-level provenance checks catch laundered compaction summaries that prompt rules and harness hygiene cannot.",
    "generated_at": "2026-12-07T00:21:05-05:00",
@@ -26702,6 +28017,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages directly describe sandboxing a scenario, calling one component, deterministic and LLM-graded checks, and cost/latency/correctness summaries."
   },
+  "code-side-caps": {
+   "evidence_quote": "An interleaved retrieval loop stops because of code-side caps, not because a prompt asks it to stop",
+   "generated_at": "2026-12-30T11:48:49-05:00",
+   "input_hash": "1cf74f3b6f2aa462",
+   "model": "inkling-2-mini",
+   "name": "code-side caps",
+   "prompt_version": "d4",
+   "source_notes": [
+    "code-side-caps-bind-the-stop-condition-for-retrieval-loops"
+   ],
+   "text": "Code-side caps are limits in code that stop an interleaved retrieval loop, rather than a prompt asking it to stop.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says interleaved retrieval loops stop because of code-side caps, not because a prompt asks them to stop."
+  },
   "code-writing": {
    "evidence_quote": "Verification, not code-writing, is now the bottleneck.",
    "generated_at": "2026-12-04T21:32:19-05:00",
@@ -26716,6 +28046,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage says verification, not code-writing, is now the bottleneck; models write code that must be verified."
+  },
+  "code_shortcut": {
+   "evidence_quote": "Logistic and MLP probes on SmolLM-360M reach eval AUROC of about 0.98 on code_shortcut",
+   "generated_at": "2026-12-30T11:49:05-05:00",
+   "input_hash": "4161ecc36c3a1968",
+   "model": "inkling-2-mini",
+   "name": "code_shortcut",
+   "prompt_version": "d4",
+   "source_notes": [
+    "probe-subspace-drift-detection-separates-reform-from-monitor-evasion"
+   ],
+   "text": "code_shortcut is a dataset used to evaluate probes; logistic and MLP probes on SmolLM-360M reach eval AUROC of about 0.98 on it.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage states probes are evaluated on code_shortcut with eval AUROC around 0.98."
   },
   "codeaf": {
    "evidence_quote": "ten coding-agent harnesses",
@@ -26783,6 +28128,21 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passage identifies CodeBuddy Code as one of two agent harnesses used to score subsets under a uniform reproducible protocol."
+  },
+  "codecontests": {
+   "evidence_quote": "In GRPO-trained Qwen2.5-Coder models on CodeContests with an exploitable pytest proxy",
+   "generated_at": "2026-12-30T11:49:05-05:00",
+   "input_hash": "bf52cea52182be73",
+   "model": "inkling-2-mini",
+   "name": "CodeContests",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-proxy-reward-internalization-and-mechanistic-exploitation-a-learned-precursor-to-reward"
+   ],
+   "text": "CodeContests is a dataset used for GRPO-trained Qwen2.5-Coder models with an exploitable pytest proxy.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage places GRPO-trained Qwen2.5-Coder models on CodeContests with an exploitable pytest proxy."
   },
   "codeforces": {
    "evidence_quote": "Across 120 Codeforces problems the decoded token count tracked the billed thinking-token count along the y=x diagonal",
@@ -27025,6 +28385,36 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passages directly state Codex cloud blocks the agent phase by default while setup scripts run with unrestricted internet access."
+  },
+  "codex-oauth-route": {
+   "evidence_quote": "On the Codex OAuth route the gpt-5.4/5.5/5.6 and GPT-6 Astra families are hard-capped at 272K",
+   "generated_at": "2026-12-30T11:49:05-05:00",
+   "input_hash": "8a3b40a5d2aa464e",
+   "model": "inkling-2-mini",
+   "name": "Codex OAuth route",
+   "prompt_version": "d4",
+   "source_notes": [
+    "per-model-compaction-thresholds-and-a-prepared-summary-pass-keep-a-cache-hot-session"
+   ],
+   "text": "Codex OAuth route is a provider route where the gpt-5.4/5.5/5.6 and GPT-6 Astra families are hard-capped at 272K.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes the Codex OAuth route as a provider route with those model families hard-capped at 272K."
+  },
+  "codex-paper": {
+   "evidence_quote": "uses the unbiased pass@k estimator from the Codex paper",
+   "generated_at": "2026-12-30T11:49:05-05:00",
+   "input_hash": "141a3094d27ea0c6",
+   "model": "inkling-2-mini",
+   "name": "Codex paper",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-pass-k-and-pass-k-ai-evals-tutorial-ai-evals-academy"
+   ],
+   "text": "The Codex paper is the source of the unbiased pass@k estimator.",
+   "type": "Paper",
+   "verdict": "supported",
+   "verifier_reason": "Passage says the tutorial uses the unbiased pass@k estimator from the Codex paper."
   },
   "codex-style-harnesses": {
    "evidence_quote": "Codex-style harnesses allow model switching post-compaction",
@@ -47963,6 +49353,22 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passage frames frontier-judge cost as the per-call cost a judge can afford, with small evaluators running at a fraction of it."
+  },
+  "frontier-llms": {
+   "evidence_quote": "Frontier LLMs cannot answer from parametric knowledge alone (best 14.1%).",
+   "generated_at": "2026-12-30T11:40:35-05:00",
+   "input_hash": "35ec49333e0a9c1c",
+   "model": "inkling-2-mini",
+   "name": "frontier LLMs",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-gpt-red-automated-red-teaming-via-self-play-at-scale",
+    "notes-on-longmemeval-v2-evaluating-long-term-agent-memory-toward-experienced-colleagues"
+   ],
+   "text": "Frontier LLMs are the models targeted by automated red-teaming and evaluated on long-term agent memory; they cannot answer from parametric knowledge alone (best 14.1%).",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages show frontier LLMs targeted by automated red-teaming and evaluated in long-term agent memory, with best parametric-only score 14.1%."
   },
   "frontier-model-forum": {
    "evidence_quote": "OpenAI shared findings through the Frontier Model Forum",
@@ -117861,5 +119267,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-30T10:49:56-05:00"
+ "updated_at": "2026-12-30T11:49:36-05:00"
 }

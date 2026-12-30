@@ -1,0 +1,46 @@
+{
+ "note": "trajectory-memory-fails-without-event-and-strategy-layers",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1016,
+ "completion_tokens": 475,
+ "reasoning_tokens": 317,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.9,
+ "completion_tokens_all": 475,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "trajectory memory",
+   "relation": "depends_on",
+   "target": "event and strategy layers",
+   "verdict": "supported",
+   "reason": "Quote says trajectory memory fails without those layers."
+  },
+  {
+   "id": 1,
+   "source": "AgentRunbook-R",
+   "relation": "evaluated_on",
+   "target": "LME-V2",
+   "verdict": "supported",
+   "reason": "Quote reports AgentRunbook-R scores in LME-V2."
+  },
+  {
+   "id": 2,
+   "source": "AgentRunbook-C",
+   "relation": "improves_on",
+   "target": "Codex",
+   "verdict": "supported",
+   "reason": "Quote says AgentRunbook-C beats Codex scores."
+  },
+  {
+   "id": 3,
+   "source": "AgentRunbook-R",
+   "relation": "improves_on",
+   "target": "Codex",
+   "verdict": "supported",
+   "reason": "Quote says AgentRunbook-R runs faster than Codex."
+  }
+ ]
+}

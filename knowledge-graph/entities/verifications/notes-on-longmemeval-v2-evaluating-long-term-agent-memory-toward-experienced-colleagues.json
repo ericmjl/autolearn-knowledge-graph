@@ -1,0 +1,30 @@
+{
+ "note": "notes-on-longmemeval-v2-evaluating-long-term-agent-memory-toward-experienced-colleagues",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 971,
+ "completion_tokens": 270,
+ "reasoning_tokens": 174,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 6.8,
+ "completion_tokens_all": 270,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "AgentRunbook-C",
+   "relation": "improves_on",
+   "target": "Codex",
+   "verdict": "supported",
+   "reason": "Quote states AgentRunbook-C beats vanilla Codex with higher scores."
+  },
+  {
+   "id": 1,
+   "source": "AgentRunbook-C",
+   "relation": "uses",
+   "target": "workflow documents",
+   "verdict": "supported",
+   "reason": "Quote says AgentRunbook-C uses workflow documents, manifest artifacts, helper scripts."
+  }
+ ]
+}

@@ -68694,6 +68694,66 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "longmemeval-v2": {
+   "name": "LongMemEval-V2",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agentrunbook-r": {
+   "name": "AgentRunbook-R",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agentrunbook-c": {
+   "name": "AgentRunbook-C",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "workflow-documents": {
+   "name": "workflow documents",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "trajectory-memory": {
+   "name": "trajectory memory",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "event-and-strategy-layers": {
+   "name": "event and strategy layers",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "lme-v2": {
+   "name": "LME-V2",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "simple-slice-retrieval": {
+   "name": "Simple slice retrieval",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "current-fact-vs-trajectory-gap": {
+   "name": "current-fact-vs-trajectory gap",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "context-gathering-protocol": {
+   "name": "context-gathering protocol",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -106989,6 +107049,36 @@
    "string": 0.909,
    "cosine": 0.907,
    "note": "unresolved-wiki-contradictions-close-through-exact-human-approved-diffs-and-regression",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "AgentRunbook-C",
+   "b": "AgentRunbook-R",
+   "b_id": "agentrunbook-r",
+   "string": 0.929,
+   "cosine": 0.914,
+   "note": "notes-on-longmemeval-v2-evaluating-long-term-agent-memory-toward-experienced-colleagues",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "workflow documents",
+   "b": "raw documents",
+   "b_id": "raw-documents",
+   "string": 0.759,
+   "cosine": 0.721,
+   "note": "notes-on-longmemeval-v2-evaluating-long-term-agent-memory-toward-experienced-colleagues",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "trajectory memory",
+   "b": "Trajectory mode",
+   "b_id": "trajectory-mode",
+   "string": 0.812,
+   "cosine": 0.839,
+   "note": "trajectory-memory-fails-without-event-and-strategy-layers",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

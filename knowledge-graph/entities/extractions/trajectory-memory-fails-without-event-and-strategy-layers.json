@@ -1,0 +1,110 @@
+{
+ "note": "trajectory-memory-fails-without-event-and-strategy-layers",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f0f524f789817af9",
+ "extracted_at": "2026-12-30T11:08:55-05:00",
+ "prompt_tokens": 1583,
+ "completion_tokens": 4160,
+ "reasoning_tokens": 3396,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 108.6,
+ "completion_tokens_all": 4160,
+ "entities": [
+  {
+   "name": "trajectory memory",
+   "type": "Concept",
+   "quote": "Trajectory memory fails without event and strategy layers"
+  },
+  {
+   "name": "event and strategy layers",
+   "type": "Concept",
+   "quote": "Trajectory memory fails without event and strategy layers"
+  },
+  {
+   "name": "LME-V2",
+   "type": "Dataset",
+   "quote": "In the LME-V2 source, 451 questions are split across five abilities"
+  },
+  {
+   "name": "AgentRunbook-R",
+   "type": "Method",
+   "quote": "the three-pool AgentRunbook-R reaches 58.6% on the small tier and 57.0% on medium"
+  },
+  {
+   "name": "AgentRunbook-C",
+   "type": "Method",
+   "quote": "The coding-agent memory AgentRunbook-C reaches 74.9% and 70.1%"
+  },
+  {
+   "name": "Codex",
+   "type": "Tool",
+   "quote": "the off-the-shelf Codex agent"
+  },
+  {
+   "name": "Simple slice retrieval",
+   "type": "Method",
+   "quote": "Simple slice retrieval scores only 42.8% and 38.1%"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "The accuracy split is exactly the current-fact-vs-trajectory gap."
+  },
+  {
+   "name": "current-fact-vs-trajectory gap",
+   "type": "Concept",
+   "quote": "The accuracy split is exactly the current-fact-vs-trajectory gap."
+  },
+  {
+   "name": "context-gathering protocol",
+   "type": "Method",
+   "quote": "The context-gathering protocol streams trajectories in with Insert, asks Query"
+  }
+ ],
+ "relations": [
+  {
+   "source": "trajectory memory",
+   "relation": "depends_on",
+   "target": "event and strategy layers",
+   "quote": "Trajectory memory fails without event and strategy layers",
+   "verifier": "supported",
+   "verifier_reason": "Quote says trajectory memory fails without those layers."
+  },
+  {
+   "source": "AgentRunbook-R",
+   "relation": "evaluated_on",
+   "target": "LME-V2",
+   "quote": "In the LME-V2 source, the three-pool AgentRunbook-R reaches 58.6% on the small tier and 57.0% on medium",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports AgentRunbook-R scores in LME-V2."
+  },
+  {
+   "source": "AgentRunbook-C",
+   "relation": "improves_on",
+   "target": "Codex",
+   "quote": "The coding-agent memory AgentRunbook-C reaches 74.9% and 70.1%, beating the 69.9% and 68.7% of the off-the-shelf Codex agent",
+   "verifier": "supported",
+   "verifier_reason": "Quote says AgentRunbook-C beats Codex scores."
+  },
+  {
+   "source": "AgentRunbook-R",
+   "relation": "improves_on",
+   "target": "Codex",
+   "quote": "while running 32% faster at query time (Codex ~182 seconds versus AgentRunbook-R's ~26)",
+   "verifier": "supported",
+   "verifier_reason": "Quote says AgentRunbook-R runs faster than Codex."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}
