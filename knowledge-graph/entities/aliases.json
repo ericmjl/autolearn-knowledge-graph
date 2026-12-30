@@ -35725,7 +35725,8 @@
    "name": "claude-opus-4-8",
    "type": "Tool",
    "aliases": [
-    "Claude Opus 4.8"
+    "Claude Opus 4.8",
+    "claude-opus-4-7"
    ],
    "status": "auto"
   },
@@ -68217,6 +68218,84 @@
   "binary-reward": {
    "name": "binary reward",
    "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "paypal": {
+   "name": "PayPal",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "c2-introspection-cache": {
+   "name": "C2 introspection cache",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "94": {
+   "name": "94%",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "require_permissions": {
+   "name": "@require_permissions",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "registry-driven-discovery": {
+   "name": "registry-driven discovery",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "least-privilege-gateway": {
+   "name": "least-privilege gateway",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pre-auth-metadata-endpoint": {
+   "name": "pre-auth metadata endpoint",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "control-plane-registry": {
+   "name": "control-plane registry",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "permissionfiltermiddleware": {
+   "name": "PermissionFilterMiddleware",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "seven-day-paypal-trace": {
+   "name": "seven-day PayPal trace",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "introspection-cache": {
+   "name": "introspection cache",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "four-llm-adversarial-sweep": {
+   "name": "four-LLM adversarial sweep",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "restart_pod": {
+   "name": "restart_pod",
+   "type": "Tool",
    "aliases": [],
    "status": "auto"
   }
@@ -106174,6 +106253,36 @@
    "string": 0.884,
    "cosine": 0.935,
    "note": "notes-on-what-is-rlvr-verifiable-rewards-explained-vencur",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "94%",
+   "b": "91.49%",
+   "b_id": "91.49",
+   "string": 0.571,
+   "cosine": 0.905,
+   "note": "notes-on-zero-trust-authorization-and-discovery-for-enterprise-mcp",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "least-privilege gateway",
+   "b": "least-privilege agent gateway",
+   "b_id": "least-privilege-agent-gateway",
+   "string": 0.885,
+   "cosine": 0.934,
+   "note": "registry-driven-discovery-keeps-a-least-privilege-gateway-s-catalog-current",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "introspection cache",
+   "b": "C2 introspection cache",
+   "b_id": "c2-introspection-cache",
+   "string": 0.927,
+   "cosine": 0.892,
+   "note": "registry-driven-discovery-keeps-a-least-privilege-gateway-s-catalog-current",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

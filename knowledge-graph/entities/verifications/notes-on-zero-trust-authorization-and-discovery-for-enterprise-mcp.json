@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-zero-trust-authorization-and-discovery-for-enterprise-mcp",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1012,
+ "completion_tokens": 1175,
+ "reasoning_tokens": 983,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 21.0,
+ "completion_tokens_all": 1175,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "PayPal",
+   "relation": "uses",
+   "target": "MCP",
+   "verdict": "co_mention",
+   "reason": "MCP servers adopt the extensions; PayPal is not said to use MCP."
+  },
+  {
+   "id": 1,
+   "source": "PayPal",
+   "relation": "uses",
+   "target": "C2 introspection cache",
+   "verdict": "co_mention",
+   "reason": "C2 cache is mentioned alongside PayPal production extensions, not explicitly as PayPal's use."
+  },
+  {
+   "id": 2,
+   "source": "claude-opus-4-7",
+   "relation": "measured_by",
+   "target": "94%",
+   "verdict": "supported",
+   "reason": "Quote reports claude-opus-4-7 at 94% (169/180) of with-extensions cells."
+  },
+  {
+   "id": 3,
+   "source": "C2 introspection cache",
+   "relation": "measured_by",
+   "target": "p50",
+   "verdict": "supported",
+   "reason": "Quote gives p50 latency (9.9 ms vs 296 ms) for the cache."
+  }
+ ]
+}

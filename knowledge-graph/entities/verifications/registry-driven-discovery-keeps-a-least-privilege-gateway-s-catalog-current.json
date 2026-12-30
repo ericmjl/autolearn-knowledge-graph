@@ -1,0 +1,46 @@
+{
+ "note": "registry-driven-discovery-keeps-a-least-privilege-gateway-s-catalog-current",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1033,
+ "completion_tokens": 681,
+ "reasoning_tokens": 526,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 25.0,
+ "completion_tokens_all": 681,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "least-privilege gateway",
+   "relation": "uses",
+   "target": "registry-driven discovery",
+   "verdict": "supported",
+   "reason": "Quote says registry-driven discovery keeps the gateway's catalog current."
+  },
+  {
+   "id": 1,
+   "source": "control-plane registry",
+   "relation": "uses",
+   "target": "pre-auth metadata endpoint",
+   "verdict": "supported",
+   "reason": "Registry indexes servers via the pre-auth metadata endpoint."
+  },
+  {
+   "id": 2,
+   "source": "introspection cache",
+   "relation": "evaluated_on",
+   "target": "seven-day PayPal trace",
+   "verdict": "supported",
+   "reason": "Cache performance is reported in a seven-day PayPal trace."
+  },
+  {
+   "id": 3,
+   "source": "introspection cache",
+   "relation": "measured_by",
+   "target": "p50",
+   "verdict": "supported",
+   "reason": "Quote reports p50 latency for the cache."
+  }
+ ]
+}

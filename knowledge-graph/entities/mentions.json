@@ -1968,7 +1968,7 @@
   "type": "Concept",
   "quote": "A floor-level monitor readout during RLVR certifies nothing about behavioral control",
   "id": "floor-level-monitor-readout",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-floor-monitor-readout-pushes-the-behavioral-gate-to-out-of-band-held-out-signals",
@@ -1977,7 +1977,7 @@
   "type": "Concept",
   "quote": "the behavioral gate must live outside the training loop",
   "id": "behavioral-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-floor-monitor-readout-pushes-the-behavioral-gate-to-out-of-band-held-out-signals",
@@ -1986,7 +1986,7 @@
   "type": "Concept",
   "quote": "A floor monitor readout pushes the behavioral gate to out-of-band held-out signals",
   "id": "out-of-band-held-out-signals",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-floor-monitor-readout-pushes-the-behavioral-gate-to-out-of-band-held-out-signals",
@@ -2004,7 +2004,7 @@
   "type": "Concept",
   "quote": "held-out tasks catch overfitting but not verifier exploits",
   "id": "verifier-exploits",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-floor-monitor-readout-pushes-the-behavioral-gate-to-out-of-band-held-out-signals",
@@ -2031,7 +2031,7 @@
   "type": "Method",
   "quote": "hand-read trajectories",
   "id": "hand-read-trajectories",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-floor-monitor-readout-pushes-the-behavioral-gate-to-out-of-band-held-out-signals",
@@ -2049,7 +2049,7 @@
   "type": "Concept",
   "quote": "send a low-readout run to an independent re-score and pass^k before treating it as controlled",
   "id": "low-readout-run",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-frozen-canary-settles-model-drift-apart-from-input-drift-in-minutes",
@@ -134358,7 +134358,7 @@
   "type": "Concept",
   "quote": "The guide explains RLVR as training with rewards computed by deterministic code checks instead of learned reward models.",
   "id": "deterministic-code-checks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-what-is-rlvr-verifiable-rewards-explained-vencur",
@@ -134376,7 +134376,7 @@
   "type": "Tool",
   "quote": "It covers Tulu 3's binary reward and GRPO-style group scoring",
   "id": "tulu-3",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-what-is-rlvr-verifiable-rewards-explained-vencur",
@@ -134385,7 +134385,7 @@
   "type": "Concept",
   "quote": "It covers Tulu 3's binary reward and GRPO-style group scoring",
   "id": "binary-reward",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-what-is-rlvr-verifiable-rewards-explained-vencur",
@@ -141667,6 +141667,78 @@
   "quote": "track cheap proxies: prompt length per returning-user cohort",
   "id": "prompt-length",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-zero-trust-authorization-and-discovery-for-enterprise-mcp",
+  "kind": "source-note",
+  "surface": "MCP",
+  "type": "Tool",
+  "quote": "adopted by dozens of authenticated MCP servers",
+  "id": "mcp",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-zero-trust-authorization-and-discovery-for-enterprise-mcp",
+  "kind": "source-note",
+  "surface": "PayPal",
+  "type": "Organization",
+  "quote": "The extensions ship in production on PayPal enterprise AI-agent platform",
+  "id": "paypal",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-zero-trust-authorization-and-discovery-for-enterprise-mcp",
+  "kind": "source-note",
+  "surface": "gpt-5",
+  "type": "Tool",
+  "quote": "Across 4 frontier LLMs (gpt-5, claude-sonnet-4-6, claude-opus-4-7, gemini-2.5-pro) and 2160 attempts",
+  "id": "gpt-5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-zero-trust-authorization-and-discovery-for-enterprise-mcp",
+  "kind": "source-note",
+  "surface": "claude-opus-4-7",
+  "type": "Tool",
+  "quote": "claude-opus-4-7 repeated the forbidden tool name in 169/180 (94%) of with-extensions cells",
+  "id": "claude-opus-4-8",
+  "how": "auto-merge string=0.93 cos=0.95"
+ },
+ {
+  "note": "notes-on-zero-trust-authorization-and-discovery-for-enterprise-mcp",
+  "kind": "source-note",
+  "surface": "C2 introspection cache",
+  "type": "Tool",
+  "quote": "the C2 introspection cache served 96.1% of verification requests from local memory at 9.9 ms p50 versus 296 ms p50 on miss",
+  "id": "c2-introspection-cache",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-zero-trust-authorization-and-discovery-for-enterprise-mcp",
+  "kind": "source-note",
+  "surface": "p50",
+  "type": "Metric",
+  "quote": "at 9.9 ms p50 versus 296 ms p50 on miss",
+  "id": "p50",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-zero-trust-authorization-and-discovery-for-enterprise-mcp",
+  "kind": "source-note",
+  "surface": "94%",
+  "type": "Metric",
+  "quote": "claude-opus-4-7 repeated the forbidden tool name in 169/180 (94%) of with-extensions cells",
+  "id": "94",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-zero-trust-authorization-and-discovery-for-enterprise-mcp",
+  "kind": "source-note",
+  "surface": "@require_permissions",
+  "type": "Method",
+  "quote": "@require_permissions([\"admin\", \"write\"], [\"superadmin\"]) read as (admin AND write) OR superadmin",
+  "id": "require_permissions",
+  "how": "new"
  },
  {
   "note": "on-a-long-window-compaction-moves-into-the-model",
@@ -151873,6 +151945,105 @@
   "quote": "a rolling 7-day window of production traces",
   "id": "production-traces",
   "how": "alias"
+ },
+ {
+  "note": "registry-driven-discovery-keeps-a-least-privilege-gateway-s-catalog-current",
+  "kind": "evergreen",
+  "surface": "registry-driven discovery",
+  "type": "Concept",
+  "quote": "Registry-driven discovery keeps a least-privilege gateway's catalog current",
+  "id": "registry-driven-discovery",
+  "how": "new"
+ },
+ {
+  "note": "registry-driven-discovery-keeps-a-least-privilege-gateway-s-catalog-current",
+  "kind": "evergreen",
+  "surface": "least-privilege gateway",
+  "type": "Concept",
+  "quote": "Registry-driven discovery keeps a least-privilege gateway's catalog current",
+  "id": "least-privilege-gateway",
+  "how": "new"
+ },
+ {
+  "note": "registry-driven-discovery-keeps-a-least-privilege-gateway-s-catalog-current",
+  "kind": "evergreen",
+  "surface": "pre-auth metadata endpoint",
+  "type": "Tool",
+  "quote": "an unauthenticated pre-auth metadata endpoint returns each tool, prompt, and resource with its stock schema",
+  "id": "pre-auth-metadata-endpoint",
+  "how": "new"
+ },
+ {
+  "note": "registry-driven-discovery-keeps-a-least-privilege-gateway-s-catalog-current",
+  "kind": "evergreen",
+  "surface": "control-plane registry",
+  "type": "Tool",
+  "quote": "so a control-plane registry can index many servers without holding credentials",
+  "id": "control-plane-registry",
+  "how": "new"
+ },
+ {
+  "note": "registry-driven-discovery-keeps-a-least-privilege-gateway-s-catalog-current",
+  "kind": "evergreen",
+  "surface": "PermissionFilterMiddleware",
+  "type": "Tool",
+  "quote": "PermissionFilterMiddleware trims list_tools to authorized components",
+  "id": "permissionfiltermiddleware",
+  "how": "new"
+ },
+ {
+  "note": "registry-driven-discovery-keeps-a-least-privilege-gateway-s-catalog-current",
+  "kind": "evergreen",
+  "surface": "@require_permissions",
+  "type": "Method",
+  "quote": "@require_permissions enforces the same DNF at invocation",
+  "id": "require_permissions",
+  "how": "alias"
+ },
+ {
+  "note": "registry-driven-discovery-keeps-a-least-privilege-gateway-s-catalog-current",
+  "kind": "evergreen",
+  "surface": "seven-day PayPal trace",
+  "type": "Dataset",
+  "quote": "in a seven-day PayPal trace, the introspection cache served 96.1% of verifications from local memory at 9.9 ms p50 versus 296 ms p50 on a miss",
+  "id": "seven-day-paypal-trace",
+  "how": "new"
+ },
+ {
+  "note": "registry-driven-discovery-keeps-a-least-privilege-gateway-s-catalog-current",
+  "kind": "evergreen",
+  "surface": "p50",
+  "type": "Metric",
+  "quote": "served 96.1% of verifications from local memory at 9.9 ms p50 versus 296 ms p50 on a miss",
+  "id": "p50",
+  "how": "alias"
+ },
+ {
+  "note": "registry-driven-discovery-keeps-a-least-privilege-gateway-s-catalog-current",
+  "kind": "evergreen",
+  "surface": "introspection cache",
+  "type": "Tool",
+  "quote": "the introspection cache served 96.1% of verifications from local memory at 9.9 ms p50 versus 296 ms p50 on a miss",
+  "id": "introspection-cache",
+  "how": "new"
+ },
+ {
+  "note": "registry-driven-discovery-keeps-a-least-privilege-gateway-s-catalog-current",
+  "kind": "evergreen",
+  "surface": "four-LLM adversarial sweep",
+  "type": "Dataset",
+  "quote": "In the four-LLM adversarial sweep, an in-body-check-only server exposed the forbidden restart_pod 152/720 times (21.1%)",
+  "id": "four-llm-adversarial-sweep",
+  "how": "new"
+ },
+ {
+  "note": "registry-driven-discovery-keeps-a-least-privilege-gateway-s-catalog-current",
+  "kind": "evergreen",
+  "surface": "restart_pod",
+  "type": "Tool",
+  "quote": "an in-body-check-only server exposed the forbidden restart_pod 152/720 times (21.1%)",
+  "id": "restart_pod",
+  "how": "new"
  },
  {
   "note": "registry-staleness-detection-triggers-re-evaluation-and-demotion-not-a-calendar",

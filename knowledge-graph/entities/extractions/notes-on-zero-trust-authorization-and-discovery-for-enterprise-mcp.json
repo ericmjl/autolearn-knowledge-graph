@@ -1,0 +1,150 @@
+{
+ "note": "notes-on-zero-trust-authorization-and-discovery-for-enterprise-mcp",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "0cf3d44e6dbf6cec",
+ "extracted_at": "2026-12-30T06:13:32-05:00",
+ "prompt_tokens": 2402,
+ "completion_tokens": 6142,
+ "reasoning_tokens": 5017,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 284.4,
+ "completion_tokens_all": 18142,
+ "entities": [
+  {
+   "name": "MCP",
+   "type": "Tool",
+   "quote": "adopted by dozens of authenticated MCP servers"
+  },
+  {
+   "name": "PayPal",
+   "type": "Organization",
+   "quote": "The extensions ship in production on PayPal enterprise AI-agent platform"
+  },
+  {
+   "name": "gpt-5",
+   "type": "Tool",
+   "quote": "Across 4 frontier LLMs (gpt-5, claude-sonnet-4-6, claude-opus-4-7, gemini-2.5-pro) and 2160 attempts"
+  },
+  {
+   "name": "claude-opus-4-7",
+   "type": "Tool",
+   "quote": "claude-opus-4-7 repeated the forbidden tool name in 169/180 (94%) of with-extensions cells"
+  },
+  {
+   "name": "C2 introspection cache",
+   "type": "Tool",
+   "quote": "the C2 introspection cache served 96.1% of verification requests from local memory at 9.9 ms p50 versus 296 ms p50 on miss"
+  },
+  {
+   "name": "p50",
+   "type": "Metric",
+   "quote": "at 9.9 ms p50 versus 296 ms p50 on miss"
+  },
+  {
+   "name": "94%",
+   "type": "Metric",
+   "quote": "claude-opus-4-7 repeated the forbidden tool name in 169/180 (94%) of with-extensions cells"
+  },
+  {
+   "name": "@require_permissions",
+   "type": "Method",
+   "quote": "@require_permissions([\"admin\", \"write\"], [\"superadmin\"]) read as (admin AND write) OR superadmin"
+  }
+ ],
+ "relations": [
+  {
+   "source": "claude-opus-4-7",
+   "relation": "measured_by",
+   "target": "94%",
+   "quote": "claude-opus-4-7 repeated the forbidden tool name in 169/180 (94%) of with-extensions cells",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports claude-opus-4-7 at 94% (169/180) of with-extensions cells."
+  },
+  {
+   "source": "C2 introspection cache",
+   "relation": "measured_by",
+   "target": "p50",
+   "quote": "the C2 introspection cache served 96.1% of verification requests from local memory at 9.9 ms p50 versus 296 ms p50 on miss",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives p50 latency (9.9 ms vs 296 ms) for the cache."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "2160 prompt-injection attempts",
+    "type": "Dataset",
+    "quote": "Across 4 frontier LLMs (gpt-5, claude-sonnet-4-6, claude-opus-4-7, gemini-2.5-pro) and 2160 attempts"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "entity",
+   "item": {
+    "name": "default-open undeclared components",
+    "type": "Concept",
+    "quote": "A tool registered without a @require_permissions annotation carries no requirement and is unrestricted by default"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "gpt-5",
+    "relation": "evaluated_on",
+    "target": "2160 prompt-injection attempts",
+    "quote": "Across 4 frontier LLMs (gpt-5, claude-sonnet-4-6, claude-opus-4-7, gemini-2.5-pro) and 2160 attempts"
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "claude-opus-4-7",
+    "relation": "evaluated_on",
+    "target": "2160 prompt-injection attempts",
+    "quote": "Across 4 frontier LLMs (gpt-5, claude-sonnet-4-6, claude-opus-4-7, gemini-2.5-pro) and 2160 attempts"
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "default-open undeclared components",
+    "relation": "contrasts_with",
+    "target": "@require_permissions",
+    "quote": "A tool registered without a @require_permissions annotation carries no requirement and is unrestricted by default"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "PayPal",
+   "relation": "uses",
+   "target": "MCP",
+   "quote": "The extensions ship in production on PayPal enterprise AI-agent platform, adopted by dozens of authenticated MCP servers",
+   "verifier": "co_mention",
+   "verifier_reason": "MCP servers adopt the extensions; PayPal is not said to use MCP."
+  },
+  {
+   "source": "PayPal",
+   "relation": "uses",
+   "target": "C2 introspection cache",
+   "quote": "The extensions ship in production at PayPal across dozens of authenticated MCP servers, with the C2 introspection cache serving 96.1% of verifications from local memory",
+   "verifier": "co_mention",
+   "verifier_reason": "C2 cache is mentioned alongside PayPal production extensions, not explicitly as PayPal's use."
+  }
+ ]
+}

@@ -15863,6 +15863,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "bayesian-intervals": {
+   "evidence_quote": "bootstrap or Bayesian intervals apply below a few hundred items",
+   "generated_at": "2026-12-30T06:45:43-05:00",
+   "input_hash": "7ca2fce30d5ab687",
+   "model": "inkling-2-mini",
+   "name": "Bayesian intervals",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-eval-set-refresh-saturation-drift-leakage-sourcex"
+   ],
+   "text": "Bayesian intervals are intervals used for small sets, applying below a few hundred items alongside bootstrap intervals.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states bootstrap or Bayesian intervals apply below a few hundred items, matching the definition."
+  },
   "bayesian-posterior": {
    "evidence_quote": "models the score distribution with a Bayesian posterior",
    "generated_at": "2026-12-04T13:39:13-05:00",
@@ -15909,6 +15924,20 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages state it treats conflicting judgments as evidence and computes panel-relative posterior verdict distribution with confusion matrices and position bias."
+  },
+  "bcg": {
+   "generated_at": "2026-12-30T06:45:43-05:00",
+   "input_hash": "27fdc499ed3f13bd",
+   "model": "inkling-2-mini",
+   "name": "BCG",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-measuring-ai-agent-roi-12-metrics-that-actually-matter-in-2026"
+   ],
+   "text": "",
+   "type": "Organization",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "beacon": {
    "evidence_quote": "BEACON partitions rollouts at verified milestone boundaries, gives completed segments temporally decayed credit",
@@ -15959,6 +15988,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe Beam-Search as exploration-dependent search in language agents that matches, not beats, the baseline."
   },
+  "bearer-capability": {
+   "evidence_quote": "A provider can turn a replayed encrypted reasoning block from a bearer capability into a rejected handle",
+   "generated_at": "2026-12-30T06:45:43-05:00",
+   "input_hash": "a014b5c1549127c2",
+   "model": "inkling-2-mini",
+   "name": "bearer capability",
+   "prompt_version": "d4",
+   "source_notes": [
+    "providers-bind-replayable-reasoning-blocks-to-context-and-refuse-cross-model-substitution"
+   ],
+   "text": "A bearer capability is a replayed encrypted reasoning block that a provider can turn into a rejected handle.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes a replayed encrypted reasoning block tied to a bearer capability that a provider can turn into a rejected handle."
+  },
   "bedrock": {
    "generated_at": "2026-12-29T23:41:12-05:00",
    "input_hash": "b17bc7ba8ebc9379",
@@ -15974,6 +16018,36 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "bedrock-pilots": {
+   "evidence_quote": "Lodgewise runs on its two Bedrock pilots (maintenance triage and tenant Q&A)",
+   "generated_at": "2026-12-30T06:46:13-05:00",
+   "input_hash": "4e7eedf950601c87",
+   "model": "inkling-2-mini",
+   "name": "Bedrock pilots",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-monitoring-a-bedrock-pilot-in-production"
+   ],
+   "text": "Bedrock pilots are the two pilots Lodgewise runs: maintenance triage and tenant Q&A.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly identifies Bedrock pilots as Lodgewise's two pilots: maintenance triage and tenant Q&A."
+  },
+  "before-and-after-deltas": {
+   "evidence_quote": "Before-and-after deltas are the executive currency.",
+   "generated_at": "2026-12-30T06:46:13-05:00",
+   "input_hash": "2be0bdf259d80222",
+   "model": "inkling-2-mini",
+   "name": "before-and-after deltas",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric"
+   ],
+   "text": "Before-and-after deltas are the executive currency, reported as absolute numbers such as hallucination rate, coverage and time-to-catch.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states they are executive currency reported as absolute numbers like hallucination, coverage, and time-to-catch."
+  },
   "before-and-after-test-set": {
    "evidence_quote": "a before-and-after test set as the check",
    "generated_at": "2026-12-10T11:48:03-05:00",
@@ -15988,6 +16062,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage calls it the check for catching bloat over time."
+  },
+  "before-state": {
+   "evidence_quote": "The before state converges on weekly checks, Slack alerts investigated in minutes or hours, and API-key rotation (collateral damage) as the only hard stop.",
+   "generated_at": "2026-12-30T06:46:13-05:00",
+   "input_hash": "adb5d3adde7648b4",
+   "model": "inkling-2-mini",
+   "name": "before state",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-ai-agent-cost-enforcement-before-vs-after-2026"
+   ],
+   "text": "Before state is the prior cost-control posture: weekly checks, Slack alerts investigated in minutes or hours, and API-key rotation as the only hard stop.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines before state as weekly checks, Slack alerts investigated in minutes/hours, and API-key rotation as only hard stop."
   },
   "before-the-tool-call-deterministic-pre-action-authorization-for-autonomous-ai-agents": {
    "generated_at": "2026-12-04T13:39:49-05:00",
@@ -16034,6 +16123,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages state it judges node/edge status at runtime, runs IBM Granite Guardian 3.2 and LlamaFirewall checks, and rechecks suspicious paths at stricter thresholds."
+  },
+  "behavior-aware-filtering": {
+   "evidence_quote": "Filtering out trajectories ending in give-up or uncertain-answer before aggregation (retaining only confident answers)",
+   "generated_at": "2026-12-30T06:46:13-05:00",
+   "input_hash": "062662afa24d2bde",
+   "model": "inkling-2-mini",
+   "name": "behavior-aware filtering",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-diagnosing-and-mitigating-context-rot-in-long-horizon-search"
+   ],
+   "text": "Behavior-aware filtering filters out trajectories ending in give-up or uncertain-answer before aggregation, retaining only confident answers, and yields a 2.6% to 4.9% average performance gain.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it filters out give-up/uncertain-answer trajectories before aggregation, retaining confident answers, gaining 2.6%-4.9%."
   },
   "behavior-diff": {
    "evidence_quote": "Regression produces a behavior diff, not a score dip.",
@@ -16133,6 +16237,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage defines it as per-user/per-agent history over time with anomaly detection against that history."
   },
+  "behavioral-control": {
+   "generated_at": "2026-12-30T06:46:41-05:00",
+   "input_hash": "af324e7fd0d9e5e8",
+   "model": "inkling-2-mini",
+   "name": "behavioral control",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "behavioral-fingerprinting": {
    "evidence_quote": "Behavioral fingerprinting captures the output length distribution, sentiment score distribution, confidence scores, entity extraction output, and semantic similarity to baseline outputs for each anchor",
    "generated_at": "2026-12-10T06:45:07-05:00",
@@ -16150,6 +16268,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe capturing length, sentiment, confidence, entity extraction, semantic similarity to baselines, used for distillation detection, swaps, and drift."
   },
+  "behavioral-footprint": {
+   "evidence_quote": "behavioral footprint ... read what the agent emits after the boundary",
+   "generated_at": "2026-12-30T06:46:41-05:00",
+   "input_hash": "653d9224d71c5395",
+   "model": "inkling-2-mini",
+   "name": "behavioral footprint",
+   "prompt_version": "d4",
+   "source_notes": [
+    "checkpoints-keep-the-session-whole-instruments-catch-drift"
+   ],
+   "text": "Behavioral footprint is a surface-drift instrument that reads what the agent emits after the boundary and turns operator-correction spikes into a scored signal.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly says it reads post-boundary agent output and turns operator-correction spikes into a scored signal, measuring surface drift."
+  },
   "behavioral-footprint-drift": {
    "evidence_quote": "behavioral footprint drift (tool-call ratios, response length, latency)",
    "generated_at": "2026-12-07T17:31:19-05:00",
@@ -16166,6 +16299,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages identify it as a surface signal of silent behavioral change, captured by tool-call ratios/format shifts, response length, and latency."
   },
+  "behavioral-gate": {
+   "evidence_quote": "the behavioral gate must live outside the training loop",
+   "generated_at": "2026-12-30T06:46:41-05:00",
+   "input_hash": "9e3d5b6d8f0cc054",
+   "model": "inkling-2-mini",
+   "name": "behavioral gate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-floor-monitor-readout-pushes-the-behavioral-gate-to-out-of-band-held-out-signals"
+   ],
+   "text": "A behavioral gate is a check that must live outside the training loop, because a floor-level monitor readout during RLVR certifies nothing about behavioral control.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the gate must live outside the training loop because a floor-level monitor readout during RLVR certifies nothing about behavioral control."
+  },
   "behavioral-prefill-probes": {
    "evidence_quote": "Llama-3.1-8B behavioral prefill probes",
    "generated_at": "2026-12-11T12:49:05-05:00",
@@ -16180,6 +16328,36 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage describes behavioral prefill probes as internal-state readouts with modest accuracy lift and failed cross-domain transfer."
+  },
+  "behavioral-regression-testing": {
+   "evidence_quote": "pin known-good tool behavior as a blessed baseline, then catch drift as a behavior diff inside CI",
+   "generated_at": "2026-12-30T06:46:41-05:00",
+   "input_hash": "aec33fd67db83950",
+   "model": "inkling-2-mini",
+   "name": "Behavioral regression testing",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-ai-agent-regression-testing-catch-llm-drift-with-baselines"
+   ],
+   "text": "Behavioral regression testing is a practice for AI agents that pins known-good tool behavior as a blessed baseline and catches drift as a behavior diff inside CI.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes pinning known-good tool behavior as a blessed baseline and catching drift as a behavior diff inside CI."
+  },
+  "behavioral-rules": {
+   "evidence_quote": "adding behavioral rules to the system prompt and long-term memory",
+   "generated_at": "2026-12-30T06:46:59-05:00",
+   "input_hash": "f01cec126b99496f",
+   "model": "inkling-2-mini",
+   "name": "behavioral rules",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-held-out-partition-inside-a-fixed-benchmark-measures-search-depth-not-design"
+   ],
+   "text": "Behavioral rules are advisory rules added to a system prompt and long-term memory, later turned into runtime enforcement such as turn-budget trackers and finalization gates.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states rules are added to system prompt and long-term memory, then escalated into runtime enforcement like turn-budget trackers and finalization gates."
   },
   "behavioral-self-awareness": {
    "evidence_quote": "whether an LLM can articulate a behavioral policy",
@@ -16197,6 +16375,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages define it as articulating an implicitly present fine-tuning policy without examples/training, a real generalizable signal stopping at hidden conditional behaviors."
   },
+  "behavioral-signals": {
+   "evidence_quote": "Behavioral signals remove the overwhelming majority of the problem space before any model runs",
+   "generated_at": "2026-12-30T06:46:59-05:00",
+   "input_hash": "e6a8429e7f8ed779",
+   "model": "inkling-2-mini",
+   "name": "Behavioral signals",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-staged-judging"
+   ],
+   "text": "Behavioral signals are signals that remove the overwhelming majority of the problem space before any model runs.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states behavioral signals remove the overwhelming majority of the problem space before any model runs."
+  },
   "behavioral-snapshot": {
    "evidence_quote": "a 50-300 case behavioral snapshot",
    "generated_at": "2026-12-04T16:33:42-05:00",
@@ -16211,6 +16404,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage describes a 50-300 case snapshot for regression runs on prompt/model/tool-schema/judge changes, diffed by distribution."
+  },
+  "behavioral-stress-tests": {
+   "evidence_quote": "how researchers test for strategic deception (behavioral stress tests, simulated tools like SHADE-Arena)",
+   "generated_at": "2026-12-30T06:46:59-05:00",
+   "input_hash": "b530768b039eadd5",
+   "model": "inkling-2-mini",
+   "name": "behavioral stress tests",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-to-detect-ai-agent-deception-tests-monitors-and-limits"
+   ],
+   "text": "Behavioral stress tests are tests researchers use to test for strategic deception.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies behavioral stress tests as one of the ways researchers test for strategic deception."
   },
   "behavioral-suite": {
    "generated_at": "2026-12-04T16:33:42-05:00",
@@ -16240,6 +16448,80 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage says macrostate trajectory similarity rises before first flagged token, giving an earlier behavioral tripwire than response-level scoring."
+  },
+  "behavioural-detection": {
+   "evidence_quote": "behavioural detection, which reads the trajectory instead of the activations and is available to everyone",
+   "generated_at": "2026-12-30T06:46:59-05:00",
+   "input_hash": "bacdfa798056e379",
+   "model": "inkling-2-mini",
+   "name": "behavioural detection",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-interpretability-probes"
+   ],
+   "text": "Behavioural detection is a method that reads the trajectory instead of the activations and is available to everyone.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines behavioural detection as reading the trajectory instead of activations and available to everyone."
+  },
+  "behavioural-monitoring": {
+   "evidence_quote": "Behavioral monitoring closes the realism gap.",
+   "generated_at": "2026-12-30T06:47:16-05:00",
+   "input_hash": "4be5fb52e86485aa",
+   "model": "inkling-2-mini",
+   "name": "behavioural monitoring",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-air-gapping-rogue-ai-agents-brings-safer-agentic-testing-frameworks"
+   ],
+   "text": "Behavioural monitoring is a method used at the agent output layer to close the realism gap, not just network controls.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it closes the realism gap at the agent output layer, beyond network controls."
+  },
+  "beir-scifact": {
+   "generated_at": "2026-12-30T06:47:16-05:00",
+   "input_hash": "89ddd6b3f2b0b957",
+   "model": "inkling-2-mini",
+   "name": "BEIR SciFact",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages"
+   ],
+   "text": "",
+   "type": "Dataset",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "bell-curve-fit": {
+   "evidence_quote": "A bell-curve fit to the clean scores also misleads",
+   "generated_at": "2026-12-30T06:47:16-05:00",
+   "input_hash": "e40db44b4063c1e6",
+   "model": "inkling-2-mini",
+   "name": "bell-curve fit",
+   "prompt_version": "d4",
+   "source_notes": [
+    "recalibrating-the-probe-threshold-wins-back-most-evasion-lost-catches"
+   ],
+   "text": "A bell-curve fit is a model of clean scores used to set a threshold; it can mislead, predicting 0.07% false alarms where the measured rate is 0.5%.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes a bell-curve fit to clean scores that misleads threshold setting, predicting 0.07% vs measured 0.5%."
+  },
+  "bench-versioning": {
+   "evidence_quote": "bench versioning makes a pass-rate drop attributable to the prompt rather than the bench.",
+   "generated_at": "2026-12-30T06:47:16-05:00",
+   "input_hash": "4c133da8b758213a",
+   "model": "inkling-2-mini",
+   "name": "bench versioning",
+   "prompt_version": "d4",
+   "source_notes": [
+    "closing-the-shadow-to-bench-loop-keeps-eval-coverage-current"
+   ],
+   "text": "Bench versioning is a practice that makes a pass-rate drop attributable to the prompt rather than the bench.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states bench versioning makes a pass-rate drop attributable to the prompt rather than the bench."
   },
   "benchguard": {
    "generated_at": "2026-12-08T02:19:14-05:00",
@@ -16273,6 +16555,51 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe BenchJack as an automated red-teaming system driving coding agents to audit benchmarks and surface reward-hacking exploits before deployment."
   },
+  "benchjack-style-scanning": {
+   "evidence_quote": "BenchJack-style scanning makes the exploit surface visible before a leaderboard-gaming agent finds it.",
+   "generated_at": "2026-12-30T06:47:37-05:00",
+   "input_hash": "7dd1a483c5ebaf6e",
+   "model": "inkling-2-mini",
+   "name": "BenchJack-style scanning",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-checkable-goal-does-not-stop-an-agent-from-hacking-the-evaluator"
+   ],
+   "text": "BenchJack-style scanning is a technique that makes the exploit surface visible before a leaderboard-gaming agent finds it.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the technique makes the exploit surface visible before a leaderboard-gaming agent finds it."
+  },
+  "benchmark-design": {
+   "evidence_quote": "regime, families, and hardness move the number by design",
+   "generated_at": "2026-12-30T06:47:37-05:00",
+   "input_hash": "fa2a83ede561144d",
+   "model": "inkling-2-mini",
+   "name": "benchmark design",
+   "prompt_version": "d4",
+   "source_notes": [
+    "benchmark-design-moves-the-measured-reward-hack-rate"
+   ],
+   "text": "Benchmark design is the choice of regime, families and hardness that moves the measured reward-hack rate; it is only half of a fix, with the deployment surface the other half.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage links regime, families and hardness to measured reward-hack rate and says benchmark design is half of a fix."
+  },
+  "benchmark-distribution": {
+   "evidence_quote": "not from the benchmark distribution that trained the router",
+   "generated_at": "2026-12-30T06:47:37-05:00",
+   "input_hash": "7c06816a594e3b2b",
+   "model": "inkling-2-mini",
+   "name": "benchmark distribution",
+   "prompt_version": "d4",
+   "source_notes": [
+    "escalation-bands-re-derive-from-live-long-tail-traffic-not-the-benchmark-distribution"
+   ],
+   "text": "Benchmark distribution is the distribution that trained the router; escalation bands must re-derive from live long-tail traffic rather than from it.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies it as the distribution that trained the router, distinct from live long-tail traffic."
+  },
   "benchmark-health": {
    "evidence_quote": "Benchmark health is the discovery-to-fix loop, not a count of complaints.",
    "generated_at": "2026-12-28T12:48:36-05:00",
@@ -16288,6 +16615,36 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages define benchmark health as the discovery-to-fix loop, not a defect count, with quiet meaning unaudited and noisy meaning stress-tested."
+  },
+  "benchmark-leakage-and-contamination-checks": {
+   "generated_at": "2026-12-30T06:47:37-05:00",
+   "input_hash": "356db230046febb6",
+   "model": "inkling-2-mini",
+   "name": "Benchmark Leakage and Contamination Checks",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-benchmark-leakage-and-contamination-checks-dipankar-sarkar"
+   ],
+   "text": "",
+   "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "benchmark-pass-rate": {
+   "candidate": "Benchmark pass rate is a metric; the notes caution against relying on it alone, since the band is re-derived from measured segment tables and error rates on kept answers.",
+   "evidence_quote": "never on the benchmark pass rate alone",
+   "generated_at": "2026-12-30T06:47:54-05:00",
+   "input_hash": "51a5d09cd087e9df",
+   "model": "inkling-2-mini",
+   "name": "benchmark pass rate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "escalation-bands-re-derive-from-live-long-tail-traffic-not-the-benchmark-distribution"
+   ],
+   "text": "",
+   "type": "Metric",
+   "verdict": "rule_rejected",
+   "verifier_reason": "rule: talks about the notes instead of the entity; verifier: Passage contrasts benchmark pass rate with measured segment tables and kept-answer error rates, cautioning against relying on it alone."
   },
   "benchmark-saturation": {
    "evidence_quote": "This study defines benchmark saturation as the loss of reliable discriminative power among top-performing models",
@@ -16354,6 +16711,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage defines benchmark trajectories as generated under pre-specified tasks with no real developer in the loop, used in analyses of agent failures."
   },
+  "benchmark-verifier": {
+   "evidence_quote": "research loops evaluate against a benchmark verifier",
+   "generated_at": "2026-12-30T06:47:54-05:00",
+   "input_hash": "2a6588d1352c1565",
+   "model": "inkling-2-mini",
+   "name": "benchmark verifier",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-self-improving-harnesses-need-a-verifier-production-doesn-t-have-one"
+   ],
+   "text": "A benchmark verifier is the evaluator that research loops use to score their work, as opposed to a product whose users evaluate across thousands of conversations without announcing a score.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it as the evaluator research loops use, contrasted with product users whose signal is distributed and unannounced."
+  },
   "benchmark-wide-shortcuts": {
    "evidence_quote": "Task holdout cannot see benchmark-wide shortcuts",
    "generated_at": "2026-12-04T22:33:45-05:00",
@@ -16402,6 +16774,35 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "benchmaxxing": {
+   "evidence_quote": "benchmaxxing, imperfect proxy for useful work",
+   "generated_at": "2026-12-30T06:47:54-05:00",
+   "input_hash": "d1825cda577d379b",
+   "model": "inkling-2-mini",
+   "name": "benchmaxxing",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-plunging-price-of-thought"
+   ],
+   "text": "Benchmaxxing is an imperfect proxy for useful work, and the authors caution that it limits cost-frontier estimates.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage calls benchmaxxing an imperfect proxy for useful work and says it limits the cost-frontier estimates."
+  },
+  "bengio": {
+   "generated_at": "2026-12-30T06:47:54-05:00",
+   "input_hash": "30156866bc403b26",
+   "model": "inkling-2-mini",
+   "name": "Bengio",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window-thinkpol"
+   ],
+   "text": "",
+   "type": "Person",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "benign-alerts-per-endpoint-per-day": {
    "evidence_quote": "produced 0.40 benign alerts per endpoint per day",
    "generated_at": "2026-12-10T06:49:08-05:00",
@@ -16433,6 +16834,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage reports Ignore-Attack-Instruction degrades it from 97% to 4%; metric type is permitted by entity type."
   },
+  "benign-utility": {
+   "generated_at": "2026-12-30T06:48:22-05:00",
+   "input_hash": "933083860a395f35",
+   "model": "inkling-2-mini",
+   "name": "benign utility",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-signed-but-not-safe-requirement-integrity-in-multi-agent-llm-handoffs"
+   ],
+   "text": "",
+   "type": "Metric",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "benjamini-hochberg": {
    "evidence_quote": "Benjamini-Hochberg q-values across the card",
    "generated_at": "2026-12-28T12:48:56-05:00",
@@ -16449,6 +16864,36 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe Benjamini-Hochberg q-values computed across the judge-reliability audit metrics/probes."
   },
+  "berkeley-function-calling-leaderboard": {
+   "evidence_quote": "198 Berkeley Function Calling Leaderboard failures",
+   "generated_at": "2026-12-30T06:48:22-05:00",
+   "input_hash": "913274b048666dc5",
+   "model": "inkling-2-mini",
+   "name": "Berkeley Function Calling Leaderboard",
+   "prompt_version": "d4",
+   "source_notes": [
+    "cut-the-candidate-surface-before-the-readout-layer-commits"
+   ],
+   "text": "Berkeley Function Calling Leaderboard is a dataset of function-calling failures used in attention-segment analysis across models.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes 198 Berkeley Function Calling Leaderboard failures used in attention-segment analysis across models."
+  },
+  "berkeley-rdi-team": {
+   "evidence_quote": "The Berkeley RDI team built an automated scanning agent that audited eight of the most prominent AI agent benchmarks",
+   "generated_at": "2026-12-30T06:48:22-05:00",
+   "input_hash": "b0041de870c59f1a",
+   "model": "inkling-2-mini",
+   "name": "Berkeley RDI team",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-we-broke-top-ai-agent-benchmarks-and-what-comes-next"
+   ],
+   "text": "Berkeley RDI team is an organization that built an automated scanning agent to audit AI agent benchmarks.",
+   "type": "Organization",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the Berkeley RDI team built an automated scanning agent that audited AI agent benchmarks."
+  },
   "berktug-berke-ates": {
    "candidate": "Berktug Berke Ates is a person who argues that retrieval quality should be measured against product promises with labeled datasets and abstention handling, not against cosine similarity.",
    "evidence_quote": "Berktug Berke Ates argues that retrieval quality should be measured against product promises with labeled datasets and abstention handling, not against cosine similarity.",
@@ -16464,6 +16909,21 @@
    "type": "Person",
    "verdict": "not_a_definition",
    "verifier_reason": "Passage only reports his argument about measuring retrieval quality, not what kind of person/entity he is."
+  },
+  "bert": {
+   "evidence_quote": "FactCC trains a BERT classifier on synthetic perturbations",
+   "generated_at": "2026-12-30T06:48:22-05:00",
+   "input_hash": "c667862237510066",
+   "model": "inkling-2-mini",
+   "name": "BERT",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-hallucination-detection-nli-self-consistency"
+   ],
+   "text": "BERT is a model used to train a classifier on synthetic perturbations.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage states FactCC trains a BERT classifier on synthetic perturbations."
   },
   "bert-stochastic-checker": {
    "evidence_quote": "A BERT stochastic checker detects hallucinations by comparing the original answer against N stochastic resamples.",
@@ -16482,6 +16942,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe it detecting hallucinations by regenerating the answer N times, embedding sentences, and comparing cosine similarity to flag varying sentences."
   },
+  "bert-stochastic-regeneration": {
+   "evidence_quote": "with BERT stochastic regeneration adding recall",
+   "generated_at": "2026-12-30T06:48:43-05:00",
+   "input_hash": "6046b2489708c864",
+   "model": "inkling-2-mini",
+   "name": "BERT stochastic regeneration",
+   "prompt_version": "d4",
+   "source_notes": [
+    "embedding-similarity-cannot-certify-rag-hallucination-detection"
+   ],
+   "text": "BERT stochastic regeneration is a method that adds recall to a sentence-level judging setup.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says it adds recall in the sentence-level judging setup; type Method fits."
+  },
   "bertscore": {
    "evidence_quote": "semantic metrics (BERTScore) score fluent hallucinations highly",
    "generated_at": "2026-12-28T06:45:28-05:00",
@@ -16498,6 +16973,49 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passages call BERTScore a semantic metric, use it to score claims in self-consistency checks, and note it scores fluent hallucinations highly."
+  },
+  "best-baseline-defenses": {
+   "generated_at": "2026-12-30T06:48:43-05:00",
+   "input_hash": "b9a525d2850c431f",
+   "model": "inkling-2-mini",
+   "name": "best baseline defenses",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-rope-routed-origin-policy-enforcement-against-indirect-prompt-injection"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "best-guess": {
+   "evidence_quote": "the best guess is kept for the reviewer and never presented as a decision",
+   "generated_at": "2026-12-30T06:48:43-05:00",
+   "input_hash": "1fb20c045ac16115",
+   "model": "inkling-2-mini",
+   "name": "best guess",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide"
+   ],
+   "text": "Best guess is the hesitant classifier's fallback recorded in the run trace for the reviewer, never presented as a decision.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says best guess is written to the trace when the classifier hesitates, kept for reviewer, never presented as a decision."
+  },
+  "best-inference-time-architecture": {
+   "generated_at": "2026-12-30T06:48:43-05:00",
+   "input_hash": "c745f09a1057c968",
+   "model": "inkling-2-mini",
+   "name": "best inference-time architecture",
+   "prompt_version": "d4",
+   "source_notes": [
+    "retrieval-time-absence-signals-do-not-make-agents-abstain"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "best-of-14-ensembles": {
    "generated_at": "2026-12-05T08:35:32-05:00",
@@ -16527,6 +17045,36 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "best-of-3": {
+   "evidence_quote": "Mid-Harness combined with Best-of-3 trajectories reached 66.33%",
+   "generated_at": "2026-12-30T06:49:03-05:00",
+   "input_hash": "91953c4bd161e172",
+   "model": "inkling-2-mini",
+   "name": "Best-of-3",
+   "prompt_version": "d4",
+   "source_notes": [
+    "mid-harness-candidate-verification-beats-trajectory-re-runs-when-the-verifier-is-strong"
+   ],
+   "text": "Best-of-3 is a Mid-Harness trajectory method that uses three sampled trajectories for selection.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes Mid-Harness combined with Best-of-3 trajectories, implying selection among three sampled trajectories."
+  },
+  "best-of-5": {
+   "evidence_quote": "Best-of-5 selection climbs 14-16 pp on official self-scores",
+   "generated_at": "2026-12-30T06:49:03-05:00",
+   "input_hash": "bbf9b7b0ed84355d",
+   "model": "inkling-2-mini",
+   "name": "Best-of-5",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-benchmarking-the-benchmarks-fidian"
+   ],
+   "text": "Best-of-5 is a selection method that chooses among five candidates; it is used to compare official self-scores with true Oracle quality.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes Best-of-5 selection and contrasts official self-score gains with true Oracle quality gains."
+  },
   "best-of-7": {
    "evidence_quote": "against 59.18% for Best-of-7 alone",
    "generated_at": "2026-12-28T12:48:56-05:00",
@@ -16542,6 +17090,20 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages support Best-of-7 as a trajectory-selection approach and report 59.18% in the central TerminalBench-Lite comparison."
+  },
+  "best-of-k": {
+   "generated_at": "2026-12-30T06:49:03-05:00",
+   "input_hash": "dff21540f0ea18c7",
+   "model": "inkling-2-mini",
+   "name": "best-of-k",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-ai-r-d-relevant-model-capabilities-are-improving-rapidly-and-are-getting-harder-to-measure"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "best-of-k-overlap": {
    "generated_at": "2026-12-05T11:23:13-05:00",
@@ -16587,6 +17149,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage contrasts the best single judge with the full panel, implying the strongest individual judge."
+  },
+  "best_skill.md": {
+   "evidence_quote": "a single best_skill.md file that transfers across models and harnesses",
+   "generated_at": "2026-12-30T06:49:03-05:00",
+   "input_hash": "3cc3e58bf4964666",
+   "model": "inkling-2-mini",
+   "name": "best_skill.md",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-skillopt"
+   ],
+   "text": "best_skill.md is a single exported skill file that transfers across models and harnesses.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states it exports as a single best_skill.md file transferring across models and harnesses."
   },
   "beta": {
    "evidence_quote": "LongCat-Flash-Chat scores pi=0.87 and beta=0.307 (high discriminability, heavy self-preference)",
@@ -16666,6 +17243,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage states it is wider than within-tier agreement and contrasts across-tier vs within-tier judges."
   },
+  "beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large-language-models": {
+   "generated_at": "2026-12-30T06:49:40-05:00",
+   "input_hash": "f79ae952786d1066",
+   "model": "inkling-2-mini",
+   "name": "Beyond Content Safety: Real-Time Monitoring for Reasoning Vulnerabilities in Large Language Models",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large"
+   ],
+   "text": "",
+   "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "beyond-prompts-measuring-and-optimizing-llm-tool-agent-harnesses": {
    "generated_at": "2026-12-04T23:31:03-05:00",
    "input_hash": "41333bd2c23fd3e3",
@@ -16674,6 +17265,20 @@
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-beyond-prompts-measuring-and-optimizing-llm-tool-agent-harnesses"
+   ],
+   "text": "",
+   "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "beyond-surface-level-similarity-hierarchical-contamination-detection-for-synthetic-training-data-in-foundation-models": {
+   "generated_at": "2026-12-30T06:49:40-05:00",
+   "input_hash": "5be0739a66210f3a",
+   "model": "inkling-2-mini",
+   "name": "Beyond Surface-Level Similarity: Hierarchical Contamination Detection for Synthetic Training Data in Foundation Models",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-beyond-surface-level-similarity-hierarchical-contamination-detection-for-synthetic"
    ],
    "text": "",
    "type": "Paper",
@@ -16725,6 +17330,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "bfcl-v2": {
+   "evidence_quote": "From the simple, multiple, parallel and multiple parallel components of expert-curated and live BFCL V2 datasets, they select 200 entries",
+   "generated_at": "2026-12-30T06:49:40-05:00",
+   "input_hash": "ee643933434f5a37",
+   "model": "inkling-2-mini",
+   "name": "BFCL V2",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-gorilla-large-language-model-connected-with-massive-apis"
+   ],
+   "text": "BFCL V2 is an expert-curated and live dataset with simple, multiple, parallel and multiple parallel components, used to evaluate format sensitivity.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies BFCL V2 as expert-curated, live, with simple/multiple/parallel/multiple-parallel components, used for format-sensitivity evaluation."
+  },
   "bfcl-v4": {
    "evidence_quote": "BFCL V4 adds an Agentic Format Sensitivity evaluation for function calling",
    "generated_at": "2026-12-28T12:49:27-05:00",
@@ -16740,6 +17360,21 @@
    "type": "Dataset",
    "verdict": "supported",
    "verifier_reason": "Passages state BFCL V4 adds an Agentic Format Sensitivity evaluation for function calling, checking correct output across input-format variations."
+  },
+  "bfcl-v4-sweep": {
+   "evidence_quote": "run the return format, function documentation format, and tag variation on the eval set, tabulate which dimension carries the score, and report the sensitivity surface alongside the headline number",
+   "generated_at": "2026-12-30T06:49:40-05:00",
+   "input_hash": "d7ceb50ef086b99c",
+   "model": "inkling-2-mini",
+   "name": "BFCL V4 sweep",
+   "prompt_version": "d4",
+   "source_notes": [
+    "vary-the-wrapper-not-the-task-to-audit-format-sensitivity"
+   ],
+   "text": "BFCL V4 sweep is a standing audit that varies return format, function documentation format and tag variation on an eval set, tabulates which dimension carries the score, and reports the sensitivity surface alongside the headline number.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines the sweep as varying return format, function documentation format, and tag variation on the eval set, tabulating score-carrying dimensions and reporting sensitivity surface with headline number."
   },
   "bias": {
    "evidence_quote": "bias across response types",
@@ -22461,10 +23096,9 @@
    "verifier_reason": "Passage states a model ID like this names an exact dated snapshot."
   },
   "claude-opus-4-8": {
-   "candidate": "Claude Opus 4.8 is a model used as a pinned judge and in agent evaluation experiments, where it is measured for agreement, cost, compaction and reliability.",
-   "evidence_quote": "MAE 0.01-0.03 on claude-opus-4-8",
-   "generated_at": "2026-12-27T22:44:59-05:00",
-   "input_hash": "b8afa37bf5a22e77",
+   "evidence_quote": "mean absolute error of 0.01-0.03 (model claude-opus-4-8)",
+   "generated_at": "2026-12-30T06:45:08-05:00",
+   "input_hash": "44abe9f130e43a94",
    "model": "inkling-2-mini",
    "name": "claude-opus-4-8",
    "prompt_version": "d4",
@@ -22476,10 +23110,10 @@
     "notes-on-encrypted-reasoning-is-still-agent-state",
     "notes-on-github-jdanzig-model-regression-detection-ci-gate-that-catches-llm-quality-regressions"
    ],
-   "text": "",
+   "text": "Claude Opus 4.8 is a model used as a pinned judge for eval scoring and as a reference point for cost, reliability and cross-model compatibility.",
    "type": "Tool",
-   "verdict": "unsupported",
-   "verifier_reason": "Passages support pinned-judge use, agent evaluation, agreement, cost and compaction, but do not say it is measured for reliability."
+   "verdict": "supported",
+   "verifier_reason": "Passages show it as pinned judge (judge-validate, MAE/agreement), cost reference ($7.34, default baseline), and cross-model compatibility (thinking block valid for Haiku 4.5)."
   },
   "claude-opus-4.5": {
    "evidence_quote": "misalignment rates run from 1.3% (Claude-Opus-4.5) to 71.4% (Gemini-3-Pro-Preview)",
@@ -74210,22 +74844,24 @@
    "verifier_reason": "Passages describe p-values from permutation tests on MMD² and KS/chi-squared/Z-score tests, flagging drift at p <= 0.05."
   },
   "p50": {
-   "evidence_quote": "a full create lands at a 179ms p50 and roughly 203ms p99",
-   "generated_at": "2026-12-28T05:46:07-05:00",
-   "input_hash": "0bceb6dee3f5d8c2",
+   "evidence_quote": "a full create lands at a 179ms p50",
+   "generated_at": "2026-12-30T06:45:08-05:00",
+   "input_hash": "994bc326b952dff4",
    "model": "inkling-2-mini",
    "name": "p50",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-microvm-snapshotting-warm-starts-no-warm-pool",
     "notes-on-the-warm-sandbox-pool-infrastructure-economics-when-every-agent-task-gets-its-own-machine",
+    "notes-on-zero-trust-authorization-and-discovery-for-enterprise-mcp",
+    "registry-driven-discovery-keeps-a-least-privilege-gateway-s-catalog-current",
     "snapshot-restore-buys-warm-pool-speed-without-the-idle-tax",
     "warm-pool-sizing-is-a-bet-on-traffic-you-don-t-control"
    ],
-   "text": "p50 is the median latency measure used to report create, restore and boot times, such as a 179ms p50 for a full create or about 3ms at p50 for Lambda SnapStart.",
+   "text": "p50 is the median value in a latency distribution, used to compare snapshot-restore, cold-boot, cache and warm-pool timings.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages use p50 as the median latency measure for create/restore/boot times, e.g. 179ms p50 full create and ~3ms p50 Lambda SnapStart."
+   "verifier_reason": "Passages use p50 for latency comparisons: snapshot-restore vs cold boot, Lambda SnapStart, cache hit vs miss."
   },
   "p95": {
    "evidence_quote": "use p95 latency and p95 cost per task",
@@ -75401,23 +76037,23 @@
   },
   "pass-k": {
    "evidence_quote": "pass@k is at least one correct solution in k attempts",
-   "generated_at": "2026-12-28T05:38:44-05:00",
-   "input_hash": "d62d7c127d03d09e",
+   "generated_at": "2026-12-30T06:45:08-05:00",
+   "input_hash": "3e38113a111dff5f",
    "model": "inkling-2-mini",
    "name": "pass@k",
    "prompt_version": "d4",
    "source_notes": [
+    "a-floor-monitor-readout-pushes-the-behavioral-gate-to-out-of-band-held-out-signals",
     "a-public-headline-earns-trust-only-inside-your-own-gated-harness",
     "agents-discover-solutions-but-rarely-act-on-them",
     "calibrated-simulator-drift-keeps-pass-rate-movement-attributable",
     "ci-retry-settings-gate-on-pass-k-not-on-reliability",
-    "cybersecurity-evals-reward-outcomes-over-methods-and-harness-structure",
-    "first-mistake-localization-is-the-missing-signal-in-reliability-aware-evals"
+    "cybersecurity-evals-reward-outcomes-over-methods-and-harness-structure"
    ],
-   "text": "pass@k is a metric that scores a task as successful when at least one of k attempts is correct.",
+   "text": "pass@k is a metric that scores a task as successful when at least one of k attempts is correct, distinct from pass^k, which requires all k trials to succeed.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passage explicitly states pass@k is at least one correct solution in k attempts; other passages use it as a metric."
+   "verifier_reason": "Passage explicitly defines pass@k as at least one correct solution in k attempts, distinct from pass^k requiring all k trials."
   },
   "pass-k-consistency": {
    "evidence_quote": "report pass^k consistency and cost per successful task, not one-run success",
@@ -87514,6 +88150,22 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passages say rate limits count req/min per agent (100) while the tree runs higher (800), and that req/min is not dollars per minute."
+  },
+  "require_permissions": {
+   "evidence_quote": "@require_permissions enforces the same DNF at invocation",
+   "generated_at": "2026-12-30T06:45:08-05:00",
+   "input_hash": "4b21393aa8c2bd49",
+   "model": "inkling-2-mini",
+   "name": "@require_permissions",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-zero-trust-authorization-and-discovery-for-enterprise-mcp",
+    "registry-driven-discovery-keeps-a-least-privilege-gateway-s-catalog-current"
+   ],
+   "text": "@require_permissions is a declarative per-tool authorization decorator that evaluates a DNF permission condition at invocation and marks the tool for the visibility filter.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe it as a declarative per-tool DNF authorization decorator enforced at invocation and marking tools for the visibility filter."
   },
   "requirements-adherence-list": {
    "evidence_quote": "Global evaluators come from a Requirements Adherence List.",
@@ -114340,5 +114992,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-30T05:49:56-05:00"
+ "updated_at": "2026-12-30T06:49:54-05:00"
 }
