@@ -48618,6 +48618,74 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/prefill-stage-signals-attribute-failure-before-the-model-writes-it.md"
+    },
+    {
+      "id": "agent-actually",
+      "type": "Concept",
+      "label": "Agent Actually",
+      "created_at": "2026-12-30T03:07:16.403572Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "notes-on-compaction-as-epistemic-failure-how-coding-agents-fabricate-results-from-killed-processes",
+        "notes-on-measuring-ai-productivity-why-your-numbers-are-flat-and-your-rework-is-up-unblocked",
+        "notes-on-measuring-beyond-accuracy-saturation",
+        "notes-on-optimizing-agent-user-interactions-with-monte-carlo-s-evals",
+        "notes-on-patterns-for-building-cybersecurity-evals",
+        "notes-on-quantifying-overclaiming-propensity-in-frontier-llm-agents",
+        "sentence-level-judgments-detect-when-grounded-agents-misread-context",
+        "token-efficiency-comes-from-removing-avoidable-work-not-from-smaller-context-windows"
+      ]
+    },
+    {
+      "id": "raw-measuring-ai-productivity-why-your-numbers-are-flat-and-your-rework-is-up-unblocked",
+      "type": "RawArticle",
+      "label": "Measuring AI productivity: Why your numbers are flat and your rework is up | Unblocked",
+      "title": "Measuring AI productivity: Why your numbers are flat and your rework is up | Unblocked",
+      "url": "https://getunblocked.com/blog/measuring-ai-productivity/",
+      "hash_sha256": "6382ff39ff8ea62a",
+      "fetched_at": "2026-12-30T03:01:12Z",
+      "fetch_status": "ok",
+      "domain": "getunblocked.com",
+      "path": "raw/measuring-ai-productivity-why-your-numbers-are-flat-and-your-rework-is-up-unblocked.md",
+      "created_at": "2026-12-30T03:07:16Z"
+    },
+    {
+      "id": "notes-on-measuring-ai-productivity-why-your-numbers-are-flat-and-your-rework-is-up-unblocked",
+      "type": "SourceNote",
+      "label": "Notes on: Measuring AI productivity: Why your numbers are flat and your rework is up | Unblocked",
+      "title": "Notes on: Measuring AI productivity: Why your numbers are flat and your rework is up | Unblocked",
+      "raw": "measuring-ai-productivity-why-your-numbers-are-flat-and-your-rework-is-up-unblocked",
+      "url": "https://getunblocked.com/blog/measuring-ai-productivity/",
+      "created_at": "2026-12-30T03:01:35Z",
+      "updated_at": "2026-12-30T03:01:35Z",
+      "path": "source-notes/notes-on-measuring-ai-productivity-why-your-numbers-are-flat-and-your-rework-is-up-unblocked.md"
+    },
+    {
+      "id": "motion-measures-activity-delivery-survives-when-ai-is-the-baseline",
+      "type": "EvergreenNote",
+      "label": "Motion measures activity; delivery survives when AI is the baseline",
+      "title": "Motion measures activity; delivery survives when AI is the baseline",
+      "slug": "motion-measures-activity-delivery-survives-when-ai-is-the-baseline",
+      "inputs": [
+        "notes-on-measuring-ai-productivity-why-your-numbers-are-flat-and-your-rework-is-up-unblocked",
+        "pr-outcomes-replace-stopwatch-timing-once-ai-is-the-baseline"
+      ],
+      "provenance_urls": [
+        "https://getunblocked.com/blog/measuring-ai-productivity/",
+        "https://deniz.in/metr-s-follow-up-to-its-ai-coding-slowdown-study-faltered-when-developers-refuse",
+        "https://pipelinemag.ai/posts/metr-broken-control-group-ai-coding-dependency/",
+        "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/",
+        "https://www.anthropic.com/research/AI-assistance-coding-skills",
+        "https://larsfaye.com/articles/agentic-coding-is-a-trap",
+        "https://x.com/karpathy/status/2015883857489522876"
+      ],
+      "created_at": "2026-12-30T03:06:10Z",
+      "updated_at": "2026-12-30T03:06:10Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/motion-measures-activity-delivery-survives-when-ai-is-the-baseline.md"
     }
   ],
   "edges": [
@@ -74685,6 +74753,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-masprism-lightweight-failure-attribution-for-multi-agent-systems-using-prefill-stage",
+      "target": "multi-agent-systems",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-masprism-lightweight-failure-attribution-for-multi-agent-systems-using-prefill-stage",
+      "target": "output-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "prefill-stage-signals-attribute-failure-before-the-model-writes-it",
+      "target": "output-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -77178,6 +77267,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-measuring-ai-agent-roi-12-metrics-that-actually-matter-in-2026",
       "target": "raw-measuring-ai-agent-roi-12-metrics-that-actually-matter-in-2026"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-measuring-ai-productivity-why-your-numbers-are-flat-and-your-rework-is-up-unblocked",
+      "target": "raw-measuring-ai-productivity-why-your-numbers-are-flat-and-your-rework-is-up-unblocked"
     },
     {
       "type": "SUMMARIZES",
@@ -85697,6 +85791,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "motion-measures-activity-delivery-survives-when-ai-is-the-baseline",
+      "target": "notes-on-measuring-ai-productivity-why-your-numbers-are-flat-and-your-rework-is-up-unblocked"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "motion-measures-activity-delivery-survives-when-ai-is-the-baseline",
+      "target": "pr-outcomes-replace-stopwatch-timing-once-ai-is-the-baseline"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "multi-agent-debate-amplifies-latent-hazards-unless-arbitration-anchors-on-evidence-first",
       "target": "notes-on-when-debate-amplifies-risk-social-bias-vulnerabilities-in-multi-agent-safety"
     },
@@ -90029,22 +90133,64 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-masprism-lightweight-failure-attribution-for-multi-agent-systems-using-prefill-stage",
-      "target": "multi-agent-systems",
+      "source": "notes-on-compaction-as-epistemic-failure-how-coding-agents-fabricate-results-from-killed-processes",
+      "target": "agent-actually",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-masprism-lightweight-failure-attribution-for-multi-agent-systems-using-prefill-stage",
-      "target": "output-tokens",
+      "source": "notes-on-measuring-ai-productivity-why-your-numbers-are-flat-and-your-rework-is-up-unblocked",
+      "target": "agent-actually",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "prefill-stage-signals-attribute-failure-before-the-model-writes-it",
-      "target": "output-tokens",
+      "source": "notes-on-measuring-ai-productivity-why-your-numbers-are-flat-and-your-rework-is-up-unblocked",
+      "target": "agent-never",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-measuring-beyond-accuracy-saturation",
+      "target": "agent-actually",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-optimizing-agent-user-interactions-with-monte-carlo-s-evals",
+      "target": "agent-actually",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-patterns-for-building-cybersecurity-evals",
+      "target": "agent-actually",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-quantifying-overclaiming-propensity-in-frontier-llm-agents",
+      "target": "agent-actually",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "sentence-level-judgments-detect-when-grounded-agents-misread-context",
+      "target": "agent-actually",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "token-efficiency-comes-from-removing-avoidable-work-not-from-smaller-context-windows",
+      "target": "agent-actually",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

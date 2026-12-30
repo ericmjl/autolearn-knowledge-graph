@@ -227,6 +227,7 @@
 - [[notes-on-monitoring-reasoning-models-for-misbehavior-and-the-risks-of-promoting-obfuscation|Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation]]
 - [[notes-on-playing-the-long-game-adversarial-self-play-for-multi-turn-safety|Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety]]
 - [[notes-on-behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time|Behavioral Drift in AI Agents: The Invisible Risk That Grows Over Time]]
+- [[notes-on-measuring-ai-productivity-why-your-numbers-are-flat-and-your-rework-is-up-unblocked|Measuring AI productivity: Why your numbers are flat and your rework is up | Unblocked]]
 
 ## Notes
 
@@ -468,6 +469,7 @@
 - [[co-evolving-the-attacker-with-the-live-defender-closes-the-multi-turn-gap|Co-evolving the attacker with the live defender closes the multi-turn gap]]
 - [[sae-probes-hold-recall-across-drift-only-with-a-frozen-chunked-sidecar|SAE probes hold recall across drift only with a frozen chunked sidecar]]
 - [[slice-floors-sized-to-the-detectable-regression-then-budget-by-traffic|Slice floors sized to the detectable regression, then budget by traffic]]
+- [[motion-measures-activity-delivery-survives-when-ai-is-the-baseline|Motion measures activity; delivery survives when AI is the baseline]]
 
 ## Open questions
 

@@ -413,6 +413,7 @@
 - [[notes-on-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via|PassiveQA: A Three-Action Framework for Epistemically Calibrated Question Answering via Supervised Finetuning]]
 - [[notes-on-a-closer-look-at-claim-decomposition|A Closer Look at Claim Decomposition]]
 - [[notes-on-masprism-lightweight-failure-attribution-for-multi-agent-systems-using-prefill-stage|MASPrism: Lightweight Failure Attribution for Multi-Agent Systems Using Prefill-Stage Signals]]
+- [[notes-on-measuring-ai-productivity-why-your-numbers-are-flat-and-your-rework-is-up-unblocked|Measuring AI productivity: Why your numbers are flat and your rework is up | Unblocked]]
 
 ## Notes
 
@@ -858,6 +859,7 @@
 - [[static-eval-sets-age-in-six-modes-review-gated-promotion-repairs-them|Static eval sets age in six modes; review-gated promotion repairs them]]
 - [[coverage-only-fires-when-the-decomposition-behind-it-is-grounded|Coverage only fires when the decomposition behind it is grounded]]
 - [[prefill-stage-signals-attribute-failure-before-the-model-writes-it|Prefill-stage signals attribute failure before the model writes it]]
+- [[motion-measures-activity-delivery-survives-when-ai-is-the-baseline|Motion measures activity; delivery survives when AI is the baseline]]
 
 ## Open questions
 
