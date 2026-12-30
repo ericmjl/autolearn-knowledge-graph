@@ -163,6 +163,7 @@ How agents find, rank, ground, and keep external evidence: RAG, hybrid search, e
 - [[exponential-linear-and-step-decay-each-fit-a-different-content-velocity|Exponential, linear, and step decay each fit a different content velocity]]
 - [[discovery-stays-honest-when-the-index-rebuilds-only-on-tool-set-change|Discovery stays honest when the index rebuilds only on tool-set change]]
 - [[retrieval-time-absence-signals-do-not-make-agents-abstain|Retrieval-time absence signals do not make agents abstain]]
+- [[registry-driven-discovery-keeps-a-least-privilege-gateway-s-catalog-current|Registry-driven discovery keeps a least-privilege gateway's catalog current]]
 
 ## See also
 

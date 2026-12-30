@@ -49070,6 +49070,73 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-floor-monitor-readout-pushes-the-behavioral-gate-to-out-of-band-held-out-signals.md"
+    },
+    {
+      "id": "design-time",
+      "type": "Concept",
+      "label": "Design Time",
+      "created_at": "2026-12-30T11:08:02.412704Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "a-failure-mode-taxonomy-is-a-living-threat-modeling-tool-not-a-static-checklist",
+        "a-static-catalog-least-privilege-gateway-waits-on-the-registry-that-is-coming",
+        "end-to-end-red-team-injection-quantifies-async-monitoring-s-false-negative-gap",
+        "fresh-human-labels-and-kappa-keep-a-calibrated-judge-honest",
+        "judge-bias-audits-convert-a-biased-oracle-into-a-calibrated-instrument",
+        "notes-on-multi-agent-handoff-patterns-that-actually-work",
+        "notes-on-standard-rag-vs-agentic-rag-moving-retrieval-from-pipeline-stage-to-runtime-decision",
+        "registry-driven-discovery-keeps-a-least-privilege-gateway-s-catalog-current"
+      ]
+    },
+    {
+      "id": "raw-zero-trust-authorization-and-discovery-for-enterprise-mcp",
+      "type": "RawArticle",
+      "label": "Zero-Trust Authorization and Discovery for Enterprise MCP",
+      "title": "Zero-Trust Authorization and Discovery for Enterprise MCP",
+      "url": "https://arxiv.org/html/2609.22573",
+      "hash_sha256": "d6249a574a60f290",
+      "fetched_at": "2026-12-30T11:01:04Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/zero-trust-authorization-and-discovery-for-enterprise-mcp.md",
+      "created_at": "2026-12-30T11:08:02Z"
+    },
+    {
+      "id": "notes-on-zero-trust-authorization-and-discovery-for-enterprise-mcp",
+      "type": "SourceNote",
+      "label": "Notes on: Zero-Trust Authorization and Discovery for Enterprise MCP",
+      "title": "Notes on: Zero-Trust Authorization and Discovery for Enterprise MCP",
+      "raw": "zero-trust-authorization-and-discovery-for-enterprise-mcp",
+      "url": "https://arxiv.org/html/2609.22573",
+      "created_at": "2026-12-30T11:01:56Z",
+      "updated_at": "2026-12-30T11:01:56Z",
+      "path": "source-notes/notes-on-zero-trust-authorization-and-discovery-for-enterprise-mcp.md"
+    },
+    {
+      "id": "registry-driven-discovery-keeps-a-least-privilege-gateway-s-catalog-current",
+      "type": "EvergreenNote",
+      "label": "Registry-driven discovery keeps a least-privilege gateway's catalog current",
+      "title": "Registry-driven discovery keeps a least-privilege gateway's catalog current",
+      "slug": "registry-driven-discovery-keeps-a-least-privilege-gateway-s-catalog-current",
+      "inputs": [
+        "notes-on-zero-trust-authorization-and-discovery-for-enterprise-mcp",
+        "a-static-catalog-least-privilege-gateway-waits-on-the-registry-that-is-coming"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2609.22573",
+        "https://a16z.com/a-deep-dive-into-mcp-and-the-future-of-ai-tooling/",
+        "https://www.infoq.com/articles/building-ai-agent-gateway-mcp/",
+        "https://martinfowler.com/articles/agentic-ai-security.html",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2026-12-30T11:07:02Z",
+      "updated_at": "2026-12-30T11:07:02Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/registry-driven-discovery-keeps-a-least-privilege-gateway-s-catalog-current.md"
     }
   ],
   "edges": [
@@ -75515,6 +75582,34 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-what-is-rlvr-verifiable-rewards-explained-vencur",
+      "target": "unit-tests",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-what-is-rlvr-verifiable-rewards-explained-vencur",
+      "target": "deterministic-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-what-is-rlvr-verifiable-rewards-explained-vencur",
+      "target": "overfitting",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-floor-monitor-readout-pushes-the-behavioral-gate-to-out-of-band-held-out-signals",
+      "target": "overfitting",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -79908,6 +80003,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-your-users-drift-while-your-model-stands-still-tianpan-co",
       "target": "raw-your-users-drift-while-your-model-stands-still-tianpan-co"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-zero-trust-authorization-and-discovery-for-enterprise-mcp",
+      "target": "raw-zero-trust-authorization-and-discovery-for-enterprise-mcp"
     },
     {
       "type": "SYNTHESIZES",
@@ -88134,6 +88234,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "registry-driven-discovery-keeps-a-least-privilege-gateway-s-catalog-current",
+      "target": "notes-on-zero-trust-authorization-and-discovery-for-enterprise-mcp"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "registry-driven-discovery-keeps-a-least-privilege-gateway-s-catalog-current",
+      "target": "a-static-catalog-least-privilege-gateway-waits-on-the-registry-that-is-coming"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "registry-staleness-detection-triggers-re-evaluation-and-demotion-not-a-calendar",
       "target": "notes-on-registry-governed-agent-lifecycle-completing-eddops-with-evaluation-driven-registration"
     },
@@ -90979,29 +91089,78 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-what-is-rlvr-verifiable-rewards-explained-vencur",
-      "target": "unit-tests",
+      "source": "notes-on-multi-agent-handoff-patterns-that-actually-work",
+      "target": "design-time",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-what-is-rlvr-verifiable-rewards-explained-vencur",
-      "target": "deterministic-code",
+      "source": "notes-on-standard-rag-vs-agentic-rag-moving-retrieval-from-pipeline-stage-to-runtime-decision",
+      "target": "design-time",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-what-is-rlvr-verifiable-rewards-explained-vencur",
-      "target": "overfitting",
+      "source": "notes-on-zero-trust-authorization-and-discovery-for-enterprise-mcp",
+      "target": "prompt-injection",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "a-floor-monitor-readout-pushes-the-behavioral-gate-to-out-of-band-held-out-signals",
-      "target": "overfitting",
+      "source": "a-failure-mode-taxonomy-is-a-living-threat-modeling-tool-not-a-static-checklist",
+      "target": "design-time",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-registry-backed-gateway-rejects-unsigned-or-mis-versioned-servers-at-routing-time",
+      "target": "design-time",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-static-catalog-least-privilege-gateway-waits-on-the-registry-that-is-coming",
+      "target": "design-time",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-weekly-drift-cron-is-the-standing-floor-for-a-judge-audit",
+      "target": "design-time",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "end-to-end-red-team-injection-quantifies-async-monitoring-s-false-negative-gap",
+      "target": "design-time",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "fresh-human-labels-and-kappa-keep-a-calibrated-judge-honest",
+      "target": "design-time",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "judge-bias-audits-convert-a-biased-oracle-into-a-calibrated-instrument",
+      "target": "design-time",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "registry-driven-discovery-keeps-a-least-privilege-gateway-s-catalog-current",
+      "target": "design-time",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

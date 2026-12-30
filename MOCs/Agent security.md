@@ -152,6 +152,7 @@
 - [[notes-on-playing-the-long-game-adversarial-self-play-for-multi-turn-safety|Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety]]
 - [[notes-on-beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large|Beyond Content Safety: Real-Time Monitoring for Reasoning Vulnerabilities in Large Language Models]]
 - [[notes-on-polished-but-unresolved-identifying-late-stage-pressure-states-in-long-horizon-tool-use|Polished but Unresolved: Identifying Late-Stage Pressure States in Long-Horizon Tool-Use Agents]]
+- [[notes-on-zero-trust-authorization-and-discovery-for-enterprise-mcp|Zero-Trust Authorization and Discovery for Enterprise MCP]]
 
 ## Notes
 
