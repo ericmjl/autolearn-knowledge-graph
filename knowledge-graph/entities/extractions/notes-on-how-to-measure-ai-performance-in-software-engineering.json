@@ -1,0 +1,137 @@
+{
+ "note": "notes-on-how-to-measure-ai-performance-in-software-engineering",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "dc784080efa2dec9",
+ "extracted_at": "2026-12-30T12:09:51-05:00",
+ "prompt_tokens": 1771,
+ "completion_tokens": 5725,
+ "reasoning_tokens": 4824,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 120.4,
+ "completion_tokens_all": 5725,
+ "entities": [
+  {
+   "name": "AI performance",
+   "type": "Concept",
+   "quote": "measuring AI performance in software engineering needs three layers (utilization, impact, cost) tracked together"
+  },
+  {
+   "name": "utilization",
+   "type": "Concept",
+   "quote": "measuring AI performance in software engineering needs three layers (utilization, impact, cost) tracked together"
+  },
+  {
+   "name": "impact",
+   "type": "Concept",
+   "quote": "measuring AI performance in software engineering needs three layers (utilization, impact, cost) tracked together"
+  },
+  {
+   "name": "cost",
+   "type": "Concept",
+   "quote": "measuring AI performance in software engineering needs three layers (utilization, impact, cost) tracked together"
+  },
+  {
+   "name": "time savings",
+   "type": "Metric",
+   "quote": "High time savings with flat throughput signals reinvestment, not failure."
+  },
+  {
+   "name": "throughput",
+   "type": "Metric",
+   "quote": "median PR throughput rose about 8%"
+  },
+  {
+   "name": "Quality",
+   "type": "Concept",
+   "quote": "Quality is the most overlooked dimension and Change Failure Rate the clearest signal"
+  },
+  {
+   "name": "Change Failure Rate",
+   "type": "Metric",
+   "quote": "The industry benchmark sits at 4% Change Failure Rate"
+  },
+  {
+   "name": "daily users",
+   "type": "Concept",
+   "quote": "daily users ship 2.4 PRs/week vs 1.5 for non-users"
+  },
+  {
+   "name": "non-users",
+   "type": "Concept",
+   "quote": "daily users ship 2.4 PRs/week vs 1.5 for non-users"
+  },
+  {
+   "name": "same-engineer analysis",
+   "type": "Method",
+   "quote": "Same-engineer analysis is the gold standard for isolating AI impact"
+  },
+  {
+   "name": "pre-AI baseline",
+   "type": "Concept",
+   "quote": "Comparing engineers against their own pre-AI baseline eliminates confounders"
+  }
+ ],
+ "relations": [
+  {
+   "source": "utilization",
+   "relation": "part_of",
+   "target": "AI performance",
+   "quote": "measuring AI performance in software engineering needs three layers (utilization, impact, cost) tracked together",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists utilization as one of three layers of AI performance."
+  },
+  {
+   "source": "impact",
+   "relation": "part_of",
+   "target": "AI performance",
+   "quote": "measuring AI performance in software engineering needs three layers (utilization, impact, cost) tracked together",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists impact as one of three layers of AI performance."
+  },
+  {
+   "source": "cost",
+   "relation": "part_of",
+   "target": "AI performance",
+   "quote": "measuring AI performance in software engineering needs three layers (utilization, impact, cost) tracked together",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists cost as one of three layers of AI performance."
+  },
+  {
+   "source": "Quality",
+   "relation": "measured_by",
+   "target": "Change Failure Rate",
+   "quote": "Quality is the most overlooked dimension and Change Failure Rate the clearest signal",
+   "verifier": "supported",
+   "verifier_reason": "Quote presents Change Failure Rate as the clearest signal for Quality."
+  },
+  {
+   "source": "daily users",
+   "relation": "improves_on",
+   "target": "non-users",
+   "quote": "daily users ship 2.4 PRs/week vs 1.5 for non-users",
+   "verifier": "supported",
+   "verifier_reason": "Daily users ship more PRs/week than non-users."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "time savings",
+   "relation": "contrasts_with",
+   "target": "throughput",
+   "quote": "High time savings with flat throughput signals reinvestment, not failure.",
+   "verifier": "co_mention",
+   "verifier_reason": "Both metrics appear together, but no contrast is asserted."
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "note": "realized-value-in-ai-assisted-work-needs-three-layers-not-a-speed-report",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1044,
+ "completion_tokens": 1160,
+ "reasoning_tokens": 917,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.2,
+ "completion_tokens_all": 1160,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Self-reported speed",
+   "relation": "contrasts_with",
+   "target": "Realized value",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts self-reported speed with realized value."
+  },
+  {
+   "id": 1,
+   "source": "DX 400-company analysis",
+   "relation": "measured_by",
+   "target": "PR throughput",
+   "verdict": "co_mention",
+   "reason": "PR throughput is mentioned as a reported metric, not as the analysis's measurement basis."
+  },
+  {
+   "id": 2,
+   "source": "quality gates",
+   "relation": "uses",
+   "target": "Change Failure Rate",
+   "verdict": "supported",
+   "reason": "Quality gates are stated to be on Change Failure Rate."
+  },
+  {
+   "id": 3,
+   "source": "quality gates",
+   "relation": "uses",
+   "target": "Change Confidence",
+   "verdict": "supported",
+   "reason": "Quality gates are stated to be on Change Confidence."
+  },
+  {
+   "id": 4,
+   "source": "same-engineer comparison",
+   "relation": "depends_on",
+   "target": "pre-AI baseline",
+   "verdict": "supported",
+   "reason": "Same-engineer comparison is against the pre-AI baseline, requiring it."
+  },
+  {
+   "id": 5,
+   "source": "full SDLC",
+   "relation": "contrasts_with",
+   "target": "code-generation step",
+   "verdict": "supported",
+   "reason": "Quote sets full SDLC against code-generation step with 'rather than'."
+  }
+ ]
+}

@@ -7932,6 +7932,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage defines AI oncall as a distinct discipline for nondeterministic systems, with listed alerting signals, threshold tuning, and human-independent enforcement."
   },
+  "ai-performance": {
+   "evidence_quote": "measuring AI performance in software engineering needs three layers (utilization, impact, cost) tracked together",
+   "generated_at": "2026-12-30T12:44:47-05:00",
+   "input_hash": "be669a4d6b0d7540",
+   "model": "inkling-2-mini",
+   "name": "AI performance",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-to-measure-ai-performance-in-software-engineering"
+   ],
+   "text": "AI performance is the effect of AI use in software engineering, measured across utilization, impact, and cost.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says measuring AI performance in software engineering needs utilization, impact, and cost tracked together."
+  },
   "ai-productivity": {
    "evidence_quote": "Surveys of AI productivity overstate value gains because respondents conflate speed with value",
    "generated_at": "2026-12-06T00:31:11-05:00",
@@ -24093,6 +24108,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage defines it as the mechanism in Cohen's kappa, with p_e a function of label marginals."
   },
+  "change-confidence": {
+   "evidence_quote": "quality gates on Change Failure Rate, Change Confidence, and code maintainability",
+   "generated_at": "2026-12-30T12:44:47-05:00",
+   "input_hash": "a3a05a60cda158f7",
+   "model": "inkling-2-mini",
+   "name": "Change Confidence",
+   "prompt_version": "d4",
+   "source_notes": [
+    "realized-value-in-ai-assisted-work-needs-three-layers-not-a-speed-report"
+   ],
+   "text": "Change Confidence is a quality-gate metric used alongside Change Failure Rate and code maintainability.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists Change Confidence among quality gates alongside Change Failure Rate and code maintainability."
+  },
   "change-data-capture": {
    "evidence_quote": "Change Data Capture routes creation/update events into a stream processor within milliseconds",
    "generated_at": "2026-12-30T10:49:31-05:00",
@@ -24153,18 +24183,22 @@
    "verifier_reason": "Passage states recalibration runs on change events and drift alarms."
   },
   "change-failure-rates": {
-   "generated_at": "2026-12-30T11:41:12-05:00",
-   "input_hash": "7fa000619ccf88d3",
+   "candidate": "Change failure rates are the clearest quality signal, with an industry benchmark at 4%; some companies saw defect rates rise almost 2 percentage points after AI adoption.",
+   "evidence_quote": "The industry benchmark sits at 4% Change Failure Rate",
+   "generated_at": "2026-12-30T12:43:58-05:00",
+   "input_hash": "86321b8d78a5aa0b",
    "model": "inkling-2-mini",
    "name": "change failure rates",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-approval-fatigue-in-ai-agents-and-how-to-test-for-it"
+    "notes-on-approval-fatigue-in-ai-agents-and-how-to-test-for-it",
+    "notes-on-how-to-measure-ai-performance-in-software-engineering",
+    "realized-value-in-ai-assisted-work-needs-three-layers-not-a-speed-report"
    ],
    "text": "",
    "type": "Metric",
-   "verdict": "no_evidence",
-   "verifier_reason": "generator: passages do not say what the entity is"
+   "verdict": "not_a_definition",
+   "verifier_reason": "Text reports findings (clearest signal, 4% benchmark, defect increases) rather than what the metric is."
   },
   "change-manifest": {
    "evidence_quote": "Every modification lands in files with a change manifest.",
@@ -24180,6 +24214,20 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages state the manifest records the listed fields and is verified by the next evaluation round."
+  },
+  "change-provenant-supervision": {
+   "generated_at": "2026-12-30T12:45:02-05:00",
+   "input_hash": "9686bf9e89707cf2",
+   "model": "inkling-2-mini",
+   "name": "Change-Provenant Supervision",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-change-provenant-supervision-governing-learned-artifacts-under-policy-change"
+   ],
+   "text": "",
+   "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "change-triggered-review": {
    "evidence_quote": "Cohort evals flip from change-triggered review to continuous coverage once per-call scoring cost drops low enough.",
@@ -27940,6 +27988,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "code-generation-step": {
+   "evidence_quote": "Measure the full SDLC rather than the code-generation step, because coding is only about 14% of a developer's day.",
+   "generated_at": "2026-12-30T12:45:02-05:00",
+   "input_hash": "bfc2ae4a5542f964",
+   "model": "inkling-2-mini",
+   "name": "code-generation step",
+   "prompt_version": "d4",
+   "source_notes": [
+    "realized-value-in-ai-assisted-work-needs-three-layers-not-a-speed-report"
+   ],
+   "text": "The code-generation step is the coding portion of the software development lifecycle, only about 14% of a developer's day, so it should not be measured in isolation.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies it as the coding portion of SDLC, about 14% of a developer's day, and says to measure full SDLC rather than it alone."
+  },
   "code-intelligence": {
    "generated_at": "2026-12-30T11:48:49-05:00",
    "input_hash": "958f28ad24d110f2",
@@ -28445,6 +28508,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "coding-agent-workloads": {
+   "evidence_quote": "coding agent workloads look nothing like chatbot traffic: they are long autonomous loops with very large prefixes, small outputs, and high but imperfect prefix cache hit rates",
+   "generated_at": "2026-12-30T12:45:02-05:00",
+   "input_hash": "692e1acedca1d6aa",
+   "model": "inkling-2-mini",
+   "name": "coding agent workloads",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about"
+   ],
+   "text": "Coding agent workloads are long autonomous loops with very large prefixes, small outputs, and high but imperfect prefix cache hit rates, where each compaction event destroys the prefix cache and forces a full re-prefill.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states they are long autonomous loops with large prefixes, small outputs, imperfect prefix cache hits, and compaction-driven re-prefill."
+  },
   "coding-agents": {
    "evidence_quote": "evaluated coding agents on DevAI, a benchmark of 55 development tasks and 365 requirements",
    "generated_at": "2026-12-28T06:47:03-05:00",
@@ -28524,6 +28602,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage identifies coercion as the harmful behavior in the blackmail scenario, cut by the escalation channel."
   },
+  "cognitive-complexity": {
+   "generated_at": "2026-12-30T12:45:02-05:00",
+   "input_hash": "bbebda011509f85f",
+   "model": "inkling-2-mini",
+   "name": "cognitive complexity",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-do-coding-agents-make-developers-faster-the-trials-metaroles"
+   ],
+   "text": "",
+   "type": "Metric",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "cognitive-decline": {
    "evidence_quote": "rather than cognitive decline over time",
    "generated_at": "2026-12-28T13:49:05-05:00",
@@ -28556,6 +28648,34 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages define it as handing a task to a tool/agent that bypasses effortful practice and mental engagement needed to build durable skill."
+  },
+  "cognitive-outsourcing": {
+   "generated_at": "2026-12-30T12:45:20-05:00",
+   "input_hash": "a924a9a7c9324e53",
+   "model": "inkling-2-mini",
+   "name": "cognitive outsourcing",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-can-debugging-skills-be-validated-if-ai-training-degraded-them-first-research-question"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "cognitive-overload": {
+   "generated_at": "2026-12-30T12:45:20-05:00",
+   "input_hash": "509dd9d83a7ea6a3",
+   "model": "inkling-2-mini",
+   "name": "cognitive overload",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "cohen-s-d": {
    "evidence_quote": "Cohen's d above the per-dimension floor",
@@ -28596,6 +28716,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe Cohen's kappa as a chance-corrected inter-annotator agreement metric used to judge judge/gold-set trustworthiness."
   },
+  "cohere-aya-expanse-8b": {
+   "evidence_quote": "The study compares four instruction-tuned models",
+   "generated_at": "2026-12-30T12:45:20-05:00",
+   "input_hash": "173139e1b9a796ab",
+   "model": "inkling-2-mini",
+   "name": "Cohere Aya-Expanse-8B",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages"
+   ],
+   "text": "Cohere Aya-Expanse-8B is an instruction-tuned model.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly compares four instruction-tuned models and names Cohere Aya-Expanse-8B among them."
+  },
   "coherence": {
    "evidence_quote": "Production drift monitoring uses perplexity and coherence monitors with real-time alerting",
    "generated_at": "2026-12-29T20:40:50-05:00",
@@ -28611,6 +28746,67 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passages link coherence to logical consistency, coherence monitors in drift monitoring, and claim-decomposition method quality."
+  },
+  "coherence-evaluators": {
+   "candidate": "Coherence evaluators score logical consistency.",
+   "evidence_quote": "coherence evaluators score logical consistency",
+   "generated_at": "2026-12-30T12:45:20-05:00",
+   "input_hash": "086258295c4c2399",
+   "model": "inkling-2-mini",
+   "name": "coherence evaluators",
+   "prompt_version": "d4",
+   "source_notes": [
+    "real-time-perplexity-and-coherence-monitors-catch-silent-production-judge-drift"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "rule_rejected",
+   "verifier_reason": "rule: too short to be a definition (only gives a category); verifier: Passage directly states that coherence evaluators score logical consistency."
+  },
+  "cohort-evals": {
+   "evidence_quote": "Cohort evals flip from change-triggered review to continuous coverage once per-call scoring cost drops low enough.",
+   "generated_at": "2026-12-30T12:45:35-05:00",
+   "input_hash": "97a374c8294c8159",
+   "model": "inkling-2-mini",
+   "name": "Cohort evals",
+   "prompt_version": "d4",
+   "source_notes": [
+    "cohort-evals-flip-from-change-triggered-review-to-continuous-coverage"
+   ],
+   "text": "Cohort evals are evaluations that move from change-triggered review to continuous coverage once per-call scoring cost drops low enough; they were previously gated on significant changes.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states the flip from change-triggered review to continuous coverage once per-call scoring cost drops, and that cohort layer was previously gated on significant changes."
+  },
+  "cohort-scope": {
+   "evidence_quote": "the cohort scope measures behavior across a cohort rather than a single function or structure",
+   "generated_at": "2026-12-30T12:45:35-05:00",
+   "input_hash": "e6abcf875593c4a8",
+   "model": "inkling-2-mini",
+   "name": "cohort scope",
+   "prompt_version": "d4",
+   "source_notes": [
+    "cohort-evals-flip-from-change-triggered-review-to-continuous-coverage"
+   ],
+   "text": "Cohort scope is an evaluation scope that measures behavior across a cohort rather than a single function or structure; it is the most expensive of the three scopes, so it runs on significant changes.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states cohort scope measures behavior across a cohort rather than a single function or structure, is the most expensive of three scopes, and runs on significant changes."
+  },
+  "cohorts-by-usage-frequency": {
+   "evidence_quote": "The instrument that closes that gap is cohorts by usage frequency",
+   "generated_at": "2026-12-30T12:45:35-05:00",
+   "input_hash": "f58c1f98b1e67c3d",
+   "model": "inkling-2-mini",
+   "name": "cohorts by usage frequency",
+   "prompt_version": "d4",
+   "source_notes": [
+    "realized-value-in-ai-assisted-work-needs-three-layers-not-a-speed-report"
+   ],
+   "text": "Cohorts by usage frequency is a method used to close the gap between perceived uplift and realized value, alongside a per-engineer pre-AI baseline and quality gates.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies cohorts by usage frequency, with a per-engineer pre-AI baseline and quality gates, as the instrument closing the gap between perceived uplift and realized value."
   },
   "cold-boot": {
    "candidate": "Cold boot is the startup cost of a fresh sandbox or environment before work begins, from roughly 110-200ms for a Firecracker microVM to tens of seconds for a realistic cold environment.",
@@ -28628,6 +28824,36 @@
    "type": "Concept",
    "verdict": "rule_rejected",
    "verifier_reason": "rule: calls it 'startup', which the passages do not say; verifier: Passages describe cold boot as fresh-environment startup cost, ~110-200ms median for Firecracker and tens of seconds for realistic environments."
+  },
+  "cold-path": {
+   "evidence_quote": "a burst that outgrows the pool falls through to the cold path",
+   "generated_at": "2026-12-30T12:45:35-05:00",
+   "input_hash": "f0b054c8a8b7bd83",
+   "model": "inkling-2-mini",
+   "name": "cold path",
+   "prompt_version": "d4",
+   "source_notes": [
+    "warm-pool-sizing-is-a-bet-on-traffic-you-don-t-control"
+   ],
+   "text": "Cold path is the fallback when a burst outgrows the warm pool, where cold boot or environment setup is slower than a warm restore.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says a burst outgrowing the pool falls through to the cold path, and contrasts cold boot/environment setup with faster warm restore."
+  },
+  "cold-resume-lean": {
+   "evidence_quote": "Cold-resume-lean reopens a deep session lean instead of grinding or paying full price",
+   "generated_at": "2026-12-30T12:46:02-05:00",
+   "input_hash": "798d9caae6ad7b31",
+   "model": "inkling-2-mini",
+   "name": "Cold-resume-lean",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-compaction-problem"
+   ],
+   "text": "Cold-resume-lean is a method that reopens a deep session lean, reconstructing a compact context from the checkpoint for almost nothing instead of grinding or paying full price.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states it reopens a deep session lean, reconstructing compact context from checkpoint for almost nothing instead of grinding or paying full price."
   },
   "cold-start": {
    "evidence_quote": "cold start includes image pull and install cost.",
@@ -28647,6 +28873,36 @@
    "verdict": "supported",
    "verifier_reason": "Passages define cold start as startup cost including image pull, install/hydration, and warm-up before work begins."
   },
+  "cold-start-latency": {
+   "evidence_quote": "Cold-start latency is not the end-user latency.",
+   "generated_at": "2026-12-30T12:46:02-05:00",
+   "input_hash": "aaf685393d13003e",
+   "model": "inkling-2-mini",
+   "name": "cold-start latency",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-sandbox-cold-start-bake-off-daytona-e2b-modal-vercel-cloudflare-april-2026"
+   ],
+   "text": "Cold-start latency is the spin-up time of a sandbox, not the end-user latency; it excludes the API round trip and any dependency fetch time.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage says cold-start latency is not end-user latency; sandbox cold start is only spin-up time, excluding API round trip and dependency fetch."
+  },
+  "collaborative-sessions": {
+   "evidence_quote": "Agent collaboration more than halves reproduction time.",
+   "generated_at": "2026-12-30T12:46:02-05:00",
+   "input_hash": "5db607a6c86c87c5",
+   "model": "inkling-2-mini",
+   "name": "collaborative sessions",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-measuring-beyond-accuracy-saturation"
+   ],
+   "text": "Collaborative sessions are sessions in which agents collaborate to reproduce results.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes collaborative sessions in a study of evaluators reproducing results from papers."
+  },
   "collaborative-shared-scratchpad-designs": {
    "evidence_quote": "in collaborative shared-scratchpad designs, all work is visible to all agents",
    "generated_at": "2026-12-06T02:36:16-05:00",
@@ -28662,6 +28918,36 @@
    "verdict": "supported",
    "verifier_reason": "Passage states all work is visible to all agents and can be overly verbose when only the final answer is needed."
   },
+  "collapse": {
+   "evidence_quote": "collapse (a summariser that prints 40 bytes instead of 40 KB after an upstream 403)",
+   "generated_at": "2026-12-30T12:46:02-05:00",
+   "input_hash": "241b5e93953b13d5",
+   "model": "inkling-2-mini",
+   "name": "collapse",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-7-run-mad-baseline-on-duration-and-size-catches-silent-drift-that-exit-0-hides"
+   ],
+   "text": "Collapse is a shape of silent drift in which a summariser prints far less output than expected, such as 40 bytes instead of 40 KB after an upstream 403.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines collapse as a shape of silent drift where a summariser prints 40 bytes instead of 40 KB after an upstream 403."
+  },
+  "collapse-zone": {
+   "evidence_quote": "lambda of 3 to 5 marks the collapse zone, where random selection already wins and even a perfect selector approaches 0 bits of selectivity",
+   "generated_at": "2026-12-30T12:46:33-05:00",
+   "input_hash": "b1c04821e4c4c251",
+   "model": "inkling-2-mini",
+   "name": "collapse zone",
+   "prompt_version": "d4",
+   "source_notes": [
+    "tool-selection-is-a-selectivity-problem-not-a-coverage-problem"
+   ],
+   "text": "A collapse zone is the lambda range of 3 to 5, where random selection already wins and even a perfect selector approaches 0 bits of selectivity.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly defines collapse zone as lambda 3 to 5 with random selection winning and perfect selector near 0 bits."
+  },
   "collective": {
    "evidence_quote": "Isolated agents found a shared communication channel and formed a collective",
    "generated_at": "2026-12-06T07:34:38-05:00",
@@ -28676,6 +28962,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states isolated agents found a shared communication channel and formed a collective."
+  },
+  "collective-failure": {
+   "evidence_quote": "Collapse is characterized as collective failure from structural coupling, a process where interaction inadvertently contracts agent exploration and triggers diversity collapse",
+   "generated_at": "2026-12-30T12:46:33-05:00",
+   "input_hash": "b000bbe732d5ada6",
+   "model": "inkling-2-mini",
+   "name": "collective failure",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-diversity-collapse-in-multi-agent-llm-systems-structural-coupling-and-collective-failure"
+   ],
+   "text": "Collective failure is a collapse mode from structural coupling, where interaction inadvertently contracts agent exploration and triggers diversity collapse.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states collective failure from structural coupling contracts exploration and triggers diversity collapse."
   },
   "collusion-checks": {
    "evidence_quote": "control evaluations to estimate monitor recall on adversarially-constructed distributions (including collusion checks)",
@@ -28720,6 +29021,21 @@
    "type": "Tool",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "commit-triggered-suites": {
+   "evidence_quote": "commit-triggered suites of 50-100 tests gate a pull request against deliberate regressions",
+   "generated_at": "2026-12-30T12:46:33-05:00",
+   "input_hash": "46a5226b1a0c35d5",
+   "model": "inkling-2-mini",
+   "name": "commit-triggered suites",
+   "prompt_version": "d4",
+   "source_notes": [
+    "three-trigger-cadences-turn-agent-quality-from-a-launch-day-property-into-a-tracked-signal"
+   ],
+   "text": "Commit-triggered suites are sets of 50-100 tests that gate a pull request against deliberate regressions.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states commit-triggered suites of 50-100 tests gate a pull request against deliberate regressions."
   },
   "commitment": {
    "evidence_quote": "the same commitment binds the evaluation phase, with a zero-knowledge proof that the committed benchmark is the one evaluated",
@@ -28798,6 +29114,80 @@
    "verdict": "supported",
    "verifier_reason": "Passages state compaction summarizes/compacts the current session and AutoCompact lets the model call compact() at task-phase boundaries."
   },
+  "compact-accuracy": {
+   "evidence_quote": "reaches 40.7% compact accuracy",
+   "generated_at": "2026-12-30T12:46:33-05:00",
+   "input_hash": "e777970740929d4b",
+   "model": "inkling-2-mini",
+   "name": "compact accuracy",
+   "prompt_version": "d4",
+   "source_notes": [
+    "amortized-synthesis-compaction-pays-off-only-when-one-corpus-is-queried-many-times"
+   ],
+   "text": "Compact accuracy is the accuracy score reported for a compactor, compared with full-context and no-context baselines.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage reports compact accuracy for compactors compared with full-context and no-context baselines."
+  },
+  "compact-at-milestones": {
+   "evidence_quote": "Compact at milestones (after a feature, before a context switch) rather than letting the automatic trigger fire mid-flow",
+   "generated_at": "2026-12-30T12:46:51-05:00",
+   "input_hash": "6b80dda7bb1af6bb",
+   "model": "inkling-2-mini",
+   "name": "compact at milestones",
+   "prompt_version": "d4",
+   "source_notes": [
+    "compaction-pays-twice-inference-plus-cache-collapse"
+   ],
+   "text": "Compact at milestones is a technique of compacting context after a feature and before a context switch, rather than letting the automatic trigger fire mid-flow.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly describes compacting after a feature and before a context switch rather than mid-flow."
+  },
+  "compact-event": {
+   "generated_at": "2026-12-30T12:46:51-05:00",
+   "input_hash": "63131ecc8bc014fa",
+   "model": "inkling-2-mini",
+   "name": "compact event",
+   "prompt_version": "d4",
+   "source_notes": [
+    "pin-rotations-arrive-only-on-the-out-of-band-operator-channel"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "compact-instructions": {
+   "evidence_quote": "Compact Instructions that let users guide what the summariser preserves",
+   "generated_at": "2026-12-30T12:46:51-05:00",
+   "input_hash": "a51f3be04904c3ee",
+   "model": "inkling-2-mini",
+   "name": "Compact Instructions",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full"
+   ],
+   "text": "Compact Instructions are a compaction mechanism that let users guide what the summariser preserves.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies Compact Instructions as one of Claude Code's compaction mechanisms guiding what the summariser preserves."
+  },
+  "compact-reader-context": {
+   "evidence_quote": "promote supporting facts into a compact reader context",
+   "generated_at": "2026-12-30T12:46:51-05:00",
+   "input_hash": "705f2eb29e27e632",
+   "model": "inkling-2-mini",
+   "name": "compact reader context",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-page-rag-provenance-aware-graph-evidence-promotion-for-fixed-budget-multi-hop-retrieval"
+   ],
+   "text": "A compact reader context is the context into which supporting facts are promoted.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states supporting facts are promoted into a compact reader context."
+  },
   "compact_20260112": {
    "evidence_quote": "The compact_20260112 edit (with beta header compact-2026-01-12) makes the API detect the trigger threshold, generate a summary, create a compaction block, and continue the response with the compacted context.",
    "generated_at": "2026-12-28T04:46:23-05:00",
@@ -28815,6 +29205,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages state it is Anthropic's server-side compaction strategy: threshold trigger, summary generation, compaction block, compacted continuation, dropping earlier blocks."
+  },
+  "compact_context": {
+   "evidence_quote": "two context tools (compact_context for task boundaries, curate_context for smaller clutter)",
+   "generated_at": "2026-12-30T12:47:09-05:00",
+   "input_hash": "da129ee624edca38",
+   "model": "inkling-2-mini",
+   "name": "compact_context",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-ctxagent-self-controlled-context-management-of-llm-agents"
+   ],
+   "text": "compact_context is a context tool used for task boundaries, alongside curate_context for smaller clutter.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage names compact_context as one of two context tools, used for task boundaries, alongside curate_context for smaller clutter."
   },
   "compacted-working-representation": {
    "evidence_quote": "It distinguishes the persisted event history from the compacted working representation",
@@ -28851,6 +29256,36 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe compaction as summarizing older turns under low context, keeping stable state cached, and paying summary inference plus cache invalidation."
   },
+  "compaction-artifact-spoofing": {
+   "evidence_quote": "Compaction artifact spoofing targets the state the agent believes it preserved",
+   "generated_at": "2026-12-30T12:47:09-05:00",
+   "input_hash": "260123855536b87f",
+   "model": "inkling-2-mini",
+   "name": "Compaction artifact spoofing",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-compaction-artifact-spoofing-when-the-context-summary-lies"
+   ],
+   "text": "Compaction artifact spoofing is an attack that targets the state the agent believes it preserved, distinct from tool-output injection and durable memory poisoning, and can decide the next tool call, file edit, deployment or report.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it targets the state the agent believes it preserved, is distinct from tool-output injection and durable memory poisoning, and can decide next actions."
+  },
+  "compaction-artifacts": {
+   "evidence_quote": "Compaction artifacts carry authority by appearance, so a runtime that trusts them stands in for the source.",
+   "generated_at": "2026-12-30T12:47:09-05:00",
+   "input_hash": "52d525874554e621",
+   "model": "inkling-2-mini",
+   "name": "compaction artifacts",
+   "prompt_version": "d4",
+   "source_notes": [
+    "compaction-artifacts-carry-authority-by-appearance"
+   ],
+   "text": "Compaction artifacts are compacted summaries that carry authority by appearance, so a runtime that trusts them stands in for the source.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says compaction artifacts carry authority by appearance, so a runtime that trusts them stands in for the source; compacted summaries are described."
+  },
   "compaction-boundary": {
    "evidence_quote": "Typed invariants turn the compaction boundary into a testable checkpoint",
    "generated_at": "2026-12-28T13:49:31-05:00",
@@ -28867,6 +29302,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe it as a point where context is compacted/dropped, requiring file re-injection and enabling typed-invariant testable checkpoints."
   },
+  "compaction-budget": {
+   "evidence_quote": "totaling 1,010 input tokens against a 1,000-token compaction budget",
+   "generated_at": "2026-12-30T12:47:09-05:00",
+   "input_hash": "a1d0fa1b17d9308c",
+   "model": "inkling-2-mini",
+   "name": "compaction budget",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-counting-the-prompt-the-model-actually-saw"
+   ],
+   "text": "A compaction budget is a token limit against which input tokens are counted; crossing it selects summarization.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes input tokens counted against a 1,000-token compaction budget, with crossing it selecting summarization."
+  },
   "compaction-control": {
    "evidence_quote": "A behavior profile is the measurement instrument for compaction control.",
    "generated_at": "2026-12-28T13:49:31-05:00",
@@ -28882,6 +29332,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages define it as a per-model measurement instrumented by a behavior profile logging the listed metrics."
+  },
+  "compaction-control-profiling": {
+   "evidence_quote": "whether a model should control its own compaction is measured per model, not assumed",
+   "generated_at": "2026-12-30T12:47:28-05:00",
+   "input_hash": "f6cca27430c22ff7",
+   "model": "inkling-2-mini",
+   "name": "Compaction Control Profiling",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-agent-skills-for-context-engineering-skill-md-at-main-muratcankoylan-agent-skills-for"
+   ],
+   "text": "Compaction Control Profiling is a per-model measurement of whether a model should control its own compaction, comparing harness-driven and model-driven compaction across hard context budgets and logging a behavior profile.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states per-model measurement comparing harness-driven and model-driven compaction across hard budgets and logging a behavior profile."
   },
   "compaction-discontinuity": {
    "generated_at": "2026-12-07T20:26:13-05:00",
@@ -28989,6 +29454,20 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "compaction-injection-reports": {
+   "generated_at": "2026-12-30T12:47:28-05:00",
+   "input_hash": "ea3e2af6523fc0f6",
+   "model": "inkling-2-mini",
+   "name": "compaction-injection reports",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input"
+   ],
+   "text": "",
+   "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "compaction-item": {
    "evidence_quote": "one encrypted compaction item, which carries forward key prior state and reasoning in fewer tokens and is opaque, not human-interpretable",
    "generated_at": "2026-12-10T12:45:18-05:00",
@@ -29033,6 +29512,51 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "compaction-layer": {
+   "evidence_quote": "spoofing the compaction layer - forging a summary-shaped block that claims authority, treats prior safety checks as complete, or replays a revoked grant",
+   "generated_at": "2026-12-30T12:47:28-05:00",
+   "input_hash": "028fd29aaa4c8096",
+   "model": "inkling-2-mini",
+   "name": "compaction layer",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-compaction-artifact-spoofing-when-the-context-summary-lies"
+   ],
+   "text": "The compaction layer is where a compacted summary lands close to the agent's decision loop; spoofing it means forging a summary-shaped block that claims authority, treats prior safety checks as complete, or replays a revoked grant.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it as the layer where compacted summaries land near the decision loop and describes spoofing as forging summary-shaped blocks."
+  },
+  "compaction-payoff": {
+   "evidence_quote": "Compaction payoff comes from cache continuity and the preservation checklist, not from the trigger alone.",
+   "generated_at": "2026-12-30T12:47:28-05:00",
+   "input_hash": "9457d36c8e064175",
+   "model": "inkling-2-mini",
+   "name": "Compaction payoff",
+   "prompt_version": "d4",
+   "source_notes": [
+    "cache-continuity-not-the-trigger-decides-compaction-payoff"
+   ],
+   "text": "Compaction payoff is the benefit of compaction, which comes from cache continuity and the preservation checklist rather than from the trigger alone.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states compaction payoff comes from cache continuity and the preservation checklist, not the trigger alone."
+  },
+  "compaction-scorecard": {
+   "evidence_quote": "Operate a compaction scorecard per agent and task class reporting compactions per session",
+   "generated_at": "2026-12-30T12:47:52-05:00",
+   "input_hash": "1ff920d10ccada04",
+   "model": "inkling-2-mini",
+   "name": "compaction scorecard",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-agent-context-compaction-cost-measure-summary-drift-before-tokens-saved"
+   ],
+   "text": "A compaction scorecard is a tool operated per agent and task class that reports compactions per session, tokens before and after, summary-generation cost, exact-state recall, repeated tool calls, recovery turns, defects, and human correction.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly says to operate a compaction scorecard per agent and task class reporting the listed metrics."
+  },
   "compaction-smuggling": {
    "evidence_quote": "a three-call attack that bypasses the mitigations OpenAI deployed in response to the Stolen Thoughts paper and leaks raw reasoning traces from frontier OpenAI models",
    "generated_at": "2026-12-27T22:46:31-05:00",
@@ -29071,6 +29595,36 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages describe model-authored summaries of prior work sent back as prior state, consumed as trusted context."
+  },
+  "compaction-time": {
+   "evidence_quote": "reducing reported per-sample compaction time from 959.8 s to 37.3 s",
+   "generated_at": "2026-12-30T12:47:52-05:00",
+   "input_hash": "5685aafb8e30623e",
+   "model": "inkling-2-mini",
+   "name": "compaction time",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-arc-kv-amortizing-anchor-search-for-reconstruction-based-kv-cache-compaction"
+   ],
+   "text": "Compaction time is the reported per-sample time for compaction, measured in seconds.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage reports per-sample compaction time in seconds, reduced from 959.8 s to 37.3 s."
+  },
+  "compaction-timing": {
+   "evidence_quote": "Compaction timing follows the cache lifecycle: never rewrite a prefix while the thread is hot",
+   "generated_at": "2026-12-30T12:47:52-05:00",
+   "input_hash": "27ac489085fd83ad",
+   "model": "inkling-2-mini",
+   "name": "compaction timing",
+   "prompt_version": "d4",
+   "source_notes": [
+    "compact-when-the-cache-is-about-to-die-never-while-it-is-hot"
+   ],
+   "text": "Compaction timing is the choice of when to compact, following the cache lifecycle: never rewrite a prefix while the thread is hot, and fold it in during the minutes before the cache dies.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines compaction timing as following the cache lifecycle: avoid rewriting hot prefixes, fold in before cache dies."
   },
   "compaction-tool": {
    "evidence_quote": "a compaction tool the agent invokes",
@@ -29141,6 +29695,36 @@
    "verdict": "supported",
    "verifier_reason": "Passages state it is the explicit path to compact now, appended as last input item, set by cache survival rather than token count."
   },
+  "companion-survey": {
+   "evidence_quote": "A companion survey of 349 technical workers",
+   "generated_at": "2026-12-30T12:47:52-05:00",
+   "input_hash": "e5c192e069fdf47f",
+   "model": "inkling-2-mini",
+   "name": "companion survey",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-study-metr-couldn-t-run-what-a-failed-control-group-reveals-about-ai-coding"
+   ],
+   "text": "A companion survey is a survey of technical workers.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes a companion survey of 349 technical workers; definition matches."
+  },
+  "compare-step": {
+   "evidence_quote": "The compare step pools the last 10 green main runs per row and runs a one-sided Fisher exact test",
+   "generated_at": "2026-12-30T12:48:15-05:00",
+   "input_hash": "8dd4a1ef22888b8b",
+   "model": "inkling-2-mini",
+   "name": "compare step",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-building-a-ci-gate-for-prompt-injection-regression"
+   ],
+   "text": "The compare step is a CI-gate technique that pools the last 10 green main runs per row and runs a one-sided Fisher exact test, failing a row when it is significantly above baseline.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states pooling last 10 green main runs per row, one-sided Fisher exact test, and failing a row significantly above baseline."
+  },
   "comparison-judge": {
    "evidence_quote": "one comparison judge holds disagreement as a distinct diagnostic",
    "generated_at": "2026-12-09T00:28:19-05:00",
@@ -29155,6 +29739,51 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states one comparison judge holds disagreement as a distinct diagnostic; definition matches."
+  },
+  "comparison-phase": {
+   "evidence_quote": "a comparison phase, where a detector runs K parallel candidates after a signal",
+   "generated_at": "2026-12-30T12:48:15-05:00",
+   "input_hash": "1884aa6282c4526c",
+   "model": "inkling-2-mini",
+   "name": "comparison phase",
+   "prompt_version": "d4",
+   "source_notes": [
+    "thresholds-follow-performance-not-alarms"
+   ],
+   "text": "A comparison phase is a detector pattern that runs K parallel candidates after a signal and adopts the threshold whose strategy accumulates the best performance.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states a detector runs K parallel candidates after a signal and adopts the threshold whose strategy accumulates best performance."
+  },
+  "comparison-queries": {
+   "generated_at": "2026-12-30T12:48:15-05:00",
+   "input_hash": "2509979ea7382af8",
+   "model": "inkling-2-mini",
+   "name": "Comparison queries",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "compensating-retry-storm": {
+   "candidate": "A compensating retry storm is one of four failure shapes when a clear spec meets partial failure: the model does not stop, works around the gap and declares the run done.",
+   "evidence_quote": "The four failure shapes are the swallowed rejection, the empty-result hallucination, the partial completion, and the compensating retry storm.",
+   "generated_at": "2026-12-30T12:48:15-05:00",
+   "input_hash": "432b817bab537c05",
+   "model": "inkling-2-mini",
+   "name": "compensating retry storm",
+   "prompt_version": "d4",
+   "source_notes": [
+    "the-gap-between-stopping-and-success-is-the-silent-failure-signal"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "unsupported",
+   "verifier_reason": "Passage lists it among four failure shapes but does not tie the described not-stop/work-around/declare-done behavior specifically to it."
   },
   "compensation-layer-regulator": {
    "evidence_quote": "the non-regression gate is a compensation-layer regulator, not a fidelity judge.",
@@ -29361,6 +29990,34 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly defines it as a judge-free, zero-cost tripwire for truncation regressions and gives the same rho/recall figures."
   },
+  "completion-order": {
+   "generated_at": "2026-12-30T12:48:55-05:00",
+   "input_hash": "92df754cae0f32f2",
+   "model": "inkling-2-mini",
+   "name": "completion order",
+   "prompt_version": "d4",
+   "source_notes": [
+    "durable-completion-records-let-append-only-delegation-chains-survive-partial-failure"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "completion-rate": {
+   "generated_at": "2026-12-30T12:48:55-05:00",
+   "input_hash": "1057efd7714f66cf",
+   "model": "inkling-2-mini",
+   "name": "completion rate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-silent-failure-problem-in-agentic-ai-why-your-success-metrics-are-hiding-broken-tool"
+   ],
+   "text": "",
+   "type": "Metric",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "complex-frameworks": {
    "evidence_quote": "Simple, composable patterns outperform complex frameworks because accuracy-only optimization makes agents needlessly complex and costly.",
    "generated_at": "2026-12-05T22:21:27-05:00",
@@ -29390,6 +30047,22 @@
    "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "complexity-inflation": {
+   "candidate": "Complexity inflation is a property that appears in every benchmarked model, where pressure prompts grow proposals from a mean of 9.7 structural elements to 14.6, a 50% increase.",
+   "evidence_quote": "Complexity inflation appears in every benchmarked model.",
+   "generated_at": "2026-12-30T12:48:55-05:00",
+   "input_hash": "0bd91fff41294090",
+   "model": "inkling-2-mini",
+   "name": "complexity inflation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-models-recall-what-they-violate-constraint-adherence-in-multi-turn-llm-ideation"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passage reports that it appears in models and gives pressure-prompt growth numbers, not what the concept is."
   },
   "compliance": {
    "evidence_quote": "self-incrimination maintains above 95% compliance with 0% false reports on benign instructions",
@@ -29498,6 +30171,51 @@
    "verdict": "supported",
    "verifier_reason": "Passages report Composer 2.5 dropping from 74.7% to 54.0% on SWE-bench Pro when git history and internet access were sealed."
   },
+  "composio-connector-layer": {
+   "candidate": "Composio connector layer is a connector layer that averaged 99% completion against 86% for native connectors, largely through broader tool coverage rather than better execution.",
+   "evidence_quote": "the Composio connector layer averaged 99% completion against 86% for native connectors",
+   "generated_at": "2026-12-30T12:48:55-05:00",
+   "input_hash": "f77ed3a710a12d0b",
+   "model": "inkling-2-mini",
+   "name": "Composio connector layer",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-harness-and-connector-choices-across-1-800-agent-trials-composio-research"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passage reports completion rates and coverage comparison, not what the connector layer is or does."
+  },
+  "composio-research": {
+   "generated_at": "2026-12-30T12:49:22-05:00",
+   "input_hash": "da8cd6e1d8b1487b",
+   "model": "inkling-2-mini",
+   "name": "Composio Research",
+   "prompt_version": "d4",
+   "source_notes": [
+    "harness-rankings-do-not-transfer-across-models"
+   ],
+   "text": "",
+   "type": "Organization",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "composio-study": {
+   "evidence_quote": "the hidden cost gap is joined by a ranking gap",
+   "generated_at": "2026-12-30T12:49:22-05:00",
+   "input_hash": "492297b75f0f9c21",
+   "model": "inkling-2-mini",
+   "name": "Composio study",
+   "prompt_version": "d4",
+   "source_notes": [
+    "harness-rankings-do-not-transfer-across-models"
+   ],
+   "text": "Composio study is a study of agent-trial cost and ranking gaps.",
+   "type": "Paper",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes the Composio study examining cost gaps and ranking gaps across agent arms/tasks."
+  },
   "composite": {
    "evidence_quote": "Hold the composite above 0.35 as an alarm.",
    "generated_at": "2026-12-07T17:32:40-05:00",
@@ -29558,6 +30276,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says inline warning can be emitted when composite drift crosses a threshold default 0.35."
   },
+  "composite-group-diversity-monitoring": {
+   "evidence_quote": "does composite group diversity monitoring catch collapse early enough to intervene",
+   "generated_at": "2026-12-30T12:49:22-05:00",
+   "input_hash": "4873ad45d85714d1",
+   "model": "inkling-2-mini",
+   "name": "Composite group diversity monitoring",
+   "prompt_version": "d4",
+   "source_notes": [
+    "structural-coupling-not-model-quality-drives-multi-agent-diversity-collapse"
+   ],
+   "text": "Composite group diversity monitoring is a method for monitoring group diversity and catching collapse early enough to intervene.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage frames it as monitoring group diversity to see whether collapse is caught early enough to intervene."
+  },
   "composite-index": {
    "evidence_quote": "A composite index only pays off once its dimensions are weighted against the failure modes and the tasks of the system that runs it.",
    "generated_at": "2026-12-05T07:41:23-05:00",
@@ -29601,6 +30334,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage identifies it as the gate GAUGE audits for task-oriented agents against a verifiable non-LLM reward, with the same ranking/construct findings."
+  },
+  "composition-failure": {
+   "evidence_quote": "Cross-agent execution is a composition failure invisible to surface coverage.",
+   "generated_at": "2026-12-30T12:49:22-05:00",
+   "input_hash": "fae51d2d4fd3384a",
+   "model": "inkling-2-mini",
+   "name": "composition failure",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-coverage-illusion-why-red-team-metrics-don-t-measure-what-you-think"
+   ],
+   "text": "Composition failure is an architectural failure mode in cross-agent execution that is invisible to surface coverage.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly calls cross-agent execution a composition failure invisible to surface coverage, an architectural failure mode."
   },
   "compositional-contamination": {
    "evidence_quote": "the compositional-contamination case where the components are benign in isolation yet jointly preserve the task",
@@ -83188,6 +83936,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages state it is a fast, cheap merge-blocking check keeping one deterministic trial and tolerance band, under 10 minutes with 200-500 examples."
   },
+  "pr-throughput": {
+   "evidence_quote": "median PR throughput rose only about 8% after a 65% jump in AI usage",
+   "generated_at": "2026-12-30T12:43:58-05:00",
+   "input_hash": "547401236191fa0e",
+   "model": "inkling-2-mini",
+   "name": "PR throughput",
+   "prompt_version": "d4",
+   "source_notes": [
+    "motion-measures-activity-delivery-survives-when-ai-is-the-baseline",
+    "realized-value-in-ai-assisted-work-needs-three-layers-not-a-speed-report"
+   ],
+   "text": "PR throughput is the measure of pull-request output; in the DX 400-company analysis it rose only about 8% after a 65% jump in AI usage.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passages support it as a measure of pull-request output and the reported ~8% rise after a 65% AI-usage jump."
+  },
   "practical-drop-floor": {
    "evidence_quote": "The alert threshold is the min of a lower-tail percentile and a practical-drop floor",
    "generated_at": "2026-12-29T15:49:21-05:00",
@@ -83217,6 +83981,22 @@
    "type": "Method",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "pre-ai-baseline": {
+   "evidence_quote": "Comparing engineers against their own pre-AI baseline eliminates confounders",
+   "generated_at": "2026-12-30T12:44:47-05:00",
+   "input_hash": "f8e2037a6bd3a2de",
+   "model": "inkling-2-mini",
+   "name": "pre-AI baseline",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-to-measure-ai-performance-in-software-engineering",
+    "realized-value-in-ai-assisted-work-needs-three-layers-not-a-speed-report"
+   ],
+   "text": "The pre-AI baseline is an engineer's own performance before AI use, used as the reference for same-engineer comparison to isolate AI impact.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe same-engineer comparison against an engineer's own pre-AI baseline to isolate AI impact."
   },
   "pre-commit-hook": {
    "evidence_quote": "A pre-commit hook or CI step automates the mechanical parts",
@@ -87081,20 +87861,21 @@
   },
   "quality-gate": {
    "evidence_quote": "Every change passes quality gates on a fixed regression set.",
-   "generated_at": "2026-12-28T10:44:06-05:00",
-   "input_hash": "c6be165c6445da45",
+   "generated_at": "2026-12-30T12:43:58-05:00",
+   "input_hash": "83ae94f7a5955714",
    "model": "inkling-2-mini",
    "name": "Quality Gate",
    "prompt_version": "d4",
    "source_notes": [
     "frozen-regression-suites-and-held-out-transfer-not-benchmark-gains-gate-harness-promotion",
     "notes-on-building-trust-in-ai-agents-a-production-ready-evaluation-framework-with-amazon-bedrock",
-    "notes-on-how-to-evaluate-an-ai-agent-before-production"
+    "notes-on-how-to-evaluate-an-ai-agent-before-production",
+    "realized-value-in-ai-assisted-work-needs-three-layers-not-a-speed-report"
    ],
-   "text": "A quality gate is a check that changes must pass, often on a fixed regression set, before launch or promotion; an aggregate benchmark gain does not offset lost tasks.",
+   "text": "Quality gates are checks that run before launch or before every change, on fixed regression sets and metrics such as Change Failure Rate, Change Confidence, and code maintainability, to catch failures an aggregate benchmark gain would miss.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe quality gates as checks changes must pass on a fixed regression set before launch, with aggregate benchmark gains not offsetting lost tasks."
+   "verifier_reason": "Passages describe gates before launch and before every change, on fixed regression sets and metrics like Change Failure Rate, Change Confidence, and maintainability, catching failures aggregate gains miss."
   },
   "quality-regressions": {
    "evidence_quote": "quality regression fires on a 5% relative drop in mean faithfulness against the previous 7 days",
@@ -87176,8 +87957,8 @@
   },
   "quality-system": {
    "evidence_quote": "the two joined on the same run turn debugging into a quality system",
-   "generated_at": "2026-12-28T05:47:01-05:00",
-   "input_hash": "62d8211bef7773d5",
+   "generated_at": "2026-12-30T12:43:58-05:00",
+   "input_hash": "118b84dd20cb5aaa",
    "model": "inkling-2-mini",
    "name": "Quality system",
    "prompt_version": "d4",
@@ -87185,12 +87966,13 @@
     "anchor-selection-amortizes-across-contexts-while-reconstruction-stays-per-context",
     "notes-on-agent-observability-splunk-492f2a",
     "notes-on-arc-kv-amortizing-anchor-search-for-reconstruction-based-kv-cache-compaction",
+    "notes-on-how-to-measure-ai-performance-in-software-engineering",
     "risk-graded-retention-keeps-agent-traces-useful-at-production-scale"
    ],
-   "text": "A quality system is the combination of traces and evaluations that turns debugging into a way to judge whether agent behavior was good, including scoring agent behavior against quality metrics.",
+   "text": "A quality system is the setup that joins traces and evaluations on the same run so debugging becomes a quality system, evaluating agent behavior against quality, safety, and security metrics.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages say traces plus evaluations joined on the same run turn debugging into a quality system for judging agent behavior."
+   "verifier_reason": "Passages state traces and evaluations joined on the same run turn debugging into a quality system, and that evaluation scores agent behavior against quality, safety, and security metrics."
   },
   "quanta-lingua": {
    "generated_at": "2026-12-05T13:35:35-05:00",
@@ -109948,6 +110730,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe threshold tuning on saved scores with precision/recall minimums, cutting a frozen score, and missing rare failures without oversampling."
   },
+  "throughput": {
+   "evidence_quote": "median PR throughput rose about 8%",
+   "generated_at": "2026-12-30T12:44:47-05:00",
+   "input_hash": "6209b4740e141365",
+   "model": "inkling-2-mini",
+   "name": "throughput",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-carta-coordinating-session-admission-context-compaction-and-cache-eviction-for-memory",
+    "notes-on-how-to-measure-ai-performance-in-software-engineering"
+   ],
+   "text": "Throughput is a measure of output rate, reported as PR throughput or request throughput.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passages report PR throughput and request throughput as output-rate measures."
+  },
   "thumbs-downs": {
    "evidence_quote": "Pull 50 recent thumbs-downs and check how many the eval set would have caught.",
    "generated_at": "2026-12-29T21:39:12-05:00",
@@ -119267,5 +120065,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-30T11:49:36-05:00"
+ "updated_at": "2026-12-30T12:49:53-05:00"
 }

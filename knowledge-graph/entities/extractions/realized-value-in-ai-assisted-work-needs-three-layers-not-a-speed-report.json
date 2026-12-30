@@ -1,0 +1,139 @@
+{
+ "note": "realized-value-in-ai-assisted-work-needs-three-layers-not-a-speed-report",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "4aba7b976ba63917",
+ "extracted_at": "2026-12-30T12:12:05-05:00",
+ "prompt_tokens": 1439,
+ "completion_tokens": 5974,
+ "reasoning_tokens": 5050,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 251.5,
+ "completion_tokens_all": 17974,
+ "entities": [
+  {
+   "name": "Realized value",
+   "type": "Concept",
+   "quote": "Self-reported speed is not realized value."
+  },
+  {
+   "name": "Self-reported speed",
+   "type": "Concept",
+   "quote": "Self-reported speed is not realized value."
+  },
+  {
+   "name": "DX 400-company analysis",
+   "type": "Paper",
+   "quote": "Developers in the DX 400-company analysis report about 3.9 hours saved per week"
+  },
+  {
+   "name": "PR throughput",
+   "type": "Metric",
+   "quote": "median PR throughput rose only about 8% after a 65% jump in AI usage"
+  },
+  {
+   "name": "Change Failure Rate",
+   "type": "Metric",
+   "quote": "Change Failure Rate sits at a 4% industry benchmark"
+  },
+  {
+   "name": "Change Confidence",
+   "type": "Metric",
+   "quote": "quality gates on Change Failure Rate, Change Confidence, and code maintainability"
+  },
+  {
+   "name": "quality gates",
+   "type": "Method",
+   "quote": "quality gates on Change Failure Rate, Change Confidence, and code maintainability"
+  },
+  {
+   "name": "cohorts by usage frequency",
+   "type": "Method",
+   "quote": "The instrument that closes that gap is cohorts by usage frequency, a per-engineer pre-AI baseline, and quality gates"
+  },
+  {
+   "name": "same-engineer comparison",
+   "type": "Method",
+   "quote": "The sharpest impact measure is same-engineer comparison against the pre-AI baseline"
+  },
+  {
+   "name": "pre-AI baseline",
+   "type": "Concept",
+   "quote": "The sharpest impact measure is same-engineer comparison against the pre-AI baseline"
+  },
+  {
+   "name": "full SDLC",
+   "type": "Concept",
+   "quote": "Measure the full SDLC rather than the code-generation step"
+  },
+  {
+   "name": "code-generation step",
+   "type": "Concept",
+   "quote": "Measure the full SDLC rather than the code-generation step"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Self-reported speed",
+   "relation": "contrasts_with",
+   "target": "Realized value",
+   "quote": "Self-reported speed is not realized value.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts self-reported speed with realized value."
+  },
+  {
+   "source": "same-engineer comparison",
+   "relation": "depends_on",
+   "target": "pre-AI baseline",
+   "quote": "The sharpest impact measure is same-engineer comparison against the pre-AI baseline",
+   "verifier": "supported",
+   "verifier_reason": "Same-engineer comparison is against the pre-AI baseline, requiring it."
+  },
+  {
+   "source": "full SDLC",
+   "relation": "contrasts_with",
+   "target": "code-generation step",
+   "quote": "Measure the full SDLC rather than the code-generation step",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets full SDLC against code-generation step with 'rather than'."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "DX 400-company analysis",
+   "relation": "measured_by",
+   "target": "PR throughput",
+   "quote": "Developers in the DX 400-company analysis report about 3.9 hours saved per week, yet median PR throughput rose only about 8% after a 65% jump in AI usage",
+   "verifier": "co_mention",
+   "verifier_reason": "PR throughput is mentioned as a reported metric, not as the analysis's measurement basis."
+  },
+  {
+   "source": "quality gates",
+   "relation": "uses",
+   "target": "Change Failure Rate",
+   "quote": "quality gates on Change Failure Rate, Change Confidence, and code maintainability",
+   "verifier": "supported",
+   "verifier_reason": "Quality gates are stated to be on Change Failure Rate.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "quality gates",
+   "relation": "uses",
+   "target": "Change Confidence",
+   "quote": "quality gates on Change Failure Rate, Change Confidence, and code maintainability",
+   "verifier": "supported",
+   "verifier_reason": "Quality gates are stated to be on Change Confidence.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

@@ -38204,7 +38204,8 @@
    "type": "Concept",
    "aliases": [
     "quality",
-    "QuALITY"
+    "QuALITY",
+    "Quality"
    ],
    "status": "auto"
   },
@@ -58296,7 +58297,9 @@
   "change-failure-rates": {
    "name": "change failure rates",
    "type": "Metric",
-   "aliases": [],
+   "aliases": [
+    "Change Failure Rate"
+   ],
    "status": "auto"
   },
   "framing-gap": {
@@ -68752,6 +68755,102 @@
   "context-gathering-protocol": {
    "name": "context-gathering protocol",
    "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ai-performance": {
+   "name": "AI performance",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "utilization": {
+   "name": "utilization",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "impact": {
+   "name": "impact",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "time-savings": {
+   "name": "time savings",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "daily-users": {
+   "name": "daily users",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "non-users": {
+   "name": "non-users",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "same-engineer-analysis": {
+   "name": "same-engineer analysis",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pre-ai-baseline": {
+   "name": "pre-AI baseline",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "realized-value": {
+   "name": "Realized value",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "self-reported-speed": {
+   "name": "Self-reported speed",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dx-400-company-analysis": {
+   "name": "DX 400-company analysis",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "change-confidence": {
+   "name": "Change Confidence",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cohorts-by-usage-frequency": {
+   "name": "cohorts by usage frequency",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "same-engineer-comparison": {
+   "name": "same-engineer comparison",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "full-sdlc": {
+   "name": "full SDLC",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "code-generation-step": {
+   "name": "code-generation step",
+   "type": "Concept",
    "aliases": [],
    "status": "auto"
   }
@@ -107079,6 +107178,66 @@
    "string": 0.812,
    "cosine": 0.839,
    "note": "trajectory-memory-fails-without-event-and-strategy-layers",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "time savings",
+   "b": "time saved",
+   "b_id": "time-saved",
+   "string": 0.762,
+   "cosine": 0.941,
+   "note": "notes-on-how-to-measure-ai-performance-in-software-engineering",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "daily users",
+   "b": "AI use",
+   "b_id": "ai-use",
+   "string": 0.75,
+   "cosine": 0.63,
+   "note": "notes-on-how-to-measure-ai-performance-in-software-engineering",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "pre-AI baseline",
+   "b": "re-baseline",
+   "b_id": "re-baseline",
+   "string": 0.846,
+   "cosine": 0.798,
+   "note": "notes-on-how-to-measure-ai-performance-in-software-engineering",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Self-reported speed",
+   "b": "Self-reported erosion",
+   "b_id": "self-reported-erosion",
+   "string": 0.75,
+   "cosine": 0.754,
+   "note": "realized-value-in-ai-assisted-work-needs-three-layers-not-a-speed-report",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Change Confidence",
+   "b": "mean confidence",
+   "b_id": "mean-confidence",
+   "string": 0.812,
+   "cosine": 0.814,
+   "note": "realized-value-in-ai-assisted-work-needs-three-layers-not-a-speed-report",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "code-generation step",
+   "b": "code generation",
+   "b_id": "code-generation",
+   "string": 0.857,
+   "cosine": 0.902,
+   "note": "realized-value-in-ai-assisted-work-needs-three-layers-not-a-speed-report",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

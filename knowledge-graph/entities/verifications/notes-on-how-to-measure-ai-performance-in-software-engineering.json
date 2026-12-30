@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-how-to-measure-ai-performance-in-software-engineering",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1025,
+ "completion_tokens": 786,
+ "reasoning_tokens": 554,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.4,
+ "completion_tokens_all": 786,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "utilization",
+   "relation": "part_of",
+   "target": "AI performance",
+   "verdict": "supported",
+   "reason": "Quote lists utilization as one of three layers of AI performance."
+  },
+  {
+   "id": 1,
+   "source": "impact",
+   "relation": "part_of",
+   "target": "AI performance",
+   "verdict": "supported",
+   "reason": "Quote lists impact as one of three layers of AI performance."
+  },
+  {
+   "id": 2,
+   "source": "cost",
+   "relation": "part_of",
+   "target": "AI performance",
+   "verdict": "supported",
+   "reason": "Quote lists cost as one of three layers of AI performance."
+  },
+  {
+   "id": 3,
+   "source": "time savings",
+   "relation": "contrasts_with",
+   "target": "throughput",
+   "verdict": "co_mention",
+   "reason": "Both metrics appear together, but no contrast is asserted."
+  },
+  {
+   "id": 4,
+   "source": "Quality",
+   "relation": "measured_by",
+   "target": "Change Failure Rate",
+   "verdict": "supported",
+   "reason": "Quote presents Change Failure Rate as the clearest signal for Quality."
+  },
+  {
+   "id": 5,
+   "source": "daily users",
+   "relation": "improves_on",
+   "target": "non-users",
+   "verdict": "supported",
+   "reason": "Daily users ship more PRs/week than non-users."
+  }
+ ]
+}
