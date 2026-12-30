@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-github-cameraphp-interactive-contradiction-resolution-lab-a-deterministic-laboratory-for",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1281,
+ "completion_tokens": 699,
+ "reasoning_tokens": 441,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 13.9,
+ "completion_tokens_all": 699,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "interactive-contradiction-resolution-lab",
+   "relation": "uses",
+   "target": "human approval gates",
+   "verdict": "supported",
+   "reason": "Quote says the lab is built \"with human approval gates\"."
+  },
+  {
+   "id": 1,
+   "source": "interactive-contradiction-resolution-lab",
+   "relation": "uses",
+   "target": "auditable diffs",
+   "verdict": "supported",
+   "reason": "Quote says the lab is built \"with ... auditable diffs\"."
+  },
+  {
+   "id": 2,
+   "source": "interactive-contradiction-resolution-lab",
+   "relation": "uses",
+   "target": "hash-chained logs",
+   "verdict": "supported",
+   "reason": "Quote says the lab is built \"with ... hash-chained logs\"."
+  },
+  {
+   "id": 3,
+   "source": "interactive-contradiction-resolution-lab",
+   "relation": "uses",
+   "target": "prompt-injection tests",
+   "verdict": "supported",
+   "reason": "Quote says the lab is built \"with ... prompt-injection tests\"."
+  },
+  {
+   "id": 4,
+   "source": "interactive-contradiction-resolution-lab",
+   "relation": "uses",
+   "target": "regression linting",
+   "verdict": "supported",
+   "reason": "Quote says the lab is built \"with ... regression linting\"."
+  },
+  {
+   "id": 5,
+   "source": "human gate",
+   "relation": "depends_on",
+   "target": "exact diff",
+   "verdict": "supported",
+   "reason": "Quote states approval is a human gate on the exact diff."
+  }
+ ]
+}

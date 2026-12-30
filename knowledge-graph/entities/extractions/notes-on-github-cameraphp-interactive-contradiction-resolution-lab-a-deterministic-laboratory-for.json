@@ -1,0 +1,141 @@
+{
+ "note": "notes-on-github-cameraphp-interactive-contradiction-resolution-lab-a-deterministic-laboratory-for",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "750fadaf928f163e",
+ "extracted_at": "2026-12-30T10:11:54-05:00",
+ "prompt_tokens": 1786,
+ "completion_tokens": 4823,
+ "reasoning_tokens": 3410,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 91.7,
+ "completion_tokens_all": 4823,
+ "entities": [
+  {
+   "name": "interactive-contradiction-resolution-lab",
+   "type": "Tool",
+   "quote": "Notes on: GitHub - cameraphp/interactive-contradiction-resolution-lab: A deterministic laboratory for detecting, classifying, and resolving contradictions in LLM-maintained knowledge bases, with human approval gates, auditable diffs, hash-chained logs, prompt-injection tests, and regression linting."
+  },
+  {
+   "name": "human approval gates",
+   "type": "Concept",
+   "quote": "with human approval gates, auditable diffs, hash-chained logs, prompt-injection tests, and regression linting."
+  },
+  {
+   "name": "auditable diffs",
+   "type": "Concept",
+   "quote": "with human approval gates, auditable diffs, hash-chained logs, prompt-injection tests, and regression linting."
+  },
+  {
+   "name": "hash-chained logs",
+   "type": "Concept",
+   "quote": "with human approval gates, auditable diffs, hash-chained logs, prompt-injection tests, and regression linting."
+  },
+  {
+   "name": "prompt-injection tests",
+   "type": "Method",
+   "quote": "with human approval gates, auditable diffs, hash-chained logs, prompt-injection tests, and regression linting."
+  },
+  {
+   "name": "regression linting",
+   "type": "Method",
+   "quote": "with human approval gates, auditable diffs, hash-chained logs, prompt-injection tests, and regression linting."
+  },
+  {
+   "name": "exact diff",
+   "type": "Concept",
+   "quote": "Every resolution is an exact diff, never a delete."
+  },
+  {
+   "name": "human gate",
+   "type": "Concept",
+   "quote": "Approval is a human gate on the exact diff."
+  },
+  {
+   "name": "conflict confidence",
+   "type": "Metric",
+   "quote": "Conflict confidence is the lower of the two claims' confidences."
+  },
+  {
+   "name": "ORD-1",
+   "type": "Method",
+   "quote": "linked by an explicit ordering rule such as ORD-1"
+  },
+  {
+   "name": "three-tier classification",
+   "type": "Concept",
+   "quote": "Severity is a three-tier classification with rules."
+  }
+ ],
+ "relations": [
+  {
+   "source": "interactive-contradiction-resolution-lab",
+   "relation": "uses",
+   "target": "human approval gates",
+   "quote": "Notes on: GitHub - cameraphp/interactive-contradiction-resolution-lab: A deterministic laboratory for detecting, classifying, and resolving contradictions in LLM-maintained knowledge bases, with human approval gates, auditable diffs, hash-chained logs, prompt-injection tests, and regression linting.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the lab is built \"with human approval gates\".",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "interactive-contradiction-resolution-lab",
+   "relation": "uses",
+   "target": "auditable diffs",
+   "quote": "Notes on: GitHub - cameraphp/interactive-contradiction-resolution-lab: A deterministic laboratory for detecting, classifying, and resolving contradictions in LLM-maintained knowledge bases, with human approval gates, auditable diffs, hash-chained logs, prompt-injection tests, and regression linting.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the lab is built \"with ... auditable diffs\".",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "interactive-contradiction-resolution-lab",
+   "relation": "uses",
+   "target": "hash-chained logs",
+   "quote": "Notes on: GitHub - cameraphp/interactive-contradiction-resolution-lab: A deterministic laboratory for detecting, classifying, and resolving contradictions in LLM-maintained knowledge bases, with human approval gates, auditable diffs, hash-chained logs, prompt-injection tests, and regression linting.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the lab is built \"with ... hash-chained logs\".",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "interactive-contradiction-resolution-lab",
+   "relation": "uses",
+   "target": "prompt-injection tests",
+   "quote": "Notes on: GitHub - cameraphp/interactive-contradiction-resolution-lab: A deterministic laboratory for detecting, classifying, and resolving contradictions in LLM-maintained knowledge bases, with human approval gates, auditable diffs, hash-chained logs, prompt-injection tests, and regression linting.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the lab is built \"with ... prompt-injection tests\".",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "interactive-contradiction-resolution-lab",
+   "relation": "uses",
+   "target": "regression linting",
+   "quote": "Notes on: GitHub - cameraphp/interactive-contradiction-resolution-lab: A deterministic laboratory for detecting, classifying, and resolving contradictions in LLM-maintained knowledge bases, with human approval gates, auditable diffs, hash-chained logs, prompt-injection tests, and regression linting.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the lab is built \"with ... regression linting\".",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "human gate",
+   "relation": "depends_on",
+   "target": "exact diff",
+   "quote": "Approval is a human gate on the exact diff.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states approval is a human gate on the exact diff."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

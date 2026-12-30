@@ -68598,6 +68598,102 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "interactive-contradiction-resolution-lab": {
+   "name": "interactive-contradiction-resolution-lab",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "auditable-diffs": {
+   "name": "auditable diffs",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hash-chained-logs": {
+   "name": "hash-chained logs",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "prompt-injection-tests": {
+   "name": "prompt-injection tests",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "regression-linting": {
+   "name": "regression linting",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "exact-diff": {
+   "name": "exact diff",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "conflict-confidence": {
+   "name": "conflict confidence",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ord-1": {
+   "name": "ORD-1",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "three-tier-classification": {
+   "name": "three-tier classification",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "diff-hash": {
+   "name": "diff hash",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "contradiction-lab": {
+   "name": "contradiction lab",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mira": {
+   "name": "Mira",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "auto-apply": {
+   "name": "auto-apply",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "contradiction-queue": {
+   "name": "contradiction queue",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "head-hash": {
+   "name": "head hash",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "regression-lint": {
+   "name": "regression lint",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -106823,6 +106919,76 @@
    "string": 0.759,
    "cosine": 0.835,
    "note": "safety-critical-sufficiency-gates-are-proved-by-refusal-behavior-not-citations",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "hash-chained logs",
+   "b": "hash-chained audit log",
+   "b_id": "hash-chained-audit-log",
+   "string": 0.842,
+   "cosine": 0.914,
+   "note": "notes-on-github-cameraphp-interactive-contradiction-resolution-lab-a-deterministic-laboratory-for",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "prompt-injection tests",
+   "b": "prompt-injection",
+   "b_id": "prompt-injection",
+   "string": 0.865,
+   "cosine": 0.924,
+   "note": "notes-on-github-cameraphp-interactive-contradiction-resolution-lab-a-deterministic-laboratory-for",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "regression linting",
+   "b": "regression linking",
+   "b_id": "regression-linking",
+   "string": 0.944,
+   "cosine": 0.766,
+   "note": "notes-on-github-cameraphp-interactive-contradiction-resolution-lab-a-deterministic-laboratory-for",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "three-tier classification",
+   "b": "three-stage classification pipeline",
+   "b_id": "three-stage-classification-pipeline",
+   "string": 0.902,
+   "cosine": 0.771,
+   "note": "notes-on-github-cameraphp-interactive-contradiction-resolution-lab-a-deterministic-laboratory-for",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "auto-apply",
+   "b": "auto-approval",
+   "b_id": "auto-approval",
+   "string": 0.783,
+   "cosine": 0.814,
+   "note": "unresolved-wiki-contradictions-close-through-exact-human-approved-diffs-and-regression",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "contradiction queue",
+   "b": "contradictions",
+   "b_id": "contradictions",
+   "string": 0.812,
+   "cosine": 0.848,
+   "note": "unresolved-wiki-contradictions-close-through-exact-human-approved-diffs-and-regression",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "regression lint",
+   "b": "regression linting",
+   "b_id": "regression-linting",
+   "string": 0.909,
+   "cosine": 0.907,
+   "note": "unresolved-wiki-contradictions-close-through-exact-human-approved-diffs-and-regression",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

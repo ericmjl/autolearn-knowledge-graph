@@ -1,0 +1,46 @@
+{
+ "note": "unresolved-wiki-contradictions-close-through-exact-human-approved-diffs-and-regression",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 969,
+ "completion_tokens": 789,
+ "reasoning_tokens": 608,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.9,
+ "completion_tokens_all": 789,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "contradiction lab",
+   "relation": "uses",
+   "target": "diff hash",
+   "verdict": "supported",
+   "reason": "Quote says the lab's reviewer quotes hex characters of the diff hash."
+  },
+  {
+   "id": 1,
+   "source": "contradiction queue",
+   "relation": "part_of",
+   "target": "weekly review",
+   "verdict": "supported",
+   "reason": "\"Wire the contradiction queue into the weekly review\" integrates queue into review."
+  },
+  {
+   "id": 2,
+   "source": "Mira",
+   "relation": "depends_on",
+   "target": "human review",
+   "verdict": "supported",
+   "reason": "Mira's reviewer authorization routes to human review rather than auto-apply."
+  },
+  {
+   "id": 3,
+   "source": "Mira",
+   "relation": "contrasts_with",
+   "target": "auto-apply",
+   "verdict": "co_mention",
+   "reason": "Quote contrasts human review with auto-apply, not Mira with auto-apply."
+  }
+ ]
+}

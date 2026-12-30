@@ -12575,19 +12575,21 @@
    "verifier_reason": "Passage describes artifacts that let a reviewer verify a result from autonomous research agents, lagging behind code release."
   },
   "audit-chain": {
+   "candidate": "Audit chain is an append-only, hash-chained record that is unreachable from the agent's write path and stored off the wiki itself.",
    "evidence_quote": "An agent's audit chain must be append-only, hash-chained, and unreachable from the agent's write path.",
-   "generated_at": "2026-12-30T04:47:15-05:00",
-   "input_hash": "b58bd592142cc475",
+   "generated_at": "2026-12-30T10:46:47-05:00",
+   "input_hash": "e2744291e0e19974",
    "model": "inkling-2-mini",
    "name": "audit chain",
    "prompt_version": "d4",
    "source_notes": [
-    "an-agent-s-audit-chain-must-be-append-only-hash-chained-and-agent-unreachable"
+    "an-agent-s-audit-chain-must-be-append-only-hash-chained-and-agent-unreachable",
+    "unresolved-wiki-contradictions-close-through-exact-human-approved-diffs-and-regression"
    ],
-   "text": "An audit chain is an agent's record that must be append-only, hash-chained, and unreachable from the agent's write path.",
+   "text": "",
    "type": "Concept",
-   "verdict": "supported",
-   "verifier_reason": "Passage states verbatim that an agent's audit chain must be append-only, hash-chained, and unreachable from the agent's write path."
+   "verdict": "rule_rejected",
+   "verifier_reason": "rule: talks about the notes instead of the entity; verifier: Passages state it must be append-only, hash-chained, unreachable from the agent's write path, and stored off the wiki."
   },
   "audit-context": {
    "evidence_quote": "the audit context carries the trace identifier and the delegation chain across every hop",
@@ -12757,6 +12759,20 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states auditability requires linking intent, delegation, authorization, and execution into verifiable records."
+  },
+  "auditable-diffs": {
+   "generated_at": "2026-12-30T10:47:12-05:00",
+   "input_hash": "3179d24e23043293",
+   "model": "inkling-2-mini",
+   "name": "auditable diffs",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-cameraphp-interactive-contradiction-resolution-lab-a-deterministic-laboratory-for"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "auditbench": {
    "evidence_quote": "IAs reach 59% investigator-agent success on AuditBench",
@@ -13383,6 +13399,20 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage identifies authorship signal as a scoring-prompt cue tied to judge bias and says to strip it."
+  },
+  "auto-apply": {
+   "generated_at": "2026-12-30T10:47:12-05:00",
+   "input_hash": "ca66d556fe08cb86",
+   "model": "inkling-2-mini",
+   "name": "auto-apply",
+   "prompt_version": "d4",
+   "source_notes": [
+    "unresolved-wiki-contradictions-close-through-exact-human-approved-diffs-and-regression"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "auto-approval": {
    "generated_at": "2026-12-30T04:49:23-05:00",
@@ -23076,6 +23106,20 @@
    "verdict": "supported",
    "verifier_reason": "Passages report catch rate next to AUROC, at fixed false-alarm levels, measuring fraction of true/attack cases caught by monitors or probes."
   },
+  "catching-a-silent-model-change-with-a-canary-probe-in-your-harness": {
+   "generated_at": "2026-12-30T10:47:12-05:00",
+   "input_hash": "0dad87ea36d70d36",
+   "model": "inkling-2-mini",
+   "name": "Catching a silent model change with a canary probe in your harness",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-token-canary-catches-silent-model-change-before-accuracy-does"
+   ],
+   "text": "",
+   "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "categorical-kl-divergence": {
    "evidence_quote": "tool-selection distribution tracked via categorical KL divergence weekly",
    "generated_at": "2026-12-09T04:27:50-05:00",
@@ -23121,6 +23165,65 @@
    "verdict": "supported",
    "verifier_reason": "Passage defines Category D exactly as common in real traffic but absent from suite, old cases, uncovered new features."
   },
+  "category-mix-psi": {
+   "evidence_quote": "reports category-mix PSI (over 0.2 is meaningful)",
+   "generated_at": "2026-12-30T10:47:25-05:00",
+   "input_hash": "ee5efa3874f64c92",
+   "model": "inkling-2-mini",
+   "name": "category-mix PSI",
+   "prompt_version": "d4",
+   "source_notes": [
+    "two-versioned-baselines-refreshed-monthly-keep-the-nightly-replay-honest"
+   ],
+   "text": "Category-mix PSI is a metric reported from the day's envelopes that measures category-mix drift; a value over 0.2 is meaningful and triggers a warning.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage says the input half reads the day's envelopes and reports category-mix PSI, with over 0.2 meaningful and warning."
+  },
+  "category-psi": {
+   "candidate": "Category PSI is a metric used to flag drift; a value over 0.2 triggers a warning.",
+   "evidence_quote": "category PSI over 0.2",
+   "generated_at": "2026-12-30T10:47:25-05:00",
+   "input_hash": "fe24d67a021c0b88",
+   "model": "inkling-2-mini",
+   "name": "category PSI",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-monitoring-a-bedrock-pilot-in-production"
+   ],
+   "text": "",
+   "type": "Metric",
+   "verdict": "unsupported",
+   "verifier_reason": "Passage only lists category PSI over 0.2 as a warning condition; it does not say it measures or flags drift."
+  },
+  "causal-attention": {
+   "generated_at": "2026-12-30T10:47:25-05:00",
+   "input_hash": "d5647a2180e9e0b1",
+   "model": "inkling-2-mini",
+   "name": "causal attention",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-adaptive-parallel-reasoning-the-next-paradigm-in-efficient-inference-scaling"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "causal-graph": {
+   "generated_at": "2026-12-30T10:47:25-05:00",
+   "input_hash": "16c221ca0afda087",
+   "model": "inkling-2-mini",
+   "name": "causal graph",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-cord-generalizable-cooperation-via-role-diversity"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "causal-judge-evaluation": {
    "evidence_quote": "Causal Judge Evaluation (CJE) reframes LLM-as-judge evaluation as calibrated surrogate estimation",
    "generated_at": "2026-12-30T08:44:14-05:00",
@@ -23136,6 +23239,20 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages describe calibration of judge scores to oracle labels on a small slice, applied to new policies."
+  },
+  "causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems": {
+   "generated_at": "2026-12-30T10:47:52-05:00",
+   "input_hash": "d8c8d8f904965a56",
+   "model": "inkling-2-mini",
+   "name": "Causal Judge Evaluation: Calibrated Surrogate Metrics for LLM Systems",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems"
+   ],
+   "text": "",
+   "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "causal-minimal-tool-filtering": {
    "evidence_quote": "causal minimal tool filtering cuts visible tools from 100 to 1 per step",
@@ -23153,6 +23270,50 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe it cutting visible tools to the minimal next-step frontier before the readout layer, ~90% lower token usage, matching strongest causal baseline."
   },
+  "causal-order": {
+   "generated_at": "2026-12-30T10:47:52-05:00",
+   "input_hash": "869f6070caba96bf",
+   "model": "inkling-2-mini",
+   "name": "causal order",
+   "prompt_version": "d4",
+   "source_notes": [
+    "replay-scales-by-recording-nondeterminism-and-causal-order"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "causal-ordering": {
+   "evidence_quote": "Concurrency needs causal ordering, not wall-clock order.",
+   "generated_at": "2026-12-30T10:47:52-05:00",
+   "input_hash": "9b9191d3c012085e",
+   "model": "inkling-2-mini",
+   "name": "causal ordering",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-deterministic-replay-for-nondeterministic-ai-agents"
+   ],
+   "text": "Causal ordering is the ordering of events by branch identifier and causal parents, used to replay dependency order rather than wall-clock order.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it as ordering events by branch identifier and causal parents to replay dependency order rather than wall-clock order."
+  },
+  "causal-rmgi": {
+   "evidence_quote": "Causal RMGI uses Granger causality and PELT detects behavioral changepoints.",
+   "generated_at": "2026-12-30T10:47:52-05:00",
+   "input_hash": "22a096c3e59a2acc",
+   "model": "inkling-2-mini",
+   "name": "Causal RMGI",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-aerosta-rewardhackwatch-runtime-detector-for-reward-hacking-and-misalignment-in"
+   ],
+   "text": "Causal RMGI is a metric that uses Granger causality; PELT detects behavioral changepoints.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage places Causal RMGI in the metric/tracking layer and states it uses Granger causality, with PELT detecting behavioral changepoints."
+  },
   "causal-sensitivity": {
    "evidence_quote": "mistake injection drops Gemini-2.5-Flash accuracy from 78.1% to 28.0% (64.1% causal sensitivity)",
    "generated_at": "2026-12-04T16:35:24-05:00",
@@ -23167,6 +23328,21 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passage defines it via mistake injection dropping accuracy (78.1% to 28.0%, 64.1% sensitivity)."
+  },
+  "causalrm": {
+   "evidence_quote": "use CausalRM to partition the reward model's latent space into causal factors and non-causal confounders via factored causal representation learning",
+   "generated_at": "2026-12-30T10:48:12-05:00",
+   "input_hash": "b10dd6a38a041600",
+   "model": "inkling-2-mini",
+   "name": "CausalRM",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-reward-hacking-in-the-era-of-large-models-mechanisms-emergent-misalignment-challenges"
+   ],
+   "text": "CausalRM is a method that partitions a reward model's latent space into causal factors and non-causal confounders via factored causal representation learning, quarantining the dimensions that drive reward hacking.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states CausalRM partitions reward model latent space into causal factors and non-causal confounders via factored causal representation learning, quarantining reward-hacking dimensions."
   },
   "cause-x-scope": {
    "evidence_quote": "a two-axis failure framework (cause x scope) that separates retryable failures from terminal ones",
@@ -23214,6 +23390,51 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages describe decomposition into context-implied and parametric answers, conflict isolation/resolution, and trace perturbation to test load-bearing resolution."
+  },
+  "ceiling": {
+   "evidence_quote": "the 90th-percentile observation sets the soft limit, the 99th percentile sets the hard stop",
+   "generated_at": "2026-12-30T10:48:12-05:00",
+   "input_hash": "5327ec174128b839",
+   "model": "inkling-2-mini",
+   "name": "ceiling",
+   "prompt_version": "d4",
+   "source_notes": [
+    "pre-execution-budget-ceilings-not-dashboards-stop-agent-spend-at-the-wall"
+   ],
+   "text": "A ceiling is a measured token-consumption limit for agent spend: the 90th-percentile baseline sets the soft limit, the 99th percentile sets the hard stop, and the ceilings adjust after enforcement events.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines ceiling via measured baseline token consumption, 90th percentile soft limit, 99th percentile hard stop, and adjustment after enforcement events."
+  },
+  "ceiling-compression": {
+   "evidence_quote": "unanchored Likert scales produce high means, narrow spreads, and ambiguous differences, with ceiling compression",
+   "generated_at": "2026-12-30T10:48:12-05:00",
+   "input_hash": "2ab98eff1e7dcf46",
+   "model": "inkling-2-mini",
+   "name": "ceiling compression",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-anchored-rubrics-calibrated-scoring-scales-for-llm-evaluation-wiki"
+   ],
+   "text": "Ceiling compression is the collapse of a scoring scale's usable range when means cluster near the top, making cell differences hard to interpret.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage links ceiling compression to high means clustered near top and ambiguous/hard-to-interpret cell differences."
+  },
+  "ceiling-state": {
+   "evidence_quote": "Ceiling state must live in operator-controlled memory.",
+   "generated_at": "2026-12-30T10:48:12-05:00",
+   "input_hash": "1d81f288266f5c8a",
+   "model": "inkling-2-mini",
+   "name": "ceiling state",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-designing-spend-guardrails-for-agents-that-amplify-token-usage-openagent-mom"
+   ],
+   "text": "Ceiling state is the tracked budget consumption for an agent's spend guardrails, kept in operator-controlled memory rather than in-context so a prompt-injected response cannot disable the guardrail.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says ceiling state tracks budget consumption, must live in operator-controlled memory not in-context, to prevent prompt-injected responses disabling guardrails."
   },
   "central-dashboard": {
    "evidence_quote": "recall at each threshold is tracked on a central dashboard",
@@ -23337,6 +23558,51 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes centralized systems with an orchestrator acting as validation bottleneck, containing error amplification to 4.4x."
   },
+  "centroid-cosine": {
+   "evidence_quote": "centroid cosine separates the reverse",
+   "generated_at": "2026-12-30T10:48:39-05:00",
+   "input_hash": "0251d11717893f72",
+   "model": "inkling-2-mini",
+   "name": "centroid cosine",
+   "prompt_version": "d4",
+   "source_notes": [
+    "drift-thresholds-route-the-shadow-set-intake"
+   ],
+   "text": "Centroid cosine is a method that separates input-side change from model-side change by showing that the questions changed.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states centroid cosine separates the reverse of canary replay, showing the questions changed (input-side change)."
+  },
+  "centroid-distance": {
+   "evidence_quote": "measure centroid distance and overlap",
+   "generated_at": "2026-12-30T10:48:39-05:00",
+   "input_hash": "0aca2cdbea548287",
+   "model": "inkling-2-mini",
+   "name": "centroid distance",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it"
+   ],
+   "text": "Centroid distance is a metric that measures semantic distance between recent production queries and eval cases embedded in the same space, as an early-warning signal.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage says embed recent production queries and eval cases in same space and measure centroid distance as early-warning signal."
+  },
+  "certification-tier": {
+   "evidence_quote": "drops a score below certification tier",
+   "generated_at": "2026-12-30T10:48:39-05:00",
+   "input_hash": "cb7b5a2208e7d110",
+   "model": "inkling-2-mini",
+   "name": "certification tier",
+   "prompt_version": "d4",
+   "source_notes": [
+    "fresh-calibration-comes-from-decay-and-delta-analysis-not-static-thresholds"
+   ],
+   "text": "Certification tier is the score threshold that a decaying evaluation score can fall below.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says decaying scores can drop below certification tier, implying it is a score threshold."
+  },
   "cged": {
    "evidence_quote": "consensus-guided expert decision (CGED) to pick the final answer",
    "generated_at": "2026-12-04T13:43:18-05:00",
@@ -23352,6 +23618,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly defines CGED as consensus-guided expert decision used to pick the final answer."
   },
+  "chae-et-al.": {
+   "generated_at": "2026-12-30T10:48:39-05:00",
+   "input_hash": "66797d3f6f4f9424",
+   "model": "inkling-2-mini",
+   "name": "Chae et al.",
+   "prompt_version": "d4",
+   "source_notes": [
+    "self-preference-disappears-once-selection-quality-and-judge-severity-are-controlled"
+   ],
+   "text": "",
+   "type": "Person",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "chain-effect": {
    "generated_at": "2026-12-04T23:32:22-05:00",
    "input_hash": "0d6901fb5e72a40b",
@@ -23365,6 +23645,51 @@
    "type": "Metric",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "chain-fork": {
+   "evidence_quote": "the chain fork is the most common implementation bug",
+   "generated_at": "2026-12-30T10:49:13-05:00",
+   "input_hash": "b763a42befbf4596",
+   "model": "inkling-2-mini",
+   "name": "chain fork",
+   "prompt_version": "d4",
+   "source_notes": [
+    "hash-chained-audit-chains-fork-under-concurrent-writers-per-stream-locks-and-signed"
+   ],
+   "text": "A chain fork is an implementation bug in audit chains, the most common one, where a chain forks silently and proves nothing.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies the chain fork as the most common implementation bug, where a silently forking chain proves nothing."
+  },
+  "chain-length": {
+   "evidence_quote": "chain length as a proxy for longer-horizon behavior",
+   "generated_at": "2026-12-30T10:49:13-05:00",
+   "input_hash": "11cf1978c3024a5c",
+   "model": "inkling-2-mini",
+   "name": "chain length",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-reward-hacking-benchmark-measuring-exploits-in-llm-agents-with-tool-use"
+   ],
+   "text": "Chain length is a proxy for longer-horizon behavior in chained task regimes.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states chain length is a proxy for longer-horizon behavior in chained task regimes."
+  },
+  "chain-level-re-checks": {
+   "evidence_quote": "chain-level re-checks belong before any KG-RAG answer is trusted",
+   "generated_at": "2026-12-30T10:49:13-05:00",
+   "input_hash": "a2608884fb4da4ef",
+   "model": "inkling-2-mini",
+   "name": "chain-level re-checks",
+   "prompt_version": "d4",
+   "source_notes": [
+    "perturbation-triples-let-stealthy-attacks-degrade-kg-rag-by-minimal-edits"
+   ],
+   "text": "Chain-level re-checks are checks that belong before any KG-RAG answer is trusted.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says chain-level re-checks belong before any KG-RAG answer is trusted."
   },
   "chain-of-custody-fracture": {
    "evidence_quote": "The drift behind that ceiling is chain-of-custody fracture, not hallucination.",
@@ -23415,6 +23740,36 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage explicitly states chain-of-thought prompting elicits intermediate reasoning steps that help large models on complex reasoning."
+  },
+  "chain-of-thought-decoding": {
+   "evidence_quote": "chain-of-thought decoding compounds early token choices into a single path",
+   "generated_at": "2026-12-30T10:49:13-05:00",
+   "input_hash": "b6fec864a3faf79e",
+   "model": "inkling-2-mini",
+   "name": "chain-of-thought decoding",
+   "prompt_version": "d4",
+   "source_notes": [
+    "judge-variance-is-a-named-component-budget-problem-not-a-temperature-problem"
+   ],
+   "text": "Chain-of-thought decoding is a decoding approach that compounds early token choices into a single path.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states chain-of-thought decoding compounds early token choices into a single path."
+  },
+  "chain-of-thought-faithfulness": {
+   "evidence_quote": "Chain-of-thought faithfulness is low and saturates, so real-time monitors reading the trace cannot certify honest behavior.",
+   "generated_at": "2026-12-30T10:49:31-05:00",
+   "input_hash": "ae5a567ab79bb11f",
+   "model": "inkling-2-mini",
+   "name": "Chain-of-thought faithfulness",
+   "prompt_version": "d4",
+   "source_notes": [
+    "chain-of-thought-faithfulness-saturates-low-so-traces-cannot-certify-honesty"
+   ],
+   "text": "Chain-of-thought faithfulness is the property of a model's trace that is low and saturates, so real-time monitors reading the trace cannot certify honest behavior.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it is low and saturates, so monitors reading the trace cannot certify honest behavior."
   },
   "chain-of-thought-monitoring": {
    "evidence_quote": "a plain LLM monitor given the reasoning trace flags exploits that actions alone would not reveal",
@@ -23487,6 +23842,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states the paper shows chain-of-thought generation significantly improves LLMs on arithmetic, commonsense, and symbolic reasoning."
   },
+  "chain-of-thought-reading": {
+   "evidence_quote": "Chain-of-thought reading is one signal among several, and the human-review gate after flagging stays harder to interfere with",
+   "generated_at": "2026-12-30T10:49:31-05:00",
+   "input_hash": "c46a8755eee07221",
+   "model": "inkling-2-mini",
+   "name": "Chain-of-thought reading",
+   "prompt_version": "d4",
+   "source_notes": [
+    "evidence-trails-not-single-sentence-verdicts-catch-deceptive-agents"
+   ],
+   "text": "Chain-of-thought reading is one signal among several in a layered, evidence-anchored posture, used alongside a human-review gate after flagging.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says it is one signal among several in a layered, evidence-anchored posture, alongside a human-review gate after flagging."
+  },
   "chain-of-thought-reasoning": {
    "generated_at": "2026-12-28T06:46:07-05:00",
    "input_hash": "08349ea7423ae67b",
@@ -23502,6 +23872,21 @@
    "type": "Method",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "chain-of-thought-trace-comparison": {
+   "evidence_quote": "chain-of-thought trace comparison reaches F1 0.65",
+   "generated_at": "2026-12-30T10:49:31-05:00",
+   "input_hash": "2f34d420202966f8",
+   "model": "inkling-2-mini",
+   "name": "Chain-of-thought trace comparison",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-beyond-surface-level-similarity-hierarchical-contamination-detection-for-synthetic"
+   ],
+   "text": "Chain-of-thought trace comparison is a method for detecting reasoning-pattern contamination, reaching F1 0.65.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage places it in reasoning-pattern contamination detection, reaching F1 0.65."
   },
   "chain-of-thought-transcripts": {
    "generated_at": "2026-12-06T02:35:59-05:00",
@@ -23675,6 +24060,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage defines it as the mechanism in Cohen's kappa, with p_e a function of label marginals."
+  },
+  "change-data-capture": {
+   "evidence_quote": "Change Data Capture routes creation/update events into a stream processor within milliseconds",
+   "generated_at": "2026-12-30T10:49:31-05:00",
+   "input_hash": "60fecd1db43a4881",
+   "model": "inkling-2-mini",
+   "name": "Change Data Capture",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-documentation-freshness-signals-for-ai-retrieval-systems"
+   ],
+   "text": "Change Data Capture routes creation/update events into a stream processor within milliseconds, keeping embeddings current in streaming RAG.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says CDC routes creation/update events into a stream processor within milliseconds, keeping embeddings current in streaming RAG."
   },
   "change-events": {
    "evidence_quote": "Recalibration runs on change events and drift alarms.",
@@ -42259,6 +42659,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly states the check drops decimals before comparing values."
   },
+  "exact-diff": {
+   "evidence_quote": "Every resolution is an exact diff, never a delete.",
+   "generated_at": "2026-12-30T10:46:47-05:00",
+   "input_hash": "9f610e58fc5e552e",
+   "model": "inkling-2-mini",
+   "name": "exact diff",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-cameraphp-interactive-contradiction-resolution-lab-a-deterministic-laboratory-for",
+    "unresolved-wiki-contradictions-close-through-exact-human-approved-diffs-and-regression"
+   ],
+   "text": "Exact diff is a precise, hash-checked change proposed for a resolution, never a delete, that a human approves before apply.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages say resolutions are exact diffs, never deletes, with diff hash, human approval, and byte-identical re-derivation before apply."
+  },
   "exact-entity-task-success": {
    "candidate": "Exact-entity task success is a metric used to measure the wiki's ceiling on exact-entity tasks.",
    "evidence_quote": "Measure the wiki's ceiling on exact-entity task success",
@@ -55601,6 +56017,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe human approval tied to a named owner, required for promotion and threshold adjustments."
   },
+  "human-approval-gates": {
+   "evidence_quote": "Action-layer monitoring and human approval gates close the trifecta circuit that prompt-layer guardrails leave open.",
+   "generated_at": "2026-12-30T10:46:47-05:00",
+   "input_hash": "aa5383daa1f8c155",
+   "model": "inkling-2-mini",
+   "name": "human approval gates",
+   "prompt_version": "d4",
+   "source_notes": [
+    "action-layer-monitoring-and-human-gates-close-the-trifecta-circuit",
+    "notes-on-github-cameraphp-interactive-contradiction-resolution-lab-a-deterministic-laboratory-for"
+   ],
+   "text": "Human approval gates are checkpoints where a person approves actions, helping close the trifecta circuit that prompt-layer guardrails leave open.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages link human approval gates to closing the trifecta circuit left open by prompt-layer guardrails."
+  },
   "human-audit-agreement": {
    "evidence_quote": "human-audit agreement is the only signal that measures correctness rather than change",
    "generated_at": "2026-12-05T12:37:08-05:00",
@@ -55697,19 +56129,20 @@
   },
   "human-gate": {
    "evidence_quote": "keep a human gate in front of irreversible actions",
-   "generated_at": "2026-12-29T11:48:46-05:00",
-   "input_hash": "5b058072691f382b",
+   "generated_at": "2026-12-30T10:46:47-05:00",
+   "input_hash": "8b7861f7dca81d44",
    "model": "inkling-2-mini",
    "name": "Human gate",
    "prompt_version": "d4",
    "source_notes": [
     "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded",
-    "evidence-trails-not-single-sentence-verdicts-catch-deceptive-agents"
+    "evidence-trails-not-single-sentence-verdicts-catch-deceptive-agents",
+    "notes-on-github-cameraphp-interactive-contradiction-resolution-lab-a-deterministic-laboratory-for"
    ],
-   "text": "A human gate is a human review checkpoint kept in front of actions, especially irreversible ones, whose value depends on the reviewer actually checking.",
+   "text": "Human gate is a checkpoint where a person reviews and approves an action or exact diff before it is applied, especially for irreversible actions.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe a human review gate in front of actions, especially irreversible ones, whose value depends on the reviewer actually checking."
+   "verifier_reason": "Passages describe a human gate on exact diffs/actions, kept in front of irreversible actions, with reviewer checking before application."
   },
   "human-gold-set": {
    "evidence_quote": "The operating floor is 85-90% agreement with a human gold set.",
@@ -115718,6 +116151,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages state weekly retraining cycles on H200 GPUs with caching rerunning only affected steps, keeping the model aligned with the world it serves."
   },
+  "weekly-review": {
+   "evidence_quote": "A cheap live judge turns weekly review into continuous coverage",
+   "generated_at": "2026-12-30T10:47:12-05:00",
+   "input_hash": "26643de751bf75e1",
+   "model": "inkling-2-mini",
+   "name": "weekly review",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-cheap-live-judge-turns-weekly-review-into-continuous-coverage",
+    "unresolved-wiki-contradictions-close-through-exact-human-approved-diffs-and-regression"
+   ],
+   "text": "Weekly review is a review step in an LLM wiki workflow that can be wired to a contradiction queue and, with a cheap live judge, becomes continuous coverage.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe weekly review as an LLM wiki step wired to a contradiction queue and made continuous by a cheap live judge."
+  },
   "weekly-strata": {
    "evidence_quote": "Pull traces in weekly strata, sample within each week proportionally, and oversample rare classes",
    "generated_at": "2026-12-04T23:43:35-05:00",
@@ -117412,5 +117861,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-30T09:49:49-05:00"
+ "updated_at": "2026-12-30T10:49:56-05:00"
 }

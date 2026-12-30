@@ -1,0 +1,118 @@
+{
+ "note": "unresolved-wiki-contradictions-close-through-exact-human-approved-diffs-and-regression",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "04c45c78df7fab8f",
+ "extracted_at": "2026-12-30T10:15:03-05:00",
+ "prompt_tokens": 1671,
+ "completion_tokens": 6993,
+ "reasoning_tokens": 6323,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 277.8,
+ "completion_tokens_all": 18993,
+ "entities": [
+  {
+   "name": "exact diff",
+   "type": "Concept",
+   "quote": "It closes through an exact diff that a human approves"
+  },
+  {
+   "name": "diff hash",
+   "type": "Concept",
+   "quote": "an exact diff and a diff hash"
+  },
+  {
+   "name": "contradiction lab",
+   "type": "Tool",
+   "quote": "The human gate in the contradiction lab makes that split concrete"
+  },
+  {
+   "name": "Mira",
+   "type": "Person",
+   "quote": "Mira's reviewer authorization"
+  },
+  {
+   "name": "auto-apply",
+   "type": "Concept",
+   "quote": "rather than auto-apply"
+  },
+  {
+   "name": "human review",
+   "type": "Concept",
+   "quote": "route to human review"
+  },
+  {
+   "name": "weekly review",
+   "type": "Method",
+   "quote": "Wire the contradiction queue into the weekly review"
+  },
+  {
+   "name": "contradiction queue",
+   "type": "Concept",
+   "quote": "Wire the contradiction queue into the weekly review"
+  },
+  {
+   "name": "audit chain",
+   "type": "Concept",
+   "quote": "with the audit chain and the head hash stored off the wiki itself"
+  },
+  {
+   "name": "head hash",
+   "type": "Concept",
+   "quote": "with the audit chain and the head hash stored off the wiki itself"
+  },
+  {
+   "name": "regression lint",
+   "type": "Method",
+   "quote": "and a regression lint that catches anything new"
+  }
+ ],
+ "relations": [
+  {
+   "source": "contradiction lab",
+   "relation": "uses",
+   "target": "diff hash",
+   "quote": "The human gate in the contradiction lab makes that split concrete: the reviewer quotes at least 12 hex characters of the diff hash and gives a reason",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the lab's reviewer quotes hex characters of the diff hash.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "contradiction queue",
+   "relation": "part_of",
+   "target": "weekly review",
+   "quote": "Wire the contradiction queue into the weekly review: detect typed findings",
+   "verifier": "supported",
+   "verifier_reason": "\"Wire the contradiction queue into the weekly review\" integrates queue into review."
+  },
+  {
+   "source": "Mira",
+   "relation": "depends_on",
+   "target": "human review",
+   "quote": "so Mira's reviewer authorization and the Atlas lifecycle route to human review rather than auto-apply.",
+   "verifier": "supported",
+   "verifier_reason": "Mira's reviewer authorization routes to human review rather than auto-apply."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Mira",
+   "relation": "contrasts_with",
+   "target": "auto-apply",
+   "quote": "so Mira's reviewer authorization and the Atlas lifecycle route to human review rather than auto-apply.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote contrasts human review with auto-apply, not Mira with auto-apply."
+  }
+ ]
+}
