@@ -1238,6 +1238,13 @@
   "publication": "AgentField",
   "date": "2026-11-21"
  },
+ "citations-were-not-enough-for-safety-critical-requirements-rag-konstantin-tarandevich": {
+  "title": "Citations Were Not Enough for Safety-Critical Requirements RAG | Konstantin Tarandevich",
+  "url": "https://site.tarandevich.org/blog/citations-were-not-enough-safety-critical-requirements-rag/",
+  "authors": "Konstantin Tarandevich",
+  "publication": "Konstantin Tarandevich",
+  "date": "2026-06-15"
+ },
  "classifier-context-rot-monitor-performance-degrades-with-context-length": {
   "title": "Classifier Context Rot: Monitor Performance Degrades with Context Length",
   "url": "https://theweatherreport.ai/posts/classifier-context-rot/",
