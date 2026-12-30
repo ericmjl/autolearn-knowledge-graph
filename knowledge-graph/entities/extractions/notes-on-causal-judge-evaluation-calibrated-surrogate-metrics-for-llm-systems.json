@@ -1,0 +1,187 @@
+{
+ "note": "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "83dc901f28d222b7",
+ "extracted_at": "2026-12-30T07:21:10-05:00",
+ "seconds": 674.8,
+ "chunks": 4,
+ "chunk_errors": [
+  {
+   "chunk": 2,
+   "error": "Expecting value: line 1 column 1 (char 0)"
+  }
+ ],
+ "completion_tokens_all": 30478,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Causal Judge Evaluation",
+   "type": "Concept",
+   "quote": "Notes on: Causal Judge Evaluation: Calibrated Surrogate Metrics for LLM Systems"
+  },
+  {
+   "name": "Calibrated Surrogate Metrics",
+   "type": "Concept",
+   "quote": "Notes on: Causal Judge Evaluation: Calibrated Surrogate Metrics for LLM Systems"
+  },
+  {
+   "name": "Causal Judge Evaluation: Calibrated Surrogate Metrics for LLM Systems",
+   "type": "Paper",
+   "quote": "# Notes on: Causal Judge Evaluation: Calibrated Surrogate Metrics for LLM Systems"
+  },
+  {
+   "name": "LLM-as-judge evaluation",
+   "type": "Concept",
+   "quote": "Causal Judge Evaluation (CJE) reframes LLM-as-judge evaluation as calibrated surrogate estimation"
+  },
+  {
+   "name": "calibrated surrogate estimation",
+   "type": "Concept",
+   "quote": "Causal Judge Evaluation (CJE) reframes LLM-as-judge evaluation as calibrated surrogate estimation"
+  },
+  {
+   "name": "Direct evaluation",
+   "type": "Method",
+   "quote": "calibration plus Direct evaluation achieves 99% pairwise ranking accuracy"
+  },
+  {
+   "name": "pairwise ranking accuracy",
+   "type": "Metric",
+   "quote": "calibration plus Direct evaluation achieves 99% pairwise ranking accuracy"
+  },
+  {
+   "name": "bootstrap with bias correction",
+   "type": "Method",
+   "quote": "bootstrap with bias correction reaches ~95%"
+  },
+  {
+   "name": "coverage",
+   "type": "Metric",
+   "quote": "naive confidence intervals on uncalibrated scores achieve 0% coverage while bootstrap with bias correction reaches ~95%"
+  },
+  {
+   "name": "importance-weighted OPE",
+   "type": "Method",
+   "quote": "importance-weighted OPE fails even after weight stabilization lifts ESS above 80%"
+  },
+  {
+   "name": "ESS",
+   "type": "Metric",
+   "quote": "importance-weighted OPE fails even after weight stabilization lifts ESS above 80%"
+  },
+  {
+   "name": "Direct mode",
+   "type": "Method",
+   "quote": "recommends Direct mode plus a TTC >= 0.70 gate for logged data"
+  },
+  {
+   "name": "TTC",
+   "type": "Metric",
+   "quote": "recommends Direct mode plus a TTC >= 0.70 gate for logged data"
+  },
+  {
+   "name": "mean-preserving calibrator",
+   "type": "Method",
+   "quote": "a small oracle-labeled slice trains a mean-preserving calibrator"
+  },
+  {
+   "name": "square-root law",
+   "type": "Concept",
+   "quote": "The optimal ratio of oracle labels m to judge scores n follows a closed-form square-root law from costs and variances"
+  },
+  {
+   "name": "teacher forcing",
+   "type": "Method",
+   "quote": "Teacher forcing is unreliable and rarely supported by providers."
+  },
+  {
+   "name": "raw ESS",
+   "type": "Metric",
+   "quote": "raw ESS is 26% rather than the theoretical 100%"
+  },
+  {
+   "name": "clone policy",
+   "type": "Concept",
+   "quote": "Even for a clone policy (identical to logger), raw ESS is 26% rather than the theoretical 100%"
+  },
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "major closed-source providers (OpenAI, Anthropic, Google) do not support teacher forcing for chat models"
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "major closed-source providers (OpenAI, Anthropic, Google) do not support teacher forcing for chat models"
+  },
+  {
+   "name": "Google",
+   "type": "Organization",
+   "quote": "major closed-source providers (OpenAI, Anthropic, Google) do not support teacher forcing for chat models"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Causal Judge Evaluation",
+   "relation": "uses",
+   "target": "calibrated surrogate estimation",
+   "quote": "Causal Judge Evaluation (CJE) reframes LLM-as-judge evaluation as calibrated surrogate estimation",
+   "verifier": "supported",
+   "verifier_reason": "Quote says CJE reframes evaluation as calibrated surrogate estimation.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Direct evaluation",
+   "relation": "measured_by",
+   "target": "pairwise ranking accuracy",
+   "quote": "calibration plus Direct evaluation achieves 99% pairwise ranking accuracy",
+   "verifier": "supported",
+   "verifier_reason": "Quote states Direct evaluation achieves 99% pairwise ranking accuracy."
+  },
+  {
+   "source": "bootstrap with bias correction",
+   "relation": "measured_by",
+   "target": "coverage",
+   "quote": "naive confidence intervals on uncalibrated scores achieve 0% coverage while bootstrap with bias correction reaches ~95%",
+   "verifier": "supported",
+   "verifier_reason": "Quote states bootstrap with bias correction reaches ~95% coverage."
+  },
+  {
+   "source": "Direct mode",
+   "relation": "measured_by",
+   "target": "TTC",
+   "quote": "recommends Direct mode plus a TTC >= 0.70 gate for logged data",
+   "verifier": "supported",
+   "verifier_reason": "Quote recommends Direct mode with a TTC >= 0.70 gate."
+  },
+  {
+   "source": "clone policy",
+   "relation": "measured_by",
+   "target": "raw ESS",
+   "quote": "Even for a clone policy (identical to logger), raw ESS is 26% rather than the theoretical 100%",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports clone policy raw ESS as 26%."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 22,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "importance-weighted OPE",
+   "relation": "measured_by",
+   "target": "ESS",
+   "quote": "importance-weighted OPE fails even after weight stabilization lifts ESS above 80%",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions OPE and ESS but does not assert OPE is measured by ESS."
+  }
+ ]
+}

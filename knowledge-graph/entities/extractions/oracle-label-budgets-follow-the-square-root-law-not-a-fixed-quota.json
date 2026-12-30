@@ -1,0 +1,142 @@
+{
+ "note": "oracle-label-budgets-follow-the-square-root-law-not-a-fixed-quota",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "48ffcf9eb7cc806d",
+ "extracted_at": "2026-12-30T07:11:46-05:00",
+ "prompt_tokens": 1375,
+ "completion_tokens": 7147,
+ "reasoning_tokens": 6175,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 122.7,
+ "completion_tokens_all": 7147,
+ "entities": [
+  {
+   "name": "square-root law",
+   "type": "Concept",
+   "quote": "their budget follows a square-root law, not a fixed label quota"
+  },
+  {
+   "name": "fixed label quota",
+   "type": "Concept",
+   "quote": "their budget follows a square-root law, not a fixed label quota"
+  },
+  {
+   "name": "fresh per-policy oracle labels",
+   "type": "Concept",
+   "quote": "Fresh per-policy oracle labels buy transport validity"
+  },
+  {
+   "name": "transport validity",
+   "type": "Concept",
+   "quote": "Fresh per-policy oracle labels buy transport validity"
+  },
+  {
+   "name": "mean-residual test",
+   "type": "Method",
+   "quote": "The audit runs a mean-residual test on a small oracle slice in each target policy"
+  },
+  {
+   "name": "oracle slice",
+   "type": "Concept",
+   "quote": "The audit runs a mean-residual test on a small oracle slice in each target policy"
+  },
+  {
+   "name": "Arena",
+   "type": "Dataset",
+   "quote": "a 5% oracle slice reaches 99% pairwise ranking accuracy at 14x lower cost on 4,961 Arena prompts"
+  },
+  {
+   "name": "pairwise ranking accuracy",
+   "type": "Metric",
+   "quote": "a 5% oracle slice reaches 99% pairwise ranking accuracy at 14x lower cost on 4,961 Arena prompts"
+  },
+  {
+   "name": "TTC",
+   "type": "Metric",
+   "quote": "gate on the TTC >= 0.70 floor before trusting logged data"
+  },
+  {
+   "name": "calibration variance",
+   "type": "Concept",
+   "quote": "Calibration variance spans 0% at 100% oracle fraction to over 50% at 5%"
+  },
+  {
+   "name": "omega",
+   "type": "Metric",
+   "quote": "when the calibration share of total variance omega satisfies omega/(1-omega) above the ratio of oracle spend to surrogate spend"
+  },
+  {
+   "name": "level claim",
+   "type": "Concept",
+   "quote": "a failed mean residual must recalibrate or refuse the level claim for that cell"
+  }
+ ],
+ "relations": [
+  {
+   "source": "square-root law",
+   "relation": "contrasts_with",
+   "target": "fixed label quota",
+   "quote": "their budget follows a square-root law, not a fixed label quota",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts square-root law with fixed label quota."
+  },
+  {
+   "source": "mean-residual test",
+   "relation": "uses",
+   "target": "oracle slice",
+   "quote": "The audit runs a mean-residual test on a small oracle slice in each target policy",
+   "verifier": "supported",
+   "verifier_reason": "Mean-residual test is run on a small oracle slice.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "level claim",
+    "relation": "depends_on",
+    "target": "mean-residual test",
+    "quote": "a failed mean residual must recalibrate or refuse the level claim for that cell, never reuse last week's calibration"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "fresh per-policy oracle labels",
+   "relation": "contrasts_with",
+   "target": "fixed label quota",
+   "quote": "Fresh per-policy oracle labels buy transport validity, and their budget follows a square-root law, not a fixed label quota.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote contrasts square-root law with fixed quota, not labels with quota."
+  },
+  {
+   "source": "Arena",
+   "relation": "measured_by",
+   "target": "pairwise ranking accuracy",
+   "quote": "a 5% oracle slice reaches 99% pairwise ranking accuracy at 14x lower cost on 4,961 Arena prompts",
+   "verifier": "co_mention",
+   "verifier_reason": "Accuracy is reported for an oracle slice on Arena prompts, not Arena itself."
+  },
+  {
+   "source": "fresh per-policy oracle labels",
+   "relation": "uses",
+   "target": "transport validity",
+   "quote": "Fresh per-policy oracle labels buy transport validity",
+   "verifier": "co_mention",
+   "verifier_reason": "Labels buy/provide transport validity, not use it."
+  }
+ ]
+}

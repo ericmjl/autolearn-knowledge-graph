@@ -68298,6 +68298,144 @@
    "type": "Tool",
    "aliases": [],
    "status": "auto"
+  },
+  "calibrated-surrogate-metrics": {
+   "name": "Calibrated Surrogate Metrics",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems": {
+   "name": "Causal Judge Evaluation: Calibrated Surrogate Metrics for LLM Systems",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "calibrated-surrogate-estimation": {
+   "name": "calibrated surrogate estimation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "direct-evaluation": {
+   "name": "Direct evaluation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bootstrap-with-bias-correction": {
+   "name": "bootstrap with bias correction",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "importance-weighted-ope": {
+   "name": "importance-weighted OPE",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ess": {
+   "name": "ESS",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "direct-mode": {
+   "name": "Direct mode",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ttc": {
+   "name": "TTC",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mean-preserving-calibrator": {
+   "name": "mean-preserving calibrator",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "square-root-law": {
+   "name": "square-root law",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "teacher-forcing": {
+   "name": "teacher forcing",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "raw-ess": {
+   "name": "raw ESS",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "clone-policy": {
+   "name": "clone policy",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fixed-label-quota": {
+   "name": "fixed label quota",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fresh-per-policy-oracle-labels": {
+   "name": "fresh per-policy oracle labels",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "transport-validity": {
+   "name": "transport validity",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mean-residual-test": {
+   "name": "mean-residual test",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "oracle-slice": {
+   "name": "oracle slice",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "arena": {
+   "name": "Arena",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "calibration-variance": {
+   "name": "calibration variance",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "omega": {
+   "name": "omega",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "level-claim": {
+   "name": "level claim",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -106283,6 +106421,96 @@
    "string": 0.927,
    "cosine": 0.892,
    "note": "registry-driven-discovery-keeps-a-least-privilege-gateway-s-catalog-current",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "calibrated surrogate estimation",
+   "b": "Calibrated Surrogate Metrics",
+   "b_id": "calibrated-surrogate-metrics",
+   "string": 0.828,
+   "cosine": 0.923,
+   "note": "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Direct evaluation",
+   "b": "re-evaluation",
+   "b_id": "re-evaluation",
+   "string": 0.867,
+   "cosine": 0.792,
+   "note": "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "importance-weighted OPE",
+   "b": "importance weighting",
+   "b_id": "importance-weighting",
+   "string": 0.791,
+   "cosine": 0.825,
+   "note": "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Direct mode",
+   "b": "Direct probes",
+   "b_id": "direct-probes",
+   "string": 0.783,
+   "cosine": 0.722,
+   "note": "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "clone policy",
+   "b": "learned policy",
+   "b_id": "learned-policy",
+   "string": 0.769,
+   "cosine": 0.673,
+   "note": "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "transport validity",
+   "b": "transport radius",
+   "b_id": "transport-radius",
+   "string": 0.788,
+   "cosine": 0.762,
+   "note": "oracle-label-budgets-follow-the-square-root-law-not-a-fixed-quota",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "oracle slice",
+   "b": "rare slices",
+   "b_id": "rare-slices",
+   "string": 0.818,
+   "cosine": 0.686,
+   "note": "oracle-label-budgets-follow-the-square-root-law-not-a-fixed-quota",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Arena",
+   "b": "Webarena",
+   "b_id": "webarena",
+   "string": 0.769,
+   "cosine": 0.667,
+   "note": "oracle-label-budgets-follow-the-square-root-law-not-a-fixed-quota",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "calibration variance",
+   "b": "calibration cadence",
+   "b_id": "calibration-cadence",
+   "string": 0.821,
+   "cosine": 0.772,
+   "note": "oracle-label-budgets-follow-the-square-root-law-not-a-fixed-quota",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

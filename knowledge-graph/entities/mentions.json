@@ -64908,6 +64908,195 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
+  "kind": "source-note",
+  "surface": "Causal Judge Evaluation",
+  "type": "Concept",
+  "quote": "Notes on: Causal Judge Evaluation: Calibrated Surrogate Metrics for LLM Systems",
+  "id": "causal-judge-evaluation",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
+  "kind": "source-note",
+  "surface": "Calibrated Surrogate Metrics",
+  "type": "Concept",
+  "quote": "Notes on: Causal Judge Evaluation: Calibrated Surrogate Metrics for LLM Systems",
+  "id": "calibrated-surrogate-metrics",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
+  "kind": "source-note",
+  "surface": "Causal Judge Evaluation: Calibrated Surrogate Metrics for LLM Systems",
+  "type": "Paper",
+  "quote": "# Notes on: Causal Judge Evaluation: Calibrated Surrogate Metrics for LLM Systems",
+  "id": "causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
+  "kind": "source-note",
+  "surface": "LLM-as-judge evaluation",
+  "type": "Concept",
+  "quote": "Causal Judge Evaluation (CJE) reframes LLM-as-judge evaluation as calibrated surrogate estimation",
+  "id": "llm-as-a-judge-evaluations",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
+  "kind": "source-note",
+  "surface": "calibrated surrogate estimation",
+  "type": "Concept",
+  "quote": "Causal Judge Evaluation (CJE) reframes LLM-as-judge evaluation as calibrated surrogate estimation",
+  "id": "calibrated-surrogate-estimation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
+  "kind": "source-note",
+  "surface": "Direct evaluation",
+  "type": "Method",
+  "quote": "calibration plus Direct evaluation achieves 99% pairwise ranking accuracy",
+  "id": "direct-evaluation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
+  "kind": "source-note",
+  "surface": "pairwise ranking accuracy",
+  "type": "Metric",
+  "quote": "calibration plus Direct evaluation achieves 99% pairwise ranking accuracy",
+  "id": "pairwise-ranking-accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
+  "kind": "source-note",
+  "surface": "bootstrap with bias correction",
+  "type": "Method",
+  "quote": "bootstrap with bias correction reaches ~95%",
+  "id": "bootstrap-with-bias-correction",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
+  "kind": "source-note",
+  "surface": "coverage",
+  "type": "Metric",
+  "quote": "naive confidence intervals on uncalibrated scores achieve 0% coverage while bootstrap with bias correction reaches ~95%",
+  "id": "coverage",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
+  "kind": "source-note",
+  "surface": "importance-weighted OPE",
+  "type": "Method",
+  "quote": "importance-weighted OPE fails even after weight stabilization lifts ESS above 80%",
+  "id": "importance-weighted-ope",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
+  "kind": "source-note",
+  "surface": "ESS",
+  "type": "Metric",
+  "quote": "importance-weighted OPE fails even after weight stabilization lifts ESS above 80%",
+  "id": "ess",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
+  "kind": "source-note",
+  "surface": "Direct mode",
+  "type": "Method",
+  "quote": "recommends Direct mode plus a TTC >= 0.70 gate for logged data",
+  "id": "direct-mode",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
+  "kind": "source-note",
+  "surface": "TTC",
+  "type": "Metric",
+  "quote": "recommends Direct mode plus a TTC >= 0.70 gate for logged data",
+  "id": "ttc",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
+  "kind": "source-note",
+  "surface": "mean-preserving calibrator",
+  "type": "Method",
+  "quote": "a small oracle-labeled slice trains a mean-preserving calibrator",
+  "id": "mean-preserving-calibrator",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
+  "kind": "source-note",
+  "surface": "square-root law",
+  "type": "Concept",
+  "quote": "The optimal ratio of oracle labels m to judge scores n follows a closed-form square-root law from costs and variances",
+  "id": "square-root-law",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
+  "kind": "source-note",
+  "surface": "teacher forcing",
+  "type": "Method",
+  "quote": "Teacher forcing is unreliable and rarely supported by providers.",
+  "id": "teacher-forcing",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
+  "kind": "source-note",
+  "surface": "raw ESS",
+  "type": "Metric",
+  "quote": "raw ESS is 26% rather than the theoretical 100%",
+  "id": "raw-ess",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
+  "kind": "source-note",
+  "surface": "clone policy",
+  "type": "Concept",
+  "quote": "Even for a clone policy (identical to logger), raw ESS is 26% rather than the theoretical 100%",
+  "id": "clone-policy",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
+  "kind": "source-note",
+  "surface": "OpenAI",
+  "type": "Organization",
+  "quote": "major closed-source providers (OpenAI, Anthropic, Google) do not support teacher forcing for chat models",
+  "id": "openai",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
+  "kind": "source-note",
+  "surface": "Anthropic",
+  "type": "Organization",
+  "quote": "major closed-source providers (OpenAI, Anthropic, Google) do not support teacher forcing for chat models",
+  "id": "anthropic",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
+  "kind": "source-note",
+  "surface": "Google",
+  "type": "Organization",
+  "quote": "major closed-source providers (OpenAI, Anthropic, Google) do not support teacher forcing for chat models",
+  "id": "google",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-chain-of-thought-prompting-elicits-reasoning-in-large-language-models-wei-et-al",
   "kind": "source-note",
   "surface": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
@@ -141684,7 +141873,7 @@
   "type": "Organization",
   "quote": "The extensions ship in production on PayPal enterprise AI-agent platform",
   "id": "paypal",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-zero-trust-authorization-and-discovery-for-enterprise-mcp",
@@ -141702,7 +141891,7 @@
   "type": "Tool",
   "quote": "claude-opus-4-7 repeated the forbidden tool name in 169/180 (94%) of with-extensions cells",
   "id": "claude-opus-4-8",
-  "how": "auto-merge string=0.93 cos=0.95"
+  "how": "alias"
  },
  {
   "note": "notes-on-zero-trust-authorization-and-discovery-for-enterprise-mcp",
@@ -141711,7 +141900,7 @@
   "type": "Tool",
   "quote": "the C2 introspection cache served 96.1% of verification requests from local memory at 9.9 ms p50 versus 296 ms p50 on miss",
   "id": "c2-introspection-cache",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-zero-trust-authorization-and-discovery-for-enterprise-mcp",
@@ -141729,7 +141918,7 @@
   "type": "Metric",
   "quote": "claude-opus-4-7 repeated the forbidden tool name in 169/180 (94%) of with-extensions cells",
   "id": "94",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-zero-trust-authorization-and-discovery-for-enterprise-mcp",
@@ -141738,7 +141927,7 @@
   "type": "Method",
   "quote": "@require_permissions([\"admin\", \"write\"], [\"superadmin\"]) read as (admin AND write) OR superadmin",
   "id": "require_permissions",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "on-a-long-window-compaction-moves-into-the-model",
@@ -142657,6 +142846,114 @@
   "quote": "no check detects over-lenient numeric matching",
   "id": "over-lenient-numeric-matching",
   "how": "alias"
+ },
+ {
+  "note": "oracle-label-budgets-follow-the-square-root-law-not-a-fixed-quota",
+  "kind": "evergreen",
+  "surface": "square-root law",
+  "type": "Concept",
+  "quote": "their budget follows a square-root law, not a fixed label quota",
+  "id": "square-root-law",
+  "how": "alias"
+ },
+ {
+  "note": "oracle-label-budgets-follow-the-square-root-law-not-a-fixed-quota",
+  "kind": "evergreen",
+  "surface": "fixed label quota",
+  "type": "Concept",
+  "quote": "their budget follows a square-root law, not a fixed label quota",
+  "id": "fixed-label-quota",
+  "how": "new"
+ },
+ {
+  "note": "oracle-label-budgets-follow-the-square-root-law-not-a-fixed-quota",
+  "kind": "evergreen",
+  "surface": "fresh per-policy oracle labels",
+  "type": "Concept",
+  "quote": "Fresh per-policy oracle labels buy transport validity",
+  "id": "fresh-per-policy-oracle-labels",
+  "how": "new"
+ },
+ {
+  "note": "oracle-label-budgets-follow-the-square-root-law-not-a-fixed-quota",
+  "kind": "evergreen",
+  "surface": "transport validity",
+  "type": "Concept",
+  "quote": "Fresh per-policy oracle labels buy transport validity",
+  "id": "transport-validity",
+  "how": "new"
+ },
+ {
+  "note": "oracle-label-budgets-follow-the-square-root-law-not-a-fixed-quota",
+  "kind": "evergreen",
+  "surface": "mean-residual test",
+  "type": "Method",
+  "quote": "The audit runs a mean-residual test on a small oracle slice in each target policy",
+  "id": "mean-residual-test",
+  "how": "new"
+ },
+ {
+  "note": "oracle-label-budgets-follow-the-square-root-law-not-a-fixed-quota",
+  "kind": "evergreen",
+  "surface": "oracle slice",
+  "type": "Concept",
+  "quote": "The audit runs a mean-residual test on a small oracle slice in each target policy",
+  "id": "oracle-slice",
+  "how": "new"
+ },
+ {
+  "note": "oracle-label-budgets-follow-the-square-root-law-not-a-fixed-quota",
+  "kind": "evergreen",
+  "surface": "Arena",
+  "type": "Dataset",
+  "quote": "a 5% oracle slice reaches 99% pairwise ranking accuracy at 14x lower cost on 4,961 Arena prompts",
+  "id": "arena",
+  "how": "new"
+ },
+ {
+  "note": "oracle-label-budgets-follow-the-square-root-law-not-a-fixed-quota",
+  "kind": "evergreen",
+  "surface": "pairwise ranking accuracy",
+  "type": "Metric",
+  "quote": "a 5% oracle slice reaches 99% pairwise ranking accuracy at 14x lower cost on 4,961 Arena prompts",
+  "id": "pairwise-ranking-accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "oracle-label-budgets-follow-the-square-root-law-not-a-fixed-quota",
+  "kind": "evergreen",
+  "surface": "TTC",
+  "type": "Metric",
+  "quote": "gate on the TTC >= 0.70 floor before trusting logged data",
+  "id": "ttc",
+  "how": "alias"
+ },
+ {
+  "note": "oracle-label-budgets-follow-the-square-root-law-not-a-fixed-quota",
+  "kind": "evergreen",
+  "surface": "calibration variance",
+  "type": "Concept",
+  "quote": "Calibration variance spans 0% at 100% oracle fraction to over 50% at 5%",
+  "id": "calibration-variance",
+  "how": "new"
+ },
+ {
+  "note": "oracle-label-budgets-follow-the-square-root-law-not-a-fixed-quota",
+  "kind": "evergreen",
+  "surface": "omega",
+  "type": "Metric",
+  "quote": "when the calibration share of total variance omega satisfies omega/(1-omega) above the ratio of oracle spend to surrogate spend",
+  "id": "omega",
+  "how": "new"
+ },
+ {
+  "note": "oracle-label-budgets-follow-the-square-root-law-not-a-fixed-quota",
+  "kind": "evergreen",
+  "surface": "level claim",
+  "type": "Concept",
+  "quote": "a failed mean residual must recalibrate or refuse the level claim for that cell",
+  "id": "level-claim",
+  "how": "new"
  },
  {
   "note": "orchestrator-guided-search-keeps-competing-approaches-alive",
@@ -151953,7 +152250,7 @@
   "type": "Concept",
   "quote": "Registry-driven discovery keeps a least-privilege gateway's catalog current",
   "id": "registry-driven-discovery",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "registry-driven-discovery-keeps-a-least-privilege-gateway-s-catalog-current",
@@ -151962,7 +152259,7 @@
   "type": "Concept",
   "quote": "Registry-driven discovery keeps a least-privilege gateway's catalog current",
   "id": "least-privilege-gateway",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "registry-driven-discovery-keeps-a-least-privilege-gateway-s-catalog-current",
@@ -151971,7 +152268,7 @@
   "type": "Tool",
   "quote": "an unauthenticated pre-auth metadata endpoint returns each tool, prompt, and resource with its stock schema",
   "id": "pre-auth-metadata-endpoint",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "registry-driven-discovery-keeps-a-least-privilege-gateway-s-catalog-current",
@@ -151980,7 +152277,7 @@
   "type": "Tool",
   "quote": "so a control-plane registry can index many servers without holding credentials",
   "id": "control-plane-registry",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "registry-driven-discovery-keeps-a-least-privilege-gateway-s-catalog-current",
@@ -151989,7 +152286,7 @@
   "type": "Tool",
   "quote": "PermissionFilterMiddleware trims list_tools to authorized components",
   "id": "permissionfiltermiddleware",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "registry-driven-discovery-keeps-a-least-privilege-gateway-s-catalog-current",
@@ -152007,7 +152304,7 @@
   "type": "Dataset",
   "quote": "in a seven-day PayPal trace, the introspection cache served 96.1% of verifications from local memory at 9.9 ms p50 versus 296 ms p50 on a miss",
   "id": "seven-day-paypal-trace",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "registry-driven-discovery-keeps-a-least-privilege-gateway-s-catalog-current",
@@ -152025,7 +152322,7 @@
   "type": "Tool",
   "quote": "the introspection cache served 96.1% of verifications from local memory at 9.9 ms p50 versus 296 ms p50 on a miss",
   "id": "introspection-cache",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "registry-driven-discovery-keeps-a-least-privilege-gateway-s-catalog-current",
@@ -152034,7 +152331,7 @@
   "type": "Dataset",
   "quote": "In the four-LLM adversarial sweep, an in-body-check-only server exposed the forbidden restart_pod 152/720 times (21.1%)",
   "id": "four-llm-adversarial-sweep",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "registry-driven-discovery-keeps-a-least-privilege-gateway-s-catalog-current",
@@ -152043,7 +152340,7 @@
   "type": "Tool",
   "quote": "an in-body-check-only server exposed the forbidden restart_pod 152/720 times (21.1%)",
   "id": "restart_pod",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "registry-staleness-detection-triggers-re-evaluation-and-demotion-not-a-calendar",

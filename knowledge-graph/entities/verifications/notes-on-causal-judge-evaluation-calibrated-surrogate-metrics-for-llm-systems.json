@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1040,
+ "completion_tokens": 1175,
+ "reasoning_tokens": 935,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.4,
+ "completion_tokens_all": 1175,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Causal Judge Evaluation",
+   "relation": "uses",
+   "target": "calibrated surrogate estimation",
+   "verdict": "supported",
+   "reason": "Quote says CJE reframes evaluation as calibrated surrogate estimation."
+  },
+  {
+   "id": 1,
+   "source": "Direct evaluation",
+   "relation": "measured_by",
+   "target": "pairwise ranking accuracy",
+   "verdict": "supported",
+   "reason": "Quote states Direct evaluation achieves 99% pairwise ranking accuracy."
+  },
+  {
+   "id": 2,
+   "source": "bootstrap with bias correction",
+   "relation": "measured_by",
+   "target": "coverage",
+   "verdict": "supported",
+   "reason": "Quote states bootstrap with bias correction reaches ~95% coverage."
+  },
+  {
+   "id": 3,
+   "source": "importance-weighted OPE",
+   "relation": "measured_by",
+   "target": "ESS",
+   "verdict": "co_mention",
+   "reason": "Quote mentions OPE and ESS but does not assert OPE is measured by ESS."
+  },
+  {
+   "id": 4,
+   "source": "Direct mode",
+   "relation": "measured_by",
+   "target": "TTC",
+   "verdict": "supported",
+   "reason": "Quote recommends Direct mode with a TTC >= 0.70 gate."
+  },
+  {
+   "id": 5,
+   "source": "clone policy",
+   "relation": "measured_by",
+   "target": "raw ESS",
+   "verdict": "supported",
+   "reason": "Quote reports clone policy raw ESS as 26%."
+  }
+ ]
+}

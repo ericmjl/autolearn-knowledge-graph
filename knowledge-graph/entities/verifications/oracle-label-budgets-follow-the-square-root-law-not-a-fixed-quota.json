@@ -1,0 +1,54 @@
+{
+ "note": "oracle-label-budgets-follow-the-square-root-law-not-a-fixed-quota",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1016,
+ "completion_tokens": 917,
+ "reasoning_tokens": 706,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.3,
+ "completion_tokens_all": 917,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "fresh per-policy oracle labels",
+   "relation": "contrasts_with",
+   "target": "fixed label quota",
+   "verdict": "co_mention",
+   "reason": "Quote contrasts square-root law with fixed quota, not labels with quota."
+  },
+  {
+   "id": 1,
+   "source": "square-root law",
+   "relation": "contrasts_with",
+   "target": "fixed label quota",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts square-root law with fixed label quota."
+  },
+  {
+   "id": 2,
+   "source": "mean-residual test",
+   "relation": "uses",
+   "target": "oracle slice",
+   "verdict": "supported",
+   "reason": "Mean-residual test is run on a small oracle slice."
+  },
+  {
+   "id": 3,
+   "source": "Arena",
+   "relation": "measured_by",
+   "target": "pairwise ranking accuracy",
+   "verdict": "co_mention",
+   "reason": "Accuracy is reported for an oracle slice on Arena prompts, not Arena itself."
+  },
+  {
+   "id": 4,
+   "source": "fresh per-policy oracle labels",
+   "relation": "uses",
+   "target": "transport validity",
+   "verdict": "co_mention",
+   "reason": "Labels buy/provide transport validity, not use it."
+  }
+ ]
+}
