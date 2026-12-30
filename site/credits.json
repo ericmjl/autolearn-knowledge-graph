@@ -1665,6 +1665,13 @@
   "publication": "arXiv",
   "date": "2026-11-07"
  },
+ "diagnosing-and-mitigating-context-rot-in-long-horizon-search": {
+  "title": "Diagnosing and Mitigating Context Rot in Long-horizon Search",
+  "url": "https://arxiv.org/html/2606.29718",
+  "authors": "Shijie Xia Affiliation Shanghai Jiao Tong University Affiliation SII Affiliation GAIR",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "dial-position-debiased-llm-judges-with-adaptive-human-preference-calibration": {
   "title": "DIAL: Position-Debiased LLM Judges with Adaptive Human Preference Calibration",
   "url": "https://arxiv.org/html/2609.31215",
