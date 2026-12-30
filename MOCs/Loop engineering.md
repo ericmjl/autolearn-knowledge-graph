@@ -473,6 +473,7 @@
 - [[a-silent-cache-hit-regression-needs-a-multi-turn-e2e-harness|A silent cache-hit regression needs a multi-turn e2e harness]]
 - [[inconclusive-failure-rate-extends-the-focused-vs-full-gap-to-multi-turn-trajectories|Inconclusive-failure rate extends the focused-vs-full gap to multi-turn trajectories]]
 - [[step-level-parallel-monitors-scope-the-trace-bet|Step-level parallel monitors scope the trace bet]]
+- [[continual-search-beats-one-shot-attribution-on-long-execution-traces|Continual search beats one-shot attribution on long execution traces]]
 
 ## Open questions
 

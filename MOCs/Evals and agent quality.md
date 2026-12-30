@@ -414,6 +414,7 @@
 - [[notes-on-a-closer-look-at-claim-decomposition|A Closer Look at Claim Decomposition]]
 - [[notes-on-masprism-lightweight-failure-attribution-for-multi-agent-systems-using-prefill-stage|MASPrism: Lightweight Failure Attribution for Multi-Agent Systems Using Prefill-Stage Signals]]
 - [[notes-on-measuring-ai-productivity-why-your-numbers-are-flat-and-your-rework-is-up-unblocked|Measuring AI productivity: Why your numbers are flat and your rework is up | Unblocked]]
+- [[notes-on-root-cause-attribution-is-a-search-problem-continual-search-for-long-horizon-agent|Root-Cause Attribution Is a Search Problem: Continual Search for Long-Horizon Agent Failures]]
 
 ## Notes
 
@@ -861,6 +862,7 @@
 - [[prefill-stage-signals-attribute-failure-before-the-model-writes-it|Prefill-stage signals attribute failure before the model writes it]]
 - [[motion-measures-activity-delivery-survives-when-ai-is-the-baseline|Motion measures activity; delivery survives when AI is the baseline]]
 - [[step-level-parallel-monitors-scope-the-trace-bet|Step-level parallel monitors scope the trace bet]]
+- [[continual-search-beats-one-shot-attribution-on-long-execution-traces|Continual search beats one-shot attribution on long execution traces]]
 
 ## Open questions
 

@@ -48903,6 +48903,74 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/late-stage-pressure-is-readable-in-hidden-states-before-an-agent-commits.md"
+    },
+    {
+      "id": "agent-failures",
+      "type": "Concept",
+      "label": "Agent Failures",
+      "created_at": "2026-12-30T08:06:12.515823Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "a-convergence-ledger-turns-failure-summaries-into-gated-iterations",
+        "failure-mining-converts-observed-agent-failures-into-owned-regression-cases",
+        "notes-on-how-coding-agents-fail-their-users-a-large-scale-analysis-of-developer-agent-misalignment",
+        "notes-on-ibm-and-uc-berkeley-diagnose-why-enterprise-agents-fail-using-it-bench-and-mast",
+        "notes-on-root-cause-attribution-is-a-search-problem-continual-search-for-long-horizon-agent",
+        "notes-on-turn-production-ai-agent-failures-into-regression-tests",
+        "repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide",
+        "run-the-reference-solution-replay-before-any-agent-executes"
+      ]
+    },
+    {
+      "id": "raw-root-cause-attribution-is-a-search-problem-continual-search-for-long-horizon-agent",
+      "type": "RawArticle",
+      "label": "Root-Cause Attribution Is a Search Problem: Continual Search for Long-Horizon Agent Failures",
+      "title": "Root-Cause Attribution Is a Search Problem: Continual Search for Long-Horizon Agent Failures",
+      "url": "https://arxiv.org/html/2609.13463",
+      "hash_sha256": "9e5ab1689f9ee8eb",
+      "fetched_at": "2026-12-30T08:01:07Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/root-cause-attribution-is-a-search-problem-continual-search-for-long-horizon-agent.md",
+      "created_at": "2026-12-30T08:06:12Z"
+    },
+    {
+      "id": "notes-on-root-cause-attribution-is-a-search-problem-continual-search-for-long-horizon-agent",
+      "type": "SourceNote",
+      "label": "Notes on: Root-Cause Attribution Is a Search Problem: Continual Search for Long-Horizon Agent Failures",
+      "title": "Notes on: Root-Cause Attribution Is a Search Problem: Continual Search for Long-Horizon Agent Failures",
+      "raw": "root-cause-attribution-is-a-search-problem-continual-search-for-long-horizon-agent",
+      "url": "https://arxiv.org/html/2609.13463",
+      "created_at": "2026-12-30T08:01:46Z",
+      "updated_at": "2026-12-30T08:01:46Z",
+      "path": "source-notes/notes-on-root-cause-attribution-is-a-search-problem-continual-search-for-long-horizon-agent.md"
+    },
+    {
+      "id": "continual-search-beats-one-shot-attribution-on-long-execution-traces",
+      "type": "EvergreenNote",
+      "label": "Continual search beats one-shot attribution on long execution traces",
+      "title": "Continual search beats one-shot attribution on long execution traces",
+      "slug": "continual-search-beats-one-shot-attribution-on-long-execution-traces",
+      "inputs": [
+        "notes-on-root-cause-attribution-is-a-search-problem-continual-search-for-long-horizon-agent",
+        "subtle-and-spread-first-mistakes-remain-the-hardest-error-to-localize"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2609.13463",
+        "https://arxiv.org/html/2606.02060",
+        "https://arxiv.org/html/2609.17930v1",
+        "https://sierra.ai/blog/benchmarking-ai-agents",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2026-12-30T08:05:01Z",
+      "updated_at": "2026-12-30T08:05:01Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/continual-search-beats-one-shot-attribution-on-long-execution-traces.md"
     }
   ],
   "edges": [
@@ -75236,6 +75304,20 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-polished-but-unresolved-identifying-late-stage-pressure-states-in-long-horizon-tool-use",
+      "target": "tool-use",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "late-stage-pressure-is-readable-in-hidden-states-before-an-agent-commits",
+      "target": "tool-use",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -78479,6 +78561,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-rhscope",
       "target": "raw-rhscope"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-root-cause-attribution-is-a-search-problem-continual-search-for-long-horizon-agent",
+      "target": "raw-root-cause-attribution-is-a-search-problem-continual-search-for-long-horizon-agent"
     },
     {
       "type": "SUMMARIZES",
@@ -82778,6 +82865,16 @@
       "target": "context-packing-and-tailored-interfaces-rival-model-choice",
       "why": "A builds on B's claim that context packing rivals model choice by adding the sharper mechanism/scope: the unit of packing is signal, not document size.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "continual-search-beats-one-shot-attribution-on-long-execution-traces",
+      "target": "notes-on-root-cause-attribution-is-a-search-problem-continual-search-for-long-horizon-agent"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "continual-search-beats-one-shot-attribution-on-long-execution-traces",
+      "target": "subtle-and-spread-first-mistakes-remain-the-hardest-error-to-localize"
     },
     {
       "type": "SYNTHESIZES",
@@ -90655,15 +90752,99 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-polished-but-unresolved-identifying-late-stage-pressure-states-in-long-horizon-tool-use",
-      "target": "tool-use",
+      "source": "notes-on-agent-handoff-protocols-4-patterns-for-multi-ai-systems",
+      "target": "agent-failures",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "late-stage-pressure-is-readable-in-hidden-states-before-an-agent-commits",
-      "target": "tool-use",
+      "source": "notes-on-how-coding-agents-fail-their-users-a-large-scale-analysis-of-developer-agent-misalignment",
+      "target": "agent-failures",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ibm-and-uc-berkeley-diagnose-why-enterprise-agents-fail-using-it-bench-and-mast",
+      "target": "agent-failures",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-agent-llm-failure-modes-and-how-to-contain-error-propagation-latenteval",
+      "target": "agent-failures",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-root-cause-attribution-is-a-search-problem-continual-search-for-long-horizon-agent",
+      "target": "agent-failures",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-turn-production-ai-agent-failures-into-regression-tests",
+      "target": "agent-failures",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-types-of-multi-agent-system-failures-7-common-failures-splunk",
+      "target": "agent-failures",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-convergence-ledger-turns-failure-summaries-into-gated-iterations",
+      "target": "agent-failures",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "continual-search-beats-one-shot-attribution-on-long-execution-traces",
+      "target": "agent-traces",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "continual-search-beats-one-shot-attribution-on-long-execution-traces",
+      "target": "lower-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "failure-mining-converts-observed-agent-failures-into-owned-regression-cases",
+      "target": "agent-failures",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide",
+      "target": "agent-failures",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "run-the-reference-solution-replay-before-any-agent-executes",
+      "target": "agent-failures",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "typed-handoff-payloads-validated-at-both-ends-carry-state-without-transcripts",
+      "target": "agent-failures",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
