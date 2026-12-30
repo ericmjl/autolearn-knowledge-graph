@@ -424,6 +424,7 @@
 - [[notes-on-how-to-detect-silent-failures-in-ai-agent-responses|How to detect silent failures in AI agent responses]]
 - [[notes-on-why-cohen-s-kappa-drifts-week-to-week-and-what-to-do-about-it|why Cohen's kappa drifts week to week (and what to do about it)]]
 - [[notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts|Signed provenance for MCP tool results: the envelope, and the consumer that acts]]
+- [[notes-on-when-a-coding-agent-says-done-how-do-you-accept-it-a-2026-survey-of-the-verification-layer|When a Coding Agent Says Done: How Do You Accept It — A 2026 Survey of the Verification Layer]]
 
 ## Notes
 
@@ -879,6 +880,7 @@
 - [[realized-value-in-ai-assisted-work-needs-three-layers-not-a-speed-report|Realized value in AI-assisted work needs three layers, not a speed report]]
 - [[task-ambiguity-is-answered-with-in-context-examples-not-negative-space-specs-alone|Task ambiguity is answered with in-context examples, not negative-space specs alone]]
 - [[span-level-output-validation-turns-silent-failures-into-visible-anomalies|Span-level output validation turns silent failures into visible anomalies]]
+- [[evidence-receipts-and-independent-checks-turn-false-done-into-an-observable-event|Evidence receipts and independent checks turn false done into an observable event]]
 
 ## Open questions
 

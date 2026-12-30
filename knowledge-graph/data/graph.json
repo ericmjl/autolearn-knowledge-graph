@@ -49729,6 +49729,52 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/text-safety-cannot-govern-tool-call-behavior-so-agents-need-action-level-measurement.md"
+    },
+    {
+      "id": "raw-when-a-coding-agent-says-done-how-do-you-accept-it-a-2026-survey-of-the-verification-layer",
+      "type": "RawArticle",
+      "label": "When a Coding Agent Says Done: How Do You Accept It \u2014 A 2026 Survey of the Verification Layer",
+      "title": "When a Coding Agent Says Done: How Do You Accept It \u2014 A 2026 Survey of the Verification Layer",
+      "url": "https://redreamality.com/blog/coding-agent-done-claims-verification-survey/",
+      "hash_sha256": "5a36f6facc8b890d",
+      "fetched_at": "2026-12-30T23:00:50Z",
+      "fetch_status": "ok",
+      "domain": "redreamality.com",
+      "path": "raw/when-a-coding-agent-says-done-how-do-you-accept-it-a-2026-survey-of-the-verification-layer.md",
+      "created_at": "2026-12-30T23:07:27Z"
+    },
+    {
+      "id": "notes-on-when-a-coding-agent-says-done-how-do-you-accept-it-a-2026-survey-of-the-verification-layer",
+      "type": "SourceNote",
+      "label": "Notes on: When a Coding Agent Says Done: How Do You Accept It \u2014 A 2026 Survey of the Verification Layer",
+      "title": "Notes on: When a Coding Agent Says Done: How Do You Accept It \u2014 A 2026 Survey of the Verification Layer",
+      "raw": "when-a-coding-agent-says-done-how-do-you-accept-it-a-2026-survey-of-the-verification-layer",
+      "url": "https://redreamality.com/blog/coding-agent-done-claims-verification-survey/",
+      "created_at": "2026-12-30T23:01:21Z",
+      "updated_at": "2026-12-30T23:01:21Z",
+      "path": "source-notes/notes-on-when-a-coding-agent-says-done-how-do-you-accept-it-a-2026-survey-of-the-verification-layer.md"
+    },
+    {
+      "id": "evidence-receipts-and-independent-checks-turn-false-done-into-an-observable-event",
+      "type": "EvergreenNote",
+      "label": "Evidence receipts and independent checks turn false done into an observable event",
+      "title": "Evidence receipts and independent checks turn false done into an observable event",
+      "slug": "evidence-receipts-and-independent-checks-turn-false-done-into-an-observable-event",
+      "inputs": [
+        "notes-on-when-a-coding-agent-says-done-how-do-you-accept-it-a-2026-survey-of-the-verification-layer",
+        "agents-degrade-on-repo-tasks-and-may-falsely-report-success"
+      ],
+      "provenance_urls": [
+        "https://redreamality.com/blog/coding-agent-done-claims-verification-survey/",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/"
+      ],
+      "created_at": "2026-12-30T23:06:13Z",
+      "updated_at": "2026-12-30T23:06:13Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/evidence-receipts-and-independent-checks-turn-false-done-into-an-observable-event.md"
     }
   ],
   "edges": [
@@ -76580,6 +76626,20 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-mind-the-gap-text-safety-does-not-transfer-to-tool-call-safety-in-llm-agents",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "text-safety-cannot-govern-tool-call-behavior-so-agents-need-action-level-measurement",
+      "target": "agents-need",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -80713,6 +80773,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-what-your-agent-sandbox-can-reach-by-default-workos",
       "target": "raw-what-your-agent-sandbox-can-reach-by-default-workos"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-when-a-coding-agent-says-done-how-do-you-accept-it-a-2026-survey-of-the-verification-layer",
+      "target": "raw-when-a-coding-agent-says-done-how-do-you-accept-it-a-2026-survey-of-the-verification-layer"
     },
     {
       "type": "SUMMARIZES",
@@ -85331,6 +85396,16 @@
       "type": "SYNTHESIZES",
       "source": "evidence-gated-admission-abstains-instead-of-committing-on-a-noise-floor-diff",
       "target": "fresh-state-bound-receipts-gate-release-not-green-tests"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "evidence-receipts-and-independent-checks-turn-false-done-into-an-observable-event",
+      "target": "notes-on-when-a-coding-agent-says-done-how-do-you-accept-it-a-2026-survey-of-the-verification-layer"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "evidence-receipts-and-independent-checks-turn-false-done-into-an-observable-event",
+      "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success"
     },
     {
       "type": "SYNTHESIZES",
@@ -92234,15 +92309,36 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-mind-the-gap-text-safety-does-not-transfer-to-tool-call-safety-in-llm-agents",
+      "source": "notes-on-when-a-coding-agent-says-done-how-do-you-accept-it-a-2026-survey-of-the-verification-layer",
+      "target": "coding-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-when-a-coding-agent-says-done-how-do-you-accept-it-a-2026-survey-of-the-verification-layer",
       "target": "tool-calls",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "text-safety-cannot-govern-tool-call-behavior-so-agents-need-action-level-measurement",
-      "target": "agents-need",
+      "source": "notes-on-when-a-coding-agent-says-done-how-do-you-accept-it-a-2026-survey-of-the-verification-layer",
+      "target": "unit-tests",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "evidence-receipts-and-independent-checks-turn-false-done-into-an-observable-event",
+      "target": "agent-performance",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "evidence-receipts-and-independent-checks-turn-false-done-into-an-observable-event",
+      "target": "exit-code",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
