@@ -38,6 +38,7 @@
 - [[notes-on-ai-agent-cost-enforcement-before-vs-after-2026|AI Agent Cost Enforcement: Before vs. After [2026]]]
 - [[notes-on-ai-cost-anomaly-detection-that-catches-real-problems|AI Cost Anomaly Detection That Catches Real Problems]]
 - [[notes-on-let-models-speak-ciphers-multiagent-debate-through-embeddings|Let Models Speak Ciphers: Multiagent Debate through Embeddings]]
+- [[notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing|How to measure agentic workflow costs beyond token pricing]]
 
 ## Notes
 
@@ -96,6 +97,7 @@
 - [[pre-execution-budget-ceilings-not-dashboards-stop-agent-spend-at-the-wall|Pre-execution budget ceilings, not dashboards, stop agent spend at the wall]]
 - [[slice-floors-sized-to-the-detectable-regression-then-budget-by-traffic|Slice floors sized to the detectable regression, then budget by traffic]]
 - [[position-bias-in-debate-appears-only-when-debaters-differ-in-temperature|Position bias in debate appears only when debaters differ in temperature]]
+- [[span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability|Span-level per-outcome cost is the early signal for agent reliability]]
 
 ## Open questions
 

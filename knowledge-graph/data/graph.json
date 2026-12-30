@@ -49187,6 +49187,72 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/oracle-label-budgets-follow-the-square-root-law-not-a-fixed-quota.md"
+    },
+    {
+      "id": "raw-token",
+      "type": "Concept",
+      "label": "Raw Token",
+      "created_at": "2026-12-30T13:07:03.033351Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "compaction-thresholds-should-chase-the-cache-not-the-token-count",
+        "notes-on-cortex-token-level-hallucination-detection-in-rag-via-comparative-internal-representations",
+        "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
+        "notes-on-human-in-the-loop-evaluation-that-scales-alpesh-nakrani",
+        "notes-on-improving-token-efficiency-in-github-agentic-workflows",
+        "token-efficiency-comes-from-removing-avoidable-work-not-from-smaller-context-windows",
+        "token-level-reference-deltas-localize-misreads-sentence-level-judges-only-flag",
+        "watermarked-epoch-compaction-re-enters-hot-after-one-cold-prefill"
+      ]
+    },
+    {
+      "id": "raw-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
+      "type": "RawArticle",
+      "label": "How to measure agentic workflow costs beyond token pricing",
+      "title": "How to measure agentic workflow costs beyond token pricing",
+      "url": "https://prefactor.tech/blog/cost-measurement-for-agentic-workflows-versus-token-pricing-models",
+      "hash_sha256": "e2e0fb06cf1c8528",
+      "fetched_at": "2026-12-30T13:01:13Z",
+      "fetch_status": "ok",
+      "domain": "prefactor.tech",
+      "path": "raw/how-to-measure-agentic-workflow-costs-beyond-token-pricing.md",
+      "created_at": "2026-12-30T13:07:03Z"
+    },
+    {
+      "id": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
+      "type": "SourceNote",
+      "label": "Notes on: How to measure agentic workflow costs beyond token pricing",
+      "title": "Notes on: How to measure agentic workflow costs beyond token pricing",
+      "raw": "how-to-measure-agentic-workflow-costs-beyond-token-pricing",
+      "url": "https://prefactor.tech/blog/cost-measurement-for-agentic-workflows-versus-token-pricing-models",
+      "created_at": "2026-12-30T13:01:50Z",
+      "updated_at": "2026-12-30T13:01:50Z",
+      "path": "source-notes/notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing.md"
+    },
+    {
+      "id": "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability",
+      "type": "EvergreenNote",
+      "label": "Span-level per-outcome cost is the early signal for agent reliability",
+      "title": "Span-level per-outcome cost is the early signal for agent reliability",
+      "slug": "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability",
+      "inputs": [
+        "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
+        "agentic-workflows-trade-latency-and-cost-for-performance",
+        "agentic-spend-is-engineered-not-priced-by-the-token"
+      ],
+      "provenance_urls": [
+        "https://prefactor.tech/blog/cost-measurement-for-agentic-workflows-versus-token-pricing-models",
+        "https://larsfaye.com/articles/agentic-coding-is-a-trap",
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://managed-code.com/blog-post/are-ai-agents-more-expensive-than-humans"
+      ],
+      "created_at": "2026-12-30T13:05:54Z",
+      "updated_at": "2026-12-30T13:05:54Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability.md"
     }
   ],
   "edges": [
@@ -75737,6 +75803,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
+      "target": "lower-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
+      "target": "judge-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "oracle-label-budgets-follow-the-square-root-law-not-a-fixed-quota",
+      "target": "lower-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -77660,6 +77747,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-how-to-evaluate-your-enterprise-rag-pipeline-the-5-quality-checks-that-diagnose-retrieval",
       "target": "raw-how-to-evaluate-your-enterprise-rag-pipeline-the-5-quality-checks-that-diagnose-retrieval"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
+      "target": "raw-how-to-measure-agentic-workflow-costs-beyond-token-pricing"
     },
     {
       "type": "SUMMARIZES",
@@ -89649,6 +89741,21 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability",
+      "target": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability",
+      "target": "agentic-workflows-trade-latency-and-cost-for-performance"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability",
+      "target": "agentic-spend-is-engineered-not-priced-by-the-token"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "sparse-harness-evolution-gains-need-floors-and-rendered-context-audits",
       "target": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback"
     },
@@ -91231,22 +91338,155 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
-      "target": "lower-cost",
+      "source": "notes-on-cortex-token-level-hallucination-detection-in-rag-via-comparative-internal-representations",
+      "target": "raw-token",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
-      "target": "judge-cost",
+      "source": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
+      "target": "million-tokens",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "oracle-label-budgets-follow-the-square-root-law-not-a-fixed-quota",
-      "target": "lower-cost",
+      "source": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
+      "target": "raw-token",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
+      "target": "token-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
+      "target": "agentic-workflows",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
+      "target": "agent-action",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
+      "target": "agent-behavior",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
+      "target": "every-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
+      "target": "total-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-human-in-the-loop-evaluation-that-scales-alpesh-nakrani",
+      "target": "raw-token",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-improving-token-efficiency-in-github-agentic-workflows",
+      "target": "raw-token",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "compaction-thresholds-should-chase-the-cache-not-the-token-count",
+      "target": "raw-token",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability",
+      "target": "million-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability",
+      "target": "token-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability",
+      "target": "feedback-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability",
+      "target": "agent-action",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "token-efficiency-comes-from-removing-avoidable-work-not-from-smaller-context-windows",
+      "target": "raw-token",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "token-level-reference-deltas-localize-misreads-sentence-level-judges-only-flag",
+      "target": "raw-token",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "watermarked-epoch-compaction-re-enters-hot-after-one-cold-prefill",
+      "target": "raw-token",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
