@@ -48854,6 +48854,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/step-level-parallel-monitors-scope-the-trace-bet.md"
+    },
+    {
+      "id": "raw-polished-but-unresolved-identifying-late-stage-pressure-states-in-long-horizon-tool-use",
+      "type": "RawArticle",
+      "label": "Polished but Unresolved: Identifying Late-Stage Pressure States in Long-Horizon Tool-Use Agents",
+      "title": "Polished but Unresolved: Identifying Late-Stage Pressure States in Long-Horizon Tool-Use Agents",
+      "url": "https://arxiv.org/html/2609.00823",
+      "hash_sha256": "892c765dcc8849e9",
+      "fetched_at": "2026-12-30T07:00:53Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/polished-but-unresolved-identifying-late-stage-pressure-states-in-long-horizon-tool-use.md",
+      "created_at": "2026-12-30T07:07:49Z"
+    },
+    {
+      "id": "notes-on-polished-but-unresolved-identifying-late-stage-pressure-states-in-long-horizon-tool-use",
+      "type": "SourceNote",
+      "label": "Notes on: Polished but Unresolved: Identifying Late-Stage Pressure States in Long-Horizon Tool-Use Agents",
+      "title": "Notes on: Polished but Unresolved: Identifying Late-Stage Pressure States in Long-Horizon Tool-Use Agents",
+      "raw": "polished-but-unresolved-identifying-late-stage-pressure-states-in-long-horizon-tool-use",
+      "url": "https://arxiv.org/html/2609.00823",
+      "created_at": "2026-12-30T07:01:57Z",
+      "updated_at": "2026-12-30T07:01:57Z",
+      "path": "source-notes/notes-on-polished-but-unresolved-identifying-late-stage-pressure-states-in-long-horizon-tool-use.md"
+    },
+    {
+      "id": "late-stage-pressure-is-readable-in-hidden-states-before-an-agent-commits",
+      "type": "EvergreenNote",
+      "label": "Late-stage pressure is readable in hidden states before an agent commits",
+      "title": "Late-stage pressure is readable in hidden states before an agent commits",
+      "slug": "late-stage-pressure-is-readable-in-hidden-states-before-an-agent-commits",
+      "inputs": [
+        "notes-on-polished-but-unresolved-identifying-late-stage-pressure-states-in-long-horizon-tool-use",
+        "activations-hold-the-failing-step-before-the-model-writes-it"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2609.00823",
+        "https://www.alphaxiv.org/abs/2610.28811",
+        "https://arxiv.org/html/2606.03467",
+        "https://arxiv.org/html/2604.22708v1",
+        "https://blog.langchain.dev/langgraph-multi-agent-workflows/",
+        "https://en.wikipedia.org/wiki/Multi-agent_system"
+      ],
+      "created_at": "2026-12-30T07:06:33Z",
+      "updated_at": "2026-12-30T07:06:33Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/late-stage-pressure-is-readable-in-hidden-states-before-an-agent-commits.md"
     }
   ],
   "edges": [
@@ -75124,6 +75173,69 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large",
+      "target": "reasoning-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-improving-token-efficiency-in-github-agentic-workflows",
+      "target": "reasoning-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability",
+      "target": "reasoning-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-stateful-context-pruning-for-long-horizon-agents",
+      "target": "reasoning-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-anatomy-of-an-ai-agent-architecting-reliable-quality-gates-for-non-deterministic",
+      "target": "reasoning-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "deferred-compression-must-run-off-the-critical-path",
+      "target": "reasoning-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "step-level-parallel-monitors-scope-the-trace-bet",
+      "target": "reasoning-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "token-efficiency-comes-from-removing-avoidable-work-not-from-smaller-context-windows",
+      "target": "reasoning-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -78072,6 +78184,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-policy-graded-evaluation-of-coding-agents-agentpatterns-ai",
       "target": "raw-policy-graded-evaluation-of-coding-agents-agentpatterns-ai"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-polished-but-unresolved-identifying-late-stage-pressure-states-in-long-horizon-tool-use",
+      "target": "raw-polished-but-unresolved-identifying-late-stage-pressure-states-in-long-horizon-tool-use"
     },
     {
       "type": "SUMMARIZES",
@@ -85666,6 +85783,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "late-stage-pressure-is-readable-in-hidden-states-before-an-agent-commits",
+      "target": "notes-on-polished-but-unresolved-identifying-late-stage-pressure-states-in-long-horizon-tool-use"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "late-stage-pressure-is-readable-in-hidden-states-before-an-agent-commits",
+      "target": "activations-hold-the-failing-step-before-the-model-writes-it"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "latent-and-energy-monitoring-catches-proxy-reward-divergence-early",
       "target": "notes-on-reward-hacking-in-the-era-of-large-models-mechanisms-emergent-misalignment-challenges"
     },
@@ -90528,64 +90655,15 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large",
-      "target": "chain-of-thought",
+      "source": "notes-on-polished-but-unresolved-identifying-late-stage-pressure-states-in-long-horizon-tool-use",
+      "target": "tool-use",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large",
-      "target": "reasoning-loop",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-improving-token-efficiency-in-github-agentic-workflows",
-      "target": "reasoning-loop",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability",
-      "target": "reasoning-loop",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-stateful-context-pruning-for-long-horizon-agents",
-      "target": "reasoning-loop",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-the-anatomy-of-an-ai-agent-architecting-reliable-quality-gates-for-non-deterministic",
-      "target": "reasoning-loop",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "deferred-compression-must-run-off-the-critical-path",
-      "target": "reasoning-loop",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "step-level-parallel-monitors-scope-the-trace-bet",
-      "target": "reasoning-loop",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "token-efficiency-comes-from-removing-avoidable-work-not-from-smaller-context-windows",
-      "target": "reasoning-loop",
+      "source": "late-stage-pressure-is-readable-in-hidden-states-before-an-agent-commits",
+      "target": "tool-use",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

@@ -151,6 +151,7 @@
 - [[notes-on-encrypted-reasoning-blocks-need-request-path-policy|Encrypted Reasoning Blocks Need Request-Path Policy]]
 - [[notes-on-playing-the-long-game-adversarial-self-play-for-multi-turn-safety|Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety]]
 - [[notes-on-beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large|Beyond Content Safety: Real-Time Monitoring for Reasoning Vulnerabilities in Large Language Models]]
+- [[notes-on-polished-but-unresolved-identifying-late-stage-pressure-states-in-long-horizon-tool-use|Polished but Unresolved: Identifying Late-Stage Pressure States in Long-Horizon Tool-Use Agents]]
 
 ## Notes
 
@@ -297,6 +298,7 @@
 - [[expiry-dates-and-a-ratchet-make-flake-quarantine-self-enforcing|Expiry dates and a ratchet make flake quarantine self-enforcing]]
 - [[request-path-policy-turns-encrypted-traces-into-an-auditable-boundary|Request-path policy turns encrypted traces into an auditable boundary]]
 - [[co-evolving-the-attacker-with-the-live-defender-closes-the-multi-turn-gap|Co-evolving the attacker with the live defender closes the multi-turn gap]]
+- [[late-stage-pressure-is-readable-in-hidden-states-before-an-agent-commits|Late-stage pressure is readable in hidden states before an agent commits]]
 
 ## Open questions
 
