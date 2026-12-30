@@ -48737,6 +48737,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-silent-cache-hit-regression-needs-a-multi-turn-e2e-harness.md"
+    },
+    {
+      "id": "raw-diagnosing-and-mitigating-context-rot-in-long-horizon-search",
+      "type": "RawArticle",
+      "label": "Diagnosing and Mitigating Context Rot in Long-horizon Search",
+      "title": "Diagnosing and Mitigating Context Rot in Long-horizon Search",
+      "url": "https://arxiv.org/html/2606.29718",
+      "hash_sha256": "0d9dfe8af4f55073",
+      "fetched_at": "2026-12-30T05:01:06Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/diagnosing-and-mitigating-context-rot-in-long-horizon-search.md",
+      "created_at": "2026-12-30T05:09:04Z"
+    },
+    {
+      "id": "notes-on-diagnosing-and-mitigating-context-rot-in-long-horizon-search",
+      "type": "SourceNote",
+      "label": "Notes on: Diagnosing and Mitigating Context Rot in Long-horizon Search",
+      "title": "Notes on: Diagnosing and Mitigating Context Rot in Long-horizon Search",
+      "raw": "diagnosing-and-mitigating-context-rot-in-long-horizon-search",
+      "url": "https://arxiv.org/html/2606.29718",
+      "created_at": "2026-12-30T05:01:33Z",
+      "updated_at": "2026-12-30T05:01:33Z",
+      "path": "source-notes/notes-on-diagnosing-and-mitigating-context-rot-in-long-horizon-search.md"
+    },
+    {
+      "id": "inconclusive-failure-rate-extends-the-focused-vs-full-gap-to-multi-turn-trajectories",
+      "type": "EvergreenNote",
+      "label": "Inconclusive-failure rate extends the focused-vs-full gap to multi-turn trajectories",
+      "title": "Inconclusive-failure rate extends the focused-vs-full gap to multi-turn trajectories",
+      "slug": "inconclusive-failure-rate-extends-the-focused-vs-full-gap-to-multi-turn-trajectories",
+      "inputs": [
+        "notes-on-diagnosing-and-mitigating-context-rot-in-long-horizon-search",
+        "the-focused-vs-full-prompt-gap-is-the-metric-that-tells-you-which-tokens-carry-signal"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2606.29718",
+        "https://www.trychroma.com/research/context-rot",
+        "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2026-12-30T05:07:54Z",
+      "updated_at": "2026-12-30T05:07:54Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/inconclusive-failure-rate-extends-the-focused-vs-full-gap-to-multi-turn-trajectories.md"
     }
   ],
   "edges": [
@@ -74888,6 +74936,55 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-incident-report-prompt-cache-invalidation-for-claude-code-on-bedrock-invoke-litellm",
+      "target": "tool-definitions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-incident-report-prompt-cache-invalidation-for-claude-code-on-bedrock-invoke-litellm",
+      "target": "token-counts",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-incident-report-prompt-cache-invalidation-for-claude-code-on-bedrock-invoke-litellm",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-silent-cache-hit-regression-needs-a-multi-turn-e2e-harness",
+      "target": "tool-definitions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-silent-cache-hit-regression-needs-a-multi-turn-e2e-harness",
+      "target": "token-counts",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-silent-cache-hit-regression-needs-a-multi-turn-e2e-harness",
+      "target": "million-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-silent-cache-hit-regression-needs-a-multi-turn-e2e-harness",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -76076,6 +76173,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-detourbench-trajectory-level-evaluation-of-interactive-agents-with-exact-minimum-action",
       "target": "raw-detourbench-trajectory-level-evaluation-of-interactive-agents-with-exact-minimum-action"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-diagnosing-and-mitigating-context-rot-in-long-horizon-search",
+      "target": "raw-diagnosing-and-mitigating-context-rot-in-long-horizon-search"
     },
     {
       "type": "SUMMARIZES",
@@ -84984,6 +85086,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "inconclusive-failure-rate-extends-the-focused-vs-full-gap-to-multi-turn-trajectories",
+      "target": "notes-on-diagnosing-and-mitigating-context-rot-in-long-horizon-search"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "inconclusive-failure-rate-extends-the-focused-vs-full-gap-to-multi-turn-trajectories",
+      "target": "the-focused-vs-full-prompt-gap-is-the-metric-that-tells-you-which-tokens-carry-signal"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "inconclusive-gate-verdicts-escalate-to-the-expensive-tier-or-a-human",
       "target": "notes-on-github-harsha-moparthy-evalgate-evaluation-driven-ci-for-ai-features-tiered-golden-sets"
     },
@@ -90262,50 +90374,71 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-incident-report-prompt-cache-invalidation-for-claude-code-on-bedrock-invoke-litellm",
-      "target": "tool-definitions",
+      "source": "notes-on-diagnosing-and-mitigating-context-rot-in-long-horizon-search",
+      "target": "test-time-scaling",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-incident-report-prompt-cache-invalidation-for-claude-code-on-bedrock-invoke-litellm",
-      "target": "token-counts",
+      "source": "notes-on-diagnosing-and-mitigating-context-rot-in-long-horizon-search",
+      "target": "context-compaction",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-incident-report-prompt-cache-invalidation-for-claude-code-on-bedrock-invoke-litellm",
-      "target": "claude-code",
+      "source": "notes-on-diagnosing-and-mitigating-context-rot-in-long-horizon-search",
+      "target": "context-management",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "a-silent-cache-hit-regression-needs-a-multi-turn-e2e-harness",
-      "target": "tool-definitions",
+      "source": "notes-on-diagnosing-and-mitigating-context-rot-in-long-horizon-search",
+      "target": "tool-calls",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "a-silent-cache-hit-regression-needs-a-multi-turn-e2e-harness",
-      "target": "token-counts",
+      "source": "notes-on-diagnosing-and-mitigating-context-rot-in-long-horizon-search",
+      "target": "context-length",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "a-silent-cache-hit-regression-needs-a-multi-turn-e2e-harness",
-      "target": "million-tokens",
+      "source": "notes-on-diagnosing-and-mitigating-context-rot-in-long-horizon-search",
+      "target": "context-rot",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "a-silent-cache-hit-regression-needs-a-multi-turn-e2e-harness",
-      "target": "claude-code",
+      "source": "inconclusive-failure-rate-extends-the-focused-vs-full-gap-to-multi-turn-trajectories",
+      "target": "context-length",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "inconclusive-failure-rate-extends-the-focused-vs-full-gap-to-multi-turn-trajectories",
+      "target": "test-time-scaling",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "inconclusive-failure-rate-extends-the-focused-vs-full-gap-to-multi-turn-trajectories",
+      "target": "context-management",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "inconclusive-failure-rate-extends-the-focused-vs-full-gap-to-multi-turn-trajectories",
+      "target": "agent-trajectories",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

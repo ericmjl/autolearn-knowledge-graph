@@ -471,6 +471,7 @@
 - [[slice-floors-sized-to-the-detectable-regression-then-budget-by-traffic|Slice floors sized to the detectable regression, then budget by traffic]]
 - [[motion-measures-activity-delivery-survives-when-ai-is-the-baseline|Motion measures activity; delivery survives when AI is the baseline]]
 - [[a-silent-cache-hit-regression-needs-a-multi-turn-e2e-harness|A silent cache-hit regression needs a multi-turn e2e harness]]
+- [[inconclusive-failure-rate-extends-the-focused-vs-full-gap-to-multi-turn-trajectories|Inconclusive-failure rate extends the focused-vs-full gap to multi-turn trajectories]]
 
 ## Open questions
 
