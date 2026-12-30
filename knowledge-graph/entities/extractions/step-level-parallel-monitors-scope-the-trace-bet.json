@@ -1,0 +1,106 @@
+{
+ "note": "step-level-parallel-monitors-scope-the-trace-bet",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "28ca2142c2b6bfb5",
+ "extracted_at": "2026-12-30T01:12:57-05:00",
+ "prompt_tokens": 1561,
+ "completion_tokens": 6527,
+ "reasoning_tokens": 5905,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 285.8,
+ "completion_tokens_all": 18527,
+ "entities": [
+  {
+   "name": "monitor",
+   "type": "Method",
+   "quote": "the monitor is an external LLM prompted with a nine-category taxonomy"
+  },
+  {
+   "name": "trace bet",
+   "type": "Concept",
+   "quote": "A step-level parallel monitor turns the trace bet into a scoped instrument"
+  },
+  {
+   "name": "nine-category taxonomy",
+   "type": "Concept",
+   "quote": "the monitor is an external LLM prompted with a nine-category taxonomy"
+  },
+  {
+   "name": "450-chain benchmark",
+   "type": "Dataset",
+   "quote": "On a 450-chain benchmark it reaches 84.88% step-level localization"
+  },
+  {
+   "name": "SelfCheckGPT",
+   "type": "Method",
+   "quote": "well ahead of SelfCheckGPT at 44.36%"
+  },
+  {
+   "name": "PRM baseline",
+   "type": "Method",
+   "quote": "and the PRM baseline at 68.83%"
+  },
+  {
+   "name": "step-level localization",
+   "type": "Metric",
+   "quote": "84.88% step-level localization"
+  },
+  {
+   "name": "error-type accuracy",
+   "type": "Metric",
+   "quote": "85.37% error-type accuracy"
+  },
+  {
+   "name": "confidence threshold",
+   "type": "Concept",
+   "quote": "gated on an operator-set confidence threshold"
+  },
+  {
+   "name": "BadChain",
+   "type": "Concept",
+   "quote": "BadChain concentrates on goal deviation at 60.8%"
+  },
+  {
+   "name": "4,111 annotated chains",
+   "type": "Dataset",
+   "quote": "across 4,111 annotated chains"
+  },
+  {
+   "name": "Human review",
+   "type": "Concept",
+   "quote": "Human review as the last gate"
+  }
+ ],
+ "relations": [
+  {
+   "source": "monitor",
+   "relation": "improves_on",
+   "target": "trace bet",
+   "quote": "A step-level parallel monitor turns the trace bet into a scoped instrument",
+   "verifier": "supported",
+   "verifier_reason": "Quote says monitor turns the trace bet into a scoped instrument, extending it."
+  },
+  {
+   "source": "monitor",
+   "relation": "uses",
+   "target": "nine-category taxonomy",
+   "quote": "the monitor is an external LLM prompted with a nine-category taxonomy",
+   "verifier": "supported",
+   "verifier_reason": "Monitor is an external LLM prompted with the nine-category taxonomy.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 2
+ },
+ "rejected_by_verifier": []
+}

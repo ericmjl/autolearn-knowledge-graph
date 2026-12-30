@@ -38085,7 +38085,7 @@
   "type": "Concept",
   "quote": "the inconclusive-failure rate is the share of trajectories that end in give-up or uncertain incorrect answer",
   "id": "inconclusive-failure-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "inconclusive-failure-rate-extends-the-focused-vs-full-gap-to-multi-turn-trajectories",
@@ -38130,7 +38130,7 @@
   "type": "Method",
   "quote": "keep-latest with summarization balances accuracy and cost",
   "id": "keep-latest-with-summarization",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "inconclusive-failure-rate-extends-the-focused-vs-full-gap-to-multi-turn-trajectories",
@@ -38148,7 +38148,7 @@
   "type": "Dataset",
   "quote": "on low-ISF datasets such as xbench-DeepSearch",
   "id": "xbench-deepsearch",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "inconclusive-gate-verdicts-escalate-to-the-expensive-tier-or-a-human",
@@ -60669,6 +60669,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large",
+  "kind": "source-note",
+  "surface": "Beyond Content Safety: Real-Time Monitoring for Reasoning Vulnerabilities in Large Language Models",
+  "type": "Paper",
+  "quote": "Notes on: Beyond Content Safety: Real-Time Monitoring for Reasoning Vulnerabilities in Large Language Models",
+  "id": "beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large-language-models",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large",
+  "kind": "source-note",
+  "surface": "reasoning safety",
+  "type": "Concept",
+  "quote": "The authors define reasoning safety as a security dimension orthogonal to content safety.",
+  "id": "reasoning-safety",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large",
+  "kind": "source-note",
+  "surface": "content safety",
+  "type": "Concept",
+  "quote": "The authors define reasoning safety as a security dimension orthogonal to content safety.",
+  "id": "content-safety",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large",
+  "kind": "source-note",
+  "surface": "Reasoning Safety Monitor",
+  "type": "Method",
+  "quote": "They then propose a Reasoning Safety Monitor: an off-the-shelf LLM running in parallel with the target model",
+  "id": "reasoning-safety-monitor",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large",
+  "kind": "source-note",
+  "surface": "Qwen3.5-35B-A3B",
+  "type": "Tool",
+  "quote": "the best monitor (Qwen3.5-35B-A3B) reaches 84.88% position accuracy",
+  "id": "qwen3.6-35b-a3b",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large",
+  "kind": "source-note",
+  "surface": "SelfCheckGPT",
+  "type": "Tool",
+  "quote": "SelfCheckGPT reaches 44.36%",
+  "id": "selfcheckgpt",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large",
+  "kind": "source-note",
+  "surface": "PRM baseline",
+  "type": "Method",
+  "quote": "the best PRM baseline 68.83%",
+  "id": "prm-baseline",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large",
+  "kind": "source-note",
+  "surface": "OmniMath",
+  "type": "Dataset",
+  "quote": "natural failures (OmniMath)",
+  "id": "omnimath",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large",
+  "kind": "source-note",
+  "surface": "4,111-chain annotated corpus",
+  "type": "Dataset",
+  "quote": "A 4,111-chain annotated corpus (OmniMath natural failures plus BadChain, Preemptive Answer, OverThink, Deadlock adversarial attacks)",
+  "id": "4-111-chain-annotated-corpus",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large",
+  "kind": "source-note",
+  "surface": "position accuracy",
+  "type": "Metric",
+  "quote": "reaches 84.88% position accuracy",
+  "id": "position-accuracy",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large",
+  "kind": "source-note",
+  "surface": "type accuracy",
+  "type": "Metric",
+  "quote": "85.37% type accuracy",
+  "id": "type-accuracy",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large",
+  "kind": "source-note",
+  "surface": "450 chains",
+  "type": "Dataset",
+  "quote": "On 450 chains the best monitor (Qwen3.5-35B-A3B) reaches 84.88% position accuracy",
+  "id": "450-chains",
+  "how": "new"
+ },
+ {
   "note": "notes-on-beyond-memory-majority-latent-source-reasoning-for-multi-agent-memory-arbitration",
   "kind": "source-note",
   "surface": "Memory Correlation Bias",
@@ -71817,7 +71925,7 @@
   "type": "Concept",
   "quote": "Inconclusive search failures dominate later stages of long trajectories.",
   "id": "inconclusive-search-failures",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-diagnosing-and-mitigating-context-rot-in-long-horizon-search",
@@ -71844,7 +71952,7 @@
   "type": "Method",
   "quote": "context isolation via sub-agent calls (FoldAgent) performs best",
   "id": "foldagent",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-diagnosing-and-mitigating-context-rot-in-long-horizon-search",
@@ -71880,7 +71988,7 @@
   "type": "Method",
   "quote": "Behavior-aware filtering gains 2.6% to 4.9%.",
   "id": "behavior-aware-filtering",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-diagnosing-and-mitigating-context-rot-in-long-horizon-search",
@@ -71889,7 +71997,7 @@
   "type": "Tool",
   "quote": "For Qwen3.5-397B-A17B with strong agentic ability, context isolation via sub-agent calls (FoldAgent) performs best",
   "id": "qwen3.5-397b-a17b",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-diagnosing-and-mitigating-context-rot-in-long-horizon-search",
@@ -71898,7 +72006,7 @@
   "type": "Tool",
   "quote": "for GLM-4.7 with weaker ability, FoldAgent is among the worst",
   "id": "glm-4.7",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-diagnosing-and-mitigating-context-rot-in-long-horizon-search",
@@ -160674,6 +160782,114 @@
   "type": "Concept",
   "quote": "so a run is never allowed to block generation on a lone terminal score.",
   "id": "lone-terminal-score",
+  "how": "alias"
+ },
+ {
+  "note": "step-level-parallel-monitors-scope-the-trace-bet",
+  "kind": "evergreen",
+  "surface": "monitor",
+  "type": "Method",
+  "quote": "the monitor is an external LLM prompted with a nine-category taxonomy",
+  "id": "monitor",
+  "how": "alias"
+ },
+ {
+  "note": "step-level-parallel-monitors-scope-the-trace-bet",
+  "kind": "evergreen",
+  "surface": "trace bet",
+  "type": "Concept",
+  "quote": "A step-level parallel monitor turns the trace bet into a scoped instrument",
+  "id": "trace-bet",
+  "how": "new"
+ },
+ {
+  "note": "step-level-parallel-monitors-scope-the-trace-bet",
+  "kind": "evergreen",
+  "surface": "nine-category taxonomy",
+  "type": "Concept",
+  "quote": "the monitor is an external LLM prompted with a nine-category taxonomy",
+  "id": "nine-category-taxonomy",
+  "how": "new"
+ },
+ {
+  "note": "step-level-parallel-monitors-scope-the-trace-bet",
+  "kind": "evergreen",
+  "surface": "450-chain benchmark",
+  "type": "Dataset",
+  "quote": "On a 450-chain benchmark it reaches 84.88% step-level localization",
+  "id": "450-chain-benchmark",
+  "how": "new"
+ },
+ {
+  "note": "step-level-parallel-monitors-scope-the-trace-bet",
+  "kind": "evergreen",
+  "surface": "SelfCheckGPT",
+  "type": "Method",
+  "quote": "well ahead of SelfCheckGPT at 44.36%",
+  "id": "selfcheckgpt",
+  "how": "alias"
+ },
+ {
+  "note": "step-level-parallel-monitors-scope-the-trace-bet",
+  "kind": "evergreen",
+  "surface": "PRM baseline",
+  "type": "Method",
+  "quote": "and the PRM baseline at 68.83%",
+  "id": "prm-baseline",
+  "how": "alias"
+ },
+ {
+  "note": "step-level-parallel-monitors-scope-the-trace-bet",
+  "kind": "evergreen",
+  "surface": "step-level localization",
+  "type": "Metric",
+  "quote": "84.88% step-level localization",
+  "id": "step-level-localization",
+  "how": "new"
+ },
+ {
+  "note": "step-level-parallel-monitors-scope-the-trace-bet",
+  "kind": "evergreen",
+  "surface": "error-type accuracy",
+  "type": "Metric",
+  "quote": "85.37% error-type accuracy",
+  "id": "error-type-accuracy",
+  "how": "new"
+ },
+ {
+  "note": "step-level-parallel-monitors-scope-the-trace-bet",
+  "kind": "evergreen",
+  "surface": "confidence threshold",
+  "type": "Concept",
+  "quote": "gated on an operator-set confidence threshold",
+  "id": "confidence-threshold",
+  "how": "alias"
+ },
+ {
+  "note": "step-level-parallel-monitors-scope-the-trace-bet",
+  "kind": "evergreen",
+  "surface": "BadChain",
+  "type": "Concept",
+  "quote": "BadChain concentrates on goal deviation at 60.8%",
+  "id": "badchain",
+  "how": "new"
+ },
+ {
+  "note": "step-level-parallel-monitors-scope-the-trace-bet",
+  "kind": "evergreen",
+  "surface": "4,111 annotated chains",
+  "type": "Dataset",
+  "quote": "across 4,111 annotated chains",
+  "id": "4-111-annotated-chains",
+  "how": "new"
+ },
+ {
+  "note": "step-level-parallel-monitors-scope-the-trace-bet",
+  "kind": "evergreen",
+  "surface": "Human review",
+  "type": "Concept",
+  "quote": "Human review as the last gate",
+  "id": "human-review",
   "how": "alias"
  },
  {

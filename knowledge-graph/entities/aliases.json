@@ -67853,6 +67853,108 @@
    "type": "Tool",
    "aliases": [],
    "status": "auto"
+  },
+  "beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large-language-models": {
+   "name": "Beyond Content Safety: Real-Time Monitoring for Reasoning Vulnerabilities in Large Language Models",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reasoning-safety": {
+   "name": "reasoning safety",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "content-safety": {
+   "name": "content safety",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reasoning-safety-monitor": {
+   "name": "Reasoning Safety Monitor",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "prm-baseline": {
+   "name": "PRM baseline",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "omnimath": {
+   "name": "OmniMath",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "4-111-chain-annotated-corpus": {
+   "name": "4,111-chain annotated corpus",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "position-accuracy": {
+   "name": "position accuracy",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "type-accuracy": {
+   "name": "type accuracy",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "450-chains": {
+   "name": "450 chains",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "trace-bet": {
+   "name": "trace bet",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "nine-category-taxonomy": {
+   "name": "nine-category taxonomy",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "450-chain-benchmark": {
+   "name": "450-chain benchmark",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "step-level-localization": {
+   "name": "step-level localization",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "error-type-accuracy": {
+   "name": "error-type accuracy",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "badchain": {
+   "name": "BadChain",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "4-111-annotated-chains": {
+   "name": "4,111 annotated chains",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -105558,6 +105660,106 @@
    "string": 0.714,
    "cosine": 0.928,
    "note": "notes-on-diagnosing-and-mitigating-context-rot-in-long-horizon-search",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "reasoning safety",
+   "b": "reasoning summary",
+   "b_id": "reasoning-summary",
+   "string": 0.788,
+   "cosine": 0.765,
+   "note": "notes-on-beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "content safety",
+   "b": "context anxiety",
+   "b_id": "context-anxiety",
+   "string": 0.759,
+   "cosine": 0.641,
+   "note": "notes-on-beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Reasoning Safety Monitor",
+   "b": "reasoning safety",
+   "b_id": "reasoning-safety",
+   "string": 0.8,
+   "cosine": 0.852,
+   "note": "notes-on-beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "PRM baseline",
+   "b": "re-baseline",
+   "b_id": "re-baseline",
+   "string": 0.87,
+   "cosine": 0.773,
+   "note": "notes-on-beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "position accuracy",
+   "b": "selection accuracy",
+   "b_id": "selection-accuracy",
+   "string": 0.8,
+   "cosine": 0.85,
+   "note": "notes-on-beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "type accuracy",
+   "b": "step accuracy",
+   "b_id": "step-accuracy",
+   "string": 0.846,
+   "cosine": 0.826,
+   "note": "notes-on-beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "nine-category taxonomy",
+   "b": "54-category taxonomy",
+   "b_id": "54-category-taxonomy",
+   "string": 0.857,
+   "cosine": 0.885,
+   "note": "step-level-parallel-monitors-scope-the-trace-bet",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "450-chain benchmark",
+   "b": "MoralChain benchmark",
+   "b_id": "moralchain-benchmark",
+   "string": 0.769,
+   "cosine": 0.711,
+   "note": "step-level-parallel-monitors-scope-the-trace-bet",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "error-type accuracy",
+   "b": "type accuracy",
+   "b_id": "type-accuracy",
+   "string": 0.812,
+   "cosine": 0.905,
+   "note": "step-level-parallel-monitors-scope-the-trace-bet",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "4,111 annotated chains",
+   "b": "4,111-chain annotated corpus",
+   "b_id": "4-111-chain-annotated-corpus",
+   "string": 0.8,
+   "cosine": 0.887,
+   "note": "step-level-parallel-monitors-scope-the-trace-bet",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

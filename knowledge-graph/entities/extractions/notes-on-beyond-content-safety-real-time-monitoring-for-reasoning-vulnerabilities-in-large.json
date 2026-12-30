@@ -1,0 +1,144 @@
+{
+ "note": "notes-on-beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "cc07066cc1382d7f",
+ "extracted_at": "2026-12-30T01:12:59-05:00",
+ "prompt_tokens": 1698,
+ "completion_tokens": 6077,
+ "reasoning_tokens": 4934,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 287.7,
+ "completion_tokens_all": 18077,
+ "entities": [
+  {
+   "name": "Beyond Content Safety: Real-Time Monitoring for Reasoning Vulnerabilities in Large Language Models",
+   "type": "Paper",
+   "quote": "Notes on: Beyond Content Safety: Real-Time Monitoring for Reasoning Vulnerabilities in Large Language Models"
+  },
+  {
+   "name": "reasoning safety",
+   "type": "Concept",
+   "quote": "The authors define reasoning safety as a security dimension orthogonal to content safety."
+  },
+  {
+   "name": "content safety",
+   "type": "Concept",
+   "quote": "The authors define reasoning safety as a security dimension orthogonal to content safety."
+  },
+  {
+   "name": "Reasoning Safety Monitor",
+   "type": "Method",
+   "quote": "They then propose a Reasoning Safety Monitor: an off-the-shelf LLM running in parallel with the target model"
+  },
+  {
+   "name": "Qwen3.5-35B-A3B",
+   "type": "Tool",
+   "quote": "the best monitor (Qwen3.5-35B-A3B) reaches 84.88% position accuracy"
+  },
+  {
+   "name": "SelfCheckGPT",
+   "type": "Tool",
+   "quote": "SelfCheckGPT reaches 44.36%"
+  },
+  {
+   "name": "PRM baseline",
+   "type": "Method",
+   "quote": "the best PRM baseline 68.83%"
+  },
+  {
+   "name": "OmniMath",
+   "type": "Dataset",
+   "quote": "natural failures (OmniMath)"
+  },
+  {
+   "name": "4,111-chain annotated corpus",
+   "type": "Dataset",
+   "quote": "A 4,111-chain annotated corpus (OmniMath natural failures plus BadChain, Preemptive Answer, OverThink, Deadlock adversarial attacks)"
+  },
+  {
+   "name": "position accuracy",
+   "type": "Metric",
+   "quote": "reaches 84.88% position accuracy"
+  },
+  {
+   "name": "type accuracy",
+   "type": "Metric",
+   "quote": "85.37% type accuracy"
+  },
+  {
+   "name": "450 chains",
+   "type": "Dataset",
+   "quote": "On 450 chains the best monitor (Qwen3.5-35B-A3B) reaches 84.88% position accuracy"
+  }
+ ],
+ "relations": [
+  {
+   "source": "reasoning safety",
+   "relation": "contrasts_with",
+   "target": "content safety",
+   "quote": "reasoning safety as a security dimension orthogonal to content safety",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly frames reasoning safety as orthogonal to content safety."
+  },
+  {
+   "source": "OmniMath",
+   "relation": "part_of",
+   "target": "4,111-chain annotated corpus",
+   "quote": "A 4,111-chain annotated corpus (OmniMath natural failures plus BadChain, Preemptive Answer, OverThink, Deadlock adversarial attacks)",
+   "verifier": "supported",
+   "verifier_reason": "Corpus is defined as OmniMath natural failures plus adversarial attacks."
+  },
+  {
+   "source": "Qwen3.5-35B-A3B",
+   "relation": "measured_by",
+   "target": "position accuracy",
+   "quote": "the best monitor (Qwen3.5-35B-A3B) reaches 84.88% position accuracy",
+   "verifier": "supported",
+   "verifier_reason": "Quote states the monitor reaches 84.88% position accuracy."
+  },
+  {
+   "source": "Qwen3.5-35B-A3B",
+   "relation": "measured_by",
+   "target": "type accuracy",
+   "quote": "the best monitor (Qwen3.5-35B-A3B) reaches 84.88% position accuracy and 85.37% type accuracy",
+   "verifier": "supported",
+   "verifier_reason": "Quote states the monitor reaches 85.37% type accuracy."
+  },
+  {
+   "source": "Qwen3.5-35B-A3B",
+   "relation": "improves_on",
+   "target": "SelfCheckGPT",
+   "quote": "the best monitor (Qwen3.5-35B-A3B) reaches 84.88% position accuracy and 85.37% type accuracy; SelfCheckGPT reaches 44.36%",
+   "verifier": "supported",
+   "verifier_reason": "Monitor scores far above SelfCheckGPT's 44.36%."
+  },
+  {
+   "source": "Qwen3.5-35B-A3B",
+   "relation": "improves_on",
+   "target": "PRM baseline",
+   "quote": "the best monitor (Qwen3.5-35B-A3B) reaches 84.88% position accuracy and 85.37% type accuracy; SelfCheckGPT reaches 44.36% and the best PRM baseline 68.83%",
+   "verifier": "supported",
+   "verifier_reason": "Monitor scores above best PRM baseline's 68.83%."
+  },
+  {
+   "source": "Qwen3.5-35B-A3B",
+   "relation": "evaluated_on",
+   "target": "450 chains",
+   "quote": "On 450 chains the best monitor (Qwen3.5-35B-A3B) reaches 84.88% position accuracy",
+   "verifier": "supported",
+   "verifier_reason": "Quote says monitor is evaluated on 450 chains."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

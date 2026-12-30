@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1220,
+ "completion_tokens": 769,
+ "reasoning_tokens": 498,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.8,
+ "completion_tokens_all": 769,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "reasoning safety",
+   "relation": "contrasts_with",
+   "target": "content safety",
+   "verdict": "supported",
+   "reason": "Quote explicitly frames reasoning safety as orthogonal to content safety."
+  },
+  {
+   "id": 1,
+   "source": "OmniMath",
+   "relation": "part_of",
+   "target": "4,111-chain annotated corpus",
+   "verdict": "supported",
+   "reason": "Corpus is defined as OmniMath natural failures plus adversarial attacks."
+  },
+  {
+   "id": 2,
+   "source": "Qwen3.5-35B-A3B",
+   "relation": "measured_by",
+   "target": "position accuracy",
+   "verdict": "supported",
+   "reason": "Quote states the monitor reaches 84.88% position accuracy."
+  },
+  {
+   "id": 3,
+   "source": "Qwen3.5-35B-A3B",
+   "relation": "measured_by",
+   "target": "type accuracy",
+   "verdict": "supported",
+   "reason": "Quote states the monitor reaches 85.37% type accuracy."
+  },
+  {
+   "id": 4,
+   "source": "Qwen3.5-35B-A3B",
+   "relation": "improves_on",
+   "target": "SelfCheckGPT",
+   "verdict": "supported",
+   "reason": "Monitor scores far above SelfCheckGPT's 44.36%."
+  },
+  {
+   "id": 5,
+   "source": "Qwen3.5-35B-A3B",
+   "relation": "improves_on",
+   "target": "PRM baseline",
+   "verdict": "supported",
+   "reason": "Monitor scores above best PRM baseline's 68.83%."
+  },
+  {
+   "id": 6,
+   "source": "Qwen3.5-35B-A3B",
+   "relation": "evaluated_on",
+   "target": "450 chains",
+   "verdict": "supported",
+   "reason": "Quote says monitor is evaluated on 450 chains."
+  }
+ ]
+}

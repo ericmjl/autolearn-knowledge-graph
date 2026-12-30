@@ -1,0 +1,30 @@
+{
+ "note": "step-level-parallel-monitors-scope-the-trace-bet",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 880,
+ "completion_tokens": 259,
+ "reasoning_tokens": 166,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 5.4,
+ "completion_tokens_all": 259,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "monitor",
+   "relation": "improves_on",
+   "target": "trace bet",
+   "verdict": "supported",
+   "reason": "Quote says monitor turns the trace bet into a scoped instrument, extending it."
+  },
+  {
+   "id": 1,
+   "source": "monitor",
+   "relation": "uses",
+   "target": "nine-category taxonomy",
+   "verdict": "supported",
+   "reason": "Monitor is an external LLM prompted with the nine-category taxonomy."
+  }
+ ]
+}

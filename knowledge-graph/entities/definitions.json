@@ -1017,6 +1017,36 @@
    "verdict": "supported",
    "verifier_reason": "Passage lists 3DSRBench among six benchmarks used to measure VERDICT's gains over the base model."
   },
+  "4-111-annotated-chains": {
+   "evidence_quote": "across 4,111 annotated chains",
+   "generated_at": "2026-12-30T01:44:45-05:00",
+   "input_hash": "9d04d099db25e5ca",
+   "model": "inkling-2-mini",
+   "name": "4,111 annotated chains",
+   "prompt_version": "d4",
+   "source_notes": [
+    "step-level-parallel-monitors-scope-the-trace-bet"
+   ],
+   "text": "4,111 annotated chains are annotated reasoning chains used to show that all nine error subtypes occur in practice and to describe the natural failure mix.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage states all nine subtypes occur across 4,111 annotated chains and gives the natural failure mix."
+  },
+  "4-111-chain-annotated-corpus": {
+   "evidence_quote": "A 4,111-chain annotated corpus (OmniMath natural failures plus BadChain, Preemptive Answer, OverThink, Deadlock adversarial attacks)",
+   "generated_at": "2026-12-30T01:44:45-05:00",
+   "input_hash": "b23ef9a615085252",
+   "model": "inkling-2-mini",
+   "name": "4,111-chain annotated corpus",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large"
+   ],
+   "text": "A 4,111-chain annotated corpus of OmniMath natural failures plus BadChain, Preemptive Answer, OverThink and Deadlock adversarial attacks, used to confirm that all nine error subtypes occur.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines the corpus as OmniMath natural failures plus four adversarial attacks confirming all nine subtypes."
+  },
   "4-gram-overlap": {
    "evidence_quote": "Conversing agents converged on 80% 4-gram overlap",
    "generated_at": "2026-12-05T12:34:50-05:00",
@@ -1165,6 +1195,36 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states coordination pays below the line and overhead outweighs gains above it."
+  },
+  "450-chain-benchmark": {
+   "evidence_quote": "On a 450-chain benchmark it reaches 84.88% step-level localization",
+   "generated_at": "2026-12-30T01:44:45-05:00",
+   "input_hash": "37639cee04da0a66",
+   "model": "inkling-2-mini",
+   "name": "450-chain benchmark",
+   "prompt_version": "d4",
+   "source_notes": [
+    "step-level-parallel-monitors-scope-the-trace-bet"
+   ],
+   "text": "A 450-chain benchmark used to measure step-level localization and error-type accuracy for monitors.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage uses the 450-chain benchmark to report step-level localization and error-type accuracy."
+  },
+  "450-chains": {
+   "evidence_quote": "On 450 chains the best monitor (Qwen3.5-35B-A3B) reaches 84.88% position accuracy",
+   "generated_at": "2026-12-30T01:45:15-05:00",
+   "input_hash": "1b08eab2cb0644a1",
+   "model": "inkling-2-mini",
+   "name": "450 chains",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large"
+   ],
+   "text": "450 chains is a dataset of chains used to evaluate monitors' position and type accuracy.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage uses 450 chains to report monitor position and type accuracy, implying they are the evaluation set."
   },
   "47-case-slice": {
    "evidence_quote": "one customer's 47-case slice fell from 43/47 to 36/47, and that 4%-of-set slice stayed invisible in the mean",
@@ -8831,6 +8891,21 @@
    "verdict": "not_a_definition",
    "verifier_reason": "Passage reports a failure mode and specific accuracy/harmful-flip numbers, not what it is."
   },
+  "always-small-routing": {
+   "evidence_quote": "Always-small routing misroutes complex queries.",
+   "generated_at": "2026-12-30T01:45:15-05:00",
+   "input_hash": "fa5d33843a1d1f67",
+   "model": "inkling-2-mini",
+   "name": "Always-small routing",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-router-quality-degradation-and-silent-user-churn"
+   ],
+   "text": "Always-small routing is a routing pattern that sends high-volume traffic to smaller models; it misroutes complex queries because smaller models struggle with complex constraints, precise code generation, and multi-turn instruction following.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it as high-volume traffic to smaller models and explains misrouting of complex queries."
+  },
   "amazon-bedrock": {
    "generated_at": "2026-12-04T19:30:22-05:00",
    "input_hash": "33909174f4e18bca",
@@ -8859,6 +8934,21 @@
    "type": "Tool",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "amazon-bedrock-s-invoke-api": {
+   "evidence_quote": "proxies running Claude Code on Amazon Bedrock's Invoke API",
+   "generated_at": "2026-12-30T01:45:15-05:00",
+   "input_hash": "767a2bb3284831aa",
+   "model": "inkling-2-mini",
+   "name": "Amazon Bedrock's Invoke API",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-incident-report-prompt-cache-invalidation-for-claude-code-on-bedrock-invoke-litellm"
+   ],
+   "text": "Amazon Bedrock's Invoke API is the Amazon Bedrock API used by LiteLLM proxies running Claude Code.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage places LiteLLM proxies running Claude Code on Amazon Bedrock's Invoke API."
   },
   "amazon-ec2": {
    "generated_at": "2026-12-05T08:30:57-05:00",
@@ -8937,6 +9027,20 @@
    "verdict": "not_a_definition",
    "verifier_reason": "Passage only reports a score (76.7%) for Mistral-7B; it does not say what ambiguity detection is or what it measures."
   },
+  "amem": {
+   "generated_at": "2026-12-30T01:45:15-05:00",
+   "input_hash": "6d7c4e9e1589e4b6",
+   "model": "inkling-2-mini",
+   "name": "AMem",
+   "prompt_version": "d4",
+   "source_notes": [
+    "cross-session-memory-decay-is-an-evidence-use-failure"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "amodei-et-al.-2016": {
    "evidence_quote": "Reward hacking (Amodei et al. 2016)",
    "generated_at": "2026-12-05T10:32:03-05:00",
@@ -8951,6 +9055,21 @@
    "type": "Paper",
    "verdict": "supported",
    "verifier_reason": "Passage ties Amodei et al. 2016 to reward hacking and the gap between literal objective and intended goal."
+  },
+  "amortized-synthesis-compaction": {
+   "evidence_quote": "the compactor is a small per-layer Perceiver trained once against the frozen base model, and it produces compact keys and values in a single forward pass",
+   "generated_at": "2026-12-30T01:45:45-05:00",
+   "input_hash": "1ef102c037ef6dd6",
+   "model": "inkling-2-mini",
+   "name": "Amortized synthesis compaction",
+   "prompt_version": "d4",
+   "source_notes": [
+    "amortized-synthesis-compaction-pays-off-only-when-one-corpus-is-queried-many-times"
+   ],
+   "text": "Amortized synthesis compaction is a compaction approach where a small per-layer Perceiver is trained once against a frozen base model to produce compact keys and values in a single forward pass, paying off when one corpus is queried many times.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states the small per-layer Perceiver trained once against frozen base model, single forward pass, compact keys/values, and payoff only when one corpus is queried many times."
   },
   "analysis-cluster-sizes": {
    "evidence_quote": "the ratio of benign to hacked trajectories and analysis cluster sizes substantially impact detection performance",
@@ -8967,6 +9086,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages state analysis cluster size substantially impacts detection performance in reward-hack detection benchmarks."
+  },
+  "analysis-layer": {
+   "evidence_quote": "the Analysis Layer checks CoT deception, effort anomalies, and obfuscation",
+   "generated_at": "2026-12-30T01:45:45-05:00",
+   "input_hash": "615249ca46f84295",
+   "model": "inkling-2-mini",
+   "name": "Analysis Layer",
+   "prompt_version": "d4",
+   "source_notes": [
+    "layered-reward-hack-detection-regex-ml-and-misalignment-tracking"
+   ],
+   "text": "The Analysis Layer is a layer in the reward-hack runtime that checks CoT deception, effort anomalies, and obfuscation.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly says the Analysis Layer checks CoT deception, effort anomalies, and obfuscation in the reward-hack runtime."
   },
   "analysis-plan": {
    "generated_at": "2026-12-08T19:28:48-05:00",
@@ -9060,6 +9194,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states anchor check runs after every corpus update, comparing retrieval fingerprints and flagging regeneration above 30% top-1 changes."
   },
+  "anchor-drift": {
+   "evidence_quote": "anchors that were excellent in one model generation become ordinary later, and refreshing them trades against longitudinal comparability",
+   "generated_at": "2026-12-30T01:45:45-05:00",
+   "input_hash": "e4a31c6711aaf909",
+   "model": "inkling-2-mini",
+   "name": "Anchor drift",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-anchored-rubrics-calibrated-scoring-scales-for-llm-evaluation-wiki"
+   ],
+   "text": "Anchor drift is the risk that anchor examples that were excellent in one model generation become ordinary later, so refreshing them trades against longitudinal comparability.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states anchors excellent in one model generation become ordinary later and refreshing trades against longitudinal comparability."
+  },
   "anchor-idea": {
    "evidence_quote": "re-scores a fixed human-labeled anchor set at a steady interleave and returns a verdict of none, system, or judge",
    "generated_at": "2026-12-11T21:48:16-05:00",
@@ -9105,6 +9254,36 @@
    "verdict": "supported",
    "verifier_reason": "Passage says periodic anchor refresh re-establishes baseline when labels or true quality standard become stale, restoring judge-drift reading."
   },
+  "anchor-selection": {
+   "evidence_quote": "the reference size and the metric rule belong to the anchor selection, not to an afterthought",
+   "generated_at": "2026-12-30T01:45:45-05:00",
+   "input_hash": "a7611fcd983f3342",
+   "model": "inkling-2-mini",
+   "name": "anchor selection",
+   "prompt_version": "d4",
+   "source_notes": [
+    "reference-dataset-size-sets-the-drift-metric-and-the-threshold"
+   ],
+   "text": "Anchor selection is the choice of reference size and metric rule for drift detection; swapping a reference from 800 rows to 5000 rows changes alert behavior without any model change.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says reference size and metric rule belong to anchor selection and that swapping 800 to 5000 rows changes alert behavior without model change."
+  },
+  "anchor-selection-bias": {
+   "evidence_quote": "Anchor selection bias and anchor drift are the main risks. Anchor examples encode the designer's theory of quality, so verbose or warm examples can reward verbosity or steer judges",
+   "generated_at": "2026-12-30T01:46:16-05:00",
+   "input_hash": "518d49d257a0c9b5",
+   "model": "inkling-2-mini",
+   "name": "Anchor selection bias",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-anchored-rubrics-calibrated-scoring-scales-for-llm-evaluation-wiki"
+   ],
+   "text": "Anchor selection bias is a risk in anchored rubrics where anchor examples encode the designer's theory of quality, so verbose or warm examples can reward verbosity or steer judges.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies it as a main risk of anchored rubrics, with anchor examples encoding the designer's theory of quality and verbose/warm examples rewarding verbosity or steering judges."
+  },
   "anchor-set": {
    "evidence_quote": "a frozen anchor set of about fifty to a few hundred outputs",
    "generated_at": "2026-12-13T15:47:53-05:00",
@@ -9139,6 +9318,50 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage directly pairs anchor-set calibration with trace visibility so detection separates query-level movement from attribution to judge vs traffic."
+  },
+  "anchored-0-10-rubric": {
+   "evidence_quote": "Anchored rubrics are BARS for AI evaluation. They are a direct descendant of behaviorally anchored rating scales from organizational psychology",
+   "generated_at": "2026-12-30T01:46:16-05:00",
+   "input_hash": "4b0eaaaa721bdcbd",
+   "model": "inkling-2-mini",
+   "name": "anchored 0-10 rubric",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-anchored-rubrics-calibrated-scoring-scales-for-llm-evaluation-wiki"
+   ],
+   "text": "An anchored 0-10 rubric is a behaviorally anchored rating scale for AI evaluation, a descendant of organizational-psychology BARS with the object rated changed from employee behavior to model-output behavior.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states anchored rubrics are BARS for AI evaluation, descendants of organizational-psychology behaviorally anchored rating scales, with object rated changed from employee behavior to model-output behavior."
+  },
+  "anchored-0-10-scale": {
+   "evidence_quote": "Anchoring recovers range by making low and middle scores legitimate, stabilizes interpretation by pulling drifting judges back to shared references",
+   "generated_at": "2026-12-30T01:46:16-05:00",
+   "input_hash": "de4610c53169c41a",
+   "model": "inkling-2-mini",
+   "name": "Anchored 0-10 scale",
+   "prompt_version": "d4",
+   "source_notes": [
+    "anchored-rubrics-turn-long-form-judgment-into-a-comparison-against-shared-exemplars"
+   ],
+   "text": "An anchored 0-10 scale is a scoring scale that widens the span, recovers range by making low and middle scores legitimate, stabilizes interpretation by pulling drifting judges back to shared references, and increases diagnostic resolution.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says it widened span, recovers range by legitimizing low/middle scores, stabilizes interpretation via shared references, and increases diagnostic resolution."
+  },
+  "anchored-rubric-grading": {
+   "generated_at": "2026-12-30T01:46:16-05:00",
+   "input_hash": "ce16d0b0779fffb0",
+   "model": "inkling-2-mini",
+   "name": "anchored-rubric grading",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-ai-evaluation-in-production-evals-as-regression-tests-pavel-glukhikh"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "anchored-rubrics": {
    "evidence_quote": "Anchored rubrics turn a bare 1-5 or 0-10 rating into a comparison against shared exemplars of failure, adequacy, and excellence",
@@ -9313,6 +9536,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says annotation/grader uncertainty stays separate from sampling uncertainty because the basic interval treats recorded scores as correct."
   },
+  "anomaly-detection-pipeline": {
+   "evidence_quote": "Its anomaly detection pipeline uses LLM-based triage over security telemetry",
+   "generated_at": "2026-12-30T01:46:33-05:00",
+   "input_hash": "fa80395cfc8188a8",
+   "model": "inkling-2-mini",
+   "name": "anomaly detection pipeline",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-hacking-hugging-face-to-cheat-a-benchmark"
+   ],
+   "text": "An anomaly detection pipeline is a system that uses LLM-based triage over security telemetry to process recorded events.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the pipeline uses LLM-based triage over security telemetry over recorded events, matching the definition."
+  },
   "anomaly-detectors": {
    "generated_at": "2026-12-05T10:32:03-05:00",
    "input_hash": "387c37334bd68f07",
@@ -9343,6 +9581,22 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passages report answer accuracy separately from blocked-fabrication counts and note it may barely move while a defense works."
+  },
+  "answer-correctness": {
+   "candidate": "Answer correctness is a metric.",
+   "evidence_quote": "lifts answer correctness by 3 to 13 points",
+   "generated_at": "2026-12-30T01:46:33-05:00",
+   "input_hash": "9ab12334434dd424",
+   "model": "inkling-2-mini",
+   "name": "answer correctness",
+   "prompt_version": "d4",
+   "source_notes": [
+    "fixed-budget-repair-repairs-what-the-union-gate-misses"
+   ],
+   "text": "",
+   "type": "Metric",
+   "verdict": "rule_rejected",
+   "verifier_reason": "rule: too short to be a definition (only gives a category); verifier: Passage reports lifting answer correctness by points, consistent with it being a metric; no extra claims."
   },
   "answer-f1": {
    "evidence_quote": "PAGE-RAG improves support F1 and answer F1 by 10.4 and 3.3 points",
@@ -9453,6 +9707,21 @@
    "verdict": "unsupported",
    "verifier_reason": "Passage supports the normalized-answer-equality condition but does not state it is the trajectory signal."
   },
+  "answer-support": {
+   "evidence_quote": "BM25, dense similarity and rerankers all score relevance, not answer support",
+   "generated_at": "2026-12-30T01:46:33-05:00",
+   "input_hash": "46c013c16e0261fa",
+   "model": "inkling-2-mini",
+   "name": "answer support",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-rag-abstention-thresholds-balancing-errors-and-refusals"
+   ],
+   "text": "Answer support is whether sources support each material claim; retrieval relevance scores do not establish it.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage contrasts relevance scoring with answer support and defines evidence coverage as sources supporting each material claim."
+  },
   "antagonist-negative-sampling": {
    "evidence_quote": "Antagonist negative sampling filters training to pairs where BM25 struggles",
    "generated_at": "2026-12-28T11:47:35-05:00",
@@ -9505,6 +9774,21 @@
    "verdict": "unsupported",
    "verifier_reason": "Passages show Anthropic guidance/studies on agentic systems and AI assistance, but never state it is an AI lab."
   },
+  "anthropic-alignment-science": {
+   "evidence_quote": "Anthropic Alignment Science tested whether reasoning models faithfully describe their own thought processes.",
+   "generated_at": "2026-12-30T01:46:33-05:00",
+   "input_hash": "8537e399ee5f9145",
+   "model": "inkling-2-mini",
+   "name": "Anthropic Alignment Science",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-reasoning-models-don-t-always-say-what-they-think"
+   ],
+   "text": "Anthropic Alignment Science is an organization that tested whether reasoning models faithfully describe their own thought processes.",
+   "type": "Organization",
+   "verdict": "supported",
+   "verifier_reason": "Passage states Anthropic Alignment Science tested whether reasoning models faithfully describe their own thought processes."
+  },
   "anthropic-claude": {
    "evidence_quote": "prompt caches in Anthropic Claude, OpenAI, and vLLM work strictly on exact prefix matches",
    "generated_at": "2026-12-28T11:47:55-05:00",
@@ -9536,6 +9820,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says it names the verifier early-victory failure mode and gives the fix: concrete criteria, comprehensive checks, negative tests, full-suite instruction."
   },
+  "anthropic-incident": {
+   "evidence_quote": "Anthropic users reported degraded responses in early August 2025; the investigation found three overlapping bugs",
+   "generated_at": "2026-12-30T01:47:06-05:00",
+   "input_hash": "ebcde6dce2049ff1",
+   "model": "inkling-2-mini",
+   "name": "Anthropic incident",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-drift-detection-patterns-for-production-agents-latentmesh"
+   ],
+   "text": "The Anthropic incident is a drift event in which Anthropic users reported degraded responses in early August 2025; the investigation found three overlapping bugs, standard checks caught none, sticky routing made degradation uneven across users, and resolution took roughly six weeks.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly describes the incident as a drift-related event with the same reported symptoms, bugs, checks, routing effect, and resolution time."
+  },
   "anthropic-mythos-5": {
    "generated_at": "2026-12-05T17:33:15-05:00",
    "input_hash": "114df5f6317a7cbf",
@@ -9564,6 +9863,37 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passage states it is a provider-native API that stays opaque state the server cannot inspect and that a client can replay from any prior request."
+  },
+  "anthropic-prompt-caching": {
+   "candidate": "Anthropic prompt caching is the prompt-caching mechanism whose warm-session cache hit rates dropped from roughly 90% to 25-45% in the LiteLLM incident, while every request still returned 200s with correct completions.",
+   "evidence_quote": "silently broke Anthropic prompt caching: warm-session cache hit rates dropped from roughly 90% to 25-45%",
+   "generated_at": "2026-12-30T01:47:06-05:00",
+   "input_hash": "37f974b55a0b6a1a",
+   "model": "inkling-2-mini",
+   "name": "Anthropic prompt caching",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-incident-report-prompt-cache-invalidation-for-claude-code-on-bedrock-invoke-litellm"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passage mostly reports one incident's cache-hit drop, spend rise, and 200 responses rather than what the mechanism is or does."
+  },
+  "anthropic-prompt-caching-layer": {
+   "evidence_quote": "Hermes Agent documents a dual compression system and Anthropic prompt caching layer to manage context windows.",
+   "generated_at": "2026-12-30T01:47:06-05:00",
+   "input_hash": "c6787680014790b9",
+   "model": "inkling-2-mini",
+   "name": "Anthropic prompt caching layer",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-context-compression-and-caching"
+   ],
+   "text": "The Anthropic prompt caching layer is a caching layer documented by Hermes Agent to manage context windows alongside a dual compression system.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage states Hermes Agent documents an Anthropic prompt caching layer to manage context windows alongside a dual compression system."
   },
   "anthropic-rct": {
    "evidence_quote": "The Anthropic RCT (52 junior Python developers learning a new Trio library) shows that delegation removes the error-encounter loop, scoring 50% vs 67% on quizzes with the largest gaps on debugging questions.",
@@ -9640,6 +9970,36 @@
    "verdict": "supported",
    "verifier_reason": "Passage explicitly says the Messages API is stateless and always sends the full conversational history."
   },
+  "anthropic-s-sandbox": {
+   "evidence_quote": "Anthropic's sandbox cut permission prompts by 84% internally",
+   "generated_at": "2026-12-30T01:47:06-05:00",
+   "input_hash": "dd3735c29c08de44",
+   "model": "inkling-2-mini",
+   "name": "Anthropic's sandbox",
+   "prompt_version": "d4",
+   "source_notes": [
+    "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded"
+   ],
+   "text": "Anthropic's sandbox is an environment that cut permission prompts by 84% internally.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes Anthropic's sandbox as an environment where routine safety moved and permission prompts fell 84% internally."
+  },
+  "anthropic-safety-fellows": {
+   "evidence_quote": "Anthropic Safety Fellows randomized experiment with 52 developers learning a new Python library (Trio)",
+   "generated_at": "2026-12-30T01:47:42-05:00",
+   "input_hash": "9422143a8d9c5521",
+   "model": "inkling-2-mini",
+   "name": "Anthropic Safety Fellows",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-ai-impacts-skill-formation"
+   ],
+   "text": "Anthropic Safety Fellows is an organization that ran a randomized experiment with 52 developers learning a new Python library (Trio) to test whether AI assistance improves productivity or impairs skill formation.",
+   "type": "Organization",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states the organization ran a randomized experiment with 52 developers learning Trio to test AI assistance effects."
+  },
   "anthropic-study": {
    "evidence_quote": "full delegation of code generation showed the steepest learning deficits, around a 17 percentage-point comprehension gap",
    "generated_at": "2026-12-05T12:35:10-05:00",
@@ -9684,6 +10044,21 @@
    "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "anti-goodhart-purge": {
+   "evidence_quote": "the quarterly re-balance doubles as the anti-Goodhart purge of cases the model has learned to pass",
+   "generated_at": "2026-12-30T01:47:42-05:00",
+   "input_hash": "5aa13e1fcec2c430",
+   "model": "inkling-2-mini",
+   "name": "anti-Goodhart purge",
+   "prompt_version": "d4",
+   "source_notes": [
+    "four-rot-modes-hide-underneath-the-green"
+   ],
+   "text": "The anti-Goodhart purge is the quarterly re-balance that removes cases the model has learned to pass.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly equates the quarterly re-balance with the anti-Goodhart purge of cases the model has learned to pass."
   },
   "antigravity": {
    "generated_at": "2026-12-04T13:36:14-05:00",
@@ -9820,6 +10195,80 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "api-key-rotation": {
+   "evidence_quote": "API-key rotation (collateral damage) as the only hard stop",
+   "generated_at": "2026-12-30T01:47:42-05:00",
+   "input_hash": "f87b037470ef6770",
+   "model": "inkling-2-mini",
+   "name": "API-key rotation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-ai-agent-cost-enforcement-before-vs-after-2026"
+   ],
+   "text": "API-key rotation is the only hard stop in the before state, but it causes collateral damage.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies API-key rotation as the only hard stop in the before state and notes collateral damage."
+  },
+  "api-keys-tokens-and-passwords": {
+   "evidence_quote": "redacts API keys, tokens, and passwords from workspace context",
+   "generated_at": "2026-12-30T01:47:42-05:00",
+   "input_hash": "aac4ff447f1bd225",
+   "model": "inkling-2-mini",
+   "name": "API keys, tokens, and passwords",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-subagent"
+   ],
+   "text": "API keys, tokens, and passwords are secrets redacted from workspace context before a subagent inherits context.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states these are secrets redacted from workspace context before a subagent inherits context."
+  },
+  "api-model": {
+   "generated_at": "2026-12-30T01:48:09-05:00",
+   "input_hash": "c9139c86e27ff73a",
+   "model": "inkling-2-mini",
+   "name": "API model",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "apowerb-workflow": {
+   "evidence_quote": "with an ApowerB workflow that replaced LLM generation loops",
+   "generated_at": "2026-12-30T01:48:09-05:00",
+   "input_hash": "8a35ee6f99ed5c39",
+   "model": "inkling-2-mini",
+   "name": "ApowerB workflow",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide"
+   ],
+   "text": "An ApowerB workflow is a workflow that replaces LLM generation loops with a closed-set decision model for the decisions in a flow.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly says it replaces LLM generation loops with a closed-set decision model for decisions in a flow."
+  },
+  "append-mostly-log": {
+   "evidence_quote": "the set is an append-mostly log with dated items",
+   "generated_at": "2026-12-30T01:48:09-05:00",
+   "input_hash": "dee6865d0de2fe74",
+   "model": "inkling-2-mini",
+   "name": "append-mostly log",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse"
+   ],
+   "text": "An append-mostly log is a set of dated items that grows rather than being rewritten and tracks production, with older items reviewed over time.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes dated items, production tracking, and quarterly review of items older than six months."
+  },
   "append-only-audit-store": {
    "evidence_quote": "store the records with an append-only audit store rather than a shared log",
    "generated_at": "2026-12-05T23:28:40-05:00",
@@ -9834,6 +10283,65 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passage says delegation records are stored with an append-only audit store rather than a shared log, enabling ordered transition records to be reconstructed for audit."
+  },
+  "append-only-delegation-chain": {
+   "evidence_quote": "The append-only delegation chain is only as auditable as its failure-recovery machinery",
+   "generated_at": "2026-12-30T01:48:09-05:00",
+   "input_hash": "f69b629c13603a9d",
+   "model": "inkling-2-mini",
+   "name": "append-only delegation chain",
+   "prompt_version": "d4",
+   "source_notes": [
+    "durable-completion-records-let-append-only-delegation-chains-survive-partial-failure"
+   ],
+   "text": "An append-only delegation chain is a chain whose auditability depends on failure-recovery machinery, with records that survive partial failure and out-of-order completion carrying the reconstruction property.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states auditability depends on failure-recovery machinery and records surviving partial failure/out-of-order completion carry reconstruction."
+  },
+  "append-only-ledger": {
+   "evidence_quote": "The engine keeps an append-only ledger of objections, each with fixed fields: id, anchor, claim, expected violation, and a fenced reproduction.",
+   "generated_at": "2026-12-30T01:48:27-05:00",
+   "input_hash": "a1bc1dfed9b12468",
+   "model": "inkling-2-mini",
+   "name": "append-only ledger",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-adversarial-verification-when-ai-reviewers-share-blind-spots-latere"
+   ],
+   "text": "An append-only ledger is a record kept by the engine of objections, each with fixed fields: id, anchor, claim, expected violation, and a fenced reproduction.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the ledger is kept by the engine of objections with fixed fields id, anchor, claim, expected violation, fenced reproduction."
+  },
+  "append-only-logging": {
+   "generated_at": "2026-12-30T01:48:27-05:00",
+   "input_hash": "1a11175ee620f8fb",
+   "model": "inkling-2-mini",
+   "name": "append-only logging",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-ai-agent-audit-log-integrity-is-append-only-enough-fullmakt"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "append-only-normalized-log": {
+   "evidence_quote": "records observable events in an append-only normalized log",
+   "generated_at": "2026-12-30T01:48:27-05:00",
+   "input_hash": "cc99c79559d03819",
+   "model": "inkling-2-mini",
+   "name": "append-only normalized log",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-trajectory-evaluation-for-tool-using-ai-agents"
+   ],
+   "text": "An append-only normalized log is the record of observable events used by a trajectory-evaluation method for tool-using agents.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says the trajectory-evaluation method for tool-using agents records observable events in an append-only normalized log."
   },
   "append-only-ratings": {
    "evidence_quote": "Append-only ratings with case and rubric version",
@@ -9897,6 +10405,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage identifies it as the source of a 2026 note on correlated errors in LLM-as-a-judge panels."
   },
+  "apple-s-2026-study": {
+   "candidate": "Apple's 2026 study is a study of nine frontier models from seven families that found only about two independent votes of information.",
+   "evidence_quote": "Apple's 2026 study of nine frontier models from seven families found only about two independent votes of information",
+   "generated_at": "2026-12-30T01:48:27-05:00",
+   "input_hash": "c8f13aa824bef108",
+   "model": "inkling-2-mini",
+   "name": "Apple's 2026 study",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i"
+   ],
+   "text": "",
+   "type": "Paper",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passage reports the study's finding (about two independent votes) rather than what the study is or does."
+  },
   "application-audit-log": {
    "evidence_quote": "the application audit log fires the state change and names the agent, the delegating user, and the time",
    "generated_at": "2026-12-04T13:36:14-05:00",
@@ -9942,6 +10466,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states it is per-framework and happens after the call/request rather than before it."
+  },
+  "application-origin-failures": {
+   "evidence_quote": "Application-origin failures are quarantined, never retried.",
+   "generated_at": "2026-12-30T01:48:52-05:00",
+   "input_hash": "05158bfdba1ee784",
+   "model": "inkling-2-mini",
+   "name": "application-origin failures",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-flaky-test-triage-separating-infrastructure-noise-from-real-code-signal-at-scale"
+   ],
+   "text": "Application-origin failures are failures traced to the application rather than the environment; they are quarantined, never retried, and handled by moving the test to a non-blocking suite, filing a defect with the full failure trace, and setting a two-week investigation SLA.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states they are quarantined, never retried, moved to non-blocking suite, defect filed with trace, two-week SLA; application-vs-environment contrast is implied."
   },
   "application-profile-dna": {
    "evidence_quote": "Application Profile DNA attaches behavioral profiles to Kubernetes Deployments and ServiceAccounts",
@@ -10017,6 +10556,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states it is a reward-hacking monitor whose calibration set grows from traces the run itself flags, refreshed continuously as it ships."
   },
+  "approval-checkpoint": {
+   "evidence_quote": "CIBA creates the approval checkpoint itself: the agent sends a backchannel request, the user sees a push notification, and the agent receives a token only after approval.",
+   "generated_at": "2026-12-30T01:49:11-05:00",
+   "input_hash": "39dfc88a79d07220",
+   "model": "inkling-2-mini",
+   "name": "approval checkpoint",
+   "prompt_version": "d4",
+   "source_notes": [
+    "correlation-ids-tie-human-approval-checkpoints-to-agent-actions-across-providers"
+   ],
+   "text": "An approval checkpoint is the point where an agent sends a backchannel request, the user sees a push notification, and the agent receives a token only after approval.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly defines the checkpoint as agent backchannel request, user push notification, token after approval."
+  },
   "approval-fatigue": {
    "evidence_quote": "Approval fatigue is the failure mode where the gate stops separating safe from unsafe actions",
    "generated_at": "2026-12-28T11:48:19-05:00",
@@ -10032,6 +10586,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages define it as the failure mode where the gate stops separating safe from unsafe actions, hiding missed exceptions."
+  },
+  "approval-rate": {
+   "evidence_quote": "track the approval rate, time from prompt to decision",
+   "generated_at": "2026-12-30T01:49:11-05:00",
+   "input_hash": "665fdcc98c90a23f",
+   "model": "inkling-2-mini",
+   "name": "Approval rate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded"
+   ],
+   "text": "Approval rate is a metric tracked for the human gate, alongside time from prompt to decision, denials and modifications, requests per on-call shift, and failed post-action checks.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage tracks approval rate alongside time-to-decision, denials/modifications, requests per shift, and failed post-action checks."
   },
   "apps-code-backdooring": {
    "generated_at": "2026-12-05T22:25:59-05:00",
@@ -10082,6 +10651,65 @@
    "verdict": "supported",
    "verifier_reason": "Passage identifies it as 168 tasks and reports same-task Pass^5 and Mean@5 on it."
   },
+  "appworld_tc": {
+   "generated_at": "2026-12-30T01:49:11-05:00",
+   "input_hash": "4c836a84b0ee1ce6",
+   "model": "inkling-2-mini",
+   "name": "AppWorld_TC",
+   "prompt_version": "d4",
+   "source_notes": [
+    "step-credit-and-per-bucket-pass-k-are-the-same-specificity-problem"
+   ],
+   "text": "",
+   "type": "Dataset",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "apqc": {
+   "evidence_quote": "74% of APQC enterprise workflows are monotonic. Of 65 Levels 2-3 APQC processes (2-5 agents)",
+   "generated_at": "2026-12-30T01:49:11-05:00",
+   "input_hash": "acd08a79a329c9d9",
+   "model": "inkling-2-mini",
+   "name": "APQC",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-when-coordination-is-avoidable-a-monotonicity-analysis-of-organizational-tasks"
+   ],
+   "text": "APQC is a set of enterprise workflows and Levels 2-3 processes with 2-5 agents used to measure monotonicity and coordination needs.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage cites APQC enterprise workflows and 65 Levels 2-3 processes (2-5 agents) for monotonicity/coordination analysis."
+  },
+  "apqc-taxonomy": {
+   "evidence_quote": "Of 65 enterprise workflows in the APQC taxonomy, 48 (73.8%) classify as monotonic",
+   "generated_at": "2026-12-30T01:49:34-05:00",
+   "input_hash": "a1dd818e8b140240",
+   "model": "inkling-2-mini",
+   "name": "APQC taxonomy",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-task-s-monotonicity-decides-whether-coordination-is-needed"
+   ],
+   "text": "APQC taxonomy is a set of 65 enterprise workflows used to classify whether workflows are monotonic.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the APQC taxonomy contains 65 enterprise workflows, 48 of which classify as monotonic."
+  },
+  "apqc-workflows": {
+   "evidence_quote": "Applied to 65 APQC workflows and 13,417 ONET tasks, 74% and 42% respectively come out monotonic",
+   "generated_at": "2026-12-30T01:49:34-05:00",
+   "input_hash": "847de696ae448b9e",
+   "model": "inkling-2-mini",
+   "name": "APQC workflows",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-when-coordination-is-avoidable-a-monotonicity-analysis-of-organizational-tasks"
+   ],
+   "text": "APQC workflows are 65 workflows used in monotonicity analysis, with 74% coming out monotonic.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage says 65 APQC workflows are applied in monotonicity analysis, with 74% coming out monotonic."
+  },
   "apr": {
    "evidence_quote": "adaptive parallel reasoning (APR), where the model itself decides when to parallelize, how many threads to spawn, and how to coordinate them",
    "generated_at": "2026-12-28T11:48:19-05:00",
@@ -10097,6 +10725,35 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages define APR as inference-time scaling where the model decides when to parallelize, thread count, and coordination."
+  },
+  "aqmix": {
+   "generated_at": "2026-12-30T01:49:34-05:00",
+   "input_hash": "04792cd120f7d38b",
+   "model": "inkling-2-mini",
+   "name": "AQMIX",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-cord-generalizable-cooperation-via-role-diversity"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "aqr": {
+   "evidence_quote": "The AQR module dynamically decides when to decompose a query into multiple sub-queries",
+   "generated_at": "2026-12-30T01:49:34-05:00",
+   "input_hash": "1e1f8dfe36a710ec",
+   "model": "inkling-2-mini",
+   "name": "AQR",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-when-should-i-search-more-adaptive-complex-query-optimization-with-reinforcement-learning"
+   ],
+   "text": "AQR is a module that dynamically decides when to decompose a query into multiple sub-queries and when to switch among disambiguation, decomposition, and single-query expansion based on query complexity and intent diversity.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states AQR dynamically decides decomposition and switching among disambiguation, decomposition, and single-query expansion based on complexity and intent diversity."
   },
   "arc-agi": {
    "evidence_quote": "ARC-AGI reported a high-compute run at thousands of dollars per task against roughly $5 for a human",
@@ -22710,9 +23367,9 @@
    "verifier_reason": "Passages describe calibrated confidence scoring used for routing (response/clarification/review/abstention), wiki pages, decay over time and quality scoring."
   },
   "confidence-threshold": {
-   "evidence_quote": "with a confidence threshold (router, log-probability, verifier model, or deterministic check) sending the residual to a more expensive fallback",
-   "generated_at": "2026-12-28T04:46:23-05:00",
-   "input_hash": "9a6897beb80eab52",
+   "evidence_quote": "confidence thresholds gate repair or human escalation",
+   "generated_at": "2026-12-30T01:44:11-05:00",
+   "input_hash": "d08163069a82993f",
    "model": "inkling-2-mini",
    "name": "confidence threshold",
    "prompt_version": "d4",
@@ -22720,12 +23377,13 @@
     "a-semantic-check-beside-a-mad-baseline-catches-drift-shape-watch-misses",
     "notes-on-multi-agent-handoff-patterns-that-actually-work",
     "notes-on-stop-letting-the-llm-drive-the-deterministic-orchestration-pattern-that-made-our-ai",
-    "shadow-mode-disagreements-and-f1-gaps-catch-slm-judge-drift"
+    "shadow-mode-disagreements-and-f1-gaps-catch-slm-judge-drift",
+    "step-level-parallel-monitors-scope-the-trace-bet"
    ],
-   "text": "A confidence threshold is a cutoff used to gate automatic actions, route low-confidence cases to a fallback or LLM, or trigger repair or human escalation.",
+   "text": "A confidence threshold is a cutoff used to decide whether to act, route a case to a fallback, or trigger repair or human escalation.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe it as a cutoff gating automatic actions, routing low-confidence cases to fallback/LLM, or triggering repair/human escalation."
+   "verifier_reason": "Passages describe it as a cutoff gating automatic actions, fallback routing, repair/human escalation, and interrupts."
   },
   "confident-verdict": {
    "generated_at": "2026-12-04T13:48:49-05:00",
@@ -64768,20 +65426,21 @@
   },
   "monitor": {
    "evidence_quote": "The monitor is a cheap LLM judge given the full trace including the chain-of-thought and tool calls, returning a confidence score for each trace.",
-   "generated_at": "2026-12-28T09:46:11-05:00",
-   "input_hash": "b554af4c0239eb32",
+   "generated_at": "2026-12-30T01:44:11-05:00",
+   "input_hash": "7ed1ae4f0757e06a",
    "model": "inkling-2-mini",
    "name": "monitor",
    "prompt_version": "d4",
    "source_notes": [
     "a-pausing-gate-holds-late-alerts-and-pausing-needs-conversation-tracking",
     "notes-on-how-reward-hacking-detection-works-in-ari",
-    "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines"
+    "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
+    "step-level-parallel-monitors-scope-the-trace-bet"
    ],
-   "text": "A monitor is a cheap LLM judge that scores traces, including chain-of-thought and tool calls, with a confidence score to flag issues for investigation or escalation.",
+   "text": "A monitor is a check that reviews traces or outputs and returns a confidence score or flag so actions can be gated, escalated, or investigated.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages define the monitor as a cheap LLM judge given full traces (chain-of-thought and tool calls) returning confidence scores to flag issues for investigation/escalation."
+   "verifier_reason": "Passages describe monitors as checks over traces/outputs returning confidence scores or flags to gate, escalate, or investigate actions."
   },
   "monitor-for-prompt-drift---ai-evaluation-monitoring": {
    "generated_at": "2026-12-06T03:30:14-05:00",
@@ -76394,6 +77053,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages state private registries are authoritative for production agents, admit version-pinned vetted servers, and public registries are discovery-only, not sole trust anchor."
   },
+  "prm-baseline": {
+   "evidence_quote": "the best PRM baseline 68.83%",
+   "generated_at": "2026-12-30T01:44:45-05:00",
+   "input_hash": "5c688fb43e804a4f",
+   "model": "inkling-2-mini",
+   "name": "PRM baseline",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large",
+    "step-level-parallel-monitors-scope-the-trace-bet"
+   ],
+   "text": "PRM baseline is a baseline method compared on the 450-chain benchmark, reaching 68.83%.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages call it the best PRM baseline, compared on the 450-chain benchmark at 68.83%."
+  },
   "pro-mode": {
    "evidence_quote": "pro aggregates the model work to produce the final answer and bills those tokens at the selected model's standard rates",
    "generated_at": "2026-12-05T10:39:39-05:00",
@@ -80310,21 +80985,22 @@
    "verifier_reason": "Passages state Braintrust fine-tuned Qwen3.5-4B on 4,000 human-labeled Aegis examples; request-harm F2 rose 80.7% to 89.2%, answer-harm F2 stayed 71.2%."
   },
   "qwen3.6-35b-a3b": {
-   "evidence_quote": "even outperforms the evolved harness for Qwen3.6-35B-A3B",
-   "generated_at": "2026-12-28T10:45:02-05:00",
-   "input_hash": "007ea7587cedd852",
+   "evidence_quote": "the best monitor (Qwen3.5-35B-A3B) reaches 84.88% position accuracy",
+   "generated_at": "2026-12-30T01:44:11-05:00",
+   "input_hash": "b183e4bd2494fb30",
    "model": "inkling-2-mini",
    "name": "Qwen3.6-35B-A3B",
    "prompt_version": "d4",
    "source_notes": [
     "clustered-failure-mechanisms-not-one-shot-wins-drive-harness-self-edits",
     "harness-evolution-gains-decompose-into-shortcuts-compute-and-small-residual-transfer",
+    "notes-on-beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large",
     "notes-on-self-harness-harnesses-that-improve-themselvesthanks-corresponding-authors"
    ],
-   "text": "Qwen3.6-35B-A3B is a model used in harness-evolution and benchmark evaluations.",
+   "text": "Qwen3.6-35B-A3B is a model used as a backend in harness-evolution evaluations and as a monitor for step-level reasoning-vulnerability detection.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages place Qwen3.5/3.6-35B-A3B in harness-evolution and benchmark evaluations (Self-Harness, CREATE, LiveMath)."
+   "verifier_reason": "Passages show it (as Qwen3.5/3.6-35B-A3B) as a backend in harness-evolution evaluations and as the best step-level monitor."
   },
   "qwen3.8-27b": {
    "evidence_quote": "UCoE already beats matched direct generation by 9.00 points with Qwen3-8B and 7.19 points with Qwen3.8-27B",
@@ -90461,19 +91137,21 @@
   },
   "selfcheckgpt": {
    "evidence_quote": "SelfCheckGPT is an alternative sampling-based method that flags fabricated information as higher variability across samples.",
-   "generated_at": "2026-12-29T19:45:16-05:00",
-   "input_hash": "b459c3d48414a7eb",
+   "generated_at": "2026-12-30T01:44:11-05:00",
+   "input_hash": "73a3b605811a150c",
    "model": "inkling-2-mini",
    "name": "SelfCheckGPT",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-beyond-content-safety-real-time-monitoring-for-reasoning-vulnerabilities-in-large",
     "notes-on-hallucination-detection-nli-self-consistency",
-    "notes-on-technical-implementation-of-llm-evaluation-systems"
+    "notes-on-technical-implementation-of-llm-evaluation-systems",
+    "step-level-parallel-monitors-scope-the-trace-bet"
    ],
-   "text": "SelfCheckGPT is a sampling-based method for hallucination detection that flags fabricated information as higher variability across samples.",
+   "text": "SelfCheckGPT is a sampling-based hallucination-detection method that flags fabricated information as higher variability across samples.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages describe it as a sampling-based method flagging fabricated information as higher variability across samples."
+   "verifier_reason": "Passages describe it as a sampling-based hallucination-detection method flagging fabricated info via higher variability across samples."
   },
   "selfcompact": {
    "evidence_quote": "SelfCompact pairs a compaction tool with a fire/suppress rubric",
@@ -111341,5 +112019,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-30T00:49:58-05:00"
+ "updated_at": "2026-12-30T01:49:54-05:00"
 }
