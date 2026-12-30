@@ -1,0 +1,146 @@
+{
+ "note": "coverage-only-fires-when-the-decomposition-behind-it-is-grounded",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "27dca331b278be4a",
+ "extracted_at": "2026-12-29T20:09:45-05:00",
+ "prompt_tokens": 1442,
+ "completion_tokens": 5628,
+ "reasoning_tokens": 4488,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 100.7,
+ "completion_tokens_all": 5628,
+ "entities": [
+  {
+   "name": "support gate",
+   "type": "Concept",
+   "quote": "A support gate counts fully supported material claims against total material claims"
+  },
+  {
+   "name": "material claims",
+   "type": "Concept",
+   "quote": "A support gate counts fully supported material claims against total material claims"
+  },
+  {
+   "name": "DecompScore",
+   "type": "Metric",
+   "quote": "DecompScore, the count of subclaims supported by the original sentence, separates methods"
+  },
+  {
+   "name": "Russell/neo-Davidsonian approach",
+   "type": "Method",
+   "quote": "42.3 for the Russell/neo-Davidsonian approach built from manually atomized examples"
+  },
+  {
+   "name": "PredPatt",
+   "type": "Method",
+   "quote": "29.2 for PredPatt"
+  },
+  {
+   "name": "CoNLL-U",
+   "type": "Method",
+   "quote": "27.1 for CoNLL-U"
+  },
+  {
+   "name": "WiCE Claim-Split method",
+   "type": "Method",
+   "quote": "20.0 for the WiCE Claim-Split method"
+  },
+  {
+   "name": "In-context examples",
+   "type": "Method",
+   "quote": "In-context examples drive decomposition more than prompt wording"
+  },
+  {
+   "name": "Prompt wording",
+   "type": "Method",
+   "quote": "In-context examples drive decomposition more than prompt wording"
+  },
+  {
+   "name": "High atomicity and coverage",
+   "type": "Concept",
+   "quote": "High atomicity and coverage beat high coherence alone"
+  },
+  {
+   "name": "High coherence alone",
+   "type": "Concept",
+   "quote": "High atomicity and coverage beat high coherence alone"
+  },
+  {
+   "name": "Filtering subclaims that do not cohere",
+   "type": "Method",
+   "quote": "Filtering subclaims that do not cohere with the original claim raises FActScore in 80 of 84 cases"
+  }
+ ],
+ "relations": [
+  {
+   "source": "support gate",
+   "relation": "uses",
+   "target": "material claims",
+   "quote": "A support gate counts fully supported material claims against total material claims",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the support gate counts fully supported material claims against total material claims.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Russell/neo-Davidsonian approach",
+   "relation": "measured_by",
+   "target": "DecompScore",
+   "quote": "DecompScore, the count of subclaims supported by the original sentence, separates methods: 42.3 for the Russell/neo-Davidsonian approach built from manually atomized examples",
+   "verifier": "supported",
+   "verifier_reason": "DecompScore separates methods, with 42.3 for the Russell/neo-Davidsonian approach."
+  },
+  {
+   "source": "PredPatt",
+   "relation": "measured_by",
+   "target": "DecompScore",
+   "quote": "DecompScore, the count of subclaims supported by the original sentence, separates methods: 42.3 for the Russell/neo-Davidsonian approach built from manually atomized examples, about 32 for FActScore-style and Chen-style examples, 29.2 for PredPatt",
+   "verifier": "supported",
+   "verifier_reason": "DecompScore separates methods, with 29.2 for PredPatt."
+  },
+  {
+   "source": "CoNLL-U",
+   "relation": "measured_by",
+   "target": "DecompScore",
+   "quote": "DecompScore, the count of subclaims supported by the original sentence, separates methods: 42.3 for the Russell/neo-Davidsonian approach built from manually atomized examples, about 32 for FActScore-style and Chen-style examples, 29.2 for PredPatt, 27.1 for CoNLL-U",
+   "verifier": "supported",
+   "verifier_reason": "DecompScore separates methods, with 27.1 for CoNLL-U."
+  },
+  {
+   "source": "WiCE Claim-Split method",
+   "relation": "measured_by",
+   "target": "DecompScore",
+   "quote": "DecompScore, the count of subclaims supported by the original sentence, separates methods: 42.3 for the Russell/neo-Davidsonian approach built from manually atomized examples, about 32 for FActScore-style and Chen-style examples, 29.2 for PredPatt, 27.1 for CoNLL-U, and 20.0 for the WiCE Claim-Split method",
+   "verifier": "supported",
+   "verifier_reason": "DecompScore separates methods, with 20.0 for the WiCE Claim-Split method."
+  },
+  {
+   "source": "In-context examples",
+   "relation": "contrasts_with",
+   "target": "Prompt wording",
+   "quote": "In-context examples drive decomposition more than prompt wording",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets in-context examples against prompt wording (\"more than\")."
+  },
+  {
+   "source": "High atomicity and coverage",
+   "relation": "contrasts_with",
+   "target": "High coherence alone",
+   "quote": "High atomicity and coverage beat high coherence alone",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets high atomicity and coverage against high coherence alone (\"beat\")."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

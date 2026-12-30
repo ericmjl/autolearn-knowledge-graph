@@ -1,0 +1,155 @@
+{
+ "note": "notes-on-a-closer-look-at-claim-decomposition",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "e98fb708bc6f5167",
+ "extracted_at": "2026-12-29T20:09:30-05:00",
+ "prompt_tokens": 1649,
+ "completion_tokens": 4674,
+ "reasoning_tokens": 3539,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 85.7,
+ "completion_tokens_all": 4674,
+ "entities": [
+  {
+   "name": "FActScore",
+   "type": "Metric",
+   "quote": "The number and nature of subclaims FActScore evaluates depend entirely on the decomposition method used"
+  },
+  {
+   "name": "DecompScore",
+   "type": "Metric",
+   "quote": "DecompScore is the average number of subclaims supported by the original sentence that was decomposed"
+  },
+  {
+   "name": "R-ND",
+   "type": "Method",
+   "quote": "The R-ND approach (Russell/neo-Davidsonian atomization with manually decomposed in-context examples) attains DecompScore 42.3"
+  },
+  {
+   "name": "WiCE Claim-Split",
+   "type": "Method",
+   "quote": "WiCE Claim-Split method (20.0, less than half of R-ND)"
+  },
+  {
+   "name": "PredPatt",
+   "type": "Method",
+   "quote": "PredPatt subclaims are often ungrammatical, non-atomic and not coherent with the original claim"
+  },
+  {
+   "name": "in-context examples",
+   "type": "Method",
+   "quote": "manually decomposed in-context examples"
+  },
+  {
+   "name": "atomicity",
+   "type": "Concept",
+   "quote": "Methods with higher atomicity and coverage achieve higher DecompScore"
+  },
+  {
+   "name": "coverage",
+   "type": "Concept",
+   "quote": "WiCE has high coherence and coverage but low atomicity"
+  },
+  {
+   "name": "coherence",
+   "type": "Concept",
+   "quote": "WiCE has high coherence and coverage but low atomicity"
+  },
+  {
+   "name": "measurement error",
+   "type": "Concept",
+   "quote": "Decomposition introduces measurement error"
+  },
+  {
+   "name": "A Closer Look at Claim Decomposition",
+   "type": "Paper",
+   "quote": "Notes on: A Closer Look at Claim Decomposition"
+  },
+  {
+   "name": "LLM-based decomposition methods",
+   "type": "Method",
+   "quote": "LLM-based decomposition methods differ widely from each other in atomicity, coverage and coherence"
+  }
+ ],
+ "relations": [
+  {
+   "source": "R-ND",
+   "relation": "measured_by",
+   "target": "DecompScore",
+   "quote": "The R-ND approach (Russell/neo-Davidsonian atomization with manually decomposed in-context examples) attains DecompScore 42.3",
+   "verifier": "supported",
+   "verifier_reason": "R-ND attains DecompScore 42.3, indicating measurement by it."
+  },
+  {
+   "source": "R-ND",
+   "relation": "improves_on",
+   "target": "WiCE Claim-Split",
+   "quote": "The R-ND approach (Russell/neo-Davidsonian atomization with manually decomposed in-context examples) attains DecompScore 42.3, far above FActScore-inspired methods (~32) and far above the WiCE Claim-Split method (20.0, less than half of R-ND)",
+   "verifier": "supported",
+   "verifier_reason": "R-ND is far above WiCE Claim-Split (42.3 vs 20.0)."
+  },
+  {
+   "source": "R-ND",
+   "relation": "uses",
+   "target": "in-context examples",
+   "quote": "The R-ND approach (Russell/neo-Davidsonian atomization with manually decomposed in-context examples)",
+   "verifier": "supported",
+   "verifier_reason": "R-ND uses manually decomposed in-context examples.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "FActScore",
+   "relation": "uses",
+   "target": "in-context examples",
+   "quote": "FActScore and Chen et al. use the same in-context examples and generate near-identical decompositions",
+   "verifier": "supported",
+   "verifier_reason": "Quote states FActScore uses the same in-context examples.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "WiCE Claim-Split",
+    "relation": "measured_by",
+    "target": "DecompScore",
+    "quote": "WiCE has high coherence and coverage but low atomicity, giving it the lowest DecompScore (20.0)"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "PredPatt",
+    "relation": "contrasts_with",
+    "target": "WiCE Claim-Split",
+    "quote": "PredPatt subclaims are often ungrammatical, non-atomic and not coherent with the original claim, with only 86% supported by the original claim (4 subclaims per biography removed on average), and it has the lowest coverage. WiCE has high coherence and coverage but low atomicity, giving it the lowest DecompScore (20.0)"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "DecompScore",
+   "relation": "uses",
+   "target": "FActScore",
+   "quote": "It introduces DecompScore, an adaptation of FActScore that measures the number of subclaims supported by the original claim",
+   "verifier": "supported",
+   "verifier_reason": "DecompScore is described as an adaptation of FActScore.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

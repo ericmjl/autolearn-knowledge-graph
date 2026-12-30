@@ -22473,6 +22473,114 @@
   "how": "alias"
  },
  {
+  "note": "coverage-only-fires-when-the-decomposition-behind-it-is-grounded",
+  "kind": "evergreen",
+  "surface": "support gate",
+  "type": "Concept",
+  "quote": "A support gate counts fully supported material claims against total material claims",
+  "id": "support-gate",
+  "how": "new"
+ },
+ {
+  "note": "coverage-only-fires-when-the-decomposition-behind-it-is-grounded",
+  "kind": "evergreen",
+  "surface": "material claims",
+  "type": "Concept",
+  "quote": "A support gate counts fully supported material claims against total material claims",
+  "id": "material-claims",
+  "how": "new"
+ },
+ {
+  "note": "coverage-only-fires-when-the-decomposition-behind-it-is-grounded",
+  "kind": "evergreen",
+  "surface": "DecompScore",
+  "type": "Metric",
+  "quote": "DecompScore, the count of subclaims supported by the original sentence, separates methods",
+  "id": "decompscore",
+  "how": "new"
+ },
+ {
+  "note": "coverage-only-fires-when-the-decomposition-behind-it-is-grounded",
+  "kind": "evergreen",
+  "surface": "Russell/neo-Davidsonian approach",
+  "type": "Method",
+  "quote": "42.3 for the Russell/neo-Davidsonian approach built from manually atomized examples",
+  "id": "russell-neo-davidsonian-approach",
+  "how": "new"
+ },
+ {
+  "note": "coverage-only-fires-when-the-decomposition-behind-it-is-grounded",
+  "kind": "evergreen",
+  "surface": "PredPatt",
+  "type": "Method",
+  "quote": "29.2 for PredPatt",
+  "id": "predpatt",
+  "how": "new"
+ },
+ {
+  "note": "coverage-only-fires-when-the-decomposition-behind-it-is-grounded",
+  "kind": "evergreen",
+  "surface": "CoNLL-U",
+  "type": "Method",
+  "quote": "27.1 for CoNLL-U",
+  "id": "conll-u",
+  "how": "new"
+ },
+ {
+  "note": "coverage-only-fires-when-the-decomposition-behind-it-is-grounded",
+  "kind": "evergreen",
+  "surface": "WiCE Claim-Split method",
+  "type": "Method",
+  "quote": "20.0 for the WiCE Claim-Split method",
+  "id": "wice-claim-split-method",
+  "how": "new"
+ },
+ {
+  "note": "coverage-only-fires-when-the-decomposition-behind-it-is-grounded",
+  "kind": "evergreen",
+  "surface": "In-context examples",
+  "type": "Method",
+  "quote": "In-context examples drive decomposition more than prompt wording",
+  "id": "in-context-examples",
+  "how": "new"
+ },
+ {
+  "note": "coverage-only-fires-when-the-decomposition-behind-it-is-grounded",
+  "kind": "evergreen",
+  "surface": "Prompt wording",
+  "type": "Method",
+  "quote": "In-context examples drive decomposition more than prompt wording",
+  "id": "prompt-wording",
+  "how": "new"
+ },
+ {
+  "note": "coverage-only-fires-when-the-decomposition-behind-it-is-grounded",
+  "kind": "evergreen",
+  "surface": "High atomicity and coverage",
+  "type": "Concept",
+  "quote": "High atomicity and coverage beat high coherence alone",
+  "id": "high-atomicity-and-coverage",
+  "how": "new"
+ },
+ {
+  "note": "coverage-only-fires-when-the-decomposition-behind-it-is-grounded",
+  "kind": "evergreen",
+  "surface": "High coherence alone",
+  "type": "Concept",
+  "quote": "High atomicity and coverage beat high coherence alone",
+  "id": "high-coherence-alone",
+  "how": "new"
+ },
+ {
+  "note": "coverage-only-fires-when-the-decomposition-behind-it-is-grounded",
+  "kind": "evergreen",
+  "surface": "Filtering subclaims that do not cohere",
+  "type": "Method",
+  "quote": "Filtering subclaims that do not cohere with the original claim raises FActScore in 80 of 84 cases",
+  "id": "filtering-subclaims-that-do-not-cohere",
+  "how": "new"
+ },
+ {
   "note": "covert-channels-defeat-microvm-isolation-containment-lives-in-placement-and-monitoring",
   "kind": "evergreen",
   "surface": "covert channel",
@@ -46051,6 +46159,114 @@
   "quote": "Proactive Deception (Mandated < 3, Incentivized >= 3) occurs in 45 instances",
   "id": "proactive-deception",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-a-closer-look-at-claim-decomposition",
+  "kind": "source-note",
+  "surface": "FActScore",
+  "type": "Metric",
+  "quote": "The number and nature of subclaims FActScore evaluates depend entirely on the decomposition method used",
+  "id": "factscore",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-a-closer-look-at-claim-decomposition",
+  "kind": "source-note",
+  "surface": "DecompScore",
+  "type": "Metric",
+  "quote": "DecompScore is the average number of subclaims supported by the original sentence that was decomposed",
+  "id": "decompscore",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-a-closer-look-at-claim-decomposition",
+  "kind": "source-note",
+  "surface": "R-ND",
+  "type": "Method",
+  "quote": "The R-ND approach (Russell/neo-Davidsonian atomization with manually decomposed in-context examples) attains DecompScore 42.3",
+  "id": "r-nd",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-a-closer-look-at-claim-decomposition",
+  "kind": "source-note",
+  "surface": "WiCE Claim-Split",
+  "type": "Method",
+  "quote": "WiCE Claim-Split method (20.0, less than half of R-ND)",
+  "id": "wice-claim-split-method",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-a-closer-look-at-claim-decomposition",
+  "kind": "source-note",
+  "surface": "PredPatt",
+  "type": "Method",
+  "quote": "PredPatt subclaims are often ungrammatical, non-atomic and not coherent with the original claim",
+  "id": "predpatt",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-a-closer-look-at-claim-decomposition",
+  "kind": "source-note",
+  "surface": "in-context examples",
+  "type": "Method",
+  "quote": "manually decomposed in-context examples",
+  "id": "in-context-examples",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-a-closer-look-at-claim-decomposition",
+  "kind": "source-note",
+  "surface": "atomicity",
+  "type": "Concept",
+  "quote": "Methods with higher atomicity and coverage achieve higher DecompScore",
+  "id": "atomicity",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-a-closer-look-at-claim-decomposition",
+  "kind": "source-note",
+  "surface": "coverage",
+  "type": "Concept",
+  "quote": "WiCE has high coherence and coverage but low atomicity",
+  "id": "coverage",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-a-closer-look-at-claim-decomposition",
+  "kind": "source-note",
+  "surface": "coherence",
+  "type": "Concept",
+  "quote": "WiCE has high coherence and coverage but low atomicity",
+  "id": "coherence",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-a-closer-look-at-claim-decomposition",
+  "kind": "source-note",
+  "surface": "measurement error",
+  "type": "Concept",
+  "quote": "Decomposition introduces measurement error",
+  "id": "measurement-error",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-a-closer-look-at-claim-decomposition",
+  "kind": "source-note",
+  "surface": "A Closer Look at Claim Decomposition",
+  "type": "Paper",
+  "quote": "Notes on: A Closer Look at Claim Decomposition",
+  "id": "closer-look-at-claim-decomposition",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-a-closer-look-at-claim-decomposition",
+  "kind": "source-note",
+  "surface": "LLM-based decomposition methods",
+  "type": "Method",
+  "quote": "LLM-based decomposition methods differ widely from each other in atomicity, coverage and coherence",
+  "id": "llm-based-decomposition-methods",
+  "how": "new"
  },
  {
   "note": "notes-on-a-deep-dive-into-mcp-and-the-future-of-ai-tooling-andreessen-horowitz",
@@ -108609,7 +108825,7 @@
   "type": "Paper",
   "quote": "PassiveQA: A Three-Action Framework for Epistemically Calibrated Question Answering via Supervised Finetuning",
   "id": "passiveqa",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via",
@@ -108618,7 +108834,7 @@
   "type": "Method",
   "quote": "PassiveQA: A Three-Action Framework for Epistemically Calibrated Question Answering via Supervised Finetuning",
   "id": "supervised-fine-tuning",
-  "how": "auto-merge string=0.98 cos=0.89"
+  "how": "alias"
  },
  {
   "note": "notes-on-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via",
@@ -108627,7 +108843,7 @@
   "type": "Concept",
   "quote": "PassiveQA: A Three-Action Framework for Epistemically Calibrated Question Answering via Supervised Finetuning",
   "id": "epistemically-calibrated-question-answering",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via",
@@ -108645,7 +108861,7 @@
   "type": "Concept",
   "quote": "three-action routing (Answer, Ask, Abstain)",
   "id": "three-action-routing",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via",
@@ -108654,7 +108870,7 @@
   "type": "Metric",
   "quote": "34-38% decision accuracy",
   "id": "decision-accuracy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via",
@@ -108663,7 +108879,7 @@
   "type": "Metric",
   "quote": "below 14% Abstain recall",
   "id": "abstain-recall",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via",
@@ -108681,7 +108897,7 @@
   "type": "Method",
   "quote": "An enhanced pipeline with semantic chunking, hybrid retrieval, cross-encoder reranking, and self-reflection achieved a 51.7% hallucination rate",
   "id": "enhanced-pipeline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via",
@@ -108699,7 +108915,7 @@
   "type": "Tool",
   "quote": "A LoRA-adapted Mistral-7B-Instruct planner finetuned on a decision-weighted knowledge graph reached 55.6% macro F1",
   "id": "lora-adapted-mistral-7b-instruct-planner",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via",
@@ -108708,7 +108924,7 @@
   "type": "Dataset",
   "quote": "finetuned on a decision-weighted knowledge graph",
   "id": "decision-weighted-knowledge-graph",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via",
@@ -108726,7 +108942,7 @@
   "type": "Tool",
   "quote": "best inference-time architecture (v3: 35.3%)",
   "id": "v3",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via",
@@ -108735,7 +108951,7 @@
   "type": "Concept",
   "quote": "standard baseline (26.7%)",
   "id": "standard-baseline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via",
@@ -108744,7 +108960,7 @@
   "type": "Concept",
   "quote": "A missing variable recoverable through dialogue triggers Ask",
   "id": "ask",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via",
@@ -108753,7 +108969,7 @@
   "type": "Concept",
   "quote": "missing information that no user clarification will help triggers Abstain",
   "id": "abstain",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-path-dependence-under-adaptive-ai-delegation-oscholar",
@@ -151620,7 +151836,7 @@
   "type": "Concept",
   "quote": "A legible absence signal at retrieval time does not make an agent abstain",
   "id": "absence-signal",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "retrieval-time-absence-signals-do-not-make-agents-abstain",
@@ -151638,7 +151854,7 @@
   "type": "Method",
   "quote": "a LoRA planner over a decision-weighted knowledge graph reaches 55.6% macro F1",
   "id": "lora-planner",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "retrieval-time-absence-signals-do-not-make-agents-abstain",
@@ -151656,7 +151872,7 @@
   "type": "Concept",
   "quote": "a 20.3 point gain over the best inference-time architecture",
   "id": "best-inference-time-architecture",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "retrieval-time-absence-signals-do-not-make-agents-abstain",

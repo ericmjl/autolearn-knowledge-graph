@@ -1,0 +1,70 @@
+{
+ "note": "coverage-only-fires-when-the-decomposition-behind-it-is-grounded",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1258,
+ "completion_tokens": 756,
+ "reasoning_tokens": 435,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 9.6,
+ "completion_tokens_all": 756,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "support gate",
+   "relation": "uses",
+   "target": "material claims",
+   "verdict": "supported",
+   "reason": "Quote says the support gate counts fully supported material claims against total material claims."
+  },
+  {
+   "id": 1,
+   "source": "Russell/neo-Davidsonian approach",
+   "relation": "measured_by",
+   "target": "DecompScore",
+   "verdict": "supported",
+   "reason": "DecompScore separates methods, with 42.3 for the Russell/neo-Davidsonian approach."
+  },
+  {
+   "id": 2,
+   "source": "PredPatt",
+   "relation": "measured_by",
+   "target": "DecompScore",
+   "verdict": "supported",
+   "reason": "DecompScore separates methods, with 29.2 for PredPatt."
+  },
+  {
+   "id": 3,
+   "source": "CoNLL-U",
+   "relation": "measured_by",
+   "target": "DecompScore",
+   "verdict": "supported",
+   "reason": "DecompScore separates methods, with 27.1 for CoNLL-U."
+  },
+  {
+   "id": 4,
+   "source": "WiCE Claim-Split method",
+   "relation": "measured_by",
+   "target": "DecompScore",
+   "verdict": "supported",
+   "reason": "DecompScore separates methods, with 20.0 for the WiCE Claim-Split method."
+  },
+  {
+   "id": 5,
+   "source": "In-context examples",
+   "relation": "contrasts_with",
+   "target": "Prompt wording",
+   "verdict": "supported",
+   "reason": "Quote sets in-context examples against prompt wording (\"more than\")."
+  },
+  {
+   "id": 6,
+   "source": "High atomicity and coverage",
+   "relation": "contrasts_with",
+   "target": "High coherence alone",
+   "verdict": "supported",
+   "reason": "Quote sets high atomicity and coverage against high coherence alone (\"beat\")."
+  }
+ ]
+}

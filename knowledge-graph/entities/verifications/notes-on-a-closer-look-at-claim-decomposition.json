@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-a-closer-look-at-claim-decomposition",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1086,
+ "completion_tokens": 556,
+ "reasoning_tokens": 345,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.7,
+ "completion_tokens_all": 556,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "DecompScore",
+   "relation": "uses",
+   "target": "FActScore",
+   "verdict": "supported",
+   "reason": "DecompScore is described as an adaptation of FActScore."
+  },
+  {
+   "id": 1,
+   "source": "R-ND",
+   "relation": "measured_by",
+   "target": "DecompScore",
+   "verdict": "supported",
+   "reason": "R-ND attains DecompScore 42.3, indicating measurement by it."
+  },
+  {
+   "id": 2,
+   "source": "R-ND",
+   "relation": "improves_on",
+   "target": "WiCE Claim-Split",
+   "verdict": "supported",
+   "reason": "R-ND is far above WiCE Claim-Split (42.3 vs 20.0)."
+  },
+  {
+   "id": 3,
+   "source": "R-ND",
+   "relation": "uses",
+   "target": "in-context examples",
+   "verdict": "supported",
+   "reason": "R-ND uses manually decomposed in-context examples."
+  },
+  {
+   "id": 4,
+   "source": "FActScore",
+   "relation": "uses",
+   "target": "in-context examples",
+   "verdict": "supported",
+   "reason": "Quote states FActScore uses the same in-context examples."
+  }
+ ]
+}

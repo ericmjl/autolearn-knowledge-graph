@@ -67447,6 +67447,110 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "support-gate": {
+   "name": "support gate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "material-claims": {
+   "name": "material claims",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "decompscore": {
+   "name": "DecompScore",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "russell-neo-davidsonian-approach": {
+   "name": "Russell/neo-Davidsonian approach",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "predpatt": {
+   "name": "PredPatt",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "conll-u": {
+   "name": "CoNLL-U",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "wice-claim-split-method": {
+   "name": "WiCE Claim-Split method",
+   "type": "Method",
+   "aliases": [
+    "WiCE Claim-Split"
+   ],
+   "status": "auto"
+  },
+  "in-context-examples": {
+   "name": "In-context examples",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "prompt-wording": {
+   "name": "Prompt wording",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "high-atomicity-and-coverage": {
+   "name": "High atomicity and coverage",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "high-coherence-alone": {
+   "name": "High coherence alone",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "filtering-subclaims-that-do-not-cohere": {
+   "name": "Filtering subclaims that do not cohere",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "r-nd": {
+   "name": "R-ND",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "atomicity": {
+   "name": "atomicity",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "measurement-error": {
+   "name": "measurement error",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "closer-look-at-claim-decomposition": {
+   "name": "A Closer Look at Claim Decomposition",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "llm-based-decomposition-methods": {
+   "name": "LLM-based decomposition methods",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -104912,6 +105016,46 @@
    "string": 0.857,
    "cosine": 0.762,
    "note": "notes-on-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "material claims",
+   "b": "Material harm",
+   "b_id": "material-harm",
+   "string": 0.815,
+   "cosine": 0.791,
+   "note": "coverage-only-fires-when-the-decomposition-behind-it-is-grounded",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "atomicity",
+   "b": "toxicity",
+   "b_id": "toxicity",
+   "string": 0.824,
+   "cosine": 0.668,
+   "note": "notes-on-a-closer-look-at-claim-decomposition",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "measurement error",
+   "b": "measurement",
+   "b_id": "measurement",
+   "string": 0.786,
+   "cosine": 0.86,
+   "note": "notes-on-a-closer-look-at-claim-decomposition",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "LLM-based decomposition methods",
+   "b": "Claim-based decomposition",
+   "b_id": "claim-based-decomposition",
+   "string": 0.917,
+   "cosine": 0.772,
+   "note": "notes-on-a-closer-look-at-claim-decomposition",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
