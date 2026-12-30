@@ -1,0 +1,107 @@
+{
+ "note": "position-bias-in-debate-appears-only-when-debaters-differ-in-temperature",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "a8380c4ecee8ba10",
+ "extracted_at": "2026-12-30T04:09:27-05:00",
+ "prompt_tokens": 1403,
+ "completion_tokens": 4011,
+ "reasoning_tokens": 3257,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 92.0,
+ "completion_tokens_all": 4011,
+ "entities": [
+  {
+   "name": "position bias",
+   "type": "Concept",
+   "quote": "The panel's temperature spread, not the order of aggregation, decides whether position bias returns."
+  },
+  {
+   "name": "temperature spread",
+   "type": "Concept",
+   "quote": "The panel's temperature spread, not the order of aggregation, decides whether position bias returns."
+  },
+  {
+   "name": "order of aggregation",
+   "type": "Concept",
+   "quote": "The panel's temperature spread, not the order of aggregation, decides whether position bias returns."
+  },
+  {
+   "name": "LLaMA-65B",
+   "type": "Tool",
+   "quote": "LLaMA-65B rose from 35% to 62.5% on the Arithmetic dataset when paired in debate with a 70B model."
+  },
+  {
+   "name": "Arithmetic dataset",
+   "type": "Dataset",
+   "quote": "LLaMA-65B rose from 35% to 62.5% on the Arithmetic dataset when paired in debate with a 70B model."
+  },
+  {
+   "name": "Let Models Speak Ciphers: Multiagent Debate through Embeddings",
+   "type": "Paper",
+   "quote": "- [[notes-on-let-models-speak-ciphers-multiagent-debate-through-embeddings|Let Models Speak Ciphers: Multiagent Debate through Embeddings]]"
+  },
+  {
+   "name": "information retention",
+   "type": "Concept",
+   "quote": "The mechanism underneath is information retention."
+  },
+  {
+   "name": "feed-order swap",
+   "type": "Method",
+   "quote": "run one feed-order swap as a cheap check"
+  },
+  {
+   "name": "multi-round debate",
+   "type": "Method",
+   "quote": "Feed order in multi-round debate is a second-order lever, not a first-order fix."
+  }
+ ],
+ "relations": [
+  {
+   "source": "position bias",
+   "relation": "depends_on",
+   "target": "temperature spread",
+   "quote": "The panel's temperature spread, not the order of aggregation, decides whether position bias returns.",
+   "verifier": "supported",
+   "verifier_reason": "Temperature spread is stated as deciding whether position bias returns."
+  },
+  {
+   "source": "temperature spread",
+   "relation": "contrasts_with",
+   "target": "order of aggregation",
+   "quote": "The panel's temperature spread, not the order of aggregation, decides whether position bias returns.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts temperature spread with order of aggregation."
+  },
+  {
+   "source": "LLaMA-65B",
+   "relation": "evaluated_on",
+   "target": "Arithmetic dataset",
+   "quote": "LLaMA-65B rose from 35% to 62.5% on the Arithmetic dataset when paired in debate with a 70B model.",
+   "verifier": "supported",
+   "verifier_reason": "LLaMA-65B is measured on the Arithmetic dataset."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "majority vote",
+    "type": "Method",
+    "quote": "Majority voting is not the aggregator for open-ended questions with multiple correct answers."
+   },
+   "reason": "quote does not name the entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

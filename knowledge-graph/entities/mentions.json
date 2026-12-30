@@ -21039,7 +21039,7 @@
   "type": "Method",
   "quote": "According to the Continual Search source, artifact coverage expands from 70.5% at turn 1 to 98.5% by turn 4",
   "id": "continual-search",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "continual-search-beats-one-shot-attribution-on-long-execution-traces",
@@ -21093,7 +21093,7 @@
   "type": "Dataset",
   "quote": "lifts Opus-4.8 F1 from 0.471 to 0.608 on MegaRCA-Mix",
   "id": "megarca-mix",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "continual-search-beats-one-shot-attribution-on-long-execution-traces",
@@ -21102,7 +21102,7 @@
   "type": "Dataset",
   "quote": "GPT-5.5 drops from 0.310 to 0.241 on AgentRx",
   "id": "agentrx",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "continual-search-beats-one-shot-attribution-on-long-execution-traces",
@@ -21129,7 +21129,7 @@
   "type": "Metric",
   "quote": "Sonnet-5 reaches 0.505 Weighted F1 on TRAIL",
   "id": "weighted-f1",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "continual-search-beats-one-shot-attribution-on-long-execution-traces",
@@ -21138,7 +21138,7 @@
   "type": "Metric",
   "quote": "According to the Continual Search source, artifact coverage expands from 70.5% at turn 1 to 98.5% by turn 4",
   "id": "artifact-coverage",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "continual-search-beats-one-shot-attribution-on-long-execution-traces",
@@ -21147,7 +21147,7 @@
   "type": "Concept",
   "quote": "Root-Cause Attribution Is a Search Problem: Continual Search for Long-Horizon Agent Failures",
   "id": "root-cause-attribution",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "contribution-attribution-turns-multi-agent-traces-into-a-work-ledger",
@@ -94473,6 +94473,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-let-models-speak-ciphers-multiagent-debate-through-embeddings",
+  "kind": "source-note",
+  "surface": "CIPHER",
+  "type": "Method",
+  "quote": "CIPHER replaces natural-language sampling in multiagent debate with a weighted average of token embeddings over the whole vocabulary",
+  "id": "cipher",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-let-models-speak-ciphers-multiagent-debate-through-embeddings",
+  "kind": "source-note",
+  "surface": "natural-language debate",
+  "type": "Method",
+  "quote": "CIPHER beats natural-language debate by 0.5-5.0%",
+  "id": "natural-language-debate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-let-models-speak-ciphers-multiagent-debate-through-embeddings",
+  "kind": "source-note",
+  "surface": "token embeddings",
+  "type": "Concept",
+  "quote": "CIPHER replaces natural-language sampling in multiagent debate with a weighted average of token embeddings over the whole vocabulary",
+  "id": "token-embeddings",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-let-models-speak-ciphers-multiagent-debate-through-embeddings",
+  "kind": "source-note",
+  "surface": "token sampling",
+  "type": "Method",
+  "quote": "Baselines display high variance (0.5-3.0% across datasets) due to token sampling, while CIPHER's deterministic embedding generation ensures consistent outputs",
+  "id": "token-sampling",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-let-models-speak-ciphers-multiagent-debate-through-embeddings",
+  "kind": "source-note",
+  "surface": "GSM8K",
+  "type": "Dataset",
+  "quote": "Across five datasets (GSM8K, Arithmetic, MMLU Formal Logic, High School Math, Professional Psychology) and multiple open-source LLMs",
+  "id": "gsm8k",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-let-models-speak-ciphers-multiagent-debate-through-embeddings",
+  "kind": "source-note",
+  "surface": "Arithmetic",
+  "type": "Dataset",
+  "quote": "Across five datasets (GSM8K, Arithmetic, MMLU Formal Logic, High School Math, Professional Psychology) and multiple open-source LLMs",
+  "id": "arithmetic",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-let-models-speak-ciphers-multiagent-debate-through-embeddings",
+  "kind": "source-note",
+  "surface": "MMLU Formal Logic",
+  "type": "Dataset",
+  "quote": "Across five datasets (GSM8K, Arithmetic, MMLU Formal Logic, High School Math, Professional Psychology) and multiple open-source LLMs",
+  "id": "mmlu-formal-logic",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-let-models-speak-ciphers-multiagent-debate-through-embeddings",
+  "kind": "source-note",
+  "surface": "High School Math",
+  "type": "Dataset",
+  "quote": "Across five datasets (GSM8K, Arithmetic, MMLU Formal Logic, High School Math, Professional Psychology) and multiple open-source LLMs",
+  "id": "high-school-math",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-let-models-speak-ciphers-multiagent-debate-through-embeddings",
+  "kind": "source-note",
+  "surface": "Professional Psychology",
+  "type": "Dataset",
+  "quote": "Across five datasets (GSM8K, Arithmetic, MMLU Formal Logic, High School Math, Professional Psychology) and multiple open-source LLMs",
+  "id": "professional-psychology",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-let-models-speak-ciphers-multiagent-debate-through-embeddings",
+  "kind": "source-note",
+  "surface": "LLaMA-65B",
+  "type": "Tool",
+  "quote": "Debate proves beneficial for LLaMA-65B against LLaMA2-70B on Arithmetic, improving LLaMA-65B from 35% to 62.5%",
+  "id": "llama-65b",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-let-models-speak-ciphers-multiagent-debate-through-embeddings",
+  "kind": "source-note",
+  "surface": "LLaMA2-70B",
+  "type": "Tool",
+  "quote": "Debate proves beneficial for LLaMA-65B against LLaMA2-70B on Arithmetic, improving LLaMA-65B from 35% to 62.5%",
+  "id": "llama-70b",
+  "how": "auto-merge string=0.95 cos=0.94"
+ },
+ {
+  "note": "notes-on-let-models-speak-ciphers-multiagent-debate-through-embeddings",
+  "kind": "source-note",
+  "surface": "majority voting",
+  "type": "Method",
+  "quote": "When divergence in final responses occurs, majority voting may not be suitable for open-ended questions",
+  "id": "majority-voting",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-linear-probes-add-nothing-over-string-matching-for-reward-hacking-detection",
   "kind": "source-note",
   "surface": "Linear probes",
@@ -116907,7 +117015,7 @@
   "type": "Paper",
   "quote": "Notes on: Root-Cause Attribution Is a Search Problem: Continual Search for Long-Horizon Agent Failures",
   "id": "root-cause-attribution-is-a-search-problem-continual-search-for-long-horizon-agent-failures",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-root-cause-attribution-is-a-search-problem-continual-search-for-long-horizon-agent",
@@ -116934,7 +117042,7 @@
   "type": "Method",
   "quote": "compared with 0.479 under Passive Continuation",
   "id": "passive-continuation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-root-cause-attribution-is-a-search-problem-continual-search-for-long-horizon-agent",
@@ -145519,6 +145627,87 @@
   "quote": "hands every weaker sibling in the family a decryption oracle",
   "id": "decryption-oracle",
   "how": "alias"
+ },
+ {
+  "note": "position-bias-in-debate-appears-only-when-debaters-differ-in-temperature",
+  "kind": "evergreen",
+  "surface": "position bias",
+  "type": "Concept",
+  "quote": "The panel's temperature spread, not the order of aggregation, decides whether position bias returns.",
+  "id": "position-bias",
+  "how": "alias"
+ },
+ {
+  "note": "position-bias-in-debate-appears-only-when-debaters-differ-in-temperature",
+  "kind": "evergreen",
+  "surface": "temperature spread",
+  "type": "Concept",
+  "quote": "The panel's temperature spread, not the order of aggregation, decides whether position bias returns.",
+  "id": "temperature-spread",
+  "how": "new"
+ },
+ {
+  "note": "position-bias-in-debate-appears-only-when-debaters-differ-in-temperature",
+  "kind": "evergreen",
+  "surface": "order of aggregation",
+  "type": "Concept",
+  "quote": "The panel's temperature spread, not the order of aggregation, decides whether position bias returns.",
+  "id": "order-of-aggregation",
+  "how": "new"
+ },
+ {
+  "note": "position-bias-in-debate-appears-only-when-debaters-differ-in-temperature",
+  "kind": "evergreen",
+  "surface": "LLaMA-65B",
+  "type": "Tool",
+  "quote": "LLaMA-65B rose from 35% to 62.5% on the Arithmetic dataset when paired in debate with a 70B model.",
+  "id": "llama-65b",
+  "how": "alias"
+ },
+ {
+  "note": "position-bias-in-debate-appears-only-when-debaters-differ-in-temperature",
+  "kind": "evergreen",
+  "surface": "Arithmetic dataset",
+  "type": "Dataset",
+  "quote": "LLaMA-65B rose from 35% to 62.5% on the Arithmetic dataset when paired in debate with a 70B model.",
+  "id": "arithmetic-dataset",
+  "how": "new"
+ },
+ {
+  "note": "position-bias-in-debate-appears-only-when-debaters-differ-in-temperature",
+  "kind": "evergreen",
+  "surface": "Let Models Speak Ciphers: Multiagent Debate through Embeddings",
+  "type": "Paper",
+  "quote": "- [[notes-on-let-models-speak-ciphers-multiagent-debate-through-embeddings|Let Models Speak Ciphers: Multiagent Debate through Embeddings]]",
+  "id": "let-models-speak-ciphers-multiagent-debate-through-embeddings",
+  "how": "new"
+ },
+ {
+  "note": "position-bias-in-debate-appears-only-when-debaters-differ-in-temperature",
+  "kind": "evergreen",
+  "surface": "information retention",
+  "type": "Concept",
+  "quote": "The mechanism underneath is information retention.",
+  "id": "information-retention",
+  "how": "new"
+ },
+ {
+  "note": "position-bias-in-debate-appears-only-when-debaters-differ-in-temperature",
+  "kind": "evergreen",
+  "surface": "feed-order swap",
+  "type": "Method",
+  "quote": "run one feed-order swap as a cheap check",
+  "id": "feed-order-swap",
+  "how": "new"
+ },
+ {
+  "note": "position-bias-in-debate-appears-only-when-debaters-differ-in-temperature",
+  "kind": "evergreen",
+  "surface": "multi-round debate",
+  "type": "Method",
+  "quote": "Feed order in multi-round debate is a second-order lever, not a first-order fix.",
+  "id": "multi-round-debate",
+  "how": "new"
  },
  {
   "note": "position-debiasing-and-human-anchored-calibration-turn-multi-judge-panels-into",

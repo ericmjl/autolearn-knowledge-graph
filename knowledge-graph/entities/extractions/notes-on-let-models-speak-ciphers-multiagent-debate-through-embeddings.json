@@ -1,0 +1,189 @@
+{
+ "note": "notes-on-let-models-speak-ciphers-multiagent-debate-through-embeddings",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "3c0a9011f0878549",
+ "extracted_at": "2026-12-30T04:09:14-05:00",
+ "prompt_tokens": 1709,
+ "completion_tokens": 4734,
+ "reasoning_tokens": 3045,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 78.8,
+ "completion_tokens_all": 4734,
+ "entities": [
+  {
+   "name": "CIPHER",
+   "type": "Method",
+   "quote": "CIPHER replaces natural-language sampling in multiagent debate with a weighted average of token embeddings over the whole vocabulary"
+  },
+  {
+   "name": "natural-language debate",
+   "type": "Method",
+   "quote": "CIPHER beats natural-language debate by 0.5-5.0%"
+  },
+  {
+   "name": "token embeddings",
+   "type": "Concept",
+   "quote": "CIPHER replaces natural-language sampling in multiagent debate with a weighted average of token embeddings over the whole vocabulary"
+  },
+  {
+   "name": "token sampling",
+   "type": "Method",
+   "quote": "Baselines display high variance (0.5-3.0% across datasets) due to token sampling, while CIPHER's deterministic embedding generation ensures consistent outputs"
+  },
+  {
+   "name": "GSM8K",
+   "type": "Dataset",
+   "quote": "Across five datasets (GSM8K, Arithmetic, MMLU Formal Logic, High School Math, Professional Psychology) and multiple open-source LLMs"
+  },
+  {
+   "name": "Arithmetic",
+   "type": "Dataset",
+   "quote": "Across five datasets (GSM8K, Arithmetic, MMLU Formal Logic, High School Math, Professional Psychology) and multiple open-source LLMs"
+  },
+  {
+   "name": "MMLU Formal Logic",
+   "type": "Dataset",
+   "quote": "Across five datasets (GSM8K, Arithmetic, MMLU Formal Logic, High School Math, Professional Psychology) and multiple open-source LLMs"
+  },
+  {
+   "name": "High School Math",
+   "type": "Dataset",
+   "quote": "Across five datasets (GSM8K, Arithmetic, MMLU Formal Logic, High School Math, Professional Psychology) and multiple open-source LLMs"
+  },
+  {
+   "name": "Professional Psychology",
+   "type": "Dataset",
+   "quote": "Across five datasets (GSM8K, Arithmetic, MMLU Formal Logic, High School Math, Professional Psychology) and multiple open-source LLMs"
+  },
+  {
+   "name": "LLaMA-65B",
+   "type": "Tool",
+   "quote": "Debate proves beneficial for LLaMA-65B against LLaMA2-70B on Arithmetic, improving LLaMA-65B from 35% to 62.5%"
+  },
+  {
+   "name": "LLaMA2-70B",
+   "type": "Tool",
+   "quote": "Debate proves beneficial for LLaMA-65B against LLaMA2-70B on Arithmetic, improving LLaMA-65B from 35% to 62.5%"
+  },
+  {
+   "name": "majority voting",
+   "type": "Method",
+   "quote": "When divergence in final responses occurs, majority voting may not be suitable for open-ended questions"
+  }
+ ],
+ "relations": [
+  {
+   "source": "CIPHER",
+   "relation": "improves_on",
+   "target": "natural-language debate",
+   "quote": "CIPHER beats natural-language debate by 0.5-5.0%",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says CIPHER beats natural-language debate."
+  },
+  {
+   "source": "CIPHER",
+   "relation": "uses",
+   "target": "token embeddings",
+   "quote": "CIPHER replaces natural-language sampling in multiagent debate with a weighted average of token embeddings over the whole vocabulary",
+   "verifier": "supported",
+   "verifier_reason": "Quote says CIPHER uses weighted average of token embeddings.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "CIPHER",
+   "relation": "contrasts_with",
+   "target": "token sampling",
+   "quote": "Baselines display high variance (0.5-3.0% across datasets) due to token sampling, while CIPHER's deterministic embedding generation ensures consistent outputs",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts CIPHER's deterministic generation with token sampling."
+  },
+  {
+   "source": "CIPHER",
+   "relation": "contrasts_with",
+   "target": "majority voting",
+   "quote": "majority voting may not be suitable for open-ended questions where multiple answers are correct, such as summarization and the game of 24; CIPHER selects the lower-temperature debater's response as the final answer",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets majority voting against CIPHER's selection method."
+  },
+  {
+   "source": "LLaMA-65B",
+   "relation": "evaluated_on",
+   "target": "Arithmetic",
+   "quote": "Debate proves beneficial for LLaMA-65B against LLaMA2-70B on Arithmetic, improving LLaMA-65B from 35% to 62.5%",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports LLaMA-65B performance on Arithmetic."
+  },
+  {
+   "source": "LLaMA-65B",
+   "relation": "contrasts_with",
+   "target": "LLaMA2-70B",
+   "quote": "Debate proves beneficial for LLaMA-65B against LLaMA2-70B on Arithmetic, improving LLaMA-65B from 35% to 62.5%",
+   "verifier": "supported",
+   "verifier_reason": "Quote says LLaMA-65B is beneficial against LLaMA2-70B."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "CIPHER",
+    "relation": "evaluated_on",
+    "target": "GSM8K",
+    "quote": "Across five datasets (GSM8K, Arithmetic, MMLU Formal Logic, High School Math, Professional Psychology) and multiple open-source LLMs, CIPHER outperforms the Du et al. natural-language baseline by 0.5-5.0%"
+   },
+   "reason": "quote not in note"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "CIPHER",
+    "relation": "evaluated_on",
+    "target": "Arithmetic",
+    "quote": "Across five datasets (GSM8K, Arithmetic, MMLU Formal Logic, High School Math, Professional Psychology) and multiple open-source LLMs, CIPHER outperforms the Du et al. natural-language baseline by 0.5-5.0%"
+   },
+   "reason": "quote not in note"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "CIPHER",
+    "relation": "evaluated_on",
+    "target": "MMLU Formal Logic",
+    "quote": "Across five datasets (GSM8K, Arithmetic, MMLU Formal Logic, High School Math, Professional Psychology) and multiple open-source LLMs, CIPHER outperforms the Du et al. natural-language baseline by 0.5-5.0%"
+   },
+   "reason": "quote not in note"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "CIPHER",
+    "relation": "evaluated_on",
+    "target": "High School Math",
+    "quote": "Across five datasets (GSM8K, Arithmetic, MMLU Formal Logic, High School Math, Professional Psychology) and multiple open-source LLMs, CIPHER outperforms the Du et al. natural-language baseline by 0.5-5.0%"
+   },
+   "reason": "quote not in note"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "CIPHER",
+    "relation": "evaluated_on",
+    "target": "Professional Psychology",
+    "quote": "Across five datasets (GSM8K, Arithmetic, MMLU Formal Logic, High School Math, Professional Psychology) and multiple open-source LLMs, CIPHER outperforms the Du et al. natural-language baseline by 0.5-5.0%"
+   },
+   "reason": "quote not in note"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 11
+ },
+ "rejected_by_verifier": []
+}

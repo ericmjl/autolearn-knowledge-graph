@@ -1,0 +1,38 @@
+{
+ "note": "position-bias-in-debate-appears-only-when-debaters-differ-in-temperature",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 951,
+ "completion_tokens": 391,
+ "reasoning_tokens": 271,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 6.4,
+ "completion_tokens_all": 391,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "position bias",
+   "relation": "depends_on",
+   "target": "temperature spread",
+   "verdict": "supported",
+   "reason": "Temperature spread is stated as deciding whether position bias returns."
+  },
+  {
+   "id": 1,
+   "source": "temperature spread",
+   "relation": "contrasts_with",
+   "target": "order of aggregation",
+   "verdict": "supported",
+   "reason": "Quote contrasts temperature spread with order of aggregation."
+  },
+  {
+   "id": 2,
+   "source": "LLaMA-65B",
+   "relation": "evaluated_on",
+   "target": "Arithmetic dataset",
+   "verdict": "supported",
+   "reason": "LLaMA-65B is measured on the Arithmetic dataset."
+  }
+ ]
+}

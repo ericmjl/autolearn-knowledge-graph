@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-let-models-speak-ciphers-multiagent-debate-through-embeddings",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1142,
+ "completion_tokens": 777,
+ "reasoning_tokens": 536,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.8,
+ "completion_tokens_all": 777,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "CIPHER",
+   "relation": "improves_on",
+   "target": "natural-language debate",
+   "verdict": "supported",
+   "reason": "Quote explicitly says CIPHER beats natural-language debate."
+  },
+  {
+   "id": 1,
+   "source": "CIPHER",
+   "relation": "uses",
+   "target": "token embeddings",
+   "verdict": "supported",
+   "reason": "Quote says CIPHER uses weighted average of token embeddings."
+  },
+  {
+   "id": 2,
+   "source": "CIPHER",
+   "relation": "contrasts_with",
+   "target": "token sampling",
+   "verdict": "supported",
+   "reason": "Quote contrasts CIPHER's deterministic generation with token sampling."
+  },
+  {
+   "id": 3,
+   "source": "CIPHER",
+   "relation": "contrasts_with",
+   "target": "majority voting",
+   "verdict": "supported",
+   "reason": "Quote sets majority voting against CIPHER's selection method."
+  },
+  {
+   "id": 4,
+   "source": "LLaMA-65B",
+   "relation": "evaluated_on",
+   "target": "Arithmetic",
+   "verdict": "supported",
+   "reason": "Quote reports LLaMA-65B performance on Arithmetic."
+  },
+  {
+   "id": 5,
+   "source": "LLaMA-65B",
+   "relation": "contrasts_with",
+   "target": "LLaMA2-70B",
+   "verdict": "supported",
+   "reason": "Quote says LLaMA-65B is beneficial against LLaMA2-70B."
+  }
+ ]
+}

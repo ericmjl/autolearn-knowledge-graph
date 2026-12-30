@@ -7364,7 +7364,9 @@
   "llama-70b": {
    "name": "Llama-70B",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "LLaMA2-70B"
+   ],
    "status": "auto"
   },
   "synthetic-data": {
@@ -68067,6 +68069,102 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "cipher": {
+   "name": "CIPHER",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "natural-language-debate": {
+   "name": "natural-language debate",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "token-embeddings": {
+   "name": "token embeddings",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "token-sampling": {
+   "name": "token sampling",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "arithmetic": {
+   "name": "Arithmetic",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mmlu-formal-logic": {
+   "name": "MMLU Formal Logic",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "high-school-math": {
+   "name": "High School Math",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "professional-psychology": {
+   "name": "Professional Psychology",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "llama-65b": {
+   "name": "LLaMA-65B",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "temperature-spread": {
+   "name": "temperature spread",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "order-of-aggregation": {
+   "name": "order of aggregation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "arithmetic-dataset": {
+   "name": "Arithmetic dataset",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "let-models-speak-ciphers-multiagent-debate-through-embeddings": {
+   "name": "Let Models Speak Ciphers: Multiagent Debate through Embeddings",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "information-retention": {
+   "name": "information retention",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "feed-order-swap": {
+   "name": "feed-order swap",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "multi-round-debate": {
+   "name": "multi-round debate",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -105922,6 +106020,76 @@
    "string": 0.75,
    "cosine": 0.751,
    "note": "continual-search-beats-one-shot-attribution-on-long-execution-traces",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "token embeddings",
+   "b": "zombie embeddings",
+   "b_id": "zombie-embeddings",
+   "string": 0.774,
+   "cosine": 0.785,
+   "note": "notes-on-let-models-speak-ciphers-multiagent-debate-through-embeddings",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "token sampling",
+   "b": "token sharing",
+   "b_id": "token-sharing",
+   "string": 0.815,
+   "cosine": 0.803,
+   "note": "notes-on-let-models-speak-ciphers-multiagent-debate-through-embeddings",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "LLaMA-65B",
+   "b": "Llama-70B",
+   "b_id": "llama-70b",
+   "string": 0.778,
+   "cosine": 0.88,
+   "note": "notes-on-let-models-speak-ciphers-multiagent-debate-through-embeddings",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "temperature spread",
+   "b": "temperature 0",
+   "b_id": "temperature-0",
+   "string": 0.774,
+   "cosine": 0.762,
+   "note": "position-bias-in-debate-appears-only-when-debaters-differ-in-temperature",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Arithmetic dataset",
+   "b": "synthetic dataset",
+   "b_id": "synthetic-dataset",
+   "string": 0.8,
+   "cosine": 0.73,
+   "note": "position-bias-in-debate-appears-only-when-debaters-differ-in-temperature",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "feed-order swap",
+   "b": "order swap",
+   "b_id": "order-swap",
+   "string": 0.8,
+   "cosine": 0.868,
+   "note": "position-bias-in-debate-appears-only-when-debaters-differ-in-temperature",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "multi-round debate",
+   "b": "Multi-agent debate",
+   "b_id": "multi-agent-debate",
+   "string": 0.778,
+   "cosine": 0.859,
+   "note": "position-bias-in-debate-appears-only-when-debaters-differ-in-temperature",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
