@@ -48686,6 +48686,57 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/motion-measures-activity-delivery-survives-when-ai-is-the-baseline.md"
+    },
+    {
+      "id": "raw-incident-report-prompt-cache-invalidation-for-claude-code-on-bedrock-invoke-litellm",
+      "type": "RawArticle",
+      "label": "Incident Report: Prompt Cache Invalidation for Claude Code on Bedrock Invoke | LiteLLM",
+      "title": "Incident Report: Prompt Cache Invalidation for Claude Code on Bedrock Invoke | LiteLLM",
+      "url": "https://docs.litellm.ai/blog/bedrock-invoke-prompt-caching-incident",
+      "hash_sha256": "c31cd971455e7590",
+      "fetched_at": "2026-12-30T04:01:05Z",
+      "fetch_status": "ok",
+      "domain": "docs.litellm.ai",
+      "path": "raw/incident-report-prompt-cache-invalidation-for-claude-code-on-bedrock-invoke-litellm.md",
+      "created_at": "2026-12-30T04:05:39Z"
+    },
+    {
+      "id": "notes-on-incident-report-prompt-cache-invalidation-for-claude-code-on-bedrock-invoke-litellm",
+      "type": "SourceNote",
+      "label": "Notes on: Incident Report: Prompt Cache Invalidation for Claude Code on Bedrock Invoke | LiteLLM",
+      "title": "Notes on: Incident Report: Prompt Cache Invalidation for Claude Code on Bedrock Invoke | LiteLLM",
+      "raw": "incident-report-prompt-cache-invalidation-for-claude-code-on-bedrock-invoke-litellm",
+      "url": "https://docs.litellm.ai/blog/bedrock-invoke-prompt-caching-incident",
+      "created_at": "2026-12-30T04:01:25Z",
+      "updated_at": "2026-12-30T04:01:25Z",
+      "path": "source-notes/notes-on-incident-report-prompt-cache-invalidation-for-claude-code-on-bedrock-invoke-litellm.md"
+    },
+    {
+      "id": "a-silent-cache-hit-regression-needs-a-multi-turn-e2e-harness",
+      "type": "EvergreenNote",
+      "label": "A silent cache-hit regression needs a multi-turn e2e harness",
+      "title": "A silent cache-hit regression needs a multi-turn e2e harness",
+      "slug": "a-silent-cache-hit-regression-needs-a-multi-turn-e2e-harness",
+      "inputs": [
+        "notes-on-incident-report-prompt-cache-invalidation-for-claude-code-on-bedrock-invoke-litellm",
+        "frozen-tool-definitions-in-the-prefix-turn-caching-into-a-production-discipline"
+      ],
+      "provenance_urls": [
+        "https://docs.litellm.ai/blog/bedrock-invoke-prompt-caching-incident",
+        "https://www.implicator.ai/anthropic-says-cache-misses-are-production-incidents-reveals-caching-shaped-claude-code/",
+        "https://dev.meta.ai/docs/tool-search",
+        "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
+        "https://www.anthropic.com/research/advanced-tool-use",
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://arxiv.org/abs/2401.07339",
+        "https://developers.openai.com/api/docs/guides/tools-tool-search"
+      ],
+      "created_at": "2026-12-30T04:04:36Z",
+      "updated_at": "2026-12-30T04:04:36Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-silent-cache-hit-regression-needs-a-multi-turn-e2e-harness.md"
     }
   ],
   "edges": [
@@ -74774,6 +74825,69 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-compaction-as-epistemic-failure-how-coding-agents-fabricate-results-from-killed-processes",
+      "target": "agent-actually",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-measuring-ai-productivity-why-your-numbers-are-flat-and-your-rework-is-up-unblocked",
+      "target": "agent-actually",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-measuring-ai-productivity-why-your-numbers-are-flat-and-your-rework-is-up-unblocked",
+      "target": "agent-never",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-measuring-beyond-accuracy-saturation",
+      "target": "agent-actually",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-optimizing-agent-user-interactions-with-monte-carlo-s-evals",
+      "target": "agent-actually",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-patterns-for-building-cybersecurity-evals",
+      "target": "agent-actually",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-quantifying-overclaiming-propensity-in-frontier-llm-agents",
+      "target": "agent-actually",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "sentence-level-judgments-detect-when-grounded-agents-misread-context",
+      "target": "agent-actually",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "token-efficiency-comes-from-removing-avoidable-work-not-from-smaller-context-windows",
+      "target": "agent-actually",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -76782,6 +76896,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-improving-token-efficiency-in-github-agentic-workflows",
       "target": "raw-improving-token-efficiency-in-github-agentic-workflows"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-incident-report-prompt-cache-invalidation-for-claude-code-on-bedrock-invoke-litellm",
+      "target": "raw-incident-report-prompt-cache-invalidation-for-claude-code-on-bedrock-invoke-litellm"
     },
     {
       "type": "SUMMARIZES",
@@ -80038,6 +80157,16 @@
       "type": "SYNTHESIZES",
       "source": "a-signed-trust-card-gates-every-model-swap-before-the-bake-off",
       "target": "gold-set-drift-signals-re-baseline-the-eval-itself-not-just-the-model"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-silent-cache-hit-regression-needs-a-multi-turn-e2e-harness",
+      "target": "notes-on-incident-report-prompt-cache-invalidation-for-claude-code-on-bedrock-invoke-litellm"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-silent-cache-hit-regression-needs-a-multi-turn-e2e-harness",
+      "target": "frozen-tool-definitions-in-the-prefix-turn-caching-into-a-production-discipline"
     },
     {
       "type": "SYNTHESIZES",
@@ -90133,64 +90262,50 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-compaction-as-epistemic-failure-how-coding-agents-fabricate-results-from-killed-processes",
-      "target": "agent-actually",
+      "source": "notes-on-incident-report-prompt-cache-invalidation-for-claude-code-on-bedrock-invoke-litellm",
+      "target": "tool-definitions",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-measuring-ai-productivity-why-your-numbers-are-flat-and-your-rework-is-up-unblocked",
-      "target": "agent-actually",
+      "source": "notes-on-incident-report-prompt-cache-invalidation-for-claude-code-on-bedrock-invoke-litellm",
+      "target": "token-counts",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-measuring-ai-productivity-why-your-numbers-are-flat-and-your-rework-is-up-unblocked",
-      "target": "agent-never",
+      "source": "notes-on-incident-report-prompt-cache-invalidation-for-claude-code-on-bedrock-invoke-litellm",
+      "target": "claude-code",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-measuring-beyond-accuracy-saturation",
-      "target": "agent-actually",
+      "source": "a-silent-cache-hit-regression-needs-a-multi-turn-e2e-harness",
+      "target": "tool-definitions",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-optimizing-agent-user-interactions-with-monte-carlo-s-evals",
-      "target": "agent-actually",
+      "source": "a-silent-cache-hit-regression-needs-a-multi-turn-e2e-harness",
+      "target": "token-counts",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-patterns-for-building-cybersecurity-evals",
-      "target": "agent-actually",
+      "source": "a-silent-cache-hit-regression-needs-a-multi-turn-e2e-harness",
+      "target": "million-tokens",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-quantifying-overclaiming-propensity-in-frontier-llm-agents",
-      "target": "agent-actually",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "sentence-level-judgments-detect-when-grounded-agents-misread-context",
-      "target": "agent-actually",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "token-efficiency-comes-from-removing-avoidable-work-not-from-smaller-context-windows",
-      "target": "agent-actually",
+      "source": "a-silent-cache-hit-regression-needs-a-multi-turn-e2e-harness",
+      "target": "claude-code",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

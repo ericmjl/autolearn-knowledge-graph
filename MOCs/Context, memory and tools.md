@@ -86,6 +86,7 @@
 - [[notes-on-context-compaction-and-why-long-agent-sessions-degrade|Context compaction and why long agent sessions degrade]]
 - [[notes-on-mcp-server-registry-discovery-versioning-trust|MCP Server Registry: Discovery, Versioning, Trust]]
 - [[notes-on-encrypted-reasoning-blocks-need-request-path-policy|Encrypted Reasoning Blocks Need Request-Path Policy]]
+- [[notes-on-incident-report-prompt-cache-invalidation-for-claude-code-on-bedrock-invoke-litellm|Incident Report: Prompt Cache Invalidation for Claude Code on Bedrock Invoke | LiteLLM]]
 
 ## Notes
 

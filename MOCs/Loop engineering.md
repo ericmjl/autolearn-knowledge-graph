@@ -470,6 +470,7 @@
 - [[sae-probes-hold-recall-across-drift-only-with-a-frozen-chunked-sidecar|SAE probes hold recall across drift only with a frozen chunked sidecar]]
 - [[slice-floors-sized-to-the-detectable-regression-then-budget-by-traffic|Slice floors sized to the detectable regression, then budget by traffic]]
 - [[motion-measures-activity-delivery-survives-when-ai-is-the-baseline|Motion measures activity; delivery survives when AI is the baseline]]
+- [[a-silent-cache-hit-regression-needs-a-multi-turn-e2e-harness|A silent cache-hit regression needs a multi-turn e2e harness]]
 
 ## Open questions
 
