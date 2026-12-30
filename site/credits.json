@@ -2666,6 +2666,13 @@
   "publication": "AI Testing Reviews",
   "date": "2026-07-07"
  },
+ "how-to-detect-silent-failures-in-ai-agent-responses": {
+  "title": "How to detect silent failures in AI agent responses",
+  "url": "https://prefactor.tech/blog/detecting-silent-failures-in-agent-responses",
+  "authors": "Matt Doughty",
+  "publication": "Prefactor",
+  "date": "2026-09-20"
+ },
  "how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai": {
   "title": "How to Diagnose Custom LLM QA Failures in 7 Steps | Divinci AI",
   "url": "https://divinci.ai/blog/how-to-diagnose-custom-llm-qa-failures-in-7-steps/",
