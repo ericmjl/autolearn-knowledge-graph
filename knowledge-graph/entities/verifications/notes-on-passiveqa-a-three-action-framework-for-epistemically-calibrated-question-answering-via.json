@@ -1,0 +1,86 @@
+{
+ "note": "notes-on-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1253,
+ "completion_tokens": 985,
+ "reasoning_tokens": 639,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.4,
+ "completion_tokens_all": 985,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "PassiveQA",
+   "relation": "uses",
+   "target": "Supervised Finetuning",
+   "verdict": "supported",
+   "reason": "Quote says PassiveQA is via Supervised Finetuning."
+  },
+  {
+   "id": 1,
+   "source": "PassiveQA",
+   "relation": "uses",
+   "target": "three-action routing",
+   "verdict": "supported",
+   "reason": "Quote says PassiveQA frames decisions as three-action routing."
+  },
+  {
+   "id": 2,
+   "source": "RAG",
+   "relation": "measured_by",
+   "target": "decision accuracy",
+   "verdict": "supported",
+   "reason": "Quote reports RAG systems plateau at decision accuracy."
+  },
+  {
+   "id": 3,
+   "source": "RAG",
+   "relation": "measured_by",
+   "target": "Abstain recall",
+   "verdict": "supported",
+   "reason": "Quote reports below 14% Abstain recall for RAG systems."
+  },
+  {
+   "id": 4,
+   "source": "enhanced pipeline",
+   "relation": "measured_by",
+   "target": "hallucination rate",
+   "verdict": "supported",
+   "reason": "Quote reports enhanced pipeline achieved 51.7% hallucination rate."
+  },
+  {
+   "id": 5,
+   "source": "LoRA-adapted Mistral-7B-Instruct planner",
+   "relation": "uses",
+   "target": "decision-weighted knowledge graph",
+   "verdict": "supported",
+   "reason": "Quote says planner was finetuned on decision-weighted knowledge graph."
+  },
+  {
+   "id": 6,
+   "source": "LoRA-adapted Mistral-7B-Instruct planner",
+   "relation": "measured_by",
+   "target": "macro F1",
+   "verdict": "supported",
+   "reason": "Quote says planner reached 55.6% macro F1."
+  },
+  {
+   "id": 7,
+   "source": "LoRA-adapted Mistral-7B-Instruct planner",
+   "relation": "improves_on",
+   "target": "v3",
+   "verdict": "supported",
+   "reason": "Quote says planner gained 20.3 pp over v3."
+  },
+  {
+   "id": 8,
+   "source": "Ask",
+   "relation": "contrasts_with",
+   "target": "Abstain",
+   "verdict": "supported",
+   "reason": "Quote says Ask and Abstain are distinct actions."
+  }
+ ]
+}

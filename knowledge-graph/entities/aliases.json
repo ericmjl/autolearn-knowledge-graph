@@ -16984,7 +16984,9 @@
   "supervised-fine-tuning": {
    "name": "supervised fine-tuning",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "Supervised Finetuning"
+   ],
    "status": "auto"
   },
   "regex-scan": {
@@ -67355,6 +67357,96 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "passiveqa": {
+   "name": "PassiveQA",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "epistemically-calibrated-question-answering": {
+   "name": "Epistemically Calibrated Question Answering",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "three-action-routing": {
+   "name": "three-action routing",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "decision-accuracy": {
+   "name": "decision accuracy",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "abstain-recall": {
+   "name": "Abstain recall",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "enhanced-pipeline": {
+   "name": "enhanced pipeline",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "lora-adapted-mistral-7b-instruct-planner": {
+   "name": "LoRA-adapted Mistral-7B-Instruct planner",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "decision-weighted-knowledge-graph": {
+   "name": "decision-weighted knowledge graph",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "v3": {
+   "name": "v3",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "standard-baseline": {
+   "name": "standard baseline",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ask": {
+   "name": "Ask",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "abstain": {
+   "name": "Abstain",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "absence-signal": {
+   "name": "absence signal",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "lora-planner": {
+   "name": "LoRA planner",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "best-inference-time-architecture": {
+   "name": "best inference-time architecture",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -104780,6 +104872,46 @@
    "string": 0.85,
    "cosine": 0.796,
    "note": "slice-floors-sized-to-the-detectable-regression-then-budget-by-traffic",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "decision accuracy",
+   "b": "detection accuracy",
+   "b_id": "detection-accuracy",
+   "string": 0.857,
+   "cosine": 0.867,
+   "note": "notes-on-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "enhanced pipeline",
+   "b": "OpenHands",
+   "b_id": "openhands",
+   "string": 0.75,
+   "cosine": 0.574,
+   "note": "notes-on-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "standard baseline",
+   "b": "MAD baseline",
+   "b_id": "mad-baseline",
+   "string": 0.759,
+   "cosine": 0.834,
+   "note": "notes-on-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Ask",
+   "b": "tasks",
+   "b_id": "tasks",
+   "string": 0.857,
+   "cosine": 0.762,
+   "note": "notes-on-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

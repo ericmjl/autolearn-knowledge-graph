@@ -1,0 +1,200 @@
+{
+ "note": "notes-on-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "45a7c3dc09ed961e",
+ "extracted_at": "2026-12-29T19:12:44-05:00",
+ "seconds": 398.0,
+ "chunks": 3,
+ "chunk_errors": [],
+ "completion_tokens_all": 6506,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "PassiveQA",
+   "type": "Paper",
+   "quote": "PassiveQA: A Three-Action Framework for Epistemically Calibrated Question Answering via Supervised Finetuning"
+  },
+  {
+   "name": "Supervised Finetuning",
+   "type": "Method",
+   "quote": "PassiveQA: A Three-Action Framework for Epistemically Calibrated Question Answering via Supervised Finetuning"
+  },
+  {
+   "name": "Epistemically Calibrated Question Answering",
+   "type": "Concept",
+   "quote": "PassiveQA: A Three-Action Framework for Epistemically Calibrated Question Answering via Supervised Finetuning"
+  },
+  {
+   "name": "RAG",
+   "type": "Method",
+   "quote": "standard and enhanced RAG systems plateau at 34-38% decision accuracy"
+  },
+  {
+   "name": "three-action routing",
+   "type": "Concept",
+   "quote": "three-action routing (Answer, Ask, Abstain)"
+  },
+  {
+   "name": "decision accuracy",
+   "type": "Metric",
+   "quote": "34-38% decision accuracy"
+  },
+  {
+   "name": "Abstain recall",
+   "type": "Metric",
+   "quote": "below 14% Abstain recall"
+  },
+  {
+   "name": "LoRA",
+   "type": "Method",
+   "quote": "LoRA finetuning on a decision-weighted knowledge graph"
+  },
+  {
+   "name": "enhanced pipeline",
+   "type": "Method",
+   "quote": "An enhanced pipeline with semantic chunking, hybrid retrieval, cross-encoder reranking, and self-reflection achieved a 51.7% hallucination rate"
+  },
+  {
+   "name": "hallucination rate",
+   "type": "Metric",
+   "quote": "achieved a 51.7% hallucination rate"
+  },
+  {
+   "name": "LoRA-adapted Mistral-7B-Instruct planner",
+   "type": "Tool",
+   "quote": "A LoRA-adapted Mistral-7B-Instruct planner finetuned on a decision-weighted knowledge graph reached 55.6% macro F1"
+  },
+  {
+   "name": "decision-weighted knowledge graph",
+   "type": "Dataset",
+   "quote": "finetuned on a decision-weighted knowledge graph"
+  },
+  {
+   "name": "macro F1",
+   "type": "Metric",
+   "quote": "reached 55.6% macro F1"
+  },
+  {
+   "name": "v3",
+   "type": "Tool",
+   "quote": "best inference-time architecture (v3: 35.3%)"
+  },
+  {
+   "name": "standard baseline",
+   "type": "Concept",
+   "quote": "standard baseline (26.7%)"
+  },
+  {
+   "name": "Ask",
+   "type": "Concept",
+   "quote": "A missing variable recoverable through dialogue triggers Ask"
+  },
+  {
+   "name": "Abstain",
+   "type": "Concept",
+   "quote": "missing information that no user clarification will help triggers Abstain"
+  }
+ ],
+ "relations": [
+  {
+   "source": "PassiveQA",
+   "relation": "uses",
+   "target": "Supervised Finetuning",
+   "quote": "PassiveQA: A Three-Action Framework for Epistemically Calibrated Question Answering via Supervised Finetuning",
+   "verifier": "supported",
+   "verifier_reason": "Quote says PassiveQA is via Supervised Finetuning.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "PassiveQA",
+   "relation": "uses",
+   "target": "three-action routing",
+   "quote": "PassiveQA frames the question-answering decision as three-action routing",
+   "verifier": "supported",
+   "verifier_reason": "Quote says PassiveQA frames decisions as three-action routing.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "RAG",
+   "relation": "measured_by",
+   "target": "decision accuracy",
+   "quote": "standard and enhanced RAG systems plateau at 34-38% decision accuracy",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports RAG systems plateau at decision accuracy."
+  },
+  {
+   "source": "RAG",
+   "relation": "measured_by",
+   "target": "Abstain recall",
+   "quote": "standard and enhanced RAG systems plateau at 34-38% decision accuracy with below 14% Abstain recall",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports below 14% Abstain recall for RAG systems."
+  },
+  {
+   "source": "enhanced pipeline",
+   "relation": "measured_by",
+   "target": "hallucination rate",
+   "quote": "An enhanced pipeline with semantic chunking, hybrid retrieval, cross-encoder reranking, and self-reflection achieved a 51.7% hallucination rate",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports enhanced pipeline achieved 51.7% hallucination rate."
+  },
+  {
+   "source": "LoRA-adapted Mistral-7B-Instruct planner",
+   "relation": "uses",
+   "target": "decision-weighted knowledge graph",
+   "quote": "A LoRA-adapted Mistral-7B-Instruct planner finetuned on a decision-weighted knowledge graph reached 55.6% macro F1",
+   "verifier": "supported",
+   "verifier_reason": "Quote says planner was finetuned on decision-weighted knowledge graph.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "LoRA-adapted Mistral-7B-Instruct planner",
+   "relation": "measured_by",
+   "target": "macro F1",
+   "quote": "A LoRA-adapted Mistral-7B-Instruct planner finetuned on a decision-weighted knowledge graph reached 55.6% macro F1",
+   "verifier": "supported",
+   "verifier_reason": "Quote says planner reached 55.6% macro F1."
+  },
+  {
+   "source": "LoRA-adapted Mistral-7B-Instruct planner",
+   "relation": "improves_on",
+   "target": "v3",
+   "quote": "A LoRA-adapted Mistral-7B-Instruct planner finetuned on a decision-weighted knowledge graph reached 55.6% macro F1, a 20.3 pp gain over the best inference-time architecture (v3: 35.3%)",
+   "verifier": "supported",
+   "verifier_reason": "Quote says planner gained 20.3 pp over v3."
+  },
+  {
+   "source": "Ask",
+   "relation": "contrasts_with",
+   "target": "Abstain",
+   "quote": "Ask and Abstain are distinct actions",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Ask and Abstain are distinct actions."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "LoRA-adapted Mistral-7B-Instruct planner",
+    "relation": "improves_on",
+    "target": "standard baseline",
+    "quote": "reached 55.6% macro F1, a 20.3 pp gain over the best inference-time architecture (v3: 35.3%) and 28.9 pp over the standard baseline (26.7%)"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 20,
+  "relations": 10
+ },
+ "rejected_by_verifier": []
+}

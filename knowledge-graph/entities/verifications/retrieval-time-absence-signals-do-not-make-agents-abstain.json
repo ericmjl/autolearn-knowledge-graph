@@ -1,0 +1,46 @@
+{
+ "note": "retrieval-time-absence-signals-do-not-make-agents-abstain",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 990,
+ "completion_tokens": 421,
+ "reasoning_tokens": 247,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.6,
+ "completion_tokens_all": 421,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "LoRA planner",
+   "relation": "uses",
+   "target": "decision-weighted knowledge graph",
+   "verdict": "supported",
+   "reason": "Quote says LoRA planner is \"over a decision-weighted knowledge graph\"."
+  },
+  {
+   "id": 1,
+   "source": "LoRA planner",
+   "relation": "measured_by",
+   "target": "macro F1",
+   "verdict": "supported",
+   "reason": "Quote reports LoRA planner reaching 55.6% macro F1."
+  },
+  {
+   "id": 2,
+   "source": "RAG",
+   "relation": "measured_by",
+   "target": "decision accuracy",
+   "verdict": "supported",
+   "reason": "Quote states RAG systems plateau at 34-38% decision accuracy."
+  },
+  {
+   "id": 3,
+   "source": "LoRA planner",
+   "relation": "improves_on",
+   "target": "best inference-time architecture",
+   "verdict": "supported",
+   "reason": "Quote gives 20.3 point gain over best inference-time architecture."
+  }
+ ]
+}

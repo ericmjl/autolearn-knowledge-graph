@@ -108603,6 +108603,159 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via",
+  "kind": "source-note",
+  "surface": "PassiveQA",
+  "type": "Paper",
+  "quote": "PassiveQA: A Three-Action Framework for Epistemically Calibrated Question Answering via Supervised Finetuning",
+  "id": "passiveqa",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via",
+  "kind": "source-note",
+  "surface": "Supervised Finetuning",
+  "type": "Method",
+  "quote": "PassiveQA: A Three-Action Framework for Epistemically Calibrated Question Answering via Supervised Finetuning",
+  "id": "supervised-fine-tuning",
+  "how": "auto-merge string=0.98 cos=0.89"
+ },
+ {
+  "note": "notes-on-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via",
+  "kind": "source-note",
+  "surface": "Epistemically Calibrated Question Answering",
+  "type": "Concept",
+  "quote": "PassiveQA: A Three-Action Framework for Epistemically Calibrated Question Answering via Supervised Finetuning",
+  "id": "epistemically-calibrated-question-answering",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via",
+  "kind": "source-note",
+  "surface": "RAG",
+  "type": "Method",
+  "quote": "standard and enhanced RAG systems plateau at 34-38% decision accuracy",
+  "id": "rag",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via",
+  "kind": "source-note",
+  "surface": "three-action routing",
+  "type": "Concept",
+  "quote": "three-action routing (Answer, Ask, Abstain)",
+  "id": "three-action-routing",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via",
+  "kind": "source-note",
+  "surface": "decision accuracy",
+  "type": "Metric",
+  "quote": "34-38% decision accuracy",
+  "id": "decision-accuracy",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via",
+  "kind": "source-note",
+  "surface": "Abstain recall",
+  "type": "Metric",
+  "quote": "below 14% Abstain recall",
+  "id": "abstain-recall",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via",
+  "kind": "source-note",
+  "surface": "LoRA",
+  "type": "Method",
+  "quote": "LoRA finetuning on a decision-weighted knowledge graph",
+  "id": "lora",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via",
+  "kind": "source-note",
+  "surface": "enhanced pipeline",
+  "type": "Method",
+  "quote": "An enhanced pipeline with semantic chunking, hybrid retrieval, cross-encoder reranking, and self-reflection achieved a 51.7% hallucination rate",
+  "id": "enhanced-pipeline",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via",
+  "kind": "source-note",
+  "surface": "hallucination rate",
+  "type": "Metric",
+  "quote": "achieved a 51.7% hallucination rate",
+  "id": "hallucination-rate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via",
+  "kind": "source-note",
+  "surface": "LoRA-adapted Mistral-7B-Instruct planner",
+  "type": "Tool",
+  "quote": "A LoRA-adapted Mistral-7B-Instruct planner finetuned on a decision-weighted knowledge graph reached 55.6% macro F1",
+  "id": "lora-adapted-mistral-7b-instruct-planner",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via",
+  "kind": "source-note",
+  "surface": "decision-weighted knowledge graph",
+  "type": "Dataset",
+  "quote": "finetuned on a decision-weighted knowledge graph",
+  "id": "decision-weighted-knowledge-graph",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via",
+  "kind": "source-note",
+  "surface": "macro F1",
+  "type": "Metric",
+  "quote": "reached 55.6% macro F1",
+  "id": "macro-f1",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via",
+  "kind": "source-note",
+  "surface": "v3",
+  "type": "Tool",
+  "quote": "best inference-time architecture (v3: 35.3%)",
+  "id": "v3",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via",
+  "kind": "source-note",
+  "surface": "standard baseline",
+  "type": "Concept",
+  "quote": "standard baseline (26.7%)",
+  "id": "standard-baseline",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via",
+  "kind": "source-note",
+  "surface": "Ask",
+  "type": "Concept",
+  "quote": "A missing variable recoverable through dialogue triggers Ask",
+  "id": "ask",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via",
+  "kind": "source-note",
+  "surface": "Abstain",
+  "type": "Concept",
+  "quote": "missing information that no user clarification will help triggers Abstain",
+  "id": "abstain",
+  "how": "new"
+ },
+ {
   "note": "notes-on-path-dependence-under-adaptive-ai-delegation-oscholar",
   "kind": "source-note",
   "surface": "mathematical framework",
@@ -121749,7 +121902,7 @@
   "type": "Concept",
   "quote": "Notes on: Stratified Eval Sets for Rare High-Risk Cases | SourceX",
   "id": "stratified-eval-sets",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-stratified-eval-sets-for-rare-high-risk-cases-sourcex",
@@ -121758,7 +121911,7 @@
   "type": "Method",
   "quote": "Proportional sampling hides rare high-risk regressions.",
   "id": "proportional-sampling",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-stratified-eval-sets-for-rare-high-risk-cases-sourcex",
@@ -121767,7 +121920,7 @@
   "type": "Method",
   "quote": "Neyman allocation minimizes variance of the overall estimate but still starves rare slices",
   "id": "neyman-allocation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-stratified-eval-sets-for-rare-high-risk-cases-sourcex",
@@ -121785,7 +121938,7 @@
   "type": "Paper",
   "quote": "An ICML 2025 position paper argues CLT-based intervals are too narrow below a few hundred datapoints",
   "id": "icml-2025-position-paper",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-stratified-eval-sets-for-rare-high-risk-cases-sourcex",
@@ -121794,7 +121947,7 @@
   "type": "Person",
   "quote": "Northcutt and colleagues estimated at least 3.3% average label error across widely used test sets",
   "id": "northcutt",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-stratified-eval-sets-for-rare-high-risk-cases-sourcex",
@@ -121803,7 +121956,7 @@
   "type": "Concept",
   "quote": "Zero failures in 60 examples is still consistent with a 5% failure rate under the rule of three (3/n upper bound).",
   "id": "rule-of-three",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-stratified-eval-sets-for-rare-high-risk-cases-sourcex",
@@ -121830,7 +121983,7 @@
   "type": "Metric",
   "quote": "The traffic-weighted score estimates production quality",
   "id": "traffic-weighted-score",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-stratified-eval-sets-for-rare-high-risk-cases-sourcex",
@@ -121839,7 +121992,7 @@
   "type": "Metric",
   "quote": "the unweighted pooled score describes the set and should not be compared across versions",
   "id": "unweighted-pooled-score",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-stratified-eval-sets-for-rare-high-risk-cases-sourcex",
@@ -121848,7 +122001,7 @@
   "type": "Metric",
   "quote": "per-slice scores with intervals are what the release gate reads",
   "id": "per-slice-scores",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-subagent-delegation",
@@ -151461,6 +151614,96 @@
   "how": "alias"
  },
  {
+  "note": "retrieval-time-absence-signals-do-not-make-agents-abstain",
+  "kind": "evergreen",
+  "surface": "absence signal",
+  "type": "Concept",
+  "quote": "A legible absence signal at retrieval time does not make an agent abstain",
+  "id": "absence-signal",
+  "how": "new"
+ },
+ {
+  "note": "retrieval-time-absence-signals-do-not-make-agents-abstain",
+  "kind": "evergreen",
+  "surface": "RAG",
+  "type": "Method",
+  "quote": "standard and enhanced RAG systems plateau at 34-38% decision accuracy",
+  "id": "rag",
+  "how": "alias"
+ },
+ {
+  "note": "retrieval-time-absence-signals-do-not-make-agents-abstain",
+  "kind": "evergreen",
+  "surface": "LoRA planner",
+  "type": "Method",
+  "quote": "a LoRA planner over a decision-weighted knowledge graph reaches 55.6% macro F1",
+  "id": "lora-planner",
+  "how": "new"
+ },
+ {
+  "note": "retrieval-time-absence-signals-do-not-make-agents-abstain",
+  "kind": "evergreen",
+  "surface": "decision-weighted knowledge graph",
+  "type": "Concept",
+  "quote": "a LoRA planner over a decision-weighted knowledge graph reaches 55.6% macro F1",
+  "id": "decision-weighted-knowledge-graph",
+  "how": "alias"
+ },
+ {
+  "note": "retrieval-time-absence-signals-do-not-make-agents-abstain",
+  "kind": "evergreen",
+  "surface": "best inference-time architecture",
+  "type": "Concept",
+  "quote": "a 20.3 point gain over the best inference-time architecture",
+  "id": "best-inference-time-architecture",
+  "how": "new"
+ },
+ {
+  "note": "retrieval-time-absence-signals-do-not-make-agents-abstain",
+  "kind": "evergreen",
+  "surface": "macro F1",
+  "type": "Metric",
+  "quote": "reaches 55.6% macro F1",
+  "id": "macro-f1",
+  "how": "alias"
+ },
+ {
+  "note": "retrieval-time-absence-signals-do-not-make-agents-abstain",
+  "kind": "evergreen",
+  "surface": "Abstain recall",
+  "type": "Metric",
+  "quote": "with Abstain recall rising from 13.3% to 58.1%",
+  "id": "abstain-recall",
+  "how": "alias"
+ },
+ {
+  "note": "retrieval-time-absence-signals-do-not-make-agents-abstain",
+  "kind": "evergreen",
+  "surface": "hallucination",
+  "type": "Metric",
+  "quote": "and hallucination falling from 42.7% to 33.8%",
+  "id": "hallucination",
+  "how": "alias"
+ },
+ {
+  "note": "retrieval-time-absence-signals-do-not-make-agents-abstain",
+  "kind": "evergreen",
+  "surface": "decision accuracy",
+  "type": "Metric",
+  "quote": "plateau at 34-38% decision accuracy",
+  "id": "decision-accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "retrieval-time-absence-signals-do-not-make-agents-abstain",
+  "kind": "evergreen",
+  "surface": "PassiveQA",
+  "type": "Method",
+  "quote": "In the PassiveQA source, standard and enhanced RAG systems plateau at 34-38% decision accuracy",
+  "id": "passiveqa",
+  "how": "alias"
+ },
+ {
   "note": "retry-budgets-not-just-max-attempt-counts-bound-an-oracle-backed-loop",
   "kind": "evergreen",
   "surface": "Retry budgets",
@@ -157425,7 +157668,7 @@
   "type": "Concept",
   "quote": "Slice floors sized to the detectable regression, then budget by traffic",
   "id": "slice-floors",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "slice-floors-sized-to-the-detectable-regression-then-budget-by-traffic",
@@ -157434,7 +157677,7 @@
   "type": "Concept",
   "quote": "Slice floors sized to the detectable regression, then budget by traffic",
   "id": "detectable-regression",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "slice-floors-sized-to-the-detectable-regression-then-budget-by-traffic",
@@ -157452,7 +157695,7 @@
   "type": "Concept",
   "quote": "Neyman allocation still starves rare slices, so it fits the remainder, if at all.",
   "id": "rare-slices",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "slice-floors-sized-to-the-detectable-regression-then-budget-by-traffic",
@@ -157461,7 +157704,7 @@
   "type": "Method",
   "quote": "CLT intervals run too narrow below a few hundred datapoints",
   "id": "clt-intervals",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "slice-floors-sized-to-the-detectable-regression-then-budget-by-traffic",
@@ -157470,7 +157713,7 @@
   "type": "Method",
   "quote": "Wilson or Clopper-Pearson intervals or a Bayesian beta-binomial posterior belong on the rare slices",
   "id": "wilson-or-clopper-pearson-intervals",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "slice-floors-sized-to-the-detectable-regression-then-budget-by-traffic",
@@ -157515,7 +157758,7 @@
   "type": "Concept",
   "quote": "Risk stratification answers how much of the set to protect before drift starts.",
   "id": "risk-stratification",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "slice-floors-sized-to-the-detectable-regression-then-budget-by-traffic",
@@ -157524,7 +157767,7 @@
   "type": "Concept",
   "quote": "Recency slicing and risk stratification answer different questions.",
   "id": "recency-slicing",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "slice-gates-and-graduating-traces-keep-the-deployment-gate-live",

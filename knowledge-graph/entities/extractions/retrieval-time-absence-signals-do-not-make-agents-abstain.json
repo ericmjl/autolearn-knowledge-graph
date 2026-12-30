@@ -1,0 +1,133 @@
+{
+ "note": "retrieval-time-absence-signals-do-not-make-agents-abstain",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "dba621e334d2dd12",
+ "extracted_at": "2026-12-29T19:07:34-05:00",
+ "prompt_tokens": 1450,
+ "completion_tokens": 3445,
+ "reasoning_tokens": 2526,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 93.5,
+ "completion_tokens_all": 3445,
+ "entities": [
+  {
+   "name": "absence signal",
+   "type": "Concept",
+   "quote": "A legible absence signal at retrieval time does not make an agent abstain"
+  },
+  {
+   "name": "RAG",
+   "type": "Method",
+   "quote": "standard and enhanced RAG systems plateau at 34-38% decision accuracy"
+  },
+  {
+   "name": "LoRA planner",
+   "type": "Method",
+   "quote": "a LoRA planner over a decision-weighted knowledge graph reaches 55.6% macro F1"
+  },
+  {
+   "name": "decision-weighted knowledge graph",
+   "type": "Concept",
+   "quote": "a LoRA planner over a decision-weighted knowledge graph reaches 55.6% macro F1"
+  },
+  {
+   "name": "best inference-time architecture",
+   "type": "Concept",
+   "quote": "a 20.3 point gain over the best inference-time architecture"
+  },
+  {
+   "name": "macro F1",
+   "type": "Metric",
+   "quote": "reaches 55.6% macro F1"
+  },
+  {
+   "name": "Abstain recall",
+   "type": "Metric",
+   "quote": "with Abstain recall rising from 13.3% to 58.1%"
+  },
+  {
+   "name": "hallucination",
+   "type": "Metric",
+   "quote": "and hallucination falling from 42.7% to 33.8%"
+  },
+  {
+   "name": "decision accuracy",
+   "type": "Metric",
+   "quote": "plateau at 34-38% decision accuracy"
+  },
+  {
+   "name": "PassiveQA",
+   "type": "Method",
+   "quote": "In the PassiveQA source, standard and enhanced RAG systems plateau at 34-38% decision accuracy"
+  }
+ ],
+ "relations": [
+  {
+   "source": "LoRA planner",
+   "relation": "uses",
+   "target": "decision-weighted knowledge graph",
+   "quote": "a LoRA planner over a decision-weighted knowledge graph reaches 55.6% macro F1",
+   "verifier": "supported",
+   "verifier_reason": "Quote says LoRA planner is \"over a decision-weighted knowledge graph\".",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "LoRA planner",
+   "relation": "measured_by",
+   "target": "macro F1",
+   "quote": "a LoRA planner over a decision-weighted knowledge graph reaches 55.6% macro F1",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports LoRA planner reaching 55.6% macro F1."
+  },
+  {
+   "source": "RAG",
+   "relation": "measured_by",
+   "target": "decision accuracy",
+   "quote": "standard and enhanced RAG systems plateau at 34-38% decision accuracy",
+   "verifier": "supported",
+   "verifier_reason": "Quote states RAG systems plateau at 34-38% decision accuracy."
+  },
+  {
+   "source": "LoRA planner",
+   "relation": "improves_on",
+   "target": "best inference-time architecture",
+   "quote": "a LoRA planner over a decision-weighted knowledge graph reaches 55.6% macro F1, a 20.3 point gain over the best inference-time architecture",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives 20.3 point gain over best inference-time architecture."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "LoRA planner",
+    "relation": "measured_by",
+    "target": "Abstain recall",
+    "quote": "a LoRA planner over a decision-weighted knowledge graph reaches 55.6% macro F1, with Abstain recall rising from 13.3% to 58.1%"
+   },
+   "reason": "quote not in note"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "LoRA planner",
+    "relation": "measured_by",
+    "target": "hallucination",
+    "quote": "a LoRA planner over a decision-weighted knowledge graph reaches 55.6% macro F1, with Abstain recall rising from 13.3% to 58.1% and hallucination falling from 42.7% to 33.8%"
+   },
+   "reason": "quote not in note"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}
