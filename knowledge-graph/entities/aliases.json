@@ -27554,13 +27554,17 @@
   "fable-5": {
    "name": "Fable 5",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "Fable-5"
+   ],
    "status": "auto"
   },
   "sonnet-5": {
    "name": "Sonnet 5",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "Sonnet-5"
+   ],
    "status": "auto"
   },
   "opus-5": {
@@ -68015,6 +68019,54 @@
    "type": "Metric",
    "aliases": [],
    "status": "auto"
+  },
+  "continual-search": {
+   "name": "Continual Search",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "megarca-mix": {
+   "name": "MegaRCA-Mix",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agentrx": {
+   "name": "AgentRx",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "weighted-f1": {
+   "name": "Weighted F1",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "artifact-coverage": {
+   "name": "artifact coverage",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "root-cause-attribution": {
+   "name": "Root-Cause Attribution",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "root-cause-attribution-is-a-search-problem-continual-search-for-long-horizon-agent-failures": {
+   "name": "Root-Cause Attribution Is a Search Problem: Continual Search for Long-Horizon Agent Failures",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "passive-continuation": {
+   "name": "Passive Continuation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -105850,6 +105902,26 @@
    "string": 0.8,
    "cosine": 0.803,
    "note": "notes-on-polished-but-unresolved-identifying-late-stage-pressure-states-in-long-horizon-tool-use",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "AgentRx",
+   "b": "AgentCARD",
+   "b_id": "agentcard",
+   "string": 0.75,
+   "cosine": 0.781,
+   "note": "continual-search-beats-one-shot-attribution-on-long-execution-traces",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "artifact coverage",
+   "b": "actual coverage",
+   "b_id": "actual-coverage",
+   "string": 0.75,
+   "cosine": 0.751,
+   "note": "continual-search-beats-one-shot-attribution-on-long-execution-traces",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

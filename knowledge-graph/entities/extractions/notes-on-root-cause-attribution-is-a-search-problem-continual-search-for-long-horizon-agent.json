@@ -1,0 +1,208 @@
+{
+ "note": "notes-on-root-cause-attribution-is-a-search-problem-continual-search-for-long-horizon-agent",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "8fb8fc2057317ad9",
+ "extracted_at": "2026-12-30T03:17:05-05:00",
+ "seconds": 602.4,
+ "chunks": 3,
+ "chunk_errors": [],
+ "completion_tokens_all": 22478,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Root-Cause Attribution Is a Search Problem: Continual Search for Long-Horizon Agent Failures",
+   "type": "Paper",
+   "quote": "Notes on: Root-Cause Attribution Is a Search Problem: Continual Search for Long-Horizon Agent Failures"
+  },
+  {
+   "name": "root-cause attribution",
+   "type": "Concept",
+   "quote": "root-cause attribution for long-horizon agent failures is a search problem"
+  },
+  {
+   "name": "Continual Search",
+   "type": "Method",
+   "quote": "Their Continual Search framework nudges a judge"
+  },
+  {
+   "name": "Passive Continuation",
+   "type": "Method",
+   "quote": "compared with 0.479 under Passive Continuation"
+  },
+  {
+   "name": "Opus-4.8",
+   "type": "Tool",
+   "quote": "Continual Search lifts Opus-4.8 F1 from 0.471 to 0.608"
+  },
+  {
+   "name": "GPT-5.5",
+   "type": "Tool",
+   "quote": "with GPT-5.5 degrading from 0.310 to 0.241 on AgentRx"
+  },
+  {
+   "name": "Sonnet-5",
+   "type": "Tool",
+   "quote": "Sonnet-5 reaches 0.505 Weighted F1"
+  },
+  {
+   "name": "Fable-5",
+   "type": "Tool",
+   "quote": "close to Fable-5's 0.498"
+  },
+  {
+   "name": "MegaRCA-Mix",
+   "type": "Dataset",
+   "quote": "On MegaRCA-Mix (50 human-annotated failures, median 286K tokens)"
+  },
+  {
+   "name": "TRAIL",
+   "type": "Dataset",
+   "quote": "On TRAIL it raises Opus-4.8 Weighted F1"
+  },
+  {
+   "name": "AgentRx",
+   "type": "Dataset",
+   "quote": "on AgentRx and from 0.516 to 0.437 on Who&When"
+  },
+  {
+   "name": "Who&When",
+   "type": "Dataset",
+   "quote": "on Who&When"
+  },
+  {
+   "name": "F1",
+   "type": "Metric",
+   "quote": "Opus-4.8 F1 from 0.471 to 0.608"
+  },
+  {
+   "name": "Self-consistency",
+   "type": "Method",
+   "quote": "Self-consistency aggregates four independent attributions and regresses from 0.482 to 0.430 (Opus-4.8), while Continual Search lifts it to 0.543"
+  },
+  {
+   "name": "Weighted F1",
+   "type": "Metric",
+   "quote": "Weighted F1 from 0.482 to 0.543"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Continual Search",
+   "relation": "improves_on",
+   "target": "Passive Continuation",
+   "quote": "Continual Search lifts Opus-4.8 F1 from 0.471 to 0.608, compared with 0.479 under Passive Continuation.",
+   "verifier": "supported",
+   "verifier_reason": "Quote compares Continual Search lift vs Passive Continuation baseline."
+  },
+  {
+   "source": "Continual Search",
+   "relation": "evaluated_on",
+   "target": "MegaRCA-Mix",
+   "quote": "On MegaRCA-Mix (50 human-annotated failures, median 286K tokens), Continual Search lifts Opus-4.8 F1 from 0.471 to 0.608",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly places Continual Search results on MegaRCA-Mix."
+  },
+  {
+   "source": "Opus-4.8",
+   "relation": "evaluated_on",
+   "target": "MegaRCA-Mix",
+   "quote": "On MegaRCA-Mix (50 human-annotated failures, median 286K tokens), Continual Search lifts Opus-4.8 F1 from 0.471 to 0.608",
+   "verifier": "supported",
+   "verifier_reason": "Opus-4.8 F1 is reported on MegaRCA-Mix."
+  },
+  {
+   "source": "Opus-4.8",
+   "relation": "evaluated_on",
+   "target": "TRAIL",
+   "quote": "On TRAIL it raises Opus-4.8 Weighted F1 from 0.482 to 0.543 over four turns",
+   "verifier": "supported",
+   "verifier_reason": "Opus-4.8 Weighted F1 is reported on TRAIL."
+  },
+  {
+   "source": "Opus-4.8",
+   "relation": "measured_by",
+   "target": "F1",
+   "quote": "Continual Search lifts Opus-4.8 F1 from 0.471 to 0.608",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Opus-4.8 F1, indicating F1 scoring."
+  },
+  {
+   "source": "GPT-5.5",
+   "relation": "evaluated_on",
+   "target": "AgentRx",
+   "quote": "with GPT-5.5 degrading from 0.310 to 0.241 on AgentRx",
+   "verifier": "supported",
+   "verifier_reason": "GPT-5.5 score is reported on AgentRx."
+  },
+  {
+   "source": "GPT-5.5",
+   "relation": "evaluated_on",
+   "target": "Who&When",
+   "quote": "with GPT-5.5 degrading from 0.310 to 0.241 on AgentRx and from 0.516 to 0.437 on Who&When",
+   "verifier": "supported",
+   "verifier_reason": "GPT-5.5 score is reported on Who&When."
+  },
+  {
+   "source": "Sonnet-5",
+   "relation": "contrasts_with",
+   "target": "Fable-5",
+   "quote": "Sonnet-5 reaches 0.505 Weighted F1, close to Fable-5's 0.498, at about 64% of the cost",
+   "verifier": "supported",
+   "verifier_reason": "Sonnet-5 and Fable-5 are directly compared on F1 and cost."
+  },
+  {
+   "source": "Continual Search",
+   "relation": "evaluated_on",
+   "target": "TRAIL",
+   "quote": "On MegaRCA-Mix, Continual Search raises Opus-4.8 F1 from 0.471 to 0.608 versus 0.479 under Passive Continuation; on TRAIL it raises Weighted F1 from 0.482 to 0.543 versus 0.488",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Continual Search results on TRAIL."
+  },
+  {
+   "source": "Continual Search",
+   "relation": "improves_on",
+   "target": "Self-consistency",
+   "quote": "Self-consistency aggregates four independent attributions and regresses from 0.482 to 0.430 (Opus-4.8), while Continual Search lifts it to 0.543",
+   "verifier": "supported",
+   "verifier_reason": "Continual Search lifts score while Self-consistency regresses."
+  },
+  {
+   "source": "Continual Search",
+   "relation": "evaluated_on",
+   "target": "AgentRx",
+   "quote": "AgentRx and Who&When are median 7.2K and 2.4K tokens; Continual Search degrades GPT-5.5 from 0.310 to 0.241 on AgentRx and from 0.516 to 0.437 on Who&When",
+   "verifier": "supported",
+   "verifier_reason": "Continual Search effect is reported on AgentRx."
+  },
+  {
+   "source": "Continual Search",
+   "relation": "evaluated_on",
+   "target": "Who&When",
+   "quote": "AgentRx and Who&When are median 7.2K and 2.4K tokens; Continual Search degrades GPT-5.5 from 0.310 to 0.241 on AgentRx and from 0.516 to 0.437 on Who&When",
+   "verifier": "supported",
+   "verifier_reason": "Continual Search effect is reported on Who&When."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Opus-4.8",
+    "relation": "measured_by",
+    "target": "Weighted F1",
+    "quote": "on TRAIL it raises Weighted F1 from 0.482 to 0.543 versus 0.488"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 25,
+  "relations": 16
+ },
+ "rejected_by_verifier": []
+}

@@ -1,0 +1,163 @@
+{
+ "note": "continual-search-beats-one-shot-attribution-on-long-execution-traces",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "acd4544b5a35491d",
+ "extracted_at": "2026-12-30T03:14:04-05:00",
+ "seconds": 424.5,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 5759,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Continual Search",
+   "type": "Method",
+   "quote": "According to the Continual Search source, artifact coverage expands from 70.5% at turn 1 to 98.5% by turn 4"
+  },
+  {
+   "name": "self-consistency",
+   "type": "Method",
+   "quote": "self-consistency regresses from 0.482 to 0.430 while Continual Search reaches 0.543"
+  },
+  {
+   "name": "Opus-4.8",
+   "type": "Tool",
+   "quote": "lifts Opus-4.8 F1 from 0.471 to 0.608 on MegaRCA-Mix"
+  },
+  {
+   "name": "GPT-5.5",
+   "type": "Tool",
+   "quote": "GPT-5.5 drops from 0.310 to 0.241 on AgentRx"
+  },
+  {
+   "name": "Sonnet-5",
+   "type": "Tool",
+   "quote": "Sonnet-5 reaches 0.505 Weighted F1 on TRAIL"
+  },
+  {
+   "name": "Fable-5",
+   "type": "Tool",
+   "quote": "comparable to Fable-5's 0.498 at about 64% of the cost"
+  },
+  {
+   "name": "MegaRCA-Mix",
+   "type": "Dataset",
+   "quote": "lifts Opus-4.8 F1 from 0.471 to 0.608 on MegaRCA-Mix"
+  },
+  {
+   "name": "AgentRx",
+   "type": "Dataset",
+   "quote": "GPT-5.5 drops from 0.310 to 0.241 on AgentRx"
+  },
+  {
+   "name": "TRAIL",
+   "type": "Dataset",
+   "quote": "Sonnet-5 reaches 0.505 Weighted F1 on TRAIL"
+  },
+  {
+   "name": "F1",
+   "type": "Metric",
+   "quote": "lifts Opus-4.8 F1 from 0.471 to 0.608 on MegaRCA-Mix"
+  },
+  {
+   "name": "Weighted F1",
+   "type": "Metric",
+   "quote": "Sonnet-5 reaches 0.505 Weighted F1 on TRAIL"
+  },
+  {
+   "name": "artifact coverage",
+   "type": "Metric",
+   "quote": "According to the Continual Search source, artifact coverage expands from 70.5% at turn 1 to 98.5% by turn 4"
+  },
+  {
+   "name": "Root-Cause Attribution",
+   "type": "Concept",
+   "quote": "Root-Cause Attribution Is a Search Problem: Continual Search for Long-Horizon Agent Failures"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Opus-4.8",
+   "relation": "evaluated_on",
+   "target": "MegaRCA-Mix",
+   "quote": "lifts Opus-4.8 F1 from 0.471 to 0.608 on MegaRCA-Mix",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly reports Opus-4.8 F1 on MegaRCA-Mix."
+  },
+  {
+   "source": "Opus-4.8",
+   "relation": "measured_by",
+   "target": "F1",
+   "quote": "lifts Opus-4.8 F1 from 0.471 to 0.608 on MegaRCA-Mix",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly names Opus-4.8 F1 as the reported metric."
+  },
+  {
+   "source": "GPT-5.5",
+   "relation": "evaluated_on",
+   "target": "AgentRx",
+   "quote": "GPT-5.5 drops from 0.310 to 0.241 on AgentRx",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly reports GPT-5.5 score on AgentRx."
+  },
+  {
+   "source": "Sonnet-5",
+   "relation": "evaluated_on",
+   "target": "TRAIL",
+   "quote": "Sonnet-5 reaches 0.505 Weighted F1 on TRAIL",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly reports Sonnet-5 score on TRAIL."
+  },
+  {
+   "source": "Fable-5",
+   "relation": "evaluated_on",
+   "target": "TRAIL",
+   "quote": "Sonnet-5 reaches 0.505 Weighted F1 on TRAIL, comparable to Fable-5's 0.498 at about 64% of the cost",
+   "verifier": "supported",
+   "verifier_reason": "Fable-5's 0.498 is compared in the TRAIL context."
+  },
+  {
+   "source": "Sonnet-5",
+   "relation": "measured_by",
+   "target": "Weighted F1",
+   "quote": "Sonnet-5 reaches 0.505 Weighted F1 on TRAIL",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly names Sonnet-5 Weighted F1."
+  },
+  {
+   "source": "Fable-5",
+   "relation": "measured_by",
+   "target": "Weighted F1",
+   "quote": "Sonnet-5 reaches 0.505 Weighted F1 on TRAIL, comparable to Fable-5's 0.498 at about 64% of the cost",
+   "verifier": "supported",
+   "verifier_reason": "Fable-5's 0.498 is presented as comparable to Weighted F1."
+  },
+  {
+   "source": "Continual Search",
+   "relation": "improves_on",
+   "target": "self-consistency",
+   "quote": "self-consistency regresses from 0.482 to 0.430 while Continual Search reaches 0.543",
+   "verifier": "supported",
+   "verifier_reason": "Continual Search reaches higher score than self-consistency."
+  },
+  {
+   "source": "Continual Search",
+   "relation": "measured_by",
+   "target": "artifact coverage",
+   "quote": "According to the Continual Search source, artifact coverage expands from 70.5% at turn 1 to 98.5% by turn 4",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports artifact coverage expansion for Continual Search."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 14,
+  "relations": 9
+ },
+ "rejected_by_verifier": []
+}

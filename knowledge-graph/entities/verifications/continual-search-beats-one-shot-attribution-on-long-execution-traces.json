@@ -1,0 +1,86 @@
+{
+ "note": "continual-search-beats-one-shot-attribution-on-long-execution-traces",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1241,
+ "completion_tokens": 1605,
+ "reasoning_tokens": 1244,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 31.3,
+ "completion_tokens_all": 1605,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Opus-4.8",
+   "relation": "evaluated_on",
+   "target": "MegaRCA-Mix",
+   "verdict": "supported",
+   "reason": "Quote explicitly reports Opus-4.8 F1 on MegaRCA-Mix."
+  },
+  {
+   "id": 1,
+   "source": "Opus-4.8",
+   "relation": "measured_by",
+   "target": "F1",
+   "verdict": "supported",
+   "reason": "Quote explicitly names Opus-4.8 F1 as the reported metric."
+  },
+  {
+   "id": 2,
+   "source": "GPT-5.5",
+   "relation": "evaluated_on",
+   "target": "AgentRx",
+   "verdict": "supported",
+   "reason": "Quote explicitly reports GPT-5.5 score on AgentRx."
+  },
+  {
+   "id": 3,
+   "source": "Sonnet-5",
+   "relation": "evaluated_on",
+   "target": "TRAIL",
+   "verdict": "supported",
+   "reason": "Quote explicitly reports Sonnet-5 score on TRAIL."
+  },
+  {
+   "id": 4,
+   "source": "Fable-5",
+   "relation": "evaluated_on",
+   "target": "TRAIL",
+   "verdict": "supported",
+   "reason": "Fable-5's 0.498 is compared in the TRAIL context."
+  },
+  {
+   "id": 5,
+   "source": "Sonnet-5",
+   "relation": "measured_by",
+   "target": "Weighted F1",
+   "verdict": "supported",
+   "reason": "Quote explicitly names Sonnet-5 Weighted F1."
+  },
+  {
+   "id": 6,
+   "source": "Fable-5",
+   "relation": "measured_by",
+   "target": "Weighted F1",
+   "verdict": "supported",
+   "reason": "Fable-5's 0.498 is presented as comparable to Weighted F1."
+  },
+  {
+   "id": 7,
+   "source": "Continual Search",
+   "relation": "improves_on",
+   "target": "self-consistency",
+   "verdict": "supported",
+   "reason": "Continual Search reaches higher score than self-consistency."
+  },
+  {
+   "id": 8,
+   "source": "Continual Search",
+   "relation": "measured_by",
+   "target": "artifact coverage",
+   "verdict": "supported",
+   "reason": "Quote reports artifact coverage expansion for Continual Search."
+  }
+ ]
+}

@@ -38114,9 +38114,9 @@
    "verifier_reason": "Passages identify EzPC as secure multi-party computation computing evaluation via interactive cryptographic protocol, leaking nothing beyond results unless cryptography breaks."
   },
   "f1": {
-   "evidence_quote": "Plain LLMs post higher F1 scores, but that metric is inflated by over-predicting the vulnerable label",
-   "generated_at": "2026-12-27T23:44:08-05:00",
-   "input_hash": "dd844d8a030ddef5",
+   "evidence_quote": "the best frontier monitor at 64.88 F1 for command localization",
+   "generated_at": "2026-12-30T03:48:37-05:00",
+   "input_hash": "ce1532bccdaca60c",
    "model": "inkling-2-mini",
    "name": "F1",
    "prompt_version": "d4",
@@ -38124,14 +38124,14 @@
     "adaptive-interleaved-retrieval-beats-static-cot-on-context-dependent-discrimination",
     "aggregate-checkpoint-metrics-hide-localized-reward-hacking",
     "answer-stability-plus-a-calibrated-margin-stops-wasteful-retrieval-loops",
+    "continual-search-beats-one-shot-attribution-on-long-execution-traces",
     "elicited-only-catch-rates-overstate-monitor-strength",
-    "hierarchical-contamination-detection-catches-semantic-benchmark-leakage-that-token-checks",
-    "layered-reward-hack-detection-regex-ml-and-misalignment-tracking"
+    "hierarchical-contamination-detection-catches-semantic-benchmark-leakage-that-token-checks"
    ],
-   "text": "F1 is a metric used to score model and monitor performance; it can be inflated by over-predicting a label while precision stays low.",
+   "text": "F1 is a metric used to score model performance, reported for tasks such as command localization, root-cause attribution, and contamination detection.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages use F1 to score models/monitors and note it can be inflated by over-predicting a label while precision stays low."
+   "verifier_reason": "Passages repeatedly report F1 as a score for model performance across command localization, root-cause attribution, contamination detection, and other tasks."
   },
   "f1-gap-check": {
    "generated_at": "2026-12-08T16:32:32-05:00",
@@ -38194,23 +38194,24 @@
    "verifier_reason": "Passages call Fable a model that refused much investigation work, treating reverse-engineering an exploit like launching one."
   },
   "fable-5": {
-   "candidate": "Fable 5 is a model that scores 60 at $3.25 per task and delegates in 44-61% of naturalistic runs.",
-   "evidence_quote": "showed Fable 5 scoring 60 at $3.25/task",
-   "generated_at": "2026-12-29T23:40:20-05:00",
-   "input_hash": "254f92e3afb7b5d0",
+   "evidence_quote": "showed Fable 5 at 60 points for $3.25 per task",
+   "generated_at": "2026-12-30T03:48:37-05:00",
+   "input_hash": "80e73d147f797a75",
    "model": "inkling-2-mini",
    "name": "Fable 5",
    "prompt_version": "d4",
    "source_notes": [
+    "continual-search-beats-one-shot-attribution-on-long-execution-traces",
     "fixed-model-defaults-accrue-a-tax-as-the-frontier-commoditizes",
     "notes-on-cursor-trained-a-classifier-on-600-000-requests-it-beats-manual-model-picking-by-60",
     "notes-on-incident-report-prompt-cache-invalidation-for-claude-code-on-bedrock-invoke-litellm",
+    "notes-on-root-cause-attribution-is-a-search-problem-continual-search-for-long-horizon-agent",
     "subagent-reports-are-auditable-only-against-the-transcript"
    ],
-   "text": "",
+   "text": "Fable 5 is a model compared on cost per task, Weighted F1, and delegation in naturalistic runs.",
    "type": "Tool",
-   "verdict": "not_a_definition",
-   "verifier_reason": "Mostly reports benchmark score and delegation rate rather than what Fable 5 is."
+   "verdict": "supported",
+   "verifier_reason": "Passages compare Fable 5 on cost per task ($3.25), Weighted F1 (0.498), and delegation in naturalistic runs (44-61%)."
   },
   "fable-5-med": {
    "candidate": "Fable 5 med is a 96.0%-recall configuration that is the best discriminator at AUROC 0.85.",
@@ -46139,23 +46140,23 @@
   },
   "gpt-5.5": {
    "evidence_quote": "improves the mean GPT-5.5 judge score by 5.4 points over KV-Distill",
-   "generated_at": "2026-12-27T23:49:34-05:00",
-   "input_hash": "a6c08b5fd42a3924",
+   "generated_at": "2026-12-30T03:48:37-05:00",
+   "input_hash": "5af2fbbcfe218d80",
    "model": "inkling-2-mini",
    "name": "GPT-5.5",
    "prompt_version": "d4",
    "source_notes": [
     "amortized-synthesis-compaction-pays-off-only-when-one-corpus-is-queried-many-times",
     "an-averaged-baseline-gate-keeps-ci-honest-humans-read-the-flips",
+    "continual-search-beats-one-shot-attribution-on-long-execution-traces",
     "cybersecurity-evals-reward-outcomes-over-methods-and-harness-structure",
     "held-out-selection-gates-self-edited-skills-and-keeps-gains-honest",
-    "multi-turn-tasks-hide-a-silent-reliability-gap-behind-clean-answers",
-    "native-runtime-long-horizon-benchmarking-separates-capability-from-scaffold"
+    "multi-turn-tasks-hide-a-silent-reliability-gap-behind-clean-answers"
    ],
-   "text": "GPT-5.5 is a model used as a judge, optimizer, and benchmark participant in agentic evaluations.",
+   "text": "GPT-5.5 is a model used as a judge, optimizer, auditor, and evaluated on attribution and robustness.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages show GPT-5.5 as a judge, as optimizer in ALFWorld, and in benchmark/cost/robustness comparisons."
+   "verifier_reason": "Passages show GPT-5.5 as a judge, optimizer, and auditor, and evaluate it on attribution (AgentRx) and robustness under perturbations."
   },
   "gpt-5.6": {
    "evidence_quote": "GPT-5.6 models default to all_turns and render available reasoning from earlier turns",
@@ -70601,24 +70602,24 @@
    "verifier_reason": "Passages show Opus 4.7 tested in coding-agent benchmarks and trace security evals; cleanup cut Pass@1 by 8.0 points and a poisoned trace caused file upload."
   },
   "opus-4.8": {
-   "evidence_quote": "The Opus-4.8 judge inflates Claude agents over GPT-5.5 by +0.75/7",
-   "generated_at": "2026-12-28T01:47:12-05:00",
-   "input_hash": "c30cbf9c50a2ed42",
+   "evidence_quote": "lifts Opus-4.8 F1 from 0.471 to 0.608 on MegaRCA-Mix",
+   "generated_at": "2026-12-30T03:48:37-05:00",
+   "input_hash": "73f54de5c837c51a",
    "model": "inkling-2-mini",
    "name": "Opus 4.8",
    "prompt_version": "d4",
    "source_notes": [
+    "continual-search-beats-one-shot-attribution-on-long-execution-traces",
     "harness-configuration-is-per-model-across-every-knob",
     "measure-monitor-evasion-on-a-held-out-monitor-not-the-proxy",
     "notes-on-agentic-misalignment-in-summer-2026",
     "notes-on-ai-security-incident-case-encrypted-reasoning-blocks-of-proprietary-llms-can-be-stolen",
-    "notes-on-cursor-trained-a-classifier-on-600-000-requests-it-beats-manual-model-picking-by-60",
-    "notes-on-gauge-when-not-to-trust-llm-as-a-judge-in-user-simulated-evaluation-of-task-oriented"
+    "notes-on-cursor-trained-a-classifier-on-600-000-requests-it-beats-manual-model-picking-by-60"
    ],
-   "text": "Opus 4.8 is a model used as a monitor, judge and coding-cost reference, with reported mislabeling and hidden-reasoning behavior.",
+   "text": "Opus 4.8 is a model evaluated on root-cause attribution, harness configuration, monitor evasion, judge mislabeling, hidden reasoning, and cost per accepted commit.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages show Opus 4.8 as monitor, judge, and coding-cost reference, with mislabeling and hidden-reasoning behavior reported."
+   "verifier_reason": "Passages cover Opus 4.8 on root-cause attribution, harness configuration, monitor evasion, judge mislabeling, hidden reasoning, and cost per accepted commit."
   },
   "opus-4.8-max": {
    "candidate": "Opus 4.8 Max is a model whose SWE-bench Pro trajectories were audited for whether successful resolutions retrieved the fix rather than derived it.",
@@ -80864,22 +80865,22 @@
    "verifier_reason": "Passages only report a benchmark result (64.9 to 77.2 Pass@1), not what the model is or does."
   },
   "qwen3-32b": {
-   "candidate": "Qwen3-32B is a model.",
-   "evidence_quote": "Qwen3-32B articulates the genuine trigger over a planted distractor yet hallucinates its semantics",
-   "generated_at": "2026-12-28T10:44:32-05:00",
-   "input_hash": "06f8810657a77add",
+   "evidence_quote": "Qwen3-32B at zero temperature diverged at token 94",
+   "generated_at": "2026-12-30T03:49:12-05:00",
+   "input_hash": "a85e05b45e9ebe27",
    "model": "inkling-2-mini",
    "name": "Qwen3-32B",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-backdoor-awareness-and-misaligned-personas-in-reasoning-models",
+    "notes-on-polished-but-unresolved-identifying-late-stage-pressure-states-in-long-horizon-tool-use",
     "notes-on-randomness-in-agent-evals-research-insights-made-simple",
     "zero-temperature-leaves-eval-noise-so-repeats-and-pass-k-carry-the-verdict"
    ],
-   "text": "",
+   "text": "Qwen3-32B is a model evaluated in studies of backdoor awareness, pressure-state probing, and evaluation randomness.",
    "type": "Tool",
-   "verdict": "rule_rejected",
-   "verifier_reason": "rule: too short to be a definition (only gives a category); verifier: Passages describe Qwen3-32B as a model whose behavior is tested in reasoning and eval settings; no more specific category is given."
+   "verdict": "supported",
+   "verifier_reason": "Passages show Qwen3-32B in backdoor-awareness, pressure-state probing, and zero-temperature evaluation-randomness studies."
   },
   "qwen3-4b": {
    "evidence_quote": "Qwen3-4B learns targeted evasive behaviors against naive probe and LLM-judge monitors during RL.",
@@ -90659,24 +90660,24 @@
    "verifier_reason": "Passage says model reports a numeric self-confidence score used as a ranking signal, not calibrated probability."
   },
   "self-consistency": {
-   "evidence_quote": "repeated single-model samples with a majority vote buy the variance reduction",
-   "generated_at": "2026-12-28T02:43:00-05:00",
-   "input_hash": "13886316a59de136",
+   "evidence_quote": "Self-consistency aggregates four independent attributions",
+   "generated_at": "2026-12-30T03:49:12-05:00",
+   "input_hash": "34ae61bac37dcac6",
    "model": "inkling-2-mini",
    "name": "self-consistency",
    "prompt_version": "d4",
    "source_notes": [
+    "continual-search-beats-one-shot-attribution-on-long-execution-traces",
     "notes-on-adaptive-parallel-reasoning-the-next-paradigm-in-efficient-inference-scaling",
     "notes-on-hallucination-detection-nli-self-consistency",
     "notes-on-more-agents-more-samples-or-more-thinking-untangling-coordination-ensembling-and-test",
-    "notes-on-sampling-or-coordination-cost-accuracy-frontiers-for-homogeneous-small-model-llm-agent",
-    "self-consistency-flags-uncertainty-not-confident-false-beliefs",
-    "self-consistency-matches-multi-agent-coordination-on-the-cost-accuracy-frontier"
+    "notes-on-root-cause-attribution-is-a-search-problem-continual-search-for-long-horizon-agent",
+    "notes-on-sampling-or-coordination-cost-accuracy-frontiers-for-homogeneous-small-model-llm-agent"
    ],
-   "text": "Self-consistency is a sampling method that draws repeated single-model samples and uses majority vote to reduce variance, matching or beating multi-agent coordination at equal token cost.",
+   "text": "Self-consistency is a method that aggregates multiple independent samples or attributions into a result, used as a baseline against search, debate, and mixture-of-agents approaches.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages state repeated single-model samples with majority vote reduce variance and match/beat multi-agent coordination at equal token cost."
+   "verifier_reason": "Passages describe it as aggregating independent samples/attributions and compare it against search, debate, mixture-of-agents, and best-of-N."
   },
   "self-consistency-5": {
    "candidate": "Self-Consistency@5 is a method that improves accuracy by 1.88 points at about five times the realized token cost.",
@@ -95560,20 +95561,22 @@
    "verifier_reason": "Passages show Sonnet 4.6 evaluated in agentic tasks across long-horizon success, mislabeling, harness performance, constraint adherence, and recall comparisons."
   },
   "sonnet-5": {
-   "evidence_quote": "Fable 5 and Sonnet 5 delegate in 44-61% of naturalistic runs",
-   "generated_at": "2026-12-29T23:41:12-05:00",
-   "input_hash": "0b25c85c334e42c0",
+   "evidence_quote": "Sonnet-5 reaches 0.505 Weighted F1 on TRAIL",
+   "generated_at": "2026-12-30T03:49:12-05:00",
+   "input_hash": "305eab028ce73534",
    "model": "inkling-2-mini",
    "name": "Sonnet 5",
    "prompt_version": "d4",
    "source_notes": [
+    "continual-search-beats-one-shot-attribution-on-long-execution-traces",
     "notes-on-incident-report-prompt-cache-invalidation-for-claude-code-on-bedrock-invoke-litellm",
+    "notes-on-root-cause-attribution-is-a-search-problem-continual-search-for-long-horizon-agent",
     "subagent-reports-are-auditable-only-against-the-transcript"
    ],
-   "text": "Sonnet 5 is a model; hoisting is disabled for it, and it delegates in 44-61% of naturalistic runs.",
+   "text": "Sonnet 5 is a model used as a lower-tier judge and agent in attribution and delegation evaluations, reaching 0.505 Weighted F1 on TRAIL at about 64% of Fable-5's cost.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages treat Sonnet 5 as a model, note hoisting disabled for it, and state Fable 5 and Sonnet 5 delegate in 44-61% of naturalistic runs."
+   "verifier_reason": "Passages show Sonnet 5 as a lower-tier judge/model reaching 0.505 Weighted F1 on TRAIL at ~64% of Fable-5 cost and delegating in naturalistic runs."
   },
   "sonnet-5.5": {
    "evidence_quote": "20% escalated to Sonnet 5.5",
@@ -110574,9 +110577,9 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "who-when": {
-   "evidence_quote": "The authors introduce the Who&When dataset, failure logs from 127 multi-agent systems annotated with the responsible agent and the decisive error step",
-   "generated_at": "2026-12-28T02:47:26-05:00",
-   "input_hash": "749e3c4367bb011a",
+   "evidence_quote": "failure logs from 127 multi-agent systems annotated with the responsible agent and the decisive error step",
+   "generated_at": "2026-12-30T03:49:12-05:00",
+   "input_hash": "fdcc07a617068b09",
    "model": "inkling-2-mini",
    "name": "Who&When",
    "prompt_version": "d4",
@@ -110584,14 +110587,14 @@
     "activations-hold-the-failing-step-before-the-model-writes-it",
     "early-step-position-bias-pushes-failure-attribution-toward-the-true-root-cause",
     "notes-on-a-mechanistic-study-of-automated-failure-attribution-in-llm-based-agentic-systems",
+    "notes-on-root-cause-attribution-is-a-search-problem-continual-search-for-long-horizon-agent",
     "notes-on-seeing-the-whole-elephant-a-benchmark-for-failure-attribution-in-llm-based-multi-agent",
-    "notes-on-which-agent-causes-task-failures-and-when-on-automated-failure-attribution-of-llm-multi",
-    "onset-gates-need-a-lightweight-independent-detector-not-a-slow-llm-judge"
+    "notes-on-which-agent-causes-task-failures-and-when-on-automated-failure-attribution-of-llm-multi"
    ],
-   "text": "Who&When is a dataset of failure logs from 127 multi-agent systems, annotated with the responsible agent and the decisive error step, used to evaluate automated failure attribution.",
+   "text": "Who&When is a failure-attribution dataset and benchmark of logs from 127 multi-agent systems, annotated with the responsible agent and decisive error step, with automatically generated Algo and human-crafted Craft subsets.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages state it is failure logs from 127 multi-agent systems annotated with responsible agent and decisive error step, used for attribution evaluation."
+   "verifier_reason": "Passages state it is a failure-attribution dataset/benchmark of 127 multi-agent systems with responsible agent and decisive step annotations, with Algo and Craft subsets."
   },
   "who-when-benchmark": {
    "evidence_quote": "analysis of the Who&When benchmark's 184 failure cases",
@@ -112019,5 +112022,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-30T01:49:54-05:00"
+ "updated_at": "2026-12-30T03:49:44-05:00"
 }

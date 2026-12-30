@@ -1,0 +1,110 @@
+{
+ "note": "notes-on-root-cause-attribution-is-a-search-problem-continual-search-for-long-horizon-agent",
+ "verifier_version": "v2",
+ "candidates": 12,
+ "prompt_tokens": 1573,
+ "completion_tokens": 1565,
+ "reasoning_tokens": 1095,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.0,
+ "completion_tokens_all": 1565,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Continual Search",
+   "relation": "improves_on",
+   "target": "Passive Continuation",
+   "verdict": "supported",
+   "reason": "Quote compares Continual Search lift vs Passive Continuation baseline."
+  },
+  {
+   "id": 1,
+   "source": "Continual Search",
+   "relation": "evaluated_on",
+   "target": "MegaRCA-Mix",
+   "verdict": "supported",
+   "reason": "Quote explicitly places Continual Search results on MegaRCA-Mix."
+  },
+  {
+   "id": 2,
+   "source": "Opus-4.8",
+   "relation": "evaluated_on",
+   "target": "MegaRCA-Mix",
+   "verdict": "supported",
+   "reason": "Opus-4.8 F1 is reported on MegaRCA-Mix."
+  },
+  {
+   "id": 3,
+   "source": "Opus-4.8",
+   "relation": "evaluated_on",
+   "target": "TRAIL",
+   "verdict": "supported",
+   "reason": "Opus-4.8 Weighted F1 is reported on TRAIL."
+  },
+  {
+   "id": 4,
+   "source": "Opus-4.8",
+   "relation": "measured_by",
+   "target": "F1",
+   "verdict": "supported",
+   "reason": "Quote reports Opus-4.8 F1, indicating F1 scoring."
+  },
+  {
+   "id": 5,
+   "source": "GPT-5.5",
+   "relation": "evaluated_on",
+   "target": "AgentRx",
+   "verdict": "supported",
+   "reason": "GPT-5.5 score is reported on AgentRx."
+  },
+  {
+   "id": 6,
+   "source": "GPT-5.5",
+   "relation": "evaluated_on",
+   "target": "Who&When",
+   "verdict": "supported",
+   "reason": "GPT-5.5 score is reported on Who&When."
+  },
+  {
+   "id": 7,
+   "source": "Sonnet-5",
+   "relation": "contrasts_with",
+   "target": "Fable-5",
+   "verdict": "supported",
+   "reason": "Sonnet-5 and Fable-5 are directly compared on F1 and cost."
+  },
+  {
+   "id": 8,
+   "source": "Continual Search",
+   "relation": "evaluated_on",
+   "target": "TRAIL",
+   "verdict": "supported",
+   "reason": "Quote reports Continual Search results on TRAIL."
+  },
+  {
+   "id": 9,
+   "source": "Continual Search",
+   "relation": "improves_on",
+   "target": "Self-consistency",
+   "verdict": "supported",
+   "reason": "Continual Search lifts score while Self-consistency regresses."
+  },
+  {
+   "id": 10,
+   "source": "Continual Search",
+   "relation": "evaluated_on",
+   "target": "AgentRx",
+   "verdict": "supported",
+   "reason": "Continual Search effect is reported on AgentRx."
+  },
+  {
+   "id": 11,
+   "source": "Continual Search",
+   "relation": "evaluated_on",
+   "target": "Who&When",
+   "verdict": "supported",
+   "reason": "Continual Search effect is reported on Who&When."
+  }
+ ]
+}

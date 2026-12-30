@@ -21033,6 +21033,123 @@
   "how": "alias"
  },
  {
+  "note": "continual-search-beats-one-shot-attribution-on-long-execution-traces",
+  "kind": "evergreen",
+  "surface": "Continual Search",
+  "type": "Method",
+  "quote": "According to the Continual Search source, artifact coverage expands from 70.5% at turn 1 to 98.5% by turn 4",
+  "id": "continual-search",
+  "how": "new"
+ },
+ {
+  "note": "continual-search-beats-one-shot-attribution-on-long-execution-traces",
+  "kind": "evergreen",
+  "surface": "self-consistency",
+  "type": "Method",
+  "quote": "self-consistency regresses from 0.482 to 0.430 while Continual Search reaches 0.543",
+  "id": "self-consistency",
+  "how": "alias"
+ },
+ {
+  "note": "continual-search-beats-one-shot-attribution-on-long-execution-traces",
+  "kind": "evergreen",
+  "surface": "Opus-4.8",
+  "type": "Tool",
+  "quote": "lifts Opus-4.8 F1 from 0.471 to 0.608 on MegaRCA-Mix",
+  "id": "opus-4.8",
+  "how": "alias"
+ },
+ {
+  "note": "continual-search-beats-one-shot-attribution-on-long-execution-traces",
+  "kind": "evergreen",
+  "surface": "GPT-5.5",
+  "type": "Tool",
+  "quote": "GPT-5.5 drops from 0.310 to 0.241 on AgentRx",
+  "id": "gpt-5.5",
+  "how": "alias"
+ },
+ {
+  "note": "continual-search-beats-one-shot-attribution-on-long-execution-traces",
+  "kind": "evergreen",
+  "surface": "Sonnet-5",
+  "type": "Tool",
+  "quote": "Sonnet-5 reaches 0.505 Weighted F1 on TRAIL",
+  "id": "sonnet-5",
+  "how": "alias"
+ },
+ {
+  "note": "continual-search-beats-one-shot-attribution-on-long-execution-traces",
+  "kind": "evergreen",
+  "surface": "Fable-5",
+  "type": "Tool",
+  "quote": "comparable to Fable-5's 0.498 at about 64% of the cost",
+  "id": "fable-5",
+  "how": "alias"
+ },
+ {
+  "note": "continual-search-beats-one-shot-attribution-on-long-execution-traces",
+  "kind": "evergreen",
+  "surface": "MegaRCA-Mix",
+  "type": "Dataset",
+  "quote": "lifts Opus-4.8 F1 from 0.471 to 0.608 on MegaRCA-Mix",
+  "id": "megarca-mix",
+  "how": "new"
+ },
+ {
+  "note": "continual-search-beats-one-shot-attribution-on-long-execution-traces",
+  "kind": "evergreen",
+  "surface": "AgentRx",
+  "type": "Dataset",
+  "quote": "GPT-5.5 drops from 0.310 to 0.241 on AgentRx",
+  "id": "agentrx",
+  "how": "new"
+ },
+ {
+  "note": "continual-search-beats-one-shot-attribution-on-long-execution-traces",
+  "kind": "evergreen",
+  "surface": "TRAIL",
+  "type": "Dataset",
+  "quote": "Sonnet-5 reaches 0.505 Weighted F1 on TRAIL",
+  "id": "trail",
+  "how": "alias"
+ },
+ {
+  "note": "continual-search-beats-one-shot-attribution-on-long-execution-traces",
+  "kind": "evergreen",
+  "surface": "F1",
+  "type": "Metric",
+  "quote": "lifts Opus-4.8 F1 from 0.471 to 0.608 on MegaRCA-Mix",
+  "id": "f1",
+  "how": "alias"
+ },
+ {
+  "note": "continual-search-beats-one-shot-attribution-on-long-execution-traces",
+  "kind": "evergreen",
+  "surface": "Weighted F1",
+  "type": "Metric",
+  "quote": "Sonnet-5 reaches 0.505 Weighted F1 on TRAIL",
+  "id": "weighted-f1",
+  "how": "new"
+ },
+ {
+  "note": "continual-search-beats-one-shot-attribution-on-long-execution-traces",
+  "kind": "evergreen",
+  "surface": "artifact coverage",
+  "type": "Metric",
+  "quote": "According to the Continual Search source, artifact coverage expands from 70.5% at turn 1 to 98.5% by turn 4",
+  "id": "artifact-coverage",
+  "how": "new"
+ },
+ {
+  "note": "continual-search-beats-one-shot-attribution-on-long-execution-traces",
+  "kind": "evergreen",
+  "surface": "Root-Cause Attribution",
+  "type": "Concept",
+  "quote": "Root-Cause Attribution Is a Search Problem: Continual Search for Long-Horizon Agent Failures",
+  "id": "root-cause-attribution",
+  "how": "new"
+ },
+ {
   "note": "contribution-attribution-turns-multi-agent-traces-into-a-work-ledger",
   "kind": "evergreen",
   "surface": "Contribution attribution",
@@ -41001,7 +41118,7 @@
   "type": "Concept",
   "quote": "Polished but Unresolved: Identifying Late-Stage Pressure States in Long-Horizon Tool-Use Agents",
   "id": "late-stage-pressure-states",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "latent-and-energy-monitoring-catches-proxy-reward-divergence-early",
@@ -110643,7 +110760,7 @@
   "type": "Method",
   "quote": "then use activation steering along the pressure direction and context interventions to relieve it",
   "id": "activation-steering",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-polished-but-unresolved-identifying-late-stage-pressure-states-in-long-horizon-tool-use",
@@ -110652,7 +110769,7 @@
   "type": "Tool",
   "quote": "build PSPR, a plugin that reads the pressure probe online",
   "id": "pspr",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-polished-but-unresolved-identifying-late-stage-pressure-states-in-long-horizon-tool-use",
@@ -110661,7 +110778,7 @@
   "type": "Dataset",
   "quote": "on 80 PresC vs 80 low-pressure states",
   "id": "presc",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-polished-but-unresolved-identifying-late-stage-pressure-states-in-long-horizon-tool-use",
@@ -110670,7 +110787,7 @@
   "type": "Dataset",
   "quote": "On Qwen3-32B with DeepPlanning-Travel the probe reaches 0.841 AUROC",
   "id": "deepplanning-travel",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-polished-but-unresolved-identifying-late-stage-pressure-states-in-long-horizon-tool-use",
@@ -110679,7 +110796,7 @@
   "type": "Dataset",
   "quote": "on TravelPlanner with Qwen3-14B it reaches 0.921 AUROC",
   "id": "travelplanner",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-polished-but-unresolved-identifying-late-stage-pressure-states-in-long-horizon-tool-use",
@@ -110688,7 +110805,7 @@
   "type": "Dataset",
   "quote": "on DeepPlanning-Shop, ReAct Match rises from 65.9 to 68.0",
   "id": "deepplanning-shop",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-polished-but-unresolved-identifying-late-stage-pressure-states-in-long-horizon-tool-use",
@@ -110715,7 +110832,7 @@
   "type": "Metric",
   "quote": "reaches AUROC 0.916 and PR-AUC 0.921",
   "id": "pr-auc",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-polished-but-unresolved-identifying-late-stage-pressure-states-in-long-horizon-tool-use",
@@ -110724,7 +110841,7 @@
   "type": "Metric",
   "quote": "TravelPlanner shows improved DR and CS and HC",
   "id": "cs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-polished-but-unresolved-identifying-late-stage-pressure-states-in-long-horizon-tool-use",
@@ -110733,7 +110850,7 @@
   "type": "Metric",
   "quote": "ReAct CP from 29.3 to 33.2",
   "id": "react-cp",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-pre-warm-sandboxes-openai-api",
@@ -116781,6 +116898,141 @@
   "type": "Concept",
   "quote": "DPO preference-data filtering for reward hacking. score_dpo_pairs scores chosen vs rejected completions and flags preference_flips_to_hacker where the chosen completion scores more hack-like than the rejected one",
   "id": "preference_flips_to_hacker",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-root-cause-attribution-is-a-search-problem-continual-search-for-long-horizon-agent",
+  "kind": "source-note",
+  "surface": "Root-Cause Attribution Is a Search Problem: Continual Search for Long-Horizon Agent Failures",
+  "type": "Paper",
+  "quote": "Notes on: Root-Cause Attribution Is a Search Problem: Continual Search for Long-Horizon Agent Failures",
+  "id": "root-cause-attribution-is-a-search-problem-continual-search-for-long-horizon-agent-failures",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-root-cause-attribution-is-a-search-problem-continual-search-for-long-horizon-agent",
+  "kind": "source-note",
+  "surface": "root-cause attribution",
+  "type": "Concept",
+  "quote": "root-cause attribution for long-horizon agent failures is a search problem",
+  "id": "root-cause-attribution",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-root-cause-attribution-is-a-search-problem-continual-search-for-long-horizon-agent",
+  "kind": "source-note",
+  "surface": "Continual Search",
+  "type": "Method",
+  "quote": "Their Continual Search framework nudges a judge",
+  "id": "continual-search",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-root-cause-attribution-is-a-search-problem-continual-search-for-long-horizon-agent",
+  "kind": "source-note",
+  "surface": "Passive Continuation",
+  "type": "Method",
+  "quote": "compared with 0.479 under Passive Continuation",
+  "id": "passive-continuation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-root-cause-attribution-is-a-search-problem-continual-search-for-long-horizon-agent",
+  "kind": "source-note",
+  "surface": "Opus-4.8",
+  "type": "Tool",
+  "quote": "Continual Search lifts Opus-4.8 F1 from 0.471 to 0.608",
+  "id": "opus-4.8",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-root-cause-attribution-is-a-search-problem-continual-search-for-long-horizon-agent",
+  "kind": "source-note",
+  "surface": "GPT-5.5",
+  "type": "Tool",
+  "quote": "with GPT-5.5 degrading from 0.310 to 0.241 on AgentRx",
+  "id": "gpt-5.5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-root-cause-attribution-is-a-search-problem-continual-search-for-long-horizon-agent",
+  "kind": "source-note",
+  "surface": "Sonnet-5",
+  "type": "Tool",
+  "quote": "Sonnet-5 reaches 0.505 Weighted F1",
+  "id": "sonnet-5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-root-cause-attribution-is-a-search-problem-continual-search-for-long-horizon-agent",
+  "kind": "source-note",
+  "surface": "Fable-5",
+  "type": "Tool",
+  "quote": "close to Fable-5's 0.498",
+  "id": "fable-5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-root-cause-attribution-is-a-search-problem-continual-search-for-long-horizon-agent",
+  "kind": "source-note",
+  "surface": "MegaRCA-Mix",
+  "type": "Dataset",
+  "quote": "On MegaRCA-Mix (50 human-annotated failures, median 286K tokens)",
+  "id": "megarca-mix",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-root-cause-attribution-is-a-search-problem-continual-search-for-long-horizon-agent",
+  "kind": "source-note",
+  "surface": "TRAIL",
+  "type": "Dataset",
+  "quote": "On TRAIL it raises Opus-4.8 Weighted F1",
+  "id": "trail",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-root-cause-attribution-is-a-search-problem-continual-search-for-long-horizon-agent",
+  "kind": "source-note",
+  "surface": "AgentRx",
+  "type": "Dataset",
+  "quote": "on AgentRx and from 0.516 to 0.437 on Who&When",
+  "id": "agentrx",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-root-cause-attribution-is-a-search-problem-continual-search-for-long-horizon-agent",
+  "kind": "source-note",
+  "surface": "Who&When",
+  "type": "Dataset",
+  "quote": "on Who&When",
+  "id": "who-when",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-root-cause-attribution-is-a-search-problem-continual-search-for-long-horizon-agent",
+  "kind": "source-note",
+  "surface": "F1",
+  "type": "Metric",
+  "quote": "Opus-4.8 F1 from 0.471 to 0.608",
+  "id": "f1",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-root-cause-attribution-is-a-search-problem-continual-search-for-long-horizon-agent",
+  "kind": "source-note",
+  "surface": "Self-consistency",
+  "type": "Method",
+  "quote": "Self-consistency aggregates four independent attributions and regresses from 0.482 to 0.430 (Opus-4.8), while Continual Search lifts it to 0.543",
+  "id": "self-consistency",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-root-cause-attribution-is-a-search-problem-continual-search-for-long-horizon-agent",
+  "kind": "source-note",
+  "surface": "Weighted F1",
+  "type": "Metric",
+  "quote": "Weighted F1 from 0.482 to 0.543",
+  "id": "weighted-f1",
   "how": "alias"
  },
  {
