@@ -5935,6 +5935,13 @@
   "publication": "Call to Think",
   "date": "2026-09-27"
  },
+ "why-cohen-s-kappa-drifts-week-to-week-and-what-to-do-about-it": {
+  "title": "why Cohen's kappa drifts week to week (and what to do about it)",
+  "url": "https://dev.to/maya_andersson_dev/why-cohens-kappa-drifts-week-to-week-and-what-to-do-about-it-2alh",
+  "authors": "Maya Andersson",
+  "publication": "DEV Community",
+  "date": "2026-06-02"
+ },
  "why-did-your-llm-golden-dataset-go-stale-a-maintenance-and-sampling-workflow": {
   "title": "Why Did Your LLM Golden Dataset Go Stale? A Maintenance and Sampling Workflow",
   "url": "https://oneuptime.com/blog/post/2026-08-31-maintain-stale-llm-golden-dataset/view",
