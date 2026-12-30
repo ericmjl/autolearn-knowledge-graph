@@ -4836,6 +4836,13 @@
   "publication": "arXiv",
   "date": "2026-10-17"
  },
+ "signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts": {
+  "title": "Signed provenance for MCP tool results: the envelope, and the consumer that acts",
+  "url": "https://purplehootie.com/posts/mcp-signed-trust-envelope/",
+  "authors": "Alexander Romanov",
+  "publication": "Alexander Romanov",
+  "date": "2026-07-24"
+ },
  "single-agent-llms-outperform-multi-agent-systems-on-multi-hop-reasoning-under-equal": {
   "title": "Single-Agent LLMs Outperform Multi-Agent Systems on Multi-Hop Reasoning Under Equal Thinking Token Budgets",
   "url": "https://arxiv.org/html/2604.02460v1",
