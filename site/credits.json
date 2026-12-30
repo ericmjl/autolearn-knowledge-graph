@@ -2722,6 +2722,13 @@
   "publication": "AgentHive Inc",
   "date": "2026-11-10"
  },
+ "how-to-measure-ai-performance-in-software-engineering": {
+  "title": "How to measure AI performance in software engineering",
+  "url": "https://getdx.com/blog/measure-ai-impact/",
+  "authors": "Taylor Bruneaux",
+  "publication": "DX",
+  "date": "2026-05-19"
+ },
  "how-to-read-and-interpret-classical-llm-metrics-vs-llm-judge-metrics": {
   "title": "How to read and interpret classical LLM metrics vs. LLM-judge metrics?",
   "url": "https://scorable.ai/post/llm-metrics-how-to-interpret-results",
