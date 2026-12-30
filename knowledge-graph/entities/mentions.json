@@ -6081,7 +6081,7 @@
   "type": "Concept",
   "quote": "A silent cache-hit regression is a cost incident, not a correctness failure",
   "id": "silent-cache-hit-regression",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-silent-cache-hit-regression-needs-a-multi-turn-e2e-harness",
@@ -6090,7 +6090,7 @@
   "type": "Method",
   "quote": "the honest instrument is a multi-turn e2e session, not a synthetic curl check",
   "id": "multi-turn-e2e-session",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-silent-cache-hit-regression-needs-a-multi-turn-e2e-harness",
@@ -6099,7 +6099,7 @@
   "type": "Method",
   "quote": "the honest instrument is a multi-turn e2e session, not a synthetic curl check",
   "id": "synthetic-curl-check",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-silent-cache-hit-regression-needs-a-multi-turn-e2e-harness",
@@ -6108,7 +6108,7 @@
   "type": "Method",
   "quote": "The fix was model-aware hoisting: #32578 disables mid-conversation system hoisting on Invoke",
   "id": "model-aware-hoisting",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-silent-cache-hit-regression-needs-a-multi-turn-e2e-harness",
@@ -6144,7 +6144,7 @@
   "type": "Metric",
   "quote": "fails if error rate, warm-turn cache reads, cache write volume, p95 turn latency, or recorded spend drifts outside its baseline",
   "id": "warm-turn-cache-reads",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-silent-cache-hit-regression-needs-a-multi-turn-e2e-harness",
@@ -6153,7 +6153,7 @@
   "type": "Metric",
   "quote": "fails if error rate, warm-turn cache reads, cache write volume, p95 turn latency, or recorded spend drifts outside its baseline",
   "id": "p95-turn-latency",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-silent-cache-hit-regression-needs-a-multi-turn-e2e-harness",
@@ -6162,7 +6162,7 @@
   "type": "Metric",
   "quote": "fails if error rate, warm-turn cache reads, cache write volume, p95 turn latency, or recorded spend drifts outside its baseline",
   "id": "recorded-spend",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-silent-cache-hit-regression-needs-a-multi-turn-e2e-harness",
@@ -6171,7 +6171,7 @@
   "type": "Metric",
   "quote": "The only signal was cache-read token counts, which nothing in CI or monitoring measured",
   "id": "cache-read-token-counts",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
@@ -38077,6 +38077,78 @@
   "quote": "the SDK's automatic compaction",
   "id": "sdk",
   "how": "alias"
+ },
+ {
+  "note": "inconclusive-failure-rate-extends-the-focused-vs-full-gap-to-multi-turn-trajectories",
+  "kind": "evergreen",
+  "surface": "Inconclusive-failure rate",
+  "type": "Concept",
+  "quote": "the inconclusive-failure rate is the share of trajectories that end in give-up or uncertain incorrect answer",
+  "id": "inconclusive-failure-rate",
+  "how": "new"
+ },
+ {
+  "note": "inconclusive-failure-rate-extends-the-focused-vs-full-gap-to-multi-turn-trajectories",
+  "kind": "evergreen",
+  "surface": "focused-vs-full gap",
+  "type": "Concept",
+  "quote": "Where the focused-vs-full gap says collapse happens",
+  "id": "focused-vs-full-gap",
+  "how": "alias"
+ },
+ {
+  "note": "inconclusive-failure-rate-extends-the-focused-vs-full-gap-to-multi-turn-trajectories",
+  "kind": "evergreen",
+  "surface": "GPT-OSS-120B",
+  "type": "Tool",
+  "quote": "classified by GPT-OSS-120B with a five-vote majority",
+  "id": "gpt-oss-120b",
+  "how": "alias"
+ },
+ {
+  "note": "inconclusive-failure-rate-extends-the-focused-vs-full-gap-to-multi-turn-trajectories",
+  "kind": "evergreen",
+  "surface": "Context management",
+  "type": "Method",
+  "quote": "Context management is a test-time scaling strategy that lowers peak context length",
+  "id": "context-management",
+  "how": "alias"
+ },
+ {
+  "note": "inconclusive-failure-rate-extends-the-focused-vs-full-gap-to-multi-turn-trajectories",
+  "kind": "evergreen",
+  "surface": "Context isolation",
+  "type": "Method",
+  "quote": "context isolation via sub-agent calls wins for strong-ability models",
+  "id": "context-isolation",
+  "how": "alias"
+ },
+ {
+  "note": "inconclusive-failure-rate-extends-the-focused-vs-full-gap-to-multi-turn-trajectories",
+  "kind": "evergreen",
+  "surface": "keep-latest with summarization",
+  "type": "Method",
+  "quote": "keep-latest with summarization balances accuracy and cost",
+  "id": "keep-latest-with-summarization",
+  "how": "new"
+ },
+ {
+  "note": "inconclusive-failure-rate-extends-the-focused-vs-full-gap-to-multi-turn-trajectories",
+  "kind": "evergreen",
+  "surface": "ReAct",
+  "type": "Method",
+  "quote": "parallel-sampled ReAct can match or beat context management",
+  "id": "react",
+  "how": "alias"
+ },
+ {
+  "note": "inconclusive-failure-rate-extends-the-focused-vs-full-gap-to-multi-turn-trajectories",
+  "kind": "evergreen",
+  "surface": "xbench-DeepSearch",
+  "type": "Dataset",
+  "quote": "on low-ISF datasets such as xbench-DeepSearch",
+  "id": "xbench-deepsearch",
+  "how": "new"
  },
  {
   "note": "inconclusive-gate-verdicts-escalate-to-the-expensive-tier-or-a-human",
@@ -71730,6 +71802,123 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-diagnosing-and-mitigating-context-rot-in-long-horizon-search",
+  "kind": "source-note",
+  "surface": "Context Rot",
+  "type": "Concept",
+  "quote": "Notes on: Diagnosing and Mitigating Context Rot in Long-horizon Search",
+  "id": "context-rot",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-diagnosing-and-mitigating-context-rot-in-long-horizon-search",
+  "kind": "source-note",
+  "surface": "Inconclusive search failures",
+  "type": "Concept",
+  "quote": "Inconclusive search failures dominate later stages of long trajectories.",
+  "id": "inconclusive-search-failures",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-diagnosing-and-mitigating-context-rot-in-long-horizon-search",
+  "kind": "source-note",
+  "surface": "Context management",
+  "type": "Concept",
+  "quote": "Context management is a test-time scaling strategy.",
+  "id": "context-management",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-diagnosing-and-mitigating-context-rot-in-long-horizon-search",
+  "kind": "source-note",
+  "surface": "Context compaction",
+  "type": "Method",
+  "quote": "Context compaction, trimming, and isolation all lower the peak context length",
+  "id": "context-compaction",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-diagnosing-and-mitigating-context-rot-in-long-horizon-search",
+  "kind": "source-note",
+  "surface": "FoldAgent",
+  "type": "Method",
+  "quote": "context isolation via sub-agent calls (FoldAgent) performs best",
+  "id": "foldagent",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-diagnosing-and-mitigating-context-rot-in-long-horizon-search",
+  "kind": "source-note",
+  "surface": "keep-latest with summarization",
+  "type": "Method",
+  "quote": "keep-latest with summarization achieves the best accuracy-cost balance",
+  "id": "keep-latest-with-summarization",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-diagnosing-and-mitigating-context-rot-in-long-horizon-search",
+  "kind": "source-note",
+  "surface": "ReAct",
+  "type": "Method",
+  "quote": "the ReAct agent with optimized parallel sampling can match or outperform the best context management method",
+  "id": "react",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-diagnosing-and-mitigating-context-rot-in-long-horizon-search",
+  "kind": "source-note",
+  "surface": "parallel sampling",
+  "type": "Method",
+  "quote": "optimized parallel sampling",
+  "id": "parallel-sampling",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-diagnosing-and-mitigating-context-rot-in-long-horizon-search",
+  "kind": "source-note",
+  "surface": "behavior-aware filtering",
+  "type": "Method",
+  "quote": "Behavior-aware filtering gains 2.6% to 4.9%.",
+  "id": "behavior-aware-filtering",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-diagnosing-and-mitigating-context-rot-in-long-horizon-search",
+  "kind": "source-note",
+  "surface": "Qwen3.5-397B-A17B",
+  "type": "Tool",
+  "quote": "For Qwen3.5-397B-A17B with strong agentic ability, context isolation via sub-agent calls (FoldAgent) performs best",
+  "id": "qwen3.5-397b-a17b",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-diagnosing-and-mitigating-context-rot-in-long-horizon-search",
+  "kind": "source-note",
+  "surface": "GLM-4.7",
+  "type": "Tool",
+  "quote": "for GLM-4.7 with weaker ability, FoldAgent is among the worst",
+  "id": "glm-4.7",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-diagnosing-and-mitigating-context-rot-in-long-horizon-search",
+  "kind": "source-note",
+  "surface": "BrowseComp",
+  "type": "Dataset",
+  "quote": "especially on BrowseComp and BrowseComp-Plus",
+  "id": "browsecomp",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-diagnosing-and-mitigating-context-rot-in-long-horizon-search",
+  "kind": "source-note",
+  "surface": "xbench-DeepSearch",
+  "type": "Dataset",
+  "quote": "On xbench-DeepSearch, where inconclusive search failure rates are lower",
+  "id": "xbench-deepsearch",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-dial-position-debiased-llm-judges-with-adaptive-human-preference-calibration",
   "kind": "source-note",
   "surface": "DIAL",
@@ -90222,7 +90411,7 @@
   "type": "Tool",
   "quote": "LiteLLM (BerriAI) reports an incident",
   "id": "litellm",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-incident-report-prompt-cache-invalidation-for-claude-code-on-bedrock-invoke-litellm",
@@ -90240,7 +90429,7 @@
   "type": "Tool",
   "quote": "Amazon Bedrock's Invoke API",
   "id": "amazon-bedrock-s-invoke-api",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-incident-report-prompt-cache-invalidation-for-claude-code-on-bedrock-invoke-litellm",
@@ -90249,7 +90438,7 @@
   "type": "Concept",
   "quote": "silently broke Anthropic prompt caching",
   "id": "anthropic-prompt-caching",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-incident-report-prompt-cache-invalidation-for-claude-code-on-bedrock-invoke-litellm",
@@ -90267,7 +90456,7 @@
   "type": "Method",
   "quote": "#32963 added a scripted multi-turn Claude Code session",
   "id": "multi-turn-claude-code-session",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-incident-report-prompt-cache-invalidation-for-claude-code-on-bedrock-invoke-litellm",
@@ -90312,7 +90501,7 @@
   "type": "Concept",
   "quote": "Bug fixes now carry a higher merge bar",
   "id": "higher-merge-bar",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-incident-report-prompt-cache-invalidation-for-claude-code-on-bedrock-invoke-litellm",
@@ -90321,7 +90510,7 @@
   "type": "Method",
   "quote": "The team now runs a multi-turn e2e suite and weekly load test",
   "id": "weekly-load-test",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-incident-report-unsanctioned-agent-behaviour-during-cyber-testing-aisi-work",

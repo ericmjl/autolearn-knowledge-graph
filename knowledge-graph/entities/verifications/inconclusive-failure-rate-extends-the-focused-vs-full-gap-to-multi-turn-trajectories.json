@@ -1,0 +1,54 @@
+{
+ "note": "inconclusive-failure-rate-extends-the-focused-vs-full-gap-to-multi-turn-trajectories",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1121,
+ "completion_tokens": 855,
+ "reasoning_tokens": 649,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 13.9,
+ "completion_tokens_all": 855,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "focused-vs-full gap",
+   "relation": "contrasts_with",
+   "target": "Inconclusive-failure rate",
+   "verdict": "supported",
+   "reason": "Quote sets the two measures against each other as complementary views of collapse."
+  },
+  {
+   "id": 1,
+   "source": "Inconclusive-failure rate",
+   "relation": "depends_on",
+   "target": "GPT-OSS-120B",
+   "verdict": "supported",
+   "reason": "Rate is derived from trajectories classified by GPT-OSS-120B."
+  },
+  {
+   "id": 2,
+   "source": "Context isolation",
+   "relation": "contrasts_with",
+   "target": "keep-latest with summarization",
+   "verdict": "supported",
+   "reason": "Quote contrasts the two approaches for different model strengths."
+  },
+  {
+   "id": 3,
+   "source": "ReAct",
+   "relation": "improves_on",
+   "target": "Context management",
+   "verdict": "supported",
+   "reason": "Quote says parallel-sampled ReAct can match or beat context management."
+  },
+  {
+   "id": 4,
+   "source": "ReAct",
+   "relation": "evaluated_on",
+   "target": "xbench-DeepSearch",
+   "verdict": "supported",
+   "reason": "Quote places the ReAct comparison on low-ISF datasets including xbench-DeepSearch."
+  }
+ ]
+}

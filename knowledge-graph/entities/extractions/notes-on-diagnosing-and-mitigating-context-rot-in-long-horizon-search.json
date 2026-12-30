@@ -1,0 +1,143 @@
+{
+ "note": "notes-on-diagnosing-and-mitigating-context-rot-in-long-horizon-search",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "07ac30a0730a8158",
+ "extracted_at": "2026-12-30T00:11:19-05:00",
+ "prompt_tokens": 1654,
+ "completion_tokens": 4694,
+ "reasoning_tokens": 3568,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 93.1,
+ "completion_tokens_all": 4694,
+ "entities": [
+  {
+   "name": "Context Rot",
+   "type": "Concept",
+   "quote": "Notes on: Diagnosing and Mitigating Context Rot in Long-horizon Search"
+  },
+  {
+   "name": "Inconclusive search failures",
+   "type": "Concept",
+   "quote": "Inconclusive search failures dominate later stages of long trajectories."
+  },
+  {
+   "name": "Context management",
+   "type": "Concept",
+   "quote": "Context management is a test-time scaling strategy."
+  },
+  {
+   "name": "Context compaction",
+   "type": "Method",
+   "quote": "Context compaction, trimming, and isolation all lower the peak context length"
+  },
+  {
+   "name": "FoldAgent",
+   "type": "Method",
+   "quote": "context isolation via sub-agent calls (FoldAgent) performs best"
+  },
+  {
+   "name": "keep-latest with summarization",
+   "type": "Method",
+   "quote": "keep-latest with summarization achieves the best accuracy-cost balance"
+  },
+  {
+   "name": "ReAct",
+   "type": "Method",
+   "quote": "the ReAct agent with optimized parallel sampling can match or outperform the best context management method"
+  },
+  {
+   "name": "parallel sampling",
+   "type": "Method",
+   "quote": "optimized parallel sampling"
+  },
+  {
+   "name": "behavior-aware filtering",
+   "type": "Method",
+   "quote": "Behavior-aware filtering gains 2.6% to 4.9%."
+  },
+  {
+   "name": "Qwen3.5-397B-A17B",
+   "type": "Tool",
+   "quote": "For Qwen3.5-397B-A17B with strong agentic ability, context isolation via sub-agent calls (FoldAgent) performs best"
+  },
+  {
+   "name": "GLM-4.7",
+   "type": "Tool",
+   "quote": "for GLM-4.7 with weaker ability, FoldAgent is among the worst"
+  },
+  {
+   "name": "BrowseComp",
+   "type": "Dataset",
+   "quote": "especially on BrowseComp and BrowseComp-Plus"
+  },
+  {
+   "name": "xbench-DeepSearch",
+   "type": "Dataset",
+   "quote": "On xbench-DeepSearch, where inconclusive search failure rates are lower"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Context compaction",
+   "relation": "part_of",
+   "target": "Context management",
+   "quote": "Context management is a test-time scaling strategy. Context compaction, trimming, and isolation all lower the peak context length",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists context compaction alongside trimming/isolation as context management strategies."
+  },
+  {
+   "source": "Qwen3.5-397B-A17B",
+   "relation": "contrasts_with",
+   "target": "GLM-4.7",
+   "quote": "For Qwen3.5-397B-A17B with strong agentic ability, context isolation via sub-agent calls (FoldAgent) performs best; for GLM-4.7 with weaker ability, FoldAgent is among the worst",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts Qwen3.5-397B-A17B and GLM-4.7 outcomes for FoldAgent."
+  },
+  {
+   "source": "FoldAgent",
+   "relation": "contrasts_with",
+   "target": "keep-latest with summarization",
+   "quote": "for GLM-4.7 with weaker ability, FoldAgent is among the worst and keep-latest with summarization achieves the best accuracy-cost balance",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets FoldAgent (worst) against keep-latest with summarization (best)."
+  },
+  {
+   "source": "ReAct",
+   "relation": "evaluated_on",
+   "target": "xbench-DeepSearch",
+   "quote": "On xbench-DeepSearch, where inconclusive search failure rates are lower, the ReAct agent with optimized parallel sampling can match or outperform the best context management method under the same number of tool calls.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states ReAct agent performance on xbench-DeepSearch."
+  },
+  {
+   "source": "ReAct",
+   "relation": "uses",
+   "target": "parallel sampling",
+   "quote": "the ReAct agent with optimized parallel sampling can match or outperform the best context management method",
+   "verifier": "supported",
+   "verifier_reason": "Quote describes the ReAct agent with optimized parallel sampling.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "behavior-aware filtering",
+   "relation": "evaluated_on",
+   "target": "BrowseComp",
+   "quote": "Behavior-aware filtering gains 2.6% to 4.9%. Filtering out trajectories ending in give-up or uncertain-answer before aggregation (retaining only confident answers) yields an average performance gain of 2.6% to 4.9% across three aggregation methods, greatest on high-ISF datasets like BrowseComp and BrowseComp-Plus.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports behavior-aware filtering gains greatest on BrowseComp."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 13,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

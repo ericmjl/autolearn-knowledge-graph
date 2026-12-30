@@ -67805,6 +67805,54 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "inconclusive-failure-rate": {
+   "name": "Inconclusive-failure rate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "keep-latest-with-summarization": {
+   "name": "keep-latest with summarization",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "xbench-deepsearch": {
+   "name": "xbench-DeepSearch",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "inconclusive-search-failures": {
+   "name": "Inconclusive search failures",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "foldagent": {
+   "name": "FoldAgent",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "behavior-aware-filtering": {
+   "name": "behavior-aware filtering",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "qwen3.5-397b-a17b": {
+   "name": "Qwen3.5-397B-A17B",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "glm-4.7": {
+   "name": "GLM-4.7",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -105470,6 +105518,46 @@
    "string": 0.808,
    "cosine": 0.815,
    "note": "notes-on-incident-report-prompt-cache-invalidation-for-claude-code-on-bedrock-invoke-litellm",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Inconclusive search failures",
+   "b": "Inconclusive-failure rate",
+   "b_id": "inconclusive-failure-rate",
+   "string": 0.769,
+   "cosine": 0.875,
+   "note": "notes-on-diagnosing-and-mitigating-context-rot-in-long-horizon-search",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "FoldAgent",
+   "b": "OAgent",
+   "b_id": "oagent",
+   "string": 0.8,
+   "cosine": 0.729,
+   "note": "notes-on-diagnosing-and-mitigating-context-rot-in-long-horizon-search",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Qwen3.5-397B-A17B",
+   "b": "Qwen3.6-35B-A3B",
+   "b_id": "qwen3.6-35b-a3b",
+   "string": 0.812,
+   "cosine": 0.896,
+   "note": "notes-on-diagnosing-and-mitigating-context-rot-in-long-horizon-search",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "GLM-4.7",
+   "b": "GLM-5.3",
+   "b_id": "glm-5.3",
+   "string": 0.714,
+   "cosine": 0.928,
+   "note": "notes-on-diagnosing-and-mitigating-context-rot-in-long-horizon-search",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

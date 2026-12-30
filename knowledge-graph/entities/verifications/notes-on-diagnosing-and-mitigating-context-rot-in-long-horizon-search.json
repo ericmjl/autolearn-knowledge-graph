@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-diagnosing-and-mitigating-context-rot-in-long-horizon-search",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1199,
+ "completion_tokens": 1060,
+ "reasoning_tokens": 805,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 21.9,
+ "completion_tokens_all": 1060,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Context compaction",
+   "relation": "part_of",
+   "target": "Context management",
+   "verdict": "supported",
+   "reason": "Quote lists context compaction alongside trimming/isolation as context management strategies."
+  },
+  {
+   "id": 1,
+   "source": "Qwen3.5-397B-A17B",
+   "relation": "contrasts_with",
+   "target": "GLM-4.7",
+   "verdict": "supported",
+   "reason": "Quote contrasts Qwen3.5-397B-A17B and GLM-4.7 outcomes for FoldAgent."
+  },
+  {
+   "id": 2,
+   "source": "FoldAgent",
+   "relation": "contrasts_with",
+   "target": "keep-latest with summarization",
+   "verdict": "supported",
+   "reason": "Quote sets FoldAgent (worst) against keep-latest with summarization (best)."
+  },
+  {
+   "id": 3,
+   "source": "ReAct",
+   "relation": "evaluated_on",
+   "target": "xbench-DeepSearch",
+   "verdict": "supported",
+   "reason": "Quote states ReAct agent performance on xbench-DeepSearch."
+  },
+  {
+   "id": 4,
+   "source": "ReAct",
+   "relation": "uses",
+   "target": "parallel sampling",
+   "verdict": "supported",
+   "reason": "Quote describes the ReAct agent with optimized parallel sampling."
+  },
+  {
+   "id": 5,
+   "source": "behavior-aware filtering",
+   "relation": "evaluated_on",
+   "target": "BrowseComp",
+   "verdict": "supported",
+   "reason": "Quote reports behavior-aware filtering gains greatest on BrowseComp."
+  }
+ ]
+}
