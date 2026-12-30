@@ -121,6 +121,7 @@
 - [[notes-on-a-mechanistic-study-of-automated-failure-attribution-in-llm-based-agentic-systems|A Mechanistic Study of Automated Failure Attribution in LLM-based Agentic Systems]]
 - [[notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims|0.27s at 37%: What the August Sandbox Burst Benchmark Really Says About Cold-Start Claims]]
 - [[notes-on-neo-autonomous-ml-engineer-c73a59|Neo — Autonomous ML Engineer]]
+- [[notes-on-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via|PassiveQA: A Three-Action Framework for Epistemically Calibrated Question Answering via Supervised Finetuning]]
 
 ## Notes
 

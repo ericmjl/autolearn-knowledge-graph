@@ -48473,6 +48473,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/slice-floors-sized-to-the-detectable-regression-then-budget-by-traffic.md"
+    },
+    {
+      "id": "raw-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via",
+      "type": "RawArticle",
+      "label": "PassiveQA: A Three-Action Framework for Epistemically Calibrated Question Answering via Supervised Finetuning",
+      "title": "PassiveQA: A Three-Action Framework for Epistemically Calibrated Question Answering via Supervised Finetuning",
+      "url": "https://arxiv.org/html/2604.04565v1",
+      "hash_sha256": "398a5bd4aa5263ef",
+      "fetched_at": "2026-12-30T00:01:05Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via.md",
+      "created_at": "2026-12-30T00:05:17Z"
+    },
+    {
+      "id": "notes-on-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via",
+      "type": "SourceNote",
+      "label": "Notes on: PassiveQA: A Three-Action Framework for Epistemically Calibrated Question Answering via Supervised Finetuning",
+      "title": "Notes on: PassiveQA: A Three-Action Framework for Epistemically Calibrated Question Answering via Supervised Finetuning",
+      "raw": "passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via",
+      "url": "https://arxiv.org/html/2604.04565v1",
+      "created_at": "2026-12-30T00:01:26Z",
+      "updated_at": "2026-12-30T00:01:26Z",
+      "path": "source-notes/notes-on-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via.md"
+    },
+    {
+      "id": "retrieval-time-absence-signals-do-not-make-agents-abstain",
+      "type": "EvergreenNote",
+      "label": "Retrieval-time absence signals do not make agents abstain",
+      "title": "Retrieval-time absence signals do not make agents abstain",
+      "slug": "retrieval-time-absence-signals-do-not-make-agents-abstain",
+      "inputs": [
+        "notes-on-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via",
+        "catalog-pruning-is-necessary-but-retrieval-must-also-fail-loud"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2604.04565v1",
+        "https://jyoung.dev/blog/jit-context-retrieval-failure/",
+        "https://arxiv.org/html/2510.20036",
+        "https://agentengineering.org/articles/designing-tools-for-agents/",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2026-12-30T00:04:03Z",
+      "updated_at": "2026-12-30T00:04:03Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/retrieval-time-absence-signals-do-not-make-agents-abstain.md"
     }
   ],
   "edges": [
@@ -74505,6 +74554,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-stratified-eval-sets-for-rare-high-risk-cases-sourcex",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -77383,6 +77439,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-pass-k-and-pass-k-ai-evals-tutorial-ai-evals-academy",
       "target": "raw-pass-k-and-pass-k-ai-evals-tutorial-ai-evals-academy"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via",
+      "target": "raw-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via"
     },
     {
       "type": "SUMMARIZES",
@@ -87225,6 +87286,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "retrieval-time-absence-signals-do-not-make-agents-abstain",
+      "target": "notes-on-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "retrieval-time-absence-signals-do-not-make-agents-abstain",
+      "target": "catalog-pruning-is-necessary-but-retrieval-must-also-fail-loud"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "retry-budgets-not-just-max-attempt-counts-bound-an-oracle-backed-loop",
       "target": "notes-on-the-retry-storm-problem-in-agentic-systems-why-every-failed-tool-call-burns-your-token"
     },
@@ -89804,8 +89875,29 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-stratified-eval-sets-for-rare-high-risk-cases-sourcex",
-      "target": "eval-set",
+      "source": "notes-on-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via",
+      "target": "token-budget",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via",
+      "target": "hybrid-retrieval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "retrieval-time-absence-signals-do-not-make-agents-abstain",
+      "target": "hybrid-retrieval",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

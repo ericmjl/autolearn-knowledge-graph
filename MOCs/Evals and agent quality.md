@@ -410,6 +410,7 @@
 - [[notes-on-behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time|Behavioral Drift in AI Agents: The Invisible Risk That Grows Over Time]]
 - [[notes-on-your-agent-passes-evals-and-fails-in-production-here-s-why-2026|Your Agent Passes Evals and Fails in Production. Here's Why. (2026)]]
 - [[notes-on-stratified-eval-sets-for-rare-high-risk-cases-sourcex|Stratified Eval Sets for Rare High-Risk Cases | SourceX]]
+- [[notes-on-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via|PassiveQA: A Three-Action Framework for Epistemically Calibrated Question Answering via Supervised Finetuning]]
 
 ## Notes
 
