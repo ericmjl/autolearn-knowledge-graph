@@ -1189,6 +1189,13 @@
   "publication": "SygentAI",
   "date": "2026-09-30"
  },
+ "causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems": {
+  "title": "Causal Judge Evaluation: Calibrated Surrogate Metrics for LLM Systems",
+  "url": "https://arxiv.org/html/2512.11150",
+  "authors": "Eddie Landesberg † † thanks edward landesberg com Manjari Narayan",
+  "publication": "arXiv",
+  "date": "2025-04-14"
+ },
  "chain-of-thought-prompting-elicits-reasoning-in-large-language-models-wei-et-al": {
   "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models (Wei et al., Google, 2022)",
   "url": "https://arxiv.org/abs/2201.11903",
