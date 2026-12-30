@@ -49353,6 +49353,60 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/unresolved-wiki-contradictions-close-through-exact-human-approved-diffs-and-regression.md"
+    },
+    {
+      "id": "raw-longmemeval-v2-evaluating-long-term-agent-memory-toward-experienced-colleagues",
+      "type": "RawArticle",
+      "label": "LongMemEval-V2: Evaluating Long-Term Agent Memory Toward Experienced Colleagues",
+      "title": "LongMemEval-V2: Evaluating Long-Term Agent Memory Toward Experienced Colleagues",
+      "url": "https://arxiv.org/html/2605.12493",
+      "hash_sha256": "2283154a59d6d23b",
+      "fetched_at": "2026-12-30T16:00:57Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/longmemeval-v2-evaluating-long-term-agent-memory-toward-experienced-colleagues.md",
+      "created_at": "2026-12-30T16:06:22Z"
+    },
+    {
+      "id": "notes-on-longmemeval-v2-evaluating-long-term-agent-memory-toward-experienced-colleagues",
+      "type": "SourceNote",
+      "label": "Notes on: LongMemEval-V2: Evaluating Long-Term Agent Memory Toward Experienced Colleagues",
+      "title": "Notes on: LongMemEval-V2: Evaluating Long-Term Agent Memory Toward Experienced Colleagues",
+      "raw": "longmemeval-v2-evaluating-long-term-agent-memory-toward-experienced-colleagues",
+      "url": "https://arxiv.org/html/2605.12493",
+      "created_at": "2026-12-30T16:01:31Z",
+      "updated_at": "2026-12-30T16:01:31Z",
+      "path": "source-notes/notes-on-longmemeval-v2-evaluating-long-term-agent-memory-toward-experienced-colleagues.md"
+    },
+    {
+      "id": "trajectory-memory-fails-without-event-and-strategy-layers",
+      "type": "EvergreenNote",
+      "label": "Trajectory memory fails without event and strategy layers",
+      "title": "Trajectory memory fails without event and strategy layers",
+      "slug": "trajectory-memory-fails-without-event-and-strategy-layers",
+      "inputs": [
+        "notes-on-longmemeval-v2-evaluating-long-term-agent-memory-toward-experienced-colleagues",
+        "cross-session-memory-decay-is-an-evidence-use-failure"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2605.12493",
+        "https://arxiv.org/html/2606.17328",
+        "https://www.anthropic.com/engineering/harness-design-long-running-apps",
+        "https://langwatch.ai/research/finding-the-optimal-context-window",
+        "https://platform.claude.com/cookbook/tool-use-context-engineering-context-engineering-tools",
+        "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://mk0r.com/t/multi-agent-coordination-drift",
+        "https://blog.langchain.dev/langgraph-multi-agent-workflows/",
+        "https://en.wikipedia.org/wiki/Multi-agent_system"
+      ],
+      "created_at": "2026-12-30T16:05:11Z",
+      "updated_at": "2026-12-30T16:05:11Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/trajectory-memory-fails-without-event-and-strategy-layers.md"
     }
   ],
   "edges": [
@@ -76092,6 +76146,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-github-cameraphp-interactive-contradiction-resolution-lab-a-deterministic-laboratory-for",
+      "target": "prompt-injection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -78585,6 +78646,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-long-running-ai-agents-reliability-recovery-and-oversight-intuitionlabs",
       "target": "raw-long-running-ai-agents-reliability-recovery-and-oversight-intuitionlabs"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-longmemeval-v2-evaluating-long-term-agent-memory-toward-experienced-colleagues",
+      "target": "raw-longmemeval-v2-evaluating-long-term-agent-memory-toward-experienced-colleagues"
     },
     {
       "type": "SUMMARIZES",
@@ -91030,6 +91096,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "trajectory-memory-fails-without-event-and-strategy-layers",
+      "target": "notes-on-longmemeval-v2-evaluating-long-term-agent-memory-toward-experienced-colleagues"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "trajectory-memory-fails-without-event-and-strategy-layers",
+      "target": "cross-session-memory-decay-is-an-evidence-use-failure"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "trajectory-monitors-catch-hack-presence-but-localize-it-poorly-in-long-rollouts",
       "target": "notes-on-hackbench-detecting-and-localizing-reward-hacking-in-autoresearch-agents"
     },
@@ -91641,8 +91717,36 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-github-cameraphp-interactive-contradiction-resolution-lab-a-deterministic-laboratory-for",
-      "target": "prompt-injection",
+      "source": "notes-on-longmemeval-v2-evaluating-long-term-agent-memory-toward-experienced-colleagues",
+      "target": "agent-memory",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-longmemeval-v2-evaluating-long-term-agent-memory-toward-experienced-colleagues",
+      "target": "agent-trajectories",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-longmemeval-v2-evaluating-long-term-agent-memory-toward-experienced-colleagues",
+      "target": "coding-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "trajectory-memory-fails-without-event-and-strategy-layers",
+      "target": "agent-memory",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "trajectory-memory-fails-without-event-and-strategy-layers",
+      "target": "context-window",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

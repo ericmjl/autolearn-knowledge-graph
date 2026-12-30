@@ -476,6 +476,7 @@
 - [[step-level-parallel-monitors-scope-the-trace-bet|Step-level parallel monitors scope the trace bet]]
 - [[continual-search-beats-one-shot-attribution-on-long-execution-traces|Continual search beats one-shot attribution on long execution traces]]
 - [[a-floor-monitor-readout-pushes-the-behavioral-gate-to-out-of-band-held-out-signals|A floor monitor readout pushes the behavioral gate to out-of-band held-out signals]]
+- [[trajectory-memory-fails-without-event-and-strategy-layers|Trajectory memory fails without event and strategy layers]]
 
 ## Open questions
 
