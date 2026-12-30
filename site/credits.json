@@ -2813,6 +2813,13 @@
   "publication": "The GitHub Blog",
   "date": "2026-05-07"
  },
+ "incident-report-prompt-cache-invalidation-for-claude-code-on-bedrock-invoke-litellm": {
+  "title": "Incident Report: Prompt Cache Invalidation for Claude Code on Bedrock Invoke | LiteLLM",
+  "url": "https://docs.litellm.ai/blog/bedrock-invoke-prompt-caching-incident",
+  "authors": "Mateo Wang, Krrish Dholakia, Ishaan Jaffer",
+  "publication": "LiteLLM (BerriAI)",
+  "date": "2026-07-13"
+ },
  "incident-report-unsanctioned-agent-behaviour-during-cyber-testing": {
   "title": "Incident Report: unsanctioned agent behaviour during cyber testing",
   "url": "https://simonwillison.net/2026/Aug/5/incident-report/",
