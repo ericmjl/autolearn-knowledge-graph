@@ -421,6 +421,7 @@
 - [[notes-on-citations-were-not-enough-for-safety-critical-requirements-rag-konstantin-tarandevich|Citations Were Not Enough for Safety-Critical Requirements RAG | Konstantin Tarandevich]]
 - [[notes-on-how-to-measure-ai-performance-in-software-engineering|How to measure AI performance in software engineering]]
 - [[notes-on-task-ambiguity-in-humans-and-language-models|Task Ambiguity in Humans and Language Models]]
+- [[notes-on-how-to-detect-silent-failures-in-ai-agent-responses|How to detect silent failures in AI agent responses]]
 
 ## Notes
 
@@ -875,6 +876,7 @@
 - [[unresolved-wiki-contradictions-close-through-exact-human-approved-diffs-and-regression|Unresolved wiki contradictions close through exact human-approved diffs and regression lint]]
 - [[realized-value-in-ai-assisted-work-needs-three-layers-not-a-speed-report|Realized value in AI-assisted work needs three layers, not a speed report]]
 - [[task-ambiguity-is-answered-with-in-context-examples-not-negative-space-specs-alone|Task ambiguity is answered with in-context examples, not negative-space specs alone]]
+- [[span-level-output-validation-turns-silent-failures-into-visible-anomalies|Span-level output validation turns silent failures into visible anomalies]]
 
 ## Open questions
 

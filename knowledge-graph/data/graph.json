@@ -49509,6 +49509,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/task-ambiguity-is-answered-with-in-context-examples-not-negative-space-specs-alone.md"
+    },
+    {
+      "id": "raw-how-to-detect-silent-failures-in-ai-agent-responses",
+      "type": "RawArticle",
+      "label": "How to detect silent failures in AI agent responses",
+      "title": "How to detect silent failures in AI agent responses",
+      "url": "https://prefactor.tech/blog/detecting-silent-failures-in-agent-responses",
+      "hash_sha256": "8357b8532cc11de5",
+      "fetched_at": "2026-12-30T19:01:13Z",
+      "fetch_status": "ok",
+      "domain": "prefactor.tech",
+      "path": "raw/how-to-detect-silent-failures-in-ai-agent-responses.md",
+      "created_at": "2026-12-30T19:06:38Z"
+    },
+    {
+      "id": "notes-on-how-to-detect-silent-failures-in-ai-agent-responses",
+      "type": "SourceNote",
+      "label": "Notes on: How to detect silent failures in AI agent responses",
+      "title": "Notes on: How to detect silent failures in AI agent responses",
+      "raw": "how-to-detect-silent-failures-in-ai-agent-responses",
+      "url": "https://prefactor.tech/blog/detecting-silent-failures-in-agent-responses",
+      "created_at": "2026-12-30T19:01:29Z",
+      "updated_at": "2026-12-30T19:01:29Z",
+      "path": "source-notes/notes-on-how-to-detect-silent-failures-in-ai-agent-responses.md"
+    },
+    {
+      "id": "span-level-output-validation-turns-silent-failures-into-visible-anomalies",
+      "type": "EvergreenNote",
+      "label": "Span-level output validation turns silent failures into visible anomalies",
+      "title": "Span-level output validation turns silent failures into visible anomalies",
+      "slug": "span-level-output-validation-turns-silent-failures-into-visible-anomalies",
+      "inputs": [
+        "notes-on-how-to-detect-silent-failures-in-ai-agent-responses",
+        "zero-effect-success-hides-behind-http-200-so-token-counts-and-content-length-trip-it"
+      ],
+      "provenance_urls": [
+        "https://prefactor.tech/blog/detecting-silent-failures-in-agent-responses",
+        "https://dev.to/opsveritas/your-agent-returned-200-and-did-nothing-detecting-silent-failures-with-token-counts-1nc2",
+        "https://stackoverflow.blog/2026/10/08/a-green-exit-code-is-not-evidence-that-the-work-happened/",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://dev.to/oolongtea2026/the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing-55co"
+      ],
+      "created_at": "2026-12-30T19:05:34Z",
+      "updated_at": "2026-12-30T19:05:34Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/span-level-output-validation-turns-silent-failures-into-visible-anomalies.md"
     }
   ],
   "edges": [
@@ -78196,6 +78245,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-how-to-detect-silent-failures-in-ai-agent-responses",
+      "target": "raw-how-to-detect-silent-failures-in-ai-agent-responses"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai",
       "target": "raw-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai"
     },
@@ -90252,6 +90306,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "span-level-output-validation-turns-silent-failures-into-visible-anomalies",
+      "target": "notes-on-how-to-detect-silent-failures-in-ai-agent-responses"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "span-level-output-validation-turns-silent-failures-into-visible-anomalies",
+      "target": "zero-effect-success-hides-behind-http-200-so-token-counts-and-content-length-trip-it"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability",
       "target": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing"
     },
@@ -91881,6 +91945,34 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-detect-silent-failures-in-ai-agent-responses",
+      "target": "production-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "span-level-output-validation-turns-silent-failures-into-visible-anomalies",
+      "target": "token-counts",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "span-level-output-validation-turns-silent-failures-into-visible-anomalies",
+      "target": "tool-failures",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "span-level-output-validation-turns-silent-failures-into-visible-anomalies",
+      "target": "production-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }
