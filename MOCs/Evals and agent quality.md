@@ -418,6 +418,7 @@
 - [[notes-on-let-models-speak-ciphers-multiagent-debate-through-embeddings|Let Models Speak Ciphers: Multiagent Debate through Embeddings]]
 - [[notes-on-what-is-rlvr-verifiable-rewards-explained-vencur|What is RLVR? Verifiable rewards explained | Vencur]]
 - [[notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems|Causal Judge Evaluation: Calibrated Surrogate Metrics for LLM Systems]]
+- [[notes-on-citations-were-not-enough-for-safety-critical-requirements-rag-konstantin-tarandevich|Citations Were Not Enough for Safety-Critical Requirements RAG | Konstantin Tarandevich]]
 
 ## Notes
 
@@ -868,6 +869,7 @@
 - [[continual-search-beats-one-shot-attribution-on-long-execution-traces|Continual search beats one-shot attribution on long execution traces]]
 - [[position-bias-in-debate-appears-only-when-debaters-differ-in-temperature|Position bias in debate appears only when debaters differ in temperature]]
 - [[oracle-label-budgets-follow-the-square-root-law-not-a-fixed-quota|Oracle label budgets follow the square-root law, not a fixed quota]]
+- [[safety-critical-sufficiency-gates-are-proved-by-refusal-behavior-not-citations|Safety-critical sufficiency gates are proved by refusal behavior, not citations]]
 
 ## Open questions
 

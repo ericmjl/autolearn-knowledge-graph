@@ -49253,6 +49253,56 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability.md"
+    },
+    {
+      "id": "raw-citations-were-not-enough-for-safety-critical-requirements-rag-konstantin-tarandevich",
+      "type": "RawArticle",
+      "label": "Citations Were Not Enough for Safety-Critical Requirements RAG | Konstantin Tarandevich",
+      "title": "Citations Were Not Enough for Safety-Critical Requirements RAG | Konstantin Tarandevich",
+      "url": "https://site.tarandevich.org/blog/citations-were-not-enough-safety-critical-requirements-rag/",
+      "hash_sha256": "6930b4c66371e908",
+      "fetched_at": "2026-12-30T14:01:02Z",
+      "fetch_status": "ok",
+      "domain": "site.tarandevich.org",
+      "path": "raw/citations-were-not-enough-for-safety-critical-requirements-rag-konstantin-tarandevich.md",
+      "created_at": "2026-12-30T14:05:54Z"
+    },
+    {
+      "id": "notes-on-citations-were-not-enough-for-safety-critical-requirements-rag-konstantin-tarandevich",
+      "type": "SourceNote",
+      "label": "Notes on: Citations Were Not Enough for Safety-Critical Requirements RAG | Konstantin Tarandevich",
+      "title": "Notes on: Citations Were Not Enough for Safety-Critical Requirements RAG | Konstantin Tarandevich",
+      "raw": "citations-were-not-enough-for-safety-critical-requirements-rag-konstantin-tarandevich",
+      "url": "https://site.tarandevich.org/blog/citations-were-not-enough-safety-critical-requirements-rag/",
+      "created_at": "2026-12-30T14:01:50Z",
+      "updated_at": "2026-12-30T14:01:50Z",
+      "path": "source-notes/notes-on-citations-were-not-enough-for-safety-critical-requirements-rag-konstantin-tarandevich.md"
+    },
+    {
+      "id": "safety-critical-sufficiency-gates-are-proved-by-refusal-behavior-not-citations",
+      "type": "EvergreenNote",
+      "label": "Safety-critical sufficiency gates are proved by refusal behavior, not citations",
+      "title": "Safety-critical sufficiency gates are proved by refusal behavior, not citations",
+      "slug": "safety-critical-sufficiency-gates-are-proved-by-refusal-behavior-not-citations",
+      "inputs": [
+        "notes-on-citations-were-not-enough-for-safety-critical-requirements-rag-konstantin-tarandevich",
+        "a-calibrated-set-level-gate-trades-coverage-for-reliability"
+      ],
+      "provenance_urls": [
+        "https://site.tarandevich.org/blog/citations-were-not-enough-safety-critical-requirements-rag/",
+        "https://www.techscience.com/cmc/online/detail/28681",
+        "https://en.wikipedia.org/wiki/Rag",
+        "https://research.google/blog/deeper-insights-into-retrieval-augmented-generation-the-role-of-sufficient-context/",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model",
+        "https://www.techscience.com/cmc/v90n1/70078"
+      ],
+      "created_at": "2026-12-30T14:04:47Z",
+      "updated_at": "2026-12-30T14:04:47Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/safety-critical-sufficiency-gates-are-proved-by-refusal-behavior-not-citations.md"
     }
   ],
   "edges": [
@@ -75824,6 +75874,160 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-cortex-token-level-hallucination-detection-in-rag-via-comparative-internal-representations",
+      "target": "raw-token",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
+      "target": "million-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
+      "target": "raw-token",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
+      "target": "token-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
+      "target": "agentic-workflows",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
+      "target": "agent-action",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
+      "target": "agent-behavior",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
+      "target": "every-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
+      "target": "total-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-human-in-the-loop-evaluation-that-scales-alpesh-nakrani",
+      "target": "raw-token",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-improving-token-efficiency-in-github-agentic-workflows",
+      "target": "raw-token",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "compaction-thresholds-should-chase-the-cache-not-the-token-count",
+      "target": "raw-token",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability",
+      "target": "million-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability",
+      "target": "token-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability",
+      "target": "feedback-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability",
+      "target": "agent-action",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "token-efficiency-comes-from-removing-avoidable-work-not-from-smaller-context-windows",
+      "target": "raw-token",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "token-level-reference-deltas-localize-misreads-sentence-level-judges-only-flag",
+      "target": "raw-token",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "watermarked-epoch-compaction-re-enters-hot-after-one-cold-prefill",
+      "target": "raw-token",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -76707,6 +76911,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-cheapest-coding-agent-per-solved-issue-ten-harnesses-compared-agentfield",
       "target": "raw-cheapest-coding-agent-per-solved-issue-ten-harnesses-compared-agentfield"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-citations-were-not-enough-for-safety-critical-requirements-rag-konstantin-tarandevich",
+      "target": "raw-citations-were-not-enough-for-safety-critical-requirements-rag-konstantin-tarandevich"
     },
     {
       "type": "SUMMARIZES",
@@ -88995,6 +89204,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "safety-critical-sufficiency-gates-are-proved-by-refusal-behavior-not-citations",
+      "target": "notes-on-citations-were-not-enough-for-safety-critical-requirements-rag-konstantin-tarandevich"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "safety-critical-sufficiency-gates-are-proved-by-refusal-behavior-not-citations",
+      "target": "a-calibrated-set-level-gate-trades-coverage-for-reliability"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "same-model-verification-inherits-the-agent-s-blind-spots",
       "target": "notes-on-verifiers-tests-critics-and-outcome-checks-ai-info"
     },
@@ -91338,155 +91557,15 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-cortex-token-level-hallucination-detection-in-rag-via-comparative-internal-representations",
-      "target": "raw-token",
+      "source": "notes-on-citations-were-not-enough-for-safety-critical-requirements-rag-konstantin-tarandevich",
+      "target": "retrieved-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
-      "target": "million-tokens",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
-      "target": "routing",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
-      "target": "raw-token",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
-      "target": "token-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
-      "target": "agentic-workflows",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
-      "target": "agent-action",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
-      "target": "agent-behavior",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
-      "target": "every-tool",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
-      "target": "tool-calls",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
-      "target": "total-tokens",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-human-in-the-loop-evaluation-that-scales-alpesh-nakrani",
-      "target": "raw-token",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-improving-token-efficiency-in-github-agentic-workflows",
-      "target": "raw-token",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "compaction-thresholds-should-chase-the-cache-not-the-token-count",
-      "target": "raw-token",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability",
-      "target": "million-tokens",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability",
-      "target": "routing",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability",
-      "target": "token-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability",
-      "target": "feedback-loop",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability",
-      "target": "agent-action",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "token-efficiency-comes-from-removing-avoidable-work-not-from-smaller-context-windows",
-      "target": "raw-token",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "token-level-reference-deltas-localize-misreads-sentence-level-judges-only-flag",
-      "target": "raw-token",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "watermarked-epoch-compaction-re-enters-hot-after-one-cold-prefill",
-      "target": "raw-token",
+      "source": "safety-critical-sufficiency-gates-are-proved-by-refusal-behavior-not-citations",
+      "target": "retrieved-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
