@@ -48971,6 +48971,53 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/continual-search-beats-one-shot-attribution-on-long-execution-traces.md"
+    },
+    {
+      "id": "raw-let-models-speak-ciphers-multiagent-debate-through-embeddings",
+      "type": "RawArticle",
+      "label": "Let Models Speak Ciphers: Multiagent Debate through Embeddings",
+      "title": "Let Models Speak Ciphers: Multiagent Debate through Embeddings",
+      "url": "https://arxiv.org/html/2310.06272",
+      "hash_sha256": "11586f5c1b3b1857",
+      "fetched_at": "2026-12-30T09:01:12Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/let-models-speak-ciphers-multiagent-debate-through-embeddings.md",
+      "created_at": "2026-12-30T09:07:12Z"
+    },
+    {
+      "id": "notes-on-let-models-speak-ciphers-multiagent-debate-through-embeddings",
+      "type": "SourceNote",
+      "label": "Notes on: Let Models Speak Ciphers: Multiagent Debate through Embeddings",
+      "title": "Notes on: Let Models Speak Ciphers: Multiagent Debate through Embeddings",
+      "raw": "let-models-speak-ciphers-multiagent-debate-through-embeddings",
+      "url": "https://arxiv.org/html/2310.06272",
+      "created_at": "2026-12-30T09:02:08Z",
+      "updated_at": "2026-12-30T09:02:08Z",
+      "path": "source-notes/notes-on-let-models-speak-ciphers-multiagent-debate-through-embeddings.md"
+    },
+    {
+      "id": "position-bias-in-debate-appears-only-when-debaters-differ-in-temperature",
+      "type": "EvergreenNote",
+      "label": "Position bias in debate appears only when debaters differ in temperature",
+      "title": "Position bias in debate appears only when debaters differ in temperature",
+      "slug": "position-bias-in-debate-appears-only-when-debaters-differ-in-temperature",
+      "inputs": [
+        "notes-on-let-models-speak-ciphers-multiagent-debate-through-embeddings",
+        "multi-agent-debate-separates-ambiguity-from-misinformation-in-rag"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2310.06272",
+        "https://www.alphaxiv.org/abs/2504.13079",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://arxiv.org/abs/2005.11401"
+      ],
+      "created_at": "2026-12-30T09:06:01Z",
+      "updated_at": "2026-12-30T09:06:01Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/position-bias-in-debate-appears-only-when-debaters-differ-in-temperature.md"
     }
   ],
   "edges": [
@@ -75318,6 +75365,104 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-handoff-protocols-4-patterns-for-multi-ai-systems",
+      "target": "agent-failures",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-coding-agents-fail-their-users-a-large-scale-analysis-of-developer-agent-misalignment",
+      "target": "agent-failures",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ibm-and-uc-berkeley-diagnose-why-enterprise-agents-fail-using-it-bench-and-mast",
+      "target": "agent-failures",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-agent-llm-failure-modes-and-how-to-contain-error-propagation-latenteval",
+      "target": "agent-failures",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-root-cause-attribution-is-a-search-problem-continual-search-for-long-horizon-agent",
+      "target": "agent-failures",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-turn-production-ai-agent-failures-into-regression-tests",
+      "target": "agent-failures",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-types-of-multi-agent-system-failures-7-common-failures-splunk",
+      "target": "agent-failures",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-convergence-ledger-turns-failure-summaries-into-gated-iterations",
+      "target": "agent-failures",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "continual-search-beats-one-shot-attribution-on-long-execution-traces",
+      "target": "agent-traces",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "continual-search-beats-one-shot-attribution-on-long-execution-traces",
+      "target": "lower-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "failure-mining-converts-observed-agent-failures-into-owned-regression-cases",
+      "target": "agent-failures",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide",
+      "target": "agent-failures",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "run-the-reference-solution-replay-before-any-agent-executes",
+      "target": "agent-failures",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "typed-handoff-payloads-validated-at-both-ends-carry-state-without-transcripts",
+      "target": "agent-failures",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -77516,6 +77661,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-lessons-from-building-claude-code",
       "target": "raw-lessons-from-building-claude-code"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-let-models-speak-ciphers-multiagent-debate-through-embeddings",
+      "target": "raw-let-models-speak-ciphers-multiagent-debate-through-embeddings"
     },
     {
       "type": "SUMMARIZES",
@@ -87103,6 +87253,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "position-bias-in-debate-appears-only-when-debaters-differ-in-temperature",
+      "target": "notes-on-let-models-speak-ciphers-multiagent-debate-through-embeddings"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "position-bias-in-debate-appears-only-when-debaters-differ-in-temperature",
+      "target": "multi-agent-debate-separates-ambiguity-from-misinformation-in-rag"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "position-debiasing-and-human-anchored-calibration-turn-multi-judge-panels-into",
       "target": "notes-on-dial-position-debiased-llm-judges-with-adaptive-human-preference-calibration"
     },
@@ -90749,104 +90909,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-agent-handoff-protocols-4-patterns-for-multi-ai-systems",
-      "target": "agent-failures",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-how-coding-agents-fail-their-users-a-large-scale-analysis-of-developer-agent-misalignment",
-      "target": "agent-failures",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-ibm-and-uc-berkeley-diagnose-why-enterprise-agents-fail-using-it-bench-and-mast",
-      "target": "agent-failures",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-multi-agent-llm-failure-modes-and-how-to-contain-error-propagation-latenteval",
-      "target": "agent-failures",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-root-cause-attribution-is-a-search-problem-continual-search-for-long-horizon-agent",
-      "target": "agent-failures",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-turn-production-ai-agent-failures-into-regression-tests",
-      "target": "agent-failures",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-types-of-multi-agent-system-failures-7-common-failures-splunk",
-      "target": "agent-failures",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-convergence-ledger-turns-failure-summaries-into-gated-iterations",
-      "target": "agent-failures",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "continual-search-beats-one-shot-attribution-on-long-execution-traces",
-      "target": "agent-traces",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "continual-search-beats-one-shot-attribution-on-long-execution-traces",
-      "target": "lower-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "failure-mining-converts-observed-agent-failures-into-owned-regression-cases",
-      "target": "agent-failures",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide",
-      "target": "agent-failures",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "run-the-reference-solution-replay-before-any-agent-executes",
-      "target": "agent-failures",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "typed-handoff-payloads-validated-at-both-ends-carry-state-without-transcripts",
-      "target": "agent-failures",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }
