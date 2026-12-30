@@ -1,0 +1,138 @@
+{
+ "note": "slice-floors-sized-to-the-detectable-regression-then-budget-by-traffic",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "0f1c24aa8ceb03f2",
+ "extracted_at": "2026-12-29T18:14:16-05:00",
+ "prompt_tokens": 1583,
+ "completion_tokens": 5652,
+ "reasoning_tokens": 4703,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 317.9,
+ "completion_tokens_all": 17652,
+ "entities": [
+  {
+   "name": "slice floors",
+   "type": "Concept",
+   "quote": "Slice floors sized to the detectable regression, then budget by traffic"
+  },
+  {
+   "name": "detectable regression",
+   "type": "Concept",
+   "quote": "Slice floors sized to the detectable regression, then budget by traffic"
+  },
+  {
+   "name": "Neyman allocation",
+   "type": "Method",
+   "quote": "Neyman allocation still starves rare slices, so it fits the remainder, if at all."
+  },
+  {
+   "name": "rare slices",
+   "type": "Concept",
+   "quote": "Neyman allocation still starves rare slices, so it fits the remainder, if at all."
+  },
+  {
+   "name": "CLT intervals",
+   "type": "Method",
+   "quote": "CLT intervals run too narrow below a few hundred datapoints"
+  },
+  {
+   "name": "Wilson or Clopper-Pearson intervals",
+   "type": "Method",
+   "quote": "Wilson or Clopper-Pearson intervals or a Bayesian beta-binomial posterior belong on the rare slices"
+  },
+  {
+   "name": "traffic-weighted score",
+   "type": "Metric",
+   "quote": "The traffic-weighted score estimates production quality"
+  },
+  {
+   "name": "unweighted pooled score",
+   "type": "Metric",
+   "quote": "the unweighted pooled score describes the set"
+  },
+  {
+   "name": "per-slice scores",
+   "type": "Metric",
+   "quote": "per-slice scores with intervals are what the release gate reads"
+  },
+  {
+   "name": "release gate",
+   "type": "Concept",
+   "quote": "per-slice scores with intervals are what the release gate reads"
+  },
+  {
+   "name": "risk stratification",
+   "type": "Concept",
+   "quote": "Risk stratification answers how much of the set to protect before drift starts."
+  },
+  {
+   "name": "recency slicing",
+   "type": "Concept",
+   "quote": "Recency slicing and risk stratification answer different questions."
+  }
+ ],
+ "relations": [
+  {
+   "source": "slice floors",
+   "relation": "depends_on",
+   "target": "detectable regression",
+   "quote": "Slice floors sized to the detectable regression, then budget by traffic",
+   "verifier": "supported",
+   "verifier_reason": "Quote says slice floors are sized to the detectable regression."
+  },
+  {
+   "source": "Wilson or Clopper-Pearson intervals",
+   "relation": "improves_on",
+   "target": "CLT intervals",
+   "quote": "Small slices break the usual interval math: CLT intervals run too narrow below a few hundred datapoints, so Wilson or Clopper-Pearson intervals or a Bayesian beta-binomial posterior belong on the rare slices",
+   "verifier": "supported",
+   "verifier_reason": "CLT intervals run too narrow; Wilson/Clopper-Pearson are recommended instead."
+  },
+  {
+   "source": "Neyman allocation",
+   "relation": "contrasts_with",
+   "target": "rare slices",
+   "quote": "Neyman allocation still starves rare slices, so it fits the remainder, if at all.",
+   "verifier": "supported",
+   "verifier_reason": "Neyman allocation is set against rare slices as starving them."
+  },
+  {
+   "source": "traffic-weighted score",
+   "relation": "contrasts_with",
+   "target": "unweighted pooled score",
+   "quote": "The traffic-weighted score estimates production quality; the unweighted pooled score describes the set and should not be compared across set versions; per-slice scores with intervals are what the release gate reads.",
+   "verifier": "supported",
+   "verifier_reason": "Traffic-weighted and unweighted pooled scores are distinguished and not to be compared."
+  },
+  {
+   "source": "risk stratification",
+   "relation": "contrasts_with",
+   "target": "recency slicing",
+   "quote": "Recency slicing and risk stratification answer different questions.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states they answer different questions."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "release gate",
+   "relation": "uses",
+   "target": "per-slice scores",
+   "quote": "per-slice scores with intervals are what the release gate reads",
+   "verifier": "supported",
+   "verifier_reason": "Release gate reads per-slice scores with intervals.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

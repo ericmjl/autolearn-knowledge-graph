@@ -1,0 +1,104 @@
+{
+ "note": "notes-on-stratified-eval-sets-for-rare-high-risk-cases-sourcex",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "9bd1edbc2ab43024",
+ "extracted_at": "2026-12-29T18:11:24-05:00",
+ "prompt_tokens": 2035,
+ "completion_tokens": 5772,
+ "reasoning_tokens": 5045,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 148.7,
+ "completion_tokens_all": 5772,
+ "entities": [
+  {
+   "name": "Stratified eval sets",
+   "type": "Concept",
+   "quote": "Notes on: Stratified Eval Sets for Rare High-Risk Cases | SourceX"
+  },
+  {
+   "name": "Proportional sampling",
+   "type": "Method",
+   "quote": "Proportional sampling hides rare high-risk regressions."
+  },
+  {
+   "name": "Neyman allocation",
+   "type": "Method",
+   "quote": "Neyman allocation minimizes variance of the overall estimate but still starves rare slices"
+  },
+  {
+   "name": "CLT-based intervals",
+   "type": "Method",
+   "quote": "CLT-based intervals are too narrow below a few hundred datapoints"
+  },
+  {
+   "name": "ICML 2025 position paper",
+   "type": "Paper",
+   "quote": "An ICML 2025 position paper argues CLT-based intervals are too narrow below a few hundred datapoints"
+  },
+  {
+   "name": "Northcutt",
+   "type": "Person",
+   "quote": "Northcutt and colleagues estimated at least 3.3% average label error across widely used test sets"
+  },
+  {
+   "name": "Rule of three",
+   "type": "Concept",
+   "quote": "Zero failures in 60 examples is still consistent with a 5% failure rate under the rule of three (3/n upper bound)."
+  },
+  {
+   "name": "Pass rate",
+   "type": "Metric",
+   "quote": "which cannot distinguish a 90% pass rate from a 70% one"
+  },
+  {
+   "name": "LLM-judge",
+   "type": "Method",
+   "quote": "cases near the rubric boundary are included on purpose in LLM-judge calibration"
+  },
+  {
+   "name": "Traffic-weighted score",
+   "type": "Metric",
+   "quote": "The traffic-weighted score estimates production quality"
+  },
+  {
+   "name": "Unweighted pooled score",
+   "type": "Metric",
+   "quote": "the unweighted pooled score describes the set and should not be compared across versions"
+  },
+  {
+   "name": "Per-slice scores",
+   "type": "Metric",
+   "quote": "per-slice scores with intervals are what the release gate reads"
+  }
+ ],
+ "relations": [
+  {
+   "source": "ICML 2025 position paper",
+   "relation": "contrasts_with",
+   "target": "CLT-based intervals",
+   "quote": "An ICML 2025 position paper argues CLT-based intervals are too narrow below a few hundred datapoints; Wilson, Clopper-Pearson or a Bayesian beta-binomial posterior should be used instead.",
+   "verifier": "supported",
+   "verifier_reason": "Position paper argues CLT-based intervals are too narrow and should be replaced."
+  },
+  {
+   "source": "Traffic-weighted score",
+   "relation": "contrasts_with",
+   "target": "Unweighted pooled score",
+   "quote": "The traffic-weighted score estimates production quality, the unweighted pooled score describes the set and should not be compared across versions, and per-slice scores with intervals are what the release gate reads.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets traffic-weighted and unweighted pooled scores as distinct, not comparable."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 2
+ },
+ "rejected_by_verifier": []
+}

@@ -67259,6 +67259,102 @@
    "type": "Metric",
    "aliases": [],
    "status": "auto"
+  },
+  "stratified-eval-sets": {
+   "name": "Stratified eval sets",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "proportional-sampling": {
+   "name": "Proportional sampling",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "neyman-allocation": {
+   "name": "Neyman allocation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "icml-2025-position-paper": {
+   "name": "ICML 2025 position paper",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "northcutt": {
+   "name": "Northcutt",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rule-of-three": {
+   "name": "Rule of three",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "traffic-weighted-score": {
+   "name": "Traffic-weighted score",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "unweighted-pooled-score": {
+   "name": "Unweighted pooled score",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-slice-scores": {
+   "name": "Per-slice scores",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "slice-floors": {
+   "name": "slice floors",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "detectable-regression": {
+   "name": "detectable regression",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rare-slices": {
+   "name": "rare slices",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "clt-intervals": {
+   "name": "CLT intervals",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "wilson-or-clopper-pearson-intervals": {
+   "name": "Wilson or Clopper-Pearson intervals",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "risk-stratification": {
+   "name": "risk stratification",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "recency-slicing": {
+   "name": "recency slicing",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -104604,6 +104700,86 @@
    "string": 0.727,
    "cosine": 0.877,
    "note": "static-eval-sets-age-in-six-modes-review-gated-promotion-repairs-them",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Stratified eval sets",
+   "b": "static eval set",
+   "b_id": "static-eval-set",
+   "string": 0.824,
+   "cosine": 0.782,
+   "note": "notes-on-stratified-eval-sets-for-rare-high-risk-cases-sourcex",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Proportional sampling",
+   "b": "production sampling",
+   "b_id": "production-sampling",
+   "string": 0.8,
+   "cosine": 0.786,
+   "note": "notes-on-stratified-eval-sets-for-rare-high-risk-cases-sourcex",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "ICML 2025 position paper",
+   "b": "July 2025 position paper",
+   "b_id": "july-2025-position-paper",
+   "string": 0.875,
+   "cosine": 0.824,
+   "note": "notes-on-stratified-eval-sets-for-rare-high-risk-cases-sourcex",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Per-slice scores",
+   "b": "per-trace scores",
+   "b_id": "per-trace-scores",
+   "string": 0.8,
+   "cosine": 0.819,
+   "note": "notes-on-stratified-eval-sets-for-rare-high-risk-cases-sourcex",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "slice floors",
+   "b": "slice failure",
+   "b_id": "slice-failure",
+   "string": 0.75,
+   "cosine": 0.714,
+   "note": "slice-floors-sized-to-the-detectable-regression-then-budget-by-traffic",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "detectable regression",
+   "b": "model regression",
+   "b_id": "model-regression",
+   "string": 0.757,
+   "cosine": 0.744,
+   "note": "slice-floors-sized-to-the-detectable-regression-then-budget-by-traffic",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "CLT intervals",
+   "b": "CLT-based intervals",
+   "b_id": "clt-based-intervals",
+   "string": 0.8,
+   "cosine": 0.928,
+   "note": "slice-floors-sized-to-the-detectable-regression-then-budget-by-traffic",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "risk stratification",
+   "b": "corpus stratification",
+   "b_id": "corpus-stratification",
+   "string": 0.85,
+   "cosine": 0.796,
+   "note": "slice-floors-sized-to-the-detectable-regression-then-budget-by-traffic",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

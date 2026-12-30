@@ -1,0 +1,30 @@
+{
+ "note": "notes-on-stratified-eval-sets-for-rare-high-risk-cases-sourcex",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 951,
+ "completion_tokens": 538,
+ "reasoning_tokens": 442,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 17.5,
+ "completion_tokens_all": 538,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "ICML 2025 position paper",
+   "relation": "contrasts_with",
+   "target": "CLT-based intervals",
+   "verdict": "supported",
+   "reason": "Position paper argues CLT-based intervals are too narrow and should be replaced."
+  },
+  {
+   "id": 1,
+   "source": "Traffic-weighted score",
+   "relation": "contrasts_with",
+   "target": "Unweighted pooled score",
+   "verdict": "supported",
+   "reason": "Quote sets traffic-weighted and unweighted pooled scores as distinct, not comparable."
+  }
+ ]
+}

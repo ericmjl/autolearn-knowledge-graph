@@ -121743,6 +121743,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-stratified-eval-sets-for-rare-high-risk-cases-sourcex",
+  "kind": "source-note",
+  "surface": "Stratified eval sets",
+  "type": "Concept",
+  "quote": "Notes on: Stratified Eval Sets for Rare High-Risk Cases | SourceX",
+  "id": "stratified-eval-sets",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-stratified-eval-sets-for-rare-high-risk-cases-sourcex",
+  "kind": "source-note",
+  "surface": "Proportional sampling",
+  "type": "Method",
+  "quote": "Proportional sampling hides rare high-risk regressions.",
+  "id": "proportional-sampling",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-stratified-eval-sets-for-rare-high-risk-cases-sourcex",
+  "kind": "source-note",
+  "surface": "Neyman allocation",
+  "type": "Method",
+  "quote": "Neyman allocation minimizes variance of the overall estimate but still starves rare slices",
+  "id": "neyman-allocation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-stratified-eval-sets-for-rare-high-risk-cases-sourcex",
+  "kind": "source-note",
+  "surface": "CLT-based intervals",
+  "type": "Method",
+  "quote": "CLT-based intervals are too narrow below a few hundred datapoints",
+  "id": "clt-based-intervals",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-stratified-eval-sets-for-rare-high-risk-cases-sourcex",
+  "kind": "source-note",
+  "surface": "ICML 2025 position paper",
+  "type": "Paper",
+  "quote": "An ICML 2025 position paper argues CLT-based intervals are too narrow below a few hundred datapoints",
+  "id": "icml-2025-position-paper",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-stratified-eval-sets-for-rare-high-risk-cases-sourcex",
+  "kind": "source-note",
+  "surface": "Northcutt",
+  "type": "Person",
+  "quote": "Northcutt and colleagues estimated at least 3.3% average label error across widely used test sets",
+  "id": "northcutt",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-stratified-eval-sets-for-rare-high-risk-cases-sourcex",
+  "kind": "source-note",
+  "surface": "Rule of three",
+  "type": "Concept",
+  "quote": "Zero failures in 60 examples is still consistent with a 5% failure rate under the rule of three (3/n upper bound).",
+  "id": "rule-of-three",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-stratified-eval-sets-for-rare-high-risk-cases-sourcex",
+  "kind": "source-note",
+  "surface": "Pass rate",
+  "type": "Metric",
+  "quote": "which cannot distinguish a 90% pass rate from a 70% one",
+  "id": "pass-rate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-stratified-eval-sets-for-rare-high-risk-cases-sourcex",
+  "kind": "source-note",
+  "surface": "LLM-judge",
+  "type": "Method",
+  "quote": "cases near the rubric boundary are included on purpose in LLM-judge calibration",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-stratified-eval-sets-for-rare-high-risk-cases-sourcex",
+  "kind": "source-note",
+  "surface": "Traffic-weighted score",
+  "type": "Metric",
+  "quote": "The traffic-weighted score estimates production quality",
+  "id": "traffic-weighted-score",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-stratified-eval-sets-for-rare-high-risk-cases-sourcex",
+  "kind": "source-note",
+  "surface": "Unweighted pooled score",
+  "type": "Metric",
+  "quote": "the unweighted pooled score describes the set and should not be compared across versions",
+  "id": "unweighted-pooled-score",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-stratified-eval-sets-for-rare-high-risk-cases-sourcex",
+  "kind": "source-note",
+  "surface": "Per-slice scores",
+  "type": "Metric",
+  "quote": "per-slice scores with intervals are what the release gate reads",
+  "id": "per-slice-scores",
+  "how": "new"
+ },
+ {
   "note": "notes-on-subagent-delegation",
   "kind": "source-note",
   "surface": "Subagent Delegation",
@@ -137427,7 +137535,7 @@
   "type": "Concept",
   "quote": "Future AGI argues that the offline-pass-prod-fail gap is an architecture problem",
   "id": "offline-pass-prod-fail-gap",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-agent-passes-evals-and-fails-in-production-here-s-why-2026",
@@ -137436,7 +137544,7 @@
   "type": "Concept",
   "quote": "six drift modes age the set (dataset, tool-API, prompt, retrieval-corpus, user-distribution, agent-step compounding)",
   "id": "six-drift-modes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-agent-passes-evals-and-fails-in-production-here-s-why-2026",
@@ -137445,7 +137553,7 @@
   "type": "Concept",
   "quote": "agent-step compounding is structural (8 tool calls at 0.95 per-step = 0.66 session success)",
   "id": "agent-step-compounding",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-agent-passes-evals-and-fails-in-production-here-s-why-2026",
@@ -137463,7 +137571,7 @@
   "type": "Tool",
   "quote": "The Error Feed Judge writes Factual grounding, Privacy and safety, Instruction adherence, and Optimal plan execution",
   "id": "error-feed-judge",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-agent-passes-evals-and-fails-in-production-here-s-why-2026",
@@ -137472,7 +137580,7 @@
   "type": "Method",
   "quote": "Use a four-dimensional trace score on failing traces",
   "id": "four-dimensional-trace-score",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-agent-passes-evals-and-fails-in-production-here-s-why-2026",
@@ -137481,7 +137589,7 @@
   "type": "Method",
   "quote": "The promote-back loop is engineer-owned and weekly",
   "id": "promote-back-loop",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-agent-passes-evals-and-fails-in-production-here-s-why-2026",
@@ -137490,7 +137598,7 @@
   "type": "Concept",
   "quote": "Static offline evals cannot catch any of the six drift modes",
   "id": "static-offline-evals",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-agent-passes-evals-and-fails-in-production-here-s-why-2026",
@@ -137499,7 +137607,7 @@
   "type": "Concept",
   "quote": "The CI gate and production scoring are configured separately on sampled spans",
   "id": "ci-and-production-scoring",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-agent-passes-evals-and-fails-in-production-here-s-why-2026",
@@ -137508,7 +137616,7 @@
   "type": "Metric",
   "quote": "a drop in ContextRelevance with stable groundedness means the retriever moved",
   "id": "contextrelevance",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-agent-returned-200-and-did-nothing-detecting-silent-failures-with-token-counts",
@@ -157311,6 +157419,114 @@
   "how": "alias"
  },
  {
+  "note": "slice-floors-sized-to-the-detectable-regression-then-budget-by-traffic",
+  "kind": "evergreen",
+  "surface": "slice floors",
+  "type": "Concept",
+  "quote": "Slice floors sized to the detectable regression, then budget by traffic",
+  "id": "slice-floors",
+  "how": "new"
+ },
+ {
+  "note": "slice-floors-sized-to-the-detectable-regression-then-budget-by-traffic",
+  "kind": "evergreen",
+  "surface": "detectable regression",
+  "type": "Concept",
+  "quote": "Slice floors sized to the detectable regression, then budget by traffic",
+  "id": "detectable-regression",
+  "how": "new"
+ },
+ {
+  "note": "slice-floors-sized-to-the-detectable-regression-then-budget-by-traffic",
+  "kind": "evergreen",
+  "surface": "Neyman allocation",
+  "type": "Method",
+  "quote": "Neyman allocation still starves rare slices, so it fits the remainder, if at all.",
+  "id": "neyman-allocation",
+  "how": "alias"
+ },
+ {
+  "note": "slice-floors-sized-to-the-detectable-regression-then-budget-by-traffic",
+  "kind": "evergreen",
+  "surface": "rare slices",
+  "type": "Concept",
+  "quote": "Neyman allocation still starves rare slices, so it fits the remainder, if at all.",
+  "id": "rare-slices",
+  "how": "new"
+ },
+ {
+  "note": "slice-floors-sized-to-the-detectable-regression-then-budget-by-traffic",
+  "kind": "evergreen",
+  "surface": "CLT intervals",
+  "type": "Method",
+  "quote": "CLT intervals run too narrow below a few hundred datapoints",
+  "id": "clt-intervals",
+  "how": "new"
+ },
+ {
+  "note": "slice-floors-sized-to-the-detectable-regression-then-budget-by-traffic",
+  "kind": "evergreen",
+  "surface": "Wilson or Clopper-Pearson intervals",
+  "type": "Method",
+  "quote": "Wilson or Clopper-Pearson intervals or a Bayesian beta-binomial posterior belong on the rare slices",
+  "id": "wilson-or-clopper-pearson-intervals",
+  "how": "new"
+ },
+ {
+  "note": "slice-floors-sized-to-the-detectable-regression-then-budget-by-traffic",
+  "kind": "evergreen",
+  "surface": "traffic-weighted score",
+  "type": "Metric",
+  "quote": "The traffic-weighted score estimates production quality",
+  "id": "traffic-weighted-score",
+  "how": "alias"
+ },
+ {
+  "note": "slice-floors-sized-to-the-detectable-regression-then-budget-by-traffic",
+  "kind": "evergreen",
+  "surface": "unweighted pooled score",
+  "type": "Metric",
+  "quote": "the unweighted pooled score describes the set",
+  "id": "unweighted-pooled-score",
+  "how": "alias"
+ },
+ {
+  "note": "slice-floors-sized-to-the-detectable-regression-then-budget-by-traffic",
+  "kind": "evergreen",
+  "surface": "per-slice scores",
+  "type": "Metric",
+  "quote": "per-slice scores with intervals are what the release gate reads",
+  "id": "per-slice-scores",
+  "how": "alias"
+ },
+ {
+  "note": "slice-floors-sized-to-the-detectable-regression-then-budget-by-traffic",
+  "kind": "evergreen",
+  "surface": "release gate",
+  "type": "Concept",
+  "quote": "per-slice scores with intervals are what the release gate reads",
+  "id": "release-gate",
+  "how": "alias"
+ },
+ {
+  "note": "slice-floors-sized-to-the-detectable-regression-then-budget-by-traffic",
+  "kind": "evergreen",
+  "surface": "risk stratification",
+  "type": "Concept",
+  "quote": "Risk stratification answers how much of the set to protect before drift starts.",
+  "id": "risk-stratification",
+  "how": "new"
+ },
+ {
+  "note": "slice-floors-sized-to-the-detectable-regression-then-budget-by-traffic",
+  "kind": "evergreen",
+  "surface": "recency slicing",
+  "type": "Concept",
+  "quote": "Recency slicing and risk stratification answer different questions.",
+  "id": "recency-slicing",
+  "how": "new"
+ },
+ {
   "note": "slice-gates-and-graduating-traces-keep-the-deployment-gate-live",
   "kind": "evergreen",
   "surface": "deployment gate",
@@ -158919,7 +159135,7 @@
   "type": "Method",
   "quote": "Static eval sets age in six named modes; a reviewed promote-back loop repairs them.",
   "id": "reviewed-promote-back-loop",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "static-eval-sets-age-in-six-modes-review-gated-promotion-repairs-them",
@@ -158928,7 +159144,7 @@
   "type": "Method",
   "quote": "The repair is a five-step engineer-owned loop.",
   "id": "five-step-engineer-owned-loop",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "static-eval-sets-age-in-six-modes-review-gated-promotion-repairs-them",
@@ -158946,7 +159162,7 @@
   "type": "Method",
   "quote": "scored with a four-dimensional judge (factual grounding, privacy and safety, instruction adherence, optimal plan execution, each 1 to 5)",
   "id": "four-dimensional-judge",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "static-eval-sets-age-in-six-modes-review-gated-promotion-repairs-them",
@@ -158964,7 +159180,7 @@
   "type": "Metric",
   "quote": "eight tool calls at 0.95 per-step success land at 0.66 per session",
   "id": "per-step-success",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "static-eval-thresholds-decay-self-calibrating-eval-recommends-adjustments-for-human",

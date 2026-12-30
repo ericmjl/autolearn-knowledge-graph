@@ -1,0 +1,62 @@
+{
+ "note": "slice-floors-sized-to-the-detectable-regression-then-budget-by-traffic",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1083,
+ "completion_tokens": 899,
+ "reasoning_tokens": 663,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 13.1,
+ "completion_tokens_all": 899,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "slice floors",
+   "relation": "depends_on",
+   "target": "detectable regression",
+   "verdict": "supported",
+   "reason": "Quote says slice floors are sized to the detectable regression."
+  },
+  {
+   "id": 1,
+   "source": "Wilson or Clopper-Pearson intervals",
+   "relation": "improves_on",
+   "target": "CLT intervals",
+   "verdict": "supported",
+   "reason": "CLT intervals run too narrow; Wilson/Clopper-Pearson are recommended instead."
+  },
+  {
+   "id": 2,
+   "source": "Neyman allocation",
+   "relation": "contrasts_with",
+   "target": "rare slices",
+   "verdict": "supported",
+   "reason": "Neyman allocation is set against rare slices as starving them."
+  },
+  {
+   "id": 3,
+   "source": "traffic-weighted score",
+   "relation": "contrasts_with",
+   "target": "unweighted pooled score",
+   "verdict": "supported",
+   "reason": "Traffic-weighted and unweighted pooled scores are distinguished and not to be compared."
+  },
+  {
+   "id": 4,
+   "source": "risk stratification",
+   "relation": "contrasts_with",
+   "target": "recency slicing",
+   "verdict": "supported",
+   "reason": "Quote states they answer different questions."
+  },
+  {
+   "id": 5,
+   "source": "release gate",
+   "relation": "uses",
+   "target": "per-slice scores",
+   "verdict": "supported",
+   "reason": "Release gate reads per-slice scores with intervals."
+  }
+ ]
+}

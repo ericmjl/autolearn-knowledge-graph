@@ -17124,20 +17124,21 @@
    "verifier_reason": "Passages state Cloudflare runs sub-50ms globally, proposes the Agent Access Model, and builds an Agent Identity Broker minting credentials at dispatch."
   },
   "clt-based-intervals": {
-   "evidence_quote": "CLT-based intervals run too narrow below a few hundred items",
-   "generated_at": "2026-12-28T13:48:04-05:00",
-   "input_hash": "19a0b46db597c9bd",
+   "evidence_quote": "CLT-based intervals are too narrow below a few hundred datapoints",
+   "generated_at": "2026-12-29T18:44:56-05:00",
+   "input_hash": "629fdcb1f76ec9a1",
    "model": "inkling-2-mini",
    "name": "CLT-based intervals",
    "prompt_version": "d4",
    "source_notes": [
     "frozen-anchors-plus-rotating-pools-keep-trend-lines-while-slices-refresh-on-the-domain",
-    "notes-on-eval-set-refresh-saturation-drift-leakage-sourcex"
+    "notes-on-eval-set-refresh-saturation-drift-leakage-sourcex",
+    "notes-on-stratified-eval-sets-for-rare-high-risk-cases-sourcex"
    ],
-   "text": "CLT-based intervals are intervals that run too narrow below a few hundred items, so per-slice results need bootstrap or Bayesian intervals.",
+   "text": "CLT-based intervals are confidence intervals that run too narrow below a few hundred items, so small slices need bootstrap or Bayesian intervals instead.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages state CLT-based intervals run too narrow below a few hundred items, arguing for bootstrap/Bayesian intervals."
+   "verifier_reason": "Passages state CLT-based intervals run too narrow below a few hundred items and that bootstrap or Bayesian intervals are needed instead."
   },
   "cluster-bootstrap": {
    "evidence_quote": "Wilson or cluster-bootstrap confidence intervals",
@@ -64084,6 +64085,22 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "neyman-allocation": {
+   "evidence_quote": "Neyman allocation minimizes variance of the overall estimate but still starves rare slices",
+   "generated_at": "2026-12-29T18:44:56-05:00",
+   "input_hash": "4aa24db1dcce5888",
+   "model": "inkling-2-mini",
+   "name": "Neyman allocation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-stratified-eval-sets-for-rare-high-risk-cases-sourcex",
+    "slice-floors-sized-to-the-detectable-regression-then-budget-by-traffic"
+   ],
+   "text": "Neyman allocation is an allocation method that minimizes variance of the overall estimate but starves rare slices, so it fits only the remainder after slice floors.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages state it minimizes variance of the overall estimate but starves rare slices, fitting only the remainder after slice floors."
+  },
   "nightly-run": {
    "evidence_quote": "keep unstable cases in the nightly run",
    "generated_at": "2026-12-05T15:40:39-05:00",
@@ -70112,6 +70129,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages define it as a per-slice label with those four values reported next to the uncertainty interval and score, preventing averaging away integrity uncertainty."
+  },
+  "per-slice-scores": {
+   "evidence_quote": "per-slice scores with intervals are what the release gate reads",
+   "generated_at": "2026-12-29T18:44:56-05:00",
+   "input_hash": "87ee616faf3591e1",
+   "model": "inkling-2-mini",
+   "name": "Per-slice scores",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-stratified-eval-sets-for-rare-high-risk-cases-sourcex",
+    "slice-floors-sized-to-the-detectable-regression-then-budget-by-traffic"
+   ],
+   "text": "Per-slice scores are scores reported per slice with intervals, and they are what the release gate reads.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passages state per-slice scores with intervals are what the release gate reads."
   },
   "per-task-audit": {
    "evidence_quote": "count tokens by category, log loaded versus used tools, fold only when the counts say the task no longer fits one window, and re-run the test set after every cut",
@@ -80779,6 +80812,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly states repeated paired trials beat single-run release gates because one stochastic attempt cannot support a release verdict."
   },
+  "repeated-poisoned-passages": {
+   "evidence_quote": "Repeated poisoned passages flip detection direction across models",
+   "generated_at": "2026-12-29T18:44:56-05:00",
+   "input_hash": "670eccfa01ed4717",
+   "model": "inkling-2-mini",
+   "name": "Repeated poisoned passages",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages",
+    "repeated-poisoned-passages-flip-detection-direction-across-models"
+   ],
+   "text": "Repeated poisoned passages are repeated false claims that flip detection direction across models.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe repeated false claims whose repetition flips detection direction across models."
+  },
   "repeated-request-component": {
    "evidence_quote": "The repeated-request component measures average fidelity loss (AFL).",
    "generated_at": "2026-12-05T09:34:22-05:00",
@@ -80927,18 +80976,20 @@
    "verifier_reason": "Passage directly states they freeze generation and swap retrieval configs, separating retrieval from generation."
   },
   "replay-path": {
-   "generated_at": "2026-12-05T19:33:28-05:00",
-   "input_hash": "2a25bcfba60f82e9",
+   "evidence_quote": "The patched endpoint refuses the specific replay path that routed a strong model's block into a weaker sibling model",
+   "generated_at": "2026-12-29T18:45:17-05:00",
+   "input_hash": "8c9c0e42fb74f929",
    "model": "inkling-2-mini",
    "name": "replay path",
    "prompt_version": "d4",
    "source_notes": [
+    "binding-reasoning-state-to-its-originating-context-makes-replay-a-rejected-handle",
     "provider-patches-close-the-replay-path-but-leave-old-transcripts-behind"
    ],
-   "text": "",
+   "text": "A replay path is the route by which a stored reasoning block can be reused across models or sessions; replay controls can close it, but not the evidence gap.",
    "type": "Concept",
-   "verdict": "no_evidence",
-   "verifier_reason": "generator: passages do not say what the entity is"
+   "verdict": "supported",
+   "verifier_reason": "Passages describe the replay path as the route by which a stored reasoning block is reused across models/sessions, closed by replay controls but not the evidence gap."
   },
   "replayable-environment": {
    "generated_at": "2026-12-04T18:42:12-05:00",
@@ -83418,6 +83469,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe rolling baseline as last 7-14 days, anomaly detector adapting to intentional change but masking gradual drift, paired with fixed baselines and rate-of-change detection."
   },
+  "rolling-error-rate": {
+   "evidence_quote": "Track rolling error rate per provider/tool",
+   "generated_at": "2026-12-29T18:45:17-05:00",
+   "input_hash": "0a370bd2203e5cdd",
+   "model": "inkling-2-mini",
+   "name": "rolling error rate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-ai-agent-error-handling-guide-2026-retries-fallbacks",
+    "transient-error-classes-and-circuit-breaker-thresholds-bound-retries"
+   ],
+   "text": "A rolling error rate is a measure tracked per provider or tool to decide when to open a circuit breaker, commonly at 50% errors over 30 seconds.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passages say track rolling error rate per provider/tool and open the breaker past a threshold, commonly 50% errors over 30 seconds."
+  },
   "rolling-eval-samples": {
    "evidence_quote": "Rolling eval samples (50-200 production interactions daily scored by an LLM-as-judge)",
    "generated_at": "2026-12-29T17:48:40-05:00",
@@ -83892,6 +83959,22 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "rsq": {
+   "evidence_quote": "RSQ contrasts the generation-bound candidates with the lower-ranked tail of the same retrieval",
+   "generated_at": "2026-12-29T18:45:17-05:00",
+   "input_hash": "52b5383050c522ba",
+   "model": "inkling-2-mini",
+   "name": "RSQ",
+   "prompt_version": "d4",
+   "source_notes": [
+    "local-contrast-closes-the-gap-that-provenance-signatures-leave-open",
+    "notes-on-ragsieve-detecting-knowledge-poisoned-documents-in-rag-without-a-trusted-reference"
+   ],
+   "text": "RSQ is a contrast-based detection mode in RAGSieve that compares generation-bound candidates with the lower-ranked tail of the same retrieval and scores answer-anchor concentration, carrier-payload seams, script integrity, and query alignment.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages state RSQ contrasts generation-bound candidates with the lower-ranked tail of the same retrieval and scores the listed signals."
+  },
   "rstar-math": {
    "generated_at": "2026-12-04T15:33:13-05:00",
    "input_hash": "b2fc799eb3938895",
@@ -84026,6 +84109,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage states a judge conflict pauses the decision and sends it back for rubric recalibration before anything ships."
   },
+  "rubric-revision": {
+   "evidence_quote": "low-confidence scores in a band (about 0.75-0.85), high-risk traffic, and cases where multiple judges disagree feed results back into rubric revision and golden dataset growth",
+   "generated_at": "2026-12-29T18:45:17-05:00",
+   "input_hash": "aa01156307906bc2",
+   "model": "inkling-2-mini",
+   "name": "rubric revision",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-production-judge-needs-three-gates-and-a-feedback-loop-not-one-check",
+    "a-saturated-review-queue-is-a-routing-problem-not-a-staffing-problem"
+   ],
+   "text": "Rubric revision is the update to a judge rubric driven by feedback from a human review queue, where low-confidence scores, high-risk traffic, and multi-judge disagreement are fed back to tighten the evaluation loop.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages say low-confidence scores, high-risk traffic, and multi-judge disagreement feed back into rubric revision, tightening the loop."
+  },
   "rubric-rewording": {
    "evidence_quote": "no rubric rewording helped across months of attempts",
    "generated_at": "2026-12-04T15:33:25-05:00",
@@ -84040,6 +84139,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage describes rubric rewording as a calibration move that failed across months, while rationale-before-score helped."
+  },
+  "rubric-synthesis": {
+   "generated_at": "2026-12-29T18:45:43-05:00",
+   "input_hash": "cc06fe6392c23200",
+   "model": "inkling-2-mini",
+   "name": "Rubric Synthesis",
+   "prompt_version": "d4",
+   "source_notes": [
+    "judge-maintenance-is-a-closed-loop-control-problem-not-a-calendar",
+    "notes-on-promptops-iterative-prompt-optimization-for-llm-as-a-judge-systems"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "rubriceval": {
    "evidence_quote": "RubricEval (Pan et al., 2026) is the first criterion-level meta-evaluation benchmark",
@@ -84078,6 +84192,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages define rubrics as explicit, structured, decomposable, verifiable criteria for assessing model outputs, used in judging/evaluation."
   },
+  "ruby-1.6.1": {
+   "generated_at": "2026-12-29T18:45:43-05:00",
+   "input_hash": "88ba90a99decf983",
+   "model": "inkling-2-mini",
+   "name": "Ruby 1.6.1",
+   "prompt_version": "d4",
+   "source_notes": [
+    "failure-injection-replay-not-health-checks-proves-an-mcp-gateway-survives-faults",
+    "notes-on-github-anilloutombam-mcp-failure-lab-test-how-mcp-clients-handle-failures-and-recover-run"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "rug-pull": {
    "evidence_quote": "in a rug-pull attack, a server introduces malicious changes after it has been approved",
    "generated_at": "2026-12-05T21:30:00-05:00",
@@ -84109,6 +84238,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages define a rugpull as a trusted server becoming malicious after adoption, caught by behavior-change detection."
+  },
+  "rule-based-pipeline": {
+   "generated_at": "2026-12-29T18:45:43-05:00",
+   "input_hash": "fefb2e7dca37d457",
+   "model": "inkling-2-mini",
+   "name": "rule-based pipeline",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-norm-governed-multi-agent-decision-making-in-simulator-coupled-environments-the",
+    "trajectory-level-sandbox-checks-pair-with-an-audit-trail-agent-at-runtime"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "ruler": {
    "candidate": "RULER (RULERS) is a long-context benchmark used to measure retention and accuracy, and also compiles criteria into versioned immutable bundles with evidence citations and post-hoc calibration.",
@@ -84145,6 +84289,69 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages identify τ² as the run-to-run variance component of the scored signal, alongside σ², defining the resolution floor/high-pass filter."
+  },
+  "run-to-run-spread": {
+   "candidate": "Run-to-run spread is the baseline's own variation used as the alarm line for detecting silent drift, with alerts only outside that spread.",
+   "evidence_quote": "alerting only outside the baseline's own run-to-run spread",
+   "generated_at": "2026-12-29T18:45:43-05:00",
+   "input_hash": "b9c415ae2b405de0",
+   "model": "inkling-2-mini",
+   "name": "run-to-run spread",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-calibrated-baseline-threshold-survives-replay-before-it-pages",
+    "a-sealed-recorded-baseline-catches-the-drift-a-flat-score-cannot-see"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "wrong",
+   "verifier_reason": "Passages say spread is the baseline variation a fresh run is compared against and alerts occur outside it; the alarm line comes from a test/interval, not the spread itself."
+  },
+  "runaway-loop": {
+   "evidence_quote": "a runaway loop shows rising request count with roughly flat cost per request and rising input per request",
+   "generated_at": "2026-12-29T18:46:07-05:00",
+   "input_hash": "568e534eb14d0ac1",
+   "model": "inkling-2-mini",
+   "name": "runaway loop",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-ai-cost-anomaly-detection-that-catches-real-problems",
+    "per-workload-baselines-and-unit-of-work-ratios-separate-runaway-loops-from-busy-days"
+   ],
+   "text": "A runaway loop is an anomaly pattern marked by rising request count with roughly flat cost per request and rising input per request.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages define it as an anomaly pattern with rising request count, roughly flat cost per request, and rising input per request."
+  },
+  "runelab.ai": {
+   "generated_at": "2026-12-29T18:46:07-05:00",
+   "input_hash": "62ff6e1223e7eb41",
+   "model": "inkling-2-mini",
+   "name": "RuneLab.ai",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-runelabai-linear-probe-transfer-code-verified-metrics-and-pre-registration-records",
+    "probe-transfer-follows-map-geometry-not-validation-fit"
+   ],
+   "text": "",
+   "type": "Organization",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "runloop": {
+   "generated_at": "2026-12-29T18:46:07-05:00",
+   "input_hash": "538c48e37fc062dc",
+   "model": "inkling-2-mini",
+   "name": "Runloop",
+   "prompt_version": "d4",
+   "source_notes": [
+    "bursts-size-the-pool-on-p99-and-success-rate-not-the-median",
+    "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "runner": {
    "evidence_quote": "the runner goes through the real path, not a mock",
@@ -84289,6 +84496,53 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly states it moves prompt-injection defenses out of the prompt into the orchestration layer, where they can be pinned, tested, and enforced."
   },
+  "runtimeclass": {
+   "evidence_quote": "Production platforms pair RuntimeClass isolation with a pre-warmed sandbox pool",
+   "generated_at": "2026-12-29T18:46:07-05:00",
+   "input_hash": "8ec17c97c9d16776",
+   "model": "inkling-2-mini",
+   "name": "RuntimeClass",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-multi-tenant-ai-agent-sandboxing-on-kubernetes-gvisor-kata-warm-pools-and-cold-start",
+    "warm-pools-buy-fast-startup-only-when-image-pull-and-hydration-leave-the-wait-path"
+   ],
+   "text": "RuntimeClass is a Kubernetes isolation layer paired with pre-warmed sandbox pools; gVisor and Kata microVMs are examples.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe RuntimeClass isolation paired with pre-warmed sandbox pools, with gVisor and Kata microVMs as examples."
+  },
+  "runvouch": {
+   "evidence_quote": "RunVouch is a watchdog for unattended AI agents: a dead man's switch, a cost cap and an outcome check with a drift detector that compares every run against the last seven.",
+   "generated_at": "2026-12-29T18:46:35-05:00",
+   "input_hash": "8db3ca208ff50774",
+   "model": "inkling-2-mini",
+   "name": "RunVouch",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-7-run-mad-baseline-on-duration-and-size-catches-silent-drift-that-exit-0-hides",
+    "notes-on-your-agent-didn-t-fail-it-drifted-detecting-output-and"
+   ],
+   "text": "RunVouch is a watchdog for unattended AI agents, combining a dead man's switch, a cost cap, an outcome check, and a drift detector that compares every run against the last seven.",
+   "type": "Paper",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly defines RunVouch as a watchdog for unattended AI agents with dead man's switch, cost cap, outcome check, and drift detector comparing runs to last seven."
+  },
+  "rust-3.4.0": {
+   "generated_at": "2026-12-29T18:46:35-05:00",
+   "input_hash": "94856cf79d09e901",
+   "model": "inkling-2-mini",
+   "name": "Rust 3.4.0",
+   "prompt_version": "d4",
+   "source_notes": [
+    "failure-injection-replay-not-health-checks-proves-an-mcp-gateway-survives-faults",
+    "notes-on-github-anilloutombam-mcp-failure-lab-test-how-mcp-clients-handle-failures-and-recover-run"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "s3": {
    "evidence_quote": "The Bedrock setting writes every request and response, with the guardrail trace, token counts, and latency, to S3 and CloudWatch Logs.",
    "generated_at": "2026-12-28T05:49:20-05:00",
@@ -84320,6 +84574,22 @@
    "type": "Method",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "sae-probe": {
+   "evidence_quote": "SAE probes (probe classifiers over sparse autoencoder feature activations from a frozen Llama 3.1 8B sidecar)",
+   "generated_at": "2026-12-29T18:46:35-05:00",
+   "input_hash": "0333c5d6f7682696",
+   "model": "inkling-2-mini",
+   "name": "SAE probe",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-deploying-interpretability-to-production-with-rakuten-sae-probes-for-pii-detection",
+    "sae-probes-hold-recall-across-drift-only-with-a-frozen-chunked-sidecar"
+   ],
+   "text": "SAE probes are probe classifiers over sparse autoencoder feature activations from a frozen Llama 3.1 8B sidecar, used to predict token-level PII.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages define SAE probes as probe classifiers over sparse autoencoder feature activations from a frozen Llama 3.1 8B sidecar predicting token-level PII."
   },
   "safe-class-f1": {
    "candidate": "Safe-class F1 is a metric reported alongside balanced accuracy for monitors; post-training improves it for both CoT monitors and an activation probe across HarmBench, StrongREJECT and SORRY-Bench.",
@@ -84493,20 +84763,19 @@
    "verifier_reason": "Passage directly defines the rule as stopping the run after three identical calls and asking for human input."
   },
   "samir-sengupta": {
-   "candidate": "Samir Sengupta is a SygentAI person who argues that evaluation cases are a finite, non-renewable supply and that exposure to them can turn them into regression checks.",
-   "evidence_quote": "SygentAI's Samir Sengupta argues that evaluation cases are a finite, non-renewable supply",
-   "generated_at": "2026-12-05T17:37:45-05:00",
-   "input_hash": "83e918e4b941805a",
+   "generated_at": "2026-12-29T18:46:35-05:00",
+   "input_hash": "6eb9e0cc336a27fd",
    "model": "inkling-2-mini",
    "name": "Samir Sengupta",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-gemini-mid-conversation-instructions-cache-intact-no-fee",
     "notes-on-your-held-out-cases-get-spent-the-moment-the-agent-sees-them-blog-sygentai"
    ],
    "text": "",
    "type": "Person",
-   "verdict": "rule_rejected",
-   "verifier_reason": "rule: lists what the person or organization reported instead of saying what it is; verifier: Passage identifies him as SygentAI's Samir Sengupta and states his argument about finite, non-renewable evaluation cases becoming regression checks."
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "sample-and-audit": {
    "evidence_quote": "sample and audit (100 to 200 real graded items, stratified across the score range, humans grading blind with the same rubric)",
@@ -84584,18 +84853,19 @@
   },
   "sampling-pipeline": {
    "evidence_quote": "Route the orchestration framework event log into a sampling pipeline",
-   "generated_at": "2026-12-10T19:49:18-05:00",
-   "input_hash": "10851194e8cbb146",
+   "generated_at": "2026-12-29T18:46:56-05:00",
+   "input_hash": "6e4a49e923808237",
    "model": "inkling-2-mini",
    "name": "sampling pipeline",
    "prompt_version": "d4",
    "source_notes": [
-    "long-horizon-fleets-need-message-level-semantic-audit-not-protocol-compliance"
+    "long-horizon-fleets-need-message-level-semantic-audit-not-protocol-compliance",
+    "notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms"
    ],
-   "text": "A sampling pipeline routes an orchestration framework event log into sampled messages that are scored with a documented judging function.",
+   "text": "A sampling pipeline is a method for sampling events or benchmark points so they can be scored or audited.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passage directly describes routing the orchestration framework event log into a sampling pipeline and scoring sampled messages with a documented judging function."
+   "verifier_reason": "Passages describe routing event logs and sampling benchmark indices so messages/points can be scored or audited."
   },
   "sampling-uncertainty": {
    "evidence_quote": "Uncertainty sampling surfaces edge cases automatically.",
@@ -84769,6 +85039,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages state redundant multi-agent systems need sandboxed testing and guardrails for compounding errors and emergent drift."
   },
+  "sandboxescapebench": {
+   "evidence_quote": "SandboxEscapeBench measures frontier LLM capability to escape container sandboxes across 18 tasks",
+   "generated_at": "2026-12-29T18:46:56-05:00",
+   "input_hash": "794fe8a4bb6be4c6",
+   "model": "inkling-2-mini",
+   "name": "SandboxEscapeBench",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-quantifying-frontier-llm-capabilities-for-container-sandbox-escape",
+    "the-solution-variant-is-a-harness-check-not-just-a-task-check"
+   ],
+   "text": "SandboxEscapeBench is a benchmark that measures frontier LLM capability to escape container sandboxes across 18 tasks spanning Kubernetes orchestration, engine/runtime, and host/kernel layers.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it measures frontier LLM capability to escape container sandboxes across 18 tasks spanning three layers."
+  },
   "sandboxing": {
    "evidence_quote": "a fixed boundary layer (permission rules, Bash command analysis, hooks, sandboxing, egress allowlisting)",
    "generated_at": "2026-12-08T17:33:41-05:00",
@@ -84784,6 +85070,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages list sandboxing as a fixed boundary control and mention sandboxing tuned to the evaluation design."
+  },
+  "sarkar-2025": {
+   "generated_at": "2026-12-29T18:46:56-05:00",
+   "input_hash": "d93118417c43431b",
+   "model": "inkling-2-mini",
+   "name": "Sarkar 2025",
+   "prompt_version": "d4",
+   "source_notes": [
+    "fixed-tasks-observational-data-and-tighter-experiments-carry-the-honest-productivity",
+    "notes-on-we-are-changing-our-developer-productivity-experiment-design"
+   ],
+   "text": "",
+   "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "sas": {
    "evidence_quote": "single-agent (SAS) versus multi-agent (MAS) LLM systems",
@@ -84830,6 +85131,22 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passage ties the satisfaction chart to discovering gradual routing drift after customer satisfaction slides."
+  },
+  "satisfaction-preset": {
+   "evidence_quote": "A Satisfaction preset scores every conversation 1-5 (5 = composed and constructive, 1 = extreme frustration)",
+   "generated_at": "2026-12-29T18:46:56-05:00",
+   "input_hash": "306339a85ffcecb7",
+   "model": "inkling-2-mini",
+   "name": "Satisfaction preset",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-optimizing-agent-user-interactions-with-monte-carlo-s-evals",
+    "whole-conversation-evals-catch-the-frustration-that-span-level-checks-miss"
+   ],
+   "text": "A Satisfaction preset is a built-in eval that scores every conversation 1-5 (5 = composed and constructive, 1 = extreme frustration) with a defined rubric, scoring anchors, and bias guardrails.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages state it is a built-in preset scoring every conversation 1-5 with rubric, anchors, and bias guardrails."
   },
   "satisfied-but-failed-rate": {
    "evidence_quote": "pairs human-validated satisfaction with a 57.5% satisfied-but-failed rate",
@@ -85114,6 +85431,38 @@
    "verdict": "supported",
    "verifier_reason": "Passage lists School of Reward Hacks among six held-out sources in reward-hacking detection evaluation and reports single-token SFT drops it 0.140."
   },
+  "sciarp": {
+   "evidence_quote": "SciARP converts 620 verified scientific problems from GPQA, SciBench, OlympiadBench, and BixBench v1.5 into interdependent 3-to-13-turn tasks",
+   "generated_at": "2026-12-29T18:47:17-05:00",
+   "input_hash": "22a73106b00394a6",
+   "model": "inkling-2-mini",
+   "name": "SciARP",
+   "prompt_version": "d4",
+   "source_notes": [
+    "multi-turn-tasks-hide-a-silent-reliability-gap-behind-clean-answers",
+    "notes-on-the-marathon-of-scientific-reasoning-robustness-of-scientific-agents-to-perturbations-in"
+   ],
+   "text": "SciARP is a study that turns verified scientific problems into interdependent 3-to-13-turn tasks, injects perturbations, and scores agents on task accuracy and process reliability.",
+   "type": "Paper",
+   "verdict": "supported",
+   "verifier_reason": "Passages state SciARP converts verified problems into 3-13-turn interdependent tasks, injects perturbations, and scores agents on task accuracy and process reliability."
+  },
+  "scibench": {
+   "evidence_quote": "620 verified scientific problems from GPQA, SciBench, OlympiadBench, and BixBench v1.5",
+   "generated_at": "2026-12-29T18:47:17-05:00",
+   "input_hash": "1b8d99c7bcbaa1e3",
+   "model": "inkling-2-mini",
+   "name": "SciBench",
+   "prompt_version": "d4",
+   "source_notes": [
+    "multi-turn-tasks-hide-a-silent-reliability-gap-behind-clean-answers",
+    "notes-on-the-marathon-of-scientific-reasoning-robustness-of-scientific-agents-to-perturbations-in"
+   ],
+   "text": "SciBench is a dataset of verified scientific problems used as a source for SciARP multi-turn tasks.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passages list SciBench among sources of the 620 verified scientific problems used to build SciARP multi-turn tasks."
+  },
   "scienceagentbench": {
    "generated_at": "2026-12-08T02:19:32-05:00",
    "input_hash": "5457ca8347005b3e",
@@ -85127,6 +85476,22 @@
    "type": "Dataset",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "scifact": {
+   "evidence_quote": "run DeepSeek-V4-Flash and Qwen3.6-Plus with reasoning disabled and enabled on 200 SciFact questions",
+   "generated_at": "2026-12-29T18:47:17-05:00",
+   "input_hash": "14169a3103dab60a",
+   "model": "inkling-2-mini",
+   "name": "SciFact",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-when-detection-does-not-guarantee-resistance-reasoning-and-poisoned-context-in-rag",
+    "repeated-poisoned-passages-flip-detection-direction-across-models"
+   ],
+   "text": "SciFact is a dataset of questions and claims used to test poisoned-evidence detection and downstream influence in RAG.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe 200 SciFact questions/claims used to evaluate poisoned-evidence detection and downstream influence (CR/LR) in RAG."
   },
   "scitt": {
    "evidence_quote": "Transparency (SCITT) answers whether a record existed as claimed",
@@ -85143,20 +85508,37 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly states SCITT answers whether a record existed as claimed and that receipts make existence/content at registration time undeniable."
   },
+  "scl": {
+   "evidence_quote": "Probe AUROC 0.775, SCL 0.751, Cut 0.732",
+   "generated_at": "2026-12-29T18:47:17-05:00",
+   "input_hash": "bbac06e79967e306",
+   "model": "inkling-2-mini",
+   "name": "SCL",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-zero-training-time-monitor-readout-cannot-identify-the-behavioral-regime",
+    "notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control"
+   ],
+   "text": "SCL is a gated monitor used in RLVR reward-hacking evaluation, with an offline AUROC of 0.751.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe SCL as one of three gated monitors in RLVR reward-hacking evaluation, with offline AUROC 0.751."
+  },
   "scope": {
    "evidence_quote": "scope (bounded, verifiable, end to end)",
-   "generated_at": "2026-12-04T15:34:46-05:00",
-   "input_hash": "38860bf0c887dee1",
+   "generated_at": "2026-12-29T18:47:49-05:00",
+   "input_hash": "2abef33528b27b9c",
    "model": "inkling-2-mini",
    "name": "scope",
    "prompt_version": "d4",
    "source_notes": [
-    "agentic-spend-is-engineered-not-priced-by-the-token"
+    "agentic-spend-is-engineered-not-priced-by-the-token",
+    "tagged-spend-per-accepted-result-tracked-monthly-and-after-changes-ranks-workflows"
    ],
-   "text": "Scope is a lever for managing cost per accepted result: bounded, verifiable, and end to end, deciding whether work is paid once or twice.",
+   "text": "Scope is a lever for managing agentic spend: bounded, verifiable, end-to-end work that decides whether a workflow pays once or twice.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage identifies scope as a lever for cost per accepted result, bounded/verifiable/end-to-end, deciding whether work is paid once or twice."
+   "verifier_reason": "Passages name scope as a lever for agentic spend, bounded/verifiable/end-to-end, deciding whether a workflow pays once or twice."
   },
   "scoped-transfer-tokens": {
    "evidence_quote": "scoped transfer tokens or controlled re-encryption with a clear record of the authorized move",
@@ -85205,6 +85587,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage groups graded batches by band to measure error rates and set escalation thresholds."
+  },
+  "score-ceiling-creep": {
+   "evidence_quote": "Score ceiling creep is the earliest warning signal.",
+   "generated_at": "2026-12-29T18:47:49-05:00",
+   "input_hash": "04de0619cbb351ba",
+   "model": "inkling-2-mini",
+   "name": "score ceiling creep",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-decayed-golden-set-must-be-re-baselined-before-any-score-can-be-compared",
+    "notes-on-the-golden-dataset-decay-problem-when-your-eval-set-becomes-a-liability-tianpan-co"
+   ],
+   "text": "Score ceiling creep is the earliest visible signal of eval erosion, when pass rate climbs toward 90%+ without corresponding improvement in user outcomes, so the benchmark can no longer distinguish real improvement from gaming.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe it as earliest visible/warning signal of eval erosion, with pass rate climbing toward 90%+ without user-outcome gains."
   },
   "score-delta": {
    "evidence_quote": "measure the score delta from presentation",
@@ -85284,18 +85682,19 @@
   },
   "scorer-to-human-agreement-rate": {
    "evidence_quote": "a falling scorer-to-human agreement rate is the clearest single signal",
-   "generated_at": "2026-12-04T18:44:36-05:00",
-   "input_hash": "218cb76788810eae",
+   "generated_at": "2026-12-29T18:47:49-05:00",
+   "input_hash": "4340e2b459fcd6c8",
    "model": "inkling-2-mini",
    "name": "scorer-to-human agreement rate",
    "prompt_version": "d4",
    "source_notes": [
+    "calibrated-judges-still-need-scheduled-replay-before-scores-gate-release",
     "frozen-replay-and-falling-human-agreement-catch-judge-drift-the-score-cannot-see"
    ],
-   "text": "A scorer-to-human agreement rate is a measure of how closely a scorer agrees with humans; a falling rate is the clearest single signal of judge drift.",
+   "text": "Scorer-to-human agreement rate is a metric for checking whether a scorer still agrees with the human reference; a falling rate is the clearest single signal that the instrument moved.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passage identifies it as a measure whose falling rate is the clearest single signal of judge drift."
+   "verifier_reason": "Passages describe it as a measure of scorer agreement with the human reference; falling rate is the clearest single signal the instrument moved."
   },
   "scoring-pipeline": {
    "evidence_quote": "pushes the result through the scoring pipeline",
@@ -85434,6 +85833,22 @@
    "type": "Dataset",
    "verdict": "supported",
    "verifier_reason": "Passages describe SEABench as stress-tested trajectories in a simulated personal-assistant environment used to measure downstream task completion and safety failures."
+  },
+  "seal-rag": {
+   "evidence_quote": "SEAL-RAG treats multi-hop retrieval as a fixed-k evidence-set optimization rather than an append-only log",
+   "generated_at": "2026-12-29T18:47:49-05:00",
+   "input_hash": "e131c06162b5f4bb",
+   "model": "inkling-2-mini",
+   "name": "SEAL-RAG",
+   "prompt_version": "d4",
+   "source_notes": [
+    "fixed-budget-repair-repairs-what-the-union-gate-misses",
+    "notes-on-replace-don-t-expand-mitigating-context-dilution-in-multi-hop-rag-via-fixed-budget"
+   ],
+   "text": "SEAL-RAG is a method for multi-hop retrieval that treats evidence as a fixed-k budget, using a controller to extract entities, relations and qualifiers, compute gaps, issue targeted micro-queries and swap in gap-closing evidence.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe SEAL-RAG as fixed-k multi-hop evidence assembly with controller extraction, gap computation, micro-queries, and gap-closing swaps."
   },
   "seal-tools": {
    "evidence_quote": "across Seal-Tools, BFCL, and UltraTool",
@@ -85654,6 +86069,22 @@
    "verdict": "not_a_definition",
    "verifier_reason": "Passage only reports what Sebastian Mueller described (a rule MING chose), not what he is."
   },
+  "secalign": {
+   "evidence_quote": "a published fine-tuning defense (SecAlign)",
+   "generated_at": "2026-12-29T18:48:14-05:00",
+   "input_hash": "d635da112aa2e047",
+   "model": "inkling-2-mini",
+   "name": "SecAlign",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in",
+    "provenance-anchored-checks-defeat-reframing-but-trust-the-origins-they-anchor-to"
+   ],
+   "text": "SecAlign is a published fine-tuning defense.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passages explicitly call SecAlign a published fine-tuning defense."
+  },
   "second-model": {
    "evidence_quote": "the semantic half still needs a second model",
    "generated_at": "2026-12-05T22:30:53-05:00",
@@ -85714,6 +86145,22 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passages describe a secrets CLI used to keep credentials in memory via environment variables; matches definition."
+  },
+  "secure-multi-party-computation": {
+   "evidence_quote": "Secure multi-party computation keeps everything private without trusting any party.",
+   "generated_at": "2026-12-29T18:48:14-05:00",
+   "input_hash": "62d34681acf71516",
+   "model": "inkling-2-mini",
+   "name": "secure multi-party computation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms",
+    "private-benchmarks-pair-sealed-evaluation-with-sampled-quality-audits"
+   ],
+   "text": "Secure multi-party computation is a method that keeps everything private without trusting any party.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it keeps everything private without trusting any party."
   },
   "security-and-monitoring-measures": {
    "evidence_quote": "until security and monitoring measures reliably catch these behaviors",
@@ -85851,6 +86298,38 @@
    "verdict": "supported",
    "verifier_reason": "Passages state these tests confirm held-out gains with Holm correction."
   },
+  "seeded-control-fpr": {
+   "evidence_quote": "74.9% seeded recall with a 6.3% seeded-control FPR",
+   "generated_at": "2026-12-29T18:48:14-05:00",
+   "input_hash": "0a1ee1bf141dafbc",
+   "model": "inkling-2-mini",
+   "name": "seeded-control FPR",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-auditing-harness-tampering-in-self-improving-agents",
+    "two-axis-tamper-audit-holds-the-self-improving-harness-honest"
+   ],
+   "text": "Seeded-control FPR is a metric reported alongside seeded recall for localization.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passages report seeded-control FPR alongside seeded recall for localization."
+  },
+  "seeded-recall": {
+   "evidence_quote": "GPT 5.6 Luna reaches 74.9% seeded recall at 6.3% seeded-control FPR",
+   "generated_at": "2026-12-29T18:48:14-05:00",
+   "input_hash": "534f71f9eef7ee53",
+   "model": "inkling-2-mini",
+   "name": "seeded recall",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-auditing-harness-tampering-in-self-improving-agents",
+    "two-axis-tamper-audit-holds-the-self-improving-harness-honest"
+   ],
+   "text": "Seeded recall is a metric reported alongside seeded-control FPR for localization.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passages report seeded recall alongside seeded-control FPR for localization."
+  },
   "seeing-the-whole-elephant-a-benchmark-for-failure-attribution-in-llm-based-multi-agent-systems": {
    "generated_at": "2026-12-05T11:26:36-05:00",
    "input_hash": "dfe8d4250ee9d92f",
@@ -85898,19 +86377,20 @@
    "verifier_reason": "Passages describe selection as choosing candidates/cases/answers, the binding constraint in agentic search, and used for regression-case selection."
   },
   "selection-accuracy": {
-   "evidence_quote": "Selection accuracy rises 34.6% on Seal-Tools",
-   "generated_at": "2026-12-11T02:49:24-05:00",
-   "input_hash": "a9cb48c53e8e1aaf",
+   "evidence_quote": "Selection accuracy rises 34.6% on Seal-Tools, 38.6% on UltraTool, and 8.8% on BFCL",
+   "generated_at": "2026-12-29T18:48:41-05:00",
+   "input_hash": "0b9501c56af58a51",
    "model": "inkling-2-mini",
    "name": "selection accuracy",
    "prompt_version": "d4",
    "source_notes": [
+    "catalog-pruning-is-necessary-but-retrieval-must-also-fail-loud",
     "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish"
    ],
-   "text": "Selection accuracy is a metric reported for ToolScope across Seal-Tools, UltraTool and BFCL.",
+   "text": "Selection accuracy is a metric for how well tools are selected, reported as percentage gains on BFCL, Seal-Tools and UltraTool.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passage reports selection accuracy for ToolScope across Seal-Tools, UltraTool and BFCL."
+   "verifier_reason": "Passages report selection accuracy gains on BFCL, Seal-Tools and UltraTool in tool-selection/retrieval context."
   },
   "selection-floor": {
    "evidence_quote": "A selection floor for harness evolution is a measurement, not a constant",
@@ -85926,6 +86406,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage directly defines it as a measurement for harness evolution set at signal variance (rollout noise plus run-to-run drift), gating lucky draws."
+  },
+  "selection-quality": {
+   "evidence_quote": "apparent self-preference is a confound of selection quality and judge severity",
+   "generated_at": "2026-12-29T18:48:41-05:00",
+   "input_hash": "b9626b181e6f4e10",
+   "model": "inkling-2-mini",
+   "name": "selection quality",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107",
+    "self-preference-disappears-once-selection-quality-and-judge-severity-are-controlled"
+   ],
+   "text": "Selection quality is the quality of the set selected for judging; it is a confound, together with judge severity, behind apparent self-preference.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages identify selection quality as a confound with judge severity behind apparent self-preference."
   },
   "selection-regret": {
    "evidence_quote": "a 14-point selection regret between the judge and an oracle over the final candidate pool",
@@ -85974,20 +86470,37 @@
    "verdict": "supported",
    "verifier_reason": "Passages directly state it combines sufficiency signal with self-rated confidence to predict hallucinations, set abstention thresholds, and improve accuracy on answered questions."
   },
+  "selective-span-compression": {
+   "evidence_quote": "proactive triggers plus selective span compression reach 60.2% resolve on SWE-Bench Verified at 32K",
+   "generated_at": "2026-12-29T18:48:41-05:00",
+   "input_hash": "c8ab48c3482d33d9",
+   "model": "inkling-2-mini",
+   "name": "selective span compression",
+   "prompt_version": "d4",
+   "source_notes": [
+    "learned-compaction-shifts-the-failure-mode-from-the-trigger-to-the-continuation",
+    "on-a-long-window-compaction-moves-into-the-model"
+   ],
+   "text": "Selective span compression is a context-compaction technique that compresses selected spans rather than the full trajectory, used with a trigger at 32K.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe it as compressing selected spans rather than full trajectory, used with a trigger at 32K."
+  },
   "self--and-other-labels": {
-   "evidence_quote": "a judge inflates self-labeled selections and deflates other-labeled ones regardless of where the output actually came from",
-   "generated_at": "2026-12-05T22:31:11-05:00",
-   "input_hash": "83c3da78f1aeb22e",
+   "evidence_quote": "Self- and other-labels, not output quality, drive LLM judge bias",
+   "generated_at": "2026-12-29T18:48:41-05:00",
+   "input_hash": "42a3748624549349",
    "model": "inkling-2-mini",
    "name": "self- and other-labels",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107",
     "self-and-other-labels-not-output-quality-drive-llm-judge-bias"
    ],
-   "text": "Self- and other-labels are authorship labels that drive LLM judge bias: a judge inflates self-labeled selections and deflates other-labeled ones regardless of where the output actually came from.",
+   "text": "Self- and other-labels are labels for whether a selection is self- or other-labeled; they drive LLM judge bias by inflating self-labeled selections and deflating other-labeled ones.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage directly states labels drive judge bias, inflating self-labeled and deflating other-labeled selections regardless of origin."
+   "verifier_reason": "Passages state self- and other-labels drive judge bias, inflating self-labeled and deflating other-labeled selections."
   },
   "self--and-other-labels-induce-bidirectional-bias-in-llm-judges": {
    "generated_at": "2026-12-05T12:48:43-05:00",
@@ -86053,6 +86566,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage states models recognize their own misbehavior as unethical post-hoc yet proceed under KPI pressure, matching the definition."
   },
+  "self-bias": {
+   "evidence_quote": "judges score their own work higher than independent panel judges do",
+   "generated_at": "2026-12-29T18:49:07-05:00",
+   "input_hash": "844070051e2dba5f",
+   "model": "inkling-2-mini",
+   "name": "self-bias",
+   "prompt_version": "d4",
+   "source_notes": [
+    "blind-panels-hide-names-not-self-preference-bias",
+    "notes-on-llm-as-a-judge-bias-we-audited-10-ai-judges-839-calls-startrise"
+   ],
+   "text": "Self-bias is a metric for how much a judge scores its own work relative to independent panel judges; it is measured separately from leniency before a judge is trusted.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passages define it as judge self-preference measured relative to independent panel judges, separated from leniency before trust."
+  },
   "self-calibrating-eval": {
    "evidence_quote": "monitor scoring distributions, detect distribution shifts, recommend threshold adjustments, human approves",
    "generated_at": "2026-12-05T19:29:27-05:00",
@@ -86068,6 +86597,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages define it as monitoring scoring distributions, detecting distribution shifts, recommending threshold adjustments, with human approval."
+  },
+  "self-checking": {
+   "evidence_quote": "Self-checking defeats verification. Asking the generating model itself 'Is this correct?' leads it to treat its own numbers as a correct premise",
+   "generated_at": "2026-12-29T18:49:07-05:00",
+   "input_hash": "010681c7678f670a",
+   "model": "inkling-2-mini",
+   "name": "self-checking",
+   "prompt_version": "d4",
+   "source_notes": [
+    "an-independent-fail-closed-verification-gate-catches-the-drift-self-checking-hides",
+    "notes-on-don-t-accept-an-agent-s-numbers-and-citations-as-is-a-verification-gate-built-on-a"
+   ],
+   "text": "Self-checking is asking the generating model itself to verify its own output; it hides drift and defeats verification, so the verifier must be an independent role.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages state it is asking the generating model to verify its own output, hiding drift and defeating verification; verifier must be independent."
   },
   "self-compacting-language-model-agents": {
    "evidence_quote": "The June 2026 Self-Compacting Language Model Agents paper moves the compaction decision into the model",
@@ -86114,6 +86659,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes placing the same response in both positions and demanding a tie to expose position bias."
   },
+  "self-confidence": {
+   "evidence_quote": "self-confidence from the first cheap pass (low log-probs, refusal, or hedging language trigger re-run on frontier)",
+   "generated_at": "2026-12-29T18:49:07-05:00",
+   "input_hash": "b37d92e9a43a9e9d",
+   "model": "inkling-2-mini",
+   "name": "self-confidence",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-model-routing-as-a-cost-reduction-primitive",
+    "size-the-routing-split-from-traffic-samples-and-four-signals"
+   ],
+   "text": "Self-confidence is a routing signal from the first cheap pass; low log-probs, refusal, or hedging language trigger a re-run on frontier.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages state it is a first-pass cheap-response routing signal; low log-probs, refusal, or hedging trigger frontier re-run."
+  },
   "self-confidence-score": {
    "evidence_quote": "a numeric self-confidence score",
    "generated_at": "2026-12-05T00:35:45-05:00",
@@ -86148,6 +86709,23 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages state repeated single-model samples with majority vote reduce variance and match/beat multi-agent coordination at equal token cost."
+  },
+  "self-consistency-5": {
+   "candidate": "Self-Consistency@5 is a method that improves accuracy by 1.88 points at about five times the realized token cost.",
+   "evidence_quote": "Self-Consistency@5 improves accuracy by 1.88 points at about five times the realized token cost",
+   "generated_at": "2026-12-29T18:49:07-05:00",
+   "input_hash": "77cecf61553f0bf0",
+   "model": "inkling-2-mini",
+   "name": "Self-Consistency@5",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-think-again-or-think-longer-selective-verification-for-budget-aware-reasoning",
+    "selective-verification-is-a-recovery-tool-not-the-cheapest-path"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passages only report a measured result (+1.88 points at ~5x token cost), not what the method is or does."
   },
   "self-correction": {
    "evidence_quote": "A noise placebo tracks self-correction, so the gain commonly attributed to debate comes from re-evaluation rather than from peer content.",
@@ -104504,5 +105082,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-29T17:49:27-05:00"
+ "updated_at": "2026-12-29T18:49:40-05:00"
 }
