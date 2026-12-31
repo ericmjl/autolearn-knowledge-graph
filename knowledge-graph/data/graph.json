@@ -50593,6 +50593,56 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/retention-checks-run-on-the-harness-trajectory-not-the-task-stream.md"
+    },
+    {
+      "id": "raw-simhack-predicting-the-onset-of-detectable-reward-hacking-before-rl-training",
+      "type": "RawArticle",
+      "label": "SimHack: Predicting the onset of detectable reward hacking before RL training",
+      "title": "SimHack: Predicting the onset of detectable reward hacking before RL training",
+      "url": "https://arxiv.org/html/2610.28707",
+      "hash_sha256": "df7a6beb5814186c",
+      "fetched_at": "2026-12-31T14:00:54Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/simhack-predicting-the-onset-of-detectable-reward-hacking-before-rl-training.md",
+      "created_at": "2026-12-31T14:06:48Z"
+    },
+    {
+      "id": "notes-on-simhack-predicting-the-onset-of-detectable-reward-hacking-before-rl-training",
+      "type": "SourceNote",
+      "label": "Notes on: SimHack: Predicting the onset of detectable reward hacking before RL training",
+      "title": "Notes on: SimHack: Predicting the onset of detectable reward hacking before RL training",
+      "raw": "simhack-predicting-the-onset-of-detectable-reward-hacking-before-rl-training",
+      "url": "https://arxiv.org/html/2610.28707",
+      "created_at": "2026-12-31T14:01:34Z",
+      "updated_at": "2026-12-31T14:01:34Z",
+      "path": "source-notes/notes-on-simhack-predicting-the-onset-of-detectable-reward-hacking-before-rl-training.md"
+    },
+    {
+      "id": "predicting-reward-hacking-onset-before-training-turns-detection-into-recipe-selection",
+      "type": "EvergreenNote",
+      "label": "Predicting reward-hacking onset before training turns detection into recipe selection",
+      "title": "Predicting reward-hacking onset before training turns detection into recipe selection",
+      "slug": "predicting-reward-hacking-onset-before-training-turns-detection-into-recipe-selection",
+      "inputs": [
+        "notes-on-simhack-predicting-the-onset-of-detectable-reward-hacking-before-rl-training",
+        "trajectory-tracking-beats-score-watching-for-catching-reward-hacking"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2610.28707",
+        "https://arxiv.org/html/2606.04923v3",
+        "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2026-12-31T14:05:40Z",
+      "updated_at": "2026-12-31T14:05:40Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/predicting-reward-hacking-onset-before-training-turns-detection-into-recipe-selection.md"
     }
   ],
   "edges": [
@@ -77836,6 +77886,90 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-continual-agent-evals-separate-skill-gain-from-policy-drift-asihub",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-continual-agent-evals-separate-skill-gain-from-policy-drift-asihub",
+      "target": "tool-use",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-continual-agent-evals-separate-skill-gain-from-policy-drift-asihub",
+      "target": "agent-evals",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-continual-agent-evals-separate-skill-gain-from-policy-drift-asihub",
+      "target": "agent-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-drift-detection-in-production",
+      "target": "context-drift",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-long-horizon-task-reliability",
+      "target": "context-drift",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
+      "target": "context-drift",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-7-run-mad-baseline-on-duration-and-size-catches-silent-drift-that-exit-0-hides",
+      "target": "context-drift",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "long-running-agents-should-abort-and-salvage-not-retry-past-the-50-horizon",
+      "target": "context-drift",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "retention-checks-run-on-the-harness-trajectory-not-the-task-stream",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "retention-checks-run-on-the-harness-trajectory-not-the-task-stream",
+      "target": "agent-evals",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "retention-checks-run-on-the-harness-trajectory-not-the-task-stream",
+      "target": "context-drift",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -81359,6 +81493,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts",
       "target": "raw-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-simhack-predicting-the-onset-of-detectable-reward-hacking-before-rl-training",
+      "target": "raw-simhack-predicting-the-onset-of-detectable-reward-hacking-before-rl-training"
     },
     {
       "type": "SUMMARIZES",
@@ -89968,6 +90107,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "predicting-reward-hacking-onset-before-training-turns-detection-into-recipe-selection",
+      "target": "notes-on-simhack-predicting-the-onset-of-detectable-reward-hacking-before-rl-training"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "predicting-reward-hacking-onset-before-training-turns-detection-into-recipe-selection",
+      "target": "trajectory-tracking-beats-score-watching-for-catching-reward-hacking"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "prefill-stage-signals-attribute-failure-before-the-model-writes-it",
       "target": "notes-on-masprism-lightweight-failure-attribution-for-multi-agent-systems-using-prefill-stage"
     },
@@ -93730,85 +93879,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-continual-agent-evals-separate-skill-gain-from-policy-drift-asihub",
-      "target": "tool-calls",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-continual-agent-evals-separate-skill-gain-from-policy-drift-asihub",
-      "target": "tool-use",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-continual-agent-evals-separate-skill-gain-from-policy-drift-asihub",
-      "target": "agent-evals",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-continual-agent-evals-separate-skill-gain-from-policy-drift-asihub",
-      "target": "agent-evaluation",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-drift-detection-in-production",
-      "target": "context-drift",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-long-horizon-task-reliability",
-      "target": "context-drift",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
-      "target": "context-drift",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-7-run-mad-baseline-on-duration-and-size-catches-silent-drift-that-exit-0-hides",
-      "target": "context-drift",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "long-running-agents-should-abort-and-salvage-not-retry-past-the-50-horizon",
-      "target": "context-drift",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "retention-checks-run-on-the-harness-trajectory-not-the-task-stream",
-      "target": "tool-calls",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "retention-checks-run-on-the-harness-trajectory-not-the-task-stream",
-      "target": "agent-evals",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "retention-checks-run-on-the-harness-trajectory-not-the-task-stream",
-      "target": "context-drift",
+      "source": "predicting-reward-hacking-onset-before-training-turns-detection-into-recipe-selection",
+      "target": "design-time",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

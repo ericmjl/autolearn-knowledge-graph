@@ -234,6 +234,7 @@
 - [[notes-on-monitoring-models-in-production-data-drift-and-concept|Monitoring Models in Production — Data Drift and Concept…]]
 - [[notes-on-ai-coding-agents-need-independent-verification-gates-not-just-wider-scope|AI coding agents need independent verification gates, not just wider scope]]
 - [[notes-on-six-systems-making-the-agent-harness-a-trainable-artifact|Six Systems Making the Agent Harness a Trainable Artifact]]
+- [[notes-on-simhack-predicting-the-onset-of-detectable-reward-hacking-before-rl-training|SimHack: Predicting the onset of detectable reward hacking before RL training]]
 
 ## Notes
 
@@ -488,6 +489,7 @@
 - [[the-measured-failure-rate-sizes-the-clean-run-count-that-proves-a-fix|The measured failure rate sizes the clean-run count that proves a fix]]
 - [[a-held-out-gate-is-a-hard-non-regression-constraint-not-a-tolerance-band|A held-out gate is a hard non-regression constraint, not a tolerance band]]
 - [[retention-checks-run-on-the-harness-trajectory-not-the-task-stream|Retention checks run on the harness trajectory, not the task stream]]
+- [[predicting-reward-hacking-onset-before-training-turns-detection-into-recipe-selection|Predicting reward-hacking onset before training turns detection into recipe selection]]
 
 ## Open questions
 
