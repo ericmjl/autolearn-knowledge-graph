@@ -1,0 +1,126 @@
+{
+ "note": "agent-level-d-study-sizing-moves-the-variance-unit-from-a-call-to-a-trajectory",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "443bc005278545c2",
+ "extracted_at": "2026-12-31T15:11:27-05:00",
+ "prompt_tokens": 1446,
+ "completion_tokens": 3523,
+ "reasoning_tokens": 2734,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 206.3,
+ "completion_tokens_all": 15523,
+ "entities": [
+  {
+   "name": "ToolBench",
+   "type": "Dataset",
+   "quote": "pre-computed ToolBench trajectories are parsed into records"
+  },
+  {
+   "name": "logit-scale GLMM",
+   "type": "Method",
+   "quote": "fit with a logit-scale GLMM"
+  },
+  {
+   "name": "Decision Study",
+   "type": "Method",
+   "quote": "a Decision Study forecasts how many tasks, skills, and judges a benchmark needs"
+  },
+  {
+   "name": "judge drift",
+   "type": "Concept",
+   "quote": "A benchmark too small to resolve a judge effect will miss judge drift"
+  },
+  {
+   "name": "dependability Phi",
+   "type": "Metric",
+   "quote": "output as dependability Phi against number of tasks"
+  },
+  {
+   "name": "95% credible intervals",
+   "type": "Metric",
+   "quote": "check the 95% credible intervals on the variance components"
+  },
+  {
+   "name": "crossed-random-effects model",
+   "type": "Method",
+   "quote": "where a crossed-random-effects model splits one score"
+  },
+  {
+   "name": "agentic-gtheory",
+   "type": "Tool",
+   "quote": "In the agentic-gtheory source"
+  },
+  {
+   "name": "variance components",
+   "type": "Concept",
+   "quote": "the variance components are Model, Task, Skill, and Judge facets"
+  }
+ ],
+ "relations": [
+  {
+   "source": "agentic-gtheory",
+   "relation": "uses",
+   "target": "logit-scale GLMM",
+   "quote": "In the agentic-gtheory source, pre-computed ToolBench trajectories are parsed into records and fit with a logit-scale GLMM",
+   "verifier": "supported",
+   "verifier_reason": "Quote says agentic-gtheory records are fit with a logit-scale GLMM.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "agentic-gtheory",
+   "relation": "uses",
+   "target": "ToolBench",
+   "quote": "In the agentic-gtheory source, pre-computed ToolBench trajectories are parsed into records",
+   "verifier": "supported",
+   "verifier_reason": "Quote says agentic-gtheory parses pre-computed ToolBench trajectories.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "variance components",
+   "relation": "measured_by",
+   "target": "95% credible intervals",
+   "quote": "check the 95% credible intervals on the variance components",
+   "verifier": "supported",
+   "verifier_reason": "Quote says to check 95% credible intervals on the variance components."
+  },
+  {
+   "source": "Decision Study",
+   "relation": "depends_on",
+   "target": "variance components",
+   "quote": "the variance components are Model, Task, Skill, and Judge facets. Once the facets are named, a Decision Study forecasts",
+   "verifier": "supported",
+   "verifier_reason": "Decision Study forecasts only after variance components/facets are named."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "logit-scale GLMM",
+   "relation": "uses",
+   "target": "ToolBench",
+   "quote": "pre-computed ToolBench trajectories are parsed into records and fit with a logit-scale GLMM",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions ToolBench trajectories and GLMM but does not assert GLMM uses ToolBench."
+  },
+  {
+   "source": "Decision Study",
+   "relation": "measured_by",
+   "target": "dependability Phi",
+   "quote": "a Decision Study forecasts how many tasks, skills, and judges a benchmark needs to reach a target dependability, output as dependability Phi against number of tasks",
+   "verifier": "co_mention",
+   "verifier_reason": "Decision Study outputs dependability Phi; it is not measured by it."
+  }
+ ]
+}

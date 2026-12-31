@@ -9693,6 +9693,87 @@
   "how": "alias"
  },
  {
+  "note": "agent-level-d-study-sizing-moves-the-variance-unit-from-a-call-to-a-trajectory",
+  "kind": "evergreen",
+  "surface": "ToolBench",
+  "type": "Dataset",
+  "quote": "pre-computed ToolBench trajectories are parsed into records",
+  "id": "toolbench",
+  "how": "new"
+ },
+ {
+  "note": "agent-level-d-study-sizing-moves-the-variance-unit-from-a-call-to-a-trajectory",
+  "kind": "evergreen",
+  "surface": "logit-scale GLMM",
+  "type": "Method",
+  "quote": "fit with a logit-scale GLMM",
+  "id": "logit-scale-glmm",
+  "how": "new"
+ },
+ {
+  "note": "agent-level-d-study-sizing-moves-the-variance-unit-from-a-call-to-a-trajectory",
+  "kind": "evergreen",
+  "surface": "Decision Study",
+  "type": "Method",
+  "quote": "a Decision Study forecasts how many tasks, skills, and judges a benchmark needs",
+  "id": "decision-study",
+  "how": "new"
+ },
+ {
+  "note": "agent-level-d-study-sizing-moves-the-variance-unit-from-a-call-to-a-trajectory",
+  "kind": "evergreen",
+  "surface": "judge drift",
+  "type": "Concept",
+  "quote": "A benchmark too small to resolve a judge effect will miss judge drift",
+  "id": "judge-drift",
+  "how": "alias"
+ },
+ {
+  "note": "agent-level-d-study-sizing-moves-the-variance-unit-from-a-call-to-a-trajectory",
+  "kind": "evergreen",
+  "surface": "dependability Phi",
+  "type": "Metric",
+  "quote": "output as dependability Phi against number of tasks",
+  "id": "dependability-phi",
+  "how": "new"
+ },
+ {
+  "note": "agent-level-d-study-sizing-moves-the-variance-unit-from-a-call-to-a-trajectory",
+  "kind": "evergreen",
+  "surface": "95% credible intervals",
+  "type": "Metric",
+  "quote": "check the 95% credible intervals on the variance components",
+  "id": "95-credible-intervals",
+  "how": "new"
+ },
+ {
+  "note": "agent-level-d-study-sizing-moves-the-variance-unit-from-a-call-to-a-trajectory",
+  "kind": "evergreen",
+  "surface": "crossed-random-effects model",
+  "type": "Method",
+  "quote": "where a crossed-random-effects model splits one score",
+  "id": "crossed-random-effects-model",
+  "how": "new"
+ },
+ {
+  "note": "agent-level-d-study-sizing-moves-the-variance-unit-from-a-call-to-a-trajectory",
+  "kind": "evergreen",
+  "surface": "agentic-gtheory",
+  "type": "Tool",
+  "quote": "In the agentic-gtheory source",
+  "id": "agentic-gtheory",
+  "how": "new"
+ },
+ {
+  "note": "agent-level-d-study-sizing-moves-the-variance-unit-from-a-call-to-a-trajectory",
+  "kind": "evergreen",
+  "surface": "variance components",
+  "type": "Concept",
+  "quote": "the variance components are Model, Task, Skill, and Judge facets",
+  "id": "variance-components",
+  "how": "new"
+ },
+ {
   "note": "agent-observability-is-a-lifecycle-not-a-dashboard",
   "kind": "evergreen",
   "surface": "Agent observability",
@@ -30498,7 +30579,7 @@
   "type": "Concept",
   "quote": "Pre-model fail-closed controls and provenance verification stop poisoned content at the gate",
   "id": "fail-closed-controls",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "fail-closed-controls-stop-poison-before-the-model-output-monitoring-catches-it-after",
@@ -30507,7 +30588,7 @@
   "type": "Concept",
   "quote": "Only output monitoring catches this.",
   "id": "output-monitoring",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "fail-closed-controls-stop-poison-before-the-model-output-monitoring-catches-it-after",
@@ -30516,7 +30597,7 @@
   "type": "Method",
   "quote": "Retrieval audit logging writes an append-only, chain-hashed entry per request",
   "id": "retrieval-audit-logging",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "fail-closed-controls-stop-poison-before-the-model-output-monitoring-catches-it-after",
@@ -30534,7 +30615,7 @@
   "type": "Tool",
   "quote": "an automated red team pass (DiscoveR) covers the six RAG attack categories",
   "id": "discover",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "fail-closed-controls-stop-poison-before-the-model-output-monitoring-catches-it-after",
@@ -30552,7 +30633,7 @@
   "type": "Metric",
   "quote": "flagging a consistency score below the tuned threshold (~0.45)",
   "id": "consistency-score",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "fail-closed-controls-stop-poison-before-the-model-output-monitoring-catches-it-after",
@@ -30561,7 +30642,7 @@
   "type": "Metric",
   "quote": "alerting when the mean drift exceeds 0.25 over a rolling window",
   "id": "mean-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "fail-closed-controls-stop-poison-before-the-model-output-monitoring-catches-it-after",
@@ -83664,6 +83745,96 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-github-regulusv-agentic-gtheory",
+  "kind": "source-note",
+  "surface": "agentic-gtheory",
+  "type": "Tool",
+  "quote": "The agentic-gtheory repo decomposes agent benchmark score variance using Generalizability Theory",
+  "id": "agentic-gtheory",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-regulusv-agentic-gtheory",
+  "kind": "source-note",
+  "surface": "Generalizability Theory",
+  "type": "Concept",
+  "quote": "The agentic-gtheory repo decomposes agent benchmark score variance using Generalizability Theory",
+  "id": "generalizability-theory",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-regulusv-agentic-gtheory",
+  "kind": "source-note",
+  "surface": "Decision Study",
+  "type": "Method",
+  "quote": "forecasts benchmark size via a Decision Study",
+  "id": "decision-study",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-regulusv-agentic-gtheory",
+  "kind": "source-note",
+  "surface": "ToolBench",
+  "type": "Dataset",
+  "quote": "Reproduction data comes from the ToolBench repo's Google Drive",
+  "id": "toolbench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-regulusv-agentic-gtheory",
+  "kind": "source-note",
+  "surface": "GLMM",
+  "type": "Method",
+  "quote": "The GLMM reads variance components on the logit scale",
+  "id": "glmm",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-regulusv-agentic-gtheory",
+  "kind": "source-note",
+  "surface": "ANOVA-EMS",
+  "type": "Method",
+  "quote": "ANOVA-EMS is an outcome-as-continuous baseline the paper critiques",
+  "id": "anova-ems",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-regulusv-agentic-gtheory",
+  "kind": "source-note",
+  "surface": "NUTS",
+  "type": "Method",
+  "quote": "NUTS sampling dominates the runtime",
+  "id": "nuts",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-regulusv-agentic-gtheory",
+  "kind": "source-note",
+  "surface": "dependability Phi",
+  "type": "Metric",
+  "quote": "a Decision Study (D-Study) runs dependability Phi versus number of tasks",
+  "id": "dependability-phi",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-regulusv-agentic-gtheory",
+  "kind": "source-note",
+  "surface": "scripts/run_all.sh",
+  "type": "Tool",
+  "quote": "scripts/run_all.sh reproduces the full pipeline end-to-end on synthetic data",
+  "id": "scripts-run_all.sh",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-regulusv-agentic-gtheory",
+  "kind": "source-note",
+  "surface": "dfs",
+  "type": "Method",
+  "quote": "real.method_filter keeps a single inference method (default dfs)",
+  "id": "dfs",
+  "how": "new"
+ },
+ {
   "note": "notes-on-github-runelabai-linear-probe-transfer-code-verified-metrics-and-pre-registration-records",
   "kind": "source-note",
   "surface": "Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer",
@@ -117177,7 +117348,7 @@
   "type": "Organization",
   "quote": "Notes on: RAG Security in Production | Mirror Academy",
   "id": "mirror-academy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-rag-security-in-production-mirror-academy",
@@ -117195,7 +117366,7 @@
   "type": "Concept",
   "quote": "needs three capabilities beyond build-time design: continuous output monitoring",
   "id": "continuous-output-monitoring",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-rag-security-in-production-mirror-academy",
@@ -117213,7 +117384,7 @@
   "type": "Concept",
   "quote": "structured red teaming, and an incident response plan",
   "id": "incident-response-plan",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-rag-security-in-production-mirror-academy",
@@ -117249,7 +117420,7 @@
   "type": "Method",
   "quote": "SBOM maintenance keeps the AI bill of materials current against CVEs",
   "id": "sbom-maintenance",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-rag-security-in-production-mirror-academy",
@@ -117258,7 +117429,7 @@
   "type": "Concept",
   "quote": "an incident response playbook walks through detection, scoping, isolation, evidence preservation, and recovery",
   "id": "incident-response-playbook",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-rag-security-in-production-mirror-academy",
@@ -117267,7 +117438,7 @@
   "type": "Concept",
   "quote": "Access control cannot catch a poisoned RAG system.",
   "id": "poisoned-rag-system",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-rag-security-in-production-mirror-academy",
@@ -117294,7 +117465,7 @@
   "type": "Metric",
   "quote": "Output monitoring scans chunks for instruction patterns and semantic consistency.",
   "id": "semantic-consistency",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-rag-security-in-production-mirror-academy",
@@ -117303,7 +117474,7 @@
   "type": "Concept",
   "quote": "Retrieval audit logs must be append-only and chain-hashed.",
   "id": "retrieval-audit-logging",
-  "how": "auto-merge string=0.90 cos=0.95"
+  "how": "alias"
  },
  {
   "note": "notes-on-rag-security-in-production-mirror-academy",
@@ -117330,7 +117501,7 @@
   "type": "Tool",
   "quote": "check all components against the NVD CVE database weekly",
   "id": "nvd-cve-database",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-rag-security-in-production-mirror-academy",
@@ -117339,7 +117510,7 @@
   "type": "Concept",
   "quote": "DiscoveR automates RAG red teaming.",
   "id": "rag-red-teaming",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-rag-security-in-production-mirror-academy",
@@ -117348,7 +117519,7 @@
   "type": "Concept",
   "quote": "**Incident response has five phases.**",
   "id": "incident-response",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-rag-security-in-production-mirror-academy",
@@ -117366,7 +117537,7 @@
   "type": "Concept",
   "quote": "Scoping identifies affected collections and the first appearance of anomalies in audit logs",
   "id": "scoping",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-rag-security-in-production-mirror-academy",
@@ -117384,7 +117555,7 @@
   "type": "Concept",
   "quote": "Detection, scoping, isolation, evidence preservation, and recovery.",
   "id": "evidence-preservation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-rag-security-in-production-mirror-academy",

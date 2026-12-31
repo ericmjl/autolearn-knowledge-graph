@@ -70919,6 +70919,90 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "toolbench": {
+   "name": "ToolBench",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "logit-scale-glmm": {
+   "name": "logit-scale GLMM",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "decision-study": {
+   "name": "Decision Study",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dependability-phi": {
+   "name": "dependability Phi",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "95-credible-intervals": {
+   "name": "95% credible intervals",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "crossed-random-effects-model": {
+   "name": "crossed-random-effects model",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agentic-gtheory": {
+   "name": "agentic-gtheory",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "variance-components": {
+   "name": "variance components",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "generalizability-theory": {
+   "name": "Generalizability Theory",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "glmm": {
+   "name": "GLMM",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "anova-ems": {
+   "name": "ANOVA-EMS",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "nuts": {
+   "name": "NUTS",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "scripts-run_all.sh": {
+   "name": "scripts/run_all.sh",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dfs": {
+   "name": "dfs",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -110924,6 +111008,46 @@
    "string": 0.81,
    "cosine": 0.69,
    "note": "notes-on-rag-security-in-production-mirror-academy",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "ToolBench",
+   "b": "TELBench",
+   "b_id": "telbench",
+   "string": 0.824,
+   "cosine": 0.813,
+   "note": "agent-level-d-study-sizing-moves-the-variance-unit-from-a-call-to-a-trajectory",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "crossed-random-effects model",
+   "b": "crossed-random-effects linear mixed model",
+   "b_id": "crossed-random-effects-linear-mixed-model",
+   "string": 0.812,
+   "cosine": 0.916,
+   "note": "agent-level-d-study-sizing-moves-the-variance-unit-from-a-call-to-a-trajectory",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "GLMM",
+   "b": "GLM",
+   "b_id": "glm",
+   "string": 0.857,
+   "cosine": 0.868,
+   "note": "notes-on-github-regulusv-agentic-gtheory",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "NUTS",
+   "b": "Onus",
+   "b_id": "onus",
+   "string": 0.75,
+   "cosine": 0.611,
+   "note": "notes-on-github-regulusv-agentic-gtheory",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

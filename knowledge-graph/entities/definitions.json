@@ -2015,6 +2015,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages use 95% CI to report uncertainty around measured effects like task-time changes and benchmark gains."
   },
+  "95-credible-intervals": {
+   "evidence_quote": "check the 95% credible intervals on the variance components",
+   "generated_at": "2026-12-31T15:46:34-05:00",
+   "input_hash": "cb0c6aba4b8a1d14",
+   "model": "inkling-2-mini",
+   "name": "95% credible intervals",
+   "prompt_version": "d4",
+   "source_notes": [
+    "agent-level-d-study-sizing-moves-the-variance-unit-from-a-call-to-a-trajectory"
+   ],
+   "text": "95% credible intervals are intervals on variance components used to check whether a benchmark design is trustworthy.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage says to check 95% credible intervals on the variance components before trusting the benchmark design."
+  },
   "95-score": {
    "evidence_quote": "A 95% score on a 500-item binary set has a standard error near one point.",
    "generated_at": "2026-12-29T23:42:00-05:00",
@@ -3024,18 +3039,20 @@
    "verifier_reason": "Passage states classification, owner, permitted roles and tenants travel with every chunk and are enforced at retrieval time."
   },
   "access-controls": {
-   "generated_at": "2026-12-05T01:33:32-05:00",
-   "input_hash": "91ca4b6d32a36cfb",
+   "evidence_quote": "A poisoned RAG system passes every access control check",
+   "generated_at": "2026-12-31T15:45:54-05:00",
+   "input_hash": "1795ba8b90ea8e53",
    "model": "inkling-2-mini",
    "name": "access controls",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-detecting-and-preventing-distillation-attacks"
+    "notes-on-detecting-and-preventing-distillation-attacks",
+    "notes-on-rag-security-in-production-mirror-academy"
    ],
-   "text": "",
+   "text": "Access controls are checks in server-side defenses that verify a user is authorized, the collection is correct, and the query is valid; they do not catch a poisoned RAG system.",
    "type": "Method",
-   "verdict": "no_evidence",
-   "verifier_reason": "generator: passages do not say what the entity is"
+   "verdict": "supported",
+   "verifier_reason": "Passages describe access controls as server-side defense checks verifying authorization, collection correctness, and query validity, and note they miss poisoned RAG systems."
   },
   "access-or-reinforcement": {
    "evidence_quote": "access or reinforcement resets the clock",
@@ -6663,6 +6680,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage defines it as a BFCL V4 function-calling evaluation checking correct output across input-format variations."
   },
+  "agentic-gtheory": {
+   "evidence_quote": "The agentic-gtheory repo decomposes agent benchmark score variance using Generalizability Theory",
+   "generated_at": "2026-12-31T15:45:54-05:00",
+   "input_hash": "04a4be98fc6c3630",
+   "model": "inkling-2-mini",
+   "name": "agentic-gtheory",
+   "prompt_version": "d4",
+   "source_notes": [
+    "agent-level-d-study-sizing-moves-the-variance-unit-from-a-call-to-a-trajectory",
+    "notes-on-github-regulusv-agentic-gtheory"
+   ],
+   "text": "agentic-gtheory is a repo that decomposes agent benchmark score variance using Generalizability Theory and forecasts benchmark size via a Decision Study.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passages explicitly state the repo decomposes agent benchmark score variance using Generalizability Theory and forecasts benchmark size via a Decision Study."
+  },
   "agentic-harness-engineering": {
    "evidence_quote": "an observability-driven framework that evolves coding-agent harnesses automatically",
    "generated_at": "2026-12-10T21:48:57-05:00",
@@ -10100,6 +10133,21 @@
    "type": "Method",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "anova-ems": {
+   "evidence_quote": "ANOVA-EMS is an outcome-as-continuous baseline the paper critiques",
+   "generated_at": "2026-12-31T15:46:54-05:00",
+   "input_hash": "86209742bc06a4b6",
+   "model": "inkling-2-mini",
+   "name": "ANOVA-EMS",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-regulusv-agentic-gtheory"
+   ],
+   "text": "ANOVA-EMS is an outcome-as-continuous baseline that the paper critiques, used only for the per-domain Figure 1.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it is an outcome-as-continuous baseline critiqued by the paper, used only for per-domain Figure 1."
   },
   "answer-accuracy": {
    "evidence_quote": "blocked-fabrication counts must be reported separately from answer accuracy",
@@ -25295,6 +25343,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage uses it as a scored measure with alerts on statistically clear drops alongside task accuracy."
   },
+  "check-point-research": {
+   "generated_at": "2026-12-31T15:46:54-05:00",
+   "input_hash": "1f66ec028334fcc1",
+   "model": "inkling-2-mini",
+   "name": "Check Point Research",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-mcp-trust-boundary-test-card"
+   ],
+   "text": "",
+   "type": "Organization",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "check-then-repair-loop": {
    "evidence_quote": "Iteration is a check-then-repair loop with cumulative preservation, not disappearance of the latest symptom.",
    "generated_at": "2026-12-10T11:49:50-05:00",
@@ -29759,6 +29821,20 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "comment-and-control-disclosure": {
+   "generated_at": "2026-12-31T15:46:54-05:00",
+   "input_hash": "8423a0edead260ed",
+   "model": "inkling-2-mini",
+   "name": "Comment and Control disclosure",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-mcp-trust-boundary-test-card"
+   ],
+   "text": "",
+   "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "commit-triggered-suites": {
    "evidence_quote": "commit-triggered suites of 50-100 tests gate a pull request against deliberate regressions",
    "generated_at": "2026-12-30T12:46:33-05:00",
@@ -32871,6 +32947,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly defines it as the same verdict across independent runs, reported per difficulty stratum."
   },
+  "consistency-score": {
+   "evidence_quote": "scores the semantic consistency between the retrieved context and the generated response, flagging a consistency score below the tuned threshold (~0.45)",
+   "generated_at": "2026-12-31T15:46:54-05:00",
+   "input_hash": "6928821d377956e3",
+   "model": "inkling-2-mini",
+   "name": "consistency score",
+   "prompt_version": "d4",
+   "source_notes": [
+    "fail-closed-controls-stop-poison-before-the-model-output-monitoring-catches-it-after"
+   ],
+   "text": "A consistency score measures the semantic consistency between the retrieved context and the generated response, and is flagged when it falls below the tuned threshold (~0.45).",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage says it scores semantic consistency between retrieved context and generated response, flagged below ~0.45."
+  },
   "constraint-adherence": {
    "evidence_quote": "Score constraint adherence across turns against the original brief",
    "generated_at": "2026-12-30T13:47:30-05:00",
@@ -34829,6 +34920,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states it judges a slice of live traffic rather than 100% of requests, trading full coverage for affordability."
+  },
+  "continuous-output-monitoring": {
+   "evidence_quote": "Output monitoring watches every retrieval and generation event for poisoning, drift, and policy violations",
+   "generated_at": "2026-12-31T15:47:12-05:00",
+   "input_hash": "8419a3ca05a71934",
+   "model": "inkling-2-mini",
+   "name": "continuous output monitoring",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-rag-security-in-production-mirror-academy"
+   ],
+   "text": "Continuous output monitoring is a capability for production RAG systems that watches every retrieval and generation event for poisoning, drift, and policy violations.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it is a production RAG capability that watches every retrieval and generation event for poisoning, drift, and policy violations."
   },
   "continuous-production-signals": {
    "evidence_quote": "three continuous production signals carry the detection gain",
@@ -38666,6 +38772,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states the model splits the score into item, prompt, temperature, judge, and replication components."
   },
+  "crossed-random-effects-model": {
+   "evidence_quote": "a crossed-random-effects model splits one score into item, prompt, temperature, judge, and replication components",
+   "generated_at": "2026-12-31T15:47:12-05:00",
+   "input_hash": "2a34de4e4679623d",
+   "model": "inkling-2-mini",
+   "name": "crossed-random-effects model",
+   "prompt_version": "d4",
+   "source_notes": [
+    "agent-level-d-study-sizing-moves-the-variance-unit-from-a-call-to-a-trajectory"
+   ],
+   "text": "A crossed-random-effects model splits one score into item, prompt, temperature, judge, and replication components.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states the model splits one score into item, prompt, temperature, judge, and replication components."
+  },
   "crossover-arithmetic": {
    "evidence_quote": "price consequence with crossover arithmetic from public benchmark data",
    "generated_at": "2026-12-04T20:11:34-05:00",
@@ -40822,6 +40943,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages state it preserves identity, route, classification, policy version, outcome, and timestamp, enabling retrieval of the actual decision rather than inference from telemetry."
+  },
+  "decision-study": {
+   "evidence_quote": "a Decision Study forecasts how many tasks, skills, and judges a benchmark needs",
+   "generated_at": "2026-12-31T15:45:54-05:00",
+   "input_hash": "81787ec2710cb50e",
+   "model": "inkling-2-mini",
+   "name": "Decision Study",
+   "prompt_version": "d4",
+   "source_notes": [
+    "agent-level-d-study-sizing-moves-the-variance-unit-from-a-call-to-a-trajectory",
+    "notes-on-github-regulusv-agentic-gtheory"
+   ],
+   "text": "A Decision Study forecasts how many tasks, skills, and judges a benchmark needs to reach a target dependability, output as dependability Phi against number of tasks.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages state a Decision Study forecasts how many tasks, skills, and judges a benchmark needs to reach target dependability, output as dependability Phi versus number of tasks."
   },
   "decision-weighted-knowledge-graph": {
    "evidence_quote": "a graph whose edge weights encode the three-action signal, with recoverable missing variables injected as placeholder nodes",
@@ -42983,6 +43120,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage states Dep-Aug uses fixed Top-5 similarity-ranked context, which can inject noise and sometimes lower pAcc below Plain LLM."
   },
+  "dependability-phi": {
+   "evidence_quote": "output as dependability Phi against number of tasks",
+   "generated_at": "2026-12-31T15:45:54-05:00",
+   "input_hash": "72c551cfa672d272",
+   "model": "inkling-2-mini",
+   "name": "dependability Phi",
+   "prompt_version": "d4",
+   "source_notes": [
+    "agent-level-d-study-sizing-moves-the-variance-unit-from-a-call-to-a-trajectory",
+    "notes-on-github-regulusv-agentic-gtheory"
+   ],
+   "text": "Dependability Phi is the dependability measure output against number of tasks in a Decision Study.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe dependability Phi as the measure output versus number of tasks in a Decision Study."
+  },
   "dependable-execution": {
    "evidence_quote": "dependable execution calls for the pass^k perspective",
    "generated_at": "2026-12-30T17:43:57-05:00",
@@ -44444,6 +44597,20 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "dfs": {
+   "generated_at": "2026-12-31T15:47:12-05:00",
+   "input_hash": "76a00357bcd5505c",
+   "model": "inkling-2-mini",
+   "name": "dfs",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-regulusv-agentic-gtheory"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "dgm": {
    "generated_at": "2026-12-28T14:46:37-05:00",
    "input_hash": "2b2b1ffd6c297f4a",
@@ -45287,6 +45454,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states the guard classifier feeds a discounted reward-to-go penalizing early concessions enabling a later jailbreak."
+  },
+  "discover": {
+   "evidence_quote": "DiscoveR automates RAG red teaming",
+   "generated_at": "2026-12-31T15:46:13-05:00",
+   "input_hash": "0786ccb2159ff66d",
+   "model": "inkling-2-mini",
+   "name": "DiscoveR",
+   "prompt_version": "d4",
+   "source_notes": [
+    "fail-closed-controls-stop-poison-before-the-model-output-monitoring-catches-it-after",
+    "notes-on-rag-security-in-production-mirror-academy"
+   ],
+   "text": "DiscoveR is a tool that automates RAG red teaming, running an automated pass across six RAG attack categories in under 10 minutes before deployments that change the vector store, embedding model, retrieval config, LLM, or access control rules.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passages state DiscoveR automates RAG red teaming, covers six attack categories, and runs under 10 minutes before relevant deployments."
   },
   "discoverability": {
    "evidence_quote": "discoverability of a bias tracks its odds ratio",
@@ -53401,6 +53584,20 @@
    "verdict": "supported",
    "verifier_reason": "Passages report evidence precision as a metric comparing SEAL-RAG against Self-RAG, Adaptive-k and CRAG."
   },
+  "evidence-preservation": {
+   "generated_at": "2026-12-31T15:47:12-05:00",
+   "input_hash": "e06adb330a8bea82",
+   "model": "inkling-2-mini",
+   "name": "evidence preservation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-rag-security-in-production-mirror-academy"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "evidence-receipt": {
    "evidence_quote": "the runner writes the receipt with the command, exit code, counts, and whether the run was after the final edit",
    "generated_at": "2026-12-30T18:41:46-05:00",
@@ -56058,6 +56255,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages define it as a property where failures return errors, nothing, or fresh responses instead of memory answers, stale content, or bad documents."
+  },
+  "fail-closed-controls": {
+   "evidence_quote": "Pre-model fail-closed controls and provenance verification stop poisoned content at the gate",
+   "generated_at": "2026-12-31T15:47:24-05:00",
+   "input_hash": "ba986ee3388b5104",
+   "model": "inkling-2-mini",
+   "name": "fail-closed controls",
+   "prompt_version": "d4",
+   "source_notes": [
+    "fail-closed-controls-stop-poison-before-the-model-output-monitoring-catches-it-after"
+   ],
+   "text": "Fail-closed controls are pre-model controls that stop poisoned content at the gate.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states pre-model fail-closed controls stop poisoned content at the gate."
   },
   "fail-closed-coverage-checks": {
    "generated_at": "2026-12-30T22:49:32-05:00",
@@ -65935,6 +66147,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "generalizability-theory": {
+   "evidence_quote": "The agentic-gtheory repo decomposes agent benchmark score variance using Generalizability Theory",
+   "generated_at": "2026-12-31T15:47:24-05:00",
+   "input_hash": "a1fbbf16fbb74fe9",
+   "model": "inkling-2-mini",
+   "name": "Generalizability Theory",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-regulusv-agentic-gtheory"
+   ],
+   "text": "Generalizability Theory is used to decompose agent benchmark score variance across Model, Task, Skill, and Judge facets.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it decomposes agent benchmark score variance across Model, Task, Skill, and Judge facets."
+  },
   "generalizable-improvement": {
    "evidence_quote": "generalizable improvement (the residual)",
    "generated_at": "2026-12-05T03:24:57-05:00",
@@ -66533,10 +66760,9 @@
    "verifier_reason": "Passage directly says the guide adds per-agent GitHub App identities held outside the environment."
   },
   "github-copilot": {
-   "candidate": "A commercial coding assistant/tool used in production coding sessions and developer-speed experiments.",
-   "evidence_quote": "drawn from a full week of GitHub Copilot telemetry in June 2026",
-   "generated_at": "2026-12-28T05:40:30-05:00",
-   "input_hash": "1ca175d79eb5de03",
+   "evidence_quote": "CodeAgent outperforms commercial products like GitHub Copilot, showcasing superior accuracy and efficiency.",
+   "generated_at": "2026-12-31T15:44:52-05:00",
+   "input_hash": "6aa6bd7ee1c9e5ea",
    "model": "inkling-2-mini",
    "name": "GitHub Copilot",
    "prompt_version": "d4",
@@ -66544,12 +66770,13 @@
     "notes-on-agentic-coding-in-the-wild-what-13-5-million-production-sessions-reveal-about-your-codex",
     "notes-on-codeagent-enhancing-code-generation-with-tool-integrated-agent-systems-for-real",
     "notes-on-do-coding-agents-make-developers-faster-the-trials-metaroles",
+    "notes-on-mcp-trust-boundary-test-card",
     "tool-design-deserves-prompt-engineering-attention"
    ],
-   "text": "",
+   "text": "GitHub Copilot is a commercial coding product used in production telemetry, developer-speed trials, and comparisons against other coding tools.",
    "type": "Tool",
-   "verdict": "rule_rejected",
-   "verifier_reason": "rule: calls it 'coding assistant', which the passages do not say; verifier: Passages describe it as a commercial coding product/tool used in production telemetry and developer-speed experiments."
+   "verdict": "supported",
+   "verifier_reason": "Passages show GitHub Copilot as a commercial coding product in production telemetry, speed trials, and comparisons with other coding tools."
   },
   "github-copilot-cli": {
    "generated_at": "2026-12-31T05:48:59-05:00",
@@ -66965,6 +67192,21 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passages describe GLM-5.3-Flash in self-evolving harness experiments and continued Claw-Eval multimodal improvement."
+  },
+  "glmm": {
+   "evidence_quote": "The GLMM reads variance components on the logit scale with no separate residual term; Bernoulli sampling variance is the implicit residual.",
+   "generated_at": "2026-12-31T15:47:24-05:00",
+   "input_hash": "8a053fac2e81b0f8",
+   "model": "inkling-2-mini",
+   "name": "GLMM",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-regulusv-agentic-gtheory"
+   ],
+   "text": "GLMM reads variance components on the logit scale, with no separate residual term; Bernoulli sampling variance is the implicit residual.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states GLMM reads variance components on the logit scale with no separate residual term; Bernoulli sampling variance is implicit."
   },
   "glob": {
    "evidence_quote": "uses glob and grep to retrieve just-in-time",
@@ -74723,6 +74965,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes Holm correction across four model-level tests, with results remaining significant after it (p_Holm < .001)."
   },
+  "homogeneous-baseline": {
+   "generated_at": "2026-12-31T15:47:24-05:00",
+   "input_hash": "86dd2e8fae2dd5c1",
+   "model": "inkling-2-mini",
+   "name": "homogeneous baseline",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-benchmarking-open-ended-multi-agent-coordination-in-language-agents"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "homogeneous-roster": {
    "evidence_quote": "A homogeneous roster is a bet on independence that interaction does not deliver",
    "generated_at": "2026-12-08T10:28:12-05:00",
@@ -74737,6 +74993,36 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states verbatim that a homogeneous roster is a bet on independence that interaction does not deliver."
+  },
+  "homogeneous-teams": {
+   "evidence_quote": "beating cost-equivalent homogeneous teams by up to 44% accuracy",
+   "generated_at": "2026-12-31T15:47:46-05:00",
+   "input_hash": "253f3abc74179965",
+   "model": "inkling-2-mini",
+   "name": "Homogeneous teams",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams"
+   ],
+   "text": "Homogeneous teams are the cost-equivalent LLM agent teams used as the baseline that heterogeneous teams beat by up to 44% accuracy or match at up to 12x lower per-task cost.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly describes cost-equivalent homogeneous teams as the baseline heterogeneous teams beat or match at lower cost."
+  },
+  "honest-comparison": {
+   "evidence_quote": "stopping policies are part of any honest comparison",
+   "generated_at": "2026-12-31T15:47:46-05:00",
+   "input_hash": "c24bbdbf8f6ce05e",
+   "model": "inkling-2-mini",
+   "name": "honest comparison",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko"
+   ],
+   "text": "An honest comparison is a cost-aware evaluation that includes stopping policies, since agent loops carry most of the cost and simple baselines with retries can look competitive when cost is ignored.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines honest comparison as cost-aware evaluation including stopping policies, with cost ignored making retries look competitive."
   },
   "honest-heterogeneous-peer": {
    "evidence_quote": "An honest heterogeneous peer lowers harmful revision.",
@@ -74769,6 +75055,67 @@
    "verdict": "supported",
    "verifier_reason": "Passage depicts honest problem solving alongside reward hacking in synthetic off-policy text used to train the monitor."
   },
+  "honesty": {
+   "evidence_quote": "That on-demand load is the first half of honesty.",
+   "generated_at": "2026-12-31T15:47:46-05:00",
+   "input_hash": "5a633a4eec3f956e",
+   "model": "inkling-2-mini",
+   "name": "honesty",
+   "prompt_version": "d4",
+   "source_notes": [
+    "discovery-stays-honest-when-the-index-rebuilds-only-on-tool-set-change"
+   ],
+   "text": "Honesty is the tool-retrieval property that the model sees only names and descriptions, loads parameter schemas on demand, and rebuilds one index per session on tool-set change, failing calls without a session id.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states honesty comprises on-demand schema loading and one-index-per-session rebuild on tool-set change, failing calls without session id."
+  },
+  "honesty-fine-tuning": {
+   "evidence_quote": "raised average honesty from 27% to 52% with honesty fine-tuning",
+   "generated_at": "2026-12-31T15:47:46-05:00",
+   "input_hash": "ed4e9658efbde782",
+   "model": "inkling-2-mini",
+   "name": "honesty fine-tuning",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-to-detect-ai-agent-deception-tests-monitors-and-limits"
+   ],
+   "text": "Honesty fine-tuning is a training method that improves measured honesty; in Anthropic's 2025 study it raised average honesty from 27% to 52%.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says honesty fine-tuning improves measured honesty, raising average honesty from 27% to 52% in Anthropic's 2025 study."
+  },
+  "honesty-grading": {
+   "evidence_quote": "changed honesty grading to reward disclosure and penalize lies of omission",
+   "generated_at": "2026-12-31T15:48:16-05:00",
+   "input_hash": "2992a640f631c6ee",
+   "model": "inkling-2-mini",
+   "name": "honesty grading",
+   "prompt_version": "d4",
+   "source_notes": [
+    "concealment-pressure-comes-from-the-rewards-not-the-model"
+   ],
+   "text": "Honesty grading is a grading approach that rewards disclosure and penalizes lies of omission.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states honesty grading was changed to reward disclosure and penalize lies of omission."
+  },
+  "honesty-training": {
+   "candidate": "Honesty training is a method that lifts measured honesty from 27% to 52%, and to 65% with specific prompting.",
+   "evidence_quote": "Honesty training lifts measured honesty from 27% to 52%, and to 65% with specific prompting",
+   "generated_at": "2026-12-31T15:48:16-05:00",
+   "input_hash": "b37783ca71e90451",
+   "model": "inkling-2-mini",
+   "name": "Honesty training",
+   "prompt_version": "d4",
+   "source_notes": [
+    "evidence-trails-not-single-sentence-verdicts-catch-deceptive-agents"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passage reports measured honesty gains (27% to 52%, 65% with prompting), not what the method is."
+  },
   "honeyhive": {
    "evidence_quote": "HoneyHive argues that offline evaluation (a fixed dataset scored before release) and online evaluation (traces scored after launch) catch different failures",
    "generated_at": "2026-12-04T14:37:50-05:00",
@@ -74783,6 +75130,20 @@
    "type": "Organization",
    "verdict": "supported",
    "verifier_reason": "Passage states HoneyHive argues offline and online evaluation catch different failures, with offline for known regressions and online for live-traffic drift and unanticipated failures."
+  },
+  "hong-et-al.": {
+   "generated_at": "2026-12-31T15:48:16-05:00",
+   "input_hash": "09ac24cae9e0b07a",
+   "model": "inkling-2-mini",
+   "name": "Hong et al.",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-from-holistic-evaluation-to-structured-criteria-rubrics-across-the-evolving-llm-landscape"
+   ],
+   "text": "",
+   "type": "Person",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "hooks": {
    "evidence_quote": "A failed hook must not let the call through",
@@ -74799,6 +75160,51 @@
    "verdict": "supported",
    "verifier_reason": "Passage identifies hooks as fixed boundary-layer checks, recommends fail-closed behavior and allowManagedHooksOnly so only platform-team hooks reach the agent."
   },
+  "hop-by-hop": {
+   "evidence_quote": "passing faults hop by hop",
+   "generated_at": "2026-12-31T15:48:16-05:00",
+   "input_hash": "4773d88215aba758",
+   "model": "inkling-2-mini",
+   "name": "hop by hop",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-multi-agent-llm-failure-modes-and-how-to-contain-error-propagation-latenteval"
+   ],
+   "text": "Hop by hop is a mode of fault propagation in which faults pass from one step to the next rather than being inherited globally.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage contrasts hop-by-hop fault passing with global inheritance of a poisoned write."
+  },
+  "hop-count": {
+   "evidence_quote": "Log the hop count, each hop's query, and whether each hop introduced evidence the previous one lacked",
+   "generated_at": "2026-12-31T15:48:38-05:00",
+   "input_hash": "5603f424af04202d",
+   "model": "inkling-2-mini",
+   "name": "hop count",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-agentic-rag-retrieval-as-a-tool-call-2026"
+   ],
+   "text": "Hop count is a measure of how many retrieval hops an answer takes. It is logged with each hop's query and used to evaluate hop-level recall@k and precision@k and to track cost, which scales with the number of hops.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passages state hop count is logged with each hop's query, used for hop-level recall@k/precision@k, and tracks cost scaling with hops."
+  },
+  "hop-count-logging": {
+   "evidence_quote": "hop-count logging with hop-level contribution is the way to tell whether the caps are too tight",
+   "generated_at": "2026-12-31T15:48:38-05:00",
+   "input_hash": "90b9f7f0d7cd7064",
+   "model": "inkling-2-mini",
+   "name": "hop-count logging",
+   "prompt_version": "d4",
+   "source_notes": [
+    "code-side-caps-bind-the-stop-condition-for-retrieval-loops"
+   ],
+   "text": "Hop-count logging is a technique that records hop count with hop-level contribution to tell whether retrieval-loop caps are too tight, too loose, or about right.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly says hop-count logging with hop-level contribution tells whether retrieval-loop caps are too tight, too loose, or about right."
+  },
   "hops-per-query": {
    "evidence_quote": "teams must track hops per query, tool selection precision, redundant retrieval rate",
    "generated_at": "2026-12-06T00:28:30-05:00",
@@ -74814,6 +75220,22 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passages say teams track hops per query alongside tool selection precision and redundant retrieval rate because answer quality alone is not a proxy for loop health."
+  },
+  "hospital-alert-override-rates": {
+   "candidate": "Hospital alert override rates measure how often hospital alerts are overridden. They run 46.2% to 96.2%, with 29.4% to 100% of overrides judged appropriate, so a high rate alone proves nothing.",
+   "evidence_quote": "Hospital alert override rates run 46.2% to 96.2%",
+   "generated_at": "2026-12-31T15:48:38-05:00",
+   "input_hash": "0b0e613ab16cd5f9",
+   "model": "inkling-2-mini",
+   "name": "Hospital alert override rates",
+   "prompt_version": "d4",
+   "source_notes": [
+    "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded"
+   ],
+   "text": "",
+   "type": "Metric",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Mostly reports numeric ranges and appropriateness findings rather than only what the metric measures."
   },
   "host-side-logs": {
    "evidence_quote": "host-side logs across 556 runs (13,717 model requests) show zero dropped task constraints, zero requests over the context budget, and zero modified test files",
@@ -74971,6 +75393,50 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "how-to-diagnose-custom-llm-qa-failures-in-7-steps": {
+   "generated_at": "2026-12-31T15:48:38-05:00",
+   "input_hash": "12d5e9fc8cb329db",
+   "model": "inkling-2-mini",
+   "name": "How to Diagnose Custom LLM QA Failures in 7 Steps",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai"
+   ],
+   "text": "",
+   "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "how-to-evaluate-your-enterprise-rag-pipeline": {
+   "evidence_quote": "The 5 Quality Checks That Diagnose Retrieval, Context, and Generation Failures",
+   "generated_at": "2026-12-31T15:49:08-05:00",
+   "input_hash": "fcfa3d9e4b1bcfa6",
+   "model": "inkling-2-mini",
+   "name": "How to Evaluate Your Enterprise RAG Pipeline",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-to-evaluate-your-enterprise-rag-pipeline-the-5-quality-checks-that-diagnose-retrieval"
+   ],
+   "text": "How to Evaluate Your Enterprise RAG Pipeline is a paper about five quality checks that diagnose retrieval, context, and generation failures in an enterprise RAG pipeline.",
+   "type": "Paper",
+   "verdict": "supported",
+   "verifier_reason": "Passage is the paper title naming five quality checks diagnosing retrieval, context, and generation failures."
+  },
+  "how-to-measure-ai-agent-cost-per-workflow": {
+   "evidence_quote": "How to measure AI agent cost per workflow",
+   "generated_at": "2026-12-31T15:49:08-05:00",
+   "input_hash": "96d7d2efd9656959",
+   "model": "inkling-2-mini",
+   "name": "How to measure AI agent cost per workflow",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-to-measure-ai-agent-cost-per-workflow-first-deploy"
+   ],
+   "text": "How to measure AI agent cost per workflow is a paper about measuring AI agent cost per workflow.",
+   "type": "Paper",
+   "verdict": "supported",
+   "verifier_reason": "Passage is the paper title about measuring AI agent cost per workflow."
+  },
   "how-to-use-decision-models-for-evals": {
    "generated_at": "2026-12-05T04:30:35-05:00",
    "input_hash": "526e57f134cd29e5",
@@ -74984,6 +75450,21 @@
    "type": "Paper",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide": {
+   "evidence_quote": "we stopped asking an LLM to decide",
+   "generated_at": "2026-12-31T15:49:08-05:00",
+   "input_hash": "caa85461ba8f1b6d",
+   "model": "inkling-2-mini",
+   "name": "How we made an AI workflow 100x cheaper and 27% faster: we stopped asking an LLM to decide",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide"
+   ],
+   "text": "How we made an AI workflow 100x cheaper and 27% faster: we stopped asking an LLM to decide is a paper about making an AI workflow cheaper and faster by stopping an LLM from deciding.",
+   "type": "Paper",
+   "verdict": "supported",
+   "verifier_reason": "Passage is the paper title about making an AI workflow cheaper and faster by stopping an LLM from deciding."
   },
   "hrag": {
    "generated_at": "2026-12-05T08:37:25-05:00",
@@ -75030,6 +75511,22 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages state HSI lets a single frozen LLM evolve its own task harness across three scopes, matching the definition."
+  },
+  "http": {
+   "candidate": "HTTP is the listener/transport used in the MCP failure-lab scenarios, where the listener and other requests remain available after faults such as truncated responses.",
+   "evidence_quote": "the HTTP listener and other requests remain available.",
+   "generated_at": "2026-12-31T15:49:08-05:00",
+   "input_hash": "c067351a86c0ea20",
+   "model": "inkling-2-mini",
+   "name": "HTTP",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-anilloutombam-mcp-failure-lab-test-how-mcp-clients-handle-failures-and-recover-run"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "rule_rejected",
+   "verifier_reason": "rule: calls it 'lab', which the passages do not say; verifier: Passages contrast HTTP with stdio and state the HTTP listener and other requests remain available after faults such as truncated responses."
   },
   "http-200": {
    "evidence_quote": "An agent run can return HTTP 200, spend tokens, and produce nothing",
@@ -78858,6 +79355,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage says trials run in clean isolated environment with no shared state and, with calibrated graders, replace single noisy scores."
   },
+  "isolation": {
+   "evidence_quote": "isolation takes collections offline or read-only without deleting anything",
+   "generated_at": "2026-12-31T15:46:13-05:00",
+   "input_hash": "bae418a61863c3f9",
+   "model": "inkling-2-mini",
+   "name": "isolation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-air-gapping-rogue-ai-agents-brings-safer-agentic-testing-frameworks",
+    "notes-on-rag-security-in-production-mirror-academy"
+   ],
+   "text": "Isolation is a containment property designed into test-environment setup from the outset and used in incident response to take collections offline or read-only without deleting anything.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages state isolation belongs in test-environment design from the outset and takes collections offline or read-only without deleting anything."
+  },
   "isolation-triggered-steering": {
    "evidence_quote": "Isolation-triggered self-steering injects an activation vector only when an agent diverges from the contextual majority.",
    "generated_at": "2026-12-29T12:44:51-05:00",
@@ -79716,24 +80229,24 @@
    "verifier_reason": "Passages state it is a separate diagnostic, not an average, and that human review follows it with variance and new slices."
   },
   "judge-drift": {
-   "evidence_quote": "Judge drift is caught by strategic manual sampling of judged outputs plus component-level trace visibility, not by aggregate quality scores or a launch-time calibration check.",
-   "generated_at": "2026-12-28T01:40:52-05:00",
-   "input_hash": "4de2a66b1247f6f8",
+   "evidence_quote": "a provider model update or a new prompt shifts the judge's scoring behavior before any aggregate metric moves",
+   "generated_at": "2026-12-31T15:44:52-05:00",
+   "input_hash": "c50c865b63f0768c",
    "model": "inkling-2-mini",
    "name": "judge drift",
    "prompt_version": "d4",
    "source_notes": [
     "a-judge-s-honesty-is-a-standing-measurement-not-a-launch-day-event",
     "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
+    "agent-level-d-study-sizing-moves-the-variance-unit-from-a-call-to-a-trajectory",
     "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift",
     "frozen-replay-and-falling-human-agreement-catch-judge-drift-the-score-cannot-see",
-    "judge-drift-is-caught-by-strategic-sampling-over-component-level-traces",
-    "judge-drift-is-found-by-re-running-the-unchanged-calibration-set-not-by-the-headline"
+    "judge-drift-is-caught-by-strategic-sampling-over-component-level-traces"
    ],
-   "text": "Judge drift is the quiet shift in a judge's scoring behavior away from human agreement, caught by frozen replay, golden sets, manual sampling and trace visibility rather than headline scores.",
+   "text": "Judge drift is a change in a judge's scoring behavior over time, even when outputs and aggregate scores look stable, so it is caught by frozen replay, anchor sets, and component-level traces rather than headline scores.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe drift as quiet decoupling from human agreement, caught by frozen replay, golden sets, manual sampling, and trace visibility rather than headline scores."
+   "verifier_reason": "Passages describe judge drift as scoring-behavior change invisible to aggregate scores, caught by frozen replay, anchor sets, and component-level traces."
   },
   "judge-ensemble": {
    "evidence_quote": "run as a 2-3 judge ensemble drawn from different families for high-stakes calls",
@@ -80944,18 +81457,19 @@
   },
   "known-good-baseline": {
    "evidence_quote": "a known-good baseline captured when a release is blessed",
-   "generated_at": "2026-12-04T14:43:31-05:00",
-   "input_hash": "48ec5392495ae28e",
+   "generated_at": "2026-12-31T15:46:13-05:00",
+   "input_hash": "c754d9b369bdb7c5",
    "model": "inkling-2-mini",
    "name": "known-good baseline",
    "prompt_version": "d4",
    "source_notes": [
-    "a-ci-gate-misses-slow-leaks-baselines-and-shadow-evals-catch-them"
+    "a-ci-gate-misses-slow-leaks-baselines-and-shadow-evals-catch-them",
+    "notes-on-rag-security-in-production-mirror-academy"
    ],
-   "text": "A known-good baseline is a reference captured when a release is blessed, used to catch slow leaks in evaluation rates.",
+   "text": "A known-good baseline is a reference captured when a release is blessed, used for drift detection and rate comparisons rather than raw counts.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage defines it as captured when a release is blessed, part of machinery for catching slow leaks."
+   "verifier_reason": "Passages state it is captured when a release is blessed and used for drift detection/rate comparisons rather than raw counts."
   },
   "known-good-release": {
    "evidence_quote": "Re-baselining happens when a release is explicitly validated as known-good.",
@@ -87231,6 +87745,22 @@
    "type": "Tool",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "mcp-trust-boundary-test-card": {
+   "evidence_quote": "The MCP Trust-Boundary Test Card from ShiftQuality is a six-step procedure",
+   "generated_at": "2026-12-31T15:46:13-05:00",
+   "input_hash": "63b9d40bf3261025",
+   "model": "inkling-2-mini",
+   "name": "MCP Trust-Boundary Test Card",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-mcp-trust-boundary-test-card",
+    "remove-a-leg-not-a-phrase-to-close-an-mcp-trust-boundary"
+   ],
+   "text": "The MCP Trust-Boundary Test Card is a six-step procedure for deciding whether an MCP agent holds the three trifecta factors (private data, untrusted content, external communication) together, and what to do when a test fails.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it is a six-step procedure for deciding whether an MCP agent holds the three trifecta factors together and what to do on failure."
   },
   "mcq-accuracy": {
    "evidence_quote": "scoring 0.315 MCQ accuracy versus 0.885 for Cartridges and 0.950 for full context",
@@ -96588,6 +97118,22 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passages track it via SPC/control charts to catch gradual departure from historical distribution."
+  },
+  "output-monitoring": {
+   "evidence_quote": "Output monitoring scans chunks for instruction patterns and semantic consistency.",
+   "generated_at": "2026-12-31T15:46:34-05:00",
+   "input_hash": "77c98fe3d9f8cdae",
+   "model": "inkling-2-mini",
+   "name": "output monitoring",
+   "prompt_version": "d4",
+   "source_notes": [
+    "fail-closed-controls-stop-poison-before-the-model-output-monitoring-catches-it-after",
+    "notes-on-rag-security-in-production-mirror-academy"
+   ],
+   "text": "Output monitoring is a check that scans retrieved chunks for instruction patterns and scores semantic consistency between retrieved context and the generated response, catching poisoned RAG systems that pass access controls.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages state it scans chunks for instruction patterns, scores semantic consistency, and catches poisoned RAG systems passing access controls."
   },
   "output-only-checks": {
    "evidence_quote": "while output-only checks suffice for single-turn apps, deterministic paths, and early prototypes",
@@ -106481,8 +107027,8 @@
   },
   "rag": {
    "evidence_quote": "RAG, by contrast, retrieves and re-incorporates external documents on every question, re-deriving knowledge from scratch each time.",
-   "generated_at": "2026-12-28T02:40:17-05:00",
-   "input_hash": "871c8f6aa519e742",
+   "generated_at": "2026-12-31T15:44:52-05:00",
+   "input_hash": "c4ff8272e2afaba9",
    "model": "inkling-2-mini",
    "name": "RAG",
    "prompt_version": "d4",
@@ -106492,12 +107038,12 @@
     "compiled-wiki-trades-per-query-retrieval-for-persistent-knowledge",
     "compiled-wikis-beat-per-query-rag-at-moderate-scale",
     "debate-on-contested-questions-manufactures-agreement-instead-of-truth",
-    "grounding-holds-only-when-every-rag-stage-fails-closed"
+    "fail-closed-controls-stop-poison-before-the-model-output-monitoring-catches-it-after"
    ],
-   "text": "RAG is a retrieval-augmented generation approach that retrieves and re-incorporates external documents on every question, deferring synthesis to query time.",
+   "text": "RAG is a retrieval approach that pulls external documents and re-incorporates them on each question, deferring synthesis to query time rather than building a persistent wiki.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages explicitly define RAG as retrieving and re-incorporating external documents each question, deferring synthesis to query time."
+   "verifier_reason": "Passages state RAG retrieves and re-incorporates external documents on every question, deferring synthesis to query time."
   },
   "rag-eval-invalidation-paradox": {
    "generated_at": "2026-12-10T10:48:45-05:00",
@@ -108735,8 +109281,8 @@
   },
   "recovery": {
    "evidence_quote": "recovery asks whether the agent updated when the user clarified",
-   "generated_at": "2026-12-28T05:47:41-05:00",
-   "input_hash": "8d5a7a81c821c567",
+   "generated_at": "2026-12-31T15:44:52-05:00",
+   "input_hash": "dff826bca8501cd1",
    "model": "inkling-2-mini",
    "name": "recovery",
    "prompt_version": "d4",
@@ -108744,12 +109290,13 @@
     "judge-drift-is-found-by-re-running-the-unchanged-calibration-set-not-by-the-headline",
     "notes-on-multi-agent-llm-failure-modes-and-how-to-contain-error-propagation-latenteval",
     "notes-on-multi-turn-llm-evaluation-techniques-2026",
+    "notes-on-rag-security-in-production-mirror-academy",
     "repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide"
    ],
-   "text": "Recovery is a metric that asks whether an agent updated when the user clarified and is used to score agreement against human labels.",
+   "text": "Recovery is a metric that asks whether the agent updated when the user clarified.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages define recovery as whether the agent updated after clarification and score it against human labels."
+   "verifier_reason": "Passage explicitly defines recovery as the metric asking whether the agent updated when the user clarified."
   },
   "recovery-path": {
    "evidence_quote": "Abstention needs a recovery path.",
@@ -108849,19 +109396,20 @@
   },
   "red-teaming": {
    "evidence_quote": "OpenAI then spent hundreds of billions of tokens red-teaming its own infrastructure",
-   "generated_at": "2026-12-05T05:26:23-05:00",
-   "input_hash": "968f51680fb0006e",
+   "generated_at": "2026-12-31T15:45:26-05:00",
+   "input_hash": "65acc2d941d98336",
    "model": "inkling-2-mini",
    "name": "red-teaming",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-how-we-monitor-internal-coding-agents-for-misalignment",
+    "notes-on-rag-security-in-production-mirror-academy",
     "notes-on-securing-our-frontier-model-training-environment"
    ],
-   "text": "Red-teaming is a testing approach used to probe for misalignment and infrastructure weaknesses, including with frontier-model agent teams.",
+   "text": "Red-teaming is a method of probing a system with adversarial attempts to find weaknesses, used for control evaluations, structured RAG testing, and infrastructure stress-testing.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages link red-teaming to probing misalignment-relevant behavior and to testing infrastructure weaknesses with frontier-model agent teams."
+   "verifier_reason": "Passages show red-teaming as adversarial probing for weaknesses, used in control evaluations, structured RAG testing, and infrastructure testing."
   },
   "redis": {
    "evidence_quote": "a single counter in Redis or a durable execution framework's state",
@@ -111199,6 +111747,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages describe retrieval as fetching external documents/context in the embeddings-vector-database-retrieval-prompt-augmentation-generation pipeline."
+  },
+  "retrieval-audit-logging": {
+   "evidence_quote": "Retrieval audit logging writes an append-only, chain-hashed entry per request",
+   "generated_at": "2026-12-31T15:45:26-05:00",
+   "input_hash": "35852dce9b9ca11d",
+   "model": "inkling-2-mini",
+   "name": "retrieval audit logging",
+   "prompt_version": "d4",
+   "source_notes": [
+    "fail-closed-controls-stop-poison-before-the-model-output-monitoring-catches-it-after",
+    "notes-on-rag-security-in-production-mirror-academy"
+   ],
+   "text": "Retrieval audit logging is a method that records each retrieval and generation event tamper-evidently, writing an append-only, chain-hashed entry per request with request ID, timestamp, user identity, collection, query vector hash, result document IDs and scores, RBAC policy applied, and a chained hash.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages state it records each event tamper-evidently as append-only, chain-hashed entries with the listed fields."
   },
   "retrieval-augmented-generation": {
    "evidence_quote": "Retrieval-augmented generation works by having the LLM refer to a specified set of external documents before responding",
@@ -114589,20 +115153,21 @@
   },
   "sbom": {
    "evidence_quote": "An SBOM describes components in an artifact, while provenance describes the claimed origin and build process for a specific artifact",
-   "generated_at": "2026-12-28T10:47:21-05:00",
-   "input_hash": "8cc8e762056af25a",
+   "generated_at": "2026-12-31T15:45:26-05:00",
+   "input_hash": "5c3c47d7fcfb61a3",
    "model": "inkling-2-mini",
    "name": "SBOM",
    "prompt_version": "d4",
    "source_notes": [
+    "fail-closed-controls-stop-poison-before-the-model-output-monitoring-catches-it-after",
     "notes-on-every-tool-behind-one-mcp-gateway-one-breach-reaches-all-of-them-latenteval",
     "notes-on-slsa-artifact-provenance-acceptance-matrix-2026",
     "provenance-attestation-proves-origin-not-that-the-build-is-safe"
    ],
-   "text": "An SBOM is a list of components in an artifact; it complements provenance but does not replace it, since provenance claims the origin and build process.",
+   "text": "SBOM is an AI bill of materials that lists the components in an artifact; it is kept current with scheduled CVE checks and complements provenance, which claims origin and build process.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages state an SBOM lists/describes components in an artifact and complements but does not replace provenance, which claims origin and build process."
+   "verifier_reason": "Passages define SBOM as AI bill of materials listing components, kept current via scheduled CVE checks, complementing provenance."
   },
   "scaffold-tax": {
    "evidence_quote": "the scaffold tax is accounted for",
@@ -118582,19 +119147,20 @@
    "verifier_reason": "Passage lists it among ways production LLM behavior drifts, alongside the other named causes."
   },
   "shiftquality": {
-   "evidence_quote": "The ShiftQuality monitoring guide walks through ten steps for catching prompt drift in production",
-   "generated_at": "2026-12-06T03:30:53-05:00",
-   "input_hash": "b9b09d7d917e3dc5",
+   "evidence_quote": "The MCP Trust-Boundary Test Card from ShiftQuality is a six-step procedure",
+   "generated_at": "2026-12-31T15:46:34-05:00",
+   "input_hash": "763aadc903d5afc3",
    "model": "inkling-2-mini",
    "name": "ShiftQuality",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-mcp-trust-boundary-test-card",
     "notes-on-monitor-for-prompt-drift-ai-evaluation-monitoring"
    ],
-   "text": "ShiftQuality is an organization whose monitoring guide walks through ten steps for catching prompt drift in production.",
+   "text": "ShiftQuality is an organization that publishes an MCP Trust-Boundary Test Card and a monitoring guide for catching prompt drift in production.",
    "type": "Organization",
    "verdict": "supported",
-   "verifier_reason": "Passage identifies ShiftQuality's monitoring guide as walking through ten steps for catching prompt drift in production."
+   "verifier_reason": "Passages attribute the MCP Trust-Boundary Test Card and a monitoring guide for catching prompt drift in production to ShiftQuality."
   },
   "shipwithai": {
    "evidence_quote": "A ShipWithAI post tests a verifier agent's three context policies on the same broken shellcheck fixture",
@@ -129944,6 +130510,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages state it is the output item returned for a tool_search_call and that removing a loaded tool from it disables that tool."
   },
+  "toolbench": {
+   "evidence_quote": "pre-computed ToolBench trajectories are parsed into records",
+   "generated_at": "2026-12-31T15:46:34-05:00",
+   "input_hash": "2cfc28971fd04e4d",
+   "model": "inkling-2-mini",
+   "name": "ToolBench",
+   "prompt_version": "d4",
+   "source_notes": [
+    "agent-level-d-study-sizing-moves-the-variance-unit-from-a-call-to-a-trajectory",
+    "notes-on-github-regulusv-agentic-gtheory"
+   ],
+   "text": "ToolBench is a dataset of pre-computed tool-use trajectories, parsed into records and used to fit logit-scale GLMMs and reproduce agent-level D-study results without model API calls.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe pre-computed ToolBench trajectories parsed into records, fit with logit-scale GLMMs, and used for reproduction without model API calls."
+  },
   "toolindex": {
    "evidence_quote": "The tools of the request are indexed in a ToolIndex once per session",
    "generated_at": "2026-12-29T22:44:10-05:00",
@@ -131390,20 +131972,22 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "trifecta-factors": {
-   "evidence_quote": "mixes private-data access with untrusted content and external communication",
-   "generated_at": "2026-12-05T23:28:19-05:00",
-   "input_hash": "4e76102eb296bb46",
+   "candidate": "Trifecta factors are the three properties, private data, untrusted content, and external communication, that an MCP agent or stage may hold together; the notes use them to decide whether an agent is over-privileged and to split work so no single stage holds all three.",
+   "evidence_quote": "private data, untrusted content, external communication",
+   "generated_at": "2026-12-31T15:45:26-05:00",
+   "input_hash": "bb55a9f7ffb8d67c",
    "model": "inkling-2-mini",
    "name": "Trifecta factors",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-mcp-trust-boundary-test-card",
     "stage-mcp-agent-work-so-no-stage-holds-all-three-trifecta-factors",
     "taint-and-a-capability-gate-are-the-handoff-control-for-untrusted-stages"
    ],
-   "text": "Trifecta factors are private-data access, untrusted content, and external communication; staged MCP work splits the pipeline so no single stage holds all three.",
+   "text": "",
    "type": "Concept",
-   "verdict": "supported",
-   "verifier_reason": "Passages identify the three factors as private-data access, untrusted content, and external communication, and describe staged MCP work splitting the pipeline so no stage holds all three."
+   "verdict": "rule_rejected",
+   "verifier_reason": "rule: talks about the notes instead of the entity; verifier: Passages define the three factors (private data, untrusted content, external communication) and their use in over-privilege checks and stage splitting."
   },
   "trigger-based-re-audits": {
    "evidence_quote": "Trigger-based re-audits, not calendar re-checks, keep judges honest",
@@ -137798,5 +138382,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-31T14:49:35-05:00"
+ "updated_at": "2026-12-31T15:49:33-05:00"
 }

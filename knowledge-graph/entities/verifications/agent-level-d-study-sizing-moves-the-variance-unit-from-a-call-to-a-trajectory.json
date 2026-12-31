@@ -1,0 +1,62 @@
+{
+ "note": "agent-level-d-study-sizing-moves-the-variance-unit-from-a-call-to-a-trajectory",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1077,
+ "completion_tokens": 1597,
+ "reasoning_tokens": 1337,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 26.8,
+ "completion_tokens_all": 1597,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "agentic-gtheory",
+   "relation": "uses",
+   "target": "logit-scale GLMM",
+   "verdict": "supported",
+   "reason": "Quote says agentic-gtheory records are fit with a logit-scale GLMM."
+  },
+  {
+   "id": 1,
+   "source": "logit-scale GLMM",
+   "relation": "uses",
+   "target": "ToolBench",
+   "verdict": "co_mention",
+   "reason": "Quote mentions ToolBench trajectories and GLMM but does not assert GLMM uses ToolBench."
+  },
+  {
+   "id": 2,
+   "source": "agentic-gtheory",
+   "relation": "uses",
+   "target": "ToolBench",
+   "verdict": "supported",
+   "reason": "Quote says agentic-gtheory parses pre-computed ToolBench trajectories."
+  },
+  {
+   "id": 3,
+   "source": "Decision Study",
+   "relation": "measured_by",
+   "target": "dependability Phi",
+   "verdict": "co_mention",
+   "reason": "Decision Study outputs dependability Phi; it is not measured by it."
+  },
+  {
+   "id": 4,
+   "source": "variance components",
+   "relation": "measured_by",
+   "target": "95% credible intervals",
+   "verdict": "supported",
+   "reason": "Quote says to check 95% credible intervals on the variance components."
+  },
+  {
+   "id": 5,
+   "source": "Decision Study",
+   "relation": "depends_on",
+   "target": "variance components",
+   "verdict": "supported",
+   "reason": "Decision Study forecasts only after variance components/facets are named."
+  }
+ ]
+}

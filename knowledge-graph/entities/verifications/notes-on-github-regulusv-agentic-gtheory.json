@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-github-regulusv-agentic-gtheory",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1064,
+ "completion_tokens": 878,
+ "reasoning_tokens": 675,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 22.4,
+ "completion_tokens_all": 878,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "agentic-gtheory",
+   "relation": "uses",
+   "target": "Generalizability Theory",
+   "verdict": "supported",
+   "reason": "Quote says repo decomposes variance using Generalizability Theory."
+  },
+  {
+   "id": 1,
+   "source": "agentic-gtheory",
+   "relation": "uses",
+   "target": "Decision Study",
+   "verdict": "supported",
+   "reason": "Quote says repo forecasts benchmark size via a Decision Study."
+  },
+  {
+   "id": 2,
+   "source": "Decision Study",
+   "relation": "measured_by",
+   "target": "dependability Phi",
+   "verdict": "wrong_type",
+   "reason": "Quote says D-Study runs dependability Phi, not that it is measured by it."
+  },
+  {
+   "id": 3,
+   "source": "GLMM",
+   "relation": "contrasts_with",
+   "target": "ANOVA-EMS",
+   "verdict": "supported",
+   "reason": "Quote sets GLMM against critiqued ANOVA-EMS baseline."
+  },
+  {
+   "id": 4,
+   "source": "scripts/run_all.sh",
+   "relation": "uses",
+   "target": "NUTS",
+   "verdict": "supported",
+   "reason": "Quote says pipeline uses NUTS sampling, dominating runtime."
+  }
+ ]
+}

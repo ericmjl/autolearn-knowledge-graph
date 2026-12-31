@@ -1,0 +1,125 @@
+{
+ "note": "notes-on-github-regulusv-agentic-gtheory",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "a02428298e787379",
+ "extracted_at": "2026-12-31T15:09:35-05:00",
+ "prompt_tokens": 1591,
+ "completion_tokens": 4601,
+ "reasoning_tokens": 3780,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 96.6,
+ "completion_tokens_all": 4601,
+ "entities": [
+  {
+   "name": "agentic-gtheory",
+   "type": "Tool",
+   "quote": "The agentic-gtheory repo decomposes agent benchmark score variance using Generalizability Theory"
+  },
+  {
+   "name": "Generalizability Theory",
+   "type": "Concept",
+   "quote": "The agentic-gtheory repo decomposes agent benchmark score variance using Generalizability Theory"
+  },
+  {
+   "name": "Decision Study",
+   "type": "Method",
+   "quote": "forecasts benchmark size via a Decision Study"
+  },
+  {
+   "name": "ToolBench",
+   "type": "Dataset",
+   "quote": "Reproduction data comes from the ToolBench repo's Google Drive"
+  },
+  {
+   "name": "GLMM",
+   "type": "Method",
+   "quote": "The GLMM reads variance components on the logit scale"
+  },
+  {
+   "name": "ANOVA-EMS",
+   "type": "Method",
+   "quote": "ANOVA-EMS is an outcome-as-continuous baseline the paper critiques"
+  },
+  {
+   "name": "NUTS",
+   "type": "Method",
+   "quote": "NUTS sampling dominates the runtime"
+  },
+  {
+   "name": "dependability Phi",
+   "type": "Metric",
+   "quote": "a Decision Study (D-Study) runs dependability Phi versus number of tasks"
+  },
+  {
+   "name": "scripts/run_all.sh",
+   "type": "Tool",
+   "quote": "scripts/run_all.sh reproduces the full pipeline end-to-end on synthetic data"
+  },
+  {
+   "name": "dfs",
+   "type": "Method",
+   "quote": "real.method_filter keeps a single inference method (default dfs)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "agentic-gtheory",
+   "relation": "uses",
+   "target": "Generalizability Theory",
+   "quote": "The agentic-gtheory repo decomposes agent benchmark score variance using Generalizability Theory",
+   "verifier": "supported",
+   "verifier_reason": "Quote says repo decomposes variance using Generalizability Theory.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "agentic-gtheory",
+   "relation": "uses",
+   "target": "Decision Study",
+   "quote": "The agentic-gtheory repo decomposes agent benchmark score variance using Generalizability Theory and forecasts benchmark size via a Decision Study",
+   "verifier": "supported",
+   "verifier_reason": "Quote says repo forecasts benchmark size via a Decision Study.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "GLMM",
+   "relation": "contrasts_with",
+   "target": "ANOVA-EMS",
+   "quote": "The GLMM reads variance components on the logit scale with no separate residual term; Bernoulli sampling variance is the implicit residual. ANOVA-EMS is an outcome-as-continuous baseline the paper critiques, used only for the per-domain Figure 1.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets GLMM against critiqued ANOVA-EMS baseline."
+  },
+  {
+   "source": "scripts/run_all.sh",
+   "relation": "uses",
+   "target": "NUTS",
+   "quote": "scripts/run_all.sh reproduces the full pipeline end-to-end on synthetic data with a known variance structure; NUTS sampling dominates the runtime",
+   "verifier": "supported",
+   "verifier_reason": "Quote says pipeline uses NUTS sampling, dominating runtime.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Decision Study",
+   "relation": "measured_by",
+   "target": "dependability Phi",
+   "quote": "a Decision Study (D-Study) runs dependability Phi versus number of tasks",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says D-Study runs dependability Phi, not that it is measured by it."
+  }
+ ]
+}
