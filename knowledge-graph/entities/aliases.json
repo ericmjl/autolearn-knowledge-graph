@@ -3831,7 +3831,9 @@
   "role-typed-harnesses": {
    "name": "role-typed harnesses",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "role-typed harness"
+   ],
    "status": "auto"
   },
   "compaction-summaries": {
@@ -70338,6 +70340,104 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "forged-user-approval": {
+   "name": "forged user approval",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "provenance-check": {
+   "name": "provenance check",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "uncompacted-log": {
+   "name": "uncompacted log",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "flat-string-harness": {
+   "name": "flat-string harness",
+   "type": "Method",
+   "aliases": [
+    "Flat-string harnesses"
+   ],
+   "status": "auto"
+  },
+  "october-2026-pixee-preprint": {
+   "name": "October 2026 Pixee preprint",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "serialization-step": {
+   "name": "serialization step",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "origin-position-gap": {
+   "name": "origin/position gap",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "context-window-compaction-security": {
+   "name": "Context Window Compaction Security",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "compaction-laundering-attack": {
+   "name": "Compaction Laundering Attack",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "forged-approvals": {
+   "name": "Forged Approvals",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "traversaal.ai": {
+   "name": "Traversaal.ai",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pixee-preprint": {
+   "name": "Pixee preprint",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "forged-user-approval-line": {
+   "name": "forged user-approval line",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "escaping-role-label-prefixes": {
+   "name": "escaping role-label prefixes",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "flat-string-prefixes": {
+   "name": "flat-string prefixes",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pixee": {
+   "name": "Pixee",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -109873,6 +109973,96 @@
    "string": 0.8,
    "cosine": 0.743,
    "note": "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "provenance check",
+   "b": "Provenance Use",
+   "b_id": "provenance-use",
+   "string": 0.8,
+   "cosine": 0.881,
+   "note": "flattening-roles-into-a-string-opens-the-forged-approval-gap-at-the-serialization-step",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "flat-string harness",
+   "b": "flattening harnesses",
+   "b_id": "flattening-harnesses",
+   "string": 0.842,
+   "cosine": 0.818,
+   "note": "flattening-roles-into-a-string-opens-the-forged-approval-gap-at-the-serialization-step",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "October 2026 Pixee preprint",
+   "b": "October 2026 report",
+   "b_id": "october-2026-report",
+   "string": 0.783,
+   "cosine": 0.776,
+   "note": "flattening-roles-into-a-string-opens-the-forged-approval-gap-at-the-serialization-step",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "serialization step",
+   "b": "Specialization",
+   "b_id": "specialization",
+   "string": 0.75,
+   "cosine": 0.67,
+   "note": "flattening-roles-into-a-string-opens-the-forged-approval-gap-at-the-serialization-step",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Compaction Laundering Attack",
+   "b": "Compaction Laundering",
+   "b_id": "compaction-laundering",
+   "string": 0.857,
+   "cosine": 0.87,
+   "note": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Forged Approvals",
+   "b": "forged user approval",
+   "b_id": "forged-user-approval",
+   "string": 0.857,
+   "cosine": 0.909,
+   "note": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "forged user-approval line",
+   "b": "forged user approval",
+   "b_id": "forged-user-approval",
+   "string": 0.889,
+   "cosine": 0.906,
+   "note": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "escaping role-label prefixes",
+   "b": "Escaping the role labels",
+   "b_id": "escaping-the-role-labels",
+   "string": 0.76,
+   "cosine": 0.908,
+   "note": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "flat-string prefixes",
+   "b": "flat-string harness",
+   "b_id": "flat-string-harness",
+   "string": 0.769,
+   "cosine": 0.801,
+   "note": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

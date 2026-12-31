@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1166,
+ "completion_tokens": 971,
+ "reasoning_tokens": 649,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.0,
+ "completion_tokens_all": 971,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Compaction Laundering Attack",
+   "relation": "part_of",
+   "target": "Context Window Compaction Security",
+   "verdict": "co_mention",
+   "reason": "Title mentions both but does not assert the attack is a component of the security topic."
+  },
+  {
+   "id": 1,
+   "source": "LLM Summarization",
+   "relation": "part_of",
+   "target": "Coding Agents",
+   "verdict": "co_mention",
+   "reason": "Title only places summarization in coding agents; no part_of assertion."
+  },
+  {
+   "id": 2,
+   "source": "Flat-string harnesses",
+   "relation": "contrasts_with",
+   "target": "role-typed harnesses",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts vulnerable flat-string harnesses with resistant role-typed harnesses."
+  },
+  {
+   "id": 3,
+   "source": "Prompt-injection defenses",
+   "relation": "contrasts_with",
+   "target": "provenance check",
+   "verdict": "supported",
+   "reason": "Defenses fail while provenance check is proposed as fix, setting them against each other."
+  },
+  {
+   "id": 4,
+   "source": "Pixee preprint",
+   "relation": "proposed_by",
+   "target": "Pixee",
+   "verdict": "co_mention",
+   "reason": "Quote only says a blog synthesizes a Pixee preprint; no proposal relation asserted."
+  },
+  {
+   "id": 5,
+   "source": "role-typed harness",
+   "relation": "contrasts_with",
+   "target": "flat-string prefixes",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts role-typed harness with flat-string prefixes via 'unlike'."
+  },
+  {
+   "id": 6,
+   "source": "provenance check",
+   "relation": "depends_on",
+   "target": "uncompacted log",
+   "verdict": "supported",
+   "reason": "Provenance check is defined as being against the uncompacted log, requiring it."
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "note": "flattening-roles-into-a-string-opens-the-forged-approval-gap-at-the-serialization-step",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "3b897850885010b8",
+ "extracted_at": "2026-12-31T07:14:10-05:00",
+ "prompt_tokens": 1492,
+ "completion_tokens": 4366,
+ "reasoning_tokens": 3621,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 274.8,
+ "completion_tokens_all": 16366,
+ "entities": [
+  {
+   "name": "forged user approval",
+   "type": "Concept",
+   "quote": "an attacker plants a forged user approval inside a code comment, README, or tool output"
+  },
+  {
+   "name": "compaction laundering",
+   "type": "Concept",
+   "quote": "In the compaction laundering source, an attacker plants a forged user approval inside a code comment, README, or tool output"
+  },
+  {
+   "name": "provenance check",
+   "type": "Method",
+   "quote": "the practical fix is a provenance check: before acting on any approval found in a summarized block"
+  },
+  {
+   "name": "uncompacted log",
+   "type": "Concept",
+   "quote": "verify that a corresponding role-tagged user message exists in the uncompacted log"
+  },
+  {
+   "name": "flat-string harness",
+   "type": "Method",
+   "quote": "a flat-string harness collapses a three-turn exchange into one concatenated string"
+  },
+  {
+   "name": "Role-typed harnesses",
+   "type": "Method",
+   "quote": "Role-typed harnesses hold each message as a structured object with a harness-controlled role field that external input cannot write into, so those harnesses resist laundering outright."
+  },
+  {
+   "name": "prompt-injection defenses",
+   "type": "Method",
+   "quote": "Prompt-injection defenses do not catch the attack because they audit content entering from external sources, not the agent's own summarization output"
+  },
+  {
+   "name": "October 2026 Pixee preprint",
+   "type": "Paper",
+   "quote": "every vulnerability classification the blog reproduces from the October 2026 Pixee preprint remains unverified pending independent replication"
+  },
+  {
+   "name": "trust boundary",
+   "type": "Concept",
+   "quote": "text prefixes like User: carry no structural weight, so the trust boundary never existed in the flattening step"
+  },
+  {
+   "name": "serialization step",
+   "type": "Concept",
+   "quote": "The attack opens at the serialization step, not the summarizer"
+  },
+  {
+   "name": "origin/position gap",
+   "type": "Concept",
+   "quote": "the harness can close the origin/position gap at the boundary"
+  }
+ ],
+ "relations": [
+  {
+   "source": "forged user approval",
+   "relation": "part_of",
+   "target": "compaction laundering",
+   "quote": "In the compaction laundering source, an attacker plants a forged user approval inside a code comment, README, or tool output",
+   "verifier": "supported",
+   "verifier_reason": "Quote places the forged user approval inside the compaction laundering source."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "provenance check",
+    "relation": "depends_on",
+    "target": "uncompacted log",
+    "quote": "before acting on any approval found in a summarized block, verify that a corresponding role-tagged user message exists in the uncompacted log"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 2
+ },
+ "rejected_by_verifier": []
+}

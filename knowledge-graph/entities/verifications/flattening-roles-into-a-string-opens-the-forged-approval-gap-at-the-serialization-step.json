@@ -1,0 +1,22 @@
+{
+ "note": "flattening-roles-into-a-string-opens-the-forged-approval-gap-at-the-serialization-step",
+ "verifier_version": "v2",
+ "candidates": 1,
+ "prompt_tokens": 867,
+ "completion_tokens": 305,
+ "reasoning_tokens": 252,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 7.0,
+ "completion_tokens_all": 305,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "forged user approval",
+   "relation": "part_of",
+   "target": "compaction laundering",
+   "verdict": "supported",
+   "reason": "Quote places the forged user approval inside the compaction laundering source."
+  }
+ ]
+}

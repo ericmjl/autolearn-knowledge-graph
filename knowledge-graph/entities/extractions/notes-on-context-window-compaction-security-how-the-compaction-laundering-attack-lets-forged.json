@@ -1,0 +1,178 @@
+{
+ "note": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "a9408fbe12da0878",
+ "extracted_at": "2026-12-31T07:17:42-05:00",
+ "seconds": 484.7,
+ "chunks": 3,
+ "chunk_errors": [],
+ "completion_tokens_all": 10318,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Context Window Compaction Security",
+   "type": "Concept",
+   "quote": "Context Window Compaction Security: How the Compaction Laundering Attack Lets Forged Approvals Survive LLM Summarization in Coding Agents"
+  },
+  {
+   "name": "Compaction Laundering Attack",
+   "type": "Concept",
+   "quote": "How the Compaction Laundering Attack Lets Forged Approvals Survive LLM Summarization in Coding Agents"
+  },
+  {
+   "name": "Forged Approvals",
+   "type": "Concept",
+   "quote": "How the Compaction Laundering Attack Lets Forged Approvals Survive LLM Summarization in Coding Agents"
+  },
+  {
+   "name": "LLM Summarization",
+   "type": "Method",
+   "quote": "Lets Forged Approvals Survive LLM Summarization in Coding Agents"
+  },
+  {
+   "name": "Coding Agents",
+   "type": "Tool",
+   "quote": "LLM Summarization in Coding Agents"
+  },
+  {
+   "name": "Traversaal.ai",
+   "type": "Organization",
+   "quote": "A 2026-11-04 Traversaal.ai blog synthesizes an October 2026 Pixee preprint"
+  },
+  {
+   "name": "Pixee preprint",
+   "type": "Paper",
+   "quote": "A 2026-11-04 Traversaal.ai blog synthesizes an October 2026 Pixee preprint"
+  },
+  {
+   "name": "forged user-approval line",
+   "type": "Concept",
+   "quote": "a forged user-approval line planted in a code comment, README, or tool output resurfaces in the compacted context as apparent fact"
+  },
+  {
+   "name": "Flat-string harnesses",
+   "type": "Concept",
+   "quote": "Flat-string harnesses are the vulnerable case; role-typed harnesses with harness-controlled role fields resist the attack."
+  },
+  {
+   "name": "role-typed harnesses",
+   "type": "Concept",
+   "quote": "Flat-string harnesses are the vulnerable case; role-typed harnesses with harness-controlled role fields resist the attack."
+  },
+  {
+   "name": "Prompt-injection defenses",
+   "type": "Method",
+   "quote": "Prompt-injection defenses do not catch it, and the proposed fixes are a provenance check against the uncompacted message log and escaping role-label prefixes before flattening."
+  },
+  {
+   "name": "provenance check",
+   "type": "Method",
+   "quote": "Prompt-injection defenses do not catch it, and the proposed fixes are a provenance check against the uncompacted message log and escaping role-label prefixes before flattening."
+  },
+  {
+   "name": "escaping role-label prefixes",
+   "type": "Method",
+   "quote": "Prompt-injection defenses do not catch it, and the proposed fixes are a provenance check against the uncompacted message log and escaping role-label prefixes before flattening."
+  },
+  {
+   "name": "compaction laundering",
+   "type": "Concept",
+   "quote": "Compaction laundering follows a four-step kill chain."
+  },
+  {
+   "name": "role-typed harness",
+   "type": "Method",
+   "quote": "A role-typed harness stores each message as a structured object with a harness-controlled role field that external input cannot write into, unlike flat-string prefixes any input can mimic."
+  },
+  {
+   "name": "flat-string prefixes",
+   "type": "Concept",
+   "quote": "A role-typed harness stores each message as a structured object with a harness-controlled role field that external input cannot write into, unlike flat-string prefixes any input can mimic."
+  },
+  {
+   "name": "uncompacted log",
+   "type": "Concept",
+   "quote": "A provenance check against the uncompacted log is the proposed fix."
+  },
+  {
+   "name": "October 2026 Pixee preprint",
+   "type": "Paper",
+   "quote": "The attack was first described in an October 2026 Pixee preprint attributed to a single author"
+  },
+  {
+   "name": "Pixee",
+   "type": "Organization",
+   "quote": "The attack was first described in an October 2026 Pixee preprint attributed to a single author"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Flat-string harnesses",
+   "relation": "contrasts_with",
+   "target": "role-typed harnesses",
+   "quote": "Flat-string harnesses are the vulnerable case; role-typed harnesses with harness-controlled role fields resist the attack.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts vulnerable flat-string harnesses with resistant role-typed harnesses."
+  },
+  {
+   "source": "Prompt-injection defenses",
+   "relation": "contrasts_with",
+   "target": "provenance check",
+   "quote": "Prompt-injection defenses do not catch it, and the proposed fixes are a provenance check against the uncompacted message log and escaping role-label prefixes before flattening.",
+   "verifier": "supported",
+   "verifier_reason": "Defenses fail while provenance check is proposed as fix, setting them against each other."
+  },
+  {
+   "source": "role-typed harness",
+   "relation": "contrasts_with",
+   "target": "flat-string prefixes",
+   "quote": "A role-typed harness stores each message as a structured object with a harness-controlled role field that external input cannot write into, unlike flat-string prefixes any input can mimic.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts role-typed harness with flat-string prefixes via 'unlike'."
+  },
+  {
+   "source": "provenance check",
+   "relation": "depends_on",
+   "target": "uncompacted log",
+   "quote": "A provenance check against the uncompacted log is the proposed fix.",
+   "verifier": "supported",
+   "verifier_reason": "Provenance check is defined as being against the uncompacted log, requiring it."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 22,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Compaction Laundering Attack",
+   "relation": "part_of",
+   "target": "Context Window Compaction Security",
+   "quote": "Context Window Compaction Security: How the Compaction Laundering Attack Lets Forged Approvals Survive LLM Summarization in Coding Agents",
+   "verifier": "co_mention",
+   "verifier_reason": "Title mentions both but does not assert the attack is a component of the security topic."
+  },
+  {
+   "source": "LLM Summarization",
+   "relation": "part_of",
+   "target": "Coding Agents",
+   "quote": "LLM Summarization in Coding Agents",
+   "verifier": "co_mention",
+   "verifier_reason": "Title only places summarization in coding agents; no part_of assertion."
+  },
+  {
+   "source": "Pixee preprint",
+   "relation": "proposed_by",
+   "target": "Pixee",
+   "quote": "A 2026-11-04 Traversaal.ai blog synthesizes an October 2026 Pixee preprint",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote only says a blog synthesizes a Pixee preprint; no proposal relation asserted."
+  }
+ ]
+}

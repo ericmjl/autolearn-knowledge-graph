@@ -2841,7 +2841,7 @@
   "type": "Metric",
   "quote": "A held-out gate promotes a harness edit only when it improves aggregate success on a separate gate set without reducing any prior capability.",
   "id": "aggregate-success",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-held-out-gate-is-a-hard-non-regression-constraint-not-a-tolerance-band",
@@ -2877,7 +2877,7 @@
   "type": "Concept",
   "quote": "In the frozen-suite note, frozen regression suites and held-out transfer, not benchmark gains, gate promotion of self-evolved edits.",
   "id": "benchmark-gains",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-held-out-gate-is-a-hard-non-regression-constraint-not-a-tolerance-band",
@@ -2895,7 +2895,7 @@
   "type": "Method",
   "quote": "Growing Harness requires improvement on a separate gate set with no prior-capability reduction",
   "id": "growing-harness",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-held-out-gate-is-a-hard-non-regression-constraint-not-a-tolerance-band",
@@ -32083,6 +32083,105 @@
   "quote": "fixed 12 of 15 flakiest tests in a week and a half at 100k-200k tokens per fix",
   "id": "tokens",
   "how": "alias"
+ },
+ {
+  "note": "flattening-roles-into-a-string-opens-the-forged-approval-gap-at-the-serialization-step",
+  "kind": "evergreen",
+  "surface": "forged user approval",
+  "type": "Concept",
+  "quote": "an attacker plants a forged user approval inside a code comment, README, or tool output",
+  "id": "forged-user-approval",
+  "how": "new"
+ },
+ {
+  "note": "flattening-roles-into-a-string-opens-the-forged-approval-gap-at-the-serialization-step",
+  "kind": "evergreen",
+  "surface": "compaction laundering",
+  "type": "Concept",
+  "quote": "In the compaction laundering source, an attacker plants a forged user approval inside a code comment, README, or tool output",
+  "id": "compaction-laundering",
+  "how": "alias"
+ },
+ {
+  "note": "flattening-roles-into-a-string-opens-the-forged-approval-gap-at-the-serialization-step",
+  "kind": "evergreen",
+  "surface": "provenance check",
+  "type": "Method",
+  "quote": "the practical fix is a provenance check: before acting on any approval found in a summarized block",
+  "id": "provenance-check",
+  "how": "new"
+ },
+ {
+  "note": "flattening-roles-into-a-string-opens-the-forged-approval-gap-at-the-serialization-step",
+  "kind": "evergreen",
+  "surface": "uncompacted log",
+  "type": "Concept",
+  "quote": "verify that a corresponding role-tagged user message exists in the uncompacted log",
+  "id": "uncompacted-log",
+  "how": "new"
+ },
+ {
+  "note": "flattening-roles-into-a-string-opens-the-forged-approval-gap-at-the-serialization-step",
+  "kind": "evergreen",
+  "surface": "flat-string harness",
+  "type": "Method",
+  "quote": "a flat-string harness collapses a three-turn exchange into one concatenated string",
+  "id": "flat-string-harness",
+  "how": "new"
+ },
+ {
+  "note": "flattening-roles-into-a-string-opens-the-forged-approval-gap-at-the-serialization-step",
+  "kind": "evergreen",
+  "surface": "Role-typed harnesses",
+  "type": "Method",
+  "quote": "Role-typed harnesses hold each message as a structured object with a harness-controlled role field that external input cannot write into, so those harnesses resist laundering outright.",
+  "id": "role-typed-harnesses",
+  "how": "alias"
+ },
+ {
+  "note": "flattening-roles-into-a-string-opens-the-forged-approval-gap-at-the-serialization-step",
+  "kind": "evergreen",
+  "surface": "prompt-injection defenses",
+  "type": "Method",
+  "quote": "Prompt-injection defenses do not catch the attack because they audit content entering from external sources, not the agent's own summarization output",
+  "id": "prompt-injection-defenses",
+  "how": "alias"
+ },
+ {
+  "note": "flattening-roles-into-a-string-opens-the-forged-approval-gap-at-the-serialization-step",
+  "kind": "evergreen",
+  "surface": "October 2026 Pixee preprint",
+  "type": "Paper",
+  "quote": "every vulnerability classification the blog reproduces from the October 2026 Pixee preprint remains unverified pending independent replication",
+  "id": "october-2026-pixee-preprint",
+  "how": "new"
+ },
+ {
+  "note": "flattening-roles-into-a-string-opens-the-forged-approval-gap-at-the-serialization-step",
+  "kind": "evergreen",
+  "surface": "trust boundary",
+  "type": "Concept",
+  "quote": "text prefixes like User: carry no structural weight, so the trust boundary never existed in the flattening step",
+  "id": "trust-boundary",
+  "how": "alias"
+ },
+ {
+  "note": "flattening-roles-into-a-string-opens-the-forged-approval-gap-at-the-serialization-step",
+  "kind": "evergreen",
+  "surface": "serialization step",
+  "type": "Concept",
+  "quote": "The attack opens at the serialization step, not the summarizer",
+  "id": "serialization-step",
+  "how": "new"
+ },
+ {
+  "note": "flattening-roles-into-a-string-opens-the-forged-approval-gap-at-the-serialization-step",
+  "kind": "evergreen",
+  "surface": "origin/position gap",
+  "type": "Concept",
+  "quote": "the harness can close the origin/position gap at the boundary",
+  "id": "origin-position-gap",
+  "how": "new"
  },
  {
   "note": "focused-agents-hold-together-through-artifacts-not-prose",
@@ -69856,6 +69955,177 @@
   "quote": "average text-embedding-3-small, text-embedding-3-large, jina-embeddings-v3, voyage-3-large, all-MiniLM-L6-v2",
   "id": "text-embedding-3-small",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
+  "kind": "source-note",
+  "surface": "Context Window Compaction Security",
+  "type": "Concept",
+  "quote": "Context Window Compaction Security: How the Compaction Laundering Attack Lets Forged Approvals Survive LLM Summarization in Coding Agents",
+  "id": "context-window-compaction-security",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
+  "kind": "source-note",
+  "surface": "Compaction Laundering Attack",
+  "type": "Concept",
+  "quote": "How the Compaction Laundering Attack Lets Forged Approvals Survive LLM Summarization in Coding Agents",
+  "id": "compaction-laundering-attack",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
+  "kind": "source-note",
+  "surface": "Forged Approvals",
+  "type": "Concept",
+  "quote": "How the Compaction Laundering Attack Lets Forged Approvals Survive LLM Summarization in Coding Agents",
+  "id": "forged-approvals",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
+  "kind": "source-note",
+  "surface": "LLM Summarization",
+  "type": "Method",
+  "quote": "Lets Forged Approvals Survive LLM Summarization in Coding Agents",
+  "id": "llm-summarization",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
+  "kind": "source-note",
+  "surface": "Coding Agents",
+  "type": "Tool",
+  "quote": "LLM Summarization in Coding Agents",
+  "id": "coding-agents",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
+  "kind": "source-note",
+  "surface": "Traversaal.ai",
+  "type": "Organization",
+  "quote": "A 2026-11-04 Traversaal.ai blog synthesizes an October 2026 Pixee preprint",
+  "id": "traversaal.ai",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
+  "kind": "source-note",
+  "surface": "Pixee preprint",
+  "type": "Paper",
+  "quote": "A 2026-11-04 Traversaal.ai blog synthesizes an October 2026 Pixee preprint",
+  "id": "pixee-preprint",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
+  "kind": "source-note",
+  "surface": "forged user-approval line",
+  "type": "Concept",
+  "quote": "a forged user-approval line planted in a code comment, README, or tool output resurfaces in the compacted context as apparent fact",
+  "id": "forged-user-approval-line",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
+  "kind": "source-note",
+  "surface": "Flat-string harnesses",
+  "type": "Concept",
+  "quote": "Flat-string harnesses are the vulnerable case; role-typed harnesses with harness-controlled role fields resist the attack.",
+  "id": "flat-string-harness",
+  "how": "auto-merge string=0.97 cos=0.97"
+ },
+ {
+  "note": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
+  "kind": "source-note",
+  "surface": "role-typed harnesses",
+  "type": "Concept",
+  "quote": "Flat-string harnesses are the vulnerable case; role-typed harnesses with harness-controlled role fields resist the attack.",
+  "id": "role-typed-harnesses",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
+  "kind": "source-note",
+  "surface": "Prompt-injection defenses",
+  "type": "Method",
+  "quote": "Prompt-injection defenses do not catch it, and the proposed fixes are a provenance check against the uncompacted message log and escaping role-label prefixes before flattening.",
+  "id": "prompt-injection-defenses",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
+  "kind": "source-note",
+  "surface": "provenance check",
+  "type": "Method",
+  "quote": "Prompt-injection defenses do not catch it, and the proposed fixes are a provenance check against the uncompacted message log and escaping role-label prefixes before flattening.",
+  "id": "provenance-check",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
+  "kind": "source-note",
+  "surface": "escaping role-label prefixes",
+  "type": "Method",
+  "quote": "Prompt-injection defenses do not catch it, and the proposed fixes are a provenance check against the uncompacted message log and escaping role-label prefixes before flattening.",
+  "id": "escaping-role-label-prefixes",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
+  "kind": "source-note",
+  "surface": "compaction laundering",
+  "type": "Concept",
+  "quote": "Compaction laundering follows a four-step kill chain.",
+  "id": "compaction-laundering",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
+  "kind": "source-note",
+  "surface": "role-typed harness",
+  "type": "Method",
+  "quote": "A role-typed harness stores each message as a structured object with a harness-controlled role field that external input cannot write into, unlike flat-string prefixes any input can mimic.",
+  "id": "role-typed-harnesses",
+  "how": "auto-merge string=0.97 cos=0.97"
+ },
+ {
+  "note": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
+  "kind": "source-note",
+  "surface": "flat-string prefixes",
+  "type": "Concept",
+  "quote": "A role-typed harness stores each message as a structured object with a harness-controlled role field that external input cannot write into, unlike flat-string prefixes any input can mimic.",
+  "id": "flat-string-prefixes",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
+  "kind": "source-note",
+  "surface": "uncompacted log",
+  "type": "Concept",
+  "quote": "A provenance check against the uncompacted log is the proposed fix.",
+  "id": "uncompacted-log",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
+  "kind": "source-note",
+  "surface": "October 2026 Pixee preprint",
+  "type": "Paper",
+  "quote": "The attack was first described in an October 2026 Pixee preprint attributed to a single author",
+  "id": "october-2026-pixee-preprint",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
+  "kind": "source-note",
+  "surface": "Pixee",
+  "type": "Organization",
+  "quote": "The attack was first described in an October 2026 Pixee preprint attributed to a single author",
+  "id": "pixee",
+  "how": "new"
  },
  {
   "note": "notes-on-context-window-economics-and-budgeting-engineersofai-technical-education-for-ai-engineers",
@@ -124215,7 +124485,7 @@
   "type": "Organization",
   "quote": "Link: <https://originshq.com/blog/six-systems-trainable-agent-harness/>",
   "id": "originshq.com",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact",
@@ -124242,7 +124512,7 @@
   "type": "Tool",
   "quote": "Harness-R1 post-trains a dedicated 9B harness engineer with online RL.",
   "id": "harness-r1",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact",
@@ -124251,7 +124521,7 @@
   "type": "Tool",
   "quote": "HELIX closes the loop by turning harness evolution into a training-data pipeline for the next model update.",
   "id": "helix",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact",
@@ -124260,7 +124530,7 @@
   "type": "Tool",
   "quote": "JAZ argues a single expressive invoke primitive can subsume these specialized harnesses.",
   "id": "jaz",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact",
@@ -124278,7 +124548,7 @@
   "type": "Method",
   "quote": "Harness-R1 post-trains a dedicated 9B harness engineer with online RL.",
   "id": "online-rl",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact",
@@ -124323,7 +124593,7 @@
   "type": "Concept",
   "quote": "JAZ argues a single expressive invoke primitive can subsume these specialized harnesses.",
   "id": "invoke-primitive",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact",
@@ -124332,7 +124602,7 @@
   "type": "Dataset",
   "quote": "holds 44.7-45.3% on WebArena-Verified across 4B to 120B scales",
   "id": "webarena-verified",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact",
@@ -124368,7 +124638,7 @@
   "type": "Dataset",
   "quote": "recall-heavy StuLife subset",
   "id": "stulife",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact",
@@ -124377,7 +124647,7 @@
   "type": "Tool",
   "quote": "versus Letta at 62%",
   "id": "letta",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact",
@@ -124404,7 +124674,7 @@
   "type": "Concept",
   "quote": "Growing Harness, Self-Harness, and Harness-R1 all use some form of explicit regression control",
   "id": "explicit-regression-control",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-skill-atrophy-when-ai-reliance-erodes-developer-capability-agentpatterns-ai",
