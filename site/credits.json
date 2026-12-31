@@ -2890,6 +2890,13 @@
   "publication": "OpenAI",
   "date": "2026-03-19"
  },
+ "how-we-test-our-agents-by-committing-fraud": {
+  "title": "How we test our agents: by committing fraud",
+  "url": "https://brex-website.vercel.app/journal/articles/simulation-testing-ai-audit-agent",
+  "authors": "Rohit Mehta",
+  "publication": "Brex",
+  "date": "2026-03-12"
+ },
  "how-we-used-agentic-ai-to-automate-fixes-for-flaky-tests": {
   "title": "How We Used Agentic AI to Automate Fixes for Flaky Tests",
   "url": "https://konghq.com/blog/engineering/how-we-used-agentic-ai-to-fix-kong-gateways-flakiest-tests",
