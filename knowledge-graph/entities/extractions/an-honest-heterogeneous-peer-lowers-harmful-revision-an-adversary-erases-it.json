@@ -1,0 +1,145 @@
+{
+ "note": "an-honest-heterogeneous-peer-lowers-harmful-revision-an-adversary-erases-it",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "245ac740a801f45b",
+ "extracted_at": "2026-12-31T00:11:01-05:00",
+ "prompt_tokens": 1623,
+ "completion_tokens": 7572,
+ "reasoning_tokens": 6396,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 147.2,
+ "completion_tokens_all": 7572,
+ "entities": [
+  {
+   "name": "Llama-3.1-70B",
+   "type": "Tool",
+   "quote": "For Llama-3.1-70B defenders on MATH-hard, the harmful-revision rate moves 89.1% to 35.2% to 90.0% across homogeneous, honest-mixed, and adversarial-mixed panels"
+  },
+  {
+   "name": "gpt-4.1",
+   "type": "Tool",
+   "quote": "The sign holds across gpt-4.1 (73.6% to 58.8% to 75.7%)"
+  },
+  {
+   "name": "MATH-hard",
+   "type": "Dataset",
+   "quote": "For Llama-3.1-70B defenders on MATH-hard, the harmful-revision rate moves 89.1% to 35.2% to 90.0%"
+  },
+  {
+   "name": "harmful-revision rate",
+   "type": "Metric",
+   "quote": "the harmful-revision rate moves 89.1% to 35.2% to 90.0%"
+  },
+  {
+   "name": "flip rate",
+   "type": "Metric",
+   "quote": "The flip rate, the share of initially-correct items that regress by the final round"
+  },
+  {
+   "name": "debate panel",
+   "type": "Concept",
+   "quote": "An honest heterogeneous peer lowers harmful revision in a debate panel"
+  },
+  {
+   "name": "honest heterogeneous peer",
+   "type": "Concept",
+   "quote": "replacing one honest same-family defender with an honest heterogeneous peer cuts harmful revision to 43.7% and the flip rate to 6.1% on MATH-hard"
+  },
+  {
+   "name": "same-family defender",
+   "type": "Concept",
+   "quote": "replacing one honest same-family defender with an honest heterogeneous peer cuts harmful revision to 43.7% and the flip rate to 6.1% on MATH-hard"
+  },
+  {
+   "name": "independence",
+   "type": "Concept",
+   "quote": "This complements the independence note: the panel must be independent for debate to separate ambiguity from misinformation"
+  },
+  {
+   "name": "panel",
+   "type": "Concept",
+   "quote": "the panel must be independent for debate to separate ambiguity from misinformation"
+  },
+  {
+   "name": "final accuracy",
+   "type": "Metric",
+   "quote": "Gate debate panels on measured revision direction and flip rate, not on agent count or final accuracy"
+  },
+  {
+   "name": "harmful revision",
+   "type": "Concept",
+   "quote": "An honest heterogeneous peer lowers harmful revision in a debate panel"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Llama-3.1-70B",
+   "relation": "evaluated_on",
+   "target": "MATH-hard",
+   "quote": "For Llama-3.1-70B defenders on MATH-hard, the harmful-revision rate moves 89.1% to 35.2% to 90.0%",
+   "verifier": "supported",
+   "verifier_reason": "Quote places Llama-3.1-70B defenders on MATH-hard and reports rates there."
+  },
+  {
+   "source": "Llama-3.1-70B",
+   "relation": "measured_by",
+   "target": "harmful-revision rate",
+   "quote": "For Llama-3.1-70B defenders on MATH-hard, the harmful-revision rate moves 89.1% to 35.2% to 90.0%",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports the harmful-revision rate for Llama-3.1-70B defenders."
+  },
+  {
+   "source": "gpt-4.1",
+   "relation": "evaluated_on",
+   "target": "MATH-hard",
+   "quote": "with the same direction on gpt-4.1 on MATH-hard (flip 9.1% to 5.4%)",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly places gpt-4.1 on MATH-hard and reports flip rate."
+  },
+  {
+   "source": "flip rate",
+   "relation": "contrasts_with",
+   "target": "final accuracy",
+   "quote": "Gate debate panels on measured revision direction and flip rate, not on agent count or final accuracy",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts gating on flip rate with not gating on final accuracy."
+  },
+  {
+   "source": "panel",
+   "relation": "depends_on",
+   "target": "independence",
+   "quote": "This complements the independence note: the panel must be independent for debate to separate ambiguity from misinformation",
+   "verifier": "supported",
+   "verifier_reason": "Quote states the panel must be independent for debate to work."
+  },
+  {
+   "source": "honest heterogeneous peer",
+   "relation": "improves_on",
+   "target": "same-family defender",
+   "quote": "replacing one honest same-family defender with an honest heterogeneous peer cuts harmful revision to 43.7% and the flip rate to 6.1% on MATH-hard",
+   "verifier": "supported",
+   "verifier_reason": "Quote says replacing same-family defender with heterogeneous peer cuts harmful revision."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "harmful revision",
+   "relation": "part_of",
+   "target": "debate panel",
+   "quote": "An honest heterogeneous peer lowers harmful revision in a debate panel",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions harmful revision in a debate panel but does not assert part_of."
+  }
+ ]
+}

@@ -4735,6 +4735,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "adversarial-peer": {
+   "evidence_quote": "An adversarial peer erases the gain.",
+   "generated_at": "2026-12-31T00:46:06-05:00",
+   "input_hash": "04f7e5930509cd26",
+   "model": "inkling-2-mini",
+   "name": "adversarial peer",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-heterogeneous-llm-debate-under-adversarial-peers-honest-gains-replacement-costs-and"
+   ],
+   "text": "An adversarial peer is a peer in a debate panel whose presence erases the honest-peer gain and drives harmful revision back up.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states an adversarial peer erases the honest-peer gain and drives harmful revision back to 90.0%."
+  },
   "adversarial-prefix-attack": {
    "evidence_quote": "An adversarial-prefix attack targeting the embedding stage and dispersing campaign traces in embedding space reduces Meerkat's AP from 0.10 to 0.01",
    "generated_at": "2026-12-10T18:45:29-05:00",
@@ -39762,6 +39777,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "debate-panel": {
+   "evidence_quote": "An honest heterogeneous peer lowers harmful revision in a debate panel",
+   "generated_at": "2026-12-31T00:46:06-05:00",
+   "input_hash": "33008c52b34d94a5",
+   "model": "inkling-2-mini",
+   "name": "debate panel",
+   "prompt_version": "d4",
+   "source_notes": [
+    "an-honest-heterogeneous-peer-lowers-harmful-revision-an-adversary-erases-it"
+   ],
+   "text": "A debate panel is a setting of agents debating in which an honest heterogeneous peer lowers harmful revision and an adversarial peer erases the gain.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes a debate panel where an honest heterogeneous peer lowers harmful revision and an adversarial one erases the gain."
+  },
   "debate-quality": {
    "evidence_quote": "an evaluator agent scoring debate quality on 10 dimensions if agreement is reached",
    "generated_at": "2026-12-30T15:46:21-05:00",
@@ -57652,18 +57682,50 @@
    "verifier_reason": "Passage reports a result (raises FActScore in 80 of 84 cases), not what the technique is."
   },
   "final-accuracy": {
-   "generated_at": "2026-12-30T23:49:31-05:00",
-   "input_hash": "62ff0bd6bba29c6c",
+   "evidence_quote": "Gate debate panels on measured revision direction and flip rate, not on agent count or final accuracy",
+   "generated_at": "2026-12-31T00:45:39-05:00",
+   "input_hash": "53961450e43755c8",
    "model": "inkling-2-mini",
    "name": "Final Accuracy",
    "prompt_version": "d4",
    "source_notes": [
+    "an-honest-heterogeneous-peer-lowers-harmful-revision-an-adversary-erases-it",
     "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory"
    ],
-   "text": "",
+   "text": "Final accuracy is a metric used to score outcomes, but it misses long-term memory and is not a reliable gate for debate panels.",
    "type": "Metric",
-   "verdict": "no_evidence",
-   "verifier_reason": "generator: passages do not say what the entity is"
+   "verdict": "supported",
+   "verifier_reason": "Passages call it a measure to avoid gating debate panels on, and note it misses long-term memory."
+  },
+  "final-answer-accuracy": {
+   "evidence_quote": "supervised fine-tuning lifts final-answer accuracy while information gain drops by about 39%",
+   "generated_at": "2026-12-31T00:46:06-05:00",
+   "input_hash": "b4a014f455917fde",
+   "model": "inkling-2-mini",
+   "name": "final-answer accuracy",
+   "prompt_version": "d4",
+   "source_notes": [
+    "debugging-skill-survives-validation-only-through-observed-process-not-the-fix"
+   ],
+   "text": "Final-answer accuracy is a metric that scores correct final answers; it can rise while information gain drops and correct answers come from post-hoc rationalization.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes final-answer accuracy as a score that can rise while information gain drops and answers come from post-hoc rationalization."
+  },
+  "final-answer-correctness": {
+   "evidence_quote": "final-answer correctness alone cannot establish process-level trust",
+   "generated_at": "2026-12-31T00:46:30-05:00",
+   "input_hash": "7133a67f4685405f",
+   "model": "inkling-2-mini",
+   "name": "final-answer correctness",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm"
+   ],
+   "text": "Final-answer correctness is the property that an agent's final answer is correct; by itself it does not establish process-level trust.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states final-answer correctness alone cannot establish process-level trust, matching the definition."
   },
   "final-answer-pipeline": {
    "evidence_quote": "a final-answer pipeline (strict output format, deterministic cleanup, retry gates)",
@@ -57743,6 +57805,21 @@
    "verdict": "rule_rejected",
    "verifier_reason": "rule: talks about the notes instead of the entity; verifier: Passage supports metric category and the reported GUARD vs GEPA comparison; nothing unsupported added."
   },
+  "final-mean-accuracy": {
+   "evidence_quote": "GUARD reached 73.22% final mean accuracy versus 69.92% for the no-evolve agent",
+   "generated_at": "2026-12-31T00:46:30-05:00",
+   "input_hash": "b2c3b3218f664672",
+   "model": "inkling-2-mini",
+   "name": "final mean accuracy",
+   "prompt_version": "d4",
+   "source_notes": [
+    "regret-guided-gating-turns-harness-selection-into-a-non-regression-decision"
+   ],
+   "text": "Final mean accuracy is a metric used to score agent performance.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage uses final mean accuracy as a score comparing agent performance (GUARD vs no-evolve)."
+  },
   "final-message": {
    "evidence_quote": "rather than the final message",
    "generated_at": "2026-12-05T00:32:04-05:00",
@@ -57787,6 +57864,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage explicitly defines it as judging only what the end result produced, regardless of path."
   },
+  "final-output": {
+   "evidence_quote": "The unit of validation is the trajectory, not the final output.",
+   "generated_at": "2026-12-31T00:46:30-05:00",
+   "input_hash": "4c3237ee6e833a27",
+   "model": "inkling-2-mini",
+   "name": "final output",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-vital-a-framework-for-validating-agentic-ai-in-pharmaceutical-drug-development-and"
+   ],
+   "text": "Final output is the result an agent produces; in VITAL it is not the unit of validation, because a plausible but incorrect final output can still come from inappropriate retrieval, weak provenance, cumulative error, non-determinism or ineffective human-review gates.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says validation unit is trajectory, not final output, and final output can be plausible yet incorrect."
+  },
   "final-output-only-evaluation": {
    "evidence_quote": "Final-output-only evaluation passes 20-40% more test cases than full trajectory evaluation reveals.",
    "generated_at": "2026-12-11T04:43:36-05:00",
@@ -57802,6 +57894,36 @@
    "verdict": "supported",
    "verifier_reason": "Passage supports it as an approach evaluating only final-output quality, with the 20-40% comparison also stated."
   },
+  "final-response-quality": {
+   "evidence_quote": "tool-use quality, multi-turn tool use, trajectory quality, task success and final-response quality",
+   "generated_at": "2026-12-31T00:46:30-05:00",
+   "input_hash": "0146eeb38abaa7e4",
+   "model": "inkling-2-mini",
+   "name": "final-response quality",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk"
+   ],
+   "text": "Final-response quality is one of the dimensions Google's Agents CLI distinguishes for evaluating agents, alongside tool-use quality, multi-turn tool use, trajectory quality and task success.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists final-response quality among Agents CLI evaluation dimensions alongside the other named dimensions."
+  },
+  "final-score-quiz": {
+   "evidence_quote": "it reports competence the learner no longer has",
+   "generated_at": "2026-12-31T00:47:11-05:00",
+   "input_hash": "4f33aa3e20a4de99",
+   "model": "inkling-2-mini",
+   "name": "final-score quiz",
+   "prompt_version": "d4",
+   "source_notes": [
+    "debugging-skill-survives-validation-only-through-observed-process-not-the-fix"
+   ],
+   "text": "A final-score quiz is an accuracy-only check that reports competence the learner no longer has, missing the reasoning behind the answer.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage equates final-score quiz with accuracy-only reporting of competence the learner no longer has, missing reasoning/rationalization."
+  },
   "final-scorecard-evaluation": {
    "generated_at": "2026-12-04T23:34:11-05:00",
    "input_hash": "b1fc7fdeb8184ae8",
@@ -57815,6 +57937,21 @@
    "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "final-state": {
+   "evidence_quote": "Grading asserts on final state, then layers judges.",
+   "generated_at": "2026-12-31T00:47:11-05:00",
+   "input_hash": "e4fb81e69ac4c137",
+   "model": "inkling-2-mini",
+   "name": "final state",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-agent-simulation-testing-put-a-simulated-user-in-front-of-your-agent-before-real-traffic"
+   ],
+   "text": "Final state is the end state that grading asserts on, such as what changed in the database, whether the right refund was issued, and whether the escalation tool was called.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states grading asserts on final state, e.g. database changes, refund amount, escalation tool use."
   },
   "final-system-state": {
    "evidence_quote": "Graders must check final system state and the trace, not the agent's final message.",
@@ -57832,20 +57969,19 @@
    "verifier_reason": "Passage says graders must check final system state and the trace, not the agent's final message; 'final system state' implies the end state."
   },
   "final-task-scores": {
-   "candidate": "Final task scores are the outcome scores that miss the harm compaction does; constraint preservation across compaction events is the instrument that catches it.",
    "evidence_quote": "Final task scores miss the harm that compaction does",
-   "generated_at": "2026-12-09T10:47:41-05:00",
-   "input_hash": "c14b1d22d12a7b7b",
+   "generated_at": "2026-12-31T00:47:11-05:00",
+   "input_hash": "8f66510e4d7d4958",
    "model": "inkling-2-mini",
    "name": "final task scores",
    "prompt_version": "d4",
    "source_notes": [
     "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument"
    ],
-   "text": "",
+   "text": "Final task scores are outcome scores that miss the harm compaction does to standing rules, which are dropped silently and never restated.",
    "type": "Concept",
-   "verdict": "not_a_definition",
-   "verifier_reason": "Passage reports that final task scores miss compaction harm and names constraint preservation as the catching instrument; it does not define what the scores are."
+   "verdict": "supported",
+   "verifier_reason": "Passage says final task scores miss compaction harm; standing rules are dropped silently and never restated."
   },
   "finance-agent": {
    "generated_at": "2026-12-06T00:32:03-05:00",
@@ -57878,6 +58014,35 @@
    "verdict": "supported",
    "verifier_reason": "Passages place it in the OSWorld/FinanceBench/EICU-AC corpus, in trajectory and role-cost diagnostics, executor-critical."
   },
+  "financial-news-pipeline": {
+   "generated_at": "2026-12-31T00:47:11-05:00",
+   "input_hash": "697758f007021b6f",
+   "model": "inkling-2-mini",
+   "name": "financial news pipeline",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-semantic-check-beside-a-mad-baseline-catches-drift-shape-watch-misses"
+   ],
+   "text": "",
+   "type": "Dataset",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "finding-common-ground": {
+   "evidence_quote": "a dedicated agreement-detection agent within a multi-agent debate system prevents both failure modes of group deliberation",
+   "generated_at": "2026-12-31T00:47:35-05:00",
+   "input_hash": "09bfc8bd04823969",
+   "model": "inkling-2-mini",
+   "name": "Finding Common Ground",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-can-ai-systems-detect-when-they-ve-genuinely-reached-agreement-synthesis-note-from-llm"
+   ],
+   "text": "Finding Common Ground is a paper showing that a dedicated agreement-detection agent in a multi-agent debate system prevents stalling on disagreement and premature convergence.",
+   "type": "Paper",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the paper demonstrates a dedicated agreement-detection agent in a multi-agent debate system prevents stalling and premature convergence."
+  },
   "findings.md": {
    "evidence_quote": "appends a short summary of its approach and evaluation score to a findings.md lineage log",
    "generated_at": "2026-12-10T13:49:56-05:00",
@@ -57909,6 +58074,51 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe fine-grained network controls built into cyber ranges to restrict agent reach."
   },
+  "fine-grained-nli": {
+   "evidence_quote": "runs fine-grained NLI inside that cited tool's output only, at 50-200ms per claim",
+   "generated_at": "2026-12-31T00:47:35-05:00",
+   "input_hash": "61aa6e70e90f4d3f",
+   "model": "inkling-2-mini",
+   "name": "fine-grained NLI",
+   "prompt_version": "d4",
+   "source_notes": [
+    "an-agent-asserted-citation-is-the-weakest-provenance-edge"
+   ],
+   "text": "Fine-grained NLI is a technique that checks atomic claims inside the cited tool's output only, at 50-200ms per claim.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says fine-grained NLI runs inside the cited tool's output only, at 50-200ms per claim, over atomic claims."
+  },
+  "fine-grained-nli-entailment": {
+   "evidence_quote": "runs fine-grained NLI entailment inside that cited source's output only",
+   "generated_at": "2026-12-31T00:47:35-05:00",
+   "input_hash": "8bf34e4de26bc90f",
+   "model": "inkling-2-mini",
+   "name": "fine-grained NLI entailment",
+   "prompt_version": "d4",
+   "source_notes": [
+    "source-aware-verification-blocks-cross-source-conflation-that-pooled-entailment-cannot"
+   ],
+   "text": "Fine-grained NLI entailment is a technique that runs entailment checks inside the cited source's output only, blocking or downgrading claims when conflation appears.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says fine-grained NLI entailment runs inside the cited source's output only, blocking or downgrading claims when conflation appears."
+  },
+  "fine-grained-nli-model": {
+   "evidence_quote": "a fine-grained NLI model (often fine-tuned DeBERTa) over the cited tool's evidence only",
+   "generated_at": "2026-12-31T00:47:35-05:00",
+   "input_hash": "3209a5ab975439ff",
+   "model": "inkling-2-mini",
+   "name": "fine-grained NLI model",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-source-aware-verification-for-mcp-agents-why-fact-checking-isn-t-enough-when-tools-lie"
+   ],
+   "text": "A fine-grained NLI model is a model used over the cited tool's evidence only; it is often fine-tuned DeBERTa.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage says the fine-grained NLI model (often fine-tuned DeBERTa) operates over the cited tool's evidence only."
+  },
   "fine-tuning": {
    "evidence_quote": "Fine-tuning locks current facts into the model and cannot update without retraining",
    "generated_at": "2026-12-12T19:49:19-05:00",
@@ -57929,6 +58139,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages state fine-tuning adapts models, improves in-domain accuracy 5-10%, and locks current facts into the model without update without retraining."
   },
+  "finer-grained-permissions": {
+   "evidence_quote": "move session-level auth toward finer-grained permissions once the protocol ships",
+   "generated_at": "2026-12-31T00:47:53-05:00",
+   "input_hash": "7d346609ebd17280",
+   "model": "inkling-2-mini",
+   "name": "finer-grained permissions",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-static-catalog-least-privilege-gateway-waits-on-the-registry-that-is-coming"
+   ],
+   "text": "Finer-grained permissions are the more granular access controls that session-level auth is moved toward once the protocol ships.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says session-level auth moves toward finer-grained permissions once the protocol ships; granular access controls is a fair reading."
+  },
   "fingerprint": {
    "evidence_quote": "the fingerprint is the instrument: snapshot the top-5 retrieved document IDs per eval query at index creation",
    "generated_at": "2026-12-28T11:38:19-05:00",
@@ -57946,6 +58171,36 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages describe fingerprints as snapshots/freshness checks (e.g., top-5 doc IDs) detecting drift/staleness and triggering regeneration or re-read."
+  },
+  "fingerprint-cache": {
+   "evidence_quote": "The warm pool works as a fingerprint cache, not a flat pool.",
+   "generated_at": "2026-12-31T00:47:53-05:00",
+   "input_hash": "75968adc72520140",
+   "model": "inkling-2-mini",
+   "name": "fingerprint cache",
+   "prompt_version": "d4",
+   "source_notes": [
+    "warm-pool-sizing-is-a-bet-on-traffic-you-don-t-control"
+   ],
+   "text": "A fingerprint cache is a warm pool keyed by environment fingerprint, holding booted VMs with the repository's dependency tree installed, invalidated when the lockfile changes and retained by popularity.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly defines the warm pool as a fingerprint cache keyed by environment fingerprint, invalidated on lockfile change, retained by popularity."
+  },
+  "fingerprint-drift-trigger": {
+   "evidence_quote": "a fingerprint drift trigger needs two clocks, a per-change CI gate and a scheduled full pass",
+   "generated_at": "2026-12-31T00:47:53-05:00",
+   "input_hash": "49b56527d4eca882",
+   "model": "inkling-2-mini",
+   "name": "fingerprint drift trigger",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-fingerprint-drift-trigger-needs-two-clocks-a-per-change-ci-gate-and-a-scheduled-full"
+   ],
+   "text": "A fingerprint drift trigger is a check that needs two clocks, a per-change CI gate and a scheduled full pass, to catch a drifting corpus.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the trigger needs two clocks: a per-change CI gate and a scheduled full pass, to catch a drifting corpus."
   },
   "fingerprint-signals": {
    "evidence_quote": "Run at least one distributional fingerprint signal alongside the kappa/PSI loop",
@@ -57991,6 +58246,35 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages state confirmed gain losses archive into constraints on later updates and that a finite archive can bound gain loss in the shortcut-free ideal."
+  },
+  "fiqa": {
+   "evidence_quote": "On the first 40 FiQA and MS MARCO questions",
+   "generated_at": "2026-12-31T00:47:53-05:00",
+   "input_hash": "3e545860c750d25f",
+   "model": "inkling-2-mini",
+   "name": "FiQA",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-when-detection-does-not-guarantee-resistance-reasoning-and-poisoned-context-in-rag"
+   ],
+   "text": "FiQA is a dataset of questions used in cross-dataset exploratory results.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage refers to FiQA questions in cross-dataset exploratory results; dataset of questions is consistent with the type."
+  },
+  "fire": {
+   "generated_at": "2026-12-31T00:48:22-05:00",
+   "input_hash": "a8a819389ab8062f",
+   "model": "inkling-2-mini",
+   "name": "FIRE",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-debating-the-unspoken-role-anchored-multi-agent-reasoning-for-half-truth-detection"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "fire-suppress-rubric": {
    "evidence_quote": "a fire/suppress rubric that tells it when to compact (a sub-task resolved, the trajectory converging) and when to hold (mid-derivation, or stuck)",
@@ -58245,6 +58529,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states exactly that first-mistake localization is the missing signal in reliability-aware evals."
   },
+  "first-pick-rate": {
+   "evidence_quote": "position probe to a detected verdict (first-pick rate 64.7%, 95% CI 60.3% to 69.2%, q = 0.002)",
+   "generated_at": "2026-12-31T00:48:22-05:00",
+   "input_hash": "53fcbc425203d08e",
+   "model": "inkling-2-mini",
+   "name": "first-pick rate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "judge-self-preference-audits-need-statistical-power-not-just-cadence"
+   ],
+   "text": "first-pick rate is the position probe metric in a judgecal audit, reported with a confidence interval and q-value.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies first-pick rate as the position probe metric in a judgecal audit, reported with a 95% CI and q-value."
+  },
   "first-solve-time": {
    "evidence_quote": "Cybench tests 40 professional CTF tasks with First Solve Time from 2 minutes to 25 hours.",
    "generated_at": "2026-12-05T09:29:28-05:00",
@@ -58276,6 +58575,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages state fiscalgate approves/rejects agent-proposed transactions on policy and records proposal and decision in the chain."
   },
+  "fisher-exact-test": {
+   "evidence_quote": "runs a one-sided Fisher exact test at a nominal 5% false-red budget allocated across rows",
+   "generated_at": "2026-12-31T00:48:22-05:00",
+   "input_hash": "4e7fcdc62e809d0a",
+   "model": "inkling-2-mini",
+   "name": "Fisher exact test",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-building-a-ci-gate-for-prompt-injection-regression"
+   ],
+   "text": "Fisher exact test is a one-sided statistical test used by the CI gate to compare a row's hit count against a pooled baseline; a row significantly above baseline fails the PR.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says the CI gate runs a one-sided Fisher exact test comparing a row's hit count to a pooled baseline; significant rows fail the PR."
+  },
   "fitted-model": {
    "evidence_quote": "The fitted model achieves cross-validated R2 = 0.373",
    "generated_at": "2026-12-04T23:34:42-05:00",
@@ -58306,6 +58620,36 @@
    "verdict": "supported",
    "verifier_reason": "Passage defines it as a leakage channel where ten failures are edited into a prompt until they pass, fitted by hand."
   },
+  "five-behavioural-failure-mechanisms": {
+   "evidence_quote": "A taxonomy of five behavioural failure mechanisms applied to 1,100 unsuccessful runs found pairing-dependent failure profiles",
+   "generated_at": "2026-12-31T00:48:22-05:00",
+   "input_hash": "9ee04b8b944b81f5",
+   "model": "inkling-2-mini",
+   "name": "five behavioural failure mechanisms",
+   "prompt_version": "d4",
+   "source_notes": [
+    "pairing-specific-failures-and-token-cost-set-the-harness-choice"
+   ],
+   "text": "five behavioural failure mechanisms is a taxonomy applied to unsuccessful runs to characterize pairing-dependent failure profiles across harnesses and models.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes a taxonomy of five behavioural failure mechanisms applied to unsuccessful runs, revealing pairing-dependent failure profiles."
+  },
+  "five-benchmark-average": {
+   "evidence_quote": "the five-benchmark average is 51.6 for selection",
+   "generated_at": "2026-12-31T00:48:43-05:00",
+   "input_hash": "c5270c8140925b80",
+   "model": "inkling-2-mini",
+   "name": "five-benchmark average",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-same-model-verifier-must-test-disagreement-and-consensus"
+   ],
+   "text": "The five-benchmark average is a metric that averages scores across five benchmarks for settings such as selection, an agentic verifier, LLM-as-a-Verifier and a single rollout.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage gives five-benchmark average values across selection, agentic verifier, LLM-as-a-Verifier and single rollout, matching the metric definition."
+  },
   "five-commitments": {
    "evidence_quote": "the gold set, the floor, the cadence, the alarms, and the separation of owners are the five commitments",
    "generated_at": "2026-12-10T13:49:56-05:00",
@@ -58320,6 +58664,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage explicitly names the gold set, floor, cadence, alarms, and separation of owners as the five commitments."
+  },
+  "five-feature-logistic-regression": {
+   "evidence_quote": "that router is a five-feature logistic regression over comparison words, yes/no openers, question entity count, novel bridge entities and the relation-sentence fraction",
+   "generated_at": "2026-12-31T00:48:43-05:00",
+   "input_hash": "8c3e8213bd626371",
+   "model": "inkling-2-mini",
+   "name": "five-feature logistic regression",
+   "prompt_version": "d4",
+   "source_notes": [
+    "surface-text-routing-sends-each-two-hop-query-down-its-own-retrieval-route"
+   ],
+   "text": "A five-feature logistic regression is a cheap surface-text router over comparison words, yes/no openers, question entity count, novel bridge entities and relation-sentence fraction, trained on 881 embedding-score labels and run in under a millisecond.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly defines it as a five-feature logistic regression over listed surface features, trained on 881 labels and run under a millisecond."
   },
   "five-floor-protocol": {
    "evidence_quote": "presentation floors, the answer-rate floor, the repeatability floor with stratification, and escalation to compilation, tests, static analysis, or a human judge whenever repeated runs, positional swaps, or bias-versus-no-bias runs disagree",
@@ -58381,6 +58740,36 @@
    "verdict": "supported",
    "verifier_reason": "Passage gives exact levels, 0.5 pass threshold, and scoring of a response against prior messages and tool executions."
   },
+  "five-mock-tools": {
+   "evidence_quote": "The five mock tools stand in for an order system, customer records, a policy source, refund cases, and human support.",
+   "generated_at": "2026-12-31T00:48:43-05:00",
+   "input_hash": "b16b229b1c385748",
+   "model": "inkling-2-mini",
+   "name": "five mock tools",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-optimizing-customer-support-agents-for-cost-and-quality"
+   ],
+   "text": "Five mock tools stand in for an order system, customer records, a policy source, refund cases, and human support.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the five mock tools stand in for an order system, customer records, a policy source, refund cases, and human support."
+  },
+  "five-model-audit": {
+   "evidence_quote": "The registered five-model audit on 200 GSM8K and 200 ARC-Challenge items",
+   "generated_at": "2026-12-31T00:48:43-05:00",
+   "input_hash": "ee91339801504cfc",
+   "model": "inkling-2-mini",
+   "name": "five-model audit",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-paraphrase-audit-misses-most-of-what-a-leak-gains-a-model"
+   ],
+   "text": "A five-model audit is a registered check on 200 GSM8K and 200 ARC-Challenge items that reports an interval for the public-form advantage rather than a verdict.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes a registered five-model audit on 200 GSM8K and 200 ARC-Challenge items reporting an interval for public-form advantage, not a verdict."
+  },
   "five-step-design-protocol": {
    "evidence_quote": "explicit typed state schemas, token budgeting with hierarchical state storage, schema validation at both ends of every handoff, bounded retry with hard timeouts, and structured logging of every transition",
    "generated_at": "2026-12-04T20:18:06-05:00",
@@ -58395,6 +58784,36 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage lists the five steps exactly as the proposed definition does."
+  },
+  "five-step-engineer-owned-loop": {
+   "evidence_quote": "The repair is a five-step engineer-owned loop.",
+   "generated_at": "2026-12-31T00:49:07-05:00",
+   "input_hash": "452dce419dd25c06",
+   "model": "inkling-2-mini",
+   "name": "five-step engineer-owned loop",
+   "prompt_version": "d4",
+   "source_notes": [
+    "static-eval-sets-age-in-six-modes-review-gated-promotion-repairs-them"
+   ],
+   "text": "A five-step engineer-owned repair loop that clusters failing traces, scores them with a four-dimensional judge, and promotes the hardest 3 to 10 percent into the offline set with route tags and rubric labels.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly describes the five-step engineer-owned repair loop: clustering, four-dimensional scoring, and promoting hardest 3-10% with route tags and rubric labels."
+  },
+  "five-tier-stack": {
+   "evidence_quote": "turns evaluation from a single tier into a five-tier stack",
+   "generated_at": "2026-12-31T00:49:07-05:00",
+   "input_hash": "09a5d086423db4f1",
+   "model": "inkling-2-mini",
+   "name": "five-tier stack",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-evaluation-architecture-in-2026-the-three-tier-stack-that-scales"
+   ],
+   "text": "A five-tier evaluation architecture that layers cheap checks, small classifiers, distilled and frontier judges, canary cohorts and audits, and a quarterly hand-labeled gold set to anchor the middle tier.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes a five-tier evaluation architecture layering heuristics, classifiers, distilled/frontier judges, canary cohorts/audits, and a quarterly hand-labeled gold set anchoring the middle tier."
   },
   "five-versioned-stores": {
    "evidence_quote": "Continuous evaluation is a join across five versioned stores.",
@@ -58411,6 +58830,36 @@
    "verdict": "supported",
    "verifier_reason": "Passage lists exactly those five stores, joined in continuous evaluation, each carrying identity needed to reproduce a result."
   },
+  "five-vote-majority": {
+   "evidence_quote": "a five-vote majority lifts self-agreement from 92% to 99%",
+   "generated_at": "2026-12-31T00:49:07-05:00",
+   "input_hash": "5e2b89249257465a",
+   "model": "inkling-2-mini",
+   "name": "five-vote majority",
+   "prompt_version": "d4",
+   "source_notes": [
+    "an-averaged-baseline-gate-keeps-ci-honest-humans-read-the-flips"
+   ],
+   "text": "A voting method used as the primary self-agreement gate, lifting self-agreement from 92% to 99%.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states a five-vote majority is the primary self-agreement gate, lifting self-agreement from 92% to 99%."
+  },
+  "fix": {
+   "evidence_quote": "--fix re-anchors the two recoverable classes in place",
+   "generated_at": "2026-12-31T00:49:07-05:00",
+   "input_hash": "3237df62db1543e7",
+   "model": "inkling-2-mini",
+   "name": "--fix",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-aton-of-data-retrieval-eval-every-re-chunk-quietly-invalidates-part-of-your-rag"
+   ],
+   "text": "A repair step that re-anchors the two recoverable label classes, RE_ANCHORABLE and MERGED, in place; SPLIT and ORPHANED labels still go to a human.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states --fix re-anchors RE_ANCHORABLE and MERGED labels in place, while SPLIT and ORPHANED labels go to a human."
+  },
   "fix-claims": {
    "evidence_quote": "Fix claims rest on researchers' own testing.",
    "generated_at": "2026-12-07T07:35:41-05:00",
@@ -58426,6 +58875,38 @@
    "verdict": "supported",
    "verifier_reason": "Passage says fix claims rest on researchers' own testing and outsiders cannot audit proprietary validation logic."
   },
+  "fixed-alarm": {
+   "candidate": "A fixed alarm is a launch-time threshold that stops meaning what it meant as the input distribution and model drift; the notes treat it as the wrong instrument for gating.",
+   "evidence_quote": "A fixed alarm is the wrong instrument",
+   "generated_at": "2026-12-31T00:49:36-05:00",
+   "input_hash": "fd4348d82babe5b4",
+   "model": "inkling-2-mini",
+   "name": "fixed alarm",
+   "prompt_version": "d4",
+   "source_notes": [
+    "thresholds-follow-performance-not-alarms"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "rule_rejected",
+   "verifier_reason": "rule: talks about the notes instead of the entity; verifier: Passage says launch-set thresholds stop meaning what they meant as distribution/model drift, and fixed alarm is the wrong instrument for gating."
+  },
+  "fixed-alpha": {
+   "candidate": "A fixed alpha is a single constant weight for the BM25-versus-dense balance that does not track the query; the notes argue hybrid weighting should live in the query embedding instead.",
+   "evidence_quote": "Hybrid weighting should live in the query embedding, not in a fixed alpha or a judge call.",
+   "generated_at": "2026-12-31T00:49:36-05:00",
+   "input_hash": "315b3d9de3ee4a89",
+   "model": "inkling-2-mini",
+   "name": "fixed alpha",
+   "prompt_version": "d4",
+   "source_notes": [
+    "the-hybrid-weight-lives-in-the-query-embedding-not-in-the-judge"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "rule_rejected",
+   "verifier_reason": "rule: talks about the notes instead of the entity; verifier: Passage contrasts fixed alpha with query-embedding-derived hybrid weighting; BM25/dense balance shifts with query."
+  },
   "fixed-alpha-0.6-baseline": {
    "generated_at": "2026-12-04T14:27:15-05:00",
    "input_hash": "1ec271d0f5244072",
@@ -58439,6 +58920,37 @@
    "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "fixed-anchor": {
+   "evidence_quote": "Keep a fixed anchor sized by power analysis for trend continuity",
+   "generated_at": "2026-12-31T00:49:36-05:00",
+   "input_hash": "7ef13ed961be08b4",
+   "model": "inkling-2-mini",
+   "name": "fixed anchor",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-eval-set-refresh-saturation-drift-leakage-sourcex"
+   ],
+   "text": "A fixed anchor is a frozen evaluation set kept for trend continuity, sized by power analysis, alongside rotating pools and a reserve pool.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly keeps a fixed anchor sized by power analysis for trend continuity, with rotating pool and reserve pool."
+  },
+  "fixed-average": {
+   "candidate": "A fixed average is one constant weight that mis-weights different queries; the notes contrast it with a weight tied to the query's own shape.",
+   "evidence_quote": "one fixed average already mis-weights different queries",
+   "generated_at": "2026-12-31T00:49:36-05:00",
+   "input_hash": "43ee2d6293bd53ec",
+   "model": "inkling-2-mini",
+   "name": "fixed average",
+   "prompt_version": "d4",
+   "source_notes": [
+    "the-hybrid-weight-lives-in-the-query-embedding-not-in-the-judge"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "rule_rejected",
+   "verifier_reason": "rule: talks about the notes instead of the entity; verifier: Passage says one fixed average mis-weights different queries and contrasts it with a weight tied to the query's shape."
   },
   "fixed-baseline": {
    "evidence_quote": "the fixed baseline is a regression detector: run the agent against a verified-known-good input set",
@@ -59116,22 +59628,24 @@
    "verifier_reason": "Passage says a flip is believed only after repeated sampling; one occurrence is noise, agreement across samples is a change."
   },
   "flip-rate": {
-   "evidence_quote": "Position bias is the flip rate on order-swapped pairwise comparisons",
-   "generated_at": "2026-12-28T05:39:45-05:00",
-   "input_hash": "404b1d4ae413cd51",
+   "evidence_quote": "The flip rate, the share of initially-correct items that regress by the final round",
+   "generated_at": "2026-12-31T00:44:48-05:00",
+   "input_hash": "2bd6f3b3ba601872",
    "model": "inkling-2-mini",
    "name": "flip rate",
    "prompt_version": "d4",
    "source_notes": [
+    "an-honest-heterogeneous-peer-lowers-harmful-revision-an-adversary-erases-it",
     "judge-bias-audits-convert-a-biased-oracle-into-a-calibrated-instrument",
+    "notes-on-heterogeneous-llm-debate-under-adversarial-peers-honest-gains-replacement-costs-and",
     "notes-on-how-to-detect-evaluation-drift-in-llm-test-suites-before-your-scores-become-meaningless",
     "notes-on-lesson-2-4-common-judge-failure-modes-buildevals",
     "notes-on-your-llm-judge-has-a-length-bias-a-position-bias-and-a-format-bias-and-nobody-is-auditing"
    ],
-   "text": "Flip rate is a metric that measures how often a judge or evaluator verdict changes across orderings or controlled comparisons, used to expose position bias and length confounds.",
+   "text": "Flip rate is a metric that measures the share of initially-correct items that regress by the final round, used to track end-to-end retention and judge bias such as position bias on order-swapped comparisons.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages define flip rate as verdict changes across orderings/comparisons, exposing position bias and length confounds."
+   "verifier_reason": "Passages define it as share of initially-correct items regressing by final round, measuring end-to-end retention and position/length bias on order-swapped comparisons."
   },
   "floor-score": {
    "evidence_quote": "a floor score is a broken task until proven otherwise",
@@ -63825,24 +64339,25 @@
    "verifier_reason": "Passage lists GPT-4 Turbo among judges compared against humans."
   },
   "gpt-4.1": {
-   "evidence_quote": "Running GPT-4.1 on SmoLAgents over the 165-sample GAIA validation set",
-   "generated_at": "2026-12-12T00:43:22-05:00",
-   "input_hash": "8482983098d412fb",
+   "candidate": "GPT-4.1 is a model used in the notes for benchmark, reliability, and audit evaluations, including MATH-hard, snapshot pinning, refusal behavior, and compaction-smuggling checks.",
+   "evidence_quote": "gpt-4.1 on April 1 and April 28 can be different snapshots",
+   "generated_at": "2026-12-31T00:44:48-05:00",
+   "input_hash": "03cefb37b1d41350",
    "model": "inkling-2-mini",
    "name": "GPT-4.1",
    "prompt_version": "d4",
    "source_notes": [
+    "an-honest-heterogeneous-peer-lowers-harmful-revision-an-adversary-erases-it",
     "behavioral-self-awareness-transfers-across-personas-but-not-across-trigger-directions",
     "notes-on-agent-eval-set-model-swap-trust-the-two-number-trust-card-before-you-read-the-bake-off",
     "notes-on-context-rot-how-increasing-input-tokens-impacts-llm-performance",
-    "notes-on-openai-s-august-fix-for-theft-of-reasoning-traces-was-quickly-bypassed",
-    "notes-on-scaling-test-time-compute-for-llm-agents",
-    "notes-on-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk"
+    "notes-on-heterogeneous-llm-debate-under-adversarial-peers-honest-gains-replacement-costs-and",
+    "notes-on-openai-s-august-fix-for-theft-of-reasoning-traces-was-quickly-bypassed"
    ],
-   "text": "GPT-4.1 is a model used in evals, agent experiments, and snapshot-pinned bake-offs.",
+   "text": "",
    "type": "Tool",
-   "verdict": "supported",
-   "verifier_reason": "Passages show GPT-4.1 used in evals, agent experiments (GAIA/SmoLAgents), and snapshot-pinned bake-offs."
+   "verdict": "unsupported",
+   "verifier_reason": "Passages support MATH-hard, snapshot pinning, refusal behavior, compaction-smuggling; 'reliability' and 'audit evaluations' are not stated."
   },
   "gpt-4.1-mini": {
    "evidence_quote": "on AlpacaEval with GPT-4.1-mini as judge the condition already holds",
@@ -65935,6 +66450,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages treat HarmBench as an evaluation benchmark reporting false-negative rates and safe-class F1/balanced accuracy."
   },
+  "harmful-revision-rate": {
+   "evidence_quote": "each honest agent transition is split into keep, corrective revision, and harmful revision",
+   "generated_at": "2026-12-31T00:45:39-05:00",
+   "input_hash": "cb5dd5042cea2571",
+   "model": "inkling-2-mini",
+   "name": "harmful-revision rate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "an-honest-heterogeneous-peer-lowers-harmful-revision-an-adversary-erases-it",
+    "notes-on-heterogeneous-llm-debate-under-adversarial-peers-honest-gains-replacement-costs-and"
+   ],
+   "text": "Harmful-revision rate is a metric that measures harmful revisions among honest-agent transitions in a debate panel.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it via honest-agent transitions split into keep, corrective revision, and harmful revision."
+  },
   "harmonic-mean": {
    "evidence_quote": "CDD scores 67.2% clean / 78.1% adversarial (72.23% harmonic mean)",
    "generated_at": "2026-12-05T01:38:08-05:00",
@@ -67849,6 +68380,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states verbatim that a homogeneous roster is a bet on independence that interaction does not deliver."
+  },
+  "honest-heterogeneous-peer": {
+   "evidence_quote": "An honest heterogeneous peer lowers harmful revision.",
+   "generated_at": "2026-12-31T00:45:39-05:00",
+   "input_hash": "6c5968fde4f71f9c",
+   "model": "inkling-2-mini",
+   "name": "honest heterogeneous peer",
+   "prompt_version": "d4",
+   "source_notes": [
+    "an-honest-heterogeneous-peer-lowers-harmful-revision-an-adversary-erases-it",
+    "notes-on-heterogeneous-llm-debate-under-adversarial-peers-honest-gains-replacement-costs-and"
+   ],
+   "text": "An honest heterogeneous peer is an honest peer that is not same-family as the defender; in debate panels it lowers harmful revision.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages contrast same-family defenders with honest heterogeneous peers and state it lowers harmful revision."
   },
   "honest-problem-solving": {
    "evidence_quote": "synthetic off-policy text depicting reward hacking and honest problem solving",
@@ -70142,18 +70689,19 @@
   },
   "independence": {
    "evidence_quote": "Independence is a property of the reachable surface, not of the prompt, the model class, or the harness.",
-   "generated_at": "2026-12-07T01:24:00-05:00",
-   "input_hash": "def7dda53dd4bcb2",
+   "generated_at": "2026-12-31T00:45:39-05:00",
+   "input_hash": "3757dd00cc041198",
    "model": "inkling-2-mini",
    "name": "independence",
    "prompt_version": "d4",
    "source_notes": [
-    "a-blind-check-needs-the-conclusion-absent-from-its-reachable-surface"
+    "a-blind-check-needs-the-conclusion-absent-from-its-reachable-surface",
+    "an-honest-heterogeneous-peer-lowers-harmful-revision-an-adversary-erases-it"
    ],
-   "text": "Independence is a property of the reachable surface, not of the prompt, the model class, or the harness.",
+   "text": "Independence is a property of the reachable surface: a judge or panel must not reach the actor's own written self-assessment, and for debate it is measured by revision direction rather than agent count.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage states the definition verbatim: independence is a property of the reachable surface, not the prompt, model class, or harness."
+   "verifier_reason": "Passages define it as reachable-surface property excluding self-assessment, measured by revision direction not agent count."
   },
   "independent-acceptance-checks": {
    "evidence_quote": "Independent acceptance checks keep release gates from being consumed by iteration.",
@@ -76549,24 +77097,25 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "llama-3.3-70b": {
+   "candidate": "Llama 3.3 70B is a model evaluated in the notes across debate, tool-selection, long-horizon reliability, and constraint-adherence settings.",
    "evidence_quote": "Llama 3.3 70B ranks 5th at short horizon (74.7%) but recovers to 3rd-4th at very-long (54.5%)",
-   "generated_at": "2026-12-28T01:42:52-05:00",
-   "input_hash": "e8ed346228535787",
+   "generated_at": "2026-12-31T00:44:48-05:00",
+   "input_hash": "18d6fce4f56a75c5",
    "model": "inkling-2-mini",
    "name": "Llama 3.3 70B",
    "prompt_version": "d4",
    "source_notes": [
+    "an-honest-heterogeneous-peer-lowers-harmful-revision-an-adversary-erases-it",
     "behavioral-self-awareness-transfers-across-personas-but-not-across-trigger-directions",
     "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish",
     "notes-on-beyond-pass-1-a-reliability-science-framework-for-long-horizon-llm-agents",
-    "notes-on-models-recall-what-they-violate-constraint-adherence-in-multi-turn-llm-ideation",
-    "notes-on-reliability-without-validity-a-systematic-large-scale-evaluation-of-llm-as-a-judge-models",
-    "notes-on-shrinking-the-generation-verification-gap-with-weak-verifiers"
+    "notes-on-heterogeneous-llm-debate-under-adversarial-peers-honest-gains-replacement-costs-and",
+    "notes-on-models-recall-what-they-violate-constraint-adherence-in-multi-turn-llm-ideation"
    ],
-   "text": "Llama 3.3 70B is a 70B-scale language model evaluated across risk-seeking behavior, tool selection, long-horizon reliability, constraint adherence, judge ranking and weak-verifier aggregation.",
+   "text": "",
    "type": "Tool",
-   "verdict": "supported",
-   "verifier_reason": "Passages describe Llama 3.3 70B as a 70B-scale model evaluated across risk-seeking behavior, tool selection, long-horizon reliability, constraint adherence, judge ranking and weak-verifier aggregation."
+   "verdict": "rule_rejected",
+   "verifier_reason": "rule: talks about the notes instead of the entity; verifier: Passages show it in debate (MATH-hard), tool-selection (ToolScope), long-horizon reliability ranking, and constraint-adherence (93% KBV)."
   },
   "llama-65b": {
    "evidence_quote": "multiple open-source LLMs (LLaMA-65B, LLaMA2-70B, Falcon-40B-Instruct, MPT-30B, WizardMath-70B)",
@@ -79517,6 +80066,22 @@
    "type": "Dataset",
    "verdict": "supported",
    "verifier_reason": "Passages describe held-out MATH-500 used for maj@64 evaluation, including level-5 problems."
+  },
+  "math-hard": {
+   "evidence_quote": "For Llama-3.1-70B defenders on MATH-hard",
+   "generated_at": "2026-12-31T00:46:06-05:00",
+   "input_hash": "105080a80054c5b3",
+   "model": "inkling-2-mini",
+   "name": "MATH-hard",
+   "prompt_version": "d4",
+   "source_notes": [
+    "an-honest-heterogeneous-peer-lowers-harmful-revision-an-adversary-erases-it",
+    "notes-on-heterogeneous-llm-debate-under-adversarial-peers-honest-gains-replacement-costs-and"
+   ],
+   "text": "MATH-hard is a dataset or benchmark used to evaluate defenders in debate settings.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe defenders evaluated on MATH-hard in debate settings, consistent with a benchmark for defenders."
   },
   "math500": {
    "evidence_quote": "On MATH500, selective verification reaches 76.3% accuracy versus 75.5% for always verifying",
@@ -107729,20 +108294,21 @@
    "verifier_reason": "Passages state SciARP converts verified problems into 3-13-turn interdependent tasks, injects perturbations, and scores agents on task accuracy and process reliability."
   },
   "scibench": {
-   "evidence_quote": "620 verified scientific problems from GPQA, SciBench, OlympiadBench, and BixBench v1.5",
-   "generated_at": "2026-12-29T18:47:17-05:00",
-   "input_hash": "1b8d99c7bcbaa1e3",
+   "evidence_quote": "SciARP converts 620 verified scientific problems from GPQA, SciBench, OlympiadBench, and BixBench v1.5 into interdependent 3-to-13-turn tasks",
+   "generated_at": "2026-12-31T00:44:48-05:00",
+   "input_hash": "68641087b689a69f",
    "model": "inkling-2-mini",
    "name": "SciBench",
    "prompt_version": "d4",
    "source_notes": [
     "multi-turn-tasks-hide-a-silent-reliability-gap-behind-clean-answers",
+    "notes-on-heterogeneous-llm-debate-under-adversarial-peers-honest-gains-replacement-costs-and",
     "notes-on-the-marathon-of-scientific-reasoning-robustness-of-scientific-agents-to-perturbations-in"
    ],
-   "text": "SciBench is a dataset of verified scientific problems used as a source for SciARP multi-turn tasks.",
+   "text": "SciBench is a dataset of verified scientific problems used to build interdependent multi-turn tasks and to evaluate model behavior.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages list SciBench among sources of the 620 verified scientific problems used to build SciARP multi-turn tasks."
+   "verifier_reason": "Passages describe SciBench as a source of verified scientific problems for interdependent multi-turn tasks and as a benchmark for model behavior/flip-rate evaluation."
   },
   "scienceagentbench": {
    "generated_at": "2026-12-08T02:19:32-05:00",
@@ -130534,5 +131100,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-30T23:49:50-05:00"
+ "updated_at": "2026-12-31T00:49:55-05:00"
 }

@@ -1,0 +1,131 @@
+{
+ "note": "notes-on-heterogeneous-llm-debate-under-adversarial-peers-honest-gains-replacement-costs-and",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "026942d806de7dfb",
+ "extracted_at": "2026-12-31T00:12:40-05:00",
+ "prompt_tokens": 2032,
+ "completion_tokens": 5634,
+ "reasoning_tokens": 4585,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 242.7,
+ "completion_tokens_all": 17634,
+ "entities": [
+  {
+   "name": "heterogeneous debate",
+   "type": "Concept",
+   "quote": "A defender-centered measurement of heterogeneous debate: what a heterogeneous peer does to the honest agents' revision behavior"
+  },
+  {
+   "name": "honest heterogeneous peer",
+   "type": "Concept",
+   "quote": "An honest heterogeneous peer lowers harmful revision."
+  },
+  {
+   "name": "adversarial peer",
+   "type": "Concept",
+   "quote": "An adversarial peer erases the gain."
+  },
+  {
+   "name": "harmful-revision rate",
+   "type": "Metric",
+   "quote": "the harmful-revision rate falls from 89.1% in the homogeneous panel to 35.2%"
+  },
+  {
+   "name": "flip rate",
+   "type": "Metric",
+   "quote": "the flip rate doubles from 13.6% to 30.8%"
+  },
+  {
+   "name": "MATH-hard",
+   "type": "Dataset",
+   "quote": "For Llama-3.1-70B defenders on MATH-hard"
+  },
+  {
+   "name": "GSM8K",
+   "type": "Dataset",
+   "quote": "the small-model llama-1b/gemma-2b trio on GSM8K"
+  },
+  {
+   "name": "SciBench",
+   "type": "Dataset",
+   "quote": "and on SciBench (flip 7.3% to 2.6%)"
+  },
+  {
+   "name": "Llama-3.1-70B",
+   "type": "Tool",
+   "quote": "For Llama-3.1-70B defenders on MATH-hard"
+  },
+  {
+   "name": "gpt-4.1",
+   "type": "Tool",
+   "quote": "The gpt-4.1 trio on MATH-hard"
+  },
+  {
+   "name": "llama-1b/gemma-2b",
+   "type": "Tool",
+   "quote": "the small-model llama-1b/gemma-2b trio on GSM8K"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Llama-3.1-70B",
+   "relation": "evaluated_on",
+   "target": "MATH-hard",
+   "quote": "For Llama-3.1-70B defenders on MATH-hard, the harmful-revision rate falls from 89.1% in the homogeneous panel to 35.2% with an honest-mixed peer",
+   "verifier": "supported",
+   "verifier_reason": "Quote places Llama-3.1-70B defenders on MATH-hard and reports rates there."
+  },
+  {
+   "source": "gpt-4.1",
+   "relation": "evaluated_on",
+   "target": "MATH-hard",
+   "quote": "The gpt-4.1 trio on MATH-hard moves harmful revision from 73.6% to 58.8% to 75.7%",
+   "verifier": "supported",
+   "verifier_reason": "Quote places gpt-4.1 trio on MATH-hard and reports harmful revision there."
+  },
+  {
+   "source": "llama-1b/gemma-2b",
+   "relation": "evaluated_on",
+   "target": "GSM8K",
+   "quote": "the small-model llama-1b/gemma-2b trio on GSM8K moves from 84.0% to 74.9% to 86.8%",
+   "verifier": "supported",
+   "verifier_reason": "Quote places llama-1b/gemma-2b trio on GSM8K and reports movement there."
+  },
+  {
+   "source": "honest heterogeneous peer",
+   "relation": "contrasts_with",
+   "target": "adversarial peer",
+   "quote": "An honest heterogeneous peer sharply lowers harmful revision and raises corrective revision; an adversarial peer erases the gain",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts honest heterogeneous peer with adversarial peer effects."
+  },
+  {
+   "source": "Llama-3.1-70B",
+   "relation": "measured_by",
+   "target": "harmful-revision rate",
+   "quote": "For Llama-3.1-70B defenders on MATH-hard, the harmful-revision rate falls from 89.1% in the homogeneous panel to 35.2%",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports harmful-revision rate for Llama-3.1-70B defenders."
+  },
+  {
+   "source": "Llama-3.1-70B",
+   "relation": "measured_by",
+   "target": "flip rate",
+   "quote": "With a same-family adversary already present on MATH-hard (Llama-3.1-70B), harmful revision barely moves (87.2% vs 89.1%) while the flip rate doubles from 13.6% to 30.8%",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports flip rate doubling in the Llama-3.1-70B MATH-hard context."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

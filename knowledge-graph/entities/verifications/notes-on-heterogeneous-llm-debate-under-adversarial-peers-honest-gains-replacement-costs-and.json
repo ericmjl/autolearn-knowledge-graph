@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-heterogeneous-llm-debate-under-adversarial-peers-honest-gains-replacement-costs-and",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1199,
+ "completion_tokens": 981,
+ "reasoning_tokens": 707,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 13.6,
+ "completion_tokens_all": 981,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Llama-3.1-70B",
+   "relation": "evaluated_on",
+   "target": "MATH-hard",
+   "verdict": "supported",
+   "reason": "Quote places Llama-3.1-70B defenders on MATH-hard and reports rates there."
+  },
+  {
+   "id": 1,
+   "source": "gpt-4.1",
+   "relation": "evaluated_on",
+   "target": "MATH-hard",
+   "verdict": "supported",
+   "reason": "Quote places gpt-4.1 trio on MATH-hard and reports harmful revision there."
+  },
+  {
+   "id": 2,
+   "source": "llama-1b/gemma-2b",
+   "relation": "evaluated_on",
+   "target": "GSM8K",
+   "verdict": "supported",
+   "reason": "Quote places llama-1b/gemma-2b trio on GSM8K and reports movement there."
+  },
+  {
+   "id": 3,
+   "source": "honest heterogeneous peer",
+   "relation": "contrasts_with",
+   "target": "adversarial peer",
+   "verdict": "supported",
+   "reason": "Quote contrasts honest heterogeneous peer with adversarial peer effects."
+  },
+  {
+   "id": 4,
+   "source": "Llama-3.1-70B",
+   "relation": "measured_by",
+   "target": "harmful-revision rate",
+   "verdict": "supported",
+   "reason": "Quote reports harmful-revision rate for Llama-3.1-70B defenders."
+  },
+  {
+   "id": 5,
+   "source": "Llama-3.1-70B",
+   "relation": "measured_by",
+   "target": "flip rate",
+   "verdict": "supported",
+   "reason": "Quote reports flip rate doubling in the Llama-3.1-70B MATH-hard context."
+  }
+ ]
+}

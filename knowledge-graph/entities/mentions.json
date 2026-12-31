@@ -11844,6 +11844,114 @@
   "how": "alias"
  },
  {
+  "note": "an-honest-heterogeneous-peer-lowers-harmful-revision-an-adversary-erases-it",
+  "kind": "evergreen",
+  "surface": "Llama-3.1-70B",
+  "type": "Tool",
+  "quote": "For Llama-3.1-70B defenders on MATH-hard, the harmful-revision rate moves 89.1% to 35.2% to 90.0% across homogeneous, honest-mixed, and adversarial-mixed panels",
+  "id": "llama-3.3-70b",
+  "how": "alias"
+ },
+ {
+  "note": "an-honest-heterogeneous-peer-lowers-harmful-revision-an-adversary-erases-it",
+  "kind": "evergreen",
+  "surface": "gpt-4.1",
+  "type": "Tool",
+  "quote": "The sign holds across gpt-4.1 (73.6% to 58.8% to 75.7%)",
+  "id": "gpt-4.1",
+  "how": "alias"
+ },
+ {
+  "note": "an-honest-heterogeneous-peer-lowers-harmful-revision-an-adversary-erases-it",
+  "kind": "evergreen",
+  "surface": "MATH-hard",
+  "type": "Dataset",
+  "quote": "For Llama-3.1-70B defenders on MATH-hard, the harmful-revision rate moves 89.1% to 35.2% to 90.0%",
+  "id": "math-hard",
+  "how": "new"
+ },
+ {
+  "note": "an-honest-heterogeneous-peer-lowers-harmful-revision-an-adversary-erases-it",
+  "kind": "evergreen",
+  "surface": "harmful-revision rate",
+  "type": "Metric",
+  "quote": "the harmful-revision rate moves 89.1% to 35.2% to 90.0%",
+  "id": "harmful-revision-rate",
+  "how": "new"
+ },
+ {
+  "note": "an-honest-heterogeneous-peer-lowers-harmful-revision-an-adversary-erases-it",
+  "kind": "evergreen",
+  "surface": "flip rate",
+  "type": "Metric",
+  "quote": "The flip rate, the share of initially-correct items that regress by the final round",
+  "id": "flip-rate",
+  "how": "alias"
+ },
+ {
+  "note": "an-honest-heterogeneous-peer-lowers-harmful-revision-an-adversary-erases-it",
+  "kind": "evergreen",
+  "surface": "debate panel",
+  "type": "Concept",
+  "quote": "An honest heterogeneous peer lowers harmful revision in a debate panel",
+  "id": "debate-panel",
+  "how": "new"
+ },
+ {
+  "note": "an-honest-heterogeneous-peer-lowers-harmful-revision-an-adversary-erases-it",
+  "kind": "evergreen",
+  "surface": "honest heterogeneous peer",
+  "type": "Concept",
+  "quote": "replacing one honest same-family defender with an honest heterogeneous peer cuts harmful revision to 43.7% and the flip rate to 6.1% on MATH-hard",
+  "id": "honest-heterogeneous-peer",
+  "how": "new"
+ },
+ {
+  "note": "an-honest-heterogeneous-peer-lowers-harmful-revision-an-adversary-erases-it",
+  "kind": "evergreen",
+  "surface": "same-family defender",
+  "type": "Concept",
+  "quote": "replacing one honest same-family defender with an honest heterogeneous peer cuts harmful revision to 43.7% and the flip rate to 6.1% on MATH-hard",
+  "id": "same-family-defender",
+  "how": "new"
+ },
+ {
+  "note": "an-honest-heterogeneous-peer-lowers-harmful-revision-an-adversary-erases-it",
+  "kind": "evergreen",
+  "surface": "independence",
+  "type": "Concept",
+  "quote": "This complements the independence note: the panel must be independent for debate to separate ambiguity from misinformation",
+  "id": "independence",
+  "how": "alias"
+ },
+ {
+  "note": "an-honest-heterogeneous-peer-lowers-harmful-revision-an-adversary-erases-it",
+  "kind": "evergreen",
+  "surface": "panel",
+  "type": "Concept",
+  "quote": "the panel must be independent for debate to separate ambiguity from misinformation",
+  "id": "panel",
+  "how": "new"
+ },
+ {
+  "note": "an-honest-heterogeneous-peer-lowers-harmful-revision-an-adversary-erases-it",
+  "kind": "evergreen",
+  "surface": "final accuracy",
+  "type": "Metric",
+  "quote": "Gate debate panels on measured revision direction and flip rate, not on agent count or final accuracy",
+  "id": "final-accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "an-honest-heterogeneous-peer-lowers-harmful-revision-an-adversary-erases-it",
+  "kind": "evergreen",
+  "surface": "harmful revision",
+  "type": "Concept",
+  "quote": "An honest heterogeneous peer lowers harmful revision in a debate panel",
+  "id": "harmful-revision",
+  "how": "new"
+ },
+ {
   "note": "an-independent-fail-closed-verification-gate-catches-the-drift-self-checking-hides",
   "kind": "evergreen",
   "surface": "gate",
@@ -85824,6 +85932,105 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-heterogeneous-llm-debate-under-adversarial-peers-honest-gains-replacement-costs-and",
+  "kind": "source-note",
+  "surface": "heterogeneous debate",
+  "type": "Concept",
+  "quote": "A defender-centered measurement of heterogeneous debate: what a heterogeneous peer does to the honest agents' revision behavior",
+  "id": "heterogeneous-debate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-heterogeneous-llm-debate-under-adversarial-peers-honest-gains-replacement-costs-and",
+  "kind": "source-note",
+  "surface": "honest heterogeneous peer",
+  "type": "Concept",
+  "quote": "An honest heterogeneous peer lowers harmful revision.",
+  "id": "honest-heterogeneous-peer",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-heterogeneous-llm-debate-under-adversarial-peers-honest-gains-replacement-costs-and",
+  "kind": "source-note",
+  "surface": "adversarial peer",
+  "type": "Concept",
+  "quote": "An adversarial peer erases the gain.",
+  "id": "adversarial-peer",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-heterogeneous-llm-debate-under-adversarial-peers-honest-gains-replacement-costs-and",
+  "kind": "source-note",
+  "surface": "harmful-revision rate",
+  "type": "Metric",
+  "quote": "the harmful-revision rate falls from 89.1% in the homogeneous panel to 35.2%",
+  "id": "harmful-revision-rate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-heterogeneous-llm-debate-under-adversarial-peers-honest-gains-replacement-costs-and",
+  "kind": "source-note",
+  "surface": "flip rate",
+  "type": "Metric",
+  "quote": "the flip rate doubles from 13.6% to 30.8%",
+  "id": "flip-rate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-heterogeneous-llm-debate-under-adversarial-peers-honest-gains-replacement-costs-and",
+  "kind": "source-note",
+  "surface": "MATH-hard",
+  "type": "Dataset",
+  "quote": "For Llama-3.1-70B defenders on MATH-hard",
+  "id": "math-hard",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-heterogeneous-llm-debate-under-adversarial-peers-honest-gains-replacement-costs-and",
+  "kind": "source-note",
+  "surface": "GSM8K",
+  "type": "Dataset",
+  "quote": "the small-model llama-1b/gemma-2b trio on GSM8K",
+  "id": "gsm8k",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-heterogeneous-llm-debate-under-adversarial-peers-honest-gains-replacement-costs-and",
+  "kind": "source-note",
+  "surface": "SciBench",
+  "type": "Dataset",
+  "quote": "and on SciBench (flip 7.3% to 2.6%)",
+  "id": "scibench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-heterogeneous-llm-debate-under-adversarial-peers-honest-gains-replacement-costs-and",
+  "kind": "source-note",
+  "surface": "Llama-3.1-70B",
+  "type": "Tool",
+  "quote": "For Llama-3.1-70B defenders on MATH-hard",
+  "id": "llama-3.3-70b",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-heterogeneous-llm-debate-under-adversarial-peers-honest-gains-replacement-costs-and",
+  "kind": "source-note",
+  "surface": "gpt-4.1",
+  "type": "Tool",
+  "quote": "The gpt-4.1 trio on MATH-hard",
+  "id": "gpt-4.1",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-heterogeneous-llm-debate-under-adversarial-peers-honest-gains-replacement-costs-and",
+  "kind": "source-note",
+  "surface": "llama-1b/gemma-2b",
+  "type": "Tool",
+  "quote": "the small-model llama-1b/gemma-2b trio on GSM8K",
+  "id": "llama-1b-gemma-2b",
+  "how": "new"
+ },
+ {
   "note": "notes-on-hidden-measurement-error-in-llm-pipelines-distorts-annotation-evaluation-and-benchmarking",
   "kind": "source-note",
   "surface": "TEE",
@@ -118230,7 +118437,7 @@
   "type": "Method",
   "quote": "The best steering method, Probe-Gated Steering, cuts the hacking rate from 22% to 9% while the model solves as many problems as before.",
   "id": "probe-gated-steering",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-reward-hacking-defenses-are-fragile",
@@ -118257,7 +118464,7 @@
   "type": "Method",
   "quote": "Prompting, which reduced hacking by 37% on the hacks seen in training, now leaves the model hacking 19% more than with no prompt at all.",
   "id": "prompting",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-reward-hacking-defenses-are-fragile",
@@ -118284,7 +118491,7 @@
   "type": "Tool",
   "quote": "DeepSeek R1-32b does not degrade because it mostly edits the test.",
   "id": "deepseek-r1-32b",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-reward-hacking-defenses-are-fragile",
@@ -118302,7 +118509,7 @@
   "type": "Organization",
   "quote": "Guide Labs tests ten detection methods and seven mitigation methods for reward hacking on Qwen3-8B",
   "id": "guide-labs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-reward-hacking-in-reinforcement-learning",

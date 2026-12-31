@@ -69840,6 +69840,66 @@
    "type": "Organization",
    "aliases": [],
    "status": "auto"
+  },
+  "math-hard": {
+   "name": "MATH-hard",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "harmful-revision-rate": {
+   "name": "harmful-revision rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "debate-panel": {
+   "name": "debate panel",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "honest-heterogeneous-peer": {
+   "name": "honest heterogeneous peer",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "same-family-defender": {
+   "name": "same-family defender",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "panel": {
+   "name": "panel",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "harmful-revision": {
+   "name": "harmful revision",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "heterogeneous-debate": {
+   "name": "heterogeneous debate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "adversarial-peer": {
+   "name": "adversarial peer",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "llama-1b-gemma-2b": {
+   "name": "llama-1b/gemma-2b",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -108975,6 +109035,56 @@
    "string": 0.786,
    "cosine": 0.811,
    "note": "notes-on-reward-hacking-defenses-are-fragile",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "harmful-revision rate",
+   "b": "harmful rate",
+   "b_id": "harmful-rate",
+   "string": 0.727,
+   "cosine": 0.873,
+   "note": "an-honest-heterogeneous-peer-lowers-harmful-revision-an-adversary-erases-it",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "same-family defender",
+   "b": "Same-family judge",
+   "b_id": "same-family-judge",
+   "string": 0.757,
+   "cosine": 0.828,
+   "note": "an-honest-heterogeneous-peer-lowers-harmful-revision-an-adversary-erases-it",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "panel",
+   "b": "full panel",
+   "b_id": "full-panel",
+   "string": 0.667,
+   "cosine": 0.882,
+   "note": "an-honest-heterogeneous-peer-lowers-harmful-revision-an-adversary-erases-it",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "heterogeneous debate",
+   "b": "Heterogeneous teams",
+   "b_id": "heterogeneous-teams",
+   "string": 0.842,
+   "cosine": 0.786,
+   "note": "notes-on-heterogeneous-llm-debate-under-adversarial-peers-honest-gains-replacement-costs-and",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "adversarial peer",
+   "b": "adversarial copies",
+   "b_id": "adversarial-copies",
+   "string": 0.848,
+   "cosine": 0.816,
+   "note": "notes-on-heterogeneous-llm-debate-under-adversarial-peers-honest-gains-replacement-costs-and",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

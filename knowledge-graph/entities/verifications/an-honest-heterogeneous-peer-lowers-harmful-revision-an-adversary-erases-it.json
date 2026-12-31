@@ -1,0 +1,70 @@
+{
+ "note": "an-honest-heterogeneous-peer-lowers-harmful-revision-an-adversary-erases-it",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1155,
+ "completion_tokens": 973,
+ "reasoning_tokens": 672,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.3,
+ "completion_tokens_all": 973,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Llama-3.1-70B",
+   "relation": "evaluated_on",
+   "target": "MATH-hard",
+   "verdict": "supported",
+   "reason": "Quote places Llama-3.1-70B defenders on MATH-hard and reports rates there."
+  },
+  {
+   "id": 1,
+   "source": "Llama-3.1-70B",
+   "relation": "measured_by",
+   "target": "harmful-revision rate",
+   "verdict": "supported",
+   "reason": "Quote reports the harmful-revision rate for Llama-3.1-70B defenders."
+  },
+  {
+   "id": 2,
+   "source": "gpt-4.1",
+   "relation": "evaluated_on",
+   "target": "MATH-hard",
+   "verdict": "supported",
+   "reason": "Quote explicitly places gpt-4.1 on MATH-hard and reports flip rate."
+  },
+  {
+   "id": 3,
+   "source": "flip rate",
+   "relation": "contrasts_with",
+   "target": "final accuracy",
+   "verdict": "supported",
+   "reason": "Quote contrasts gating on flip rate with not gating on final accuracy."
+  },
+  {
+   "id": 4,
+   "source": "panel",
+   "relation": "depends_on",
+   "target": "independence",
+   "verdict": "supported",
+   "reason": "Quote states the panel must be independent for debate to work."
+  },
+  {
+   "id": 5,
+   "source": "honest heterogeneous peer",
+   "relation": "improves_on",
+   "target": "same-family defender",
+   "verdict": "supported",
+   "reason": "Quote says replacing same-family defender with heterogeneous peer cuts harmful revision."
+  },
+  {
+   "id": 6,
+   "source": "harmful revision",
+   "relation": "part_of",
+   "target": "debate panel",
+   "verdict": "co_mention",
+   "reason": "Quote mentions harmful revision in a debate panel but does not assert part_of."
+  }
+ ]
+}
