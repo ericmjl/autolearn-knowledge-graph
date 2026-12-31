@@ -3814,6 +3814,13 @@
   "publication": "arXiv.org",
   "date": "2026-10-13"
  },
+ "monitoring-models-in-production-data-drift-and-concept": {
+  "title": "Monitoring Models in Production — Data Drift and Concept…",
+  "url": "https://aiengineeringfromscratch.com/learn/ml-fundamentals/model-monitoring-and-drift",
+  "authors": "",
+  "publication": "aiengineeringfromscratch.com",
+  "date": "2026-11-09"
+ },
  "monitoring-rag-quality-in-production-rag-eval": {
   "title": "Monitoring RAG Quality in Production — RAG Eval",
   "url": "https://what-is-rag.net/blogs/monitoring-rag-quality-production/",
