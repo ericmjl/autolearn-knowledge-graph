@@ -20322,7 +20322,10 @@
   "evidence-receipt": {
    "name": "evidence receipt",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "Evidence receipts",
+    "evidence receipts"
+   ],
    "status": "auto"
   },
   "inconclusive": {
@@ -69364,6 +69367,84 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "false-done": {
+   "name": "false done",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pre-done-gate": {
+   "name": "pre-done gate",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "platform-stop-hooks": {
+   "name": "Platform Stop hooks",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "side-channel-records": {
+   "name": "Side-channel records",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sandboxed-implement-runs": {
+   "name": "Sandboxed implement runs",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "front-loaded-acceptance": {
+   "name": "Front-loaded acceptance",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "parity-harness": {
+   "name": "parity harness",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "inert-test-failure-mode": {
+   "name": "inert-test failure mode",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gate-strength": {
+   "name": "gate strength",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "measured-breakage": {
+   "name": "measured breakage",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "false-done-problem": {
+   "name": "false-done problem",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "nom-army-harness": {
+   "name": "Nom Army harness",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ai-agreement-loop": {
+   "name": "AI Agreement Loop",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -108109,6 +108190,66 @@
    "string": 0.8,
    "cosine": 0.801,
    "note": "text-safety-cannot-govern-tool-call-behavior-so-agents-need-action-level-measurement",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "false done",
+   "b": "false consensus",
+   "b_id": "false-consensus",
+   "string": 0.75,
+   "cosine": 0.779,
+   "note": "evidence-receipts-and-independent-checks-turn-false-done-into-an-observable-event",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "pre-done gate",
+   "b": "pre-deploy gate",
+   "b_id": "pre-deploy-gate",
+   "string": 0.786,
+   "cosine": 0.797,
+   "note": "evidence-receipts-and-independent-checks-turn-false-done-into-an-observable-event",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Side-channel records",
+   "b": "side-channel report",
+   "b_id": "side-channel-report",
+   "string": 0.895,
+   "cosine": 0.883,
+   "note": "evidence-receipts-and-independent-checks-turn-false-done-into-an-observable-event",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "parity harness",
+   "b": "strict harness",
+   "b_id": "strict-harness",
+   "string": 0.786,
+   "cosine": 0.753,
+   "note": "evidence-receipts-and-independent-checks-turn-false-done-into-an-observable-event",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "inert-test failure mode",
+   "b": "burst-failure mode",
+   "b_id": "burst-failure-mode",
+   "string": 0.78,
+   "cosine": 0.76,
+   "note": "evidence-receipts-and-independent-checks-turn-false-done-into-an-observable-event",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "false-done problem",
+   "b": "false done",
+   "b_id": "false-done",
+   "string": 0.714,
+   "cosine": 0.903,
+   "note": "notes-on-when-a-coding-agent-says-done-how-do-you-accept-it-a-2026-survey-of-the-verification-layer",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

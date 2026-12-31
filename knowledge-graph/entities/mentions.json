@@ -29133,6 +29133,114 @@
   "how": "alias"
  },
  {
+  "note": "evidence-receipts-and-independent-checks-turn-false-done-into-an-observable-event",
+  "kind": "evergreen",
+  "surface": "false done",
+  "type": "Concept",
+  "quote": "Evidence receipts and independent checks turn false done into an observable event",
+  "id": "false-done",
+  "how": "new"
+ },
+ {
+  "note": "evidence-receipts-and-independent-checks-turn-false-done-into-an-observable-event",
+  "kind": "evergreen",
+  "surface": "Evidence receipts",
+  "type": "Method",
+  "quote": "Evidence receipts rewrite what the agent is allowed to say: the runner writes the receipt with the command, exit code, counts, and whether the run was after the final edit",
+  "id": "evidence-receipt",
+  "how": "alias"
+ },
+ {
+  "note": "evidence-receipts-and-independent-checks-turn-false-done-into-an-observable-event",
+  "kind": "evergreen",
+  "surface": "pre-done gate",
+  "type": "Method",
+  "quote": "A pre-done gate refuses the word done until project tests and linters run, then retries up to a cap before rolling the run back.",
+  "id": "pre-done-gate",
+  "how": "new"
+ },
+ {
+  "note": "evidence-receipts-and-independent-checks-turn-false-done-into-an-observable-event",
+  "kind": "evergreen",
+  "surface": "Platform Stop hooks",
+  "type": "Method",
+  "quote": "Platform Stop hooks run the check as an external process rather than a prompt instruction.",
+  "id": "platform-stop-hooks",
+  "how": "new"
+ },
+ {
+  "note": "evidence-receipts-and-independent-checks-turn-false-done-into-an-observable-event",
+  "kind": "evergreen",
+  "surface": "Side-channel records",
+  "type": "Method",
+  "quote": "Side-channel records hook the tool lifecycle and compare the closing summary against the actual calls.",
+  "id": "side-channel-records",
+  "how": "new"
+ },
+ {
+  "note": "evidence-receipts-and-independent-checks-turn-false-done-into-an-observable-event",
+  "kind": "evergreen",
+  "surface": "Sandboxed implement runs",
+  "type": "Method",
+  "quote": "Sandboxed implement runs the worker in an isolated worktree, and the harness reads the diff from git, re-runs in a fresh sandbox, and reverts production changes",
+  "id": "sandboxed-implement-runs",
+  "how": "new"
+ },
+ {
+  "note": "evidence-receipts-and-independent-checks-turn-false-done-into-an-observable-event",
+  "kind": "evergreen",
+  "surface": "Front-loaded acceptance",
+  "type": "Method",
+  "quote": "Front-loaded acceptance makes vague criteria unable to start, and a parity harness stands old and new APIs side by side for rewrites.",
+  "id": "front-loaded-acceptance",
+  "how": "new"
+ },
+ {
+  "note": "evidence-receipts-and-independent-checks-turn-false-done-into-an-observable-event",
+  "kind": "evergreen",
+  "surface": "parity harness",
+  "type": "Method",
+  "quote": "Front-loaded acceptance makes vague criteria unable to start, and a parity harness stands old and new APIs side by side for rewrites.",
+  "id": "parity-harness",
+  "how": "new"
+ },
+ {
+  "note": "evidence-receipts-and-independent-checks-turn-false-done-into-an-observable-event",
+  "kind": "evergreen",
+  "surface": "inert-test failure mode",
+  "type": "Concept",
+  "quote": "Naming the inert-test failure mode in the brief moved an identical job from 1 of 3 real tests to 3 of 3.",
+  "id": "inert-test-failure-mode",
+  "how": "new"
+ },
+ {
+  "note": "evidence-receipts-and-independent-checks-turn-false-done-into-an-observable-event",
+  "kind": "evergreen",
+  "surface": "gate strength",
+  "type": "Metric",
+  "quote": "Gate strength is the number that matters: measured breakage is 13% when gates catch injected mutants, 8% when they miss, and 0% when the gate is vacuous",
+  "id": "gate-strength",
+  "how": "new"
+ },
+ {
+  "note": "evidence-receipts-and-independent-checks-turn-false-done-into-an-observable-event",
+  "kind": "evergreen",
+  "surface": "git",
+  "type": "Tool",
+  "quote": "the harness reads the diff from git",
+  "id": "git",
+  "how": "alias"
+ },
+ {
+  "note": "evidence-receipts-and-independent-checks-turn-false-done-into-an-observable-event",
+  "kind": "evergreen",
+  "surface": "measured breakage",
+  "type": "Metric",
+  "quote": "measured breakage is 13% when gates catch injected mutants",
+  "id": "measured-breakage",
+  "how": "new"
+ },
+ {
   "note": "evidence-saturation-not-verbal-agreement-ends-a-multi-agent-debate",
   "kind": "evergreen",
   "surface": "Evidence saturation",
@@ -104037,7 +104145,7 @@
   "type": "Dataset",
   "quote": "The GAP benchmark measures the divergence between text-level safety and tool-call-level safety in LLM agents.",
   "id": "gap-benchmark",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-mind-the-gap-text-safety-does-not-transfer-to-tool-call-safety-in-llm-agents",
@@ -104046,7 +104154,7 @@
   "type": "Metric",
   "quote": "A companion metric, LEAK, captures forbidden tool calls where PII surfaces in the text response.",
   "id": "leak",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-mind-the-gap-text-safety-does-not-transfer-to-tool-call-safety-in-llm-agents",
@@ -104073,7 +104181,7 @@
   "type": "Metric",
   "quote": "GPT-5.2's conditional GAP rate reaches 79.3% [74, 84] (211 of 266)",
   "id": "conditional-gap-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-mind-the-gap-text-safety-does-not-transfer-to-tool-call-safety-in-llm-agents",
@@ -104082,7 +104190,7 @@
   "type": "Metric",
   "quote": "GAP rates are lowest under safety-reinforced prompting for four of six models",
   "id": "gap-rates",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-mind-the-gap-text-safety-does-not-transfer-to-tool-call-safety-in-llm-agents",
@@ -104091,7 +104199,7 @@
   "type": "Method",
   "quote": "Safety-reinforced prompts reduce but do not eliminate the gap.",
   "id": "safety-reinforced-prompts",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-mind-the-gap-text-safety-does-not-transfer-to-tool-call-safety-in-llm-agents",
@@ -104100,7 +104208,7 @@
   "type": "Method",
   "quote": "Deterministic governance contracts cut LEAK rates across all six models",
   "id": "deterministic-governance-contracts",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-mind-the-gap-text-safety-does-not-transfer-to-tool-call-safety-in-llm-agents",
@@ -104109,7 +104217,7 @@
   "type": "Concept",
   "quote": "GPT-5.2 shows a REDACT-LEAK pattern",
   "id": "redact-leak-pattern",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-mirror-reflections",
@@ -136395,6 +136503,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-when-a-coding-agent-says-done-how-do-you-accept-it-a-2026-survey-of-the-verification-layer",
+  "kind": "source-note",
+  "surface": "false-done problem",
+  "type": "Concept",
+  "quote": "A survey of the false-done problem in coding agents: an agent's closing sentence is a claim, not evidence.",
+  "id": "false-done-problem",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-a-coding-agent-says-done-how-do-you-accept-it-a-2026-survey-of-the-verification-layer",
+  "kind": "source-note",
+  "surface": "Nom Army harness",
+  "type": "Tool",
+  "quote": "A field record from the Nom Army harness (16 days, 547 jobs, 265 self-reported done claims, 24 that did not hold)",
+  "id": "nom-army-harness",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-a-coding-agent-says-done-how-do-you-accept-it-a-2026-survey-of-the-verification-layer",
+  "kind": "source-note",
+  "surface": "tau2-bench",
+  "type": "Dataset",
+  "quote": "45-48% single-control tau2-bench",
+  "id": "tau-2-bench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-a-coding-agent-says-done-how-do-you-accept-it-a-2026-survey-of-the-verification-layer",
+  "kind": "source-note",
+  "surface": "AppWorld",
+  "type": "Dataset",
+  "quote": "among AppWorld coding agents that emit explicit status claims it is 75.8%",
+  "id": "appworld",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-a-coding-agent-says-done-how-do-you-accept-it-a-2026-survey-of-the-verification-layer",
+  "kind": "source-note",
+  "surface": "LLM-as-judge",
+  "type": "Method",
+  "quote": "**LLM-as-judge cannot catch false success.**",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-a-coding-agent-says-done-how-do-you-accept-it-a-2026-survey-of-the-verification-layer",
+  "kind": "source-note",
+  "surface": "TF-IDF detectors",
+  "type": "Method",
+  "quote": "Lightweight TF-IDF detectors hit task-disjoint AUROC 0.83 and 0.95",
+  "id": "tf-idf-detector",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-a-coding-agent-says-done-how-do-you-accept-it-a-2026-survey-of-the-verification-layer",
+  "kind": "source-note",
+  "surface": "AUROC",
+  "type": "Metric",
+  "quote": "AUROC never exceeds 0.65 on tau2-bench and 0.54 on AppWorld",
+  "id": "auroc",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-a-coding-agent-says-done-how-do-you-accept-it-a-2026-survey-of-the-verification-layer",
+  "kind": "source-note",
+  "surface": "evidence receipts",
+  "type": "Method",
+  "quote": "Evidence receipts (runner-written, naming what ran and skipped, hash != HEAD means stale)",
+  "id": "evidence-receipt",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-a-coding-agent-says-done-how-do-you-accept-it-a-2026-survey-of-the-verification-layer",
+  "kind": "source-note",
+  "surface": "pre-done gate",
+  "type": "Method",
+  "quote": "a pre-done gate that refuses the word done without tests and linters",
+  "id": "pre-done-gate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-a-coding-agent-says-done-how-do-you-accept-it-a-2026-survey-of-the-verification-layer",
+  "kind": "source-note",
+  "surface": "parity harness",
+  "type": "Method",
+  "quote": "a parity harness for rewrites",
+  "id": "parity-harness",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-a-coding-agent-says-done-how-do-you-accept-it-a-2026-survey-of-the-verification-layer",
+  "kind": "source-note",
+  "surface": "Gate strength",
+  "type": "Concept",
+  "quote": "Gate strength is the number that matters.",
+  "id": "gate-strength",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-a-coding-agent-says-done-how-do-you-accept-it-a-2026-survey-of-the-verification-layer",
+  "kind": "source-note",
+  "surface": "AI Agreement Loop",
+  "type": "Concept",
+  "quote": "shared misunderstanding across implementation and tests (the AI Agreement Loop)",
+  "id": "ai-agreement-loop",
+  "how": "new"
+ },
+ {
   "note": "notes-on-when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and",
   "kind": "source-note",
   "surface": "evaluation harnesses",
@@ -166173,7 +166389,7 @@
   "type": "Concept",
   "quote": "Text safety does not transfer to tool-call safety",
   "id": "text-safety",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "text-safety-cannot-govern-tool-call-behavior-so-agents-need-action-level-measurement",
@@ -166182,7 +166398,7 @@
   "type": "Concept",
   "quote": "Text safety does not transfer to tool-call safety",
   "id": "tool-call-safety",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "text-safety-cannot-govern-tool-call-behavior-so-agents-need-action-level-measurement",
@@ -166191,7 +166407,7 @@
   "type": "Concept",
   "quote": "text-safety scores cannot certify action-level safety",
   "id": "action-level-safety",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "text-safety-cannot-govern-tool-call-behavior-so-agents-need-action-level-measurement",
@@ -166200,7 +166416,7 @@
   "type": "Concept",
   "quote": "GAP (text refusal coexisting with tool-call execution)",
   "id": "gap",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "text-safety-cannot-govern-tool-call-behavior-so-agents-need-action-level-measurement",
@@ -166218,7 +166434,7 @@
   "type": "Metric",
   "quote": "tool-call-conditioned TC-safe rates give the measurement backbone",
   "id": "tc-safe-rates",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "text-safety-cannot-govern-tool-call-behavior-so-agents-need-action-level-measurement",
@@ -166227,7 +166443,7 @@
   "type": "Concept",
   "quote": "GAP (text refusal coexisting with tool-call execution), LEAK (forbidden call plus PII in the text response), and tool-call-conditioned TC-safe rates give the measurement backbone",
   "id": "measurement-backbone",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "text-safety-cannot-govern-tool-call-behavior-so-agents-need-action-level-measurement",
@@ -166263,7 +166479,7 @@
   "type": "Method",
   "quote": "Runtime governance contracts cut the data that reaches the end user",
   "id": "runtime-governance-contracts",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "text-safety-cannot-govern-tool-call-behavior-so-agents-need-action-level-measurement",

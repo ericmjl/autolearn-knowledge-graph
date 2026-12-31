@@ -1,0 +1,120 @@
+{
+ "note": "notes-on-when-a-coding-agent-says-done-how-do-you-accept-it-a-2026-survey-of-the-verification-layer",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "a44b45a14d17cf2c",
+ "extracted_at": "2026-12-30T18:09:36-05:00",
+ "prompt_tokens": 1977,
+ "completion_tokens": 4215,
+ "reasoning_tokens": 3268,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 85.8,
+ "completion_tokens_all": 4215,
+ "entities": [
+  {
+   "name": "false-done problem",
+   "type": "Concept",
+   "quote": "A survey of the false-done problem in coding agents: an agent's closing sentence is a claim, not evidence."
+  },
+  {
+   "name": "Nom Army harness",
+   "type": "Tool",
+   "quote": "A field record from the Nom Army harness (16 days, 547 jobs, 265 self-reported done claims, 24 that did not hold)"
+  },
+  {
+   "name": "tau2-bench",
+   "type": "Dataset",
+   "quote": "45-48% single-control tau2-bench"
+  },
+  {
+   "name": "AppWorld",
+   "type": "Dataset",
+   "quote": "among AppWorld coding agents that emit explicit status claims it is 75.8%"
+  },
+  {
+   "name": "LLM-as-judge",
+   "type": "Method",
+   "quote": "**LLM-as-judge cannot catch false success.**"
+  },
+  {
+   "name": "TF-IDF detectors",
+   "type": "Method",
+   "quote": "Lightweight TF-IDF detectors hit task-disjoint AUROC 0.83 and 0.95"
+  },
+  {
+   "name": "AUROC",
+   "type": "Metric",
+   "quote": "AUROC never exceeds 0.65 on tau2-bench and 0.54 on AppWorld"
+  },
+  {
+   "name": "evidence receipts",
+   "type": "Method",
+   "quote": "Evidence receipts (runner-written, naming what ran and skipped, hash != HEAD means stale)"
+  },
+  {
+   "name": "pre-done gate",
+   "type": "Method",
+   "quote": "a pre-done gate that refuses the word done without tests and linters"
+  },
+  {
+   "name": "parity harness",
+   "type": "Method",
+   "quote": "a parity harness for rewrites"
+  },
+  {
+   "name": "Gate strength",
+   "type": "Concept",
+   "quote": "Gate strength is the number that matters."
+  },
+  {
+   "name": "AI Agreement Loop",
+   "type": "Concept",
+   "quote": "shared misunderstanding across implementation and tests (the AI Agreement Loop)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "LLM-as-judge",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "**LLM-as-judge cannot catch false success.** Across 5 judges, 5 prompt strategies, and full task specs, AUROC never exceeds 0.65 on tau2-bench and 0.54 on AppWorld.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports AUROC values for LLM-as-judge across benchmarks."
+  },
+  {
+   "source": "LLM-as-judge",
+   "relation": "evaluated_on",
+   "target": "tau2-bench",
+   "quote": "**LLM-as-judge cannot catch false success.** Across 5 judges, 5 prompt strategies, and full task specs, AUROC never exceeds 0.65 on tau2-bench and 0.54 on AppWorld.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly gives AUROC on tau2-bench."
+  },
+  {
+   "source": "LLM-as-judge",
+   "relation": "evaluated_on",
+   "target": "AppWorld",
+   "quote": "**LLM-as-judge cannot catch false success.** Across 5 judges, 5 prompt strategies, and full task specs, AUROC never exceeds 0.65 on tau2-bench and 0.54 on AppWorld.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly gives AUROC on AppWorld."
+  },
+  {
+   "source": "TF-IDF detectors",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "Lightweight TF-IDF detectors hit task-disjoint AUROC 0.83 and 0.95",
+   "verifier": "supported",
+   "verifier_reason": "Quote says TF-IDF detectors hit task-disjoint AUROC."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

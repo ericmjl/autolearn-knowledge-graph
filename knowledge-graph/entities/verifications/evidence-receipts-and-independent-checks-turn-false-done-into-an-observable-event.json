@@ -1,0 +1,30 @@
+{
+ "note": "evidence-receipts-and-independent-checks-turn-false-done-into-an-observable-event",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 895,
+ "completion_tokens": 584,
+ "reasoning_tokens": 484,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.5,
+ "completion_tokens_all": 584,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Sandboxed implement runs",
+   "relation": "uses",
+   "target": "git",
+   "verdict": "co_mention",
+   "reason": "Git is mentioned as source of harness diff, not used by sandboxed implement runs."
+  },
+  {
+   "id": 1,
+   "source": "gate strength",
+   "relation": "measured_by",
+   "target": "measured breakage",
+   "verdict": "supported",
+   "reason": "Quote ties gate strength to measured breakage (13%) when gates catch mutants."
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "note": "evidence-receipts-and-independent-checks-turn-false-done-into-an-observable-event",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "4b38f520c26acabe",
+ "extracted_at": "2026-12-30T18:09:32-05:00",
+ "prompt_tokens": 1546,
+ "completion_tokens": 4072,
+ "reasoning_tokens": 3262,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 81.5,
+ "completion_tokens_all": 4072,
+ "entities": [
+  {
+   "name": "false done",
+   "type": "Concept",
+   "quote": "Evidence receipts and independent checks turn false done into an observable event"
+  },
+  {
+   "name": "Evidence receipts",
+   "type": "Method",
+   "quote": "Evidence receipts rewrite what the agent is allowed to say: the runner writes the receipt with the command, exit code, counts, and whether the run was after the final edit"
+  },
+  {
+   "name": "pre-done gate",
+   "type": "Method",
+   "quote": "A pre-done gate refuses the word done until project tests and linters run, then retries up to a cap before rolling the run back."
+  },
+  {
+   "name": "Platform Stop hooks",
+   "type": "Method",
+   "quote": "Platform Stop hooks run the check as an external process rather than a prompt instruction."
+  },
+  {
+   "name": "Side-channel records",
+   "type": "Method",
+   "quote": "Side-channel records hook the tool lifecycle and compare the closing summary against the actual calls."
+  },
+  {
+   "name": "Sandboxed implement runs",
+   "type": "Method",
+   "quote": "Sandboxed implement runs the worker in an isolated worktree, and the harness reads the diff from git, re-runs in a fresh sandbox, and reverts production changes"
+  },
+  {
+   "name": "Front-loaded acceptance",
+   "type": "Method",
+   "quote": "Front-loaded acceptance makes vague criteria unable to start, and a parity harness stands old and new APIs side by side for rewrites."
+  },
+  {
+   "name": "parity harness",
+   "type": "Method",
+   "quote": "Front-loaded acceptance makes vague criteria unable to start, and a parity harness stands old and new APIs side by side for rewrites."
+  },
+  {
+   "name": "inert-test failure mode",
+   "type": "Concept",
+   "quote": "Naming the inert-test failure mode in the brief moved an identical job from 1 of 3 real tests to 3 of 3."
+  },
+  {
+   "name": "gate strength",
+   "type": "Metric",
+   "quote": "Gate strength is the number that matters: measured breakage is 13% when gates catch injected mutants, 8% when they miss, and 0% when the gate is vacuous"
+  },
+  {
+   "name": "git",
+   "type": "Tool",
+   "quote": "the harness reads the diff from git"
+  },
+  {
+   "name": "measured breakage",
+   "type": "Metric",
+   "quote": "measured breakage is 13% when gates catch injected mutants"
+  }
+ ],
+ "relations": [
+  {
+   "source": "gate strength",
+   "relation": "measured_by",
+   "target": "measured breakage",
+   "quote": "Gate strength is the number that matters: measured breakage is 13% when gates catch injected mutants",
+   "verifier": "supported",
+   "verifier_reason": "Quote ties gate strength to measured breakage (13%) when gates catch mutants."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 2
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Sandboxed implement runs",
+   "relation": "uses",
+   "target": "git",
+   "quote": "Sandboxed implement runs the worker in an isolated worktree, and the harness reads the diff from git",
+   "verifier": "co_mention",
+   "verifier_reason": "Git is mentioned as source of harness diff, not used by sandboxed implement runs."
+  }
+ ]
+}

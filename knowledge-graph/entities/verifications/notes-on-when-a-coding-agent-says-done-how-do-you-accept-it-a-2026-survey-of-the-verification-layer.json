@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-when-a-coding-agent-says-done-how-do-you-accept-it-a-2026-survey-of-the-verification-layer",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1084,
+ "completion_tokens": 571,
+ "reasoning_tokens": 409,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.3,
+ "completion_tokens_all": 571,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "LLM-as-judge",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "Quote reports AUROC values for LLM-as-judge across benchmarks."
+  },
+  {
+   "id": 1,
+   "source": "LLM-as-judge",
+   "relation": "evaluated_on",
+   "target": "tau2-bench",
+   "verdict": "supported",
+   "reason": "Quote explicitly gives AUROC on tau2-bench."
+  },
+  {
+   "id": 2,
+   "source": "LLM-as-judge",
+   "relation": "evaluated_on",
+   "target": "AppWorld",
+   "verdict": "supported",
+   "reason": "Quote explicitly gives AUROC on AppWorld."
+  },
+  {
+   "id": 3,
+   "source": "TF-IDF detectors",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "Quote says TF-IDF detectors hit task-disjoint AUROC."
+  }
+ ]
+}
