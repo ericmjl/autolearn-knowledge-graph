@@ -432,6 +432,7 @@
 - [[notes-on-the-agent-that-broke-the-file-said-it-was-fine-shipwithai|The Agent That Broke the File Said It Was Fine — ShipWithAI]]
 - [[notes-on-flaky-test-quarantine-policy-rate-owner-expiry-exit|Flaky Test Quarantine Policy: Rate, Owner, Expiry, Exit]]
 - [[notes-on-continual-agent-evals-separate-skill-gain-from-policy-drift-asihub|Continual-agent evals: separate skill gain from policy drift · ASIHub]]
+- [[notes-on-llm-as-judge-evaluation-rubrics-calibration-and-production-pitfalls-matheus-palma|LLM-as-judge evaluation: rubrics, calibration, and production pitfalls | Matheus Palma]]
 
 ## Notes
 
@@ -895,6 +896,7 @@
 - [[a-drift-monitor-not-a-calendar-re-derives-the-uncertain-verdict-threshold|A drift monitor, not a calendar, re-derives the uncertain-verdict threshold]]
 - [[a-fresh-context-verifier-is-structurally-necessary-even-when-catch-rate-ties|A fresh-context verifier is structurally necessary even when catch rate ties]]
 - [[autonomy-is-set-by-the-gate-s-independence-not-by-the-agent-s-scope|Autonomy is set by the gate's independence, not by the agent's scope]]
+- [[judge-drift-shows-up-as-leniency-creep-and-scale-drift-not-accuracy|Judge drift shows up as leniency creep and scale drift, not accuracy]]
 
 ## Open questions
 

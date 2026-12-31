@@ -50643,6 +50643,58 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/predicting-reward-hacking-onset-before-training-turns-detection-into-recipe-selection.md"
+    },
+    {
+      "id": "raw-llm-as-judge-evaluation-rubrics-calibration-and-production-pitfalls-matheus-palma",
+      "type": "RawArticle",
+      "label": "LLM-as-judge evaluation: rubrics, calibration, and production pitfalls | Matheus Palma",
+      "title": "LLM-as-judge evaluation: rubrics, calibration, and production pitfalls | Matheus Palma",
+      "url": "https://matheuspalma.com/blog/llm-as-judge-evaluation-rubrics-calibration-production",
+      "hash_sha256": "a2a6ab2d162bb345",
+      "fetched_at": "2026-12-31T15:01:30Z",
+      "fetch_status": "ok",
+      "domain": "matheuspalma.com",
+      "path": "raw/llm-as-judge-evaluation-rubrics-calibration-and-production-pitfalls-matheus-palma.md",
+      "created_at": "2026-12-31T15:07:54Z"
+    },
+    {
+      "id": "notes-on-llm-as-judge-evaluation-rubrics-calibration-and-production-pitfalls-matheus-palma",
+      "type": "SourceNote",
+      "label": "Notes on: LLM-as-judge evaluation: rubrics, calibration, and production pitfalls | Matheus Palma",
+      "title": "Notes on: LLM-as-judge evaluation: rubrics, calibration, and production pitfalls | Matheus Palma",
+      "raw": "llm-as-judge-evaluation-rubrics-calibration-and-production-pitfalls-matheus-palma",
+      "url": "https://matheuspalma.com/blog/llm-as-judge-evaluation-rubrics-calibration-production",
+      "created_at": "2026-12-31T15:02:14Z",
+      "updated_at": "2026-12-31T15:02:14Z",
+      "path": "source-notes/notes-on-llm-as-judge-evaluation-rubrics-calibration-and-production-pitfalls-matheus-palma.md"
+    },
+    {
+      "id": "judge-drift-shows-up-as-leniency-creep-and-scale-drift-not-accuracy",
+      "type": "EvergreenNote",
+      "label": "Judge drift shows up as leniency creep and scale drift, not accuracy",
+      "title": "Judge drift shows up as leniency creep and scale drift, not accuracy",
+      "slug": "judge-drift-shows-up-as-leniency-creep-and-scale-drift-not-accuracy",
+      "inputs": [
+        "notes-on-llm-as-judge-evaluation-rubrics-calibration-and-production-pitfalls-matheus-palma",
+        "evidence-cited-rubrics-turn-long-form-judges-into-auditable-trust-linked-scores"
+      ],
+      "provenance_urls": [
+        "https://matheuspalma.com/blog/llm-as-judge-evaluation-rubrics-calibration-production",
+        "https://arxiv.org/html/2606.08625",
+        "https://arxiv.org/html/2606.01629",
+        "https://arxiv.org/html/2604.16790",
+        "https://tianpan.co/blog/2026/04/27/llm-judge-bias-audit-length-position-format",
+        "https://arxiv.org/html/2604.22891v4",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-31T15:06:50Z",
+      "updated_at": "2026-12-31T15:06:50Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/judge-drift-shows-up-as-leniency-creep-and-scale-drift-not-accuracy.md"
     }
   ],
   "edges": [
@@ -77970,6 +78022,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "predicting-reward-hacking-onset-before-training-turns-detection-into-recipe-selection",
+      "target": "design-time",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -80333,6 +80392,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co",
       "target": "raw-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-llm-as-judge-evaluation-rubrics-calibration-and-production-pitfalls-matheus-palma",
+      "target": "raw-llm-as-judge-evaluation-rubrics-calibration-and-production-pitfalls-matheus-palma"
     },
     {
       "type": "SUMMARIZES",
@@ -88582,6 +88646,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "judge-drift-shows-up-as-leniency-creep-and-scale-drift-not-accuracy",
+      "target": "notes-on-llm-as-judge-evaluation-rubrics-calibration-and-production-pitfalls-matheus-palma"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "judge-drift-shows-up-as-leniency-creep-and-scale-drift-not-accuracy",
+      "target": "evidence-cited-rubrics-turn-long-form-judges-into-auditable-trust-linked-scores"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "judge-ensembling-beats-a-single-judge-only-when-it-filters-and-reweights",
       "target": "notes-on-judging-the-judges-confidence-and-disagreement-in-rubrics-as-rewards"
     },
@@ -93879,8 +93953,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "predicting-reward-hacking-onset-before-training-turns-detection-into-recipe-selection",
-      "target": "design-time",
+      "source": "notes-on-llm-as-judge-evaluation-rubrics-calibration-and-production-pitfalls-matheus-palma",
+      "target": "calibration-loop",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
