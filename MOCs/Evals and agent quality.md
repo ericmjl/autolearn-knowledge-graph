@@ -431,6 +431,7 @@
 - [[notes-on-monitoring-models-in-production-data-drift-and-concept|Monitoring Models in Production — Data Drift and Concept…]]
 - [[notes-on-the-agent-that-broke-the-file-said-it-was-fine-shipwithai|The Agent That Broke the File Said It Was Fine — ShipWithAI]]
 - [[notes-on-flaky-test-quarantine-policy-rate-owner-expiry-exit|Flaky Test Quarantine Policy: Rate, Owner, Expiry, Exit]]
+- [[notes-on-continual-agent-evals-separate-skill-gain-from-policy-drift-asihub|Continual-agent evals: separate skill gain from policy drift · ASIHub]]
 
 ## Notes
 

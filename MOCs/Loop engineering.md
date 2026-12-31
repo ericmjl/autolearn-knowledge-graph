@@ -487,6 +487,7 @@
 - [[reward-hacking-defenses-fail-on-unseen-hacks-and-the-wrong-route|Reward-hacking defenses fail on unseen hacks and the wrong route]]
 - [[the-measured-failure-rate-sizes-the-clean-run-count-that-proves-a-fix|The measured failure rate sizes the clean-run count that proves a fix]]
 - [[a-held-out-gate-is-a-hard-non-regression-constraint-not-a-tolerance-band|A held-out gate is a hard non-regression constraint, not a tolerance band]]
+- [[retention-checks-run-on-the-harness-trajectory-not-the-task-stream|Retention checks run on the harness trajectory, not the task stream]]
 
 ## Open questions
 

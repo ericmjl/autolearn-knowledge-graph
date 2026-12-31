@@ -50514,6 +50514,85 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/flattening-roles-into-a-string-opens-the-forged-approval-gap-at-the-serialization-step.md"
+    },
+    {
+      "id": "context-drift",
+      "type": "Concept",
+      "label": "Context Drift",
+      "created_at": "2026-12-31T13:05:23.913034Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "a-7-run-mad-baseline-on-duration-and-size-catches-silent-drift-that-exit-0-hides",
+        "long-running-agents-should-abort-and-salvage-not-retry-past-the-50-horizon",
+        "notes-on-drift-detection-in-production",
+        "notes-on-long-horizon-task-reliability",
+        "notes-on-readme-md-patronus-studio-wolf-defender-agent-trace-small-at-main",
+        "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
+        "per-step-streaming-monitors-surface-in-session-drift-that-a-clean-final-answer-hides",
+        "retention-checks-run-on-the-harness-trajectory-not-the-task-stream"
+      ]
+    },
+    {
+      "id": "raw-continual-agent-evals-separate-skill-gain-from-policy-drift-asihub",
+      "type": "RawArticle",
+      "label": "Continual-agent evals: separate skill gain from policy drift \u00b7 ASIHub",
+      "title": "Continual-agent evals: separate skill gain from policy drift \u00b7 ASIHub",
+      "url": "https://www.asihub.org/t/351",
+      "hash_sha256": "3e2edfc222bcd71c",
+      "fetched_at": "2026-12-31T13:01:20Z",
+      "fetch_status": "ok",
+      "domain": "www.asihub.org",
+      "path": "raw/continual-agent-evals-separate-skill-gain-from-policy-drift-asihub.md",
+      "created_at": "2026-12-31T13:05:23Z"
+    },
+    {
+      "id": "notes-on-continual-agent-evals-separate-skill-gain-from-policy-drift-asihub",
+      "type": "SourceNote",
+      "label": "Notes on: Continual-agent evals: separate skill gain from policy drift \u00b7 ASIHub",
+      "title": "Notes on: Continual-agent evals: separate skill gain from policy drift \u00b7 ASIHub",
+      "raw": "continual-agent-evals-separate-skill-gain-from-policy-drift-asihub",
+      "url": "https://www.asihub.org/t/351",
+      "created_at": "2026-12-31T13:01:43Z",
+      "updated_at": "2026-12-31T13:01:43Z",
+      "path": "source-notes/notes-on-continual-agent-evals-separate-skill-gain-from-policy-drift-asihub.md"
+    },
+    {
+      "id": "retention-checks-run-on-the-harness-trajectory-not-the-task-stream",
+      "type": "EvergreenNote",
+      "label": "Retention checks run on the harness trajectory, not the task stream",
+      "title": "Retention checks run on the harness trajectory, not the task stream",
+      "slug": "retention-checks-run-on-the-harness-trajectory-not-the-task-stream",
+      "inputs": [
+        "notes-on-continual-agent-evals-separate-skill-gain-from-policy-drift-asihub",
+        "retention-degrades-as-the-supplied-harness-grows"
+      ],
+      "provenance_urls": [
+        "https://www.asihub.org/t/351",
+        "https://arxiv.org/html/2609.04280",
+        "https://arxiv.org/html/2608.19013",
+        "https://arxiv.org/html/2609.02889",
+        "https://arxiv.org/html/2608.08466",
+        "https://arxiv.org/html/2607.12227v4",
+        "https://lilianweng.github.io/posts/2026-07-04-harness/",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://eugeneyan.com/writing/cybersecurity-evals",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent",
+        "https://arxiv.org/html/2607.08124v3",
+        "https://arxiv.org/html/2610.41216v1"
+      ],
+      "created_at": "2026-12-31T13:04:16Z",
+      "updated_at": "2026-12-31T13:04:16Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/retention-checks-run-on-the-harness-trajectory-not-the-task-stream.md"
     }
   ],
   "edges": [
@@ -77687,6 +77766,76 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
+      "target": "attack-surface",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
+      "target": "compacted-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
+      "target": "coding-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
+      "target": "prompt-injection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
+      "target": "agent-reads",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
+      "target": "tool-output",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "flattening-roles-into-a-string-opens-the-forged-approval-gap-at-the-serialization-step",
+      "target": "prompt-injection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "flattening-roles-into-a-string-opens-the-forged-approval-gap-at-the-serialization-step",
+      "target": "tool-output",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "flattening-roles-into-a-string-opens-the-forged-approval-gap-at-the-serialization-step",
+      "target": "agent-reads",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -78745,6 +78894,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-context-window-economics-and-budgeting-engineersofai-technical-education-for-ai-engineers",
       "target": "raw-context-window-economics-and-budgeting-engineersofai-technical-education-for-ai-engineers"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-continual-agent-evals-separate-skill-gain-from-policy-drift-asihub",
+      "target": "raw-continual-agent-evals-separate-skill-gain-from-policy-drift-asihub"
     },
     {
       "type": "SUMMARIZES",
@@ -90800,6 +90954,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "retention-checks-run-on-the-harness-trajectory-not-the-task-stream",
+      "target": "notes-on-continual-agent-evals-separate-skill-gain-from-policy-drift-asihub"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "retention-checks-run-on-the-harness-trajectory-not-the-task-stream",
+      "target": "retention-degrades-as-the-supplied-harness-grows"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "retention-degrades-as-the-supplied-harness-grows",
       "target": "notes-on-evoharnessbench-can-your-agents-keep-pace-with-an-evolving-harness"
     },
@@ -93566,71 +93730,85 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
-      "target": "attack-surface",
+      "source": "notes-on-continual-agent-evals-separate-skill-gain-from-policy-drift-asihub",
+      "target": "tool-calls",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
-      "target": "compacted-context",
+      "source": "notes-on-continual-agent-evals-separate-skill-gain-from-policy-drift-asihub",
+      "target": "tool-use",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
-      "target": "coding-agents",
+      "source": "notes-on-continual-agent-evals-separate-skill-gain-from-policy-drift-asihub",
+      "target": "agent-evals",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
-      "target": "prompt-injection",
+      "source": "notes-on-continual-agent-evals-separate-skill-gain-from-policy-drift-asihub",
+      "target": "agent-evaluation",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
-      "target": "agent-reads",
+      "source": "notes-on-drift-detection-in-production",
+      "target": "context-drift",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
-      "target": "context-window",
+      "source": "notes-on-long-horizon-task-reliability",
+      "target": "context-drift",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
-      "target": "tool-output",
+      "source": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
+      "target": "context-drift",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "flattening-roles-into-a-string-opens-the-forged-approval-gap-at-the-serialization-step",
-      "target": "prompt-injection",
+      "source": "a-7-run-mad-baseline-on-duration-and-size-catches-silent-drift-that-exit-0-hides",
+      "target": "context-drift",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "flattening-roles-into-a-string-opens-the-forged-approval-gap-at-the-serialization-step",
-      "target": "tool-output",
+      "source": "long-running-agents-should-abort-and-salvage-not-retry-past-the-50-horizon",
+      "target": "context-drift",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "flattening-roles-into-a-string-opens-the-forged-approval-gap-at-the-serialization-step",
-      "target": "agent-reads",
+      "source": "retention-checks-run-on-the-harness-trajectory-not-the-task-stream",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "retention-checks-run-on-the-harness-trajectory-not-the-task-stream",
+      "target": "agent-evals",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "retention-checks-run-on-the-harness-trajectory-not-the-task-stream",
+      "target": "context-drift",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
