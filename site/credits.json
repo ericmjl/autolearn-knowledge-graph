@@ -4584,6 +4584,13 @@
   "publication": "arXiv.org",
   "date": "2026-05-03"
  },
+ "reward-hacking-challenges-oversight-of-autonomous-research-agents": {
+  "title": "Reward Hacking Challenges Oversight of Autonomous Research Agents",
+  "url": "https://arxiv.org/html/2609.28614",
+  "authors": "Yue Huang Zhangchen Xu Yuchen Ma Wenjie Wang Zheyuan Liu",
+  "publication": "arXiv",
+  "date": "2026-09-24"
+ },
  "reward-hacking-in-reinforcement-learning": {
   "title": "Reward Hacking in Reinforcement Learning",
   "url": "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
