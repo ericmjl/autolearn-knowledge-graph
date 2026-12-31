@@ -50257,6 +50257,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-drift-monitor-not-a-calendar-re-derives-the-uncertain-verdict-threshold.md"
+    },
+    {
+      "id": "raw-the-agent-that-broke-the-file-said-it-was-fine-shipwithai",
+      "type": "RawArticle",
+      "label": "The Agent That Broke the File Said It Was Fine \u2014 ShipWithAI",
+      "title": "The Agent That Broke the File Said It Was Fine \u2014 ShipWithAI",
+      "url": "https://shipwithai.io/blog/graph-verifier-clean-context/",
+      "hash_sha256": "dc2aa8ec4947e51d",
+      "fetched_at": "2026-12-31T08:01:12Z",
+      "fetch_status": "ok",
+      "domain": "shipwithai.io",
+      "path": "raw/the-agent-that-broke-the-file-said-it-was-fine-shipwithai.md",
+      "created_at": "2026-12-31T08:07:25Z"
+    },
+    {
+      "id": "notes-on-the-agent-that-broke-the-file-said-it-was-fine-shipwithai",
+      "type": "SourceNote",
+      "label": "Notes on: The Agent That Broke the File Said It Was Fine \u2014 ShipWithAI",
+      "title": "Notes on: The Agent That Broke the File Said It Was Fine \u2014 ShipWithAI",
+      "raw": "the-agent-that-broke-the-file-said-it-was-fine-shipwithai",
+      "url": "https://shipwithai.io/blog/graph-verifier-clean-context/",
+      "created_at": "2026-12-31T08:01:35Z",
+      "updated_at": "2026-12-31T08:01:35Z",
+      "path": "source-notes/notes-on-the-agent-that-broke-the-file-said-it-was-fine-shipwithai.md"
+    },
+    {
+      "id": "a-fresh-context-verifier-is-structurally-necessary-even-when-catch-rate-ties",
+      "type": "EvergreenNote",
+      "label": "A fresh-context verifier is structurally necessary even when catch rate ties",
+      "title": "A fresh-context verifier is structurally necessary even when catch rate ties",
+      "slug": "a-fresh-context-verifier-is-structurally-necessary-even-when-catch-rate-ties",
+      "inputs": [
+        "notes-on-the-agent-that-broke-the-file-said-it-was-fine-shipwithai",
+        "same-model-verification-inherits-the-agent-s-blind-spots"
+      ],
+      "provenance_urls": [
+        "https://shipwithai.io/blog/graph-verifier-clean-context/",
+        "https://ai.info/literacy/ai-agents/verifiers-tests-critics-outcomes",
+        "https://stackoverflow.blog/2026/11/13/your-coding-agent-shouldn-t-grade-its-own-homework/",
+        "https://en.wikipedia.org/wiki/Oversight",
+        "https://en.wikipedia.org/wiki/Multi-agent_system",
+        "https://blog.langchain.dev/langgraph-multi-agent-workflows/"
+      ],
+      "created_at": "2026-12-31T08:06:11Z",
+      "updated_at": "2026-12-31T08:06:11Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-fresh-context-verifier-is-structurally-necessary-even-when-catch-rate-ties.md"
     }
   ],
   "edges": [
@@ -81078,6 +81127,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-the-agent-that-broke-the-file-said-it-was-fine-shipwithai",
+      "target": "raw-the-agent-that-broke-the-file-said-it-was-fine-shipwithai"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-the-ai-agent-engineer-s-guide-60-patterns-for-building-autonomous-systems-full-book",
       "target": "raw-the-ai-agent-engineer-s-guide-60-patterns-for-building-autonomous-systems-full-book"
     },
@@ -82146,6 +82200,16 @@
       "type": "SYNTHESIZES",
       "source": "a-floor-monitor-readout-pushes-the-behavioral-gate-to-out-of-band-held-out-signals",
       "target": "a-zero-training-time-monitor-readout-cannot-identify-the-behavioral-regime"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-fresh-context-verifier-is-structurally-necessary-even-when-catch-rate-ties",
+      "target": "notes-on-the-agent-that-broke-the-file-said-it-was-fine-shipwithai"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-fresh-context-verifier-is-structurally-necessary-even-when-catch-rate-ties",
+      "target": "same-model-verification-inherits-the-agent-s-blind-spots"
     },
     {
       "type": "SYNTHESIZES",
@@ -93133,6 +93197,27 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-agent-that-broke-the-file-said-it-was-fine-shipwithai",
+      "target": "costs-roughly",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-agent-that-broke-the-file-said-it-was-fine-shipwithai",
+      "target": "fresh-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-fresh-context-verifier-is-structurally-necessary-even-when-catch-rate-ties",
+      "target": "fresh-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }

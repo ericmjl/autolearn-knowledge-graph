@@ -156,6 +156,7 @@
 - [[notes-on-mind-the-gap-text-safety-does-not-transfer-to-tool-call-safety-in-llm-agents|Mind the GAP: Text Safety Does Not Transfer to Tool-Call Safety in LLM Agents]]
 - [[notes-on-reward-hacking-challenges-oversight-of-autonomous-research-agents|Reward Hacking Challenges Oversight of Autonomous Research Agents]]
 - [[notes-on-reward-hacking-defenses-are-fragile|Reward Hacking Defenses Are Fragile]]
+- [[notes-on-the-agent-that-broke-the-file-said-it-was-fine-shipwithai|The Agent That Broke the File Said It Was Fine — ShipWithAI]]
 
 ## Notes
 
