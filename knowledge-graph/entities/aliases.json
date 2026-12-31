@@ -12199,7 +12199,9 @@
   "github-copilot": {
    "name": "GitHub Copilot",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "GitHub Copilot Agents"
+   ],
    "status": "auto"
   },
   "repo-level-coding": {
@@ -70765,6 +70767,42 @@
   "portuguese-energy-cooperative": {
    "name": "Portuguese energy cooperative",
    "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mcp-trust-boundary-test-card": {
+   "name": "MCP Trust-Boundary Test Card",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "comment-and-control-disclosure": {
+   "name": "Comment and Control disclosure",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "check-point-research": {
+   "name": "Check Point Research",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "t5": {
+   "name": "T5",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mcp-specification-s-tools-page": {
+   "name": "MCP specification's Tools page",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "t8": {
+   "name": "T8",
+   "type": "Method",
    "aliases": [],
    "status": "auto"
   }

@@ -1,0 +1,35 @@
+{
+ "note": "remove-a-leg-not-a-phrase-to-close-an-mcp-trust-boundary",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "de7c5644fa905847",
+ "extracted_at": "2026-12-31T13:17:21-05:00",
+ "seconds": 627.5,
+ "chunks": 2,
+ "chunk_errors": [
+  {
+   "chunk": 0,
+   "error": "Expecting value: line 1 column 1 (char 0)"
+  }
+ ],
+ "completion_tokens_all": 25077,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "MCP Trust-Boundary Test Card",
+   "type": "Concept",
+   "quote": "- [[notes-on-mcp-trust-boundary-test-card|MCP Trust-Boundary Test Card]]"
+  }
+ ],
+ "relations": [],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 1,
+  "relations": 0
+ },
+ "rejected_by_verifier": []
+}

@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-mcp-trust-boundary-test-card",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1081,
+ "completion_tokens": 1145,
+ "reasoning_tokens": 909,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 30.0,
+ "completion_tokens_all": 1145,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "MCP Trust-Boundary Test Card",
+   "relation": "proposed_by",
+   "target": "ShiftQuality",
+   "verdict": "supported",
+   "reason": "Quote says the Test Card is \"from ShiftQuality\", indicating ShiftQuality introduced it."
+  },
+  {
+   "id": 1,
+   "source": "MCP Trust-Boundary Test Card",
+   "relation": "uses",
+   "target": "MCP",
+   "verdict": "co_mention",
+   "reason": "MCP is mentioned as the agent type, but the card is not said to use MCP."
+  },
+  {
+   "id": 2,
+   "source": "MCP Trust-Boundary Test Card",
+   "relation": "uses",
+   "target": "trifecta factors",
+   "verdict": "supported",
+   "reason": "The card is a procedure for deciding whether an agent holds the three trifecta factors."
+  },
+  {
+   "id": 3,
+   "source": "T5",
+   "relation": "depends_on",
+   "target": "Check Point Research",
+   "verdict": "co_mention",
+   "reason": "T5 follows Check Point Research's finding; no explicit dependency on the organization is asserted."
+  },
+  {
+   "id": 4,
+   "source": "T8",
+   "relation": "uses",
+   "target": "MCP specification's Tools page",
+   "verdict": "co_mention",
+   "reason": "T8 and the Tools page are described as aligned, but T8 is not said to use it."
+  }
+ ]
+}

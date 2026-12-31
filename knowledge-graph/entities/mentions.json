@@ -20706,7 +20706,7 @@
   "type": "Concept",
   "quote": "Conformal Risk Sharing: Certified Cost Allocation with Participation Guarantees",
   "id": "conformal-risk-sharing",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "conformal-set-size-plus-a-drift-gate-re-derive-the-risk-band",
@@ -69009,7 +69009,7 @@
   "type": "Method",
   "quote": "certifies the result once on a held-out calibration set via split conformal calibration",
   "id": "split-conformal-calibration",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-conformal-risk-sharing-certified-cost-allocation-with-participation-guarantees",
@@ -69018,7 +69018,7 @@
   "type": "Method",
   "quote": "Conformal Risk Sharing tunes an interpretable linear sharing policy",
   "id": "interpretable-linear-sharing-policy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-conformal-risk-sharing-certified-cost-allocation-with-participation-guarantees",
@@ -69027,7 +69027,7 @@
   "type": "Concept",
   "quote": "with participation enforced as a hard audit gate",
   "id": "hard-audit-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-conformal-risk-sharing-certified-cost-allocation-with-participation-guarantees",
@@ -69036,7 +69036,7 @@
   "type": "Concept",
   "quote": "The paper formalizes the Certified Allocation Problem",
   "id": "certified-allocation-problem",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-conformal-risk-sharing-certified-cost-allocation-with-participation-guarantees",
@@ -69045,7 +69045,7 @@
   "type": "Method",
   "quote": "Small-sample undercoverage from aggressive pooling",
   "id": "aggressive-pooling",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-conformal-risk-sharing-certified-cost-allocation-with-participation-guarantees",
@@ -69054,7 +69054,7 @@
   "type": "Concept",
   "quote": "Small-sample undercoverage from aggressive pooling",
   "id": "small-sample-undercoverage",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-conformal-risk-sharing-certified-cost-allocation-with-participation-guarantees",
@@ -69063,7 +69063,7 @@
   "type": "Concept",
   "quote": "Nonstationarity breaks the certificate.",
   "id": "nonstationarity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-conformal-risk-sharing-certified-cost-allocation-with-participation-guarantees",
@@ -69072,7 +69072,7 @@
   "type": "Dataset",
   "quote": "in the 153-household Portuguese energy cooperative, the tight budget",
   "id": "portuguese-energy-cooperative",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-conformal-risk-sharing-certified-cost-allocation-with-participation-guarantees",
@@ -104668,6 +104668,114 @@
   "quote": "Re-review should be triggered by new major versions and at least annual cadence.",
   "id": "re-review",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-mcp-trust-boundary-test-card",
+  "kind": "source-note",
+  "surface": "MCP Trust-Boundary Test Card",
+  "type": "Method",
+  "quote": "The MCP Trust-Boundary Test Card from ShiftQuality is a six-step procedure",
+  "id": "mcp-trust-boundary-test-card",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-mcp-trust-boundary-test-card",
+  "kind": "source-note",
+  "surface": "ShiftQuality",
+  "type": "Organization",
+  "quote": "The MCP Trust-Boundary Test Card from ShiftQuality is a six-step procedure",
+  "id": "shiftquality",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-mcp-trust-boundary-test-card",
+  "kind": "source-note",
+  "surface": "MCP",
+  "type": "Tool",
+  "quote": "deciding whether an MCP agent holds the three trifecta factors",
+  "id": "mcp",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-mcp-trust-boundary-test-card",
+  "kind": "source-note",
+  "surface": "trifecta factors",
+  "type": "Concept",
+  "quote": "deciding whether an MCP agent holds the three trifecta factors",
+  "id": "trifecta-factors",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-mcp-trust-boundary-test-card",
+  "kind": "source-note",
+  "surface": "Comment and Control disclosure",
+  "type": "Paper",
+  "quote": "the Comment and Control disclosure in April 2026 shows the same pattern across Claude Code, Gemini CLI, and GitHub Copilot Agents in GitHub Actions.",
+  "id": "comment-and-control-disclosure",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-mcp-trust-boundary-test-card",
+  "kind": "source-note",
+  "surface": "Claude Code",
+  "type": "Tool",
+  "quote": "the Comment and Control disclosure in April 2026 shows the same pattern across Claude Code, Gemini CLI, and GitHub Copilot Agents in GitHub Actions.",
+  "id": "claude-code",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-mcp-trust-boundary-test-card",
+  "kind": "source-note",
+  "surface": "Gemini CLI",
+  "type": "Tool",
+  "quote": "the Comment and Control disclosure in April 2026 shows the same pattern across Claude Code, Gemini CLI, and GitHub Copilot Agents in GitHub Actions.",
+  "id": "gemini-cli",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-mcp-trust-boundary-test-card",
+  "kind": "source-note",
+  "surface": "GitHub Copilot Agents",
+  "type": "Tool",
+  "quote": "the Comment and Control disclosure in April 2026 shows the same pattern across Claude Code, Gemini CLI, and GitHub Copilot Agents in GitHub Actions.",
+  "id": "github-copilot",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-mcp-trust-boundary-test-card",
+  "kind": "source-note",
+  "surface": "Check Point Research",
+  "type": "Organization",
+  "quote": "T5 follows Check Point Research's 2026 finding that project files could start MCP servers or redirect an API key before the trust dialog appeared.",
+  "id": "check-point-research",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-mcp-trust-boundary-test-card",
+  "kind": "source-note",
+  "surface": "T5",
+  "type": "Method",
+  "quote": "T5 follows Check Point Research's 2026 finding that project files could start MCP servers or redirect an API key before the trust dialog appeared.",
+  "id": "t5",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-mcp-trust-boundary-test-card",
+  "kind": "source-note",
+  "surface": "MCP specification's Tools page",
+  "type": "Tool",
+  "quote": "The MCP specification's Tools page says clients should log tool usage for audit, and treats tool annotations as untrusted unless the server is trusted",
+  "id": "mcp-specification-s-tools-page",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-mcp-trust-boundary-test-card",
+  "kind": "source-note",
+  "surface": "T8",
+  "type": "Method",
+  "quote": "Pass type T8 enforces tool-usage logging and treats annotations as untrusted.",
+  "id": "t8",
+  "how": "new"
  },
  {
   "note": "notes-on-measuring-ai-agent-roi-12-metrics-that-actually-matter-in-2026",
@@ -157785,6 +157893,15 @@
   "type": "Concept",
   "quote": "pass^k must be reported as a decay profile per duration bucket",
   "id": "duration-bucket",
+  "how": "alias"
+ },
+ {
+  "note": "remove-a-leg-not-a-phrase-to-close-an-mcp-trust-boundary",
+  "kind": "evergreen",
+  "surface": "MCP Trust-Boundary Test Card",
+  "type": "Concept",
+  "quote": "- [[notes-on-mcp-trust-boundary-test-card|MCP Trust-Boundary Test Card]]",
+  "id": "mcp-trust-boundary-test-card",
   "how": "alias"
  },
  {

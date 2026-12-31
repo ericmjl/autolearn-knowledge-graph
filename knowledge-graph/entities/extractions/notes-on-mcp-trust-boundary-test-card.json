@@ -1,0 +1,131 @@
+{
+ "note": "notes-on-mcp-trust-boundary-test-card",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "d839cae2c3160723",
+ "extracted_at": "2026-12-31T13:11:39-05:00",
+ "prompt_tokens": 1745,
+ "completion_tokens": 6087,
+ "reasoning_tokens": 5027,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 294.3,
+ "completion_tokens_all": 18087,
+ "entities": [
+  {
+   "name": "MCP Trust-Boundary Test Card",
+   "type": "Method",
+   "quote": "The MCP Trust-Boundary Test Card from ShiftQuality is a six-step procedure"
+  },
+  {
+   "name": "ShiftQuality",
+   "type": "Organization",
+   "quote": "The MCP Trust-Boundary Test Card from ShiftQuality is a six-step procedure"
+  },
+  {
+   "name": "MCP",
+   "type": "Tool",
+   "quote": "deciding whether an MCP agent holds the three trifecta factors"
+  },
+  {
+   "name": "trifecta factors",
+   "type": "Concept",
+   "quote": "deciding whether an MCP agent holds the three trifecta factors"
+  },
+  {
+   "name": "Comment and Control disclosure",
+   "type": "Paper",
+   "quote": "the Comment and Control disclosure in April 2026 shows the same pattern across Claude Code, Gemini CLI, and GitHub Copilot Agents in GitHub Actions."
+  },
+  {
+   "name": "Claude Code",
+   "type": "Tool",
+   "quote": "the Comment and Control disclosure in April 2026 shows the same pattern across Claude Code, Gemini CLI, and GitHub Copilot Agents in GitHub Actions."
+  },
+  {
+   "name": "Gemini CLI",
+   "type": "Tool",
+   "quote": "the Comment and Control disclosure in April 2026 shows the same pattern across Claude Code, Gemini CLI, and GitHub Copilot Agents in GitHub Actions."
+  },
+  {
+   "name": "GitHub Copilot Agents",
+   "type": "Tool",
+   "quote": "the Comment and Control disclosure in April 2026 shows the same pattern across Claude Code, Gemini CLI, and GitHub Copilot Agents in GitHub Actions."
+  },
+  {
+   "name": "Check Point Research",
+   "type": "Organization",
+   "quote": "T5 follows Check Point Research's 2026 finding that project files could start MCP servers or redirect an API key before the trust dialog appeared."
+  },
+  {
+   "name": "T5",
+   "type": "Method",
+   "quote": "T5 follows Check Point Research's 2026 finding that project files could start MCP servers or redirect an API key before the trust dialog appeared."
+  },
+  {
+   "name": "MCP specification's Tools page",
+   "type": "Tool",
+   "quote": "The MCP specification's Tools page says clients should log tool usage for audit, and treats tool annotations as untrusted unless the server is trusted"
+  },
+  {
+   "name": "T8",
+   "type": "Method",
+   "quote": "Pass type T8 enforces tool-usage logging and treats annotations as untrusted."
+  }
+ ],
+ "relations": [
+  {
+   "source": "MCP Trust-Boundary Test Card",
+   "relation": "proposed_by",
+   "target": "ShiftQuality",
+   "quote": "The MCP Trust-Boundary Test Card from ShiftQuality is a six-step procedure",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the Test Card is \"from ShiftQuality\", indicating ShiftQuality introduced it."
+  },
+  {
+   "source": "MCP Trust-Boundary Test Card",
+   "relation": "uses",
+   "target": "trifecta factors",
+   "quote": "The MCP Trust-Boundary Test Card from ShiftQuality is a six-step procedure for deciding whether an MCP agent holds the three trifecta factors",
+   "verifier": "supported",
+   "verifier_reason": "The card is a procedure for deciding whether an agent holds the three trifecta factors.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "MCP Trust-Boundary Test Card",
+   "relation": "uses",
+   "target": "MCP",
+   "quote": "The MCP Trust-Boundary Test Card from ShiftQuality is a six-step procedure for deciding whether an MCP agent holds the three trifecta factors",
+   "verifier": "co_mention",
+   "verifier_reason": "MCP is mentioned as the agent type, but the card is not said to use MCP."
+  },
+  {
+   "source": "T5",
+   "relation": "depends_on",
+   "target": "Check Point Research",
+   "quote": "T5 follows Check Point Research's 2026 finding that project files could start MCP servers or redirect an API key before the trust dialog appeared.",
+   "verifier": "co_mention",
+   "verifier_reason": "T5 follows Check Point Research's finding; no explicit dependency on the organization is asserted."
+  },
+  {
+   "source": "T8",
+   "relation": "uses",
+   "target": "MCP specification's Tools page",
+   "quote": "Pass type T8 enforces tool-usage logging and treats annotations as untrusted. The MCP specification's Tools page says clients should log tool usage for audit, and treats tool annotations as untrusted unless the server is trusted",
+   "verifier": "co_mention",
+   "verifier_reason": "T8 and the Tools page are described as aligned, but T8 is not said to use it."
+  }
+ ]
+}
