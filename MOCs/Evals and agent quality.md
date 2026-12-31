@@ -892,6 +892,7 @@
 - [[shadow-mode-agreement-turns-gating-thresholds-into-measurements|Shadow-mode agreement turns gating thresholds into measurements]]
 - [[a-drift-monitor-not-a-calendar-re-derives-the-uncertain-verdict-threshold|A drift monitor, not a calendar, re-derives the uncertain-verdict threshold]]
 - [[a-fresh-context-verifier-is-structurally-necessary-even-when-catch-rate-ties|A fresh-context verifier is structurally necessary even when catch rate ties]]
+- [[autonomy-is-set-by-the-gate-s-independence-not-by-the-agent-s-scope|Autonomy is set by the gate's independence, not by the agent's scope]]
 
 ## Open questions
 

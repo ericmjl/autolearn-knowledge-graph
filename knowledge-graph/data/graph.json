@@ -50306,6 +50306,53 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-fresh-context-verifier-is-structurally-necessary-even-when-catch-rate-ties.md"
+    },
+    {
+      "id": "raw-ai-coding-agents-need-independent-verification-gates-not-just-wider-scope",
+      "type": "RawArticle",
+      "label": "AI coding agents need independent verification gates, not just wider scope",
+      "title": "AI coding agents need independent verification gates, not just wider scope",
+      "url": "https://thekernelwire.com/devops/ai-coding-agents-need-independent-verification-gates-not-just-wider-scope",
+      "hash_sha256": "06d525d75e27312c",
+      "fetched_at": "2026-12-31T09:01:27Z",
+      "fetch_status": "ok",
+      "domain": "thekernelwire.com",
+      "path": "raw/ai-coding-agents-need-independent-verification-gates-not-just-wider-scope.md",
+      "created_at": "2026-12-31T09:08:09Z"
+    },
+    {
+      "id": "notes-on-ai-coding-agents-need-independent-verification-gates-not-just-wider-scope",
+      "type": "SourceNote",
+      "label": "Notes on: AI coding agents need independent verification gates, not just wider scope",
+      "title": "Notes on: AI coding agents need independent verification gates, not just wider scope",
+      "raw": "ai-coding-agents-need-independent-verification-gates-not-just-wider-scope",
+      "url": "https://thekernelwire.com/devops/ai-coding-agents-need-independent-verification-gates-not-just-wider-scope",
+      "created_at": "2026-12-31T09:02:29Z",
+      "updated_at": "2026-12-31T09:02:29Z",
+      "path": "source-notes/notes-on-ai-coding-agents-need-independent-verification-gates-not-just-wider-scope.md"
+    },
+    {
+      "id": "autonomy-is-set-by-the-gate-s-independence-not-by-the-agent-s-scope",
+      "type": "EvergreenNote",
+      "label": "Autonomy is set by the gate's independence, not by the agent's scope",
+      "title": "Autonomy is set by the gate's independence, not by the agent's scope",
+      "slug": "autonomy-is-set-by-the-gate-s-independence-not-by-the-agent-s-scope",
+      "inputs": [
+        "notes-on-ai-coding-agents-need-independent-verification-gates-not-just-wider-scope",
+        "evidence-receipts-and-independent-checks-turn-false-done-into-an-observable-event"
+      ],
+      "provenance_urls": [
+        "https://thekernelwire.com/devops/ai-coding-agents-need-independent-verification-gates-not-just-wider-scope",
+        "https://redreamality.com/blog/coding-agent-done-claims-verification-survey/",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/"
+      ],
+      "created_at": "2026-12-31T09:06:52Z",
+      "updated_at": "2026-12-31T09:06:52Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/autonomy-is-set-by-the-gate-s-independence-not-by-the-agent-s-scope.md"
     }
   ],
   "edges": [
@@ -77381,6 +77428,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-agent-that-broke-the-file-said-it-was-fine-shipwithai",
+      "target": "costs-roughly",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-agent-that-broke-the-file-said-it-was-fine-shipwithai",
+      "target": "fresh-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-fresh-context-verifier-is-structurally-necessary-even-when-catch-rate-ties",
+      "target": "fresh-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -77789,6 +77857,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-ai-agents-that-matter-kapoor-stroebl-siegel-nadgir-narayanan",
       "target": "raw-ai-agents-that-matter-kapoor-stroebl-siegel-nadgir-narayanan"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-ai-coding-agents-need-independent-verification-gates-not-just-wider-scope",
+      "target": "raw-ai-coding-agents-need-independent-verification-gates-not-just-wider-scope"
     },
     {
       "type": "SUMMARIZES",
@@ -84002,6 +84075,16 @@
       "type": "SYNTHESIZES",
       "source": "automated-probe-search-and-adaptive-red-teaming-catch-what-fixed-probes-miss",
       "target": "probe-recall-collapses-under-sequence-length-drift-aggregation-architecture-is-the-fix"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "autonomy-is-set-by-the-gate-s-independence-not-by-the-agent-s-scope",
+      "target": "notes-on-ai-coding-agents-need-independent-verification-gates-not-just-wider-scope"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "autonomy-is-set-by-the-gate-s-independence-not-by-the-agent-s-scope",
+      "target": "evidence-receipts-and-independent-checks-turn-false-done-into-an-observable-event"
     },
     {
       "type": "SYNTHESIZES",
@@ -93200,22 +93283,43 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-the-agent-that-broke-the-file-said-it-was-fine-shipwithai",
-      "target": "costs-roughly",
+      "source": "notes-on-ai-coding-agents-need-independent-verification-gates-not-just-wider-scope",
+      "target": "coding-agents",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-the-agent-that-broke-the-file-said-it-was-fine-shipwithai",
-      "target": "fresh-context",
+      "source": "notes-on-ai-coding-agents-need-independent-verification-gates-not-just-wider-scope",
+      "target": "agent-cannot",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "a-fresh-context-verifier-is-structurally-necessary-even-when-catch-rate-ties",
-      "target": "fresh-context",
+      "source": "notes-on-ai-coding-agents-need-independent-verification-gates-not-just-wider-scope",
+      "target": "exit-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-coding-agents-need-independent-verification-gates-not-just-wider-scope",
+      "target": "independent-verification",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-coding-agents-need-independent-verification-gates-not-just-wider-scope",
+      "target": "agents-need",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "autonomy-is-set-by-the-gate-s-independence-not-by-the-agent-s-scope",
+      "target": "agent-cannot",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
