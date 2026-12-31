@@ -29026,7 +29026,9 @@
   "failure-rates": {
    "name": "failure rates",
    "type": "Metric",
-   "aliases": [],
+   "aliases": [
+    "failure rate"
+   ],
    "status": "auto"
   },
   "central-router": {
@@ -70199,6 +70201,60 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "flaky-test-quarantine-policy": {
+   "name": "flaky-test quarantine policy",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "non-blocking-lane": {
+   "name": "non-blocking lane",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "first-attempt-failure-rate": {
+   "name": "first-attempt failure rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "quarantine-cap": {
+   "name": "quarantine cap",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "quarantine-fix": {
+   "name": "quarantine fix",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "exit-count": {
+   "name": "exit count",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "entry-rate": {
+   "name": "entry rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "testland": {
+   "name": "Testland",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "exit-arithmetic": {
+   "name": "exit arithmetic",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -109644,6 +109700,36 @@
    "string": 0.857,
    "cosine": 0.867,
    "note": "notes-on-ai-coding-agents-need-independent-verification-gates-not-just-wider-scope",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "quarantine cap",
+   "b": "quarantine creep",
+   "b_id": "quarantine-creep",
+   "string": 0.867,
+   "cosine": 0.76,
+   "note": "notes-on-flaky-test-quarantine-policy-rate-owner-expiry-exit",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "quarantine fix",
+   "b": "quarantine",
+   "b_id": "quarantine",
+   "string": 0.833,
+   "cosine": 0.86,
+   "note": "the-measured-failure-rate-sizes-the-clean-run-count-that-proves-a-fix",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "entry rate",
+   "b": "retry rate",
+   "b_id": "retry-rate",
+   "string": 0.9,
+   "cosine": 0.676,
+   "note": "the-measured-failure-rate-sizes-the-clean-run-count-that-proves-a-fix",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -1,0 +1,100 @@
+{
+ "note": "the-measured-failure-rate-sizes-the-clean-run-count-that-proves-a-fix",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "733bbfaa16cd9c9a",
+ "extracted_at": "2026-12-31T05:08:50-05:00",
+ "prompt_tokens": 1529,
+ "completion_tokens": 4578,
+ "reasoning_tokens": 3972,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 93.1,
+ "completion_tokens_all": 4578,
+ "entities": [
+  {
+   "name": "quarantine fix",
+   "type": "Concept",
+   "quote": "A recorded failure rate, not a calendar guess, decides how many clean runs prove a quarantine fix"
+  },
+  {
+   "name": "failure rate",
+   "type": "Metric",
+   "quote": "Entry requires at least 10 main-branch runs in the last 14 days at a 5% to 50% first-attempt failure rate"
+  },
+  {
+   "name": "exit count",
+   "type": "Concept",
+   "quote": "The exit count is sized from the lower of the entry rate and the combined rate"
+  },
+  {
+   "name": "entry rate",
+   "type": "Metric",
+   "quote": "The exit count is sized from the lower of the entry rate and the combined rate"
+  },
+  {
+   "name": "Playwright",
+   "type": "Tool",
+   "quote": "the fixed commit is rerun with Playwright --repeat-each"
+  },
+  {
+   "name": "pytest",
+   "type": "Tool",
+   "quote": "a shell loop over pytest -m quarantine"
+  },
+  {
+   "name": "Testland",
+   "type": "Tool",
+   "quote": "The exit arithmetic lives in the Testland source"
+  },
+  {
+   "name": "exit arithmetic",
+   "type": "Concept",
+   "quote": "The exit arithmetic lives in the Testland source"
+  }
+ ],
+ "relations": [
+  {
+   "source": "quarantine fix",
+   "relation": "depends_on",
+   "target": "failure rate",
+   "quote": "A recorded failure rate, not a calendar guess, decides how many clean runs prove a quarantine fix",
+   "verifier": "supported",
+   "verifier_reason": "Failure rate decides clean runs proving the quarantine fix."
+  },
+  {
+   "source": "exit count",
+   "relation": "depends_on",
+   "target": "entry rate",
+   "quote": "The exit count is sized from the lower of the entry rate and the combined rate",
+   "verifier": "supported",
+   "verifier_reason": "Exit count is sized from the lower of entry rate and combined rate."
+  },
+  {
+   "source": "Playwright",
+   "relation": "contrasts_with",
+   "target": "pytest",
+   "quote": "the fixed commit is rerun with Playwright --repeat-each or a shell loop over pytest -m quarantine",
+   "verifier": "supported",
+   "verifier_reason": "Playwright and pytest are offered as alternative rerun methods."
+  },
+  {
+   "source": "exit arithmetic",
+   "relation": "part_of",
+   "target": "Testland",
+   "quote": "The exit arithmetic lives in the Testland source",
+   "verifier": "supported",
+   "verifier_reason": "Exit arithmetic is stated to live in the Testland source."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

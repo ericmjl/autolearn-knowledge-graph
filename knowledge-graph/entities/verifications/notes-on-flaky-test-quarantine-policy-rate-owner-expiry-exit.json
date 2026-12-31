@@ -1,0 +1,30 @@
+{
+ "note": "notes-on-flaky-test-quarantine-policy-rate-owner-expiry-exit",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 944,
+ "completion_tokens": 537,
+ "reasoning_tokens": 430,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.6,
+ "completion_tokens_all": 537,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "flaky-test quarantine policy",
+   "relation": "uses",
+   "target": "non-blocking lane",
+   "verdict": "supported",
+   "reason": "Policy places quarantined tests in a non-blocking lane; it is part of the policy's mechanism."
+  },
+  {
+   "id": 1,
+   "source": "Playwright",
+   "relation": "contrasts_with",
+   "target": "pytest",
+   "verdict": "supported",
+   "reason": "Playwright and pytest are offered as alternatives (\"or\") for rerunning the fixed commit."
+  }
+ ]
+}

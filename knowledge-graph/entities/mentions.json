@@ -14496,7 +14496,7 @@
   "type": "Concept",
   "quote": "Autonomy is set by the gate's independence, not by the agent's scope",
   "id": "autonomy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "autonomy-is-set-by-the-gate-s-independence-not-by-the-agent-s-scope",
@@ -14505,7 +14505,7 @@
   "type": "Concept",
   "quote": "Autonomy is set by the gate's independence, not by the agent's scope",
   "id": "gate-s-independence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "autonomy-is-set-by-the-gate-s-independence-not-by-the-agent-s-scope",
@@ -14559,7 +14559,7 @@
   "type": "Concept",
   "quote": "produce vacuous tests, assertions fitted to code rather than requirements",
   "id": "vacuous-tests",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "autonomy-is-set-by-the-gate-s-independence-not-by-the-agent-s-scope",
@@ -14568,7 +14568,7 @@
   "type": "Method",
   "quote": "pushing a Level 2 self-tested agent straight into Level 4 parallel execution",
   "id": "parallel-execution",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "autonomy-is-set-by-the-gate-s-independence-not-by-the-agent-s-scope",
@@ -55473,7 +55473,7 @@
   "type": "Concept",
   "quote": "Skipping levels produces gate failures (vacuous tests, tests fitted to code instead of requirements, integration bugs in production)",
   "id": "gate-failures",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-coding-agents-need-independent-verification-gates-not-just-wider-scope",
@@ -55491,7 +55491,7 @@
   "type": "Tool",
   "quote": "Kane CLI runs committed requirement-derived tests as the gate.",
   "id": "kane-cli",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-coding-agents-need-independent-verification-gates-not-just-wider-scope",
@@ -55500,7 +55500,7 @@
   "type": "Concept",
   "quote": "Kane CLI runs committed requirement-derived tests as the gate.",
   "id": "committed-requirement-derived-tests",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-coding-agents-need-independent-verification-gates-not-just-wider-scope",
@@ -55509,7 +55509,7 @@
   "type": "Concept",
   "quote": "Level 2 passing tests are a claim, not proof.",
   "id": "level-2",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-coding-agents-need-independent-verification-gates-not-just-wider-scope",
@@ -55518,7 +55518,7 @@
   "type": "Concept",
   "quote": "Level 3 gates are defined by three principles.",
   "id": "level-3",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-coding-agents-need-independent-verification-gates-not-just-wider-scope",
@@ -55536,7 +55536,7 @@
   "type": "Concept",
   "quote": "Level 4 runs the gate in parallel with evidence packages.",
   "id": "level-4",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-coding-agents-need-independent-verification-gates-not-just-wider-scope",
@@ -79323,6 +79323,69 @@
   "type": "Concept",
   "quote": "Test-retest reliability above 0.95 can coexist with severe position bias.",
   "id": "position-bias",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-flaky-test-quarantine-policy-rate-owner-expiry-exit",
+  "kind": "source-note",
+  "surface": "flaky-test quarantine policy",
+  "type": "Concept",
+  "quote": "The source lays out a flaky-test quarantine policy that lets a measured failure rate, not a calendar guess, decide when a quarantined test leaves.",
+  "id": "flaky-test-quarantine-policy",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-flaky-test-quarantine-policy-rate-owner-expiry-exit",
+  "kind": "source-note",
+  "surface": "non-blocking lane",
+  "type": "Concept",
+  "quote": "Quarantined tests stay in a non-blocking lane that runs on pushes to main and nightly jobs, never on pull requests",
+  "id": "non-blocking-lane",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-flaky-test-quarantine-policy-rate-owner-expiry-exit",
+  "kind": "source-note",
+  "surface": "first-attempt failure rate",
+  "type": "Metric",
+  "quote": "Entry requires at least 10 main-branch runs in the last 14 days at a 5%-50% first-attempt failure rate",
+  "id": "first-attempt-failure-rate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-flaky-test-quarantine-policy-rate-owner-expiry-exit",
+  "kind": "source-note",
+  "surface": "expiry",
+  "type": "Concept",
+  "quote": "The record carries the rate, the count, the owner and the expiry.",
+  "id": "expiry",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-flaky-test-quarantine-policy-rate-owner-expiry-exit",
+  "kind": "source-note",
+  "surface": "quarantine cap",
+  "type": "Concept",
+  "quote": "A quarantine cap (e.g. QUARANTINE_CAP) is checked on every gate run",
+  "id": "quarantine-cap",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-flaky-test-quarantine-policy-rate-owner-expiry-exit",
+  "kind": "source-note",
+  "surface": "Playwright",
+  "type": "Tool",
+  "quote": "the fixed commit is rerun with Playwright --repeat-each or a shell loop over pytest -m quarantine",
+  "id": "playwright",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-flaky-test-quarantine-policy-rate-owner-expiry-exit",
+  "kind": "source-note",
+  "surface": "pytest",
+  "type": "Tool",
+  "quote": "the fixed commit is rerun with Playwright --repeat-each or a shell loop over pytest -m quarantine",
+  "id": "pytest",
   "how": "alias"
  },
  {
@@ -168955,6 +169018,78 @@
   "quote": "one fixed average already mis-weights different queries",
   "id": "fixed-average",
   "how": "alias"
+ },
+ {
+  "note": "the-measured-failure-rate-sizes-the-clean-run-count-that-proves-a-fix",
+  "kind": "evergreen",
+  "surface": "quarantine fix",
+  "type": "Concept",
+  "quote": "A recorded failure rate, not a calendar guess, decides how many clean runs prove a quarantine fix",
+  "id": "quarantine-fix",
+  "how": "new"
+ },
+ {
+  "note": "the-measured-failure-rate-sizes-the-clean-run-count-that-proves-a-fix",
+  "kind": "evergreen",
+  "surface": "failure rate",
+  "type": "Metric",
+  "quote": "Entry requires at least 10 main-branch runs in the last 14 days at a 5% to 50% first-attempt failure rate",
+  "id": "failure-rates",
+  "how": "alias"
+ },
+ {
+  "note": "the-measured-failure-rate-sizes-the-clean-run-count-that-proves-a-fix",
+  "kind": "evergreen",
+  "surface": "exit count",
+  "type": "Concept",
+  "quote": "The exit count is sized from the lower of the entry rate and the combined rate",
+  "id": "exit-count",
+  "how": "new"
+ },
+ {
+  "note": "the-measured-failure-rate-sizes-the-clean-run-count-that-proves-a-fix",
+  "kind": "evergreen",
+  "surface": "entry rate",
+  "type": "Metric",
+  "quote": "The exit count is sized from the lower of the entry rate and the combined rate",
+  "id": "entry-rate",
+  "how": "new"
+ },
+ {
+  "note": "the-measured-failure-rate-sizes-the-clean-run-count-that-proves-a-fix",
+  "kind": "evergreen",
+  "surface": "Playwright",
+  "type": "Tool",
+  "quote": "the fixed commit is rerun with Playwright --repeat-each",
+  "id": "playwright",
+  "how": "alias"
+ },
+ {
+  "note": "the-measured-failure-rate-sizes-the-clean-run-count-that-proves-a-fix",
+  "kind": "evergreen",
+  "surface": "pytest",
+  "type": "Tool",
+  "quote": "a shell loop over pytest -m quarantine",
+  "id": "pytest",
+  "how": "alias"
+ },
+ {
+  "note": "the-measured-failure-rate-sizes-the-clean-run-count-that-proves-a-fix",
+  "kind": "evergreen",
+  "surface": "Testland",
+  "type": "Tool",
+  "quote": "The exit arithmetic lives in the Testland source",
+  "id": "testland",
+  "how": "new"
+ },
+ {
+  "note": "the-measured-failure-rate-sizes-the-clean-run-count-that-proves-a-fix",
+  "kind": "evergreen",
+  "surface": "exit arithmetic",
+  "type": "Concept",
+  "quote": "The exit arithmetic lives in the Testland source",
+  "id": "exit-arithmetic",
+  "how": "new"
  },
  {
   "note": "the-necessity-success-gap-is-an-actionable-signal",

@@ -1,0 +1,46 @@
+{
+ "note": "the-measured-failure-rate-sizes-the-clean-run-count-that-proves-a-fix",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 959,
+ "completion_tokens": 537,
+ "reasoning_tokens": 377,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 8.2,
+ "completion_tokens_all": 537,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "quarantine fix",
+   "relation": "depends_on",
+   "target": "failure rate",
+   "verdict": "supported",
+   "reason": "Failure rate decides clean runs proving the quarantine fix."
+  },
+  {
+   "id": 1,
+   "source": "exit count",
+   "relation": "depends_on",
+   "target": "entry rate",
+   "verdict": "supported",
+   "reason": "Exit count is sized from the lower of entry rate and combined rate."
+  },
+  {
+   "id": 2,
+   "source": "Playwright",
+   "relation": "contrasts_with",
+   "target": "pytest",
+   "verdict": "supported",
+   "reason": "Playwright and pytest are offered as alternative rerun methods."
+  },
+  {
+   "id": 3,
+   "source": "exit arithmetic",
+   "relation": "part_of",
+   "target": "Testland",
+   "verdict": "supported",
+   "reason": "Exit arithmetic is stated to live in the Testland source."
+  }
+ ]
+}
