@@ -231,6 +231,7 @@
 - [[notes-on-what-is-rlvr-verifiable-rewards-explained-vencur|What is RLVR? Verifiable rewards explained | Vencur]]
 - [[notes-on-why-cohen-s-kappa-drifts-week-to-week-and-what-to-do-about-it|why Cohen's kappa drifts week to week (and what to do about it)]]
 - [[notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo|Building a Knowledge Base Drift Monitoring Pipeline for Production AI Agents — Armalo]]
+- [[notes-on-monitoring-models-in-production-data-drift-and-concept|Monitoring Models in Production — Data Drift and Concept…]]
 
 ## Notes
 

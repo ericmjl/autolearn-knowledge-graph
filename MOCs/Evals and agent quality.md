@@ -428,6 +428,7 @@
 - [[notes-on-scaling-your-observability-for-multi-agent-ai-systems|Scaling your observability for multi-agent AI systems]]
 - [[notes-on-heterogeneous-llm-debate-under-adversarial-peers-honest-gains-replacement-costs-and|Heterogeneous LLM Debate Under Adversarial Peers: Honest Gains, Replacement Costs, and Resilience]]
 - [[notes-on-llm-as-judge-in-production-agent-reasoning-verification-self-correction-and-hallucination|LLM-as-Judge in Production: Agent Reasoning Verification, Self-Correction, and Hallucination Defense (2026) | Zylos Research]]
+- [[notes-on-monitoring-models-in-production-data-drift-and-concept|Monitoring Models in Production — Data Drift and Concept…]]
 
 ## Notes
 
@@ -888,6 +889,7 @@
 - [[held-out-recomputation-and-trajectory-review-close-the-submission-only-blind-spot|Held-out recomputation and trajectory review close the submission-only blind spot]]
 - [[an-honest-heterogeneous-peer-lowers-harmful-revision-an-adversary-erases-it|An honest heterogeneous peer lowers harmful revision; an adversary erases it]]
 - [[shadow-mode-agreement-turns-gating-thresholds-into-measurements|Shadow-mode agreement turns gating thresholds into measurements]]
+- [[a-drift-monitor-not-a-calendar-re-derives-the-uncertain-verdict-threshold|A drift monitor, not a calendar, re-derives the uncertain-verdict threshold]]
 
 ## Open questions
 

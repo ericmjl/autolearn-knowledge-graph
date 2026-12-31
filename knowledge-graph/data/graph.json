@@ -50199,6 +50199,64 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/shadow-mode-agreement-turns-gating-thresholds-into-measurements.md"
+    },
+    {
+      "id": "raw-monitoring-models-in-production-data-drift-and-concept",
+      "type": "RawArticle",
+      "label": "Monitoring Models in Production \u2014 Data Drift and Concept\u2026",
+      "title": "Monitoring Models in Production \u2014 Data Drift and Concept\u2026",
+      "url": "https://aiengineeringfromscratch.com/learn/ml-fundamentals/model-monitoring-and-drift",
+      "hash_sha256": "d2e61944e29ccab2",
+      "fetched_at": "2026-12-31T07:01:26Z",
+      "fetch_status": "ok",
+      "domain": "aiengineeringfromscratch.com",
+      "path": "raw/monitoring-models-in-production-data-drift-and-concept.md",
+      "created_at": "2026-12-31T07:07:48Z"
+    },
+    {
+      "id": "notes-on-monitoring-models-in-production-data-drift-and-concept",
+      "type": "SourceNote",
+      "label": "Notes on: Monitoring Models in Production \u2014 Data Drift and Concept\u2026",
+      "title": "Notes on: Monitoring Models in Production \u2014 Data Drift and Concept\u2026",
+      "raw": "monitoring-models-in-production-data-drift-and-concept",
+      "url": "https://aiengineeringfromscratch.com/learn/ml-fundamentals/model-monitoring-and-drift",
+      "created_at": "2026-12-31T07:02:06Z",
+      "updated_at": "2026-12-31T07:02:06Z",
+      "path": "source-notes/notes-on-monitoring-models-in-production-data-drift-and-concept.md"
+    },
+    {
+      "id": "a-drift-monitor-not-a-calendar-re-derives-the-uncertain-verdict-threshold",
+      "type": "EvergreenNote",
+      "label": "A drift monitor, not a calendar, re-derives the uncertain-verdict threshold",
+      "title": "A drift monitor, not a calendar, re-derives the uncertain-verdict threshold",
+      "slug": "a-drift-monitor-not-a-calendar-re-derives-the-uncertain-verdict-threshold",
+      "inputs": [
+        "notes-on-monitoring-models-in-production-data-drift-and-concept",
+        "a-three-way-uncertain-verdict-routes-the-flagged-tail-and-re-derives-as-traffic-drifts"
+      ],
+      "provenance_urls": [
+        "https://aiengineeringfromscratch.com/learn/ml-fundamentals/model-monitoring-and-drift",
+        "https://dev.to/anis_meziani_52aab42304a8/how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide-k7i",
+        "https://alpeshnakrani.com/blog/human-in-the-loop-evaluation/",
+        "https://www.fiddler.ai/blog/human-in-the-loop-evaluation-llm-apps",
+        "https://oneuptime.com/blog/post/2026-08-31-maintain-stale-llm-golden-dataset/view",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/",
+        "https://www.ratkonikolic.com/p/evaluation-how-do-you-know-any-of",
+        "https://arxiv.org/html/2604.22891v4",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-31T07:06:40Z",
+      "updated_at": "2026-12-31T07:06:40Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-drift-monitor-not-a-calendar-re-derives-the-uncertain-verdict-threshold.md"
     }
   ],
   "edges": [
@@ -77211,6 +77269,69 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-observability-patterns-for-production-ai-agents-mlflow",
+      "target": "tool-execution",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-as-judge-in-production-agent-reasoning-verification-self-correction-and-hallucination",
+      "target": "tool-execution",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-as-judge-in-production-agent-reasoning-verification-self-correction-and-hallucination",
+      "target": "agent-reasoning",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-monitoring-activations-for-real-time-detection-of-cyber-misuse",
+      "target": "tool-execution",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-retrieval-augmented-generation-rag-security-cheat-sheet",
+      "target": "tool-execution",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-rope-routed-origin-policy-enforcement-against-indirect-prompt-injection",
+      "target": "tool-execution",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "agent-faithfulness-is-trace-level-the-last-turn-is-judged-against-the-whole-history",
+      "target": "tool-execution",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "asi-dimension-weights-must-be-tuned-per-system-not-treated-as-a-universal-score",
+      "target": "tool-execution",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "shadow-mode-agreement-turns-gating-thresholds-into-measurements",
+      "target": "tool-execution",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -79937,6 +80058,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-monitoring-models-in-production-data-drift-and-concept",
+      "target": "raw-monitoring-models-in-production-data-drift-and-concept"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-monitoring-rag-quality-in-production-rag-eval",
       "target": "raw-monitoring-rag-quality-in-production-rag-eval"
     },
@@ -81941,6 +82067,16 @@
       "type": "SYNTHESIZES",
       "source": "a-direct-probe-prime-score-foretells-checkpoint-level-hack-onset",
       "target": "aggregate-checkpoint-metrics-hide-localized-reward-hacking"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-drift-monitor-not-a-calendar-re-derives-the-uncertain-verdict-threshold",
+      "target": "notes-on-monitoring-models-in-production-data-drift-and-concept"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-drift-monitor-not-a-calendar-re-derives-the-uncertain-verdict-threshold",
+      "target": "a-three-way-uncertain-verdict-routes-the-flagged-tail-and-re-derives-as-traffic-drifts"
     },
     {
       "type": "SYNTHESIZES",
@@ -92997,69 +93133,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-agent-observability-patterns-for-production-ai-agents-mlflow",
-      "target": "tool-execution",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-llm-as-judge-in-production-agent-reasoning-verification-self-correction-and-hallucination",
-      "target": "tool-execution",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-llm-as-judge-in-production-agent-reasoning-verification-self-correction-and-hallucination",
-      "target": "agent-reasoning",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-monitoring-activations-for-real-time-detection-of-cyber-misuse",
-      "target": "tool-execution",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-retrieval-augmented-generation-rag-security-cheat-sheet",
-      "target": "tool-execution",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-rope-routed-origin-policy-enforcement-against-indirect-prompt-injection",
-      "target": "tool-execution",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "agent-faithfulness-is-trace-level-the-last-turn-is-judged-against-the-whole-history",
-      "target": "tool-execution",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "asi-dimension-weights-must-be-tuned-per-system-not-treated-as-a-universal-score",
-      "target": "tool-execution",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "shadow-mode-agreement-turns-gating-thresholds-into-measurements",
-      "target": "tool-execution",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }
