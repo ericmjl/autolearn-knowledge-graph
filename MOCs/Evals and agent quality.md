@@ -427,6 +427,7 @@
 - [[notes-on-when-a-coding-agent-says-done-how-do-you-accept-it-a-2026-survey-of-the-verification-layer|When a Coding Agent Says Done: How Do You Accept It — A 2026 Survey of the Verification Layer]]
 - [[notes-on-scaling-your-observability-for-multi-agent-ai-systems|Scaling your observability for multi-agent AI systems]]
 - [[notes-on-heterogeneous-llm-debate-under-adversarial-peers-honest-gains-replacement-costs-and|Heterogeneous LLM Debate Under Adversarial Peers: Honest Gains, Replacement Costs, and Resilience]]
+- [[notes-on-llm-as-judge-in-production-agent-reasoning-verification-self-correction-and-hallucination|LLM-as-Judge in Production: Agent Reasoning Verification, Self-Correction, and Hallucination Defense (2026) | Zylos Research]]
 
 ## Notes
 
@@ -886,6 +887,7 @@
 - [[interim-monitoring-across-delegation-hops-rests-on-trace-continuity-and-per-agent|Interim monitoring across delegation hops rests on trace continuity and per-agent attribution]]
 - [[held-out-recomputation-and-trajectory-review-close-the-submission-only-blind-spot|Held-out recomputation and trajectory review close the submission-only blind spot]]
 - [[an-honest-heterogeneous-peer-lowers-harmful-revision-an-adversary-erases-it|An honest heterogeneous peer lowers harmful revision; an adversary erases it]]
+- [[shadow-mode-agreement-turns-gating-thresholds-into-measurements|Shadow-mode agreement turns gating thresholds into measurements]]
 
 ## Open questions
 

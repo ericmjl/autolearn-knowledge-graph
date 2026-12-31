@@ -50128,6 +50128,77 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/an-honest-heterogeneous-peer-lowers-harmful-revision-an-adversary-erases-it.md"
+    },
+    {
+      "id": "tool-execution",
+      "type": "Concept",
+      "label": "Tool Execution",
+      "created_at": "2026-12-31T06:07:02.354502Z",
+      "discovered": true,
+      "discovery_count": 9,
+      "source_notes": [
+        "agent-faithfulness-is-trace-level-the-last-turn-is-judged-against-the-whole-history",
+        "asi-dimension-weights-must-be-tuned-per-system-not-treated-as-a-universal-score",
+        "notes-on-agent-observability-patterns-for-production-ai-agents-mlflow",
+        "notes-on-llm-as-judge-in-production-agent-reasoning-verification-self-correction-and-hallucination",
+        "notes-on-monitoring-activations-for-real-time-detection-of-cyber-misuse",
+        "notes-on-retrieval-augmented-generation-rag-security-cheat-sheet",
+        "notes-on-rope-routed-origin-policy-enforcement-against-indirect-prompt-injection",
+        "notes-on-safe-multi-agent-behavior-must-be-maintained-not-merely-asserted-constraint-drift-in-llm",
+        "shadow-mode-agreement-turns-gating-thresholds-into-measurements"
+      ]
+    },
+    {
+      "id": "raw-llm-as-judge-in-production-agent-reasoning-verification-self-correction-and-hallucination",
+      "type": "RawArticle",
+      "label": "LLM-as-Judge in Production: Agent Reasoning Verification, Self-Correction, and Hallucination Defense (2026) | Zylos Research",
+      "title": "LLM-as-Judge in Production: Agent Reasoning Verification, Self-Correction, and Hallucination Defense (2026) | Zylos Research",
+      "url": "https://zylos.ai/research/2026-04-10-llm-as-judge-production-agent-verification-2026/",
+      "hash_sha256": "2ce3c24fe9892f79",
+      "fetched_at": "2026-12-31T06:01:06Z",
+      "fetch_status": "ok",
+      "domain": "zylos.ai",
+      "path": "raw/llm-as-judge-in-production-agent-reasoning-verification-self-correction-and-hallucination.md",
+      "created_at": "2026-12-31T06:07:02Z"
+    },
+    {
+      "id": "notes-on-llm-as-judge-in-production-agent-reasoning-verification-self-correction-and-hallucination",
+      "type": "SourceNote",
+      "label": "Notes on: LLM-as-Judge in Production: Agent Reasoning Verification, Self-Correction, and Hallucination Defense (2026) | Zylos Research",
+      "title": "Notes on: LLM-as-Judge in Production: Agent Reasoning Verification, Self-Correction, and Hallucination Defense (2026) | Zylos Research",
+      "raw": "llm-as-judge-in-production-agent-reasoning-verification-self-correction-and-hallucination",
+      "url": "https://zylos.ai/research/2026-04-10-llm-as-judge-production-agent-verification-2026/",
+      "created_at": "2026-12-31T06:01:44Z",
+      "updated_at": "2026-12-31T06:01:44Z",
+      "path": "source-notes/notes-on-llm-as-judge-in-production-agent-reasoning-verification-self-correction-and-hallucination.md"
+    },
+    {
+      "id": "shadow-mode-agreement-turns-gating-thresholds-into-measurements",
+      "type": "EvergreenNote",
+      "label": "Shadow-mode agreement turns gating thresholds into measurements",
+      "title": "Shadow-mode agreement turns gating thresholds into measurements",
+      "slug": "shadow-mode-agreement-turns-gating-thresholds-into-measurements",
+      "inputs": [
+        "notes-on-llm-as-judge-in-production-agent-reasoning-verification-self-correction-and-hallucination",
+        "a-semantic-check-beside-a-mad-baseline-catches-drift-shape-watch-misses"
+      ],
+      "provenance_urls": [
+        "https://zylos.ai/research/2026-04-10-llm-as-judge-production-agent-verification-2026/",
+        "https://dev.to/vivekjami/the-semantic-gap-in-data-quality-why-your-monitoring-is-lying-to-you-af4",
+        "https://runvouch.com/blog/agent-drift-detection-output-size-duration",
+        "https://jatinbansal.com/ai-engineering/long-horizon-reliability/",
+        "https://arxiv.org/html/2603.29231v1",
+        "https://sierra.ai/blog/benchmarking-ai-agents",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2026-12-31T06:05:53Z",
+      "updated_at": "2026-12-31T06:05:53Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/shadow-mode-agreement-turns-gating-thresholds-into-measurements.md"
     }
   ],
   "edges": [
@@ -77133,6 +77204,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "an-honest-heterogeneous-peer-lowers-harmful-revision-an-adversary-erases-it",
+      "target": "agent-count",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -79476,6 +79554,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co",
       "target": "raw-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-llm-as-judge-in-production-agent-reasoning-verification-self-correction-and-hallucination",
+      "target": "raw-llm-as-judge-in-production-agent-reasoning-verification-self-correction-and-hallucination"
     },
     {
       "type": "SUMMARIZES",
@@ -90929,6 +91012,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "shadow-mode-agreement-turns-gating-thresholds-into-measurements",
+      "target": "notes-on-llm-as-judge-in-production-agent-reasoning-verification-self-correction-and-hallucination"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "shadow-mode-agreement-turns-gating-thresholds-into-measurements",
+      "target": "a-semantic-check-beside-a-mad-baseline-catches-drift-shape-watch-misses"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "shadow-mode-disagreements-and-f1-gaps-catch-slm-judge-drift",
       "target": "notes-on-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk"
     },
@@ -92907,8 +93000,64 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "an-honest-heterogeneous-peer-lowers-harmful-revision-an-adversary-erases-it",
-      "target": "agent-count",
+      "source": "notes-on-agent-observability-patterns-for-production-ai-agents-mlflow",
+      "target": "tool-execution",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-as-judge-in-production-agent-reasoning-verification-self-correction-and-hallucination",
+      "target": "tool-execution",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-as-judge-in-production-agent-reasoning-verification-self-correction-and-hallucination",
+      "target": "agent-reasoning",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-monitoring-activations-for-real-time-detection-of-cyber-misuse",
+      "target": "tool-execution",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-retrieval-augmented-generation-rag-security-cheat-sheet",
+      "target": "tool-execution",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-rope-routed-origin-policy-enforcement-against-indirect-prompt-injection",
+      "target": "tool-execution",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "agent-faithfulness-is-trace-level-the-last-turn-is-judged-against-the-whole-history",
+      "target": "tool-execution",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "asi-dimension-weights-must-be-tuned-per-system-not-treated-as-a-universal-score",
+      "target": "tool-execution",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "shadow-mode-agreement-turns-gating-thresholds-into-measurements",
+      "target": "tool-execution",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
