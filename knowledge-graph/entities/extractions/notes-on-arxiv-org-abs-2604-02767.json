@@ -1,0 +1,56 @@
+{
+ "note": "notes-on-arxiv-org-abs-2604-02767",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "a88c9246151c5637",
+ "extracted_at": "2026-12-31T17:09:33-05:00",
+ "prompt_tokens": 1402,
+ "completion_tokens": 1668,
+ "reasoning_tokens": 1277,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 34.8,
+ "completion_tokens_all": 1668,
+ "entities": [
+  {
+   "name": "SentinelAgent",
+   "type": "Paper",
+   "quote": "The paper is titled SentinelAgent: Intent-Verified Delegation Chains for Securing Federal Multi-Agent AI Systems."
+  },
+  {
+   "name": "KrishnaSaiReddy Patil",
+   "type": "Person",
+   "quote": "author KrishnaSaiReddy Patil"
+  },
+  {
+   "name": "intent-verified delegation chains",
+   "type": "Concept",
+   "quote": "The captured paper targets securing federal multi-agent AI systems via intent-verified delegation chains."
+  },
+  {
+   "name": "pdftotext",
+   "type": "Tool",
+   "quote": "pdftotext fails with syntax errors"
+  }
+ ],
+ "relations": [
+  {
+   "source": "SentinelAgent",
+   "relation": "proposed_by",
+   "target": "KrishnaSaiReddy Patil",
+   "quote": "The fetched capture for the arXiv paper SentinelAgent: Intent-Verified Delegation Chains for Securing Federal Multi-Agent AI Systems (author KrishnaSaiReddy Patil, dated 2026-04-06, arXiv ID 2604.02767, topics cs.CR/cs.AI/cs.MA) is not legible body text.",
+   "verifier": "supported",
+   "verifier_reason": "Quote identifies KrishnaSaiReddy Patil as author of the SentinelAgent paper."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 4,
+  "relations": 1
+ },
+ "rejected_by_verifier": []
+}

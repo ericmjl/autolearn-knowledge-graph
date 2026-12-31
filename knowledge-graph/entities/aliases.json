@@ -71079,6 +71079,36 @@
    "type": "Tool",
    "aliases": [],
    "status": "auto"
+  },
+  "intent-verification": {
+   "name": "Intent verification",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-agent-action-chain": {
+   "name": "Per-agent action chain",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "intent-verified-delegation-chains": {
+   "name": "Intent-verified delegation chains",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "krishnasaireddy-patil": {
+   "name": "KrishnaSaiReddy Patil",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pdftotext": {
+   "name": "pdftotext",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -111174,6 +111204,26 @@
    "string": 0.778,
    "cosine": 0.921,
    "note": "pr-time-simulation-gates-keep-drift-attributable-to-the-change",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Intent verification",
+   "b": "Integrity verification",
+   "b_id": "integrity-verification",
+   "string": 0.878,
+   "cosine": 0.803,
+   "note": "intent-verification-on-each-delegation-hop-is-the-mitigation-floor-under-delegation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Per-agent action chain",
+   "b": "Per-agent chain",
+   "b_id": "per-agent-chain",
+   "string": 0.811,
+   "cosine": 0.926,
+   "note": "intent-verification-on-each-delegation-hop-is-the-mitigation-floor-under-delegation",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

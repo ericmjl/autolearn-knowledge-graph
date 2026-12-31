@@ -1,0 +1,46 @@
+{
+ "note": "intent-verification-on-each-delegation-hop-is-the-mitigation-floor-under-delegation",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 999,
+ "completion_tokens": 654,
+ "reasoning_tokens": 484,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 9.8,
+ "completion_tokens_all": 654,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Intent verification",
+   "relation": "contrasts_with",
+   "target": "Per-agent action chain",
+   "verdict": "supported",
+   "reason": "Quote explicitly sets intent verification against the per-agent action chain."
+  },
+  {
+   "id": 1,
+   "source": "Intent verification",
+   "relation": "part_of",
+   "target": "Delegation",
+   "verdict": "supported",
+   "reason": "Intent verification is described as on each delegation hop, under delegation."
+  },
+  {
+   "id": 2,
+   "source": "Intent-verified delegation chains",
+   "relation": "proposed_by",
+   "target": "KrishnaSaiReddy Patil",
+   "verdict": "supported",
+   "reason": "Quote identifies the mechanism as from a paper by KrishnaSaiReddy Patil."
+  },
+  {
+   "id": 3,
+   "source": "Intent-verified delegation chains",
+   "relation": "part_of",
+   "target": "SentinelAgent",
+   "verdict": "supported",
+   "reason": "Quote names intent-verified delegation chains as the SentinelAgent capture mechanism."
+  }
+ ]
+}

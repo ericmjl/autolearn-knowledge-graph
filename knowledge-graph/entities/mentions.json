@@ -39888,6 +39888,78 @@
   "how": "alias"
  },
  {
+  "note": "intent-verification-on-each-delegation-hop-is-the-mitigation-floor-under-delegation",
+  "kind": "evergreen",
+  "surface": "Intent verification",
+  "type": "Concept",
+  "quote": "Intent verification on each delegation hop is the mitigation floor under delegation",
+  "id": "intent-verification",
+  "how": "new"
+ },
+ {
+  "note": "intent-verification-on-each-delegation-hop-is-the-mitigation-floor-under-delegation",
+  "kind": "evergreen",
+  "surface": "Delegation",
+  "type": "Concept",
+  "quote": "Intent verification on each delegation hop is the mitigation floor under delegation",
+  "id": "delegation",
+  "how": "alias"
+ },
+ {
+  "note": "intent-verification-on-each-delegation-hop-is-the-mitigation-floor-under-delegation",
+  "kind": "evergreen",
+  "surface": "Per-agent action chain",
+  "type": "Concept",
+  "quote": "not the per-agent action chain",
+  "id": "per-agent-action-chain",
+  "how": "new"
+ },
+ {
+  "note": "intent-verification-on-each-delegation-hop-is-the-mitigation-floor-under-delegation",
+  "kind": "evergreen",
+  "surface": "Intent-verified delegation chains",
+  "type": "Method",
+  "quote": "The named mechanism in the SentinelAgent capture is intent-verified delegation chains",
+  "id": "intent-verified-delegation-chains",
+  "how": "new"
+ },
+ {
+  "note": "intent-verification-on-each-delegation-hop-is-the-mitigation-floor-under-delegation",
+  "kind": "evergreen",
+  "surface": "KrishnaSaiReddy Patil",
+  "type": "Person",
+  "quote": "a paper by KrishnaSaiReddy Patil dated 2026-04-06",
+  "id": "krishnasaireddy-patil",
+  "how": "new"
+ },
+ {
+  "note": "intent-verification-on-each-delegation-hop-is-the-mitigation-floor-under-delegation",
+  "kind": "evergreen",
+  "surface": "SentinelAgent",
+  "type": "Tool",
+  "quote": "The named mechanism in the SentinelAgent capture is intent-verified delegation chains",
+  "id": "sentinelagent",
+  "how": "alias"
+ },
+ {
+  "note": "intent-verification-on-each-delegation-hop-is-the-mitigation-floor-under-delegation",
+  "kind": "evergreen",
+  "surface": "distributed tracing",
+  "type": "Concept",
+  "quote": "treat the gap until distributed tracing and federated receipt verification ship",
+  "id": "distributed-tracing",
+  "how": "alias"
+ },
+ {
+  "note": "intent-verification-on-each-delegation-hop-is-the-mitigation-floor-under-delegation",
+  "kind": "evergreen",
+  "surface": "federated receipt verification",
+  "type": "Concept",
+  "quote": "treat the gap until distributed tracing and federated receipt verification ship",
+  "id": "federated-receipt-verification",
+  "how": "alias"
+ },
+ {
   "note": "interim-monitoring-across-delegation-hops-rests-on-trace-continuity-and-per-agent",
   "kind": "evergreen",
   "surface": "Interim monitoring",
@@ -59020,6 +59092,42 @@
   "quote": "teams also pay a hidden second bill for the humans who still monitor",
   "id": "hidden-second-bill",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-arxiv-org-abs-2604-02767",
+  "kind": "source-note",
+  "surface": "SentinelAgent",
+  "type": "Paper",
+  "quote": "The paper is titled SentinelAgent: Intent-Verified Delegation Chains for Securing Federal Multi-Agent AI Systems.",
+  "id": "sentinelagent",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-arxiv-org-abs-2604-02767",
+  "kind": "source-note",
+  "surface": "KrishnaSaiReddy Patil",
+  "type": "Person",
+  "quote": "author KrishnaSaiReddy Patil",
+  "id": "krishnasaireddy-patil",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-arxiv-org-abs-2604-02767",
+  "kind": "source-note",
+  "surface": "intent-verified delegation chains",
+  "type": "Concept",
+  "quote": "The captured paper targets securing federal multi-agent AI systems via intent-verified delegation chains.",
+  "id": "intent-verified-delegation-chains",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-arxiv-org-abs-2604-02767",
+  "kind": "source-note",
+  "surface": "pdftotext",
+  "type": "Tool",
+  "quote": "pdftotext fails with syntax errors",
+  "id": "pdftotext",
+  "how": "new"
  },
  {
   "note": "notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline",
@@ -92823,7 +92931,7 @@
   "type": "Organization",
   "quote": "Brex built an AI audit agent that reviews every corporate expense in real time",
   "id": "brex",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-we-test-our-agents-by-committing-fraud",
@@ -92832,7 +92940,7 @@
   "type": "Tool",
   "quote": "Brex built an AI audit agent that reviews every corporate expense in real time",
   "id": "ai-audit-agent",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-we-test-our-agents-by-committing-fraud",
@@ -92841,7 +92949,7 @@
   "type": "Concept",
   "quote": "Brex built an AI audit agent that reviews every corporate expense in real time, and then built a simulated company full of motivated fraudsters to test it.",
   "id": "simulated-company",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-we-test-our-agents-by-committing-fraud",
@@ -92859,7 +92967,7 @@
   "type": "Tool",
   "quote": "a specialized failure-triage agent that files Linear tickets",
   "id": "failure-triage-agent",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-we-test-our-agents-by-committing-fraud",
@@ -92868,7 +92976,7 @@
   "type": "Tool",
   "quote": "a sandboxed agent runs as a CI check",
   "id": "sandboxed-agent",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-we-test-our-agents-by-committing-fraud",
@@ -92877,7 +92985,7 @@
   "type": "Method",
   "quote": "a sandboxed agent runs as a CI check",
   "id": "ci-check",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-we-test-our-agents-by-committing-fraud",
@@ -92886,7 +92994,7 @@
   "type": "Concept",
   "quote": "The audit agent is not unit-testable like a login form.",
   "id": "login-form",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-we-test-our-agents-by-committing-fraud",
@@ -92913,7 +93021,7 @@
   "type": "Metric",
   "quote": "grade the agent's output on precision, recall, and audit quality",
   "id": "audit-quality",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-we-test-our-agents-by-committing-fraud",
@@ -92922,7 +93030,7 @@
   "type": "Concept",
   "quote": "inject controlled violations called mutations with unambiguous ground-truth labels",
   "id": "mutations",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-we-used-agentic-ai-to-automate-fixes-for-flaky-tests",
@@ -151809,7 +151917,7 @@
   "type": "Concept",
   "quote": "a separate ticket-to-PR agent turns those tickets into reviewed fixes",
   "id": "ticket-to-pr-agent",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "pr-time-simulation-gates-keep-drift-attributable-to-the-change",
@@ -151863,7 +151971,7 @@
   "type": "Concept",
   "quote": "A pinned simulator plus a per-PR gate keeps drift attributable to the change instead of to the instrument.",
   "id": "per-pr-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "pr-time-simulation-gates-keep-drift-attributable-to-the-change",
@@ -151872,7 +151980,7 @@
   "type": "Tool",
   "quote": "A pinned simulator plus a per-PR gate keeps drift attributable to the change instead of to the instrument.",
   "id": "pinned-simulator",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "pr-time-simulation-gates-keep-drift-attributable-to-the-change",
