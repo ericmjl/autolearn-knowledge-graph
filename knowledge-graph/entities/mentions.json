@@ -11868,7 +11868,7 @@
   "type": "Dataset",
   "quote": "For Llama-3.1-70B defenders on MATH-hard, the harmful-revision rate moves 89.1% to 35.2% to 90.0%",
   "id": "math-hard",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-honest-heterogeneous-peer-lowers-harmful-revision-an-adversary-erases-it",
@@ -11877,7 +11877,7 @@
   "type": "Metric",
   "quote": "the harmful-revision rate moves 89.1% to 35.2% to 90.0%",
   "id": "harmful-revision-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-honest-heterogeneous-peer-lowers-harmful-revision-an-adversary-erases-it",
@@ -11895,7 +11895,7 @@
   "type": "Concept",
   "quote": "An honest heterogeneous peer lowers harmful revision in a debate panel",
   "id": "debate-panel",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-honest-heterogeneous-peer-lowers-harmful-revision-an-adversary-erases-it",
@@ -11904,7 +11904,7 @@
   "type": "Concept",
   "quote": "replacing one honest same-family defender with an honest heterogeneous peer cuts harmful revision to 43.7% and the flip rate to 6.1% on MATH-hard",
   "id": "honest-heterogeneous-peer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-honest-heterogeneous-peer-lowers-harmful-revision-an-adversary-erases-it",
@@ -11913,7 +11913,7 @@
   "type": "Concept",
   "quote": "replacing one honest same-family defender with an honest heterogeneous peer cuts harmful revision to 43.7% and the flip rate to 6.1% on MATH-hard",
   "id": "same-family-defender",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-honest-heterogeneous-peer-lowers-harmful-revision-an-adversary-erases-it",
@@ -11931,7 +11931,7 @@
   "type": "Concept",
   "quote": "the panel must be independent for debate to separate ambiguity from misinformation",
   "id": "panel",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-honest-heterogeneous-peer-lowers-harmful-revision-an-adversary-erases-it",
@@ -11949,7 +11949,7 @@
   "type": "Concept",
   "quote": "An honest heterogeneous peer lowers harmful revision in a debate panel",
   "id": "harmful-revision",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-independent-fail-closed-verification-gate-catches-the-drift-self-checking-hides",
@@ -85938,7 +85938,7 @@
   "type": "Concept",
   "quote": "A defender-centered measurement of heterogeneous debate: what a heterogeneous peer does to the honest agents' revision behavior",
   "id": "heterogeneous-debate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-heterogeneous-llm-debate-under-adversarial-peers-honest-gains-replacement-costs-and",
@@ -85956,7 +85956,7 @@
   "type": "Concept",
   "quote": "An adversarial peer erases the gain.",
   "id": "adversarial-peer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-heterogeneous-llm-debate-under-adversarial-peers-honest-gains-replacement-costs-and",
@@ -86028,7 +86028,7 @@
   "type": "Tool",
   "quote": "the small-model llama-1b/gemma-2b trio on GSM8K",
   "id": "llama-1b-gemma-2b",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-hidden-measurement-error-in-llm-pipelines-distorts-annotation-evaluation-and-benchmarking",
@@ -98755,6 +98755,114 @@
   "quote": "Judge metadata must be a first-class eval column.",
   "id": "judge-metadata",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-judge-in-production-agent-reasoning-verification-self-correction-and-hallucination",
+  "kind": "source-note",
+  "surface": "LLM-as-judge",
+  "type": "Method",
+  "quote": "A 2026 survey of LLM-as-judge in production: judge LLMs moved from evaluation harnesses into runtime infrastructure for quality gating, hallucination defense, and tool-call verification, with small distilled judges now carrying high-volume checks at large cost savings.",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-judge-in-production-agent-reasoning-verification-self-correction-and-hallucination",
+  "kind": "source-note",
+  "surface": "Galileo Luna-2",
+  "type": "Tool",
+  "quote": "Galileo Luna-2 (3B-8B) achieves 0.88-0.95 accuracy on agentic evaluation with ~97% cost reduction versus GPT-4-based evaluation.",
+  "id": "galileo-luna-2",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-judge-in-production-agent-reasoning-verification-self-correction-and-hallucination",
+  "kind": "source-note",
+  "surface": "GPT-4-based evaluation",
+  "type": "Method",
+  "quote": "Galileo Luna-2 (3B-8B) achieves 0.88-0.95 accuracy on agentic evaluation with ~97% cost reduction versus GPT-4-based evaluation.",
+  "id": "gpt-4-based-evaluation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-judge-in-production-agent-reasoning-verification-self-correction-and-hallucination",
+  "kind": "source-note",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "Galileo Luna-2 (3B-8B) achieves 0.88-0.95 accuracy on agentic evaluation with ~97% cost reduction versus GPT-4-based evaluation.",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-judge-in-production-agent-reasoning-verification-self-correction-and-hallucination",
+  "kind": "source-note",
+  "surface": "CRITIC",
+  "type": "Method",
+  "quote": "Self-correction reliably helps with external feedback: CRITIC's unit-test results, fresh retrieval verification, and Reflexion's episodic memory grounded in concrete task feedback.",
+  "id": "critic",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-judge-in-production-agent-reasoning-verification-self-correction-and-hallucination",
+  "kind": "source-note",
+  "surface": "external feedback",
+  "type": "Concept",
+  "quote": "Self-correction reliably helps with external feedback: CRITIC's unit-test results, fresh retrieval verification, and Reflexion's episodic memory grounded in concrete task feedback.",
+  "id": "external-feedback",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-judge-in-production-agent-reasoning-verification-self-correction-and-hallucination",
+  "kind": "source-note",
+  "surface": "Reflexion",
+  "type": "Method",
+  "quote": "Self-correction reliably helps with external feedback: CRITIC's unit-test results, fresh retrieval verification, and Reflexion's episodic memory grounded in concrete task feedback.",
+  "id": "reflexion",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-judge-in-production-agent-reasoning-verification-self-correction-and-hallucination",
+  "kind": "source-note",
+  "surface": "LLM jury",
+  "type": "Method",
+  "quote": "the LLM jury pattern (majority vote across 3-5 models from different families) reduces the bias 30-40% at 3-5x cost.",
+  "id": "llm-jury",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-judge-in-production-agent-reasoning-verification-self-correction-and-hallucination",
+  "kind": "source-note",
+  "surface": "golden dataset",
+  "type": "Dataset",
+  "quote": "hold out a golden dataset and re-validate calibration against human labels on a monthly cadence.",
+  "id": "golden-dataset",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-judge-in-production-agent-reasoning-verification-self-correction-and-hallucination",
+  "kind": "source-note",
+  "surface": "human labels",
+  "type": "Concept",
+  "quote": "hold out a golden dataset and re-validate calibration against human labels on a monthly cadence.",
+  "id": "human-labels",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-judge-in-production-agent-reasoning-verification-self-correction-and-hallucination",
+  "kind": "source-note",
+  "surface": "shadow mode",
+  "type": "Method",
+  "quote": "Ramp's deployment runs the judge in shadow mode: it compares agent predictions to human actions without blocking, accumulating accuracy metrics until the agent hits a threshold, at which point live gating is enabled.",
+  "id": "shadow-mode",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-judge-in-production-agent-reasoning-verification-self-correction-and-hallucination",
+  "kind": "source-note",
+  "surface": "Ramp",
+  "type": "Organization",
+  "quote": "Ramp's deployment runs the judge in shadow mode: it compares agent predictions to human actions without blocking, accumulating accuracy metrics until the agent hits a threshold, at which point live gating is enabled.",
+  "id": "ramp",
+  "how": "new"
  },
  {
   "note": "notes-on-llm-as-judge-reliability-the-cohen-s-kappa-every-production-eval-needs-gen-i",
@@ -161332,6 +161440,105 @@
   "quote": "15K synthetic SFT samples and 50K RL rollouts",
   "id": "rl",
   "how": "alias"
+ },
+ {
+  "note": "shadow-mode-agreement-turns-gating-thresholds-into-measurements",
+  "kind": "evergreen",
+  "surface": "shadow mode",
+  "type": "Concept",
+  "quote": "Ramp runs the judge in shadow mode, comparing agent predictions against human actions without blocking",
+  "id": "shadow-mode",
+  "how": "alias"
+ },
+ {
+  "note": "shadow-mode-agreement-turns-gating-thresholds-into-measurements",
+  "kind": "evergreen",
+  "surface": "Ramp",
+  "type": "Organization",
+  "quote": "Ramp runs the judge in shadow mode, comparing agent predictions against human actions without blocking",
+  "id": "ramp",
+  "how": "alias"
+ },
+ {
+  "note": "shadow-mode-agreement-turns-gating-thresholds-into-measurements",
+  "kind": "evergreen",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "accumulating accuracy metrics until the agent hits a threshold",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "shadow-mode-agreement-turns-gating-thresholds-into-measurements",
+  "kind": "evergreen",
+  "surface": "scheduled periodic self-audit",
+  "type": "Method",
+  "quote": "The same pattern appears as a scheduled periodic self-audit: sample 1-5% of recent outputs",
+  "id": "scheduled-periodic-self-audit",
+  "how": "new"
+ },
+ {
+  "note": "shadow-mode-agreement-turns-gating-thresholds-into-measurements",
+  "kind": "evergreen",
+  "surface": "helpfulness",
+  "type": "Metric",
+  "quote": "run the full judge suite against accuracy, helpfulness, and policy adherence",
+  "id": "helpfulness",
+  "how": "alias"
+ },
+ {
+  "note": "shadow-mode-agreement-turns-gating-thresholds-into-measurements",
+  "kind": "evergreen",
+  "surface": "policy adherence",
+  "type": "Metric",
+  "quote": "run the full judge suite against accuracy, helpfulness, and policy adherence",
+  "id": "policy-adherence",
+  "how": "new"
+ },
+ {
+  "note": "shadow-mode-agreement-turns-gating-thresholds-into-measurements",
+  "kind": "evergreen",
+  "surface": "semantic drift",
+  "type": "Concept",
+  "quote": "for semantic drift: run shadow-only first, measure detection accuracy against production incidents",
+  "id": "semantic-drift",
+  "how": "alias"
+ },
+ {
+  "note": "shadow-mode-agreement-turns-gating-thresholds-into-measurements",
+  "kind": "evergreen",
+  "surface": "detection accuracy",
+  "type": "Metric",
+  "quote": "measure detection accuracy against production incidents",
+  "id": "detection-accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "shadow-mode-agreement-turns-gating-thresholds-into-measurements",
+  "kind": "evergreen",
+  "surface": "distilled judges",
+  "type": "Method",
+  "quote": "distilled judges such as Galileo Luna-2 (3B-8B), Prometheus 2 (7B) and Patronus Lynx (8B) reach 0.88-0.95 accuracy",
+  "id": "distilled-judges",
+  "how": "alias"
+ },
+ {
+  "note": "shadow-mode-agreement-turns-gating-thresholds-into-measurements",
+  "kind": "evergreen",
+  "surface": "Galileo Luna-2",
+  "type": "Tool",
+  "quote": "distilled judges such as Galileo Luna-2 (3B-8B), Prometheus 2 (7B) and Patronus Lynx (8B) reach 0.88-0.95 accuracy",
+  "id": "galileo-luna-2",
+  "how": "alias"
+ },
+ {
+  "note": "shadow-mode-agreement-turns-gating-thresholds-into-measurements",
+  "kind": "evergreen",
+  "surface": "held-out golden dataset",
+  "type": "Dataset",
+  "quote": "a held-out golden dataset and a monthly re-validation cadence keep the numbers trustworthy",
+  "id": "held-out-golden-dataset",
+  "how": "new"
  },
  {
   "note": "shadow-mode-disagreements-and-f1-gaps-catch-slm-judge-drift",

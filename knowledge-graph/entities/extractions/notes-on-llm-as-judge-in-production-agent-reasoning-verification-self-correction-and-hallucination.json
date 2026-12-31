@@ -1,0 +1,143 @@
+{
+ "note": "notes-on-llm-as-judge-in-production-agent-reasoning-verification-self-correction-and-hallucination",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "0ffcb8aa68df6723",
+ "extracted_at": "2026-12-31T01:10:46-05:00",
+ "prompt_tokens": 1900,
+ "completion_tokens": 7530,
+ "reasoning_tokens": 6255,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 171.4,
+ "completion_tokens_all": 7530,
+ "entities": [
+  {
+   "name": "LLM-as-judge",
+   "type": "Method",
+   "quote": "A 2026 survey of LLM-as-judge in production: judge LLMs moved from evaluation harnesses into runtime infrastructure for quality gating, hallucination defense, and tool-call verification, with small distilled judges now carrying high-volume checks at large cost savings."
+  },
+  {
+   "name": "Galileo Luna-2",
+   "type": "Tool",
+   "quote": "Galileo Luna-2 (3B-8B) achieves 0.88-0.95 accuracy on agentic evaluation with ~97% cost reduction versus GPT-4-based evaluation."
+  },
+  {
+   "name": "GPT-4-based evaluation",
+   "type": "Method",
+   "quote": "Galileo Luna-2 (3B-8B) achieves 0.88-0.95 accuracy on agentic evaluation with ~97% cost reduction versus GPT-4-based evaluation."
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "Galileo Luna-2 (3B-8B) achieves 0.88-0.95 accuracy on agentic evaluation with ~97% cost reduction versus GPT-4-based evaluation."
+  },
+  {
+   "name": "CRITIC",
+   "type": "Method",
+   "quote": "Self-correction reliably helps with external feedback: CRITIC's unit-test results, fresh retrieval verification, and Reflexion's episodic memory grounded in concrete task feedback."
+  },
+  {
+   "name": "external feedback",
+   "type": "Concept",
+   "quote": "Self-correction reliably helps with external feedback: CRITIC's unit-test results, fresh retrieval verification, and Reflexion's episodic memory grounded in concrete task feedback."
+  },
+  {
+   "name": "Reflexion",
+   "type": "Method",
+   "quote": "Self-correction reliably helps with external feedback: CRITIC's unit-test results, fresh retrieval verification, and Reflexion's episodic memory grounded in concrete task feedback."
+  },
+  {
+   "name": "LLM jury",
+   "type": "Method",
+   "quote": "the LLM jury pattern (majority vote across 3-5 models from different families) reduces the bias 30-40% at 3-5x cost."
+  },
+  {
+   "name": "golden dataset",
+   "type": "Dataset",
+   "quote": "hold out a golden dataset and re-validate calibration against human labels on a monthly cadence."
+  },
+  {
+   "name": "human labels",
+   "type": "Concept",
+   "quote": "hold out a golden dataset and re-validate calibration against human labels on a monthly cadence."
+  },
+  {
+   "name": "shadow mode",
+   "type": "Method",
+   "quote": "Ramp's deployment runs the judge in shadow mode: it compares agent predictions to human actions without blocking, accumulating accuracy metrics until the agent hits a threshold, at which point live gating is enabled."
+  },
+  {
+   "name": "Ramp",
+   "type": "Organization",
+   "quote": "Ramp's deployment runs the judge in shadow mode: it compares agent predictions to human actions without blocking, accumulating accuracy metrics until the agent hits a threshold, at which point live gating is enabled."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Galileo Luna-2",
+   "relation": "improves_on",
+   "target": "GPT-4-based evaluation",
+   "quote": "Galileo Luna-2 (3B-8B) achieves 0.88-0.95 accuracy on agentic evaluation with ~97% cost reduction versus GPT-4-based evaluation.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts Luna-2's accuracy/cost with GPT-4-based evaluation."
+  },
+  {
+   "source": "Galileo Luna-2",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "Galileo Luna-2 (3B-8B) achieves 0.88-0.95 accuracy on agentic evaluation with ~97% cost reduction versus GPT-4-based evaluation.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states Luna-2 achieves 0.88-0.95 accuracy."
+  },
+  {
+   "source": "CRITIC",
+   "relation": "uses",
+   "target": "external feedback",
+   "quote": "Self-correction reliably helps with external feedback: CRITIC's unit-test results, fresh retrieval verification, and Reflexion's episodic memory grounded in concrete task feedback.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists CRITIC's unit-test results as external feedback.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Reflexion",
+   "relation": "uses",
+   "target": "external feedback",
+   "quote": "Self-correction reliably helps with external feedback: CRITIC's unit-test results, fresh retrieval verification, and Reflexion's episodic memory grounded in concrete task feedback.",
+   "verifier": "supported",
+   "verifier_reason": "Quote grounds Reflexion's episodic memory in concrete task feedback.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Ramp",
+   "relation": "uses",
+   "target": "shadow mode",
+   "quote": "Ramp's deployment runs the judge in shadow mode: it compares agent predictions to human actions without blocking, accumulating accuracy metrics until the agent hits a threshold, at which point live gating is enabled.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Ramp's deployment runs the judge in shadow mode.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "golden dataset",
+   "relation": "uses",
+   "target": "human labels",
+   "quote": "hold out a golden dataset and re-validate calibration against human labels on a monthly cadence.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions golden dataset and human labels but not dataset use."
+  }
+ ]
+}

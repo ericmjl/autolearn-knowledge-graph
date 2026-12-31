@@ -1,0 +1,70 @@
+{
+ "note": "shadow-mode-agreement-turns-gating-thresholds-into-measurements",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1163,
+ "completion_tokens": 1775,
+ "reasoning_tokens": 1510,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 48.3,
+ "completion_tokens_all": 1775,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Ramp",
+   "relation": "uses",
+   "target": "shadow mode",
+   "verdict": "supported",
+   "reason": "Quote says Ramp runs the judge in shadow mode."
+  },
+  {
+   "id": 1,
+   "source": "Ramp",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "co_mention",
+   "reason": "Accuracy metrics are accumulated, but Ramp is not clearly measured by accuracy."
+  },
+  {
+   "id": 2,
+   "source": "scheduled periodic self-audit",
+   "relation": "uses",
+   "target": "helpfulness",
+   "verdict": "supported",
+   "reason": "Self-audit runs judge suite against helpfulness."
+  },
+  {
+   "id": 3,
+   "source": "scheduled periodic self-audit",
+   "relation": "uses",
+   "target": "policy adherence",
+   "verdict": "supported",
+   "reason": "Self-audit runs judge suite against policy adherence."
+  },
+  {
+   "id": 4,
+   "source": "semantic drift",
+   "relation": "measured_by",
+   "target": "detection accuracy",
+   "verdict": "supported",
+   "reason": "Quote says measure detection accuracy for semantic drift."
+  },
+  {
+   "id": 5,
+   "source": "Galileo Luna-2",
+   "relation": "part_of",
+   "target": "distilled judges",
+   "verdict": "supported",
+   "reason": "Galileo Luna-2 is listed among distilled judges."
+  },
+  {
+   "id": 6,
+   "source": "Galileo Luna-2",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Galileo Luna-2 reaches 0.88-0.95 accuracy."
+  }
+ ]
+}

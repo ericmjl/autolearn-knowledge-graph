@@ -69900,6 +69900,54 @@
    "type": "Tool",
    "aliases": [],
    "status": "auto"
+  },
+  "galileo-luna-2": {
+   "name": "Galileo Luna-2",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gpt-4-based-evaluation": {
+   "name": "GPT-4-based evaluation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "external-feedback": {
+   "name": "external feedback",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "llm-jury": {
+   "name": "LLM jury",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ramp": {
+   "name": "Ramp",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "scheduled-periodic-self-audit": {
+   "name": "scheduled periodic self-audit",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "policy-adherence": {
+   "name": "policy adherence",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "held-out-golden-dataset": {
+   "name": "held-out golden dataset",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -109085,6 +109133,46 @@
    "string": 0.848,
    "cosine": 0.816,
    "note": "notes-on-heterogeneous-llm-debate-under-adversarial-peers-honest-gains-replacement-costs-and",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Galileo Luna-2",
+   "b": "Galileo's Luna",
+   "b_id": "galileo-s-luna",
+   "string": 0.857,
+   "cosine": 0.866,
+   "note": "notes-on-llm-as-judge-in-production-agent-reasoning-verification-self-correction-and-hallucination",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "GPT-4-based evaluation",
+   "b": "paired evaluation",
+   "b_id": "paired-evaluation",
+   "string": 0.769,
+   "cosine": 0.667,
+   "note": "notes-on-llm-as-judge-in-production-agent-reasoning-verification-self-correction-and-hallucination",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "external feedback",
+   "b": "external check",
+   "b_id": "external-check",
+   "string": 0.774,
+   "cosine": 0.811,
+   "note": "notes-on-llm-as-judge-in-production-agent-reasoning-verification-self-correction-and-hallucination",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "held-out golden dataset",
+   "b": "held-out golden set",
+   "b_id": "held-out-golden-set",
+   "string": 0.905,
+   "cosine": 0.889,
+   "note": "shadow-mode-agreement-turns-gating-thresholds-into-measurements",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

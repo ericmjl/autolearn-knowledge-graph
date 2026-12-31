@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-llm-as-judge-in-production-agent-reasoning-verification-self-correction-and-hallucination",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1142,
+ "completion_tokens": 992,
+ "reasoning_tokens": 741,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.6,
+ "completion_tokens_all": 992,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Galileo Luna-2",
+   "relation": "improves_on",
+   "target": "GPT-4-based evaluation",
+   "verdict": "supported",
+   "reason": "Quote contrasts Luna-2's accuracy/cost with GPT-4-based evaluation."
+  },
+  {
+   "id": 1,
+   "source": "Galileo Luna-2",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Quote states Luna-2 achieves 0.88-0.95 accuracy."
+  },
+  {
+   "id": 2,
+   "source": "CRITIC",
+   "relation": "uses",
+   "target": "external feedback",
+   "verdict": "supported",
+   "reason": "Quote lists CRITIC's unit-test results as external feedback."
+  },
+  {
+   "id": 3,
+   "source": "Reflexion",
+   "relation": "uses",
+   "target": "external feedback",
+   "verdict": "supported",
+   "reason": "Quote grounds Reflexion's episodic memory in concrete task feedback."
+  },
+  {
+   "id": 4,
+   "source": "golden dataset",
+   "relation": "uses",
+   "target": "human labels",
+   "verdict": "co_mention",
+   "reason": "Quote mentions golden dataset and human labels but not dataset use."
+  },
+  {
+   "id": 5,
+   "source": "Ramp",
+   "relation": "uses",
+   "target": "shadow mode",
+   "verdict": "supported",
+   "reason": "Quote says Ramp's deployment runs the judge in shadow mode."
+  }
+ ]
+}
