@@ -1,0 +1,317 @@
+{
+ "note": "notes-on-monitoring-models-in-production-data-drift-and-concept",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "31b026ab00cb10f3",
+ "extracted_at": "2026-12-31T02:20:00-05:00",
+ "seconds": 674.4,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 24449,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Data Drift",
+   "type": "Concept",
+   "quote": "Monitoring Models in Production — Data Drift and Concept…"
+  },
+  {
+   "name": "Monitoring Models in Production",
+   "type": "Concept",
+   "quote": "Monitoring Models in Production — Data Drift and Concept…"
+  },
+  {
+   "name": "Monitoring Models in Production, Data Drift and Concept Drift",
+   "type": "Paper",
+   "quote": "Monitoring Models in Production, Data Drift and Concept Drift lays out a four-layer monitoring stack for a live model"
+  },
+  {
+   "name": "four-layer monitoring stack",
+   "type": "Concept",
+   "quote": "lays out a four-layer monitoring stack for a live model"
+  },
+  {
+   "name": "covariate drift",
+   "type": "Concept",
+   "quote": "covariate drift is caught by PSI/KS at event 3500"
+  },
+  {
+   "name": "concept drift",
+   "type": "Concept",
+   "quote": "concept drift stays invisible to input monitors"
+  },
+  {
+   "name": "PSI/KS",
+   "type": "Metric",
+   "quote": "covariate drift is caught by PSI/KS at event 3500"
+  },
+  {
+   "name": "chi-square test",
+   "type": "Method",
+   "quote": "The source builds PSI, the two-sample KS statistic, and a chi-square test from scratch"
+  },
+  {
+   "name": "alert policy",
+   "type": "Method",
+   "quote": "defines an alert policy that uses Bonferroni-corrected thresholds"
+  },
+  {
+   "name": "Bonferroni-corrected thresholds",
+   "type": "Method",
+   "quote": "defines an alert policy that uses Bonferroni-corrected thresholds"
+  },
+  {
+   "name": "synthetic payment stream",
+   "type": "Dataset",
+   "quote": "On a synthetic payment stream, covariate drift is caught by PSI/KS at event 3500"
+  },
+  {
+   "name": "outcome monitor",
+   "type": "Concept",
+   "quote": "only revealed by the outcome monitor"
+  },
+  {
+   "name": "drift kinds",
+   "type": "Concept",
+   "quote": "Three drift kinds map to the joint distribution."
+  },
+  {
+   "name": "prior drift",
+   "type": "Concept",
+   "quote": "prior drift changes P(y)"
+  },
+  {
+   "name": "sliding windows",
+   "type": "Method",
+   "quote": "Sliding windows overlap; tumbling windows move by their full size."
+  },
+  {
+   "name": "tumbling windows",
+   "type": "Method",
+   "quote": "Sliding windows overlap; tumbling windows move by their full size."
+  },
+  {
+   "name": "PSI",
+   "type": "Metric",
+   "quote": "PSI is a windowed divergence in decile bins."
+  },
+  {
+   "name": "KS statistic",
+   "type": "Metric",
+   "quote": "KS statistic needs no bins but p-values mislead at scale."
+  },
+  {
+   "name": "Cramér's V",
+   "type": "Metric",
+   "quote": "require an effect size (PSI/D/Cramér's V above threshold)"
+  },
+  {
+   "name": "Bonferroni",
+   "type": "Method",
+   "quote": "Alert policy: Bonferroni, effect size, persistence, separation."
+  },
+  {
+   "name": "persistence",
+   "type": "Concept",
+   "quote": "require persistence (alert only after k consecutive drift windows; the demo uses k=2)"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "accuracy falls from 0.946 to 0.76-0.79"
+  },
+  {
+   "name": "NannyML",
+   "type": "Tool",
+   "quote": "NannyML's CBPE estimates performance before labels arrive"
+  },
+  {
+   "name": "CBPE",
+   "type": "Method",
+   "quote": "NannyML's CBPE estimates performance before labels arrive"
+  },
+  {
+   "name": "covariate shift",
+   "type": "Concept",
+   "quote": "handles covariate shift only, not concept drift"
+  },
+  {
+   "name": "schedule",
+   "type": "Method",
+   "quote": "schedule (retrain weekly/monthly, ignores need)"
+  },
+  {
+   "name": "drift",
+   "type": "Method",
+   "quote": "drift (retrain when input drift on important features stays above threshold)"
+  },
+  {
+   "name": "performance",
+   "type": "Method",
+   "quote": "performance (retrain when an outcome metric drops below the reference minus tolerance)"
+  },
+  {
+   "name": "input drift",
+   "type": "Concept",
+   "quote": "retrain when input drift on important features stays above threshold"
+  }
+ ],
+ "relations": [
+  {
+   "source": "four-layer monitoring stack",
+   "relation": "part_of",
+   "target": "Monitoring Models in Production, Data Drift and Concept Drift",
+   "quote": "Monitoring Models in Production, Data Drift and Concept Drift lays out a four-layer monitoring stack for a live model",
+   "verifier": "supported",
+   "verifier_reason": "Note lays out the four-layer stack as its content."
+  },
+  {
+   "source": "alert policy",
+   "relation": "uses",
+   "target": "Bonferroni-corrected thresholds",
+   "quote": "defines an alert policy that uses Bonferroni-corrected thresholds",
+   "verifier": "supported",
+   "verifier_reason": "Alert policy explicitly uses Bonferroni-corrected thresholds.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "covariate drift",
+   "relation": "measured_by",
+   "target": "PSI/KS",
+   "quote": "covariate drift is caught by PSI/KS at event 3500",
+   "verifier": "supported",
+   "verifier_reason": "Covariate drift is caught by PSI/KS."
+  },
+  {
+   "source": "covariate drift",
+   "relation": "contrasts_with",
+   "target": "concept drift",
+   "quote": "covariate drift is caught by PSI/KS at event 3500 with 1000-event delay and no label delay needed, while concept drift stays invisible to input monitors",
+   "verifier": "supported",
+   "verifier_reason": "Covariate drift caught while concept drift stays invisible."
+  },
+  {
+   "source": "PSI/KS",
+   "relation": "evaluated_on",
+   "target": "synthetic payment stream",
+   "quote": "On a synthetic payment stream, covariate drift is caught by PSI/KS at event 3500",
+   "verifier": "supported",
+   "verifier_reason": "PSI/KS catches drift on the synthetic payment stream."
+  },
+  {
+   "source": "covariate drift",
+   "relation": "part_of",
+   "target": "drift kinds",
+   "quote": "Three drift kinds map to the joint distribution. Covariate drift changes P(x) while leaving P(y|x) alone (virtual drift)",
+   "verifier": "supported",
+   "verifier_reason": "Covariate drift is one of three drift kinds."
+  },
+  {
+   "source": "sliding windows",
+   "relation": "contrasts_with",
+   "target": "tumbling windows",
+   "quote": "Sliding windows overlap; tumbling windows move by their full size.",
+   "verifier": "supported",
+   "verifier_reason": "Sliding vs tumbling windows are set against each other."
+  },
+  {
+   "source": "Bonferroni",
+   "relation": "part_of",
+   "target": "alert policy",
+   "quote": "Alert policy: Bonferroni, effect size, persistence, separation.",
+   "verifier": "supported",
+   "verifier_reason": "Bonferroni listed as alert policy component."
+  },
+  {
+   "source": "persistence",
+   "relation": "part_of",
+   "target": "alert policy",
+   "quote": "Alert policy: Bonferroni, effect size, persistence, separation.",
+   "verifier": "supported",
+   "verifier_reason": "Persistence listed as alert policy component."
+  },
+  {
+   "source": "CBPE",
+   "relation": "part_of",
+   "target": "NannyML",
+   "quote": "NannyML's CBPE estimates performance before labels arrive",
+   "verifier": "supported",
+   "verifier_reason": "CBPE is NannyML's component."
+  },
+  {
+   "source": "CBPE",
+   "relation": "uses",
+   "target": "covariate shift",
+   "quote": "NannyML's CBPE estimates performance before labels arrive but handles covariate shift only, not concept drift",
+   "verifier": "supported",
+   "verifier_reason": "CBPE handles covariate shift only.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "CBPE",
+   "relation": "contrasts_with",
+   "target": "concept drift",
+   "quote": "NannyML's CBPE estimates performance before labels arrive but handles covariate shift only, not concept drift",
+   "verifier": "supported",
+   "verifier_reason": "CBPE handles covariate shift but not concept drift."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "prior drift",
+    "relation": "part_of",
+    "target": "drift kinds",
+    "quote": "Covariate drift changes P(x) while leaving P(y|x) alone (virtual drift); prior drift changes P(y); concept drift changes P(y|x) (real drift)."
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "concept drift",
+    "relation": "part_of",
+    "target": "drift kinds",
+    "quote": "Covariate drift changes P(x) while leaving P(y|x) alone (virtual drift); prior drift changes P(y); concept drift changes P(y|x) (real drift)."
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 33,
+  "relations": 18
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "concept drift",
+   "relation": "depends_on",
+   "target": "outcome monitor",
+   "quote": "concept drift stays invisible to input monitors and is only revealed by the outcome monitor",
+   "verifier": "wrong_type",
+   "verifier_reason": "Concept drift is revealed by outcome monitor, not dependent on it."
+  },
+  {
+   "source": "PSI",
+   "relation": "measured_by",
+   "target": "Cramér's V",
+   "quote": "require an effect size (PSI/D/Cramér's V above threshold)",
+   "verifier": "co_mention",
+   "verifier_reason": "PSI and Cramér's V are listed as alternative effect sizes."
+  },
+  {
+   "source": "drift",
+   "relation": "depends_on",
+   "target": "input drift",
+   "quote": "drift (retrain when input drift on important features stays above threshold)",
+   "verifier": "co_mention",
+   "verifier_reason": "Input drift triggers retrain; no dependency asserted."
+  }
+ ]
+}

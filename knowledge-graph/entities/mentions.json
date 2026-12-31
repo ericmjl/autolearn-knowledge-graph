@@ -1575,6 +1575,96 @@
   "how": "alias"
  },
  {
+  "note": "a-drift-monitor-not-a-calendar-re-derives-the-uncertain-verdict-threshold",
+  "kind": "evergreen",
+  "surface": "uncertain-verdict threshold",
+  "type": "Concept",
+  "quote": "An uncertain-verdict threshold stays honest only when a drift monitor re-derives it",
+  "id": "uncertain-verdict-threshold",
+  "how": "new"
+ },
+ {
+  "note": "a-drift-monitor-not-a-calendar-re-derives-the-uncertain-verdict-threshold",
+  "kind": "evergreen",
+  "surface": "drift monitor",
+  "type": "Concept",
+  "quote": "An uncertain-verdict threshold stays honest only when a drift monitor re-derives it",
+  "id": "drift-monitor",
+  "how": "new"
+ },
+ {
+  "note": "a-drift-monitor-not-a-calendar-re-derives-the-uncertain-verdict-threshold",
+  "kind": "evergreen",
+  "surface": "calendar",
+  "type": "Concept",
+  "quote": "not when a calendar forces a re-tune",
+  "id": "calendar",
+  "how": "alias"
+ },
+ {
+  "note": "a-drift-monitor-not-a-calendar-re-derives-the-uncertain-verdict-threshold",
+  "kind": "evergreen",
+  "surface": "PSI",
+  "type": "Method",
+  "quote": "The source builds PSI, the two-sample Kolmogorov-Smirnov statistic, and a chi-square test from scratch",
+  "id": "psi",
+  "how": "alias"
+ },
+ {
+  "note": "a-drift-monitor-not-a-calendar-re-derives-the-uncertain-verdict-threshold",
+  "kind": "evergreen",
+  "surface": "covariate drift",
+  "type": "Concept",
+  "quote": "On a synthetic payment stream, covariate drift on the amount feature fired the PSI and KS alerts",
+  "id": "covariate-drift",
+  "how": "alias"
+ },
+ {
+  "note": "a-drift-monitor-not-a-calendar-re-derives-the-uncertain-verdict-threshold",
+  "kind": "evergreen",
+  "surface": "concept drift",
+  "type": "Concept",
+  "quote": "concept drift leaves the inputs untouched, the input monitors stay quiet",
+  "id": "concept-drift",
+  "how": "alias"
+ },
+ {
+  "note": "a-drift-monitor-not-a-calendar-re-derives-the-uncertain-verdict-threshold",
+  "kind": "evergreen",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "accuracy held between 0.89 and 0.95",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "a-drift-monitor-not-a-calendar-re-derives-the-uncertain-verdict-threshold",
+  "kind": "evergreen",
+  "surface": "accuracy monitor",
+  "type": "Concept",
+  "quote": "the accuracy monitor catches the fall, from 0.946 to between 0.76 and 0.79",
+  "id": "accuracy-monitor",
+  "how": "new"
+ },
+ {
+  "note": "a-drift-monitor-not-a-calendar-re-derives-the-uncertain-verdict-threshold",
+  "kind": "evergreen",
+  "surface": "synthetic payment stream",
+  "type": "Dataset",
+  "quote": "On a synthetic payment stream, covariate drift on the amount feature fired the PSI and KS alerts",
+  "id": "synthetic-payment-stream",
+  "how": "new"
+ },
+ {
+  "note": "a-drift-monitor-not-a-calendar-re-derives-the-uncertain-verdict-threshold",
+  "kind": "evergreen",
+  "surface": "alert policy",
+  "type": "Concept",
+  "quote": "the alert policy that makes the re-derivation cheap applies four rules",
+  "id": "alert-policy",
+  "how": "new"
+ },
+ {
   "note": "a-failure-mode-taxonomy-is-a-living-threat-modeling-tool-not-a-static-checklist",
   "kind": "evergreen",
   "surface": "failure-mode taxonomy",
@@ -98772,7 +98862,7 @@
   "type": "Tool",
   "quote": "Galileo Luna-2 (3B-8B) achieves 0.88-0.95 accuracy on agentic evaluation with ~97% cost reduction versus GPT-4-based evaluation.",
   "id": "galileo-luna-2",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-judge-in-production-agent-reasoning-verification-self-correction-and-hallucination",
@@ -98781,7 +98871,7 @@
   "type": "Method",
   "quote": "Galileo Luna-2 (3B-8B) achieves 0.88-0.95 accuracy on agentic evaluation with ~97% cost reduction versus GPT-4-based evaluation.",
   "id": "gpt-4-based-evaluation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-judge-in-production-agent-reasoning-verification-self-correction-and-hallucination",
@@ -98808,7 +98898,7 @@
   "type": "Concept",
   "quote": "Self-correction reliably helps with external feedback: CRITIC's unit-test results, fresh retrieval verification, and Reflexion's episodic memory grounded in concrete task feedback.",
   "id": "external-feedback",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-judge-in-production-agent-reasoning-verification-self-correction-and-hallucination",
@@ -98826,7 +98916,7 @@
   "type": "Method",
   "quote": "the LLM jury pattern (majority vote across 3-5 models from different families) reduces the bias 30-40% at 3-5x cost.",
   "id": "llm-jury",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-judge-in-production-agent-reasoning-verification-self-correction-and-hallucination",
@@ -98862,7 +98952,7 @@
   "type": "Organization",
   "quote": "Ramp's deployment runs the judge in shadow mode: it compares agent predictions to human actions without blocking, accumulating accuracy metrics until the agent hits a threshold, at which point live gating is enabled.",
   "id": "ramp",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-judge-reliability-the-cohen-s-kappa-every-production-eval-needs-gen-i",
@@ -106746,6 +106836,267 @@
   "type": "Tool",
   "quote": "re-read loops (Parcae, and Rec-OLMo & Huginn from the Raven family) re-supply the prompt at every iteration.",
   "id": "huginn",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-monitoring-models-in-production-data-drift-and-concept",
+  "kind": "source-note",
+  "surface": "Data Drift",
+  "type": "Concept",
+  "quote": "Monitoring Models in Production — Data Drift and Concept…",
+  "id": "data-drift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-monitoring-models-in-production-data-drift-and-concept",
+  "kind": "source-note",
+  "surface": "Monitoring Models in Production",
+  "type": "Concept",
+  "quote": "Monitoring Models in Production — Data Drift and Concept…",
+  "id": "monitoring-models-in-production",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-monitoring-models-in-production-data-drift-and-concept",
+  "kind": "source-note",
+  "surface": "Monitoring Models in Production, Data Drift and Concept Drift",
+  "type": "Paper",
+  "quote": "Monitoring Models in Production, Data Drift and Concept Drift lays out a four-layer monitoring stack for a live model",
+  "id": "monitoring-models-in-production-data-drift-and-concept-drift",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-monitoring-models-in-production-data-drift-and-concept",
+  "kind": "source-note",
+  "surface": "four-layer monitoring stack",
+  "type": "Concept",
+  "quote": "lays out a four-layer monitoring stack for a live model",
+  "id": "four-layer-monitoring-stack",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-monitoring-models-in-production-data-drift-and-concept",
+  "kind": "source-note",
+  "surface": "covariate drift",
+  "type": "Concept",
+  "quote": "covariate drift is caught by PSI/KS at event 3500",
+  "id": "covariate-drift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-monitoring-models-in-production-data-drift-and-concept",
+  "kind": "source-note",
+  "surface": "concept drift",
+  "type": "Concept",
+  "quote": "concept drift stays invisible to input monitors",
+  "id": "concept-drift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-monitoring-models-in-production-data-drift-and-concept",
+  "kind": "source-note",
+  "surface": "PSI/KS",
+  "type": "Metric",
+  "quote": "covariate drift is caught by PSI/KS at event 3500",
+  "id": "psi-ks",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-monitoring-models-in-production-data-drift-and-concept",
+  "kind": "source-note",
+  "surface": "chi-square test",
+  "type": "Method",
+  "quote": "The source builds PSI, the two-sample KS statistic, and a chi-square test from scratch",
+  "id": "chi-square-test",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-monitoring-models-in-production-data-drift-and-concept",
+  "kind": "source-note",
+  "surface": "alert policy",
+  "type": "Method",
+  "quote": "defines an alert policy that uses Bonferroni-corrected thresholds",
+  "id": "alert-policy",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-monitoring-models-in-production-data-drift-and-concept",
+  "kind": "source-note",
+  "surface": "Bonferroni-corrected thresholds",
+  "type": "Method",
+  "quote": "defines an alert policy that uses Bonferroni-corrected thresholds",
+  "id": "bonferroni-corrected-thresholds",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-monitoring-models-in-production-data-drift-and-concept",
+  "kind": "source-note",
+  "surface": "synthetic payment stream",
+  "type": "Dataset",
+  "quote": "On a synthetic payment stream, covariate drift is caught by PSI/KS at event 3500",
+  "id": "synthetic-payment-stream",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-monitoring-models-in-production-data-drift-and-concept",
+  "kind": "source-note",
+  "surface": "outcome monitor",
+  "type": "Concept",
+  "quote": "only revealed by the outcome monitor",
+  "id": "outcome-monitor",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-monitoring-models-in-production-data-drift-and-concept",
+  "kind": "source-note",
+  "surface": "drift kinds",
+  "type": "Concept",
+  "quote": "Three drift kinds map to the joint distribution.",
+  "id": "drift-kinds",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-monitoring-models-in-production-data-drift-and-concept",
+  "kind": "source-note",
+  "surface": "prior drift",
+  "type": "Concept",
+  "quote": "prior drift changes P(y)",
+  "id": "prior-drift",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-monitoring-models-in-production-data-drift-and-concept",
+  "kind": "source-note",
+  "surface": "sliding windows",
+  "type": "Method",
+  "quote": "Sliding windows overlap; tumbling windows move by their full size.",
+  "id": "sliding-windows",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-monitoring-models-in-production-data-drift-and-concept",
+  "kind": "source-note",
+  "surface": "tumbling windows",
+  "type": "Method",
+  "quote": "Sliding windows overlap; tumbling windows move by their full size.",
+  "id": "tumbling-windows",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-monitoring-models-in-production-data-drift-and-concept",
+  "kind": "source-note",
+  "surface": "PSI",
+  "type": "Metric",
+  "quote": "PSI is a windowed divergence in decile bins.",
+  "id": "psi",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-monitoring-models-in-production-data-drift-and-concept",
+  "kind": "source-note",
+  "surface": "KS statistic",
+  "type": "Metric",
+  "quote": "KS statistic needs no bins but p-values mislead at scale.",
+  "id": "ks-statistic",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-monitoring-models-in-production-data-drift-and-concept",
+  "kind": "source-note",
+  "surface": "Cramér's V",
+  "type": "Metric",
+  "quote": "require an effect size (PSI/D/Cramér's V above threshold)",
+  "id": "cramér-s-v",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-monitoring-models-in-production-data-drift-and-concept",
+  "kind": "source-note",
+  "surface": "Bonferroni",
+  "type": "Method",
+  "quote": "Alert policy: Bonferroni, effect size, persistence, separation.",
+  "id": "bonferroni",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-monitoring-models-in-production-data-drift-and-concept",
+  "kind": "source-note",
+  "surface": "persistence",
+  "type": "Concept",
+  "quote": "require persistence (alert only after k consecutive drift windows; the demo uses k=2)",
+  "id": "persistence",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-monitoring-models-in-production-data-drift-and-concept",
+  "kind": "source-note",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "accuracy falls from 0.946 to 0.76-0.79",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-monitoring-models-in-production-data-drift-and-concept",
+  "kind": "source-note",
+  "surface": "NannyML",
+  "type": "Tool",
+  "quote": "NannyML's CBPE estimates performance before labels arrive",
+  "id": "nannyml",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-monitoring-models-in-production-data-drift-and-concept",
+  "kind": "source-note",
+  "surface": "CBPE",
+  "type": "Method",
+  "quote": "NannyML's CBPE estimates performance before labels arrive",
+  "id": "cbpe",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-monitoring-models-in-production-data-drift-and-concept",
+  "kind": "source-note",
+  "surface": "covariate shift",
+  "type": "Concept",
+  "quote": "handles covariate shift only, not concept drift",
+  "id": "covariate-shift",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-monitoring-models-in-production-data-drift-and-concept",
+  "kind": "source-note",
+  "surface": "schedule",
+  "type": "Method",
+  "quote": "schedule (retrain weekly/monthly, ignores need)",
+  "id": "schedule",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-monitoring-models-in-production-data-drift-and-concept",
+  "kind": "source-note",
+  "surface": "drift",
+  "type": "Method",
+  "quote": "drift (retrain when input drift on important features stays above threshold)",
+  "id": "drift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-monitoring-models-in-production-data-drift-and-concept",
+  "kind": "source-note",
+  "surface": "performance",
+  "type": "Method",
+  "quote": "performance (retrain when an outcome metric drops below the reference minus tolerance)",
+  "id": "performance",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-monitoring-models-in-production-data-drift-and-concept",
+  "kind": "source-note",
+  "surface": "input drift",
+  "type": "Concept",
+  "quote": "retrain when input drift on important features stays above threshold",
+  "id": "input-drift",
   "how": "alias"
  },
  {
@@ -161475,7 +161826,7 @@
   "type": "Method",
   "quote": "The same pattern appears as a scheduled periodic self-audit: sample 1-5% of recent outputs",
   "id": "scheduled-periodic-self-audit",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "shadow-mode-agreement-turns-gating-thresholds-into-measurements",
@@ -161493,7 +161844,7 @@
   "type": "Metric",
   "quote": "run the full judge suite against accuracy, helpfulness, and policy adherence",
   "id": "policy-adherence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "shadow-mode-agreement-turns-gating-thresholds-into-measurements",
@@ -161538,7 +161889,7 @@
   "type": "Dataset",
   "quote": "a held-out golden dataset and a monthly re-validation cadence keep the numbers trustworthy",
   "id": "held-out-golden-dataset",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "shadow-mode-disagreements-and-f1-gaps-catch-slm-judge-drift",

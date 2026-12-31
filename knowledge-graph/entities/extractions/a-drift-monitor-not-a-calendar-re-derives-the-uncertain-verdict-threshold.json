@@ -1,0 +1,131 @@
+{
+ "note": "a-drift-monitor-not-a-calendar-re-derives-the-uncertain-verdict-threshold",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "8be170b35cf6fa44",
+ "extracted_at": "2026-12-31T02:10:08-05:00",
+ "prompt_tokens": 1553,
+ "completion_tokens": 4164,
+ "reasoning_tokens": 3273,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 91.6,
+ "completion_tokens_all": 4164,
+ "entities": [
+  {
+   "name": "uncertain-verdict threshold",
+   "type": "Concept",
+   "quote": "An uncertain-verdict threshold stays honest only when a drift monitor re-derives it"
+  },
+  {
+   "name": "drift monitor",
+   "type": "Concept",
+   "quote": "An uncertain-verdict threshold stays honest only when a drift monitor re-derives it"
+  },
+  {
+   "name": "calendar",
+   "type": "Concept",
+   "quote": "not when a calendar forces a re-tune"
+  },
+  {
+   "name": "PSI",
+   "type": "Method",
+   "quote": "The source builds PSI, the two-sample Kolmogorov-Smirnov statistic, and a chi-square test from scratch"
+  },
+  {
+   "name": "covariate drift",
+   "type": "Concept",
+   "quote": "On a synthetic payment stream, covariate drift on the amount feature fired the PSI and KS alerts"
+  },
+  {
+   "name": "concept drift",
+   "type": "Concept",
+   "quote": "concept drift leaves the inputs untouched, the input monitors stay quiet"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "accuracy held between 0.89 and 0.95"
+  },
+  {
+   "name": "accuracy monitor",
+   "type": "Concept",
+   "quote": "the accuracy monitor catches the fall, from 0.946 to between 0.76 and 0.79"
+  },
+  {
+   "name": "synthetic payment stream",
+   "type": "Dataset",
+   "quote": "On a synthetic payment stream, covariate drift on the amount feature fired the PSI and KS alerts"
+  },
+  {
+   "name": "alert policy",
+   "type": "Concept",
+   "quote": "the alert policy that makes the re-derivation cheap applies four rules"
+  }
+ ],
+ "relations": [
+  {
+   "source": "drift monitor",
+   "relation": "uses",
+   "target": "uncertain-verdict threshold",
+   "quote": "An uncertain-verdict threshold stays honest only when a drift monitor re-derives it",
+   "verifier": "supported",
+   "verifier_reason": "Drift monitor re-derives the uncertain-verdict threshold.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "drift monitor",
+   "relation": "contrasts_with",
+   "target": "calendar",
+   "quote": "An uncertain-verdict threshold stays honest only when a drift monitor re-derives it, not when a calendar forces a re-tune",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts drift monitor re-derivation with calendar-forced re-tune."
+  },
+  {
+   "source": "covariate drift",
+   "relation": "evaluated_on",
+   "target": "synthetic payment stream",
+   "quote": "On a synthetic payment stream, covariate drift on the amount feature fired the PSI and KS alerts",
+   "verifier": "supported",
+   "verifier_reason": "Covariate drift on amount feature fired alerts on synthetic payment stream."
+  },
+  {
+   "source": "accuracy monitor",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "the accuracy monitor catches the fall, from 0.946 to between 0.76 and 0.79",
+   "verifier": "supported",
+   "verifier_reason": "Accuracy monitor catches the accuracy fall from 0.946 to 0.76-0.79."
+  },
+  {
+   "source": "alert policy",
+   "relation": "uses",
+   "target": "PSI",
+   "quote": "the alert policy that makes the re-derivation cheap applies four rules: correct for multiple tests (family alpha of 0.01 across two tests), require an effect size (PSI, D, or Cramér's V above threshold)",
+   "verifier": "supported",
+   "verifier_reason": "Alert policy requires effect size including PSI above threshold.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "concept drift",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "concept drift leaves the inputs untouched, the input monitors stay quiet, and the accuracy monitor catches the fall",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions concept drift and accuracy monitor, not accuracy as its measure."
+  }
+ ]
+}

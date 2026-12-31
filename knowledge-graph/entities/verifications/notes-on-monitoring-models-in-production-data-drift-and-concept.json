@@ -1,0 +1,134 @@
+{
+ "note": "notes-on-monitoring-models-in-production-data-drift-and-concept",
+ "verifier_version": "v2",
+ "candidates": 15,
+ "prompt_tokens": 1402,
+ "completion_tokens": 2710,
+ "reasoning_tokens": 2162,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 43.7,
+ "completion_tokens_all": 2710,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "four-layer monitoring stack",
+   "relation": "part_of",
+   "target": "Monitoring Models in Production, Data Drift and Concept Drift",
+   "verdict": "supported",
+   "reason": "Note lays out the four-layer stack as its content."
+  },
+  {
+   "id": 1,
+   "source": "alert policy",
+   "relation": "uses",
+   "target": "Bonferroni-corrected thresholds",
+   "verdict": "supported",
+   "reason": "Alert policy explicitly uses Bonferroni-corrected thresholds."
+  },
+  {
+   "id": 2,
+   "source": "covariate drift",
+   "relation": "measured_by",
+   "target": "PSI/KS",
+   "verdict": "supported",
+   "reason": "Covariate drift is caught by PSI/KS."
+  },
+  {
+   "id": 3,
+   "source": "covariate drift",
+   "relation": "contrasts_with",
+   "target": "concept drift",
+   "verdict": "supported",
+   "reason": "Covariate drift caught while concept drift stays invisible."
+  },
+  {
+   "id": 4,
+   "source": "PSI/KS",
+   "relation": "evaluated_on",
+   "target": "synthetic payment stream",
+   "verdict": "supported",
+   "reason": "PSI/KS catches drift on the synthetic payment stream."
+  },
+  {
+   "id": 5,
+   "source": "concept drift",
+   "relation": "depends_on",
+   "target": "outcome monitor",
+   "verdict": "wrong_type",
+   "reason": "Concept drift is revealed by outcome monitor, not dependent on it."
+  },
+  {
+   "id": 6,
+   "source": "covariate drift",
+   "relation": "part_of",
+   "target": "drift kinds",
+   "verdict": "supported",
+   "reason": "Covariate drift is one of three drift kinds."
+  },
+  {
+   "id": 7,
+   "source": "sliding windows",
+   "relation": "contrasts_with",
+   "target": "tumbling windows",
+   "verdict": "supported",
+   "reason": "Sliding vs tumbling windows are set against each other."
+  },
+  {
+   "id": 8,
+   "source": "Bonferroni",
+   "relation": "part_of",
+   "target": "alert policy",
+   "verdict": "supported",
+   "reason": "Bonferroni listed as alert policy component."
+  },
+  {
+   "id": 9,
+   "source": "persistence",
+   "relation": "part_of",
+   "target": "alert policy",
+   "verdict": "supported",
+   "reason": "Persistence listed as alert policy component."
+  },
+  {
+   "id": 10,
+   "source": "PSI",
+   "relation": "measured_by",
+   "target": "Cramér's V",
+   "verdict": "co_mention",
+   "reason": "PSI and Cramér's V are listed as alternative effect sizes."
+  },
+  {
+   "id": 11,
+   "source": "CBPE",
+   "relation": "part_of",
+   "target": "NannyML",
+   "verdict": "supported",
+   "reason": "CBPE is NannyML's component."
+  },
+  {
+   "id": 12,
+   "source": "CBPE",
+   "relation": "uses",
+   "target": "covariate shift",
+   "verdict": "supported",
+   "reason": "CBPE handles covariate shift only."
+  },
+  {
+   "id": 13,
+   "source": "CBPE",
+   "relation": "contrasts_with",
+   "target": "concept drift",
+   "verdict": "supported",
+   "reason": "CBPE handles covariate shift but not concept drift."
+  },
+  {
+   "id": 14,
+   "source": "drift",
+   "relation": "depends_on",
+   "target": "input drift",
+   "verdict": "co_mention",
+   "reason": "Input drift triggers retrain; no dependency asserted."
+  }
+ ]
+}

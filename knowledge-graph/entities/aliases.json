@@ -69948,6 +69948,126 @@
    "type": "Dataset",
    "aliases": [],
    "status": "auto"
+  },
+  "uncertain-verdict-threshold": {
+   "name": "uncertain-verdict threshold",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "drift-monitor": {
+   "name": "drift monitor",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "accuracy-monitor": {
+   "name": "accuracy monitor",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "synthetic-payment-stream": {
+   "name": "synthetic payment stream",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "alert-policy": {
+   "name": "alert policy",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "monitoring-models-in-production": {
+   "name": "Monitoring Models in Production",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "monitoring-models-in-production-data-drift-and-concept-drift": {
+   "name": "Monitoring Models in Production, Data Drift and Concept Drift",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "four-layer-monitoring-stack": {
+   "name": "four-layer monitoring stack",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "psi-ks": {
+   "name": "PSI/KS",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "chi-square-test": {
+   "name": "chi-square test",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bonferroni-corrected-thresholds": {
+   "name": "Bonferroni-corrected thresholds",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "outcome-monitor": {
+   "name": "outcome monitor",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "drift-kinds": {
+   "name": "drift kinds",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "prior-drift": {
+   "name": "prior drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tumbling-windows": {
+   "name": "tumbling windows",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cramér-s-v": {
+   "name": "Cramér's V",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "nannyml": {
+   "name": "NannyML",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cbpe": {
+   "name": "CBPE",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "covariate-shift": {
+   "name": "covariate shift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "schedule": {
+   "name": "schedule",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -109173,6 +109293,116 @@
    "string": 0.905,
    "cosine": 0.889,
    "note": "shadow-mode-agreement-turns-gating-thresholds-into-measurements",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "drift monitor",
+   "b": "drift monitoring",
+   "b_id": "drift-monitoring",
+   "string": 0.897,
+   "cosine": 0.898,
+   "note": "a-drift-monitor-not-a-calendar-re-derives-the-uncertain-verdict-threshold",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "alert policy",
+   "b": "learned policy",
+   "b_id": "learned-policy",
+   "string": 0.769,
+   "cosine": 0.696,
+   "note": "a-drift-monitor-not-a-calendar-re-derives-the-uncertain-verdict-threshold",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "four-layer monitoring stack",
+   "b": "output-layer monitoring",
+   "b_id": "output-layer-monitoring",
+   "string": 0.76,
+   "cosine": 0.797,
+   "note": "notes-on-monitoring-models-in-production-data-drift-and-concept",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "PSI/KS",
+   "b": "PSI",
+   "b_id": "psi",
+   "string": 0.75,
+   "cosine": 0.872,
+   "note": "notes-on-monitoring-models-in-production-data-drift-and-concept",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "chi-square test",
+   "b": "CI stress test",
+   "b_id": "ci-stress-test",
+   "string": 0.759,
+   "cosine": 0.734,
+   "note": "notes-on-monitoring-models-in-production-data-drift-and-concept",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Bonferroni-corrected thresholds",
+   "b": "Bonferroni correction",
+   "b_id": "bonferroni-correction",
+   "string": 0.745,
+   "cosine": 0.876,
+   "note": "notes-on-monitoring-models-in-production-data-drift-and-concept",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "outcome monitor",
+   "b": "runtime monitor",
+   "b_id": "runtime-monitor",
+   "string": 0.8,
+   "cosine": 0.756,
+   "note": "notes-on-monitoring-models-in-production-data-drift-and-concept",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "prior drift",
+   "b": "provider drift",
+   "b_id": "provider-drift",
+   "string": 0.8,
+   "cosine": 0.763,
+   "note": "notes-on-monitoring-models-in-production-data-drift-and-concept",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "tumbling windows",
+   "b": "sliding windows",
+   "b_id": "sliding-windows",
+   "string": 0.759,
+   "cosine": 0.827,
+   "note": "notes-on-monitoring-models-in-production-data-drift-and-concept",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "covariate shift",
+   "b": "Covariate Drift",
+   "b_id": "covariate-drift",
+   "string": 0.867,
+   "cosine": 0.867,
+   "note": "notes-on-monitoring-models-in-production-data-drift-and-concept",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "schedule",
+   "b": "scheduled job",
+   "b_id": "scheduled-job",
+   "string": 0.762,
+   "cosine": 0.844,
+   "note": "notes-on-monitoring-models-in-production-data-drift-and-concept",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
