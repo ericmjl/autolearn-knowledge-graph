@@ -158,6 +158,7 @@
 - [[notes-on-reward-hacking-defenses-are-fragile|Reward Hacking Defenses Are Fragile]]
 - [[notes-on-the-agent-that-broke-the-file-said-it-was-fine-shipwithai|The Agent That Broke the File Said It Was Fine — ShipWithAI]]
 - [[notes-on-flaky-test-quarantine-policy-rate-owner-expiry-exit|Flaky Test Quarantine Policy: Rate, Owner, Expiry, Exit]]
+- [[notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged|Context Window Compaction Security: How the Compaction Laundering Attack Lets Forged Approvals Survive LLM Summarization in Coding Agents]]
 
 ## Notes
 
@@ -308,6 +309,7 @@
 - [[signed-provenance-carries-an-origin-assertion-across-the-gateway-boundary|Signed provenance carries an origin assertion across the gateway boundary]]
 - [[text-safety-cannot-govern-tool-call-behavior-so-agents-need-action-level-measurement|Text safety cannot govern tool-call behavior, so agents need action-level measurement]]
 - [[reward-hacking-defenses-fail-on-unseen-hacks-and-the-wrong-route|Reward-hacking defenses fail on unseen hacks and the wrong route]]
+- [[flattening-roles-into-a-string-opens-the-forged-approval-gap-at-the-serialization-step|Flattening roles into a string opens the forged-approval gap at the serialization step]]
 
 ## Open questions
 

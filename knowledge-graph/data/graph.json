@@ -50465,6 +50465,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-held-out-gate-is-a-hard-non-regression-constraint-not-a-tolerance-band.md"
+    },
+    {
+      "id": "raw-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
+      "type": "RawArticle",
+      "label": "Context Window Compaction Security: How the Compaction Laundering Attack Lets Forged Approvals Survive LLM Summarization in Coding Agents",
+      "title": "Context Window Compaction Security: How the Compaction Laundering Attack Lets Forged Approvals Survive LLM Summarization in Coding Agents",
+      "url": "https://traversaal.ai/blog/context-window-compaction-security-compaction-laundering-attack",
+      "hash_sha256": "124389376687acfb",
+      "fetched_at": "2026-12-31T12:01:43Z",
+      "fetch_status": "ok",
+      "domain": "traversaal.ai",
+      "path": "raw/context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged.md",
+      "created_at": "2026-12-31T12:08:48Z"
+    },
+    {
+      "id": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
+      "type": "SourceNote",
+      "label": "Notes on: Context Window Compaction Security: How the Compaction Laundering Attack Lets Forged Approvals Survive LLM Summarization in Coding Agents",
+      "title": "Notes on: Context Window Compaction Security: How the Compaction Laundering Attack Lets Forged Approvals Survive LLM Summarization in Coding Agents",
+      "raw": "context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
+      "url": "https://traversaal.ai/blog/context-window-compaction-security-compaction-laundering-attack",
+      "created_at": "2026-12-31T12:02:30Z",
+      "updated_at": "2026-12-31T12:02:30Z",
+      "path": "source-notes/notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged.md"
+    },
+    {
+      "id": "flattening-roles-into-a-string-opens-the-forged-approval-gap-at-the-serialization-step",
+      "type": "EvergreenNote",
+      "label": "Flattening roles into a string opens the forged-approval gap at the serialization step",
+      "title": "Flattening roles into a string opens the forged-approval gap at the serialization step",
+      "slug": "flattening-roles-into-a-string-opens-the-forged-approval-gap-at-the-serialization-step",
+      "inputs": [
+        "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
+        "a-compaction-summary-is-tool-output-in-a-trusted-slot"
+      ],
+      "provenance_urls": [
+        "https://traversaal.ai/blog/context-window-compaction-security-compaction-laundering-attack",
+        "https://deepthinkingai.org/compaction-summary-injection/",
+        "https://simonwillison.net/2026/Sep/17/compaction-summaries/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent",
+        "https://pydantic.dev/docs/ai/capabilities/compaction/"
+      ],
+      "created_at": "2026-12-31T12:07:35Z",
+      "updated_at": "2026-12-31T12:07:35Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/flattening-roles-into-a-string-opens-the-forged-approval-gap-at-the-serialization-step.md"
     }
   ],
   "edges": [
@@ -77603,6 +77652,41 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact",
+      "target": "harness-evolution",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact",
+      "target": "agent-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact",
+      "target": "inference-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact",
+      "target": "model-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-held-out-gate-is-a-hard-non-regression-constraint-not-a-tolerance-band",
+      "target": "harness-edit",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -78651,6 +78735,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-context-rot-how-increasing-input-tokens-impacts-llm-performance",
       "target": "raw-context-rot-how-increasing-input-tokens-impacts-llm-performance"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
+      "target": "raw-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged"
     },
     {
       "type": "SUMMARIZES",
@@ -86828,6 +86917,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "flattening-roles-into-a-string-opens-the-forged-approval-gap-at-the-serialization-step",
+      "target": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "flattening-roles-into-a-string-opens-the-forged-approval-gap-at-the-serialization-step",
+      "target": "a-compaction-summary-is-tool-output-in-a-trusted-slot"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "focused-agents-hold-together-through-artifacts-not-prose",
       "target": "notes-on-multi-agent-coordination-drift-the-cheapest-fix-is-not-fanning-out"
     },
@@ -93467,36 +93566,71 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact",
-      "target": "harness-evolution",
+      "source": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
+      "target": "attack-surface",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact",
-      "target": "agent-harness",
+      "source": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
+      "target": "compacted-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact",
-      "target": "inference-cost",
+      "source": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
+      "target": "coding-agents",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact",
-      "target": "model-context",
+      "source": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
+      "target": "prompt-injection",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "a-held-out-gate-is-a-hard-non-regression-constraint-not-a-tolerance-band",
-      "target": "harness-edit",
+      "source": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
+      "target": "agent-reads",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
+      "target": "tool-output",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "flattening-roles-into-a-string-opens-the-forged-approval-gap-at-the-serialization-step",
+      "target": "prompt-injection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "flattening-roles-into-a-string-opens-the-forged-approval-gap-at-the-serialization-step",
+      "target": "tool-output",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "flattening-roles-into-a-string-opens-the-forged-approval-gap-at-the-serialization-step",
+      "target": "agent-reads",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
