@@ -50695,6 +50695,53 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/judge-drift-shows-up-as-leniency-creep-and-scale-drift-not-accuracy.md"
+    },
+    {
+      "id": "raw-ai-agent-hallucination-detecting-false-completion-reports-testmu-ai",
+      "type": "RawArticle",
+      "label": "AI Agent Hallucination: Detecting False Completion Reports | TestMu AI",
+      "title": "AI Agent Hallucination: Detecting False Completion Reports | TestMu AI",
+      "url": "https://www.testmuai.com/learning-hub/agent-action-hallucination/",
+      "hash_sha256": "901b026e30a43baa",
+      "fetched_at": "2026-12-31T16:01:14Z",
+      "fetch_status": "ok",
+      "domain": "www.testmuai.com",
+      "path": "raw/ai-agent-hallucination-detecting-false-completion-reports-testmu-ai.md",
+      "created_at": "2026-12-31T16:08:42Z"
+    },
+    {
+      "id": "notes-on-ai-agent-hallucination-detecting-false-completion-reports-testmu-ai",
+      "type": "SourceNote",
+      "label": "Notes on: AI Agent Hallucination: Detecting False Completion Reports | TestMu AI",
+      "title": "Notes on: AI Agent Hallucination: Detecting False Completion Reports | TestMu AI",
+      "raw": "ai-agent-hallucination-detecting-false-completion-reports-testmu-ai",
+      "url": "https://www.testmuai.com/learning-hub/agent-action-hallucination/",
+      "created_at": "2026-12-31T16:02:02Z",
+      "updated_at": "2026-12-31T16:02:02Z",
+      "path": "source-notes/notes-on-ai-agent-hallucination-detecting-false-completion-reports-testmu-ai.md"
+    },
+    {
+      "id": "reconcile-completion-claims-against-a-ledger-the-agent-did-not-write",
+      "type": "EvergreenNote",
+      "label": "Reconcile completion claims against a ledger the agent did not write",
+      "title": "Reconcile completion claims against a ledger the agent did not write",
+      "slug": "reconcile-completion-claims-against-a-ledger-the-agent-did-not-write",
+      "inputs": [
+        "notes-on-ai-agent-hallucination-detecting-false-completion-reports-testmu-ai",
+        "green-exit-codes-certify-nothing-so-verify-the-artifact"
+      ],
+      "provenance_urls": [
+        "https://www.testmuai.com/learning-hub/agent-action-hallucination/",
+        "https://stackoverflow.blog/2026/10/08/a-green-exit-code-is-not-evidence-that-the-work-happened/",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/"
+      ],
+      "created_at": "2026-12-31T16:07:33Z",
+      "updated_at": "2026-12-31T16:07:33Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/reconcile-completion-claims-against-a-ledger-the-agent-did-not-write.md"
     }
   ],
   "edges": [
@@ -78029,6 +78076,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-as-judge-evaluation-rubrics-calibration-and-production-pitfalls-matheus-palma",
+      "target": "calibration-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -78407,6 +78461,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-ai-agent-guardrails-vs-runtime-controls-what-s-the-difference-and-why-it-matters",
       "target": "raw-ai-agent-guardrails-vs-runtime-controls-what-s-the-difference-and-why-it-matters"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-ai-agent-hallucination-detecting-false-completion-reports-testmu-ai",
+      "target": "raw-ai-agent-hallucination-detecting-false-completion-reports-testmu-ai"
     },
     {
       "type": "SUMMARIZES",
@@ -90888,6 +90947,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "reconcile-completion-claims-against-a-ledger-the-agent-did-not-write",
+      "target": "notes-on-ai-agent-hallucination-detecting-false-completion-reports-testmu-ai"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "reconcile-completion-claims-against-a-ledger-the-agent-did-not-write",
+      "target": "green-exit-codes-certify-nothing-so-verify-the-artifact"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "reconstruction-decodes-the-attacker-s-own-channels-not-the-raw-log",
       "target": "notes-on-brief-independent-investigation-of-agents-behavior-reasoning-and-collaboration-in-the"
     },
@@ -93953,8 +94022,43 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-llm-as-judge-evaluation-rubrics-calibration-and-production-pitfalls-matheus-palma",
-      "target": "calibration-loop",
+      "source": "notes-on-ai-agent-hallucination-detecting-false-completion-reports-testmu-ai",
+      "target": "agent-action",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-agent-hallucination-detecting-false-completion-reports-testmu-ai",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-agent-hallucination-detecting-false-completion-reports-testmu-ai",
+      "target": "agent-trajectories",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "reconcile-completion-claims-against-a-ledger-the-agent-did-not-write",
+      "target": "exit-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "reconcile-completion-claims-against-a-ledger-the-agent-did-not-write",
+      "target": "every-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "reconcile-completion-claims-against-a-ledger-the-agent-did-not-write",
+      "target": "agent-trajectories",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

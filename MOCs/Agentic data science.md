@@ -56,6 +56,7 @@ Agents that do data analysis and exploration: notebooks, dataframes, SQL, plotti
 - [[notes-on-root-cause-attribution-is-a-search-problem-continual-search-for-long-horizon-agent|Root-Cause Attribution Is a Search Problem: Continual Search for Long-Horizon Agent Failures]]
 - [[notes-on-github-cameraphp-interactive-contradiction-resolution-lab-a-deterministic-laboratory-for|GitHub - cameraphp/interactive-contradiction-resolution-lab: A deterministic laboratory for detecting, classifying, and resolving contradictions in LLM-maintained knowledge bases, with human approval gates, auditable diffs, hash-chained logs, prompt-injection tests, and regression linting.]]
 - [[notes-on-reward-hacking-challenges-oversight-of-autonomous-research-agents|Reward Hacking Challenges Oversight of Autonomous Research Agents]]
+- [[notes-on-ai-agent-hallucination-detecting-false-completion-reports-testmu-ai|AI Agent Hallucination: Detecting False Completion Reports | TestMu AI]]
 
 ## Notes
 

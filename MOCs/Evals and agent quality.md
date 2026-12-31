@@ -433,6 +433,7 @@
 - [[notes-on-flaky-test-quarantine-policy-rate-owner-expiry-exit|Flaky Test Quarantine Policy: Rate, Owner, Expiry, Exit]]
 - [[notes-on-continual-agent-evals-separate-skill-gain-from-policy-drift-asihub|Continual-agent evals: separate skill gain from policy drift · ASIHub]]
 - [[notes-on-llm-as-judge-evaluation-rubrics-calibration-and-production-pitfalls-matheus-palma|LLM-as-judge evaluation: rubrics, calibration, and production pitfalls | Matheus Palma]]
+- [[notes-on-ai-agent-hallucination-detecting-false-completion-reports-testmu-ai|AI Agent Hallucination: Detecting False Completion Reports | TestMu AI]]
 
 ## Notes
 
@@ -897,6 +898,7 @@
 - [[a-fresh-context-verifier-is-structurally-necessary-even-when-catch-rate-ties|A fresh-context verifier is structurally necessary even when catch rate ties]]
 - [[autonomy-is-set-by-the-gate-s-independence-not-by-the-agent-s-scope|Autonomy is set by the gate's independence, not by the agent's scope]]
 - [[judge-drift-shows-up-as-leniency-creep-and-scale-drift-not-accuracy|Judge drift shows up as leniency creep and scale drift, not accuracy]]
+- [[reconcile-completion-claims-against-a-ledger-the-agent-did-not-write|Reconcile completion claims against a ledger the agent did not write]]
 
 ## Open questions
 
