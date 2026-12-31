@@ -4934,6 +4934,13 @@
   "publication": "Alexander Romanov",
   "date": "2026-07-24"
  },
+ "simhack-predicting-the-onset-of-detectable-reward-hacking-before-rl-training": {
+  "title": "SimHack: Predicting the onset of detectable reward hacking before RL training",
+  "url": "https://arxiv.org/html/2610.28707",
+  "authors": "Junwei Deng † † thanks Work done",
+  "publication": "arXiv",
+  "date": "2026-08-26"
+ },
  "single-agent-llms-outperform-multi-agent-systems-on-multi-hop-reasoning-under-equal": {
   "title": "Single-Agent LLMs Outperform Multi-Agent Systems on Multi-Hop Reasoning Under Equal Thinking Token Budgets",
   "url": "https://arxiv.org/html/2604.02460v1",
