@@ -435,6 +435,7 @@
 - [[notes-on-llm-as-judge-evaluation-rubrics-calibration-and-production-pitfalls-matheus-palma|LLM-as-judge evaluation: rubrics, calibration, and production pitfalls | Matheus Palma]]
 - [[notes-on-ai-agent-hallucination-detecting-false-completion-reports-testmu-ai|AI Agent Hallucination: Detecting False Completion Reports | TestMu AI]]
 - [[notes-on-conformal-risk-sharing-certified-cost-allocation-with-participation-guarantees|Conformal Risk Sharing: Certified Cost Allocation with Participation Guarantees]]
+- [[notes-on-github-regulusv-agentic-gtheory|GitHub - regulusv/agentic-gtheory]]
 
 ## Notes
 
@@ -901,6 +902,7 @@
 - [[judge-drift-shows-up-as-leniency-creep-and-scale-drift-not-accuracy|Judge drift shows up as leniency creep and scale drift, not accuracy]]
 - [[reconcile-completion-claims-against-a-ledger-the-agent-did-not-write|Reconcile completion claims against a ledger the agent did not write]]
 - [[conformal-risk-sharing-needs-selection-calibration-and-participation-audit-kept-apart|Conformal risk sharing needs selection, calibration, and participation audit kept apart]]
+- [[agent-level-d-study-sizing-moves-the-variance-unit-from-a-call-to-a-trajectory|Agent-level D-study sizing moves the variance unit from a call to a trajectory]]
 
 ## Open questions
 

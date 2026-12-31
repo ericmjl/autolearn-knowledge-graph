@@ -50885,6 +50885,56 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/fail-closed-controls-stop-poison-before-the-model-output-monitoring-catches-it-after.md"
+    },
+    {
+      "id": "raw-github-regulusv-agentic-gtheory",
+      "type": "RawArticle",
+      "label": "GitHub - regulusv/agentic-gtheory",
+      "title": "GitHub - regulusv/agentic-gtheory",
+      "url": "https://github.com/regulusv/agentic-gtheory",
+      "hash_sha256": "4e23f46ffb29890b",
+      "fetched_at": "2026-12-31T20:01:05Z",
+      "fetch_status": "ok",
+      "domain": "github.com",
+      "path": "raw/github-regulusv-agentic-gtheory.md",
+      "created_at": "2026-12-31T20:07:03Z"
+    },
+    {
+      "id": "notes-on-github-regulusv-agentic-gtheory",
+      "type": "SourceNote",
+      "label": "Notes on: GitHub - regulusv/agentic-gtheory",
+      "title": "Notes on: GitHub - regulusv/agentic-gtheory",
+      "raw": "github-regulusv-agentic-gtheory",
+      "url": "https://github.com/regulusv/agentic-gtheory",
+      "created_at": "2026-12-31T20:01:46Z",
+      "updated_at": "2026-12-31T20:01:46Z",
+      "path": "source-notes/notes-on-github-regulusv-agentic-gtheory.md"
+    },
+    {
+      "id": "agent-level-d-study-sizing-moves-the-variance-unit-from-a-call-to-a-trajectory",
+      "type": "EvergreenNote",
+      "label": "Agent-level D-study sizing moves the variance unit from a call to a trajectory",
+      "title": "Agent-level D-study sizing moves the variance unit from a call to a trajectory",
+      "slug": "agent-level-d-study-sizing-moves-the-variance-unit-from-a-call-to-a-trajectory",
+      "inputs": [
+        "notes-on-github-regulusv-agentic-gtheory",
+        "judge-variance-is-a-named-component-budget-problem-not-a-temperature-problem"
+      ],
+      "provenance_urls": [
+        "https://github.com/regulusv/agentic-gtheory",
+        "https://arxiv.org/html/2604.11581v3",
+        "https://qabattle.com/blog/debugging-flaky-llm-judge-scores-ci",
+        "https://tianpan.co/blog/2026-07-02-flaky-tests-poison-agent-loops",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://konghq.com/blog/engineering/how-we-used-agentic-ai-to-fix-kong-gateways-flakiest-tests"
+      ],
+      "created_at": "2026-12-31T20:05:48Z",
+      "updated_at": "2026-12-31T20:05:48Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/agent-level-d-study-sizing-moves-the-variance-unit-from-a-call-to-a-trajectory.md"
     }
   ],
   "edges": [
@@ -78317,6 +78367,41 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-rag-security-in-production-mirror-academy",
+      "target": "retrieved-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-rag-security-in-production-mirror-academy",
+      "target": "rag-poisoning",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-rag-security-in-production-mirror-academy",
+      "target": "prompt-injection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "fail-closed-controls-stop-poison-before-the-model-output-monitoring-catches-it-after",
+      "target": "retrieved-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "fail-closed-controls-stop-poison-before-the-model-output-monitoring-catches-it-after",
+      "target": "grounding-note",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -79975,6 +80060,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-github-paradime-io-dbt-llm-evals-the-warehouse-native-llm-evaluation-package-for-dbt",
       "target": "raw-github-paradime-io-dbt-llm-evals-the-warehouse-native-llm-evaluation-package-for-dbt"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-github-regulusv-agentic-gtheory",
+      "target": "raw-github-regulusv-agentic-gtheory"
     },
     {
       "type": "SUMMARIZES",
@@ -84320,6 +84410,16 @@
       "target": "claim-level-faithfulness-is-the-actionable-check-that-a-grounded-model-used-its-context",
       "why": "Note A builds on Note B\u2019s claim-level faithfulness approach and adds the agent-specific trace-level unit of evaluation.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "agent-level-d-study-sizing-moves-the-variance-unit-from-a-call-to-a-trajectory",
+      "target": "notes-on-github-regulusv-agentic-gtheory"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "agent-level-d-study-sizing-moves-the-variance-unit-from-a-call-to-a-trajectory",
+      "target": "judge-variance-is-a-named-component-budget-problem-not-a-temperature-problem"
     },
     {
       "type": "SYNTHESIZES",
@@ -94301,36 +94401,29 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-rag-security-in-production-mirror-academy",
-      "target": "retrieved-context",
+      "source": "notes-on-github-regulusv-agentic-gtheory",
+      "target": "agent-tool",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-rag-security-in-production-mirror-academy",
-      "target": "rag-poisoning",
+      "source": "notes-on-github-regulusv-agentic-gtheory",
+      "target": "tool-use",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-rag-security-in-production-mirror-academy",
-      "target": "prompt-injection",
+      "source": "notes-on-github-regulusv-agentic-gtheory",
+      "target": "benchmark-scores",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "fail-closed-controls-stop-poison-before-the-model-output-monitoring-catches-it-after",
-      "target": "retrieved-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "fail-closed-controls-stop-poison-before-the-model-output-monitoring-catches-it-after",
-      "target": "grounding-note",
+      "source": "agent-level-d-study-sizing-moves-the-variance-unit-from-a-call-to-a-trajectory",
+      "target": "tool-use",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

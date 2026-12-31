@@ -89,6 +89,7 @@ Agents that do data analysis and exploration: notebooks, dataframes, SQL, plotti
 - [[a-semantic-check-beside-a-mad-baseline-catches-drift-shape-watch-misses|A semantic check beside a MAD baseline catches drift shape-watch misses]]
 - [[coverage-only-fires-when-the-decomposition-behind-it-is-grounded|Coverage only fires when the decomposition behind it is grounded]]
 - [[unresolved-wiki-contradictions-close-through-exact-human-approved-diffs-and-regression|Unresolved wiki contradictions close through exact human-approved diffs and regression lint]]
+- [[agent-level-d-study-sizing-moves-the-variance-unit-from-a-call-to-a-trajectory|Agent-level D-study sizing moves the variance unit from a call to a trajectory]]
 
 ## Open questions
 
