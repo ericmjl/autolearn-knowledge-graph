@@ -2512,6 +2512,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "heterogeneous-llm-debate-under-adversarial-peers-honest-gains-replacement-costs-and": {
+  "title": "Heterogeneous LLM Debate Under Adversarial Peers: Honest Gains, Replacement Costs, and Resilience",
+  "url": "https://arxiv.org/html/2606.19826",
+  "authors": "Prashanti Nilayam Kiran Kumar Ramanna Prashil Tumbade Sankalp Nayak Affiliation ServiceNow",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "hidden-measurement-error-in-llm-pipelines-distorts-annotation-evaluation-and-benchmarking": {
   "title": "Hidden Measurement Error in LLM Pipelines Distorts Annotation, Evaluation, and Benchmarking",
   "url": "https://arxiv.org/html/2604.11581v3",
