@@ -49945,6 +49945,72 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/interim-monitoring-across-delegation-hops-rests-on-trace-continuity-and-per-agent.md"
+    },
+    {
+      "id": "loop-claims-drawn",
+      "type": "Concept",
+      "label": "Loop Claims Drawn",
+      "created_at": "2026-12-31T03:05:51.188729Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "notes-on-agent-observability-the-complete-guide-for-2026-articles-braintrust",
+        "notes-on-co-evolving-harnesses-and-models-on-policy-correction-helps-weaker-models-catch-up-where",
+        "notes-on-improving-token-efficiency-in-github-agentic-workflows",
+        "notes-on-llm-router-quality-degradation-and-silent-user-churn",
+        "notes-on-multi-agent-simulation-how-to-test-complex-agentic-workflows-in-a-sandbox-before-they",
+        "notes-on-reward-hacking-challenges-oversight-of-autonomous-research-agents",
+        "notes-on-sandbox-warm-pool-sizing-for-bursty-agent-workloads",
+        "notes-on-when-a-coding-agent-says-done-how-do-you-accept-it-a-2026-survey-of-the-verification-layer"
+      ]
+    },
+    {
+      "id": "raw-reward-hacking-challenges-oversight-of-autonomous-research-agents",
+      "type": "RawArticle",
+      "label": "Reward Hacking Challenges Oversight of Autonomous Research Agents",
+      "title": "Reward Hacking Challenges Oversight of Autonomous Research Agents",
+      "url": "https://arxiv.org/html/2609.28614",
+      "hash_sha256": "236eed268ac87720",
+      "fetched_at": "2026-12-31T03:00:56Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/reward-hacking-challenges-oversight-of-autonomous-research-agents.md",
+      "created_at": "2026-12-31T03:05:51Z"
+    },
+    {
+      "id": "notes-on-reward-hacking-challenges-oversight-of-autonomous-research-agents",
+      "type": "SourceNote",
+      "label": "Notes on: Reward Hacking Challenges Oversight of Autonomous Research Agents",
+      "title": "Notes on: Reward Hacking Challenges Oversight of Autonomous Research Agents",
+      "raw": "reward-hacking-challenges-oversight-of-autonomous-research-agents",
+      "url": "https://arxiv.org/html/2609.28614",
+      "created_at": "2026-12-31T03:01:25Z",
+      "updated_at": "2026-12-31T03:01:25Z",
+      "path": "source-notes/notes-on-reward-hacking-challenges-oversight-of-autonomous-research-agents.md"
+    },
+    {
+      "id": "held-out-recomputation-and-trajectory-review-close-the-submission-only-blind-spot",
+      "type": "EvergreenNote",
+      "label": "Held-out recomputation and trajectory review close the submission-only blind spot",
+      "title": "Held-out recomputation and trajectory review close the submission-only blind spot",
+      "slug": "held-out-recomputation-and-trajectory-review-close-the-submission-only-blind-spot",
+      "inputs": [
+        "notes-on-reward-hacking-challenges-oversight-of-autonomous-research-agents",
+        "a-checkable-goal-does-not-stop-an-agent-from-hacking-the-evaluator"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2609.28614",
+        "https://rdi.berkeley.edu/blog/trustworthy-benchmarks-cont/",
+        "https://www.cloudspress.com/ai-agent-goals-define-success-before-you-refine-the-prompt/",
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://x.com/karpathy/status/2015883857489522876"
+      ],
+      "created_at": "2026-12-31T03:04:42Z",
+      "updated_at": "2026-12-31T03:04:42Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/held-out-recomputation-and-trajectory-review-close-the-submission-only-blind-spot.md"
     }
   ],
   "edges": [
@@ -76880,6 +76946,69 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-scaling-your-observability-for-multi-agent-ai-systems",
+      "target": "every-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-scaling-your-observability-for-multi-agent-ai-systems",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-scaling-your-observability-for-multi-agent-ai-systems",
+      "target": "multi-agent-systems",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-scaling-your-observability-for-multi-agent-ai-systems",
+      "target": "langgraph",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-scaling-your-observability-for-multi-agent-ai-systems",
+      "target": "token-usage",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-scaling-your-observability-for-multi-agent-ai-systems",
+      "target": "tool-output",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "interim-monitoring-across-delegation-hops-rests-on-trace-continuity-and-per-agent",
+      "target": "every-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "interim-monitoring-across-delegation-hops-rests-on-trace-continuity-and-per-agent",
+      "target": "token-usage",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "interim-monitoring-across-delegation-hops-rests-on-trace-continuity-and-per-agent",
+      "target": "agent-cannot",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -80153,6 +80282,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-reward-hacking-benchmark-measuring-exploits-in-llm-agents-with-tool-use",
       "target": "raw-reward-hacking-benchmark-measuring-exploits-in-llm-agents-with-tool-use"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-reward-hacking-challenges-oversight-of-autonomous-research-agents",
+      "target": "raw-reward-hacking-challenges-oversight-of-autonomous-research-agents"
     },
     {
       "type": "SUMMARIZES",
@@ -86907,6 +87041,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "held-out-recomputation-and-trajectory-review-close-the-submission-only-blind-spot",
+      "target": "notes-on-reward-hacking-challenges-oversight-of-autonomous-research-agents"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "held-out-recomputation-and-trajectory-review-close-the-submission-only-blind-spot",
+      "target": "a-checkable-goal-does-not-stop-an-agent-from-hacking-the-evaluator"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "held-out-selection-gates-self-edited-skills-and-keeps-gains-honest",
       "target": "notes-on-skillopt"
     },
@@ -92604,64 +92748,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-scaling-your-observability-for-multi-agent-ai-systems",
-      "target": "every-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-scaling-your-observability-for-multi-agent-ai-systems",
-      "target": "context-window",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-scaling-your-observability-for-multi-agent-ai-systems",
-      "target": "multi-agent-systems",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-scaling-your-observability-for-multi-agent-ai-systems",
-      "target": "langgraph",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-scaling-your-observability-for-multi-agent-ai-systems",
-      "target": "token-usage",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-scaling-your-observability-for-multi-agent-ai-systems",
-      "target": "tool-output",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "interim-monitoring-across-delegation-hops-rests-on-trace-continuity-and-per-agent",
-      "target": "every-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "interim-monitoring-across-delegation-hops-rests-on-trace-continuity-and-per-agent",
-      "target": "token-usage",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "interim-monitoring-across-delegation-hops-rests-on-trace-continuity-and-per-agent",
-      "target": "agent-cannot",
+      "source": "held-out-recomputation-and-trajectory-review-close-the-submission-only-blind-spot",
+      "target": "prompt-injection",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

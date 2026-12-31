@@ -883,6 +883,7 @@
 - [[span-level-output-validation-turns-silent-failures-into-visible-anomalies|Span-level output validation turns silent failures into visible anomalies]]
 - [[evidence-receipts-and-independent-checks-turn-false-done-into-an-observable-event|Evidence receipts and independent checks turn false done into an observable event]]
 - [[interim-monitoring-across-delegation-hops-rests-on-trace-continuity-and-per-agent|Interim monitoring across delegation hops rests on trace continuity and per-agent attribution]]
+- [[held-out-recomputation-and-trajectory-review-close-the-submission-only-blind-spot|Held-out recomputation and trajectory review close the submission-only blind spot]]
 
 ## Open questions
 

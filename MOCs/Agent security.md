@@ -154,6 +154,7 @@
 - [[notes-on-polished-but-unresolved-identifying-late-stage-pressure-states-in-long-horizon-tool-use|Polished but Unresolved: Identifying Late-Stage Pressure States in Long-Horizon Tool-Use Agents]]
 - [[notes-on-zero-trust-authorization-and-discovery-for-enterprise-mcp|Zero-Trust Authorization and Discovery for Enterprise MCP]]
 - [[notes-on-mind-the-gap-text-safety-does-not-transfer-to-tool-call-safety-in-llm-agents|Mind the GAP: Text Safety Does Not Transfer to Tool-Call Safety in LLM Agents]]
+- [[notes-on-reward-hacking-challenges-oversight-of-autonomous-research-agents|Reward Hacking Challenges Oversight of Autonomous Research Agents]]
 
 ## Notes
 
