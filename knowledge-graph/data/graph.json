@@ -49846,6 +49846,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/window-horizons-and-a-frozen-baseline-govern-production-drift-gates.md"
+    },
+    {
+      "id": "raw-ai-agent-failure-patterns-a-field-guide-papaya",
+      "type": "RawArticle",
+      "label": "AI Agent Failure Patterns: A Field Guide | Papaya",
+      "title": "AI Agent Failure Patterns: A Field Guide | Papaya",
+      "url": "https://papaya.fyi/articles/ai-agent-failure-patterns",
+      "hash_sha256": "8f94797479b026d1",
+      "fetched_at": "2026-12-31T01:00:57Z",
+      "fetch_status": "ok",
+      "domain": "papaya.fyi",
+      "path": "raw/ai-agent-failure-patterns-a-field-guide-papaya.md",
+      "created_at": "2026-12-31T01:06:27Z"
+    },
+    {
+      "id": "notes-on-ai-agent-failure-patterns-a-field-guide-papaya",
+      "type": "SourceNote",
+      "label": "Notes on: AI Agent Failure Patterns: A Field Guide | Papaya",
+      "title": "Notes on: AI Agent Failure Patterns: A Field Guide | Papaya",
+      "raw": "ai-agent-failure-patterns-a-field-guide-papaya",
+      "url": "https://papaya.fyi/articles/ai-agent-failure-patterns",
+      "created_at": "2026-12-31T01:01:11Z",
+      "updated_at": "2026-12-31T01:01:11Z",
+      "path": "source-notes/notes-on-ai-agent-failure-patterns-a-field-guide-papaya.md"
+    },
+    {
+      "id": "failure-patterns-only-separate-fatal-from-non-fatal-when-measured-per-business-use-case",
+      "type": "EvergreenNote",
+      "label": "Failure patterns only separate fatal from non-fatal when measured per business use case",
+      "title": "Failure patterns only separate fatal from non-fatal when measured per business use case",
+      "slug": "failure-patterns-only-separate-fatal-from-non-fatal-when-measured-per-business-use-case",
+      "inputs": [
+        "notes-on-ai-agent-failure-patterns-a-field-guide-papaya",
+        "pass-rate-over-seeds-is-noise-until-failures-are-grouped-by-cause"
+      ],
+      "provenance_urls": [
+        "https://papaya.fyi/articles/ai-agent-failure-patterns",
+        "https://huggingface.co/blog/ibm-research/itbenchandmast",
+        "https://agentswarms.fyi/blog/multi-agent-simulation-testing-agentic-workflows-sandbox",
+        "https://en.wikipedia.org/wiki/Multi-agent_system",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2026-12-31T01:05:16Z",
+      "updated_at": "2026-12-31T01:05:16Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/failure-patterns-only-separate-fatal-from-non-fatal-when-measured-per-business-use-case.md"
     }
   ],
   "edges": [
@@ -77112,6 +77160,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-ai-agent-failure-patterns-a-field-guide-papaya",
+      "target": "raw-ai-agent-failure-patterns-a-field-guide-papaya"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-ai-agent-goals-how-to-define-and-test-success",
       "target": "raw-ai-agent-goals-how-to-define-and-test-success"
     },
@@ -85649,6 +85702,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "failure-patterns-only-separate-fatal-from-non-fatal-when-measured-per-business-use-case",
+      "target": "notes-on-ai-agent-failure-patterns-a-field-guide-papaya"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "failure-patterns-only-separate-fatal-from-non-fatal-when-measured-per-business-use-case",
+      "target": "pass-rate-over-seeds-is-noise-until-failures-are-grouped-by-cause"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "failure-space-signals-beat-confidence-only-sampling-for-human-annotation-budgets",
       "target": "notes-on-human-anchored-factuality-evaluation-with-strategic-annotation"
     },
@@ -92432,6 +92495,41 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-agent-failure-patterns-a-field-guide-papaya",
+      "target": "agent-traces",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-agent-failure-patterns-a-field-guide-papaya",
+      "target": "agent-reads",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-agent-failure-patterns-a-field-guide-papaya",
+      "target": "tool-errors",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-agent-failure-patterns-a-field-guide-papaya",
+      "target": "wrong-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-agent-failure-patterns-a-field-guide-papaya",
+      "target": "context-bloat",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }

@@ -125,6 +125,7 @@
 - [[notes-on-masprism-lightweight-failure-attribution-for-multi-agent-systems-using-prefill-stage|MASPrism: Lightweight Failure Attribution for Multi-Agent Systems Using Prefill-Stage Signals]]
 - [[notes-on-diagnosing-and-mitigating-context-rot-in-long-horizon-search|Diagnosing and Mitigating Context Rot in Long-horizon Search]]
 - [[notes-on-task-ambiguity-in-humans-and-language-models|Task Ambiguity in Humans and Language Models]]
+- [[notes-on-ai-agent-failure-patterns-a-field-guide-papaya|AI Agent Failure Patterns: A Field Guide | Papaya]]
 
 ## Notes
 
@@ -206,6 +207,7 @@
 - [[request-path-policy-turns-encrypted-traces-into-an-auditable-boundary|Request-path policy turns encrypted traces into an auditable boundary]]
 - [[inconclusive-failure-rate-extends-the-focused-vs-full-gap-to-multi-turn-trajectories|Inconclusive-failure rate extends the focused-vs-full gap to multi-turn trajectories]]
 - [[task-ambiguity-is-answered-with-in-context-examples-not-negative-space-specs-alone|Task ambiguity is answered with in-context examples, not negative-space specs alone]]
+- [[failure-patterns-only-separate-fatal-from-non-fatal-when-measured-per-business-use-case|Failure patterns only separate fatal from non-fatal when measured per business use case]]
 
 ## Open questions
 
