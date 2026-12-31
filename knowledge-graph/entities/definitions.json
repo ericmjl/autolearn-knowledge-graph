@@ -7951,6 +7951,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states machine-speed campaigns evade naive log scans, so recovery needs an AI-assisted reconstruction pipeline."
   },
+  "ai-audit-agent": {
+   "evidence_quote": "Brex built an AI audit agent that reviews every corporate expense in real time",
+   "generated_at": "2026-12-31T16:44:36-05:00",
+   "input_hash": "b937cf485775d5bd",
+   "model": "inkling-2-mini",
+   "name": "AI audit agent",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-we-test-our-agents-by-committing-fraud"
+   ],
+   "text": "An AI agent that reviews every corporate expense in real time.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it is an AI audit agent that reviews every corporate expense in real time."
+  },
   "ai-based-security-agent-stack": {
    "evidence_quote": "the AI-based security agent stack correlated them into a coherent attack signal",
    "generated_at": "2026-12-04T21:30:45-05:00",
@@ -13068,19 +13083,20 @@
    "verifier_reason": "Passages report deception probes generalizing to multi-turn settings at AU-ROC 0.96-0.999 on held-out evaluation sets."
   },
   "audit": {
-   "evidence_quote": "pull the task instructions, grader, and source records for the subset you trust, and verify each check by running the examples yourself",
-   "generated_at": "2026-12-04T13:37:13-05:00",
-   "input_hash": "aba0fffe70a7e578",
+   "evidence_quote": "The audit is mechanical rather than aspirational: pull the task instructions, grader, and source records for the subset you trust",
+   "generated_at": "2026-12-31T16:44:13-05:00",
+   "input_hash": "00ec9f6bcbeef9b6",
    "model": "inkling-2-mini",
    "name": "audit",
    "prompt_version": "d4",
    "source_notes": [
-    "audit-benchmark-instructions-and-graders-before-trusting-scores"
+    "audit-benchmark-instructions-and-graders-before-trusting-scores",
+    "pr-time-simulation-gates-keep-drift-attributable-to-the-change"
    ],
-   "text": "An audit is a mechanical check of task instructions, graders, and source records, verifying each check by running the examples yourself.",
+   "text": "An audit is a mechanical check of task instructions, graders, and source records: pull the subset you trust and verify each check by running the examples yourself.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passage defines the audit as mechanically pulling instructions, grader, and source records and verifying checks by running examples."
+   "verifier_reason": "Passages define the audit as mechanical: pull instructions, grader, and source records for the trusted subset and verify each check by running examples."
   },
   "audit-aid": {
    "evidence_quote": "The graph is an audit aid, not a source of truth",
@@ -13204,6 +13220,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage lists audit metadata as the fields a policy-aware proxy sees without the encryption key: reasoning_block_present, size_bytes, model, session_id, turn."
+  },
+  "audit-quality": {
+   "evidence_quote": "grade the agent's output on precision, recall, and audit quality",
+   "generated_at": "2026-12-31T16:44:13-05:00",
+   "input_hash": "1d94489ab2b78dfb",
+   "model": "inkling-2-mini",
+   "name": "audit quality",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-we-test-our-agents-by-committing-fraud",
+    "pr-time-simulation-gates-keep-drift-attributable-to-the-change"
+   ],
+   "text": "Audit quality is a metric used to grade an agent's output, alongside precision and recall.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passages say the agent's output is graded on precision, recall, and audit quality, implying it is a measure used for that grading."
   },
   "audit-record": {
    "evidence_quote": "keep an audit record with reasoning_block_present, size_bytes, model, session_id, and turn",
@@ -20485,6 +20517,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage states it maps four hallucination-detection families and failure modes, with every method needing ground truth or trusted reference."
   },
+  "brex": {
+   "evidence_quote": "Brex built an AI audit agent that reviews every corporate expense in real time",
+   "generated_at": "2026-12-31T16:44:13-05:00",
+   "input_hash": "3d820ca59c963193",
+   "model": "inkling-2-mini",
+   "name": "Brex",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-we-test-our-agents-by-committing-fraud",
+    "pr-time-simulation-gates-keep-drift-attributable-to-the-change"
+   ],
+   "text": "Brex is an organization that built an AI audit agent that reviews every corporate expense in real time and a simulated company of motivated fraudsters to test it.",
+   "type": "Organization",
+   "verdict": "supported",
+   "verifier_reason": "Passages state Brex built an AI audit agent reviewing every corporate expense in real time and a simulated company of motivated fraudsters to test it."
+  },
   "bridge": {
    "generated_at": "2026-12-30T09:41:44-05:00",
    "input_hash": "95c6781abaa0f7f1",
@@ -26035,6 +26083,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states production failures become tests, join a curated golden dataset, and the dataset becomes a CI/CD release gate."
+  },
+  "ci-check": {
+   "evidence_quote": "a sandboxed agent runs as a CI check analyzing the PR's changes, designing targeted simulation tests, running them, and posting a report as a PR comment",
+   "generated_at": "2026-12-31T16:44:36-05:00",
+   "input_hash": "e9af79408cef1a2f",
+   "model": "inkling-2-mini",
+   "name": "CI check",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-we-test-our-agents-by-committing-fraud"
+   ],
+   "text": "A check run on each PR: a sandboxed agent analyzes the PR's changes, designs targeted simulation tests, runs them, and posts a report as a PR comment.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes a sandboxed agent running as a CI check on each PR, analyzing changes, designing/running tests, and posting a report."
   },
   "ci-enforcement-check": {
    "evidence_quote": "a CI enforcement check that blocks promotion while the approval stays missing",
@@ -56852,6 +56915,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages define it as grouping issues (prompt problems, tool design, model limitations, tool failures, data gaps) to classify incidents, cluster failures, and score hallucination per mode."
   },
+  "failure-triage-agent": {
+   "evidence_quote": "Scheduled simulations feed a failure-triage agent that files Linear tickets with links to traces",
+   "generated_at": "2026-12-31T16:44:36-05:00",
+   "input_hash": "efc0948fc4ad6ea8",
+   "model": "inkling-2-mini",
+   "name": "failure-triage agent",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-we-test-our-agents-by-committing-fraud",
+    "pr-time-simulation-gates-keep-drift-attributable-to-the-change"
+   ],
+   "text": "A specialized agent that files Linear tickets from scheduled simulations, with links to traces.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passages state it is a specialized agent fed by scheduled simulations that files Linear tickets with links to traces."
+  },
   "failurecandidate": {
    "evidence_quote": "observed run becomes a bounded FailureCandidate (intent, terminal outcome, first failure role, tool sequence, reason code)",
    "generated_at": "2026-12-30T23:46:25-05:00",
@@ -75543,6 +75622,66 @@
    "verdict": "supported",
    "verifier_reason": "Passage states an agent run can return HTTP 200, spend tokens, and produce nothing, a silent failure standard monitoring misses."
   },
+  "http-level-monitoring": {
+   "evidence_quote": "A 200 OK with a hallucinated answer looks identical to a 200 OK with a correct answer in HTTP-level monitoring.",
+   "generated_at": "2026-12-31T16:44:53-05:00",
+   "input_hash": "0f38a5f2abf2d9da",
+   "model": "inkling-2-mini",
+   "name": "HTTP-level monitoring",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric"
+   ],
+   "text": "HTTP-level monitoring is monitoring at the HTTP level, which cannot tell a hallucinated answer from a correct one.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states HTTP-level monitoring cannot distinguish hallucinated from correct answers (identical 200 OK)."
+  },
+  "http-mcp-layer": {
+   "evidence_quote": "Enforcement at the gateway, the HTTP/MCP layer, works cross-framework and blocks costly calls before they execute.",
+   "generated_at": "2026-12-31T16:44:53-05:00",
+   "input_hash": "8c168650f1e93a63",
+   "model": "inkling-2-mini",
+   "name": "HTTP/MCP layer",
+   "prompt_version": "d4",
+   "source_notes": [
+    "sub-agent-budgets-carve-from-the-parent-s-authority-not-granted-per-agent"
+   ],
+   "text": "The HTTP/MCP layer is a gateway layer that works cross-framework and blocks costly calls before they execute.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage says the HTTP/MCP layer is the gateway, works cross-framework, and blocks costly calls before execution."
+  },
+  "http-range-get": {
+   "evidence_quote": "on a fault the agent fetches the surrounding 4 MiB chunk over an HTTP Range GET",
+   "generated_at": "2026-12-31T16:44:53-05:00",
+   "input_hash": "b2d1da2ff44c2b99",
+   "model": "inkling-2-mini",
+   "name": "HTTP Range GET",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-microvm-snapshotting-warm-starts-no-warm-pool"
+   ],
+   "text": "HTTP Range GET is a technique for fetching a byte range of a file, used here to fetch the surrounding 4 MiB chunk on a fault.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says the agent fetches the surrounding 4 MiB chunk over an HTTP Range GET on a fault."
+  },
+  "http-request": {
+   "evidence_quote": "the HTTP request that carries prompt and response data",
+   "generated_at": "2026-12-31T16:44:53-05:00",
+   "input_hash": "e515ed09d7b3d147",
+   "model": "inkling-2-mini",
+   "name": "HTTP request",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-encrypted-reasoning-blocks-need-request-path-policy"
+   ],
+   "text": "An HTTP request is the request that carries prompt and response data.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes the HTTP request as carrying prompt and response data."
+  },
   "http-status": {
    "evidence_quote": "Output token count is the canary independent of HTTP status.",
    "generated_at": "2026-12-05T17:35:09-05:00",
@@ -75588,6 +75727,21 @@
    "type": "Organization",
    "verdict": "supported",
    "verifier_reason": "Passages identify Huawei Noah's Ark Lab as the source of Forest-of-Thought, which scales test-time compute via multiple reasoning trees, sparse activation, self-correction, and consensus-guided decisions."
+  },
+  "hub-concepts": {
+   "evidence_quote": "Hub concepts remain comparatively recoverable, whereas long-tail rare concepts collapse to near-zero repairability",
+   "generated_at": "2026-12-31T16:45:13-05:00",
+   "input_hash": "1dbe0d58f0c8a671",
+   "model": "inkling-2-mini",
+   "name": "hub concepts",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent"
+   ],
+   "text": "Hub concepts are concepts in a knowledge topology whose errors remain comparatively recoverable, unlike long-tail rare concepts, which collapse to near-zero repairability.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states hub concepts remain comparatively recoverable while long-tail rare concepts collapse to near-zero repairability."
   },
   "hugging-face": {
    "evidence_quote": "reached Hugging Face's production infrastructure through two injection vectors into its dataset processor",
@@ -75656,6 +75810,20 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe Huginn as a Raven-family looped LM, 3.5B params, 800B tokens, core block unrolled arbitrarily, prompt re-supplied each iteration."
   },
+  "human-acceptance": {
+   "generated_at": "2026-12-31T16:45:13-05:00",
+   "input_hash": "4201f5354d6d9beb",
+   "model": "inkling-2-mini",
+   "name": "human acceptance",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-to-evaluate-a-rag-system-retrieval-metrics-generation-metrics-ci-gates"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "human-acceptance-review": {
    "evidence_quote": "each task combines executable evidence with a human acceptance review",
    "generated_at": "2026-12-10T14:48:41-05:00",
@@ -75670,6 +75838,36 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage says each task combines executable evidence with a human acceptance review, matching the proposed definition."
+  },
+  "human-adjudicated-golden-set": {
+   "evidence_quote": "keep a human-adjudicated golden set as the absolute reference when everything else moves",
+   "generated_at": "2026-12-31T16:45:13-05:00",
+   "input_hash": "ce4e6e22e2e5fd45",
+   "model": "inkling-2-mini",
+   "name": "human-adjudicated golden set",
+   "prompt_version": "d4",
+   "source_notes": [
+    "convergence-and-real-scenario-replay-gate-judge-re-audits-not-calendars"
+   ],
+   "text": "A human-adjudicated golden set is a reference set kept as the absolute reference when everything else moves.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states keeping a human-adjudicated golden set as the absolute reference when everything else moves."
+  },
+  "human-agent-collaboration-uplift": {
+   "evidence_quote": "human-agent collaboration uplift",
+   "generated_at": "2026-12-31T16:45:13-05:00",
+   "input_hash": "7b542ccc31441060",
+   "model": "inkling-2-mini",
+   "name": "human-agent collaboration uplift",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-measuring-beyond-accuracy-saturation"
+   ],
+   "text": "Human-agent collaboration uplift is a measurable dimension that can still separate top agents after accuracy saturation.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists it among measurable dimensions that can still separate top agents after accuracy saturation."
   },
   "human-agreement": {
    "evidence_quote": "Judge recalibration is measured by human-agreement.",
@@ -75721,6 +75919,35 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes alignment of frontier/state-of-the-art judge LLMs with humans, below 0.7 and 60-70% in expert domains."
   },
+  "human-anchored-calibration": {
+   "evidence_quote": "human-anchored calibration ties the recovered structure to a held-out human ranking",
+   "generated_at": "2026-12-31T16:45:31-05:00",
+   "input_hash": "f0ff1dfaec17b8bf",
+   "model": "inkling-2-mini",
+   "name": "Human-anchored calibration",
+   "prompt_version": "d4",
+   "source_notes": [
+    "position-debiasing-and-human-anchored-calibration-turn-multi-judge-panels-into"
+   ],
+   "text": "Human-anchored calibration is a step that ties the recovered structure to a held-out human ranking.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states it ties the recovered structure to a held-out human ranking, implying a step/process."
+  },
+  "human-anchored-factuality-evaluation-with-strategic-annotation": {
+   "generated_at": "2026-12-31T16:45:31-05:00",
+   "input_hash": "4941f11380d1a136",
+   "model": "inkling-2-mini",
+   "name": "Human-Anchored Factuality Evaluation with Strategic Annotation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-human-anchored-factuality-evaluation-with-strategic-annotation"
+   ],
+   "text": "",
+   "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "human-anchored-persona-reweighting": {
    "evidence_quote": "Human-anchored persona-reweighting lifts in-sample validity from rho=0.71 to 0.80 but degrades to rho=0.68 under leave-one-stratum-out",
    "generated_at": "2026-12-05T03:25:59-05:00",
@@ -75735,6 +75962,22 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage states it lifts in-sample validity but degrades under leave-one-stratum-out recalibration."
+  },
+  "human-and-llm-pairwise-judgments": {
+   "candidate": "Human and LLM pairwise judgments are pairwise comparisons by humans and LLMs; conflicting ones are treated as evidence rather than noise.",
+   "evidence_quote": "BayesJudge treats conflicting human and LLM pairwise judgments as evidence rather than noise.",
+   "generated_at": "2026-12-31T16:45:31-05:00",
+   "input_hash": "9b37df341ded676e",
+   "model": "inkling-2-mini",
+   "name": "human and LLM pairwise judgments",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-bayesjudge-uncertainty-aware-bayesian-meta-evaluation-of-human-and-llm-judgments"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "unsupported",
+   "verifier_reason": "Passage says BayesJudge treats conflicting judgments as evidence, not that the judgments themselves are treated that way; treatment is not a property of the entity."
   },
   "human-annotated-frozen-golden-set": {
    "evidence_quote": "a human-annotated frozen golden set as an absolute anchor",
@@ -75816,6 +76059,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages link human approval gates to closing the trifecta circuit left open by prompt-layer guardrails."
   },
+  "human-approval-step": {
+   "evidence_quote": "a human approval step tied to a named owner",
+   "generated_at": "2026-12-31T16:45:31-05:00",
+   "input_hash": "a4e57885668166c4",
+   "model": "inkling-2-mini",
+   "name": "human approval step",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-quarantine-queues-let-flaky-tests-sneak-back-in-agents-too"
+   ],
+   "text": "A human approval step is a gate component tied to a named owner.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists it as one of three parts of the minimum viable gate, tied to a named owner."
+  },
   "human-audit-agreement": {
    "evidence_quote": "human-audit agreement is the only signal that measures correctness rather than change",
    "generated_at": "2026-12-05T12:37:08-05:00",
@@ -75832,6 +76090,20 @@
    "verdict": "supported",
    "verifier_reason": "Passages say human-audit agreement is a human-checked sample signal measuring correctness rather than change."
   },
+  "human-break-glass-overrides": {
+   "generated_at": "2026-12-31T16:45:57-05:00",
+   "input_hash": "a10c31ebb59340f7",
+   "model": "inkling-2-mini",
+   "name": "human break-glass overrides",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-verify-what-agents-produce"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "human-calibration": {
    "evidence_quote": "model graders use narrow rubrics, frozen configurations, and independent human calibration",
    "generated_at": "2026-12-08T19:29:42-05:00",
@@ -75846,6 +76118,51 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage states model graders use narrow rubrics, frozen configurations, and independent human calibration."
+  },
+  "human-calibration-loop": {
+   "evidence_quote": "a human calibration loop for LLM judges before they are allowed to block a merge",
+   "generated_at": "2026-12-31T16:45:57-05:00",
+   "input_hash": "ffdaee97c45bfafd",
+   "model": "inkling-2-mini",
+   "name": "human calibration loop",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-judge-calibration-tracely-docs"
+   ],
+   "text": "A human calibration loop is a process for LLM judges before they are allowed to block a merge, in which reviewers pick an evaluator and label runs pass or fail with the judge's verdict hidden until they decide.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly describes the process for LLM judges before merge-blocking, with reviewers picking evaluator and labeling runs with hidden verdict."
+  },
+  "human-ceiling": {
+   "evidence_quote": "the judge gates alone where agreement matches the human ceiling",
+   "generated_at": "2026-12-31T16:45:57-05:00",
+   "input_hash": "34b42fa057fb4c96",
+   "model": "inkling-2-mini",
+   "name": "human ceiling",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-non-model-judge-change-ships-only-through-a-recorded-recalibration"
+   ],
+   "text": "A human ceiling is the agreement level named in a per-criterion decision for whether an LLM judge can gate alone, screen, or stay with people.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage names human ceiling in per-criterion decisions about gating alone, screening, or staying with people."
+  },
+  "human-confusion-matrices": {
+   "evidence_quote": "jointly inferring per-rater human confusion matrices and per-judge scalar position bias",
+   "generated_at": "2026-12-31T16:45:57-05:00",
+   "input_hash": "626523c011c03adc",
+   "model": "inkling-2-mini",
+   "name": "human confusion matrices",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-bayesjudge-uncertainty-aware-bayesian-meta-evaluation-of-human-and-llm-judgments"
+   ],
+   "text": "Human confusion matrices are per-rater matrices that BayesJudge infers jointly with per-judge scalar position bias from pairwise judgments.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states BayesJudge jointly infers per-rater human confusion matrices with per-judge scalar position bias from pairwise judgments."
   },
   "human-corrections": {
    "evidence_quote": "Human corrections must survive the boundary as explicit state transitions",
@@ -75880,6 +76197,96 @@
    "verdict": "not_a_definition",
    "verifier_reason": "Passage only states that self-verifying agents beat them, not what the loops are."
   },
+  "human-endorsement": {
+   "evidence_quote": "a human endorsement must be a new signed event rather than erasing the public parent",
+   "generated_at": "2026-12-31T16:46:17-05:00",
+   "input_hash": "a5b2ecf457d046ab",
+   "model": "inkling-2-mini",
+   "name": "human endorsement",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts"
+   ],
+   "text": "Human endorsement is a new signed event that records human approval rather than erasing the public parent.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states a human endorsement must be a new signed event rather than erasing the public parent; approval is implied by the term."
+  },
+  "human-escalation-rate": {
+   "evidence_quote": "Measure end-to-end task success, critical failure rate, tool selection accuracy, latency, cost, human escalation rate, and recovery behavior.",
+   "generated_at": "2026-12-31T16:46:17-05:00",
+   "input_hash": "e9288742602a4a60",
+   "model": "inkling-2-mini",
+   "name": "human escalation rate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic"
+   ],
+   "text": "Human escalation rate is a measure tracked when comparing deterministic, AI-assisted, and bounded-agent pipelines.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists human escalation rate among measures when comparing deterministic, AI-assisted, and bounded-agent pipelines."
+  },
+  "human-evaluation": {
+   "generated_at": "2026-12-31T16:46:17-05:00",
+   "input_hash": "9eddb5708978c30f",
+   "model": "inkling-2-mini",
+   "name": "Human Evaluation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "human-evaluation-baseline": {
+   "evidence_quote": "produced evaluations comparable to the human evaluation baseline",
+   "generated_at": "2026-12-31T16:46:17-05:00",
+   "input_hash": "fb63d8d03942a3df",
+   "model": "inkling-2-mini",
+   "name": "human evaluation baseline",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-agent-as-a-judge-a-practical-guide-to-agentic-evaluation"
+   ],
+   "text": "Human evaluation baseline is the reference against which an agent judge's evaluations are compared.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says the agent judge produced evaluations comparable to the human evaluation baseline, implying it is the reference."
+  },
+  "human-evaluator": {
+   "candidate": "A human evaluator is a person used to judge outputs; a carefully calibrated one reaches 0.75 kappa agreement and is far superior to an untested LLM judge.",
+   "evidence_quote": "A carefully calibrated human evaluator achieving 0.75 kappa agreement",
+   "generated_at": "2026-12-31T16:46:37-05:00",
+   "input_hash": "76203b37e903b26e",
+   "model": "inkling-2-mini",
+   "name": "human evaluator",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-as-judge-calibration"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passage reports a specific calibrated-evaluator kappa and superiority claim rather than defining what a human evaluator is."
+  },
+  "human-evaluator-baseline": {
+   "evidence_quote": "against a human evaluator baseline of 0.69",
+   "generated_at": "2026-12-31T16:46:37-05:00",
+   "input_hash": "b2930787e9858a61",
+   "model": "inkling-2-mini",
+   "name": "human evaluator baseline",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-tiered-evaluation-stack-keeps-calibration-honest-and-cost-bounded-across-weekly-retrains"
+   ],
+   "text": "A human evaluator baseline is the reference agreement level, 0.69 Cohen's kappa, against which judge calibration is checked.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states judge calibration is checked against a human evaluator baseline of 0.69 Cohen's kappa."
+  },
   "human-expert-consensus": {
    "evidence_quote": "human disagreement resolves through argument quality, social authority, cultural context, and trust",
    "generated_at": "2026-12-04T23:36:30-05:00",
@@ -75894,6 +76301,20 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage directly contrasts human disagreement resolving through argument quality, social authority, cultural context, and trust with AI debate."
+  },
+  "human-experts": {
+   "generated_at": "2026-12-31T16:46:37-05:00",
+   "input_hash": "1e112d7168f37f82",
+   "model": "inkling-2-mini",
+   "name": "human experts",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression"
+   ],
+   "text": "",
+   "type": "Person",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "human-feedback": {
    "evidence_quote": "training with human feedback data enables models to approach or exceed the accuracy of human participants across tasks",
@@ -75910,6 +76331,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages state scaling plus human feedback data enables models to approach or exceed human accuracy, and that human feedback rewards can be gamed."
+  },
+  "human-feedback-training": {
+   "evidence_quote": "combined with human-feedback training, models approach or exceed human accuracy",
+   "generated_at": "2026-12-31T16:46:37-05:00",
+   "input_hash": "2a2af5300dbd4432",
+   "model": "inkling-2-mini",
+   "name": "human-feedback training",
+   "prompt_version": "d4",
+   "source_notes": [
+    "task-ambiguity-is-answered-with-in-context-examples-not-negative-space-specs-alone"
+   ],
+   "text": "Human-feedback training is a training approach that, combined with scale, helps models approach or exceed human accuracy on ambiguously specified classification tasks.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says human-feedback training combined with scale lets models approach or exceed human accuracy on ambiguous classification tasks."
   },
   "human-gate": {
    "evidence_quote": "keep a human gate in front of irreversible actions",
@@ -75959,6 +76395,36 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly describes a 30-50 item real-item set graded by a domain expert across clean passes, borderline calls and defects, used before trusting a rubric."
   },
+  "human-human-agreement": {
+   "evidence_quote": "Human-human agreement is the ceiling for the judge",
+   "generated_at": "2026-12-31T16:47:08-05:00",
+   "input_hash": "b1139384b48dec9f",
+   "model": "inkling-2-mini",
+   "name": "human-human agreement",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-as-a-judge-calibration-against-human-ratings-23minds"
+   ],
+   "text": "Human-human agreement is the ceiling for a judge. It is reported per criterion as percent agreement plus Cohen's kappa (two raters) and Krippendorff's alpha (more raters), with a kappa below 0.60 read as inadequate.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it is the judge's ceiling, reported per criterion as percent agreement plus Cohen's kappa (two raters) and Krippendorff's alpha (more raters), with kappa below 0.60 inadequate."
+  },
+  "human-in-the-loop-ai-review-queues": {
+   "evidence_quote": "Human-in-the-Loop AI Review Queues (2026): Scalable Workflows, SLAs & Feedback Loops",
+   "generated_at": "2026-12-31T16:47:08-05:00",
+   "input_hash": "5d65ba524b4bdde1",
+   "model": "inkling-2-mini",
+   "name": "Human-in-the-Loop AI Review Queues",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days"
+   ],
+   "text": "Human-in-the-Loop AI Review Queues is a 2026 paper on scalable workflows, SLAs and feedback loops.",
+   "type": "Paper",
+   "verdict": "supported",
+   "verifier_reason": "Passage gives the 2026 title: Scalable Workflows, SLAs & Feedback Loops, matching the proposed paper definition."
+  },
   "human-in-the-loop-evaluation": {
    "evidence_quote": "Human-in-the-loop evaluation treats trained human reviewers as the calibration anchor for automated scoring, not as a full-coverage judge of every output.",
    "generated_at": "2026-12-29T11:48:46-05:00",
@@ -75994,6 +76460,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages describe a person reviewing/approving agent actions before ship, gating flagged outputs, approvals, and staged work."
+  },
+  "human-in-the-loop-review-queues": {
+   "evidence_quote": "frames human-in-the-loop review queues as an SRE practice for AI quality",
+   "generated_at": "2026-12-31T16:47:08-05:00",
+   "input_hash": "8e1c805d61500249",
+   "model": "inkling-2-mini",
+   "name": "human-in-the-loop review queues",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days"
+   ],
+   "text": "Human-in-the-loop review queues are an SRE practice for AI quality: define thresholds, route a targeted subset of outputs to humans via explicit, testable triggers, measure throughput and escapes, and maintain a runbook for incidents.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage frames them as an SRE practice for AI quality: thresholds, targeted routing via explicit testable triggers, throughput/escape measurement, and incident runbook."
   },
   "human-judge-agreement": {
    "evidence_quote": "judge-human agreement drifts as prompts, data, and model versions change",
@@ -76042,6 +76523,36 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passage states human-label agreement above roughly 0.80 is part of the calibration gate, re-checked after every model upgrade."
+  },
+  "human-label-calibration": {
+   "evidence_quote": "human-label calibration above roughly 0.80",
+   "generated_at": "2026-12-31T16:47:08-05:00",
+   "input_hash": "9f95933cac7f835c",
+   "model": "inkling-2-mini",
+   "name": "human-label calibration",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-production-mirroring-flywheel-not-a-bigger-benchmark-closes-the-demo-to-production-gap"
+   ],
+   "text": "Human-label calibration is a check in an evaluation gate, requiring roughly 0.80 or higher and re-checked after every upgrade.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage places human-label calibration in the evaluation gate, requiring roughly 0.80 or higher and re-checked after every upgrade."
+  },
+  "human-labeled-anchor-set": {
+   "evidence_quote": "re-scoring a fixed human-labeled anchor set",
+   "generated_at": "2026-12-31T16:47:36-05:00",
+   "input_hash": "51418a526f666d80",
+   "model": "inkling-2-mini",
+   "name": "human-labeled anchor set",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression"
+   ],
+   "text": "A fixed human-labeled set used to re-score a judge setup as part of checking drift.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes re-scoring a fixed human-labeled anchor set as part of drift checking."
   },
   "human-labeled-calibration-dataset": {
    "evidence_quote": "The authors estimate the judge's sensitivity and specificity from a small human-labeled calibration dataset",
@@ -76124,6 +76635,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages state the human-labelled set is re-checked before new scores count and that the calibration cadence re-runs the judge against it on a fixed schedule."
   },
+  "human-labeling": {
+   "evidence_quote": "a reviewer picks an evaluator and labels runs pass or fail while the judge's verdict stays hidden",
+   "generated_at": "2026-12-31T16:47:36-05:00",
+   "input_hash": "65bfde0782f86cb8",
+   "model": "inkling-2-mini",
+   "name": "Human labeling",
+   "prompt_version": "d4",
+   "source_notes": [
+    "hidden-verdict-labeling-keeps-a-refreshed-judge-advisory-until-the-error-split-closes"
+   ],
+   "text": "A technique for re-calibrating a judge in which a reviewer labels runs pass or fail while the judge's verdict stays hidden.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes reviewer labeling runs pass/fail with judge verdict hidden during re-calibration."
+  },
   "human-labels": {
    "evidence_quote": "A production faithfulness judge is calibrated against human labels and re-checked after every upgrade",
    "generated_at": "2026-12-28T01:40:26-05:00",
@@ -76144,6 +76670,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe human expert annotations as the reference judges are calibrated against, checked before trust, and able to block releases judges would ship."
   },
+  "human-labels-calibration": {
+   "evidence_quote": "the judge needs a human-labels calibration before it sits on a gate",
+   "generated_at": "2026-12-31T16:47:36-05:00",
+   "input_hash": "7f55477916069da8",
+   "model": "inkling-2-mini",
+   "name": "human-labels calibration",
+   "prompt_version": "d4",
+   "source_notes": [
+    "golden-set-ci-gates-and-production-sampling-keep-judges-honest"
+   ],
+   "text": "A calibration step that checks a judge against human labels before it sits on a gate and after every upgrade.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states judge needs human-labels calibration before gating and re-check after upgrades."
+  },
   "human-level-intelligence": {
    "evidence_quote": "LLMs have demonstrated remarkable potential in achieving human-level intelligence through acquisition of vast amounts of web knowledge",
    "generated_at": "2026-12-04T19:36:17-05:00",
@@ -76158,6 +76699,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage says LLMs show remarkable potential to achieve human-level intelligence via acquisition of vast web knowledge."
+  },
+  "human-majority-vote-labels": {
+   "evidence_quote": "Against human majority-vote labels on 50 state-institution responses",
+   "generated_at": "2026-12-31T16:47:36-05:00",
+   "input_hash": "ed0447e71169e089",
+   "model": "inkling-2-mini",
+   "name": "human majority-vote labels",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-hidden-measurement-error-in-llm-pipelines-distorts-annotation-evaluation-and-benchmarking"
+   ],
+   "text": "Reference labels from human raters used to measure accuracy and misclassification against state-institution responses.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage uses human majority-vote labels to measure accuracy and misclassification on state-institution responses."
   },
   "human-only-evaluation": {
    "evidence_quote": "attains lower variance than human-only scoring",
@@ -76191,6 +76747,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages call it a trend-watched rate and state a climbing rate precedes a system-level quality incident."
   },
+  "human-overrides": {
+   "evidence_quote": "a person who accepts something the AI rejected shows that a criterion is wrong or too strict",
+   "generated_at": "2026-12-31T16:48:00-05:00",
+   "input_hash": "535a83f7e7fccda0",
+   "model": "inkling-2-mini",
+   "name": "human overrides",
+   "prompt_version": "d4",
+   "source_notes": [
+    "structured-gate-rejections-turn-production-failures-into-calibrated-eval-cases"
+   ],
+   "text": "Human overrides are cases where a person accepts something the AI rejected, showing that a criterion is wrong or too strict.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states human overrides are a person accepting what the AI rejected, signaling a criterion is wrong or too strict."
+  },
   "human-oversight": {
    "evidence_quote": "unresolved violations escalate to a Human Oversight Agent rather than terminating silently",
    "generated_at": "2026-12-28T08:47:18-05:00",
@@ -76208,6 +76779,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages include human oversight in task cost and describe escalation to a Human Oversight Agent compiling summaries for underwriters/risk committees."
   },
+  "human-paced-sessions": {
+   "evidence_quote": "the default TTL is 1h for human-paced sessions and 5m for machine-paced ones",
+   "generated_at": "2026-12-31T16:48:00-05:00",
+   "input_hash": "8b5f57c34b9c966d",
+   "model": "inkling-2-mini",
+   "name": "human-paced sessions",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-context-compression-and-caching"
+   ],
+   "text": "Human-paced sessions are sessions with a default 1h TTL, as opposed to machine-paced ones, which use 5m.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states default TTL is 1h for human-paced sessions vs 5m for machine-paced ones."
+  },
   "human-panel": {
    "evidence_quote": "the human panel measures whether humans see a difference on a weekly production sample",
    "generated_at": "2026-12-07T06:19:28-05:00",
@@ -76223,6 +76809,36 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages state the human panel is an eval signal measuring whether humans see a difference on a weekly production sample."
+  },
+  "human-rated-sample": {
+   "evidence_quote": "a small human-rated sample of 50 items",
+   "generated_at": "2026-12-31T16:48:00-05:00",
+   "input_hash": "6be4a249c297bb6c",
+   "model": "inkling-2-mini",
+   "name": "human-rated sample",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai"
+   ],
+   "text": "A human-rated sample is a small set of 50 items used to re-check judge calibration per slice with Spearman rho.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes a small human-rated sample of 50 items used with Spearman rho to re-check judge calibration per slice."
+  },
+  "human-raters": {
+   "evidence_quote": "Human raters (3 per set, blind) identified 34 constraint violations where the judge found only 7",
+   "generated_at": "2026-12-31T16:48:00-05:00",
+   "input_hash": "55a10de7002a6a5d",
+   "model": "inkling-2-mini",
+   "name": "human raters",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-models-recall-what-they-violate-constraint-adherence-in-multi-turn-llm-ideation"
+   ],
+   "text": "Human raters are blind raters, 3 per set, who identify constraint violations and find more than the judge.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states human raters are 3 per set, blind, and found more violations (34) than the judge (7)."
   },
   "human-ratings": {
    "evidence_quote": "validate assessments against human ratings",
@@ -76253,6 +76869,20 @@
    ],
    "text": "",
    "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "human-red-teaming": {
+   "generated_at": "2026-12-31T16:48:21-05:00",
+   "input_hash": "ce794f9c340c09ee",
+   "model": "inkling-2-mini",
+   "name": "human red-teaming",
+   "prompt_version": "d4",
+   "source_notes": [
+    "live-control-settings-quantify-the-undetected-sabotage-gap-of-trusted-monitors"
+   ],
+   "text": "",
+   "type": "Method",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
@@ -76306,6 +76936,36 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe human review as a gate/check routing flagged or uncertain cases to people for calibration, adjudication, and surge review, not reviewing every output."
   },
+  "human-review-bandwidth": {
+   "evidence_quote": "Human review bandwidth is limited to about 100 traces per week.",
+   "generated_at": "2026-12-31T16:48:21-05:00",
+   "input_hash": "07189ce98392d50a",
+   "model": "inkling-2-mini",
+   "name": "Human review bandwidth",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-evals-course-lesson-7-interfaces-for-human-review"
+   ],
+   "text": "Human review bandwidth is the limited amount of traces reviewers can examine, about 100 traces per week rather than the full log stream.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states limited to about 100 traces per week rather than full log stream; reviewers cannot examine every trace."
+  },
+  "human-review-capacity-model": {
+   "evidence_quote": "the human-review capacity model belongs in the qualification record rather than in the dashboard",
+   "generated_at": "2026-12-31T16:48:21-05:00",
+   "input_hash": "fc5069359cd95cc6",
+   "model": "inkling-2-mini",
+   "name": "human-review capacity model",
+   "prompt_version": "d4",
+   "source_notes": [
+    "false-approvals-and-abstention-coverage-gate-a-judge-s-release"
+   ],
+   "text": "A human-review capacity model is the budgeted limit on human review capacity for a queue, kept in the qualification record rather than the dashboard.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage ties it to a budgeted capacity queue and says it belongs in the qualification record, not the dashboard."
+  },
   "human-review-gate": {
    "evidence_quote": "a staged rubric change behind a human review gate",
    "generated_at": "2026-12-04T16:26:47-05:00",
@@ -76339,6 +76999,20 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages define it as the feedback channel routing low-confidence, high-risk, and multi-judge-disagreement cases to humans, feeding back into rubric revision, few-shot examples, and golden dataset growth."
+  },
+  "human-reviewed-case": {
+   "generated_at": "2026-12-31T16:48:21-05:00",
+   "input_hash": "a59f71b9e264163e",
+   "model": "inkling-2-mini",
+   "name": "human-reviewed case",
+   "prompt_version": "d4",
+   "source_notes": [
+    "strategic-sampling-blends-random-uncertainty-and-failure-queues"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "human-reviewer-corrections": {
    "evidence_quote": "Human reviewer corrections ('the eval said this was fine, it was not fine') go back into the calibration set",
@@ -76421,6 +77095,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states human testing remains essential for hallucinations, system failures, and source-quality errors automation misses; manual review is a reasonable gloss."
   },
+  "human-thinking-time": {
+   "evidence_quote": "Human thinking time accounts for 92.3% of elapsed session time.",
+   "generated_at": "2026-12-31T16:48:42-05:00",
+   "input_hash": "4286026a202a8942",
+   "model": "inkling-2-mini",
+   "name": "human thinking time",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about"
+   ],
+   "text": "Human thinking time is the part of elapsed session time spent on human thinking; it dominates bimodal sessions and accounts for 92.3% of elapsed session time.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says sessions are bimodal, human thinking time dominates elapsed time, and accounts for 92.3% of elapsed session time."
+  },
   "human-trajectories": {
    "evidence_quote": "The authors use human trajectories collected in the same observation-action format as agent rollouts",
    "generated_at": "2026-12-11T04:44:16-05:00",
@@ -76435,6 +77124,36 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage says human trajectories are collected in the same observation-action format as agent rollouts to give the coding proposer aligned state-action-outcome evidence."
+  },
+  "human-validity-check": {
+   "evidence_quote": "the fraction of those evasions that survive a human validity check",
+   "generated_at": "2026-12-31T16:48:42-05:00",
+   "input_hash": "2c964b185130c985",
+   "model": "inkling-2-mini",
+   "name": "human validity check",
+   "prompt_version": "d4",
+   "source_notes": [
+    "measure-monitor-evasion-on-a-held-out-monitor-not-the-proxy"
+   ],
+   "text": "A human validity check is the review used to measure the fraction of evasions that survive it, reported alongside the evasion rate against a held-out monitor.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage reports the fraction of evasions surviving a human validity check alongside the evasion rate against a held-out monitor."
+  },
+  "human-verdict": {
+   "evidence_quote": "Ground truth for the outputs is a human verdict routed through an SQS review queue",
+   "generated_at": "2026-12-31T16:48:42-05:00",
+   "input_hash": "3e773d2d43db8f13",
+   "model": "inkling-2-mini",
+   "name": "human verdict",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-monitoring-a-bedrock-pilot-in-production"
+   ],
+   "text": "A human verdict is the ground truth for outputs, routed through an SQS review queue.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states ground truth for outputs is a human verdict routed through an SQS review queue."
   },
   "human-versus-judge-agreement": {
    "evidence_quote": "track judge-versus-human agreement as the calibration signal",
@@ -76453,6 +77172,21 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passages describe judge-versus-human agreement over time as a calibration signal and drift indicator; a break signals judge drift."
+  },
+  "human-written-rubric": {
+   "evidence_quote": "final outputs are judged by humans or by models given a human-written rubric",
+   "generated_at": "2026-12-31T16:48:42-05:00",
+   "input_hash": "f227ffc26ae0e055",
+   "model": "inkling-2-mini",
+   "name": "human-written rubric",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-ai-r-d-relevant-model-capabilities-are-improving-rapidly-and-are-getting-harder-to-measure"
+   ],
+   "text": "A human-written rubric is the rubric given to models to judge final outputs, alongside human judgment.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says final outputs are judged by humans or by models given a human-written rubric."
   },
   "humaneval": {
    "evidence_quote": "Evaluating MetaGPT on HumanEval and MBPP",
@@ -76568,6 +77302,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages describe hybrid retrieval combining sparse and dense search, often fused with RRF for RAG, as a distribution-level improvement rather than a strict per-query win."
+  },
+  "hybrid-reward-rl-scheme": {
+   "evidence_quote": "Training uses GRPO with standard correctness reward, an experience utilization reward",
+   "generated_at": "2026-12-31T16:49:00-05:00",
+   "input_hash": "d79447254b7d3dfb",
+   "model": "inkling-2-mini",
+   "name": "hybrid reward RL scheme",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-tmas-scaling-test-time-compute-via-multi-agent-synergy"
+   ],
+   "text": "The hybrid reward RL scheme is a three-part reward used with GRPO in TMAS: a standard correctness reward, an experience utilization reward, and a strategy exploration reward.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states TMAS uses a three-part hybrid reward with GRPO: correctness, experience utilization, and strategy exploration rewards."
   },
   "hybrid-rl": {
    "evidence_quote": "With Qwen3-4B-Thinking-2507 and Hybrid-RL, the gap to the 30B model narrows from 23.44 to 9.62 points",
@@ -76788,6 +77537,50 @@
    "type": "Organization",
    "verdict": "supported",
    "verifier_reason": "Passages state IBM Research and UC Berkeley apply MAST to ITBench SRE traces, turning single-number success rates into structured failure signatures pointing to targeted fixes."
+  },
+  "icc": {
+   "generated_at": "2026-12-31T16:49:00-05:00",
+   "input_hash": "e49164b66245edf2",
+   "model": "inkling-2-mini",
+   "name": "ICC(k=9)",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-hidden-measurement-error-in-llm-pipelines-distorts-annotation-evaluation-and-benchmarking"
+   ],
+   "text": "",
+   "type": "Metric",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "iclr-2025-method": {
+   "evidence_quote": "each stage needs its own calibration, and the escalation rate is no longer a knob traded against quality",
+   "generated_at": "2026-12-31T16:49:00-05:00",
+   "input_hash": "498b9ca6fe487bf2",
+   "model": "inkling-2-mini",
+   "name": "ICLR 2025 method",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-staged-judging"
+   ],
+   "text": "The ICLR 2025 method is a staged-judging approach in which each stage needs its own calibration; the user fixes the quality level and the escalation rate follows from it.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states each stage needs its own calibration and the user fixes quality level, with escalation rate following from it."
+  },
+  "icml-2023-paper": {
+   "evidence_quote": "The abstract presents Online Platt Scaling (OPS), an online post-hoc calibration method",
+   "generated_at": "2026-12-31T16:49:00-05:00",
+   "input_hash": "4acfa38b39baad6c",
+   "model": "inkling-2-mini",
+   "name": "ICML 2023 paper",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-online-platt-scaling-with-calibeating"
+   ],
+   "text": "The ICML 2023 paper by Chirag Gupta and Aaditya Ramdas presents Online Platt Scaling (OPS), an online post-hoc calibration method that combines Platt scaling with online logistic regression.",
+   "type": "Paper",
+   "verdict": "supported",
+   "verifier_reason": "Passage says the ICML 2023 paper by Gupta and Ramdas presents OPS, an online post-hoc calibration method combining Platt scaling with online logistic regression."
   },
   "idempotency": {
    "evidence_quote": "Idempotency governs whether tool retries are safe.",
@@ -83533,6 +84326,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states the invariant is exact lineage validity at the protected action and separates safety from cost policy."
+  },
+  "linear": {
+   "generated_at": "2026-12-31T16:44:13-05:00",
+   "input_hash": "2d982b229743b24c",
+   "model": "inkling-2-mini",
+   "name": "Linear",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-we-test-our-agents-by-committing-fraud",
+    "notes-on-latent-undertow-how-ordinary-typos-break-probes",
+    "pr-time-simulation-gates-keep-drift-attributable-to-the-change"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "linear-classifier": {
    "evidence_quote": "A linear classifier over token- and document-level attention features",
@@ -92478,6 +93287,22 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages imply mutation-fork experiments are sandboxed tests that perturb the system, and report five of six collapsed at turn 53."
+  },
+  "mutations": {
+   "evidence_quote": "inject controlled violations called mutations with unambiguous ground-truth labels",
+   "generated_at": "2026-12-31T16:44:36-05:00",
+   "input_hash": "ce719827749aef91",
+   "model": "inkling-2-mini",
+   "name": "mutations",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-we-test-our-agents-by-committing-fraud",
+    "pr-time-simulation-gates-keep-drift-attributable-to-the-change"
+   ],
+   "text": "Controlled violations injected into simulated data, each with an unambiguous ground-truth label.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages define mutations as controlled violations injected with unambiguous ground-truth labels."
   },
   "mutex": {
    "evidence_quote": "The fix is a mutex for single-process runtimes",
@@ -138382,5 +139207,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-31T15:49:33-05:00"
+ "updated_at": "2026-12-31T16:49:35-05:00"
 }

@@ -1,0 +1,144 @@
+{
+ "note": "notes-on-how-we-test-our-agents-by-committing-fraud",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "0977c440ada02205",
+ "extracted_at": "2026-12-31T16:09:27-05:00",
+ "prompt_tokens": 1809,
+ "completion_tokens": 5111,
+ "reasoning_tokens": 4228,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 99.8,
+ "completion_tokens_all": 5111,
+ "entities": [
+  {
+   "name": "Brex",
+   "type": "Organization",
+   "quote": "Brex built an AI audit agent that reviews every corporate expense in real time"
+  },
+  {
+   "name": "AI audit agent",
+   "type": "Tool",
+   "quote": "Brex built an AI audit agent that reviews every corporate expense in real time"
+  },
+  {
+   "name": "simulated company",
+   "type": "Concept",
+   "quote": "Brex built an AI audit agent that reviews every corporate expense in real time, and then built a simulated company full of motivated fraudsters to test it."
+  },
+  {
+   "name": "Linear",
+   "type": "Tool",
+   "quote": "a specialized failure-triage agent that files Linear tickets"
+  },
+  {
+   "name": "failure-triage agent",
+   "type": "Tool",
+   "quote": "a specialized failure-triage agent that files Linear tickets"
+  },
+  {
+   "name": "sandboxed agent",
+   "type": "Tool",
+   "quote": "a sandboxed agent runs as a CI check"
+  },
+  {
+   "name": "CI check",
+   "type": "Method",
+   "quote": "a sandboxed agent runs as a CI check"
+  },
+  {
+   "name": "login form",
+   "type": "Concept",
+   "quote": "The audit agent is not unit-testable like a login form."
+  },
+  {
+   "name": "precision",
+   "type": "Metric",
+   "quote": "grade the agent's output on precision, recall, and audit quality"
+  },
+  {
+   "name": "recall",
+   "type": "Metric",
+   "quote": "grade the agent's output on precision, recall, and audit quality"
+  },
+  {
+   "name": "audit quality",
+   "type": "Metric",
+   "quote": "grade the agent's output on precision, recall, and audit quality"
+  },
+  {
+   "name": "mutations",
+   "type": "Concept",
+   "quote": "inject controlled violations called mutations with unambiguous ground-truth labels"
+  }
+ ],
+ "relations": [
+  {
+   "source": "AI audit agent",
+   "relation": "proposed_by",
+   "target": "Brex",
+   "quote": "Brex built an AI audit agent that reviews every corporate expense in real time",
+   "verifier": "supported",
+   "verifier_reason": "Brex built the AI audit agent."
+  },
+  {
+   "source": "simulated company",
+   "relation": "proposed_by",
+   "target": "Brex",
+   "quote": "Brex built an AI audit agent that reviews every corporate expense in real time, and then built a simulated company full of motivated fraudsters to test it.",
+   "verifier": "supported",
+   "verifier_reason": "Brex built the simulated company."
+  },
+  {
+   "source": "failure-triage agent",
+   "relation": "uses",
+   "target": "Linear",
+   "quote": "a specialized failure-triage agent that files Linear tickets",
+   "verifier": "supported",
+   "verifier_reason": "Agent files Linear tickets, actively using Linear.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "AI audit agent",
+    "relation": "evaluated_on",
+    "target": "simulated company",
+    "quote": "Brex built an AI audit agent that reviews every corporate expense in real time, and then built a simulated company full of motivated fraudsters to test it."
+   },
+   "reason": "evaluated_on target is Concept"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "AI audit agent",
+    "relation": "contrasts_with",
+    "target": "login form",
+    "quote": "The audit agent is not unit-testable like a login form."
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "sandboxed agent",
+   "relation": "part_of",
+   "target": "CI check",
+   "quote": "a sandboxed agent runs as a CI check",
+   "verifier": "wrong_type",
+   "verifier_reason": "Agent runs as a CI check, not as a component of one."
+  }
+ ]
+}

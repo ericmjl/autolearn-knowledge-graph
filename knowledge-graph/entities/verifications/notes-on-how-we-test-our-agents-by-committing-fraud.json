@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-how-we-test-our-agents-by-committing-fraud",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 953,
+ "completion_tokens": 547,
+ "reasoning_tokens": 399,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 13.4,
+ "completion_tokens_all": 547,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "AI audit agent",
+   "relation": "proposed_by",
+   "target": "Brex",
+   "verdict": "supported",
+   "reason": "Brex built the AI audit agent."
+  },
+  {
+   "id": 1,
+   "source": "simulated company",
+   "relation": "proposed_by",
+   "target": "Brex",
+   "verdict": "supported",
+   "reason": "Brex built the simulated company."
+  },
+  {
+   "id": 2,
+   "source": "failure-triage agent",
+   "relation": "uses",
+   "target": "Linear",
+   "verdict": "supported",
+   "reason": "Agent files Linear tickets, actively using Linear."
+  },
+  {
+   "id": 3,
+   "source": "sandboxed agent",
+   "relation": "part_of",
+   "target": "CI check",
+   "verdict": "wrong_type",
+   "reason": "Agent runs as a CI check, not as a component of one."
+  }
+ ]
+}

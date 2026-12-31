@@ -1,0 +1,131 @@
+{
+ "note": "pr-time-simulation-gates-keep-drift-attributable-to-the-change",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "667fae106bfe868e",
+ "extracted_at": "2026-12-31T16:11:09-05:00",
+ "prompt_tokens": 1375,
+ "completion_tokens": 3781,
+ "reasoning_tokens": 2832,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 198.5,
+ "completion_tokens_all": 15781,
+ "entities": [
+  {
+   "name": "Brex",
+   "type": "Organization",
+   "quote": "Brex runs 90 simulated days on a 500-employee company, 2% flagged as abusers at 5% per-transaction fraud probability, and grades precision, recall, and audit quality."
+  },
+  {
+   "name": "Linear",
+   "type": "Tool",
+   "quote": "Scheduled simulations feed a failure-triage agent that files Linear tickets with links to traces"
+  },
+  {
+   "name": "failure-triage agent",
+   "type": "Concept",
+   "quote": "Scheduled simulations feed a failure-triage agent that files Linear tickets with links to traces"
+  },
+  {
+   "name": "ticket-to-PR agent",
+   "type": "Concept",
+   "quote": "a separate ticket-to-PR agent turns those tickets into reviewed fixes"
+  },
+  {
+   "name": "mutation",
+   "type": "Method",
+   "quote": "The mechanism is mutation."
+  },
+  {
+   "name": "precision",
+   "type": "Metric",
+   "quote": "grades precision, recall, and audit quality"
+  },
+  {
+   "name": "recall",
+   "type": "Metric",
+   "quote": "grades precision, recall, and audit quality"
+  },
+  {
+   "name": "audit quality",
+   "type": "Metric",
+   "quote": "grades precision, recall, and audit quality"
+  },
+  {
+   "name": "calibration set",
+   "type": "Dataset",
+   "quote": "replay a calibration set of 20-30 human-labeled conversations on every component change"
+  },
+  {
+   "name": "per-PR gate",
+   "type": "Concept",
+   "quote": "A pinned simulator plus a per-PR gate keeps drift attributable to the change instead of to the instrument."
+  },
+  {
+   "name": "pinned simulator",
+   "type": "Tool",
+   "quote": "A pinned simulator plus a per-PR gate keeps drift attributable to the change instead of to the instrument."
+  },
+  {
+   "name": "audit agent",
+   "type": "Concept",
+   "quote": "every PR that changes the audit agent triggers a sandboxed CI check"
+  }
+ ],
+ "relations": [
+  {
+   "source": "failure-triage agent",
+   "relation": "uses",
+   "target": "Linear",
+   "quote": "Scheduled simulations feed a failure-triage agent that files Linear tickets with links to traces",
+   "verifier": "supported",
+   "verifier_reason": "Failure-triage agent files Linear tickets, actively using Linear.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "ticket-to-PR agent",
+   "relation": "depends_on",
+   "target": "failure-triage agent",
+   "quote": "Scheduled simulations feed a failure-triage agent that files Linear tickets with links to traces, and a separate ticket-to-PR agent turns those tickets into reviewed fixes",
+   "verifier": "supported",
+   "verifier_reason": "Ticket-to-PR agent turns the failure-triage agent's tickets into fixes."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Brex",
+   "relation": "measured_by",
+   "target": "precision",
+   "quote": "Brex runs 90 simulated days on a 500-employee company, 2% flagged as abusers at 5% per-transaction fraud probability, and grades precision, recall, and audit quality.",
+   "verifier": "co_mention",
+   "verifier_reason": "Brex grades precision; it is not measured by precision."
+  },
+  {
+   "source": "Brex",
+   "relation": "measured_by",
+   "target": "recall",
+   "quote": "Brex runs 90 simulated days on a 500-employee company, 2% flagged as abusers at 5% per-transaction fraud probability, and grades precision, recall, and audit quality.",
+   "verifier": "co_mention",
+   "verifier_reason": "Brex grades recall; it is not measured by recall."
+  },
+  {
+   "source": "Brex",
+   "relation": "measured_by",
+   "target": "audit quality",
+   "quote": "Brex runs 90 simulated days on a 500-employee company, 2% flagged as abusers at 5% per-transaction fraud probability, and grades precision, recall, and audit quality.",
+   "verifier": "co_mention",
+   "verifier_reason": "Brex grades audit quality; it is not measured by it."
+  }
+ ]
+}

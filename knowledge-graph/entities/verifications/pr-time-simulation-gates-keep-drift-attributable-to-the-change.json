@@ -1,0 +1,54 @@
+{
+ "note": "pr-time-simulation-gates-keep-drift-attributable-to-the-change",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1084,
+ "completion_tokens": 1014,
+ "reasoning_tokens": 809,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.8,
+ "completion_tokens_all": 1014,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "failure-triage agent",
+   "relation": "uses",
+   "target": "Linear",
+   "verdict": "supported",
+   "reason": "Failure-triage agent files Linear tickets, actively using Linear."
+  },
+  {
+   "id": 1,
+   "source": "ticket-to-PR agent",
+   "relation": "depends_on",
+   "target": "failure-triage agent",
+   "verdict": "supported",
+   "reason": "Ticket-to-PR agent turns the failure-triage agent's tickets into fixes."
+  },
+  {
+   "id": 2,
+   "source": "Brex",
+   "relation": "measured_by",
+   "target": "precision",
+   "verdict": "co_mention",
+   "reason": "Brex grades precision; it is not measured by precision."
+  },
+  {
+   "id": 3,
+   "source": "Brex",
+   "relation": "measured_by",
+   "target": "recall",
+   "verdict": "co_mention",
+   "reason": "Brex grades recall; it is not measured by recall."
+  },
+  {
+   "id": 4,
+   "source": "Brex",
+   "relation": "measured_by",
+   "target": "audit quality",
+   "verdict": "co_mention",
+   "reason": "Brex grades audit quality; it is not measured by it."
+  }
+ ]
+}

@@ -2853,7 +2853,9 @@
   "audit": {
    "name": "audit",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "audit agent"
+   ],
    "status": "auto"
   },
   "task-instructions": {
@@ -71003,6 +71005,80 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "brex": {
+   "name": "Brex",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ai-audit-agent": {
+   "name": "AI audit agent",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "simulated-company": {
+   "name": "simulated company",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "failure-triage-agent": {
+   "name": "failure-triage agent",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sandboxed-agent": {
+   "name": "sandboxed agent",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ci-check": {
+   "name": "CI check",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "login-form": {
+   "name": "login form",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "audit-quality": {
+   "name": "audit quality",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mutations": {
+   "name": "mutations",
+   "type": "Concept",
+   "aliases": [
+    "mutation"
+   ],
+   "status": "auto"
+  },
+  "ticket-to-pr-agent": {
+   "name": "ticket-to-PR agent",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-pr-gate": {
+   "name": "per-PR gate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pinned-simulator": {
+   "name": "pinned simulator",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -111048,6 +111124,56 @@
    "string": 0.75,
    "cosine": 0.611,
    "note": "notes-on-github-regulusv-agentic-gtheory",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "AI audit agent",
+   "b": "/wiki-audit",
+   "b_id": "wiki-audit",
+   "string": 0.778,
+   "cosine": 0.726,
+   "note": "notes-on-how-we-test-our-agents-by-committing-fraud",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "sandboxed agent",
+   "b": "Sandbox tests",
+   "b_id": "sandbox-tests",
+   "string": 0.762,
+   "cosine": 0.802,
+   "note": "notes-on-how-we-test-our-agents-by-committing-fraud",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "CI check",
+   "b": "ChainCheck",
+   "b_id": "chaincheck",
+   "string": 0.778,
+   "cosine": 0.709,
+   "note": "notes-on-how-we-test-our-agents-by-committing-fraud",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "mutations",
+   "b": "Imitation",
+   "b_id": "imitation",
+   "string": 0.824,
+   "cosine": 0.673,
+   "note": "notes-on-how-we-test-our-agents-by-committing-fraud",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "per-PR gate",
+   "b": "PR gate",
+   "b_id": "pr-gate",
+   "string": 0.778,
+   "cosine": 0.921,
+   "note": "pr-time-simulation-gates-keep-drift-attributable-to-the-change",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

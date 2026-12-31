@@ -9699,7 +9699,7 @@
   "type": "Dataset",
   "quote": "pre-computed ToolBench trajectories are parsed into records",
   "id": "toolbench",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "agent-level-d-study-sizing-moves-the-variance-unit-from-a-call-to-a-trajectory",
@@ -9708,7 +9708,7 @@
   "type": "Method",
   "quote": "fit with a logit-scale GLMM",
   "id": "logit-scale-glmm",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "agent-level-d-study-sizing-moves-the-variance-unit-from-a-call-to-a-trajectory",
@@ -9717,7 +9717,7 @@
   "type": "Method",
   "quote": "a Decision Study forecasts how many tasks, skills, and judges a benchmark needs",
   "id": "decision-study",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "agent-level-d-study-sizing-moves-the-variance-unit-from-a-call-to-a-trajectory",
@@ -9735,7 +9735,7 @@
   "type": "Metric",
   "quote": "output as dependability Phi against number of tasks",
   "id": "dependability-phi",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "agent-level-d-study-sizing-moves-the-variance-unit-from-a-call-to-a-trajectory",
@@ -9744,7 +9744,7 @@
   "type": "Metric",
   "quote": "check the 95% credible intervals on the variance components",
   "id": "95-credible-intervals",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "agent-level-d-study-sizing-moves-the-variance-unit-from-a-call-to-a-trajectory",
@@ -9753,7 +9753,7 @@
   "type": "Method",
   "quote": "where a crossed-random-effects model splits one score",
   "id": "crossed-random-effects-model",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "agent-level-d-study-sizing-moves-the-variance-unit-from-a-call-to-a-trajectory",
@@ -9762,7 +9762,7 @@
   "type": "Tool",
   "quote": "In the agentic-gtheory source",
   "id": "agentic-gtheory",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "agent-level-d-study-sizing-moves-the-variance-unit-from-a-call-to-a-trajectory",
@@ -9771,7 +9771,7 @@
   "type": "Concept",
   "quote": "the variance components are Model, Task, Skill, and Judge facets",
   "id": "variance-components",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "agent-observability-is-a-lifecycle-not-a-dashboard",
@@ -83760,7 +83760,7 @@
   "type": "Concept",
   "quote": "The agentic-gtheory repo decomposes agent benchmark score variance using Generalizability Theory",
   "id": "generalizability-theory",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-regulusv-agentic-gtheory",
@@ -83787,7 +83787,7 @@
   "type": "Method",
   "quote": "The GLMM reads variance components on the logit scale",
   "id": "glmm",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-regulusv-agentic-gtheory",
@@ -83796,7 +83796,7 @@
   "type": "Method",
   "quote": "ANOVA-EMS is an outcome-as-continuous baseline the paper critiques",
   "id": "anova-ems",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-regulusv-agentic-gtheory",
@@ -83805,7 +83805,7 @@
   "type": "Method",
   "quote": "NUTS sampling dominates the runtime",
   "id": "nuts",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-regulusv-agentic-gtheory",
@@ -83823,7 +83823,7 @@
   "type": "Tool",
   "quote": "scripts/run_all.sh reproduces the full pipeline end-to-end on synthetic data",
   "id": "scripts-run_all.sh",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-regulusv-agentic-gtheory",
@@ -83832,7 +83832,7 @@
   "type": "Method",
   "quote": "real.method_filter keeps a single inference method (default dfs)",
   "id": "dfs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-runelabai-linear-probe-transfer-code-verified-metrics-and-pre-registration-records",
@@ -92815,6 +92815,114 @@
   "quote": "false-negative rates on open-ended real-world traffic remain unquantified without dedicated control evaluations and red-teaming",
   "id": "false-negative-rates",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-how-we-test-our-agents-by-committing-fraud",
+  "kind": "source-note",
+  "surface": "Brex",
+  "type": "Organization",
+  "quote": "Brex built an AI audit agent that reviews every corporate expense in real time",
+  "id": "brex",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-we-test-our-agents-by-committing-fraud",
+  "kind": "source-note",
+  "surface": "AI audit agent",
+  "type": "Tool",
+  "quote": "Brex built an AI audit agent that reviews every corporate expense in real time",
+  "id": "ai-audit-agent",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-we-test-our-agents-by-committing-fraud",
+  "kind": "source-note",
+  "surface": "simulated company",
+  "type": "Concept",
+  "quote": "Brex built an AI audit agent that reviews every corporate expense in real time, and then built a simulated company full of motivated fraudsters to test it.",
+  "id": "simulated-company",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-we-test-our-agents-by-committing-fraud",
+  "kind": "source-note",
+  "surface": "Linear",
+  "type": "Tool",
+  "quote": "a specialized failure-triage agent that files Linear tickets",
+  "id": "linear",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-we-test-our-agents-by-committing-fraud",
+  "kind": "source-note",
+  "surface": "failure-triage agent",
+  "type": "Tool",
+  "quote": "a specialized failure-triage agent that files Linear tickets",
+  "id": "failure-triage-agent",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-we-test-our-agents-by-committing-fraud",
+  "kind": "source-note",
+  "surface": "sandboxed agent",
+  "type": "Tool",
+  "quote": "a sandboxed agent runs as a CI check",
+  "id": "sandboxed-agent",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-we-test-our-agents-by-committing-fraud",
+  "kind": "source-note",
+  "surface": "CI check",
+  "type": "Method",
+  "quote": "a sandboxed agent runs as a CI check",
+  "id": "ci-check",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-we-test-our-agents-by-committing-fraud",
+  "kind": "source-note",
+  "surface": "login form",
+  "type": "Concept",
+  "quote": "The audit agent is not unit-testable like a login form.",
+  "id": "login-form",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-we-test-our-agents-by-committing-fraud",
+  "kind": "source-note",
+  "surface": "precision",
+  "type": "Metric",
+  "quote": "grade the agent's output on precision, recall, and audit quality",
+  "id": "precision",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-we-test-our-agents-by-committing-fraud",
+  "kind": "source-note",
+  "surface": "recall",
+  "type": "Metric",
+  "quote": "grade the agent's output on precision, recall, and audit quality",
+  "id": "recall",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-we-test-our-agents-by-committing-fraud",
+  "kind": "source-note",
+  "surface": "audit quality",
+  "type": "Metric",
+  "quote": "grade the agent's output on precision, recall, and audit quality",
+  "id": "audit-quality",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-we-test-our-agents-by-committing-fraud",
+  "kind": "source-note",
+  "surface": "mutations",
+  "type": "Concept",
+  "quote": "inject controlled violations called mutations with unambiguous ground-truth labels",
+  "id": "mutations",
+  "how": "new"
  },
  {
   "note": "notes-on-how-we-used-agentic-ai-to-automate-fixes-for-flaky-tests",
@@ -151665,6 +151773,114 @@
   "type": "Metric",
   "quote": "reported a median 3x speed gain and a median 29% salary sacrifice",
   "id": "median-3x-speed-gain",
+  "how": "alias"
+ },
+ {
+  "note": "pr-time-simulation-gates-keep-drift-attributable-to-the-change",
+  "kind": "evergreen",
+  "surface": "Brex",
+  "type": "Organization",
+  "quote": "Brex runs 90 simulated days on a 500-employee company, 2% flagged as abusers at 5% per-transaction fraud probability, and grades precision, recall, and audit quality.",
+  "id": "brex",
+  "how": "alias"
+ },
+ {
+  "note": "pr-time-simulation-gates-keep-drift-attributable-to-the-change",
+  "kind": "evergreen",
+  "surface": "Linear",
+  "type": "Tool",
+  "quote": "Scheduled simulations feed a failure-triage agent that files Linear tickets with links to traces",
+  "id": "linear",
+  "how": "alias"
+ },
+ {
+  "note": "pr-time-simulation-gates-keep-drift-attributable-to-the-change",
+  "kind": "evergreen",
+  "surface": "failure-triage agent",
+  "type": "Concept",
+  "quote": "Scheduled simulations feed a failure-triage agent that files Linear tickets with links to traces",
+  "id": "failure-triage-agent",
+  "how": "alias"
+ },
+ {
+  "note": "pr-time-simulation-gates-keep-drift-attributable-to-the-change",
+  "kind": "evergreen",
+  "surface": "ticket-to-PR agent",
+  "type": "Concept",
+  "quote": "a separate ticket-to-PR agent turns those tickets into reviewed fixes",
+  "id": "ticket-to-pr-agent",
+  "how": "new"
+ },
+ {
+  "note": "pr-time-simulation-gates-keep-drift-attributable-to-the-change",
+  "kind": "evergreen",
+  "surface": "mutation",
+  "type": "Method",
+  "quote": "The mechanism is mutation.",
+  "id": "mutations",
+  "how": "alias"
+ },
+ {
+  "note": "pr-time-simulation-gates-keep-drift-attributable-to-the-change",
+  "kind": "evergreen",
+  "surface": "precision",
+  "type": "Metric",
+  "quote": "grades precision, recall, and audit quality",
+  "id": "precision",
+  "how": "alias"
+ },
+ {
+  "note": "pr-time-simulation-gates-keep-drift-attributable-to-the-change",
+  "kind": "evergreen",
+  "surface": "recall",
+  "type": "Metric",
+  "quote": "grades precision, recall, and audit quality",
+  "id": "recall",
+  "how": "alias"
+ },
+ {
+  "note": "pr-time-simulation-gates-keep-drift-attributable-to-the-change",
+  "kind": "evergreen",
+  "surface": "audit quality",
+  "type": "Metric",
+  "quote": "grades precision, recall, and audit quality",
+  "id": "audit-quality",
+  "how": "alias"
+ },
+ {
+  "note": "pr-time-simulation-gates-keep-drift-attributable-to-the-change",
+  "kind": "evergreen",
+  "surface": "calibration set",
+  "type": "Dataset",
+  "quote": "replay a calibration set of 20-30 human-labeled conversations on every component change",
+  "id": "calibration-set",
+  "how": "alias"
+ },
+ {
+  "note": "pr-time-simulation-gates-keep-drift-attributable-to-the-change",
+  "kind": "evergreen",
+  "surface": "per-PR gate",
+  "type": "Concept",
+  "quote": "A pinned simulator plus a per-PR gate keeps drift attributable to the change instead of to the instrument.",
+  "id": "per-pr-gate",
+  "how": "new"
+ },
+ {
+  "note": "pr-time-simulation-gates-keep-drift-attributable-to-the-change",
+  "kind": "evergreen",
+  "surface": "pinned simulator",
+  "type": "Tool",
+  "quote": "A pinned simulator plus a per-PR gate keeps drift attributable to the change instead of to the instrument.",
+  "id": "pinned-simulator",
+  "how": "new"
+ },
+ {
+  "note": "pr-time-simulation-gates-keep-drift-attributable-to-the-change",
+  "kind": "evergreen",
+  "surface": "audit agent",
+  "type": "Concept",
+  "quote": "every PR that changes the audit agent triggers a sandboxed CI check",
+  "id": "audit",
   "how": "alias"
  },
  {
