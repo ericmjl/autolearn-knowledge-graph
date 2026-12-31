@@ -3332,19 +3332,20 @@
   },
   "ace": {
    "evidence_quote": "Agentic Context Engineering (ACE) keeps context as a playbook of (identifier, description) bullets",
-   "generated_at": "2026-12-28T11:43:14-05:00",
-   "input_hash": "50af3b233466e9c4",
+   "generated_at": "2026-12-31T06:49:30-05:00",
+   "input_hash": "e705559e51394f73",
    "model": "inkling-2-mini",
    "name": "ACE",
    "prompt_version": "d4",
    "source_notes": [
     "harness-evolution-makes-the-harness-itself-the-optimization-target",
-    "notes-on-self-improving-harnesses-need-a-verifier-production-doesn-t-have-one"
+    "notes-on-self-improving-harnesses-need-a-verifier-production-doesn-t-have-one",
+    "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact"
    ],
    "text": "ACE is a method that keeps context as a playbook of (identifier, description) bullets, merged deterministically by a generator, reflector, and curator so context grows as structured state instead of a lengthening prompt.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passage directly describes ACE as context playbook of (identifier, description) bullets merged deterministically by generator, reflector, curator."
+   "verifier_reason": "Passage states ACE keeps context as (identifier, description) bullets merged deterministically by generator, reflector, curator."
   },
   "ace-style-online-evolution": {
    "evidence_quote": "ACE-style online evolution (labeled examples one at a time, memory updates, two candidates per iteration across 20 iterations)",
@@ -5612,19 +5613,20 @@
    "verifier_reason": "Passage defines them as the layer transferring control, context, and decision authority between agents in multi-agent deployments."
   },
   "agent-harness": {
-   "evidence_quote": "adversarial review stages inside an agent harness",
-   "generated_at": "2026-12-07T01:23:20-05:00",
-   "input_hash": "0b62317df9e5837f",
+   "evidence_quote": "Six 2026 systems treat the agent harness as a separately learnable artifact",
+   "generated_at": "2026-12-31T06:49:30-05:00",
+   "input_hash": "f2ca13f8d18d23ad",
    "model": "inkling-2-mini",
    "name": "agent harness",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-an-empty-prompt-is-not-a-blind-review"
+    "notes-on-an-empty-prompt-is-not-a-blind-review",
+    "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact"
    ],
-   "text": "An agent harness is a tool that hosts adversarial review stages for an agent.",
+   "text": "An agent harness is the scaffold around an agent that can host adversarial review stages and, in 2026 systems, is treated as a separately learnable artifact alongside model weights rather than a static hand-written scaffold.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passage places adversarial review stages inside an agent harness, implying it hosts them."
+   "verifier_reason": "Passages describe harness hosting adversarial review stages and 2026 systems treating it as separately learnable alongside weights."
   },
   "agent-histories": {
    "generated_at": "2026-12-07T07:35:11-05:00",
@@ -67459,8 +67461,8 @@
   },
   "gpt-5-nano": {
    "evidence_quote": "gpt-5.4-nano (and GPT-5.6 Luna) for classification, extraction, and low-risk routing",
-   "generated_at": "2026-12-27T23:48:54-05:00",
-   "input_hash": "99648e93e264575a",
+   "generated_at": "2026-12-31T06:48:51-05:00",
+   "input_hash": "830e93ef18f1c708",
    "model": "inkling-2-mini",
    "name": "GPT-5 Nano",
    "prompt_version": "d4",
@@ -67472,10 +67474,10 @@
     "notes-on-linuxarena-a-control-setting-for-ai-agents-in-live-production-software-environments",
     "notes-on-optimizing-customer-support-agents-for-cost-and-quality"
    ],
-   "text": "GPT-5 Nano is a small GPT model used for classification, extraction, low-risk routing, judging, and trusted monitoring in agentic evaluations.",
+   "text": "GPT-5 Nano is a model used as an LLM judge, trusted monitor, and low-risk classifier/router in agentic evaluations.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages show GPT-5-nano/5.4-nano for classification, extraction, low-risk routing, judging, and trusted monitoring."
+   "verifier_reason": "Passages show it as an LLM judge, trusted monitor, and classifier/router for low-risk routing."
   },
   "gpt-5.1-chat": {
    "evidence_quote": "An automated AI judger (GPT-5.1-Chat) reviews the full action-history and environment output for each run and assigns a 0-5 severity score",
@@ -85770,22 +85772,24 @@
    "verifier_reason": "Passages state it promotes supporting facts into a compact reader context in multi-hop RAG."
   },
   "minimax-m2.5": {
-   "evidence_quote": "On Terminal-Bench-2.0 with MiniMax M2.5, Qwen3.5-35B-A3B, and GLM-5, held-out pass rates rise from 40.5% to 61.9%",
-   "generated_at": "2026-12-28T05:44:39-05:00",
-   "input_hash": "0fc1158b07a239fe",
+   "evidence_quote": "Self-Harness reports held-out pass rates rising from 40.5% to 61.9% for MiniMax M2.5",
+   "generated_at": "2026-12-31T06:48:51-05:00",
+   "input_hash": "5da53f0a6de2bc84",
    "model": "inkling-2-mini",
    "name": "MiniMax M2.5",
    "prompt_version": "d4",
    "source_notes": [
+    "a-held-out-gate-is-a-hard-non-regression-constraint-not-a-tolerance-band",
     "clustered-failure-mechanisms-not-one-shot-wins-drive-harness-self-edits",
     "notes-on-self-harness-harnesses-that-improve-themselvesthanks-corresponding-authors",
+    "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact",
     "notes-on-specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams",
     "notes-on-the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent"
    ],
-   "text": "MiniMax M2.5 is a model used in coding-agent and benchmark evaluations, including Terminal-Bench-2.0 and a 50-task subset of Terminal-Bench Pro.",
+   "text": "MiniMax M2.5 is a model used in agent-harness and agent-team evaluations, measured by held-out pass rates and task success.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages use MiniMax M2.5 as a model in Terminal-Bench-2.0 and a 50-task Terminal-Bench Pro coding-agent evaluation."
+   "verifier_reason": "Passages show held-out pass rates, Terminal-Bench/agent-harness evaluation, and agent-team execution via alias M2.7."
   },
   "minimum-viable-gate": {
    "evidence_quote": "the minimum viable gate requires three parts",
@@ -102815,8 +102819,8 @@
   },
   "qwen3.5-4b": {
    "evidence_quote": "Braintrust fine-tuned Qwen3.5-4B on 4,000 human-labeled Aegis examples",
-   "generated_at": "2026-12-28T03:49:12-05:00",
-   "input_hash": "0de18f57f7e64e52",
+   "generated_at": "2026-12-31T06:48:51-05:00",
+   "input_hash": "a306ecb32732cf2d",
    "model": "inkling-2-mini",
    "name": "Qwen3.5-4B",
    "prompt_version": "d4",
@@ -102825,12 +102829,13 @@
     "fine-tuned-decision-models-improve-request-screening-not-answer-grading",
     "guarded-harness-evolution-trades-adaptation-for-retention",
     "notes-on-acm-agentic-context-management-for-long-horizon-tasks",
-    "notes-on-evaling-decision-models-for-risk-and-harm-classification-evals-braintrust"
+    "notes-on-evaling-decision-models-for-risk-and-harm-classification-evals-braintrust",
+    "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact"
    ],
-   "text": "Qwen3.5-4B is a model fine-tuned by Braintrust on 4,000 human-labeled Aegis examples for request-harm and answer-harm classification; the fine-tune raised WildGuardTest request-harm F2 from 80.7% to 89.2% while answer-harm F2 stayed at 71.2%.",
+   "text": "Qwen3.5-4B is a model evaluated across agentic-context, harness, and harm-classification settings, including fine-tuning on human-labeled Aegis examples.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages state Braintrust fine-tuned Qwen3.5-4B on 4,000 human-labeled Aegis examples; request-harm F2 rose 80.7% to 89.2%, answer-harm F2 stayed 71.2%."
+   "verifier_reason": "Passages show 4B fine-tuned on Aegis examples and 9B alias in agentic-context/harness settings."
   },
   "qwen3.6-35b-a3b": {
    "evidence_quote": "the best monitor (Qwen3.5-35B-A3B) reaches 84.88% position accuracy",
@@ -106106,19 +106111,20 @@
   },
   "regression-gates": {
    "evidence_quote": "A regression gate blocks an LLM change only when the paired drop clears a bootstrap bound",
-   "generated_at": "2026-12-29T17:45:11-05:00",
-   "input_hash": "df15862a0525e5c4",
+   "generated_at": "2026-12-31T06:49:30-05:00",
+   "input_hash": "a550f2fceda01049",
    "model": "inkling-2-mini",
    "name": "Regression Gates",
    "prompt_version": "d4",
    "source_notes": [
     "a-regression-gate-blocks-an-llm-change-only-when-the-paired-drop-clears-a-bootstrap-bound",
-    "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls"
+    "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
+    "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact"
    ],
-   "text": "Regression gates are CI checks for trajectories and tool calls that block an LLM change only when the paired drop clears a bootstrap bound, threading category-level and overall evidence rather than relying on a naive any-category or overall-average gate.",
+   "text": "Regression gates are checks that block an LLM change when the paired drop clears a bootstrap bound; on held-out splits they are the load-bearing safety mechanism.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe CI gates for trajectories/tool calls blocking LLM changes only when paired drop clears a bootstrap bound, threading category and overall evidence."
+   "verifier_reason": "Passages state gates block LLM changes when paired drop clears a bootstrap bound and are load-bearing on held-out splits."
   },
   "regression-linking": {
    "evidence_quote": "Regression linking triggers an immediate reference evaluation on every deployment that changes the prompt, model version, or context structure",
@@ -112785,23 +112791,23 @@
   },
   "self-harness": {
    "evidence_quote": "Self-Harness is a paradigm in which an LLM-based agent improves the harness that governs its own behavior, without human engineers or a stronger external agent.",
-   "generated_at": "2026-12-28T02:43:00-05:00",
-   "input_hash": "04d943375e6e86fb",
+   "generated_at": "2026-12-31T06:48:51-05:00",
+   "input_hash": "4851b9ee68d4da14",
    "model": "inkling-2-mini",
    "name": "Self-Harness",
    "prompt_version": "d4",
    "source_notes": [
+    "a-held-out-gate-is-a-hard-non-regression-constraint-not-a-tolerance-band",
     "a-held-out-partition-inside-the-benchmark-hides-harness-overfitting",
     "clustered-failure-mechanisms-not-one-shot-wins-drive-harness-self-edits",
     "harness-evolution-makes-the-harness-itself-the-optimization-target",
     "notes-on-harness-engineering-for-self-improvement",
-    "notes-on-self-harness-harnesses-that-improve-themselvesthanks-corresponding-authors",
-    "notes-on-self-improving-harnesses-need-a-verifier-production-doesn-t-have-one"
+    "notes-on-self-harness-harnesses-that-improve-themselvesthanks-corresponding-authors"
    ],
-   "text": "Self-Harness is a method where an LLM-based agent improves the harness that governs its own behavior, clustering verifier-grounded failures, proposing bounded edits, and accepting only candidates with no regression on held-in and held-out splits.",
+   "text": "Self-Harness is a method in which an LLM-based agent improves the harness that governs its own behavior, clustering failed traces, proposing bounded edits, and accepting only candidates with no regression on held-in and held-out splits.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages define Self-Harness as an LLM-based agent improving its own harness via verifier-grounded failure clustering, bounded edits, and held-in/held-out regression checks."
+   "verifier_reason": "Passages describe the propose-evaluate-accept loop, clustering failures, bounded edits, and held-in/held-out regression gating."
   },
   "self-improving-agents": {
    "generated_at": "2026-12-29T19:44:54-05:00",
@@ -125766,22 +125772,22 @@
    "verifier_reason": "Passages state tolerance on a tuned evaluator is a recall number re-measured on a golden set after model swaps and product changes."
   },
   "tolerance-band": {
-   "candidate": "Tolerance band is a threshold used to decide whether a change survives; in the notes, a 0.12 band on a 20-instance evolution split holds a self-evolution loop inside a trust region.",
    "evidence_quote": "An edit survives only if it clears a 0.12 tolerance band",
-   "generated_at": "2026-12-28T11:39:09-05:00",
-   "input_hash": "8d2cce9ea02a3513",
+   "generated_at": "2026-12-31T06:49:30-05:00",
+   "input_hash": "b86c235a5fa23ee5",
    "model": "inkling-2-mini",
    "name": "tolerance band",
    "prompt_version": "d4",
    "source_notes": [
+    "a-held-out-gate-is-a-hard-non-regression-constraint-not-a-tolerance-band",
     "fast-cheap-checks-gate-merges-while-paired-pass-k-runs-nightly-and-pre-release",
     "non-regression-gating-lives-on-the-evolution-split-not-the-held-out-oracle",
     "self-evolution-loops-need-a-paired-evaluation-gate-not-the-best-score"
    ],
-   "text": "",
+   "text": "A tolerance band is a numeric margin used to score or gate an edit or check, such as a 0.12 band on an evolution split that an edit must clear to survive.",
    "type": "Metric",
-   "verdict": "rule_rejected",
-   "verifier_reason": "rule: talks about the notes instead of the entity; verifier: Passages describe it as a threshold for survival/gating, with 0.12 on a 20-instance evolution split holding the loop in a trust region."
+   "verdict": "supported",
+   "verifier_reason": "Passages describe a numeric band (e.g., 0.12) that an edit must clear to survive or that gates a check."
   },
   "tool-call-arguments": {
    "evidence_quote": "Output classifiers scan tool-call arguments for leaks.",
@@ -134244,5 +134250,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-31T05:49:19-05:00"
+ "updated_at": "2026-12-31T06:49:53-05:00"
 }

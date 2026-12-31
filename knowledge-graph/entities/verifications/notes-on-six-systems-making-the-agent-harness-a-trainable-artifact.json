@@ -1,0 +1,134 @@
+{
+ "note": "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact",
+ "verifier_version": "v2",
+ "candidates": 15,
+ "prompt_tokens": 1789,
+ "completion_tokens": 1653,
+ "reasoning_tokens": 1033,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.6,
+ "completion_tokens_all": 1653,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Harness-R1",
+   "relation": "uses",
+   "target": "online RL",
+   "verdict": "supported",
+   "reason": "Quote says Harness-R1 post-trains with online RL."
+  },
+  {
+   "id": 1,
+   "source": "MiniMax M2.5",
+   "relation": "measured_by",
+   "target": "held-out pass rate",
+   "verdict": "supported",
+   "reason": "Quote lifts MiniMax M2.5 held-out pass rate, a metric it is scored by."
+  },
+  {
+   "id": 2,
+   "source": "Self-Harness",
+   "relation": "measured_by",
+   "target": "held-out pass rate",
+   "verdict": "co_mention",
+   "reason": "Held-out pass rate belongs to MiniMax M2.5, not Self-Harness."
+  },
+  {
+   "id": 3,
+   "source": "regression gates",
+   "relation": "depends_on",
+   "target": "held-out splits",
+   "verdict": "supported",
+   "reason": "Regression gates are on held-out splits, so they depend on them."
+  },
+  {
+   "id": 4,
+   "source": "Growing Harness",
+   "relation": "evaluated_on",
+   "target": "WebArena-Verified",
+   "verdict": "supported",
+   "reason": "Quote states Growing Harness holds 44.7-45.3% on WebArena-Verified."
+  },
+  {
+   "id": 5,
+   "source": "Harness-R1",
+   "relation": "uses",
+   "target": "GRPO",
+   "verdict": "supported",
+   "reason": "Quote explicitly says post-trained with online RL (GRPO)."
+  },
+  {
+   "id": 6,
+   "source": "Harness-R1",
+   "relation": "improves_on",
+   "target": "Qwen3.5-9B",
+   "verdict": "supported",
+   "reason": "Quote says Harness-R1 raises vanilla Qwen3.5-9B success."
+  },
+  {
+   "id": 7,
+   "source": "JAZ",
+   "relation": "uses",
+   "target": "GPT-5.4 nano",
+   "verdict": "supported",
+   "reason": "Quote says \"With GPT-5.4 nano, JAZ reaches...\"."
+  },
+  {
+   "id": 8,
+   "source": "JAZ",
+   "relation": "evaluated_on",
+   "target": "StuLife",
+   "verdict": "supported",
+   "reason": "Quote says JAZ reaches 70% on the StuLife subset."
+  },
+  {
+   "id": 9,
+   "source": "JAZ",
+   "relation": "contrasts_with",
+   "target": "Letta",
+   "verdict": "supported",
+   "reason": "Quote sets JAZ (70%) against Letta (62%)."
+  },
+  {
+   "id": 10,
+   "source": "JAZ",
+   "relation": "evaluated_on",
+   "target": "AppWorld",
+   "verdict": "supported",
+   "reason": "Quote says JAZ reaches 74% on AppWorld."
+  },
+  {
+   "id": 11,
+   "source": "JAZ",
+   "relation": "contrasts_with",
+   "target": "ACE",
+   "verdict": "supported",
+   "reason": "Quote sets JAZ (74%) against ACE (70%) on AppWorld."
+  },
+  {
+   "id": 12,
+   "source": "Growing Harness",
+   "relation": "uses",
+   "target": "explicit regression control",
+   "verdict": "supported",
+   "reason": "Quote explicitly lists Growing Harness using explicit regression control."
+  },
+  {
+   "id": 13,
+   "source": "Self-Harness",
+   "relation": "uses",
+   "target": "explicit regression control",
+   "verdict": "supported",
+   "reason": "Quote explicitly lists Self-Harness using explicit regression control."
+  },
+  {
+   "id": 14,
+   "source": "Harness-R1",
+   "relation": "uses",
+   "target": "explicit regression control",
+   "verdict": "supported",
+   "reason": "Quote explicitly lists Harness-R1 using explicit regression control."
+  }
+ ]
+}

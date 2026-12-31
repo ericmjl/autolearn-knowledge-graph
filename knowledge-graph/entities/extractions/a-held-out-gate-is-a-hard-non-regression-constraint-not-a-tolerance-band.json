@@ -1,0 +1,114 @@
+{
+ "note": "a-held-out-gate-is-a-hard-non-regression-constraint-not-a-tolerance-band",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "eefcafd6f4a2cca0",
+ "extracted_at": "2026-12-31T06:09:18-05:00",
+ "prompt_tokens": 1253,
+ "completion_tokens": 4074,
+ "reasoning_tokens": 3181,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 85.7,
+ "completion_tokens_all": 4074,
+ "entities": [
+  {
+   "name": "held-out gate",
+   "type": "Concept",
+   "quote": "A held-out gate promotes a harness edit only when it improves aggregate success on a separate gate set without reducing any prior capability."
+  },
+  {
+   "name": "aggregate success",
+   "type": "Metric",
+   "quote": "A held-out gate promotes a harness edit only when it improves aggregate success on a separate gate set without reducing any prior capability."
+  },
+  {
+   "name": "held-out gain",
+   "type": "Metric",
+   "quote": "Self-Harness promotes only on no degradation across held-out tasks, with an absolute held-out gain of 21.4 points for MiniMax M2.5 as headline."
+  },
+  {
+   "name": "MiniMax M2.5",
+   "type": "Tool",
+   "quote": "Self-Harness promotes only on no degradation across held-out tasks, with an absolute held-out gain of 21.4 points for MiniMax M2.5 as headline."
+  },
+  {
+   "name": "frozen regression suites",
+   "type": "Concept",
+   "quote": "In the frozen-suite note, frozen regression suites and held-out transfer, not benchmark gains, gate promotion of self-evolved edits."
+  },
+  {
+   "name": "benchmark gains",
+   "type": "Concept",
+   "quote": "In the frozen-suite note, frozen regression suites and held-out transfer, not benchmark gains, gate promotion of self-evolved edits."
+  },
+  {
+   "name": "tolerance band",
+   "type": "Concept",
+   "quote": "A held-out gate is a hard non-regression constraint, not a tolerance band"
+  },
+  {
+   "name": "Growing Harness",
+   "type": "Method",
+   "quote": "Growing Harness requires improvement on a separate gate set with no prior-capability reduction"
+  },
+  {
+   "name": "Self-Harness",
+   "type": "Method",
+   "quote": "Self-Harness promotes only on no degradation across held-out tasks"
+  }
+ ],
+ "relations": [
+  {
+   "source": "held-out gate",
+   "relation": "depends_on",
+   "target": "aggregate success",
+   "quote": "A held-out gate promotes a harness edit only when it improves aggregate success on a separate gate set without reducing any prior capability.",
+   "verifier": "supported",
+   "verifier_reason": "Gate promotes only when aggregate success improves."
+  },
+  {
+   "source": "MiniMax M2.5",
+   "relation": "measured_by",
+   "target": "held-out gain",
+   "quote": "Self-Harness promotes only on no degradation across held-out tasks, with an absolute held-out gain of 21.4 points for MiniMax M2.5 as headline.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports MiniMax M2.5's absolute held-out gain."
+  },
+  {
+   "source": "frozen regression suites",
+   "relation": "contrasts_with",
+   "target": "benchmark gains",
+   "quote": "In the frozen-suite note, frozen regression suites and held-out transfer, not benchmark gains, gate promotion of self-evolved edits.",
+   "verifier": "supported",
+   "verifier_reason": "Frozen suites are set against benchmark gains."
+  },
+  {
+   "source": "held-out gate",
+   "relation": "contrasts_with",
+   "target": "tolerance band",
+   "quote": "A held-out gate is a hard non-regression constraint, not a tolerance band",
+   "verifier": "supported",
+   "verifier_reason": "Gate is a hard constraint, not a tolerance band."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Self-Harness",
+   "relation": "measured_by",
+   "target": "held-out gain",
+   "quote": "Self-Harness promotes only on no degradation across held-out tasks, with an absolute held-out gain of 21.4 points for MiniMax M2.5 as headline.",
+   "verifier": "co_mention",
+   "verifier_reason": "Held-out gain is reported for MiniMax M2.5, not Self-Harness."
+  }
+ ]
+}

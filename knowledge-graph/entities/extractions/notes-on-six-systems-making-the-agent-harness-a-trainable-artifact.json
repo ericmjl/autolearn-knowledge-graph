@@ -1,0 +1,269 @@
+{
+ "note": "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "777113194d9c1bea",
+ "extracted_at": "2026-12-31T06:16:05-05:00",
+ "seconds": 486.5,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 14561,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "originshq.com",
+   "type": "Organization",
+   "quote": "Link: <https://originshq.com/blog/six-systems-trainable-agent-harness/>"
+  },
+  {
+   "name": "Growing Harness",
+   "type": "Tool",
+   "quote": "Growing Harness compiles recurring control decisions into executable code, cutting LLM inference calls 76.0-91.8% and deployed cost 74.4-98.6%."
+  },
+  {
+   "name": "Self-Harness",
+   "type": "Tool",
+   "quote": "Self-Harness has the target model propose and validate its own harness edits, lifting MiniMax M2.5 held-out pass rate from 40.5% to 61.9%."
+  },
+  {
+   "name": "Harness-R1",
+   "type": "Tool",
+   "quote": "Harness-R1 post-trains a dedicated 9B harness engineer with online RL."
+  },
+  {
+   "name": "HELIX",
+   "type": "Tool",
+   "quote": "HELIX closes the loop by turning harness evolution into a training-data pipeline for the next model update."
+  },
+  {
+   "name": "JAZ",
+   "type": "Tool",
+   "quote": "JAZ argues a single expressive invoke primitive can subsume these specialized harnesses."
+  },
+  {
+   "name": "MiniMax M2.5",
+   "type": "Tool",
+   "quote": "lifting MiniMax M2.5 held-out pass rate from 40.5% to 61.9%."
+  },
+  {
+   "name": "online RL",
+   "type": "Method",
+   "quote": "Harness-R1 post-trains a dedicated 9B harness engineer with online RL."
+  },
+  {
+   "name": "held-out pass rate",
+   "type": "Metric",
+   "quote": "lifting MiniMax M2.5 held-out pass rate from 40.5% to 61.9%."
+  },
+  {
+   "name": "regression gates",
+   "type": "Concept",
+   "quote": "Regression gates on held-out splits are the load-bearing safety mechanism"
+  },
+  {
+   "name": "held-out splits",
+   "type": "Concept",
+   "quote": "Regression gates on held-out splits are the load-bearing safety mechanism"
+  },
+  {
+   "name": "agent harness",
+   "type": "Concept",
+   "quote": "Six 2026 systems treat the agent harness as a separately learnable artifact"
+  },
+  {
+   "name": "invoke primitive",
+   "type": "Concept",
+   "quote": "JAZ argues a single expressive invoke primitive can subsume these specialized harnesses."
+  },
+  {
+   "name": "WebArena-Verified",
+   "type": "Dataset",
+   "quote": "holds 44.7-45.3% on WebArena-Verified across 4B to 120B scales"
+  },
+  {
+   "name": "GRPO",
+   "type": "Method",
+   "quote": "post-trained with online reinforcement learning (GRPO)"
+  },
+  {
+   "name": "Qwen3.5-9B",
+   "type": "Tool",
+   "quote": "raising vanilla Qwen3.5-9B success from 44.3% to 53.6%"
+  },
+  {
+   "name": "GPT-5.4 nano",
+   "type": "Tool",
+   "quote": "With GPT-5.4 nano, JAZ reaches 70%"
+  },
+  {
+   "name": "StuLife",
+   "type": "Dataset",
+   "quote": "recall-heavy StuLife subset"
+  },
+  {
+   "name": "Letta",
+   "type": "Tool",
+   "quote": "versus Letta at 62%"
+  },
+  {
+   "name": "AppWorld",
+   "type": "Dataset",
+   "quote": "74% on AppWorld versus ACE at 70%"
+  },
+  {
+   "name": "ACE",
+   "type": "Tool",
+   "quote": "versus ACE at 70%"
+  },
+  {
+   "name": "explicit regression control",
+   "type": "Concept",
+   "quote": "Growing Harness, Self-Harness, and Harness-R1 all use some form of explicit regression control"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Harness-R1",
+   "relation": "uses",
+   "target": "online RL",
+   "quote": "Harness-R1 post-trains a dedicated 9B harness engineer with online RL.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Harness-R1 post-trains with online RL.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "MiniMax M2.5",
+   "relation": "measured_by",
+   "target": "held-out pass rate",
+   "quote": "lifting MiniMax M2.5 held-out pass rate from 40.5% to 61.9%.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lifts MiniMax M2.5 held-out pass rate, a metric it is scored by."
+  },
+  {
+   "source": "regression gates",
+   "relation": "depends_on",
+   "target": "held-out splits",
+   "quote": "Regression gates on held-out splits are the load-bearing safety mechanism",
+   "verifier": "supported",
+   "verifier_reason": "Regression gates are on held-out splits, so they depend on them."
+  },
+  {
+   "source": "Growing Harness",
+   "relation": "evaluated_on",
+   "target": "WebArena-Verified",
+   "quote": "Growing Harness compiles recurring control into executable code.** By converting recurring control decisions from model context into persistent code, it reduces LLM calls by 76.0-91.8% and deployed-agent inference cost by 74.4-98.6%, and holds 44.7-45.3% on WebArena-Verified",
+   "verifier": "supported",
+   "verifier_reason": "Quote states Growing Harness holds 44.7-45.3% on WebArena-Verified."
+  },
+  {
+   "source": "Harness-R1",
+   "relation": "uses",
+   "target": "GRPO",
+   "quote": "Harness-R1 makes harness editing itself a learned capability.** A dedicated 9B harness engineer is post-trained with online reinforcement learning (GRPO) to read failure trajectories and emit executable runtime patches at four lifecycle hooks",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says post-trained with online RL (GRPO).",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Harness-R1",
+   "relation": "improves_on",
+   "target": "Qwen3.5-9B",
+   "quote": "Harness-R1 makes harness editing itself a learned capability.** A dedicated 9B harness engineer is post-trained with online reinforcement learning (GRPO) to read failure trajectories and emit executable runtime patches at four lifecycle hooks, raising vanilla Qwen3.5-9B success",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Harness-R1 raises vanilla Qwen3.5-9B success."
+  },
+  {
+   "source": "JAZ",
+   "relation": "uses",
+   "target": "GPT-5.4 nano",
+   "quote": "With GPT-5.4 nano, JAZ reaches 70% on the recall-heavy StuLife subset versus Letta at 62% and CodeAct+subagents at 32%, and 74% on AppWorld versus ACE at 70%, with ordinary code as the orchestration layer.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says \"With GPT-5.4 nano, JAZ reaches...\".",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "JAZ",
+   "relation": "evaluated_on",
+   "target": "StuLife",
+   "quote": "With GPT-5.4 nano, JAZ reaches 70% on the recall-heavy StuLife subset versus Letta at 62% and CodeAct+subagents at 32%, and 74% on AppWorld versus ACE at 70%, with ordinary code as the orchestration layer.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says JAZ reaches 70% on the StuLife subset."
+  },
+  {
+   "source": "JAZ",
+   "relation": "contrasts_with",
+   "target": "Letta",
+   "quote": "With GPT-5.4 nano, JAZ reaches 70% on the recall-heavy StuLife subset versus Letta at 62% and CodeAct+subagents at 32%, and 74% on AppWorld versus ACE at 70%, with ordinary code as the orchestration layer.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets JAZ (70%) against Letta (62%)."
+  },
+  {
+   "source": "JAZ",
+   "relation": "evaluated_on",
+   "target": "AppWorld",
+   "quote": "With GPT-5.4 nano, JAZ reaches 70% on the recall-heavy StuLife subset versus Letta at 62% and CodeAct+subagents at 32%, and 74% on AppWorld versus ACE at 70%, with ordinary code as the orchestration layer.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says JAZ reaches 74% on AppWorld."
+  },
+  {
+   "source": "JAZ",
+   "relation": "contrasts_with",
+   "target": "ACE",
+   "quote": "With GPT-5.4 nano, JAZ reaches 70% on the recall-heavy StuLife subset versus Letta at 62% and CodeAct+subagents at 32%, and 74% on AppWorld versus ACE at 70%, with ordinary code as the orchestration layer.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets JAZ (74%) against ACE (70%) on AppWorld."
+  },
+  {
+   "source": "Growing Harness",
+   "relation": "uses",
+   "target": "explicit regression control",
+   "quote": "Growing Harness, Self-Harness, and Harness-R1 all use some form of explicit regression control",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly lists Growing Harness using explicit regression control.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Self-Harness",
+   "relation": "uses",
+   "target": "explicit regression control",
+   "quote": "Growing Harness, Self-Harness, and Harness-R1 all use some form of explicit regression control",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly lists Self-Harness using explicit regression control.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Harness-R1",
+   "relation": "uses",
+   "target": "explicit regression control",
+   "quote": "Growing Harness, Self-Harness, and Harness-R1 all use some form of explicit regression control",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly lists Harness-R1 using explicit regression control.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 30,
+  "relations": 15
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Self-Harness",
+   "relation": "measured_by",
+   "target": "held-out pass rate",
+   "quote": "Self-Harness has the target model propose and validate its own harness edits, lifting MiniMax M2.5 held-out pass rate from 40.5% to 61.9%.",
+   "verifier": "co_mention",
+   "verifier_reason": "Held-out pass rate belongs to MiniMax M2.5, not Self-Harness."
+  }
+ ]
+}

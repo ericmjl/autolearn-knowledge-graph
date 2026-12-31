@@ -1,0 +1,54 @@
+{
+ "note": "a-held-out-gate-is-a-hard-non-regression-constraint-not-a-tolerance-band",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1070,
+ "completion_tokens": 1306,
+ "reasoning_tokens": 1109,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 30.3,
+ "completion_tokens_all": 1306,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "held-out gate",
+   "relation": "depends_on",
+   "target": "aggregate success",
+   "verdict": "supported",
+   "reason": "Gate promotes only when aggregate success improves."
+  },
+  {
+   "id": 1,
+   "source": "MiniMax M2.5",
+   "relation": "measured_by",
+   "target": "held-out gain",
+   "verdict": "supported",
+   "reason": "Quote reports MiniMax M2.5's absolute held-out gain."
+  },
+  {
+   "id": 2,
+   "source": "frozen regression suites",
+   "relation": "contrasts_with",
+   "target": "benchmark gains",
+   "verdict": "supported",
+   "reason": "Frozen suites are set against benchmark gains."
+  },
+  {
+   "id": 3,
+   "source": "held-out gate",
+   "relation": "contrasts_with",
+   "target": "tolerance band",
+   "verdict": "supported",
+   "reason": "Gate is a hard constraint, not a tolerance band."
+  },
+  {
+   "id": 4,
+   "source": "Self-Harness",
+   "relation": "measured_by",
+   "target": "held-out gain",
+   "verdict": "co_mention",
+   "reason": "Held-out gain is reported for MiniMax M2.5, not Self-Harness."
+  }
+ ]
+}

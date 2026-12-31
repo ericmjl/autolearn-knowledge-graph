@@ -2826,6 +2826,87 @@
   "how": "alias"
  },
  {
+  "note": "a-held-out-gate-is-a-hard-non-regression-constraint-not-a-tolerance-band",
+  "kind": "evergreen",
+  "surface": "held-out gate",
+  "type": "Concept",
+  "quote": "A held-out gate promotes a harness edit only when it improves aggregate success on a separate gate set without reducing any prior capability.",
+  "id": "held-out-gate",
+  "how": "alias"
+ },
+ {
+  "note": "a-held-out-gate-is-a-hard-non-regression-constraint-not-a-tolerance-band",
+  "kind": "evergreen",
+  "surface": "aggregate success",
+  "type": "Metric",
+  "quote": "A held-out gate promotes a harness edit only when it improves aggregate success on a separate gate set without reducing any prior capability.",
+  "id": "aggregate-success",
+  "how": "new"
+ },
+ {
+  "note": "a-held-out-gate-is-a-hard-non-regression-constraint-not-a-tolerance-band",
+  "kind": "evergreen",
+  "surface": "held-out gain",
+  "type": "Metric",
+  "quote": "Self-Harness promotes only on no degradation across held-out tasks, with an absolute held-out gain of 21.4 points for MiniMax M2.5 as headline.",
+  "id": "held-out-gain",
+  "how": "alias"
+ },
+ {
+  "note": "a-held-out-gate-is-a-hard-non-regression-constraint-not-a-tolerance-band",
+  "kind": "evergreen",
+  "surface": "MiniMax M2.5",
+  "type": "Tool",
+  "quote": "Self-Harness promotes only on no degradation across held-out tasks, with an absolute held-out gain of 21.4 points for MiniMax M2.5 as headline.",
+  "id": "minimax-m2.5",
+  "how": "alias"
+ },
+ {
+  "note": "a-held-out-gate-is-a-hard-non-regression-constraint-not-a-tolerance-band",
+  "kind": "evergreen",
+  "surface": "frozen regression suites",
+  "type": "Concept",
+  "quote": "In the frozen-suite note, frozen regression suites and held-out transfer, not benchmark gains, gate promotion of self-evolved edits.",
+  "id": "frozen-regression-suites",
+  "how": "alias"
+ },
+ {
+  "note": "a-held-out-gate-is-a-hard-non-regression-constraint-not-a-tolerance-band",
+  "kind": "evergreen",
+  "surface": "benchmark gains",
+  "type": "Concept",
+  "quote": "In the frozen-suite note, frozen regression suites and held-out transfer, not benchmark gains, gate promotion of self-evolved edits.",
+  "id": "benchmark-gains",
+  "how": "new"
+ },
+ {
+  "note": "a-held-out-gate-is-a-hard-non-regression-constraint-not-a-tolerance-band",
+  "kind": "evergreen",
+  "surface": "tolerance band",
+  "type": "Concept",
+  "quote": "A held-out gate is a hard non-regression constraint, not a tolerance band",
+  "id": "tolerance-band",
+  "how": "alias"
+ },
+ {
+  "note": "a-held-out-gate-is-a-hard-non-regression-constraint-not-a-tolerance-band",
+  "kind": "evergreen",
+  "surface": "Growing Harness",
+  "type": "Method",
+  "quote": "Growing Harness requires improvement on a separate gate set with no prior-capability reduction",
+  "id": "growing-harness",
+  "how": "new"
+ },
+ {
+  "note": "a-held-out-gate-is-a-hard-non-regression-constraint-not-a-tolerance-band",
+  "kind": "evergreen",
+  "surface": "Self-Harness",
+  "type": "Method",
+  "quote": "Self-Harness promotes only on no degradation across held-out tasks",
+  "id": "self-harness",
+  "how": "alias"
+ },
+ {
   "note": "a-held-out-partition-inside-a-fixed-benchmark-measures-search-depth-not-design",
   "kind": "evergreen",
   "surface": "Terminal-Bench 2.1",
@@ -79332,7 +79413,7 @@
   "type": "Concept",
   "quote": "The source lays out a flaky-test quarantine policy that lets a measured failure rate, not a calendar guess, decide when a quarantined test leaves.",
   "id": "flaky-test-quarantine-policy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-flaky-test-quarantine-policy-rate-owner-expiry-exit",
@@ -79341,7 +79422,7 @@
   "type": "Concept",
   "quote": "Quarantined tests stay in a non-blocking lane that runs on pushes to main and nightly jobs, never on pull requests",
   "id": "non-blocking-lane",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-flaky-test-quarantine-policy-rate-owner-expiry-exit",
@@ -79350,7 +79431,7 @@
   "type": "Metric",
   "quote": "Entry requires at least 10 main-branch runs in the last 14 days at a 5%-50% first-attempt failure rate",
   "id": "first-attempt-failure-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-flaky-test-quarantine-policy-rate-owner-expiry-exit",
@@ -79368,7 +79449,7 @@
   "type": "Concept",
   "quote": "A quarantine cap (e.g. QUARANTINE_CAP) is checked on every gate run",
   "id": "quarantine-cap",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-flaky-test-quarantine-policy-rate-owner-expiry-exit",
@@ -124126,6 +124207,204 @@
   "quote": "a single agent with a large context window",
   "id": "context-window",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact",
+  "kind": "source-note",
+  "surface": "originshq.com",
+  "type": "Organization",
+  "quote": "Link: <https://originshq.com/blog/six-systems-trainable-agent-harness/>",
+  "id": "originshq.com",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact",
+  "kind": "source-note",
+  "surface": "Growing Harness",
+  "type": "Tool",
+  "quote": "Growing Harness compiles recurring control decisions into executable code, cutting LLM inference calls 76.0-91.8% and deployed cost 74.4-98.6%.",
+  "id": "growing-harness",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact",
+  "kind": "source-note",
+  "surface": "Self-Harness",
+  "type": "Tool",
+  "quote": "Self-Harness has the target model propose and validate its own harness edits, lifting MiniMax M2.5 held-out pass rate from 40.5% to 61.9%.",
+  "id": "self-harness",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact",
+  "kind": "source-note",
+  "surface": "Harness-R1",
+  "type": "Tool",
+  "quote": "Harness-R1 post-trains a dedicated 9B harness engineer with online RL.",
+  "id": "harness-r1",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact",
+  "kind": "source-note",
+  "surface": "HELIX",
+  "type": "Tool",
+  "quote": "HELIX closes the loop by turning harness evolution into a training-data pipeline for the next model update.",
+  "id": "helix",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact",
+  "kind": "source-note",
+  "surface": "JAZ",
+  "type": "Tool",
+  "quote": "JAZ argues a single expressive invoke primitive can subsume these specialized harnesses.",
+  "id": "jaz",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact",
+  "kind": "source-note",
+  "surface": "MiniMax M2.5",
+  "type": "Tool",
+  "quote": "lifting MiniMax M2.5 held-out pass rate from 40.5% to 61.9%.",
+  "id": "minimax-m2.5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact",
+  "kind": "source-note",
+  "surface": "online RL",
+  "type": "Method",
+  "quote": "Harness-R1 post-trains a dedicated 9B harness engineer with online RL.",
+  "id": "online-rl",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact",
+  "kind": "source-note",
+  "surface": "held-out pass rate",
+  "type": "Metric",
+  "quote": "lifting MiniMax M2.5 held-out pass rate from 40.5% to 61.9%.",
+  "id": "held-out-pass-rates",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact",
+  "kind": "source-note",
+  "surface": "regression gates",
+  "type": "Concept",
+  "quote": "Regression gates on held-out splits are the load-bearing safety mechanism",
+  "id": "regression-gates",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact",
+  "kind": "source-note",
+  "surface": "held-out splits",
+  "type": "Concept",
+  "quote": "Regression gates on held-out splits are the load-bearing safety mechanism",
+  "id": "held-out-split",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact",
+  "kind": "source-note",
+  "surface": "agent harness",
+  "type": "Concept",
+  "quote": "Six 2026 systems treat the agent harness as a separately learnable artifact",
+  "id": "agent-harness",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact",
+  "kind": "source-note",
+  "surface": "invoke primitive",
+  "type": "Concept",
+  "quote": "JAZ argues a single expressive invoke primitive can subsume these specialized harnesses.",
+  "id": "invoke-primitive",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact",
+  "kind": "source-note",
+  "surface": "WebArena-Verified",
+  "type": "Dataset",
+  "quote": "holds 44.7-45.3% on WebArena-Verified across 4B to 120B scales",
+  "id": "webarena-verified",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact",
+  "kind": "source-note",
+  "surface": "GRPO",
+  "type": "Method",
+  "quote": "post-trained with online reinforcement learning (GRPO)",
+  "id": "grpo",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact",
+  "kind": "source-note",
+  "surface": "Qwen3.5-9B",
+  "type": "Tool",
+  "quote": "raising vanilla Qwen3.5-9B success from 44.3% to 53.6%",
+  "id": "qwen3.5-4b",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact",
+  "kind": "source-note",
+  "surface": "GPT-5.4 nano",
+  "type": "Tool",
+  "quote": "With GPT-5.4 nano, JAZ reaches 70%",
+  "id": "gpt-5-nano",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact",
+  "kind": "source-note",
+  "surface": "StuLife",
+  "type": "Dataset",
+  "quote": "recall-heavy StuLife subset",
+  "id": "stulife",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact",
+  "kind": "source-note",
+  "surface": "Letta",
+  "type": "Tool",
+  "quote": "versus Letta at 62%",
+  "id": "letta",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact",
+  "kind": "source-note",
+  "surface": "AppWorld",
+  "type": "Dataset",
+  "quote": "74% on AppWorld versus ACE at 70%",
+  "id": "appworld",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact",
+  "kind": "source-note",
+  "surface": "ACE",
+  "type": "Tool",
+  "quote": "versus ACE at 70%",
+  "id": "ace",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact",
+  "kind": "source-note",
+  "surface": "explicit regression control",
+  "type": "Concept",
+  "quote": "Growing Harness, Self-Harness, and Harness-R1 all use some form of explicit regression control",
+  "id": "explicit-regression-control",
+  "how": "new"
  },
  {
   "note": "notes-on-skill-atrophy-when-ai-reliance-erodes-developer-capability-agentpatterns-ai",
@@ -169026,7 +169305,7 @@
   "type": "Concept",
   "quote": "A recorded failure rate, not a calendar guess, decides how many clean runs prove a quarantine fix",
   "id": "quarantine-fix",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "the-measured-failure-rate-sizes-the-clean-run-count-that-proves-a-fix",
@@ -169044,7 +169323,7 @@
   "type": "Concept",
   "quote": "The exit count is sized from the lower of the entry rate and the combined rate",
   "id": "exit-count",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "the-measured-failure-rate-sizes-the-clean-run-count-that-proves-a-fix",
@@ -169053,7 +169332,7 @@
   "type": "Metric",
   "quote": "The exit count is sized from the lower of the entry rate and the combined rate",
   "id": "entry-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "the-measured-failure-rate-sizes-the-clean-run-count-that-proves-a-fix",
@@ -169080,7 +169359,7 @@
   "type": "Tool",
   "quote": "The exit arithmetic lives in the Testland source",
   "id": "testland",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "the-measured-failure-rate-sizes-the-clean-run-count-that-proves-a-fix",
@@ -169089,7 +169368,7 @@
   "type": "Concept",
   "quote": "The exit arithmetic lives in the Testland source",
   "id": "exit-arithmetic",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "the-necessity-success-gap-is-an-actionable-signal",

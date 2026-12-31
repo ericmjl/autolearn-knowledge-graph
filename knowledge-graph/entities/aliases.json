@@ -17743,7 +17743,9 @@
   "held-out-split": {
    "name": "held-out split",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "held-out splits"
+   ],
    "status": "auto"
   },
   "final-evaluation": {
@@ -19415,7 +19417,8 @@
    "aliases": [
     "gpt-5.4-nano",
     "GPT-5.4-nano",
-    "GPT-5-nano"
+    "GPT-5-nano",
+    "GPT-5.4 nano"
    ],
    "status": "auto"
   },
@@ -43352,7 +43355,9 @@
   "held-out-pass-rates": {
    "name": "held-out pass rates",
    "type": "Metric",
-   "aliases": [],
+   "aliases": [
+    "held-out pass rate"
+   ],
    "status": "auto"
   },
   "verifier-grounded-signatures": {
@@ -70252,6 +70257,84 @@
   },
   "exit-arithmetic": {
    "name": "exit arithmetic",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "aggregate-success": {
+   "name": "aggregate success",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "benchmark-gains": {
+   "name": "benchmark gains",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "growing-harness": {
+   "name": "Growing Harness",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "originshq.com": {
+   "name": "originshq.com",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "harness-r1": {
+   "name": "Harness-R1",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "helix": {
+   "name": "HELIX",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "jaz": {
+   "name": "JAZ",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "online-rl": {
+   "name": "online RL",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "invoke-primitive": {
+   "name": "invoke primitive",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "webarena-verified": {
+   "name": "WebArena-Verified",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stulife": {
+   "name": "StuLife",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "letta": {
+   "name": "Letta",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "explicit-regression-control": {
+   "name": "explicit regression control",
    "type": "Concept",
    "aliases": [],
    "status": "auto"
@@ -109730,6 +109813,66 @@
    "string": 0.9,
    "cosine": 0.676,
    "note": "the-measured-failure-rate-sizes-the-clean-run-count-that-proves-a-fix",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "aggregate success",
+   "b": "aggregate success rate",
+   "b_id": "aggregate-success-rate",
+   "string": 0.872,
+   "cosine": 0.936,
+   "note": "a-held-out-gate-is-a-hard-non-regression-constraint-not-a-tolerance-band",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "benchmark gains",
+   "b": "benchmark design",
+   "b_id": "benchmark-design",
+   "string": 0.8,
+   "cosine": 0.809,
+   "note": "a-held-out-gate-is-a-hard-non-regression-constraint-not-a-tolerance-band",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Growing Harness",
+   "b": "coding harness",
+   "b_id": "coding-harness",
+   "string": 0.828,
+   "cosine": 0.782,
+   "note": "a-held-out-gate-is-a-hard-non-regression-constraint-not-a-tolerance-band",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Harness-R1",
+   "b": "HarnessX",
+   "b_id": "harnessx",
+   "string": 0.778,
+   "cosine": 0.767,
+   "note": "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "online RL",
+   "b": "online-only",
+   "b_id": "online-only",
+   "string": 0.8,
+   "cosine": 0.734,
+   "note": "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "WebArena-Verified",
+   "b": "SWE-Bench Verified",
+   "b_id": "swe-bench-verified",
+   "string": 0.8,
+   "cosine": 0.743,
+   "note": "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
