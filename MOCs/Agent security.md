@@ -157,6 +157,7 @@
 - [[notes-on-reward-hacking-challenges-oversight-of-autonomous-research-agents|Reward Hacking Challenges Oversight of Autonomous Research Agents]]
 - [[notes-on-reward-hacking-defenses-are-fragile|Reward Hacking Defenses Are Fragile]]
 - [[notes-on-the-agent-that-broke-the-file-said-it-was-fine-shipwithai|The Agent That Broke the File Said It Was Fine — ShipWithAI]]
+- [[notes-on-flaky-test-quarantine-policy-rate-owner-expiry-exit|Flaky Test Quarantine Policy: Rate, Owner, Expiry, Exit]]
 
 ## Notes
 

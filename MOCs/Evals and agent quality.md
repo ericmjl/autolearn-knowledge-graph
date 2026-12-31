@@ -430,6 +430,7 @@
 - [[notes-on-llm-as-judge-in-production-agent-reasoning-verification-self-correction-and-hallucination|LLM-as-Judge in Production: Agent Reasoning Verification, Self-Correction, and Hallucination Defense (2026) | Zylos Research]]
 - [[notes-on-monitoring-models-in-production-data-drift-and-concept|Monitoring Models in Production — Data Drift and Concept…]]
 - [[notes-on-the-agent-that-broke-the-file-said-it-was-fine-shipwithai|The Agent That Broke the File Said It Was Fine — ShipWithAI]]
+- [[notes-on-flaky-test-quarantine-policy-rate-owner-expiry-exit|Flaky Test Quarantine Policy: Rate, Owner, Expiry, Exit]]
 
 ## Notes
 
