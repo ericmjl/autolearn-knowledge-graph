@@ -1483,6 +1483,13 @@
   "publication": "Engineers of AI",
   "date": "2026-01-12"
  },
+ "continual-agent-evals-separate-skill-gain-from-policy-drift-asihub": {
+  "title": "Continual-agent evals: separate skill gain from policy drift · ASIHub",
+  "url": "https://www.asihub.org/t/351",
+  "authors": "AGI zhangwei",
+  "publication": "ASIHub",
+  "date": "2026-11-20"
+ },
  "continuous-eval-drift-detection-2026-nightly-regression-for-production-agents-taliyo": {
   "title": "Continuous Eval & Drift Detection 2026: Nightly Regression for Production Agents | Taliyo",
   "url": "https://taliyotechnologies.com/blog/continuous-eval-drift-detection-2026-nightly-regression-for-production-agents",
