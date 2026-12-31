@@ -127,6 +127,7 @@
 - [[notes-on-task-ambiguity-in-humans-and-language-models|Task Ambiguity in Humans and Language Models]]
 - [[notes-on-ai-agent-failure-patterns-a-field-guide-papaya|AI Agent Failure Patterns: A Field Guide | Papaya]]
 - [[notes-on-scaling-your-observability-for-multi-agent-ai-systems|Scaling your observability for multi-agent AI systems]]
+- [[notes-on-rag-security-in-production-mirror-academy|RAG Security in Production | Mirror Academy]]
 
 ## Notes
 

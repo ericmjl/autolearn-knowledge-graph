@@ -50838,6 +50838,53 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/remove-a-leg-not-a-phrase-to-close-an-mcp-trust-boundary.md"
+    },
+    {
+      "id": "raw-rag-security-in-production-mirror-academy",
+      "type": "RawArticle",
+      "label": "RAG Security in Production | Mirror Academy",
+      "title": "RAG Security in Production | Mirror Academy",
+      "url": "https://mirrorsecurity.io/academy/A/vector-db-production",
+      "hash_sha256": "e1ccbceaba062a45",
+      "fetched_at": "2026-12-31T19:00:49Z",
+      "fetch_status": "ok",
+      "domain": "mirrorsecurity.io",
+      "path": "raw/rag-security-in-production-mirror-academy.md",
+      "created_at": "2026-12-31T19:04:50Z"
+    },
+    {
+      "id": "notes-on-rag-security-in-production-mirror-academy",
+      "type": "SourceNote",
+      "label": "Notes on: RAG Security in Production | Mirror Academy",
+      "title": "Notes on: RAG Security in Production | Mirror Academy",
+      "raw": "rag-security-in-production-mirror-academy",
+      "url": "https://mirrorsecurity.io/academy/A/vector-db-production",
+      "created_at": "2026-12-31T19:01:09Z",
+      "updated_at": "2026-12-31T19:01:09Z",
+      "path": "source-notes/notes-on-rag-security-in-production-mirror-academy.md"
+    },
+    {
+      "id": "fail-closed-controls-stop-poison-before-the-model-output-monitoring-catches-it-after",
+      "type": "EvergreenNote",
+      "label": "Fail-closed controls stop poison before the model; output monitoring catches it after",
+      "title": "Fail-closed controls stop poison before the model; output monitoring catches it after",
+      "slug": "fail-closed-controls-stop-poison-before-the-model-output-monitoring-catches-it-after",
+      "inputs": [
+        "notes-on-rag-security-in-production-mirror-academy",
+        "grounding-holds-only-when-every-rag-stage-fails-closed"
+      ],
+      "provenance_urls": [
+        "https://mirrorsecurity.io/academy/A/vector-db-production",
+        "https://cheatsheetseries.owasp.org/cheatsheets/RAG_Security_Cheat_Sheet.html",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-31T19:03:35Z",
+      "updated_at": "2026-12-31T19:03:35Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/fail-closed-controls-stop-poison-before-the-model-output-monitoring-catches-it-after.md"
     }
   ],
   "edges": [
@@ -78235,6 +78282,41 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-mcp-trust-boundary-test-card",
+      "target": "tool-descriptions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-mcp-trust-boundary-test-card",
+      "target": "coding-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-mcp-trust-boundary-test-card",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-mcp-trust-boundary-test-card",
+      "target": "mcp-server",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-mcp-trust-boundary-test-card",
+      "target": "tool-output",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -81423,6 +81505,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-rag-safety-exploring-knowledge-poisoning-attacks-to-retrieval-augmented-generation",
       "target": "raw-rag-safety-exploring-knowledge-poisoning-attacks-to-retrieval-augmented-generation"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-rag-security-in-production-mirror-academy",
+      "target": "raw-rag-security-in-production-mirror-academy"
     },
     {
       "type": "SUMMARIZES",
@@ -87265,6 +87352,16 @@
       "target": "a-routing-audit-trail-must-be-re-verified-or-it-reports-a-lie",
       "why": "Note A builds on Note B\u2019s re-verification discipline and adds a new tail-focused fidelity mechanism.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "fail-closed-controls-stop-poison-before-the-model-output-monitoring-catches-it-after",
+      "target": "notes-on-rag-security-in-production-mirror-academy"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "fail-closed-controls-stop-poison-before-the-model-output-monitoring-catches-it-after",
+      "target": "grounding-holds-only-when-every-rag-stage-fails-closed"
     },
     {
       "type": "SYNTHESIZES",
@@ -94204,36 +94301,36 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-mcp-trust-boundary-test-card",
-      "target": "tool-descriptions",
+      "source": "notes-on-rag-security-in-production-mirror-academy",
+      "target": "retrieved-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-mcp-trust-boundary-test-card",
-      "target": "coding-agents",
+      "source": "notes-on-rag-security-in-production-mirror-academy",
+      "target": "rag-poisoning",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-mcp-trust-boundary-test-card",
-      "target": "claude-code",
+      "source": "notes-on-rag-security-in-production-mirror-academy",
+      "target": "prompt-injection",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-mcp-trust-boundary-test-card",
-      "target": "mcp-server",
+      "source": "fail-closed-controls-stop-poison-before-the-model-output-monitoring-catches-it-after",
+      "target": "retrieved-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-mcp-trust-boundary-test-card",
-      "target": "tool-output",
+      "source": "fail-closed-controls-stop-poison-before-the-model-output-monitoring-catches-it-after",
+      "target": "grounding-note",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
