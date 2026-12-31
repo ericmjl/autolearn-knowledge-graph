@@ -129,6 +129,7 @@
 - [[notes-on-scaling-your-observability-for-multi-agent-ai-systems|Scaling your observability for multi-agent AI systems]]
 - [[notes-on-rag-security-in-production-mirror-academy|RAG Security in Production | Mirror Academy]]
 - [[notes-on-how-we-test-our-agents-by-committing-fraud|How we test our agents: by committing fraud]]
+- [[notes-on-llm-routers-cut-inference-costs-30-governance-challenges-bureau-of-ai-ai-governance-model|LLM Routers Cut Inference Costs 30%: Governance Challenges - Bureau of AI – AI Governance & Model Risk Management]]
 
 ## Notes
 
@@ -212,6 +213,7 @@
 - [[task-ambiguity-is-answered-with-in-context-examples-not-negative-space-specs-alone|Task ambiguity is answered with in-context examples, not negative-space specs alone]]
 - [[failure-patterns-only-separate-fatal-from-non-fatal-when-measured-per-business-use-case|Failure patterns only separate fatal from non-fatal when measured per business use case]]
 - [[interim-monitoring-across-delegation-hops-rests-on-trace-continuity-and-per-agent|Interim monitoring across delegation hops rests on trace continuity and per-agent attribution]]
+- [[a-routing-audit-trail-records-model-rationale-and-measured-quality-against-a-task|A routing audit trail records model, rationale, and measured quality against a task threshold]]
 
 ## Open questions
 

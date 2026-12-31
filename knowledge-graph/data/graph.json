@@ -51033,6 +51033,58 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/intent-verification-on-each-delegation-hop-is-the-mitigation-floor-under-delegation.md"
+    },
+    {
+      "id": "raw-llm-routers-cut-inference-costs-30-governance-challenges-bureau-of-ai-ai-governance-model",
+      "type": "RawArticle",
+      "label": "LLM Routers Cut Inference Costs 30%: Governance Challenges - Bureau of AI \u2013 AI Governance & Model Risk Management",
+      "title": "LLM Routers Cut Inference Costs 30%: Governance Challenges - Bureau of AI \u2013 AI Governance & Model Risk Management",
+      "url": "https://bureauofai.org/blog/llm-routers-just-cut-your-inference-bill-30-now-what",
+      "hash_sha256": "c380177b5f8aeef4",
+      "fetched_at": "2026-12-31T23:00:59Z",
+      "fetch_status": "ok",
+      "domain": "bureauofai.org",
+      "path": "raw/llm-routers-cut-inference-costs-30-governance-challenges-bureau-of-ai-ai-governance-model.md",
+      "created_at": "2026-12-31T23:05:49Z"
+    },
+    {
+      "id": "notes-on-llm-routers-cut-inference-costs-30-governance-challenges-bureau-of-ai-ai-governance-model",
+      "type": "SourceNote",
+      "label": "Notes on: LLM Routers Cut Inference Costs 30%: Governance Challenges - Bureau of AI \u2013 AI Governance & Model Risk Management",
+      "title": "Notes on: LLM Routers Cut Inference Costs 30%: Governance Challenges - Bureau of AI \u2013 AI Governance & Model Risk Management",
+      "raw": "llm-routers-cut-inference-costs-30-governance-challenges-bureau-of-ai-ai-governance-model",
+      "url": "https://bureauofai.org/blog/llm-routers-just-cut-your-inference-bill-30-now-what",
+      "created_at": "2026-12-31T23:01:14Z",
+      "updated_at": "2026-12-31T23:01:14Z",
+      "path": "source-notes/notes-on-llm-routers-cut-inference-costs-30-governance-challenges-bureau-of-ai-ai-governance-model.md"
+    },
+    {
+      "id": "a-routing-audit-trail-records-model-rationale-and-measured-quality-against-a-task",
+      "type": "EvergreenNote",
+      "label": "A routing audit trail records model, rationale, and measured quality against a task threshold",
+      "title": "A routing audit trail records model, rationale, and measured quality against a task threshold",
+      "slug": "a-routing-audit-trail-records-model-rationale-and-measured-quality-against-a-task",
+      "inputs": [
+        "notes-on-llm-routers-cut-inference-costs-30-governance-challenges-bureau-of-ai-ai-governance-model",
+        "tight-price-gaps-make-the-evaluation-trust-tax-erase-routing-savings",
+        "a-routing-audit-trail-must-be-re-verified-or-it-reports-a-lie"
+      ],
+      "provenance_urls": [
+        "https://bureauofai.org/blog/llm-routers-just-cut-your-inference-bill-30-now-what",
+        "https://www.fiddler.ai/blog/llm-routers-cost-vs-quality",
+        "https://www.langchain.com/blog/switchyard-agent-routing-benchmark",
+        "https://managed-code.com/blog-post/are-ai-agents-more-expensive-than-humans",
+        "https://larsfaye.com/articles/agentic-coding-is-a-trap",
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://www.orcarouter.ai/blog/auto-router",
+        "https://arxiv.org/abs/2607.20860"
+      ],
+      "created_at": "2026-12-31T23:04:34Z",
+      "updated_at": "2026-12-31T23:04:34Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-routing-audit-trail-records-model-rationale-and-measured-quality-against-a-task.md"
     }
   ],
   "edges": [
@@ -78563,6 +78615,20 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "intent-verification-on-each-delegation-hop-is-the-mitigation-floor-under-delegation",
+      "target": "agent-keeps",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "intent-verification-on-each-delegation-hop-is-the-mitigation-floor-under-delegation",
+      "target": "agent-action",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -81086,6 +81152,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-llm-router-quality-degradation-and-silent-user-churn",
       "target": "raw-llm-router-quality-degradation-and-silent-user-churn"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-llm-routers-cut-inference-costs-30-governance-challenges-bureau-of-ai-ai-governance-model",
+      "target": "raw-llm-routers-cut-inference-costs-30-governance-challenges-bureau-of-ai-ai-governance-model"
     },
     {
       "type": "SUMMARIZES",
@@ -83958,6 +84029,21 @@
       "target": "tight-price-gaps-make-the-evaluation-trust-tax-erase-routing-savings",
       "why": "A builds on B\u2019s price-gap/verification-cost ledger and adds the audit-trail re-verification requirement.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-routing-audit-trail-records-model-rationale-and-measured-quality-against-a-task",
+      "target": "notes-on-llm-routers-cut-inference-costs-30-governance-challenges-bureau-of-ai-ai-governance-model"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-routing-audit-trail-records-model-rationale-and-measured-quality-against-a-task",
+      "target": "tight-price-gaps-make-the-evaluation-trust-tax-erase-routing-savings"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-routing-audit-trail-records-model-rationale-and-measured-quality-against-a-task",
+      "target": "a-routing-audit-trail-must-be-re-verified-or-it-reports-a-lie"
     },
     {
       "type": "SYNTHESIZES",
@@ -94592,15 +94678,43 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "intent-verification-on-each-delegation-hop-is-the-mitigation-floor-under-delegation",
-      "target": "agent-keeps",
+      "source": "notes-on-llm-routers-cut-inference-costs-30-governance-challenges-bureau-of-ai-ai-governance-model",
+      "target": "continuous-evaluation",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "intent-verification-on-each-delegation-hop-is-the-mitigation-floor-under-delegation",
-      "target": "agent-action",
+      "source": "notes-on-llm-routers-cut-inference-costs-30-governance-challenges-bureau-of-ai-ai-governance-model",
+      "target": "benchmark-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-routers-cut-inference-costs-30-governance-challenges-bureau-of-ai-ai-governance-model",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-routing-audit-trail-records-model-rationale-and-measured-quality-against-a-task",
+      "target": "cost-side",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-routing-audit-trail-records-model-rationale-and-measured-quality-against-a-task",
+      "target": "continuous-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-routing-audit-trail-records-model-rationale-and-measured-quality-against-a-task",
+      "target": "routing",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

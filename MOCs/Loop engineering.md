@@ -235,6 +235,7 @@
 - [[notes-on-ai-coding-agents-need-independent-verification-gates-not-just-wider-scope|AI coding agents need independent verification gates, not just wider scope]]
 - [[notes-on-six-systems-making-the-agent-harness-a-trainable-artifact|Six Systems Making the Agent Harness a Trainable Artifact]]
 - [[notes-on-simhack-predicting-the-onset-of-detectable-reward-hacking-before-rl-training|SimHack: Predicting the onset of detectable reward hacking before RL training]]
+- [[notes-on-llm-routers-cut-inference-costs-30-governance-challenges-bureau-of-ai-ai-governance-model|LLM Routers Cut Inference Costs 30%: Governance Challenges - Bureau of AI – AI Governance & Model Risk Management]]
 
 ## Notes
 
@@ -491,6 +492,7 @@
 - [[retention-checks-run-on-the-harness-trajectory-not-the-task-stream|Retention checks run on the harness trajectory, not the task stream]]
 - [[predicting-reward-hacking-onset-before-training-turns-detection-into-recipe-selection|Predicting reward-hacking onset before training turns detection into recipe selection]]
 - [[pr-time-simulation-gates-keep-drift-attributable-to-the-change|PR-time simulation gates keep drift attributable to the change]]
+- [[a-routing-audit-trail-records-model-rationale-and-measured-quality-against-a-task|A routing audit trail records model, rationale, and measured quality against a task threshold]]
 
 ## Open questions
 
