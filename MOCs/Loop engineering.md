@@ -233,6 +233,7 @@
 - [[notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo|Building a Knowledge Base Drift Monitoring Pipeline for Production AI Agents — Armalo]]
 - [[notes-on-monitoring-models-in-production-data-drift-and-concept|Monitoring Models in Production — Data Drift and Concept…]]
 - [[notes-on-ai-coding-agents-need-independent-verification-gates-not-just-wider-scope|AI coding agents need independent verification gates, not just wider scope]]
+- [[notes-on-six-systems-making-the-agent-harness-a-trainable-artifact|Six Systems Making the Agent Harness a Trainable Artifact]]
 
 ## Notes
 
@@ -485,6 +486,7 @@
 - [[window-horizons-and-a-frozen-baseline-govern-production-drift-gates|Window horizons and a frozen baseline govern production drift gates]]
 - [[reward-hacking-defenses-fail-on-unseen-hacks-and-the-wrong-route|Reward-hacking defenses fail on unseen hacks and the wrong route]]
 - [[the-measured-failure-rate-sizes-the-clean-run-count-that-proves-a-fix|The measured failure rate sizes the clean-run count that proves a fix]]
+- [[a-held-out-gate-is-a-hard-non-regression-constraint-not-a-tolerance-band|A held-out gate is a hard non-regression constraint, not a tolerance band]]
 
 ## Open questions
 

@@ -50405,6 +50405,66 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/the-measured-failure-rate-sizes-the-clean-run-count-that-proves-a-fix.md"
+    },
+    {
+      "id": "raw-six-systems-making-the-agent-harness-a-trainable-artifact",
+      "type": "RawArticle",
+      "label": "Six Systems Making the Agent Harness a Trainable Artifact",
+      "title": "Six Systems Making the Agent Harness a Trainable Artifact",
+      "url": "https://originshq.com/blog/six-systems-trainable-agent-harness/",
+      "hash_sha256": "8ac007380044b4bd",
+      "fetched_at": "2026-12-31T11:01:09Z",
+      "fetch_status": "ok",
+      "domain": "originshq.com",
+      "path": "raw/six-systems-making-the-agent-harness-a-trainable-artifact.md",
+      "created_at": "2026-12-31T11:07:06Z"
+    },
+    {
+      "id": "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact",
+      "type": "SourceNote",
+      "label": "Notes on: Six Systems Making the Agent Harness a Trainable Artifact",
+      "title": "Notes on: Six Systems Making the Agent Harness a Trainable Artifact",
+      "raw": "six-systems-making-the-agent-harness-a-trainable-artifact",
+      "url": "https://originshq.com/blog/six-systems-trainable-agent-harness/",
+      "created_at": "2026-12-31T11:01:34Z",
+      "updated_at": "2026-12-31T11:01:34Z",
+      "path": "source-notes/notes-on-six-systems-making-the-agent-harness-a-trainable-artifact.md"
+    },
+    {
+      "id": "a-held-out-gate-is-a-hard-non-regression-constraint-not-a-tolerance-band",
+      "type": "EvergreenNote",
+      "label": "A held-out gate is a hard non-regression constraint, not a tolerance band",
+      "title": "A held-out gate is a hard non-regression constraint, not a tolerance band",
+      "slug": "a-held-out-gate-is-a-hard-non-regression-constraint-not-a-tolerance-band",
+      "inputs": [
+        "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact",
+        "frozen-regression-suites-and-held-out-transfer-not-benchmark-gains-gate-harness-promotion"
+      ],
+      "provenance_urls": [
+        "https://originshq.com/blog/six-systems-trainable-agent-harness/",
+        "https://diggingbeagle.com/cases/every-tested-self-evolving-agent-gained-tasks-while-regressing-on-solved-tasks/",
+        "https://bonfiresystems.com/blog/regression-test-self-evolving-ai-agent-edits",
+        "https://arxiv.org/html/2608.10178",
+        "https://arxiv.org/html/2611.23476v1",
+        "https://arxiv.org/html/2607.12227v4",
+        "https://lilianweng.github.io/posts/2026-07-04-harness/",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://eugeneyan.com/writing/cybersecurity-evals",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent",
+        "https://arxiv.org/html/2607.08124v3"
+      ],
+      "created_at": "2026-12-31T11:06:02Z",
+      "updated_at": "2026-12-31T11:06:02Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-held-out-gate-is-a-hard-non-regression-constraint-not-a-tolerance-band.md"
     }
   ],
   "edges": [
@@ -81069,6 +81129,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact",
+      "target": "raw-six-systems-making-the-agent-harness-a-trainable-artifact"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-skill-atrophy-when-ai-reliance-erodes-developer-capability-agentpatterns-ai",
       "target": "raw-skill-atrophy-when-ai-reliance-erodes-developer-capability-agentpatterns-ai"
     },
@@ -82457,6 +82522,16 @@
       "type": "SYNTHESIZES",
       "source": "a-held-out-gain-counts-only-if-it-clears-a-matched-budget-baseline",
       "target": "harness-evolution-pays-off-only-with-a-dense-held-out-oracle"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-held-out-gate-is-a-hard-non-regression-constraint-not-a-tolerance-band",
+      "target": "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-held-out-gate-is-a-hard-non-regression-constraint-not-a-tolerance-band",
+      "target": "frozen-regression-suites-and-held-out-transfer-not-benchmark-gains-gate-harness-promotion"
     },
     {
       "type": "SYNTHESIZES",
@@ -93389,6 +93464,41 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact",
+      "target": "harness-evolution",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact",
+      "target": "agent-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact",
+      "target": "inference-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact",
+      "target": "model-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-held-out-gate-is-a-hard-non-regression-constraint-not-a-tolerance-band",
+      "target": "harness-edit",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }
