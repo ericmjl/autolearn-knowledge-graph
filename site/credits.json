@@ -748,6 +748,13 @@
   "publication": "Managed Code",
   "date": "2026-07-08"
  },
+ "arxiv-org-abs-2604-02767": {
+  "title": "arxiv.org/abs/2604.02767",
+  "url": "https://arxiv.org/pdf/2604.02767",
+  "authors": "KrishnaSaiReddy Patil",
+  "publication": "arXiv",
+  "date": "2026-04-06"
+ },
  "auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline": {
   "title": "Auditing and Repairing LLM-as-Judge Failures in a Production Text-to-SQL Pipeline",
   "url": "https://arxiv.org/html/2609.30290",
