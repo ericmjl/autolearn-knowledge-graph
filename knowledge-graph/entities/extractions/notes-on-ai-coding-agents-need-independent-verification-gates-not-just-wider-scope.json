@@ -1,0 +1,134 @@
+{
+ "note": "notes-on-ai-coding-agents-need-independent-verification-gates-not-just-wider-scope",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "c0e3f3fc830e7c09",
+ "extracted_at": "2026-12-31T04:11:37-05:00",
+ "prompt_tokens": 1733,
+ "completion_tokens": 8208,
+ "reasoning_tokens": 7248,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 154.2,
+ "completion_tokens_all": 8208,
+ "entities": [
+  {
+   "name": "autonomy",
+   "type": "Concept",
+   "quote": "an agent's autonomy is bounded by the strength of its independent verification gate, not by how much code it writes or how few checkpoints it has."
+  },
+  {
+   "name": "verification gate",
+   "type": "Concept",
+   "quote": "Autonomy has three dimensions (scope, checkpoint frequency, verification gate) and the gate carries the most weight."
+  },
+  {
+   "name": "gate failures",
+   "type": "Concept",
+   "quote": "Skipping levels produces gate failures (vacuous tests, tests fitted to code instead of requirements, integration bugs in production)"
+  },
+  {
+   "name": "independent checks",
+   "type": "Concept",
+   "quote": "that more sophisticated agents do not resolve and independent checks do."
+  },
+  {
+   "name": "Kane CLI",
+   "type": "Tool",
+   "quote": "Kane CLI runs committed requirement-derived tests as the gate."
+  },
+  {
+   "name": "committed requirement-derived tests",
+   "type": "Concept",
+   "quote": "Kane CLI runs committed requirement-derived tests as the gate."
+  },
+  {
+   "name": "Level 2",
+   "type": "Concept",
+   "quote": "Level 2 passing tests are a claim, not proof."
+  },
+  {
+   "name": "Level 3",
+   "type": "Concept",
+   "quote": "Level 3 gates are defined by three principles."
+  },
+  {
+   "name": "CODEOWNERS",
+   "type": "Tool",
+   "quote": "the agent cannot modify them (committed, reviewed, protected via CODEOWNERS and branch protection)"
+  },
+  {
+   "name": "Level 4",
+   "type": "Concept",
+   "quote": "Level 4 runs the gate in parallel with evidence packages."
+  },
+  {
+   "name": "evidence packages",
+   "type": "Concept",
+   "quote": "Level 4 runs the gate in parallel with evidence packages."
+  }
+ ],
+ "relations": [
+  {
+   "source": "autonomy",
+   "relation": "depends_on",
+   "target": "verification gate",
+   "quote": "an agent's autonomy is bounded by the strength of its independent verification gate, not by how much code it writes or how few checkpoints it has.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says autonomy is bounded by the strength of the independent verification gate."
+  },
+  {
+   "source": "Kane CLI",
+   "relation": "uses",
+   "target": "committed requirement-derived tests",
+   "quote": "Kane CLI runs committed requirement-derived tests as the gate.",
+   "verifier": "supported",
+   "verifier_reason": "Kane CLI runs committed requirement-derived tests as the gate.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Level 2",
+   "relation": "contrasts_with",
+   "target": "Level 3",
+   "quote": "Level 2 passing tests are a claim, not proof. Most teams operate at Level 2, and running tests before opening a PR provides value but does not constitute advancement to Level 3 if the agent generated those tests in the same session.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts Level 2 passing tests with Level 3 advancement."
+  },
+  {
+   "source": "Level 3",
+   "relation": "depends_on",
+   "target": "CODEOWNERS",
+   "quote": "Level 3 gates are defined by three principles. Checks derive from requirements, not code; the agent cannot modify them (committed, reviewed, protected via CODEOWNERS and branch protection); a separate process determines pass or fail on criteria a human approved.",
+   "verifier": "supported",
+   "verifier_reason": "Level 3 gates are protected via CODEOWNERS and branch protection."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "gate failures",
+   "relation": "contrasts_with",
+   "target": "independent checks",
+   "quote": "Skipping levels produces gate failures (vacuous tests, tests fitted to code instead of requirements, integration bugs in production) that more sophisticated agents do not resolve and independent checks do.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote contrasts independent checks with more sophisticated agents, not gate failures directly."
+  },
+  {
+   "source": "evidence packages",
+   "relation": "part_of",
+   "target": "Level 4",
+   "quote": "Level 4 runs the gate in parallel with evidence packages.",
+   "verifier": "co_mention",
+   "verifier_reason": "Evidence packages run in parallel with the gate, not as a part of Level 4."
+  }
+ ]
+}

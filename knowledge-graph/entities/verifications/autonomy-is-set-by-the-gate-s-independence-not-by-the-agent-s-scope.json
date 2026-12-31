@@ -1,0 +1,38 @@
+{
+ "note": "autonomy-is-set-by-the-gate-s-independence-not-by-the-agent-s-scope",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 963,
+ "completion_tokens": 567,
+ "reasoning_tokens": 442,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.8,
+ "completion_tokens_all": 567,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Autonomy",
+   "relation": "depends_on",
+   "target": "gate's independence",
+   "verdict": "supported",
+   "reason": "Quote says autonomy is set by the gate's independence."
+  },
+  {
+   "id": 1,
+   "source": "verification gate",
+   "relation": "part_of",
+   "target": "Autonomy",
+   "verdict": "supported",
+   "reason": "Autonomy decomposes into three dimensions including the verification gate."
+  },
+  {
+   "id": 2,
+   "source": "gates",
+   "relation": "measured_by",
+   "target": "measured breakage",
+   "verdict": "supported",
+   "reason": "Quote reports measured breakage values for gates catching/missing mutants."
+  }
+ ]
+}

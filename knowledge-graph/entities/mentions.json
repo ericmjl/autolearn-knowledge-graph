@@ -2148,7 +2148,7 @@
   "type": "Concept",
   "quote": "A fresh-context verifier is structurally necessary even when measured catch rate ties across context policies.",
   "id": "fresh-context-verifier",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-fresh-context-verifier-is-structurally-necessary-even-when-catch-rate-ties",
@@ -2157,7 +2157,7 @@
   "type": "Organization",
   "quote": "In the ShipWithAI source, the identical broken fixture produced 10/10 catches across self-report, contaminated, and fresh context",
   "id": "shipwithai",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-fresh-context-verifier-is-structurally-necessary-even-when-catch-rate-ties",
@@ -2166,7 +2166,7 @@
   "type": "Tool",
   "quote": "forced to run shellcheck itself and report that run's actual output",
   "id": "shellcheck",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-fresh-context-verifier-is-structurally-necessary-even-when-catch-rate-ties",
@@ -2175,7 +2175,7 @@
   "type": "Tool",
   "quote": "An independent harness sweep confirmed bash -n exit 2 and shellcheck exit 1 on all 30 scratch copies",
   "id": "bash--n",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-fresh-context-verifier-is-structurally-necessary-even-when-catch-rate-ties",
@@ -2193,7 +2193,7 @@
   "type": "Dataset",
   "quote": "resolution fell from 12.47% to 3.97% and 0.55% on leakage-free SWE-Bench+",
   "id": "swe-bench+",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-fresh-context-verifier-is-structurally-necessary-even-when-catch-rate-ties",
@@ -2220,7 +2220,7 @@
   "type": "Metric",
   "quote": "resolution fell from 12.47% to 3.97% and 0.55% on leakage-free SWE-Bench+",
   "id": "resolution",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-fresh-context-verifier-is-structurally-necessary-even-when-catch-rate-ties",
@@ -2229,7 +2229,7 @@
   "type": "Concept",
   "quote": "the contaminated arm handed a false file-is-clean claim still caught the break 10/10",
   "id": "contaminated-arm",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-fresh-context-verifier-is-structurally-necessary-even-when-catch-rate-ties",
@@ -2238,7 +2238,7 @@
   "type": "Method",
   "quote": "An independent harness sweep confirmed bash -n exit 2 and shellcheck exit 1 on all 30 scratch copies",
   "id": "independent-harness-sweep",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-frozen-canary-settles-model-drift-apart-from-input-drift-in-minutes",
@@ -14487,6 +14487,96 @@
   "type": "Metric",
   "quote": "the same move cuts long-context false negatives from 87.9 percent to 1.7-3.0 percent",
   "id": "long-context-false-negatives",
+  "how": "alias"
+ },
+ {
+  "note": "autonomy-is-set-by-the-gate-s-independence-not-by-the-agent-s-scope",
+  "kind": "evergreen",
+  "surface": "Autonomy",
+  "type": "Concept",
+  "quote": "Autonomy is set by the gate's independence, not by the agent's scope",
+  "id": "autonomy",
+  "how": "new"
+ },
+ {
+  "note": "autonomy-is-set-by-the-gate-s-independence-not-by-the-agent-s-scope",
+  "kind": "evergreen",
+  "surface": "gate's independence",
+  "type": "Concept",
+  "quote": "Autonomy is set by the gate's independence, not by the agent's scope",
+  "id": "gate-s-independence",
+  "how": "new"
+ },
+ {
+  "note": "autonomy-is-set-by-the-gate-s-independence-not-by-the-agent-s-scope",
+  "kind": "evergreen",
+  "surface": "verification gate",
+  "type": "Concept",
+  "quote": "autonomy decomposes into three dimensions: scope (how much work the agent handles alone), checkpoint frequency (how regularly humans review), and the verification gate (whether the output meets standards)",
+  "id": "verification-gate",
+  "how": "alias"
+ },
+ {
+  "note": "autonomy-is-set-by-the-gate-s-independence-not-by-the-agent-s-scope",
+  "kind": "evergreen",
+  "surface": "gates",
+  "type": "Concept",
+  "quote": "measured breakage is 13% when gates catch injected mutants, 8% when they miss, and 0% when the gate is vacuous",
+  "id": "gates",
+  "how": "alias"
+ },
+ {
+  "note": "autonomy-is-set-by-the-gate-s-independence-not-by-the-agent-s-scope",
+  "kind": "evergreen",
+  "surface": "measured breakage",
+  "type": "Metric",
+  "quote": "measured breakage is 13% when gates catch injected mutants, 8% when they miss, and 0% when the gate is vacuous",
+  "id": "measured-breakage",
+  "how": "alias"
+ },
+ {
+  "note": "autonomy-is-set-by-the-gate-s-independence-not-by-the-agent-s-scope",
+  "kind": "evergreen",
+  "surface": "false done",
+  "type": "Concept",
+  "quote": "gates keep false done observable",
+  "id": "false-done",
+  "how": "alias"
+ },
+ {
+  "note": "autonomy-is-set-by-the-gate-s-independence-not-by-the-agent-s-scope",
+  "kind": "evergreen",
+  "surface": "inert-test failure mode",
+  "type": "Concept",
+  "quote": "Naming the inert-test failure mode in the brief moved an identical job from 1 of 3 real tests to 3 of 3.",
+  "id": "inert-test-failure-mode",
+  "how": "alias"
+ },
+ {
+  "note": "autonomy-is-set-by-the-gate-s-independence-not-by-the-agent-s-scope",
+  "kind": "evergreen",
+  "surface": "vacuous tests",
+  "type": "Concept",
+  "quote": "produce vacuous tests, assertions fitted to code rather than requirements",
+  "id": "vacuous-tests",
+  "how": "new"
+ },
+ {
+  "note": "autonomy-is-set-by-the-gate-s-independence-not-by-the-agent-s-scope",
+  "kind": "evergreen",
+  "surface": "parallel execution",
+  "type": "Method",
+  "quote": "pushing a Level 2 self-tested agent straight into Level 4 parallel execution",
+  "id": "parallel-execution",
+  "how": "new"
+ },
+ {
+  "note": "autonomy-is-set-by-the-gate-s-independence-not-by-the-agent-s-scope",
+  "kind": "evergreen",
+  "surface": "containment",
+  "type": "Concept",
+  "quote": "unattended autopilot with containment (monitoring, feature flags, rollback, which no testing tool supplies)",
+  "id": "containment",
   "how": "alias"
  },
  {
@@ -55356,6 +55446,105 @@
   "type": "Metric",
   "quote": "Current agent benchmarks and evaluation practices narrowly focus on accuracy without attention to other metrics.",
   "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-coding-agents-need-independent-verification-gates-not-just-wider-scope",
+  "kind": "source-note",
+  "surface": "autonomy",
+  "type": "Concept",
+  "quote": "an agent's autonomy is bounded by the strength of its independent verification gate, not by how much code it writes or how few checkpoints it has.",
+  "id": "autonomy",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-coding-agents-need-independent-verification-gates-not-just-wider-scope",
+  "kind": "source-note",
+  "surface": "verification gate",
+  "type": "Concept",
+  "quote": "Autonomy has three dimensions (scope, checkpoint frequency, verification gate) and the gate carries the most weight.",
+  "id": "verification-gate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-coding-agents-need-independent-verification-gates-not-just-wider-scope",
+  "kind": "source-note",
+  "surface": "gate failures",
+  "type": "Concept",
+  "quote": "Skipping levels produces gate failures (vacuous tests, tests fitted to code instead of requirements, integration bugs in production)",
+  "id": "gate-failures",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-coding-agents-need-independent-verification-gates-not-just-wider-scope",
+  "kind": "source-note",
+  "surface": "independent checks",
+  "type": "Concept",
+  "quote": "that more sophisticated agents do not resolve and independent checks do.",
+  "id": "independent-checks",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-coding-agents-need-independent-verification-gates-not-just-wider-scope",
+  "kind": "source-note",
+  "surface": "Kane CLI",
+  "type": "Tool",
+  "quote": "Kane CLI runs committed requirement-derived tests as the gate.",
+  "id": "kane-cli",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-coding-agents-need-independent-verification-gates-not-just-wider-scope",
+  "kind": "source-note",
+  "surface": "committed requirement-derived tests",
+  "type": "Concept",
+  "quote": "Kane CLI runs committed requirement-derived tests as the gate.",
+  "id": "committed-requirement-derived-tests",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-coding-agents-need-independent-verification-gates-not-just-wider-scope",
+  "kind": "source-note",
+  "surface": "Level 2",
+  "type": "Concept",
+  "quote": "Level 2 passing tests are a claim, not proof.",
+  "id": "level-2",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-coding-agents-need-independent-verification-gates-not-just-wider-scope",
+  "kind": "source-note",
+  "surface": "Level 3",
+  "type": "Concept",
+  "quote": "Level 3 gates are defined by three principles.",
+  "id": "level-3",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-coding-agents-need-independent-verification-gates-not-just-wider-scope",
+  "kind": "source-note",
+  "surface": "CODEOWNERS",
+  "type": "Tool",
+  "quote": "the agent cannot modify them (committed, reviewed, protected via CODEOWNERS and branch protection)",
+  "id": "codeowners",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-coding-agents-need-independent-verification-gates-not-just-wider-scope",
+  "kind": "source-note",
+  "surface": "Level 4",
+  "type": "Concept",
+  "quote": "Level 4 runs the gate in parallel with evidence packages.",
+  "id": "level-4",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-coding-agents-need-independent-verification-gates-not-just-wider-scope",
+  "kind": "source-note",
+  "surface": "evidence packages",
+  "type": "Concept",
+  "quote": "Level 4 runs the gate in parallel with evidence packages.",
+  "id": "evidence-packages",
   "how": "alias"
  },
  {
@@ -128607,7 +128796,7 @@
   "type": "Concept",
   "quote": "A ShipWithAI post tests a verifier agent's three context policies on the same broken shellcheck fixture",
   "id": "shellcheck-fixture",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-agent-that-broke-the-file-said-it-was-fine-shipwithai",
@@ -128616,7 +128805,7 @@
   "type": "Concept",
   "quote": "Three context policies tie on catch rate.",
   "id": "context-policies",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-agent-that-broke-the-file-said-it-was-fine-shipwithai",
@@ -128643,7 +128832,7 @@
   "type": "Concept",
   "quote": "the Part 3 incident (a fix agent that self-reported success after breaking a file, caught by a fresh verify agent)",
   "id": "part-3-incident",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-agent-that-broke-the-file-said-it-was-fine-shipwithai",

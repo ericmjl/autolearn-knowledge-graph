@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-ai-coding-agents-need-independent-verification-gates-not-just-wider-scope",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1123,
+ "completion_tokens": 1000,
+ "reasoning_tokens": 750,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.3,
+ "completion_tokens_all": 1000,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "autonomy",
+   "relation": "depends_on",
+   "target": "verification gate",
+   "verdict": "supported",
+   "reason": "Quote says autonomy is bounded by the strength of the independent verification gate."
+  },
+  {
+   "id": 1,
+   "source": "gate failures",
+   "relation": "contrasts_with",
+   "target": "independent checks",
+   "verdict": "co_mention",
+   "reason": "Quote contrasts independent checks with more sophisticated agents, not gate failures directly."
+  },
+  {
+   "id": 2,
+   "source": "Kane CLI",
+   "relation": "uses",
+   "target": "committed requirement-derived tests",
+   "verdict": "supported",
+   "reason": "Kane CLI runs committed requirement-derived tests as the gate."
+  },
+  {
+   "id": 3,
+   "source": "Level 2",
+   "relation": "contrasts_with",
+   "target": "Level 3",
+   "verdict": "supported",
+   "reason": "Quote contrasts Level 2 passing tests with Level 3 advancement."
+  },
+  {
+   "id": 4,
+   "source": "Level 3",
+   "relation": "depends_on",
+   "target": "CODEOWNERS",
+   "verdict": "supported",
+   "reason": "Level 3 gates are protected via CODEOWNERS and branch protection."
+  },
+  {
+   "id": 5,
+   "source": "evidence packages",
+   "relation": "part_of",
+   "target": "Level 4",
+   "verdict": "co_mention",
+   "reason": "Evidence packages run in parallel with the gate, not as a part of Level 4."
+  }
+ ]
+}

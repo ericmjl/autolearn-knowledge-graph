@@ -1,0 +1,102 @@
+{
+ "note": "autonomy-is-set-by-the-gate-s-independence-not-by-the-agent-s-scope",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "921a754d2cda637d",
+ "extracted_at": "2026-12-31T04:10:42-05:00",
+ "prompt_tokens": 1536,
+ "completion_tokens": 3947,
+ "reasoning_tokens": 3188,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 100.0,
+ "completion_tokens_all": 3947,
+ "entities": [
+  {
+   "name": "Autonomy",
+   "type": "Concept",
+   "quote": "Autonomy is set by the gate's independence, not by the agent's scope"
+  },
+  {
+   "name": "gate's independence",
+   "type": "Concept",
+   "quote": "Autonomy is set by the gate's independence, not by the agent's scope"
+  },
+  {
+   "name": "verification gate",
+   "type": "Concept",
+   "quote": "autonomy decomposes into three dimensions: scope (how much work the agent handles alone), checkpoint frequency (how regularly humans review), and the verification gate (whether the output meets standards)"
+  },
+  {
+   "name": "gates",
+   "type": "Concept",
+   "quote": "measured breakage is 13% when gates catch injected mutants, 8% when they miss, and 0% when the gate is vacuous"
+  },
+  {
+   "name": "measured breakage",
+   "type": "Metric",
+   "quote": "measured breakage is 13% when gates catch injected mutants, 8% when they miss, and 0% when the gate is vacuous"
+  },
+  {
+   "name": "false done",
+   "type": "Concept",
+   "quote": "gates keep false done observable"
+  },
+  {
+   "name": "inert-test failure mode",
+   "type": "Concept",
+   "quote": "Naming the inert-test failure mode in the brief moved an identical job from 1 of 3 real tests to 3 of 3."
+  },
+  {
+   "name": "vacuous tests",
+   "type": "Concept",
+   "quote": "produce vacuous tests, assertions fitted to code rather than requirements"
+  },
+  {
+   "name": "parallel execution",
+   "type": "Method",
+   "quote": "pushing a Level 2 self-tested agent straight into Level 4 parallel execution"
+  },
+  {
+   "name": "containment",
+   "type": "Concept",
+   "quote": "unattended autopilot with containment (monitoring, feature flags, rollback, which no testing tool supplies)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Autonomy",
+   "relation": "depends_on",
+   "target": "gate's independence",
+   "quote": "Autonomy is set by the gate's independence, not by the agent's scope",
+   "verifier": "supported",
+   "verifier_reason": "Quote says autonomy is set by the gate's independence."
+  },
+  {
+   "source": "verification gate",
+   "relation": "part_of",
+   "target": "Autonomy",
+   "quote": "autonomy decomposes into three dimensions: scope (how much work the agent handles alone), checkpoint frequency (how regularly humans review), and the verification gate (whether the output meets standards)",
+   "verifier": "supported",
+   "verifier_reason": "Autonomy decomposes into three dimensions including the verification gate."
+  },
+  {
+   "source": "gates",
+   "relation": "measured_by",
+   "target": "measured breakage",
+   "quote": "measured breakage is 13% when gates catch injected mutants, 8% when they miss, and 0% when the gate is vacuous",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports measured breakage values for gates catching/missing mutants."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

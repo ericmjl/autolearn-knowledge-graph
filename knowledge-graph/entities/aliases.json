@@ -70139,6 +70139,66 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "autonomy": {
+   "name": "Autonomy",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gate-s-independence": {
+   "name": "gate's independence",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "vacuous-tests": {
+   "name": "vacuous tests",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "parallel-execution": {
+   "name": "parallel execution",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gate-failures": {
+   "name": "gate failures",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "kane-cli": {
+   "name": "Kane CLI",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "committed-requirement-derived-tests": {
+   "name": "committed requirement-derived tests",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "level-2": {
+   "name": "Level 2",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "level-3": {
+   "name": "Level 3",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "level-4": {
+   "name": "Level 4",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -109514,6 +109574,76 @@
    "string": 0.786,
    "cosine": 0.753,
    "note": "notes-on-the-agent-that-broke-the-file-said-it-was-fine-shipwithai",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Autonomy",
+   "b": "Autonomous agents",
+   "b_id": "autonomous-agents",
+   "string": 0.824,
+   "cosine": 0.844,
+   "note": "autonomy-is-set-by-the-gate-s-independence-not-by-the-agent-s-scope",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "gate's independence",
+   "b": "independence",
+   "b_id": "independence",
+   "string": 0.774,
+   "cosine": 0.795,
+   "note": "autonomy-is-set-by-the-gate-s-independence-not-by-the-agent-s-scope",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "parallel execution",
+   "b": "Parallel delegation",
+   "b_id": "parallel-delegation",
+   "string": 0.811,
+   "cosine": 0.832,
+   "note": "autonomy-is-set-by-the-gate-s-independence-not-by-the-agent-s-scope",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "gate failures",
+   "b": "edge-case failure",
+   "b_id": "edge-case-failure",
+   "string": 0.759,
+   "cosine": 0.708,
+   "note": "notes-on-ai-coding-agents-need-independent-verification-gates-not-just-wider-scope",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Level 2",
+   "b": "Level 5 pipeline",
+   "b_id": "level-5-pipeline",
+   "string": 0.857,
+   "cosine": 0.722,
+   "note": "notes-on-ai-coding-agents-need-independent-verification-gates-not-just-wider-scope",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Level 3",
+   "b": "Level 2",
+   "b_id": "level-2",
+   "string": 0.857,
+   "cosine": 0.862,
+   "note": "notes-on-ai-coding-agents-need-independent-verification-gates-not-just-wider-scope",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Level 4",
+   "b": "Level 3",
+   "b_id": "level-3",
+   "string": 0.857,
+   "cosine": 0.867,
+   "note": "notes-on-ai-coding-agents-need-independent-verification-gates-not-just-wider-scope",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

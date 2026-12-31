@@ -14722,6 +14722,22 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "autonomy": {
+   "evidence_quote": "an agent's autonomy is bounded by the strength of its independent verification gate",
+   "generated_at": "2026-12-31T04:44:32-05:00",
+   "input_hash": "f636780309b725c3",
+   "model": "inkling-2-mini",
+   "name": "Autonomy",
+   "prompt_version": "d4",
+   "source_notes": [
+    "autonomy-is-set-by-the-gate-s-independence-not-by-the-agent-s-scope",
+    "notes-on-ai-coding-agents-need-independent-verification-gates-not-just-wider-scope"
+   ],
+   "text": "Autonomy is an agent's ability to handle work, bounded by the strength of its independent verification gate rather than by how much code it writes or how few checkpoints it has.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages state autonomy is bounded by the strength of the independent verification gate, not scope or checkpoint frequency."
+  },
   "autonomy-index": {
    "evidence_quote": "defines an Autonomy Index as the proportion of task steps completed without human intervention",
    "generated_at": "2026-12-28T12:47:15-05:00",
@@ -28763,8 +28779,8 @@
   },
   "codeowners": {
    "evidence_quote": "CODEOWNERS is the human gate; the lint alone gets bypassed.",
-   "generated_at": "2026-12-28T04:45:52-05:00",
-   "input_hash": "3d7b70ba36fe191b",
+   "generated_at": "2026-12-31T04:44:00-05:00",
+   "input_hash": "d1e90f08109ad79b",
    "model": "inkling-2-mini",
    "name": "CODEOWNERS",
    "prompt_version": "d4",
@@ -28772,12 +28788,13 @@
     "an-eval-suite-that-only-grows-keeps-its-coverage-from-rotting-backward",
     "named-human-approval-gates-the-promotion-of-flaky-tests-back-into-the-merge-gate",
     "notes-on-agent-regression-eval-set-the-ratchet-rule-the-provenance-schema-and-the-80-line-lint",
+    "notes-on-ai-coding-agents-need-independent-verification-gates-not-just-wider-scope",
     "notes-on-quarantine-queues-let-flaky-tests-sneak-back-in-agents-too"
    ],
-   "text": "CODEOWNERS is a tool that routes changes to the owning team and serves as the human approval gate in merge and CI workflows.",
+   "text": "CODEOWNERS is the human gate that routes changes to the owning team and requires approval before changes or removals proceed.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages describe CODEOWNERS routing changes to the owning team and acting as the human gate in merge/CI workflows."
+   "verifier_reason": "Passages describe CODEOWNERS as the human gate routing changes to the owning team and requiring approval before changes/removals proceed."
   },
   "coderepair": {
    "evidence_quote": "An audit of LLM-as-a-Judge for software engineering across CodeGen, CodeRepair, and TestGen",
@@ -29545,6 +29562,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages describe cryptographic commitment binding data points/benchmark to audit/evaluation, with ZK proofs preventing swapped openings."
+  },
+  "committed-requirement-derived-tests": {
+   "evidence_quote": "Checks derive from requirements, not code; the agent cannot modify them (committed, reviewed, protected via CODEOWNERS and branch protection)",
+   "generated_at": "2026-12-31T04:45:00-05:00",
+   "input_hash": "2119b67287202dbf",
+   "model": "inkling-2-mini",
+   "name": "committed requirement-derived tests",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-ai-coding-agents-need-independent-verification-gates-not-just-wider-scope"
+   ],
+   "text": "Committed requirement-derived tests are gate checks that derive from requirements rather than code, are committed and protected so the agent cannot modify them, and are judged by a separate process.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states they derive from requirements not code, are committed/protected, and are judged by a separate process."
   },
   "committurn": {
    "evidence_quote": "one commit per turn via commitTurn in src/core/e2b.ts:1759 (git add -A, commit -q -m, rev-parse HEAD)",
@@ -32870,22 +32902,23 @@
   },
   "containment": {
    "evidence_quote": "containment is an architecture around the agent, not a property of the agent's tools",
-   "generated_at": "2026-12-28T02:49:03-05:00",
-   "input_hash": "fa5d11c6c561b2c9",
+   "generated_at": "2026-12-31T04:44:00-05:00",
+   "input_hash": "a6ef1c911818fa93",
    "model": "inkling-2-mini",
    "name": "containment",
    "prompt_version": "d4",
    "source_notes": [
+    "autonomy-is-set-by-the-gate-s-independence-not-by-the-agent-s-scope",
     "covert-channels-defeat-microvm-isolation-containment-lives-in-placement-and-monitoring",
     "live-internet-evals-need-perimeters-and-an-offline-world-not-just-a-sandbox",
     "notes-on-multi-agent-llm-failure-modes-and-how-to-contain-error-propagation-latenteval",
     "notes-on-securing-our-frontier-model-training-environment",
     "safety-classifiers-fail-unattended-agents-need-a-real-sandbox"
    ],
-   "text": "Containment is the architecture and controls around an agent that bound its reach and limit what it can do, rather than a property of its tools or prompt.",
+   "text": "Containment is the architecture around an agent that bounds what it can do and the reach of a fault, using monitoring, flags, rollback, sandboxes and restricted egress rather than the agent's own tools.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe containment as architecture/controls around the agent bounding its reach, not a property of tools or prompt."
+   "verifier_reason": "Passages define containment as an architecture around the agent bounding what it can do and fault reach, via monitoring, flags, rollback, sandboxes, restricted egress."
   },
   "containment-boundary": {
    "evidence_quote": "The evergreen says a sandbox is the containment boundary; Inspect Cyber says a sandbox is also the reproducibility boundary",
@@ -52957,18 +52990,19 @@
   },
   "evidence-packages": {
    "evidence_quote": "Evidence packages include context-of-use specifications, component versions, validation protocols, traces, deviations, monitoring plans and revalidation triggers.",
-   "generated_at": "2026-12-30T21:43:57-05:00",
-   "input_hash": "1db6b7bee04fcbf1",
+   "generated_at": "2026-12-31T04:44:32-05:00",
+   "input_hash": "45229a8bdd63f307",
    "model": "inkling-2-mini",
    "name": "evidence packages",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-ai-coding-agents-need-independent-verification-gates-not-just-wider-scope",
     "notes-on-vital-a-framework-for-validating-agentic-ai-in-pharmaceutical-drug-development-and"
    ],
-   "text": "Evidence packages are validation-related sets that include context-of-use specifications, component versions, validation protocols, traces, deviations, monitoring plans and revalidation triggers.",
+   "text": "Evidence packages are auditable validation records that bundle context-of-use specifications, component versions, validation protocols, traces, deviations, monitoring plans and revalidation triggers; in parallel runs they also carry screenshots, console and network logs, and the verdict.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage lists the exact contents of evidence packages in a validation framework context."
+   "verifier_reason": "Passages describe evidence packages as auditable validation records bundling specs, versions, protocols, traces, deviations, monitoring plans, triggers; parallel runs add screenshots, logs, verdict."
   },
   "evidence-perturbations": {
    "evidence_quote": "Evidence perturbations decouple task progression from scientific reliability.",
@@ -56705,18 +56739,20 @@
    "verifier_reason": "Passages describe false consensus as non-evidence-based agreement, often via minority assimilation to a wrong majority."
   },
   "false-done": {
-   "generated_at": "2026-12-30T23:47:25-05:00",
-   "input_hash": "3714454fadad3b05",
+   "evidence_quote": "Evidence receipts and independent checks turn false done into an observable event",
+   "generated_at": "2026-12-31T04:44:32-05:00",
+   "input_hash": "54b5da040c4a5308",
    "model": "inkling-2-mini",
    "name": "false done",
    "prompt_version": "d4",
    "source_notes": [
+    "autonomy-is-set-by-the-gate-s-independence-not-by-the-agent-s-scope",
     "evidence-receipts-and-independent-checks-turn-false-done-into-an-observable-event"
    ],
-   "text": "",
+   "text": "False done is the failure mode where an agent claims completion without validation, made observable by gates and evidence receipts.",
    "type": "Concept",
-   "verdict": "no_evidence",
-   "verifier_reason": "generator: passages do not say what the entity is"
+   "verdict": "supported",
+   "verifier_reason": "Passages describe false done as made observable by gates and evidence receipts; pre-done gates refuse the word done until checks run."
   },
   "false-done-problem": {
    "evidence_quote": "an agent's closing sentence is a claim, not evidence",
@@ -61661,6 +61697,20 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "free-form-conversation": {
+   "generated_at": "2026-12-31T04:45:36-05:00",
+   "input_hash": "7e5dbdb90e69edaf",
+   "model": "inkling-2-mini",
+   "name": "free-form conversation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "agreement-detection-is-a-liveness-guard-as-groups-grow"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "free-form-elicitation": {
    "evidence_quote": "free-form elicitation of the trigger fails without reversal-augmented training, which lifts elicitation to roughly 30%.",
    "generated_at": "2026-12-05T13:29:33-05:00",
@@ -61676,6 +61726,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages describe it as eliciting a backdoor trigger, failing without reversal-augmented training (~30%)."
+  },
+  "free-form-essays": {
+   "evidence_quote": "free-form essays slow throughput and lose consistency",
+   "generated_at": "2026-12-31T04:45:36-05:00",
+   "input_hash": "f18229b06c5e37d4",
+   "model": "inkling-2-mini",
+   "name": "free-form essays",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days"
+   ],
+   "text": "Free-form essays are free-form written outputs that slow throughput and lose consistency.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states free-form essays slow throughput and lose consistency; definition frames them as free-form written outputs with those effects."
   },
   "free-form-math": {
    "generated_at": "2026-12-08T10:27:40-05:00",
@@ -61767,6 +61832,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage defines it as a trap where a freed hour clears backlog or client work but does not reduce payroll; setup, integration and incident costs remain visible."
   },
+  "freeze-and-hold-logic": {
+   "generated_at": "2026-12-31T04:45:36-05:00",
+   "input_hash": "c3304dc5fdb1916c",
+   "model": "inkling-2-mini",
+   "name": "freeze-and-hold logic",
+   "prompt_version": "d4",
+   "source_notes": [
+    "stale-evidence-holds-the-release-gate-instead-of-allowing-the-deploy"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "freeze-axis": {
    "evidence_quote": "two positions on one freeze axis",
    "generated_at": "2026-12-05T07:44:26-05:00",
@@ -61797,6 +61876,50 @@
    "type": "Method",
    "verdict": "rule_rejected",
    "verifier_reason": "rule: talks about the notes instead of the entity; verifier: Passage supports method category and the reported failure of regression dominance."
+  },
+  "fresh-calibration": {
+   "evidence_quote": "Fresh calibration comes from decay and delta analysis, not static thresholds.",
+   "generated_at": "2026-12-31T04:46:00-05:00",
+   "input_hash": "80e6ee3aa7bc4eab",
+   "model": "inkling-2-mini",
+   "name": "Fresh calibration",
+   "prompt_version": "d4",
+   "source_notes": [
+    "fresh-calibration-comes-from-decay-and-delta-analysis-not-static-thresholds"
+   ],
+   "text": "Fresh calibration is the idea that confidence and correctness can drift underneath an unchanged model name, prompt, and API key, and must come from decay and delta analysis rather than static thresholds.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states fresh calibration comes from decay and delta analysis, not static thresholds, with confidence/correctness drifting under unchanged model name, prompt, and API key."
+  },
+  "fresh-cohorts": {
+   "generated_at": "2026-12-31T04:46:00-05:00",
+   "input_hash": "d4d1cc5f35b7bb19",
+   "model": "inkling-2-mini",
+   "name": "fresh cohorts",
+   "prompt_version": "d4",
+   "source_notes": [
+    "slice-gates-and-graduating-traces-keep-the-deployment-gate-live"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "fresh-context": {
+   "evidence_quote": "the child starts with fresh context and never inherits the parent's conversation history",
+   "generated_at": "2026-12-31T04:46:00-05:00",
+   "input_hash": "33df459dfcd6eb54",
+   "model": "inkling-2-mini",
+   "name": "fresh context",
+   "prompt_version": "d4",
+   "source_notes": [
+    "subagent-reports-are-graded-against-the-child-log-directory-log"
+   ],
+   "text": "Fresh context is the state in which a subagent starts without inheriting the parent's conversation history.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says the child starts with fresh context and never inherits the parent's conversation history."
   },
   "fresh-context-per-attempt-discipline": {
    "evidence_quote": "each fixer carries fresh context while the budget persists across attempts and does not reset",
@@ -61829,6 +61952,36 @@
    "verdict": "supported",
    "verifier_reason": "Passages call fresh-context review a supervision pattern and describe a fresh-context reviewer selecting the base artifact."
   },
+  "fresh-context-verifier": {
+   "evidence_quote": "A fresh-context verifier is structurally necessary even when measured catch rate ties across context policies.",
+   "generated_at": "2026-12-31T04:46:00-05:00",
+   "input_hash": "069dc6dbe2ee8aa6",
+   "model": "inkling-2-mini",
+   "name": "fresh-context verifier",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-fresh-context-verifier-is-structurally-necessary-even-when-catch-rate-ties"
+   ],
+   "text": "A fresh-context verifier is a check not anchored by the claim it checks and not performed by the node that did the work, structurally necessary even when measured catch rate ties across context policies.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it as an unanchored check not done by the working node, structurally necessary even when catch rate ties."
+  },
+  "fresh-golden-set": {
+   "evidence_quote": "Drift monitoring is a triage trigger, not a substitute for a fresh golden set.",
+   "generated_at": "2026-12-31T04:46:17-05:00",
+   "input_hash": "8376ca6330008337",
+   "model": "inkling-2-mini",
+   "name": "Fresh golden set",
+   "prompt_version": "d4",
+   "source_notes": [
+    "drift-monitoring-cannot-stand-in-for-a-fresh-golden-set"
+   ],
+   "text": "A fresh golden set is a fresh uncached sample used to measure evaluation metrics, rather than relying on drift monitoring over cached traffic.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says metric must be measured on uncached sample and drift monitoring over cached traffic is not a substitute."
+  },
   "fresh-human-labels": {
    "evidence_quote": "re-measures it against fresh human labels with chance-corrected agreement",
    "generated_at": "2026-12-10T14:46:58-05:00",
@@ -61843,6 +61996,36 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage says a calibrated judge is re-measured against fresh human labels with chance-corrected agreement as the eval task drifts."
+  },
+  "fresh-line": {
+   "evidence_quote": "A fresh line set from 200 held-out clean true statements",
+   "generated_at": "2026-12-31T04:46:17-05:00",
+   "input_hash": "00239c51240b576b",
+   "model": "inkling-2-mini",
+   "name": "fresh line",
+   "prompt_version": "d4",
+   "source_notes": [
+    "recalibrating-the-probe-threshold-wins-back-most-evasion-lost-catches"
+   ],
+   "text": "A fresh line set is a set of held-out clean true statements used to win back lost probe catches.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes a fresh line set of held-out clean true statements that won back lost probe catches."
+  },
+  "fresh-live-trials": {
+   "evidence_quote": "so fresh live trials stay a separate evaluation",
+   "generated_at": "2026-12-31T04:46:17-05:00",
+   "input_hash": "06cbf4f4c338267f",
+   "model": "inkling-2-mini",
+   "name": "fresh live trials",
+   "prompt_version": "d4",
+   "source_notes": [
+    "replay-scales-by-recording-nondeterminism-and-causal-order"
+   ],
+   "text": "Fresh live trials are live evaluations kept separate from the recorded path, because a recorded path does not prove a changed model will behave the same.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says fresh live trials stay separate from the recorded path because the recorded path does not prove changed-model behavior."
   },
   "fresh-measurement": {
    "candidate": "Fresh measurement is a method of re-deriving an escalation band from a new measurement whenever the model or traffic changes.",
@@ -61860,6 +62043,21 @@
    "verdict": "wrong",
    "verifier_reason": "Passage says the band is re-derived from a fresh measurement; fresh measurement is the new measurement, not the re-deriving method."
   },
+  "fresh-per-policy-oracle-labels": {
+   "evidence_quote": "Fresh per-policy oracle labels buy transport validity",
+   "generated_at": "2026-12-31T04:46:17-05:00",
+   "input_hash": "5a0fb49c10a89517",
+   "model": "inkling-2-mini",
+   "name": "fresh per-policy oracle labels",
+   "prompt_version": "d4",
+   "source_notes": [
+    "oracle-label-budgets-follow-the-square-root-law-not-a-fixed-quota"
+   ],
+   "text": "Fresh per-policy oracle labels are oracle labels used to buy transport validity, with a budget that follows a square-root law rather than a fixed quota.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states fresh per-policy oracle labels buy transport validity and follow a square-root budget law, not a fixed quota."
+  },
   "fresh-perimeter": {
    "evidence_quote": "treat every compaction window as a fresh perimeter",
    "generated_at": "2026-12-10T14:46:58-05:00",
@@ -61874,6 +62072,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage treats every compaction window as a fresh perimeter where configuration, tools and MCP credentials are re-established, not assumed to replay."
+  },
+  "fresh-slice-level-scores": {
+   "evidence_quote": "A deployment gate should read fresh slice-level scores in CI",
+   "generated_at": "2026-12-31T04:46:38-05:00",
+   "input_hash": "3b95034bec0cbf56",
+   "model": "inkling-2-mini",
+   "name": "fresh slice-level scores",
+   "prompt_version": "d4",
+   "source_notes": [
+    "slice-gates-and-graduating-traces-keep-the-deployment-gate-live"
+   ],
+   "text": "Fresh slice-level scores are current per-slice scores that a deployment gate reads in CI, used instead of freezing the suite or trusting the aggregate.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says deployment gates should read fresh slice-level scores in CI instead of freezing the suite or trusting the aggregate."
   },
   "fresh-state-bound-receipts": {
    "evidence_quote": "an admissible receipt carries the command, arguments, working directory, exit code, output digest, and a binding of materialHash/headHash/storyFilesHash/policyHash/commandSetHash",
@@ -61907,6 +62120,36 @@
    "verdict": "supported",
    "verifier_reason": "Passages say long-horizon work prefers fresh subagents and that a fresh subagent begins near 30k tokens, unlike a forked subagent inheriting parent context."
   },
+  "fresh-threshold": {
+   "evidence_quote": "A fresh threshold set from held-out clean true statements",
+   "generated_at": "2026-12-31T04:46:38-05:00",
+   "input_hash": "cdfb16c04671c0d3",
+   "model": "inkling-2-mini",
+   "name": "fresh threshold",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-recalibrating-probe-thresholds-undoes-most-probe-evasion-in-qwen2-5-1-5b-when-outputs"
+   ],
+   "text": "A fresh threshold is a threshold set from held-out clean true statements, used to recover catches lost by evasion while keeping about 1% false alarms.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says a fresh threshold set from held-out clean true statements gives about 1% false alarms and recovers lost catches."
+  },
+  "fresh-turn-queue": {
+   "evidence_quote": "background completions are stored in a durable state.db before publishing to the fresh-turn queue",
+   "generated_at": "2026-12-31T04:46:38-05:00",
+   "input_hash": "b466649922daa0d5",
+   "model": "inkling-2-mini",
+   "name": "fresh-turn queue",
+   "prompt_version": "d4",
+   "source_notes": [
+    "durable-completion-records-let-append-only-delegation-chains-survive-partial-failure"
+   ],
+   "text": "The fresh-turn queue is a queue that receives background completions after they are stored in a durable state.db.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage says background completions are stored in durable state.db before publishing to the fresh-turn queue."
+  },
   "freshness": {
    "evidence_quote": "Freshness is a scored retrieval signal, not a calendar label",
    "generated_at": "2026-12-28T14:39:19-05:00",
@@ -61926,6 +62169,51 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages call freshness a scored retrieval signal, governance layer, loop-resident property, and machine-checked precondition of writes, not a calendar label; re-read and ranking gating are directly implied."
+  },
+  "freshness-aware-retrieval": {
+   "evidence_quote": "Microsoft's freshness-aware retrieval biases ranking toward newer documents",
+   "generated_at": "2026-12-31T04:46:38-05:00",
+   "input_hash": "fe00bd913b450546",
+   "model": "inkling-2-mini",
+   "name": "Freshness-aware retrieval",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-to-stop-an-ai-agent-from-acting-on-stale-data"
+   ],
+   "text": "Freshness-aware retrieval is a ranking approach that biases toward newer documents while still allowing older content when it is strongly relevant.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says it biases ranking toward newer documents while older content can still appear when strongly relevant."
+  },
+  "freshness-check": {
+   "evidence_quote": "a classified change with a freshness check and a routed decision, not a calendar",
+   "generated_at": "2026-12-31T04:46:54-05:00",
+   "input_hash": "eaa12df15223b11c",
+   "model": "inkling-2-mini",
+   "name": "freshness check",
+   "prompt_version": "d4",
+   "source_notes": [
+    "approval-decays-silently-so-change-after-approval-routes-through-admit-hold-revalidate"
+   ],
+   "text": "A freshness check is a check applied to a classified change, paired with a routed decision rather than a calendar.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states a classified change with a freshness check and routed decision, not a calendar."
+  },
+  "freshness-gate": {
+   "evidence_quote": "wire the weekly hash comparison into the freshness gate",
+   "generated_at": "2026-12-31T04:46:54-05:00",
+   "input_hash": "742d2a8891d20df7",
+   "model": "inkling-2-mini",
+   "name": "freshness gate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "hashed-version-stamped-chunks-are-the-precondition-for-catching-embedding-drift"
+   ],
+   "text": "A freshness gate is where the weekly hash comparison is wired in so the re-embed decision becomes an event measured against a golden set, not a calendar guess.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says wire weekly hash comparison into the freshness gate so re-embed decision becomes an event measured against a golden set."
   },
   "freshness-only-executor": {
    "generated_at": "2026-12-05T02:44:50-05:00",
@@ -61955,6 +62243,66 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage links freshness-only policies to fresh memory without plan-to-state lineage verification, issuing stale/invalid actions."
+  },
+  "freshness-rails": {
+   "evidence_quote": "The freshness rails are indexed_at, source_last_modified, ttl_days, content_hash, and embedding_model_version in every chunk",
+   "generated_at": "2026-12-31T04:46:54-05:00",
+   "input_hash": "d8bb12ec1f18ed20",
+   "model": "inkling-2-mini",
+   "name": "freshness rails",
+   "prompt_version": "d4",
+   "source_notes": [
+    "hashed-version-stamped-chunks-are-the-precondition-for-catching-embedding-drift"
+   ],
+   "text": "Freshness rails are the fields indexed_at, source_last_modified, ttl_days, content_hash, and embedding_model_version stored in every chunk, with the freshness regression slice gating the build.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists the exact fields in every chunk and the regression slice gating the build."
+  },
+  "freshness-recall": {
+   "evidence_quote": "a freshness regression slice run against the live production corpus fails the build when freshness recall drops below threshold",
+   "generated_at": "2026-12-31T04:46:54-05:00",
+   "input_hash": "79c0a4bdf82021f8",
+   "model": "inkling-2-mini",
+   "name": "freshness recall",
+   "prompt_version": "d4",
+   "source_notes": [
+    "freshness-requires-a-pipeline-of-metadata-decay-and-regression-tests"
+   ],
+   "text": "Freshness recall is the measure used by a freshness regression slice run against the live production corpus; the build fails when it drops below threshold.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage says the freshness regression slice fails the build when freshness recall drops below threshold."
+  },
+  "freshness-regression-slice": {
+   "evidence_quote": "a freshness regression slice run against the live production corpus fails the build when freshness recall drops below threshold",
+   "generated_at": "2026-12-31T04:47:10-05:00",
+   "input_hash": "3af2cbcd36e92a22",
+   "model": "inkling-2-mini",
+   "name": "freshness regression slice",
+   "prompt_version": "d4",
+   "source_notes": [
+    "freshness-requires-a-pipeline-of-metadata-decay-and-regression-tests"
+   ],
+   "text": "A freshness regression slice is a check run against the live production corpus that fails the build when freshness recall drops below threshold.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states it is a check run against live production corpus that fails the build when freshness recall drops below threshold."
+  },
+  "freshness-sensitive-recall": {
+   "evidence_quote": "half-life decay with alpha near 0.7 and a 14-day half-life lifts freshness-sensitive recall from near-zero to near-perfect",
+   "generated_at": "2026-12-31T04:47:10-05:00",
+   "input_hash": "18383301f8b8a2ac",
+   "model": "inkling-2-mini",
+   "name": "freshness-sensitive recall",
+   "prompt_version": "d4",
+   "source_notes": [
+    "freshness-requires-a-pipeline-of-metadata-decay-and-regression-tests"
+   ],
+   "text": "Freshness-sensitive recall is a recall measure that temporal decay can lift from near-zero to near-perfect.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage says temporal decay lifts freshness-sensitive recall from near-zero to near-perfect, matching the definition."
   },
   "freshness-signal": {
    "evidence_quote": "missing scheduled runs interrupt the consecutive-run rule and trigger a separate freshness signal",
@@ -62003,10 +62351,25 @@
    "verdict": "supported",
    "verifier_reason": "Passage equates decay with a freshness sort key and access with separating keepable pages from decayed noise."
   },
+  "freshness-windows": {
+   "evidence_quote": "Freshness windows attach to the action rather than the agent: a customer name may be safe to reuse for hours, inventory needs minute-level checks, and a fraud score needs seconds.",
+   "generated_at": "2026-12-31T04:47:10-05:00",
+   "input_hash": "bba2f5973a060dab",
+   "model": "inkling-2-mini",
+   "name": "Freshness windows",
+   "prompt_version": "d4",
+   "source_notes": [
+    "freshness-is-a-machine-checked-precondition-of-the-write"
+   ],
+   "text": "Freshness windows are time limits attached to the action rather than the agent, ranging from hours for a customer name to minutes for inventory and seconds for a fraud score.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states freshness windows attach to the action, not the agent, with hours/minutes/seconds examples."
+  },
   "freshqa": {
    "evidence_quote": "Standard benchmarks like FreshQA, HotPotQA, and MuSiQue all hide many insufficient-context instances.",
-   "generated_at": "2026-12-06T00:32:20-05:00",
-   "input_hash": "e324b11ada0a745b",
+   "generated_at": "2026-12-31T04:47:10-05:00",
+   "input_hash": "7bf87c1b750d5ce2",
    "model": "inkling-2-mini",
    "name": "FreshQA",
    "prompt_version": "d4",
@@ -62016,7 +62379,7 @@
    "text": "FreshQA is a standard benchmark that hides many insufficient-context instances.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passage identifies FreshQA as a standard benchmark that hides many insufficient-context instances."
+   "verifier_reason": "Passage calls FreshQA a standard benchmark that hides many insufficient-context instances."
   },
   "frobenius-error": {
    "evidence_quote": "final Frobenius errors for the expert and novice confusion matrices drop from 0.332 and 1.136 to 0.065 and 0.054",
@@ -62033,6 +62396,21 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passages report Frobenius errors for the expert and novice confusion matrices in BayesJudge recovery results."
+  },
+  "from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm-agents": {
+   "evidence_quote": "From Agent Traces to Trust: A Survey of Evidence Tracing and Execution Provenance in LLM Agents",
+   "generated_at": "2026-12-31T04:47:33-05:00",
+   "input_hash": "54fc772ec2a18052",
+   "model": "inkling-2-mini",
+   "name": "From Agent Traces to Trust: A Survey of Evidence Tracing and Execution Provenance in LLM Agents",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm"
+   ],
+   "text": "From Agent Traces to Trust: A Survey of Evidence Tracing and Execution Provenance in LLM Agents is a survey paper on evidence tracing and execution provenance in LLM agents.",
+   "type": "Paper",
+   "verdict": "supported",
+   "verifier_reason": "Passage is the paper's title/notes, naming it as a survey of evidence tracing and execution provenance in LLM agents."
   },
   "from-approval-to-abuse-privilege-escalation-attacks-on-harness-protected-coding-agents": {
    "generated_at": "2026-12-05T02:44:50-05:00",
@@ -62061,6 +62439,36 @@
    "type": "Paper",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "front-gate-checks": {
+   "evidence_quote": "Order-swap, length-match, and identity mask stay the front-gate checks.",
+   "generated_at": "2026-12-31T04:47:33-05:00",
+   "input_hash": "f95fec96f9eb13db",
+   "model": "inkling-2-mini",
+   "name": "front-gate checks",
+   "prompt_version": "d4",
+   "source_notes": [
+    "judge-drift-is-found-by-re-running-the-unchanged-calibration-set-not-by-the-headline"
+   ],
+   "text": "Front-gate checks are the order-swap, length-match, and identity mask checks.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly identifies order-swap, length-match, and identity mask as the front-gate checks."
+  },
+  "front-loaded-acceptance": {
+   "evidence_quote": "Front-loaded acceptance makes vague criteria unable to start",
+   "generated_at": "2026-12-31T04:47:33-05:00",
+   "input_hash": "0204429c6a669d22",
+   "model": "inkling-2-mini",
+   "name": "Front-loaded acceptance",
+   "prompt_version": "d4",
+   "source_notes": [
+    "evidence-receipts-and-independent-checks-turn-false-done-into-an-observable-event"
+   ],
+   "text": "Front-loaded acceptance is a method that makes vague criteria unable to start.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states front-loaded acceptance makes vague criteria unable to start."
   },
   "frontier-judge": {
    "evidence_quote": "Frontier judges cannot locate the first mistake",
@@ -62206,6 +62614,37 @@
    "verdict": "supported",
    "verifier_reason": "Passage states frontier RL runs skip the probe layer and proceed directly to the next layer because probes are sensitive."
   },
+  "frontierharness-eval-v1.1": {
+   "candidate": "FrontierHarness Eval v1.1 is a tool that ran 22 harness configurations across 5 models on 62 terminal tasks, 4 attempts each, 27,280 runs and 83 billion tokens.",
+   "evidence_quote": "FrontierHarness Eval v1.1 ran 22 harness configurations across 5 models on 62 terminal tasks, 4 attempts each, 27,280 runs and 83 billion tokens.",
+   "generated_at": "2026-12-31T04:47:33-05:00",
+   "input_hash": "c42baa77057e09aa",
+   "model": "inkling-2-mini",
+   "name": "FrontierHarness Eval v1.1",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-27-280-agent-runs-prove-your-harness-matters-more-than-your-model"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passage reports runs, configurations, models, tasks, and tokens; it does not say what the tool is or does beyond that."
+  },
+  "frontiermath-tiers-1-3": {
+   "evidence_quote": "Model-free estimates range 43%/quarter (Chess Puzzles) to 53%/quarter (FrontierMath tiers 1-3)",
+   "generated_at": "2026-12-31T04:48:02-05:00",
+   "input_hash": "e876a8e95da3047c",
+   "model": "inkling-2-mini",
+   "name": "FrontierMath tiers 1-3",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-plunging-price-of-thought"
+   ],
+   "text": "FrontierMath tiers 1-3 is one of five primary benchmarks used to track falling cost of performance, with model-free estimates of 53% per quarter.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage places it among five primary benchmarks tracking falling performance cost, with 53%/quarter model-free estimate."
+  },
   "frontierswe": {
    "candidate": "FrontierSWE is a benchmark.",
    "evidence_quote": "on FrontierSWE one model submitted and stopped within eight hours of a 20-hour budget in 169 of 170 trials",
@@ -62222,6 +62661,65 @@
    "verdict": "rule_rejected",
    "verifier_reason": "rule: too short to be a definition (only gives a category); verifier: Passage places FrontierSWE among evals/benchmarks reporting model trial outcomes."
   },
+  "frontmatter": {
+   "generated_at": "2026-12-31T04:48:02-05:00",
+   "input_hash": "14fb7e08c5aeb4c3",
+   "model": "inkling-2-mini",
+   "name": "frontmatter",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-wiki-lint-dexio-clawhub"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "frozen-3-month-long-term-baseline": {
+   "evidence_quote": "running absolute comparisons against a frozen 3-month long-term baseline in parallel",
+   "generated_at": "2026-12-31T04:48:02-05:00",
+   "input_hash": "7ccee9c3434b71c7",
+   "model": "inkling-2-mini",
+   "name": "frozen 3-month long-term baseline",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo"
+   ],
+   "text": "A frozen 3-month long-term baseline is a fixed reference used for absolute comparisons in parallel with adaptive baselines to counter gradual drift.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says absolute comparisons run against it in parallel with adaptive baselines to counter gradual drift."
+  },
+  "frozen-90-item-panel": {
+   "evidence_quote": "livenerf holds a frozen 90-item panel",
+   "generated_at": "2026-12-31T04:48:02-05:00",
+   "input_hash": "ef1bf60e82201748",
+   "model": "inkling-2-mini",
+   "name": "frozen 90-item panel",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-token-canary-catches-silent-model-change-before-accuracy-does"
+   ],
+   "text": "A frozen 90-item panel is a fixed set of 90 items rerun once a day for 30 days, with per-item score differences against baseline used as the primary metric.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says it is a frozen 90-item panel rerun once daily for 30 days, with per-item score differences as primary metric."
+  },
+  "frozen-anchor-plus-rotating-pool-with-a-reserve-pool": {
+   "evidence_quote": "Keep a fixed anchor sized by power analysis for trend continuity, roll items on a fixed cadence, document the version with sources and annotation method, and keep a reserve pool so a leakage event does not force an emergency sourcing cycle.",
+   "generated_at": "2026-12-31T04:48:23-05:00",
+   "input_hash": "c8dbe7be97232839",
+   "model": "inkling-2-mini",
+   "name": "Frozen anchor plus rotating pool with a reserve pool",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-eval-set-refresh-saturation-drift-leakage-sourcex"
+   ],
+   "text": "Frozen anchor plus rotating pool with a reserve pool is an eval-set refresh approach: a fixed anchor sized by power analysis for trend continuity, items rolled on a fixed cadence, and a reserve pool to avoid emergency sourcing after leakage.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states fixed anchor sized by power analysis, fixed cadence rolls, reserve pool to avoid emergency sourcing after leakage."
+  },
   "frozen-anchor-set": {
    "evidence_quote": "A frozen anchor set of fifty to a few hundred stable outputs spans the full quality range",
    "generated_at": "2026-12-09T08:36:33-05:00",
@@ -62237,6 +62735,36 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages describe a small stable set of fifty to a few hundred outputs spanning the full quality range, never changed, acting as eval calibration weight."
+  },
+  "frozen-anchors": {
+   "evidence_quote": "A fixed anchor sized by power analysis carries the trend line across model generations and answers whether a score moved from the model or from the set.",
+   "generated_at": "2026-12-31T04:48:23-05:00",
+   "input_hash": "7c8da5be11b781be",
+   "model": "inkling-2-mini",
+   "name": "Frozen anchors",
+   "prompt_version": "d4",
+   "source_notes": [
+    "frozen-anchors-plus-rotating-pools-keep-trend-lines-while-slices-refresh-on-the-domain"
+   ],
+   "text": "Frozen anchors are fixed eval items sized by power analysis that carry the trend line across model generations and show whether a score moved from the model or from the set.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says fixed anchor sized by power analysis carries trend line across generations and answers whether score moved from model or set."
+  },
+  "frozen-audit-deck": {
+   "evidence_quote": "a frozen audit deck that refuses writes",
+   "generated_at": "2026-12-31T04:48:23-05:00",
+   "input_hash": "4dd01feeb8ad7c26",
+   "model": "inkling-2-mini",
+   "name": "frozen audit deck",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-gateadapt-measurement-gated-admission-for-self-modifying-agent-harnesses"
+   ],
+   "text": "A frozen audit deck is one of the four decks that carry the honesty invariant; it refuses writes.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists frozen audit deck among four decks carrying the honesty invariant and says it refuses writes."
   },
   "frozen-baseline": {
    "evidence_quote": "recall, citation precision, and abstention accuracy should gate merges against a frozen baseline",
@@ -62304,6 +62832,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe a fixed/versioned set of high-value tasks replayed on schedule against live system or shadow copy, scored against same rubric."
   },
+  "frozen-control": {
+   "candidate": "A frozen control is the control experiment underneath the battery: fifty labeled outputs with baseline numbers, re-run monthly and after provider upgrades, deprecations or prompt edits at temperature 0 on the same inputs, with a pre-committed alarm threshold.",
+   "evidence_quote": "the frozen control holds fifty outputs with human labels and baseline numbers (raw agreement, fail-side rate)",
+   "generated_at": "2026-12-31T04:48:23-05:00",
+   "input_hash": "682769171d9b12b3",
+   "model": "inkling-2-mini",
+   "name": "frozen control",
+   "prompt_version": "d4",
+   "source_notes": [
+    "judge-failure-is-caught-by-a-battery-of-tests-not-one-agreement-number"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "wrong",
+   "verifier_reason": "Passage says the drift re-run is the control experiment; the frozen control holds fifty labeled outputs, not itself the experiment."
+  },
   "frozen-core": {
    "evidence_quote": "the hand-curated regression core (100-500 prompts that previously revealed bugs) never gets cut",
    "generated_at": "2026-12-29T10:47:43-05:00",
@@ -62337,6 +62881,35 @@
    "verdict": "supported",
    "verifier_reason": "Passages state it is valid only against its index, and that corpus movement makes it measure something other than what it was built to test, producing plausible metrics while meaningless."
   },
+  "frozen-eval-set": {
+   "evidence_quote": "the frozen set measures where the model was",
+   "generated_at": "2026-12-31T04:49:13-05:00",
+   "input_hash": "84751eb3afee759e",
+   "model": "inkling-2-mini",
+   "name": "frozen eval set",
+   "prompt_version": "d4",
+   "source_notes": [
+    "windowed-drift-monitoring-is-the-fence-that-catches-a-frozen-eval-set-lying"
+   ],
+   "text": "A frozen eval set is a fixed evaluation set that measures where the model was, as opposed to where live traffic went.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the frozen set measures where the model was, contrasted with live traffic."
+  },
+  "frozen-evidence": {
+   "generated_at": "2026-12-31T04:49:13-05:00",
+   "input_hash": "30bb4fa416e841b6",
+   "model": "inkling-2-mini",
+   "name": "frozen evidence",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-verifyrun-verify-run-deterministic-runtime-gating-and-replayable-decision-receipts"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "frozen-golden-set": {
    "generated_at": "2026-12-05T17:34:35-05:00",
    "input_hash": "b30624eb45421fce",
@@ -62365,6 +62938,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage defines it as the failure mode where a frozen set keeps a green dashboard while users worsen and engineers stop looking."
+  },
+  "frozen-ground-truth-calibration-set": {
+   "evidence_quote": "Re-running a frozen ground-truth calibration set separates judge drift from model regression.",
+   "generated_at": "2026-12-31T04:49:13-05:00",
+   "input_hash": "a4afd0789a90cb02",
+   "model": "inkling-2-mini",
+   "name": "frozen ground-truth calibration set",
+   "prompt_version": "d4",
+   "source_notes": [
+    "judge-drift-is-found-by-re-running-the-unchanged-calibration-set-not-by-the-headline"
+   ],
+   "text": "A frozen ground-truth calibration set is a fixed calibration set whose re-running separates judge drift from model regression.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage states re-running the frozen ground-truth calibration set separates judge drift from model regression."
   },
   "frozen-harness": {
    "evidence_quote": "the harness encodes how an action is executed, not what a step does",
@@ -62472,6 +63060,35 @@
    "verdict": "supported",
    "verifier_reason": "Passage says online monitoring is the primary eval and the frozen offline suite is the supporting cast gating what you predicted."
   },
+  "frozen-output-repeatability": {
+   "generated_at": "2026-12-31T04:49:13-05:00",
+   "input_hash": "ede490a1641ea726",
+   "model": "inkling-2-mini",
+   "name": "frozen-output repeatability",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "frozen-prefix-contract": {
+   "evidence_quote": "one number, watched live, that turns the frozen-prefix contract into an incident",
+   "generated_at": "2026-12-31T04:49:30-05:00",
+   "input_hash": "9004ca9db24220e8",
+   "model": "inkling-2-mini",
+   "name": "frozen-prefix contract",
+   "prompt_version": "d4",
+   "source_notes": [
+    "kv-cache-hit-rate-is-the-alertable-signal-that-prefix-discipline-is-holding"
+   ],
+   "text": "A frozen-prefix contract is the prefix-discipline requirement whose live failure is signaled by KV-cache hit rate.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage ties the contract to prefix discipline and KV-cache hit rate as its live signal."
+  },
   "frozen-probes": {
    "candidate": "Frozen probes are probes of Llama and Mistral used for early warning; on sources held out from training, their early-warning rates drop to 0.20 and 0.12.",
    "evidence_quote": "frozen probes of Llama and Mistral drop to early-warning rates of 0.20 and 0.12",
@@ -62488,6 +63105,21 @@
    "verdict": "not_a_definition",
    "verifier_reason": "Passage reports held-out early-warning rates (0.20 and 0.12) rather than defining what frozen probes are."
   },
+  "frozen-re-score": {
+   "evidence_quote": "a scheduled frozen re-score settles whether it still measures what the team cares about",
+   "generated_at": "2026-12-31T04:49:30-05:00",
+   "input_hash": "a90de7c9e08517fc",
+   "model": "inkling-2-mini",
+   "name": "frozen re-score",
+   "prompt_version": "d4",
+   "source_notes": [
+    "calibrated-judges-still-need-scheduled-replay-before-scores-gate-release"
+   ],
+   "text": "A frozen re-score is a scheduled re-check that settles whether a judge still measures what the team cares about.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states a scheduled frozen re-score settles whether the judge still measures what the team cares about."
+  },
   "frozen-reference-set": {
    "evidence_quote": "A frozen reference set detects judge drift independently of traffic drift.",
    "generated_at": "2026-12-05T16:38:06-05:00",
@@ -62502,6 +63134,36 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage says a frozen reference set is a fixed set used to detect judge drift independently of traffic drift."
+  },
+  "frozen-regression-cases": {
+   "evidence_quote": "A blessed baseline and a behavior diff keep frozen regression cases honest as models drift",
+   "generated_at": "2026-12-31T04:49:30-05:00",
+   "input_hash": "6b04656a5e9728d9",
+   "model": "inkling-2-mini",
+   "name": "frozen regression cases",
+   "prompt_version": "d4",
+   "source_notes": [
+    "blessed-baselines-and-behavior-diffs-catch-agent-drift-in-ci"
+   ],
+   "text": "Frozen regression cases are kept honest as models drift by a blessed baseline and a behavior diff that gates the build.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says a blessed baseline and behavior diff keep frozen regression cases honest as models drift, gating the build."
+  },
+  "frozen-regression-core": {
+   "evidence_quote": "a frozen regression core kept as an anchor",
+   "generated_at": "2026-12-31T04:49:30-05:00",
+   "input_hash": "ddd6cd7abe73ac4e",
+   "model": "inkling-2-mini",
+   "name": "frozen regression core",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-your-eval-set-is-a-frozen-photograph-of-traffic-your-users-already-left-tianpan-co"
+   ],
+   "text": "A frozen regression core is an anchor kept alongside a living eval.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes a frozen regression core kept as an anchor in a living eval."
   },
   "frozen-replay": {
    "evidence_quote": "Frozen replay is the core detection method.",
@@ -63334,23 +63996,23 @@
   },
   "gates": {
    "evidence_quote": "An independent fail-closed verification gate catches the drift that self-checking hides",
-   "generated_at": "2026-12-27T23:45:04-05:00",
-   "input_hash": "088779169996e771",
+   "generated_at": "2026-12-31T04:44:00-05:00",
+   "input_hash": "56b91fd9129486c7",
    "model": "inkling-2-mini",
    "name": "gates",
    "prompt_version": "d4",
    "source_notes": [
     "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see",
     "an-independent-fail-closed-verification-gate-catches-the-drift-self-checking-hides",
+    "autonomy-is-set-by-the-gate-s-independence-not-by-the-agent-s-scope",
     "eval-gates-at-the-onset-seam-not-end-of-run-catch-trajectory-failure",
     "notes-on-agent-eval-set-model-swap-trust-the-two-number-trust-card-before-you-read-the-bake-off",
-    "notes-on-building-a-ci-gate-for-prompt-injection-regression",
-    "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai"
+    "notes-on-building-a-ci-gate-for-prompt-injection-regression"
    ],
-   "text": "Gates are checks that decide whether a result, row, or change may proceed; passages describe fail-closed verification gates, CI and eval gates, and onset-keyed gates.",
+   "text": "Gates are verification checks that decide whether a result may proceed, independent of the agent's own status report, and catch drift or failures that self-checking hides.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe gates as checks (fail-closed verification, CI/eval, onset-keyed) that decide whether results/changes may proceed."
+   "verifier_reason": "Passages describe gates as independent verification checks deciding whether results may proceed, catching drift self-checking hides."
   },
   "gateway": {
    "evidence_quote": "A gateway architecture interposes a single enforcement point between agents and MCP servers.",
@@ -72026,19 +72688,20 @@
   },
   "independent-checks": {
    "evidence_quote": "Independent checks (tests, linters, policy scanners) at the seam, never the model's status report",
-   "generated_at": "2026-12-05T17:31:25-05:00",
-   "input_hash": "a590efe47b5fe75a",
+   "generated_at": "2026-12-31T04:44:00-05:00",
+   "input_hash": "9f0cefa1cf84d4a2",
    "model": "inkling-2-mini",
    "name": "Independent checks",
    "prompt_version": "d4",
    "source_notes": [
     "eval-gates-at-the-onset-seam-not-end-of-run-catch-trajectory-failure",
+    "notes-on-ai-coding-agents-need-independent-verification-gates-not-just-wider-scope",
     "notes-on-your-coding-agent-is-lying-to-you-and-the-lies-are-getting-better"
    ],
-   "text": "Independent checks are tests, linters and policy scanners used at the seam to gate trajectories, rather than trusting the model's own status report.",
+   "text": "Independent checks are tests, linters and policy scanners used to validate output outside the agent's control, rather than trusting the model's status report.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages state independent checks are tests, linters and policy scanners at the seam, gating trajectories rather than trusting the model's status report."
+   "verifier_reason": "Passages define independent checks as tests, linters and policy scanners validating output outside the agent's control, not trusting the status report."
   },
   "independent-consumer": {
    "evidence_quote": "an independent consumer that has to be written and wired",
@@ -72365,6 +73028,23 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage directly defines an inert edit as an inactive candidate selected when sparse rewards and low-sample search make it look better."
+  },
+  "inert-test-failure-mode": {
+   "candidate": "The inert-test failure mode is a failure mode whose naming in the brief moved an identical job from 1 of 3 real tests to 3 of 3.",
+   "evidence_quote": "Naming the inert-test failure mode in the brief moved an identical job from 1 of 3 real tests to 3 of 3.",
+   "generated_at": "2026-12-31T04:45:00-05:00",
+   "input_hash": "f3bf4f6cdb9f0cba",
+   "model": "inkling-2-mini",
+   "name": "inert-test failure mode",
+   "prompt_version": "d4",
+   "source_notes": [
+    "autonomy-is-set-by-the-gate-s-independence-not-by-the-agent-s-scope",
+    "evidence-receipts-and-independent-checks-turn-false-done-into-an-observable-event"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passages only report that naming it moved a job from 1 of 3 to 3 of 3 real tests; no account of what it is."
   },
   "inf-orm": {
    "generated_at": "2026-12-05T22:28:54-05:00",
@@ -82524,6 +83204,22 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passages state mean trajectory length is tracked with SPC/control charts to catch gradual departure from historical distribution."
+  },
+  "measured-breakage": {
+   "evidence_quote": "measured breakage is 13% when gates catch injected mutants, 8% when they miss, and 0% when the gate is vacuous",
+   "generated_at": "2026-12-31T04:45:00-05:00",
+   "input_hash": "bd5e2f5f92001892",
+   "model": "inkling-2-mini",
+   "name": "measured breakage",
+   "prompt_version": "d4",
+   "source_notes": [
+    "autonomy-is-set-by-the-gate-s-independence-not-by-the-agent-s-scope",
+    "evidence-receipts-and-independent-checks-turn-false-done-into-an-observable-event"
+   ],
+   "text": "Measured breakage is a metric of breakage under gates: 13% when gates catch injected mutants, 8% when they miss, and 0% when the gate is vacuous.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passages define it as breakage under gates with 13%/8%/0% values for catch/miss/vacuous gates."
   },
   "measured-coordination-cost": {
    "evidence_quote": "Focused decomposition pays off only while measured coordination cost stays below the gain",
@@ -129302,6 +129998,23 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe agents verifying operations were attempted, not that they produced correct results, with thin independent signal."
   },
+  "verification-gate": {
+   "evidence_quote": "the verification gate (whether the output meets standards)",
+   "generated_at": "2026-12-31T04:44:32-05:00",
+   "input_hash": "22c9c0d7632820b0",
+   "model": "inkling-2-mini",
+   "name": "verification gate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "autonomy-is-set-by-the-gate-s-independence-not-by-the-agent-s-scope",
+    "notes-on-ai-coding-agents-need-independent-verification-gates-not-just-wider-scope",
+    "notes-on-don-t-accept-an-agent-s-numbers-and-citations-as-is-a-verification-gate-built-on-a"
+   ],
+   "text": "A verification gate is the check that decides whether an agent's output meets standards, separating generation from verification and carrying the most weight in autonomy.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages define the gate as whether output meets standards, separating generation from verification, carrying most weight in autonomy."
+  },
   "verification-pattern-collapse": {
    "evidence_quote": "where a Read→Edit→Write→Read sequence becomes just Bash",
    "generated_at": "2026-12-07T17:33:39-05:00",
@@ -132479,5 +133192,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-31T03:49:57-05:00"
+ "updated_at": "2026-12-31T04:49:48-05:00"
 }
