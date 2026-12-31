@@ -4710,6 +4710,13 @@
   "publication": "arXiv",
   "date": "2026-08-24"
  },
+ "scaling-your-observability-for-multi-agent-ai-systems": {
+  "title": "Scaling your observability for multi-agent AI systems",
+  "url": "https://blog.sentry.io/scaling-observability-for-multi-agent-ai-systems/",
+  "authors": "Paul Jaffre",
+  "publication": "Sentry",
+  "date": "2026-04-23"
+ },
  "screwtape-adversarial-transcript-editing-for-monitor-red-teaming": {
   "title": "Screwtape: Adversarial Transcript Editing for Monitor Red-Teaming",
   "url": "https://arxiv.org/html/2610.20941v1",
