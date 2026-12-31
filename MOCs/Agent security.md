@@ -161,6 +161,7 @@
 - [[notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged|Context Window Compaction Security: How the Compaction Laundering Attack Lets Forged Approvals Survive LLM Summarization in Coding Agents]]
 - [[notes-on-mcp-trust-boundary-test-card|MCP Trust-Boundary Test Card]]
 - [[notes-on-rag-security-in-production-mirror-academy|RAG Security in Production | Mirror Academy]]
+- [[notes-on-arxiv-org-abs-2604-02767|arxiv.org/abs/2604.02767]]
 
 ## Notes
 
@@ -314,6 +315,7 @@
 - [[flattening-roles-into-a-string-opens-the-forged-approval-gap-at-the-serialization-step|Flattening roles into a string opens the forged-approval gap at the serialization step]]
 - [[remove-a-leg-not-a-phrase-to-close-an-mcp-trust-boundary|Remove a leg, not a phrase, to close an MCP trust boundary]]
 - [[fail-closed-controls-stop-poison-before-the-model-output-monitoring-catches-it-after|Fail-closed controls stop poison before the model; output monitoring catches it after]]
+- [[intent-verification-on-each-delegation-hop-is-the-mitigation-floor-under-delegation|Intent verification on each delegation hop is the mitigation floor under delegation]]
 
 ## Open questions
 

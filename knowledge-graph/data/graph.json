@@ -50983,6 +50983,56 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/pr-time-simulation-gates-keep-drift-attributable-to-the-change.md"
+    },
+    {
+      "id": "raw-arxiv-org-abs-2604-02767",
+      "type": "RawArticle",
+      "label": "arxiv.org/abs/2604.02767",
+      "title": "arxiv.org/abs/2604.02767",
+      "url": "https://arxiv.org/pdf/2604.02767",
+      "hash_sha256": "495abf1c988bdb04",
+      "fetched_at": "2026-12-31T22:01:06Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/arxiv-org-abs-2604-02767.md",
+      "created_at": "2026-12-31T22:08:00Z"
+    },
+    {
+      "id": "notes-on-arxiv-org-abs-2604-02767",
+      "type": "SourceNote",
+      "label": "Notes on: arxiv.org/abs/2604.02767",
+      "title": "Notes on: arxiv.org/abs/2604.02767",
+      "raw": "arxiv-org-abs-2604-02767",
+      "url": "https://arxiv.org/pdf/2604.02767",
+      "created_at": "2026-12-31T22:02:46Z",
+      "updated_at": "2026-12-31T22:02:46Z",
+      "path": "source-notes/notes-on-arxiv-org-abs-2604-02767.md"
+    },
+    {
+      "id": "intent-verification-on-each-delegation-hop-is-the-mitigation-floor-under-delegation",
+      "type": "EvergreenNote",
+      "label": "Intent verification on each delegation hop is the mitigation floor under delegation",
+      "title": "Intent verification on each delegation hop is the mitigation floor under delegation",
+      "slug": "intent-verification-on-each-delegation-hop-is-the-mitigation-floor-under-delegation",
+      "inputs": [
+        "notes-on-arxiv-org-abs-2604-02767",
+        "delegation-breaks-the-single-chain-action-baseline"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/pdf/2604.02767",
+        "https://arxiv.org/html/2602.09433",
+        "https://www.armosec.io/blog/detecting-intent-drift-in-ai-agents-with-runtime-behavioral-data/",
+        "https://arxiv.org/abs/2601.04170",
+        "https://blog.langchain.dev/langgraph-multi-agent-workflows/",
+        "https://en.wikipedia.org/wiki/Multi-agent_system",
+        "https://arxiv.org/html/2505.24201v1"
+      ],
+      "created_at": "2026-12-31T22:06:46Z",
+      "updated_at": "2026-12-31T22:06:46Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/intent-verification-on-each-delegation-hop-is-the-mitigation-floor-under-delegation.md"
     }
   ],
   "edges": [
@@ -78478,6 +78528,41 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-we-test-our-agents-by-committing-fraud",
+      "target": "agent-quality",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-we-test-our-agents-by-committing-fraud",
+      "target": "agent-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "pr-time-simulation-gates-keep-drift-attributable-to-the-change",
+      "target": "agent-quality",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "pr-time-simulation-gates-keep-drift-attributable-to-the-change",
+      "target": "costs-roughly",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "pr-time-simulation-gates-keep-drift-attributable-to-the-change",
+      "target": "like-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -79011,6 +79096,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-are-ai-agents-already-more-expensive-than-the-humans-they-replace-managed-code-blog",
       "target": "raw-are-ai-agents-already-more-expensive-than-the-humans-they-replace-managed-code-blog"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-arxiv-org-abs-2604-02767",
+      "target": "raw-arxiv-org-abs-2604-02767"
     },
     {
       "type": "SUMMARIZES",
@@ -89027,6 +89117,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "intent-verification-on-each-delegation-hop-is-the-mitigation-floor-under-delegation",
+      "target": "notes-on-arxiv-org-abs-2604-02767"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "intent-verification-on-each-delegation-hop-is-the-mitigation-floor-under-delegation",
+      "target": "delegation-breaks-the-single-chain-action-baseline"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "interim-monitoring-across-delegation-hops-rests-on-trace-continuity-and-per-agent",
       "target": "notes-on-scaling-your-observability-for-multi-agent-ai-systems"
     },
@@ -94492,36 +94592,15 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-how-we-test-our-agents-by-committing-fraud",
-      "target": "agent-quality",
+      "source": "intent-verification-on-each-delegation-hop-is-the-mitigation-floor-under-delegation",
+      "target": "agent-keeps",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-how-we-test-our-agents-by-committing-fraud",
-      "target": "agent-runs",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "pr-time-simulation-gates-keep-drift-attributable-to-the-change",
-      "target": "agent-quality",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "pr-time-simulation-gates-keep-drift-attributable-to-the-change",
-      "target": "costs-roughly",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "pr-time-simulation-gates-keep-drift-attributable-to-the-change",
-      "target": "like-code",
+      "source": "intent-verification-on-each-delegation-hop-is-the-mitigation-floor-under-delegation",
+      "target": "agent-action",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
