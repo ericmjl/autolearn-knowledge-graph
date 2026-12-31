@@ -481,6 +481,7 @@
 - [[trajectory-memory-fails-without-event-and-strategy-layers|Trajectory memory fails without event and strategy layers]]
 - [[binary-kappa-gates-miss-slow-drift-per-class-alarms-catch-it|Binary kappa gates miss slow drift; per-class alarms catch it]]
 - [[window-horizons-and-a-frozen-baseline-govern-production-drift-gates|Window horizons and a frozen baseline govern production drift gates]]
+- [[reward-hacking-defenses-fail-on-unseen-hacks-and-the-wrong-route|Reward-hacking defenses fail on unseen hacks and the wrong route]]
 
 ## Open questions
 

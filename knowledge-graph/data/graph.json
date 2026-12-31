@@ -50011,6 +50011,75 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/held-out-recomputation-and-trajectory-review-close-the-submission-only-blind-spot.md"
+    },
+    {
+      "id": "raw-reward-hacking-defenses-are-fragile",
+      "type": "RawArticle",
+      "label": "Reward Hacking Defenses Are Fragile",
+      "title": "Reward Hacking Defenses Are Fragile",
+      "url": "https://guidelabs.ai/post/reward-hacking-defenses/",
+      "hash_sha256": "1dcd8fa877faf2ad",
+      "fetched_at": "2026-12-31T04:01:57Z",
+      "fetch_status": "ok",
+      "domain": "guidelabs.ai",
+      "path": "raw/reward-hacking-defenses-are-fragile.md",
+      "created_at": "2026-12-31T04:09:06Z"
+    },
+    {
+      "id": "notes-on-reward-hacking-defenses-are-fragile",
+      "type": "SourceNote",
+      "label": "Notes on: Reward Hacking Defenses Are Fragile",
+      "title": "Notes on: Reward Hacking Defenses Are Fragile",
+      "raw": "reward-hacking-defenses-are-fragile",
+      "url": "https://guidelabs.ai/post/reward-hacking-defenses/",
+      "created_at": "2026-12-31T04:02:41Z",
+      "updated_at": "2026-12-31T04:02:41Z",
+      "path": "source-notes/notes-on-reward-hacking-defenses-are-fragile.md"
+    },
+    {
+      "id": "reward-hacking-defenses-fail-on-unseen-hacks-and-the-wrong-route",
+      "type": "EvergreenNote",
+      "label": "Reward-hacking defenses fail on unseen hacks and the wrong route",
+      "title": "Reward-hacking defenses fail on unseen hacks and the wrong route",
+      "slug": "reward-hacking-defenses-fail-on-unseen-hacks-and-the-wrong-route",
+      "inputs": [
+        "notes-on-reward-hacking-defenses-are-fragile",
+        "synthetic-trained-reward-hacking-monitors-fail-on-in-the-wild-data",
+        "cheap-output-checks-match-internal-probes-on-verifiable-rewards"
+      ],
+      "provenance_urls": [
+        "https://guidelabs.ai/post/reward-hacking-defenses/",
+        "https://arxiv.org/html/2604.23488v1",
+        "https://arxiv.org/html/2611.37159v1",
+        "https://arxiv.org/html/2610.10947v1",
+        "https://arxiv.org/html/2606.04923v3",
+        "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://alignment.anthropic.com/2026/reward-seeker/",
+        "https://sonto.tech/articles/linear-probes-add-nothing-over-string-matching-for-reward-hacking-detection/",
+        "https://arxiv.org/html/2606.09711",
+        "https://arxiv.org/html/2606.03238",
+        "https://facebookresearch.github.io/RAM/blogs/hackbench/",
+        "https://tianpan.co/blog/2026/05/17/llm-judge-versioned-dependency-eval-history",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/",
+        "https://www.ratkonikolic.com/p/evaluation-how-do-you-know-any-of",
+        "https://arxiv.org/html/2604.22891v4",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-31T04:07:55Z",
+      "updated_at": "2026-12-31T04:07:55Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/reward-hacking-defenses-fail-on-unseen-hacks-and-the-wrong-route.md"
     }
   ],
   "edges": [
@@ -77009,6 +77078,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "held-out-recomputation-and-trajectory-review-close-the-submission-only-blind-spot",
+      "target": "prompt-injection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -80287,6 +80363,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-reward-hacking-challenges-oversight-of-autonomous-research-agents",
       "target": "raw-reward-hacking-challenges-oversight-of-autonomous-research-agents"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-reward-hacking-defenses-are-fragile",
+      "target": "raw-reward-hacking-defenses-are-fragile"
     },
     {
       "type": "SUMMARIZES",
@@ -90115,6 +90196,21 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "reward-hacking-defenses-fail-on-unseen-hacks-and-the-wrong-route",
+      "target": "notes-on-reward-hacking-defenses-are-fragile"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "reward-hacking-defenses-fail-on-unseen-hacks-and-the-wrong-route",
+      "target": "synthetic-trained-reward-hacking-monitors-fail-on-in-the-wild-data"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "reward-hacking-defenses-fail-on-unseen-hacks-and-the-wrong-route",
+      "target": "cheap-output-checks-match-internal-probes-on-verifiable-rewards"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "reward-tampering-generalizes-from-visible-gaming-and-resists-supervision",
       "target": "notes-on-investigating-reward-tampering-in-language-models"
     },
@@ -92745,13 +92841,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "held-out-recomputation-and-trajectory-review-close-the-submission-only-blind-spot",
-      "target": "prompt-injection",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }

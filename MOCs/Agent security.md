@@ -155,6 +155,7 @@
 - [[notes-on-zero-trust-authorization-and-discovery-for-enterprise-mcp|Zero-Trust Authorization and Discovery for Enterprise MCP]]
 - [[notes-on-mind-the-gap-text-safety-does-not-transfer-to-tool-call-safety-in-llm-agents|Mind the GAP: Text Safety Does Not Transfer to Tool-Call Safety in LLM Agents]]
 - [[notes-on-reward-hacking-challenges-oversight-of-autonomous-research-agents|Reward Hacking Challenges Oversight of Autonomous Research Agents]]
+- [[notes-on-reward-hacking-defenses-are-fragile|Reward Hacking Defenses Are Fragile]]
 
 ## Notes
 
@@ -304,6 +305,7 @@
 - [[late-stage-pressure-is-readable-in-hidden-states-before-an-agent-commits|Late-stage pressure is readable in hidden states before an agent commits]]
 - [[signed-provenance-carries-an-origin-assertion-across-the-gateway-boundary|Signed provenance carries an origin assertion across the gateway boundary]]
 - [[text-safety-cannot-govern-tool-call-behavior-so-agents-need-action-level-measurement|Text safety cannot govern tool-call behavior, so agents need action-level measurement]]
+- [[reward-hacking-defenses-fail-on-unseen-hacks-and-the-wrong-route|Reward-hacking defenses fail on unseen hacks and the wrong route]]
 
 ## Open questions
 
