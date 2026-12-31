@@ -1,0 +1,115 @@
+{
+ "note": "notes-on-scaling-your-observability-for-multi-agent-ai-systems",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "a92a4b6466cf9275",
+ "extracted_at": "2026-12-30T21:09:05-05:00",
+ "prompt_tokens": 1805,
+ "completion_tokens": 4174,
+ "reasoning_tokens": 3481,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 85.8,
+ "completion_tokens_all": 4174,
+ "entities": [
+  {
+   "name": "trace continuity",
+   "type": "Concept",
+   "quote": "trace continuity across every agent handoff (the trace ID follows the task through the chain)"
+  },
+  {
+   "name": "per-agent span attribution",
+   "type": "Concept",
+   "quote": "Per-agent span attribution beats top-level latency rollups."
+  },
+  {
+   "name": "top-level latency rollups",
+   "type": "Concept",
+   "quote": "Per-agent span attribution beats top-level latency rollups."
+  },
+  {
+   "name": "AI errors",
+   "type": "Concept",
+   "quote": "Failure modes need differentiated handling, not lumped into 'AI errors'."
+  },
+  {
+   "name": "cost attribution",
+   "type": "Concept",
+   "quote": "Cost attribution happens per transaction, user, and feature, not at end-of-month."
+  },
+  {
+   "name": "Sentry",
+   "type": "Tool",
+   "quote": "Sentry auto-instruments agents in Python and Node."
+  },
+  {
+   "name": "Seer",
+   "type": "Tool",
+   "quote": "Seer can surface likely degradation sources in a five-agent trace."
+  },
+  {
+   "name": "gen_ai.* span conventions",
+   "type": "Method",
+   "quote": "manual instrumentation takes about 10 lines of code per span type using gen_ai.* span conventions"
+  },
+  {
+   "name": "Scaling your observability for multi-agent AI systems",
+   "type": "Paper",
+   "quote": "# Notes on: Scaling your observability for multi-agent AI systems"
+  },
+  {
+   "name": "Python",
+   "type": "Tool",
+   "quote": "Sentry auto-instruments agents in Python and Node."
+  }
+ ],
+ "relations": [
+  {
+   "source": "per-agent span attribution",
+   "relation": "improves_on",
+   "target": "top-level latency rollups",
+   "quote": "Per-agent span attribution beats top-level latency rollups.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says per-agent span attribution beats top-level latency rollups."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "failure-mode differentiation",
+    "type": "Concept",
+    "quote": "Failure modes need differentiated handling, not lumped into 'AI errors'."
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "failure-mode differentiation",
+    "relation": "contrasts_with",
+    "target": "AI errors",
+    "quote": "Failure modes need differentiated handling, not lumped into 'AI errors'."
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Sentry",
+   "relation": "uses",
+   "target": "Python",
+   "quote": "Sentry auto-instruments agents in Python and Node.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says Sentry auto-instruments agents in Python/Node, not that Sentry uses Python."
+  }
+ ]
+}

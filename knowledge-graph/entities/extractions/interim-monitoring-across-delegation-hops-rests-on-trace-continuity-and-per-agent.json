@@ -1,0 +1,113 @@
+{
+ "note": "interim-monitoring-across-delegation-hops-rests-on-trace-continuity-and-per-agent",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "50a21a18e942dd68",
+ "extracted_at": "2026-12-30T21:08:59-05:00",
+ "prompt_tokens": 1379,
+ "completion_tokens": 4332,
+ "reasoning_tokens": 3482,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 79.1,
+ "completion_tokens_all": 4332,
+ "entities": [
+  {
+   "name": "Interim monitoring",
+   "type": "Concept",
+   "quote": "Interim monitoring across trust domains reduces to trace continuity and per-agent attribution."
+  },
+  {
+   "name": "Trace continuity",
+   "type": "Concept",
+   "quote": "Interim monitoring across trust domains reduces to trace continuity and per-agent attribution."
+  },
+  {
+   "name": "Per-agent attribution",
+   "type": "Concept",
+   "quote": "Interim monitoring across trust domains reduces to trace continuity and per-agent attribution."
+  },
+  {
+   "name": "Action chain",
+   "type": "Concept",
+   "quote": "the action chain is the unit of detection for one agent in one session; the interim floor extends that idea to the full delegation graph"
+  },
+  {
+   "name": "Delegation graph",
+   "type": "Concept",
+   "quote": "the action chain is the unit of detection for one agent in one session; the interim floor extends that idea to the full delegation graph"
+  },
+  {
+   "name": "Drift",
+   "type": "Concept",
+   "quote": "Drift emerges from the interaction of agents, in the focused-graph evergreen, which is exactly the failure a rolled-up orchestrator view would miss."
+  },
+  {
+   "name": "Rolled-up orchestrator view",
+   "type": "Concept",
+   "quote": "Drift emerges from the interaction of agents, in the focused-graph evergreen, which is exactly the failure a rolled-up orchestrator view would miss."
+  },
+  {
+   "name": "Task-level cost attribution",
+   "type": "Concept",
+   "quote": "Task-level cost attribution by transaction, user, and feature replaces the end-of-month billing aggregate."
+  },
+  {
+   "name": "End-of-month billing aggregate",
+   "type": "Concept",
+   "quote": "Task-level cost attribution by transaction, user, and feature replaces the end-of-month billing aggregate."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Interim monitoring",
+   "relation": "depends_on",
+   "target": "Trace continuity",
+   "quote": "Interim monitoring across trust domains reduces to trace continuity and per-agent attribution.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says interim monitoring reduces to trace continuity."
+  },
+  {
+   "source": "Interim monitoring",
+   "relation": "depends_on",
+   "target": "Per-agent attribution",
+   "quote": "Interim monitoring across trust domains reduces to trace continuity and per-agent attribution.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says interim monitoring reduces to per-agent attribution."
+  },
+  {
+   "source": "Delegation graph",
+   "relation": "improves_on",
+   "target": "Action chain",
+   "quote": "the action chain is the unit of detection for one agent in one session; the interim floor extends that idea to the full delegation graph",
+   "verifier": "supported",
+   "verifier_reason": "Delegation graph extends the action-chain idea."
+  },
+  {
+   "source": "Drift",
+   "relation": "contrasts_with",
+   "target": "Rolled-up orchestrator view",
+   "quote": "Drift emerges from the interaction of agents, in the focused-graph evergreen, which is exactly the failure a rolled-up orchestrator view would miss.",
+   "verifier": "supported",
+   "verifier_reason": "Drift is the failure a rolled-up view would miss."
+  },
+  {
+   "source": "Task-level cost attribution",
+   "relation": "improves_on",
+   "target": "End-of-month billing aggregate",
+   "quote": "Task-level cost attribution by transaction, user, and feature replaces the end-of-month billing aggregate.",
+   "verifier": "supported",
+   "verifier_reason": "Task-level attribution replaces the billing aggregate."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

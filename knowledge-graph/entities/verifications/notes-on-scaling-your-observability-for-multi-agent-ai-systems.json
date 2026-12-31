@@ -1,0 +1,30 @@
+{
+ "note": "notes-on-scaling-your-observability-for-multi-agent-ai-systems",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 881,
+ "completion_tokens": 562,
+ "reasoning_tokens": 460,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.7,
+ "completion_tokens_all": 562,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "per-agent span attribution",
+   "relation": "improves_on",
+   "target": "top-level latency rollups",
+   "verdict": "supported",
+   "reason": "Quote explicitly says per-agent span attribution beats top-level latency rollups."
+  },
+  {
+   "id": 1,
+   "source": "Sentry",
+   "relation": "uses",
+   "target": "Python",
+   "verdict": "co_mention",
+   "reason": "Quote says Sentry auto-instruments agents in Python/Node, not that Sentry uses Python."
+  }
+ ]
+}

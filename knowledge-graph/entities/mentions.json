@@ -30183,7 +30183,7 @@
   "type": "Concept",
   "quote": "Failure patterns only separate fatal from non-fatal failures when measured per business use case",
   "id": "failure-patterns",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "failure-patterns-only-separate-fatal-from-non-fatal-when-measured-per-business-use-case",
@@ -30192,7 +30192,7 @@
   "type": "Concept",
   "quote": "the missing denominator is the business use case",
   "id": "business-use-case",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "failure-patterns-only-separate-fatal-from-non-fatal-when-measured-per-business-use-case",
@@ -30201,7 +30201,7 @@
   "type": "Concept",
   "quote": "false completion appears in 22% of tau-2-bench airline runs",
   "id": "false-completion",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "failure-patterns-only-separate-fatal-from-non-fatal-when-measured-per-business-use-case",
@@ -30219,7 +30219,7 @@
   "type": "Concept",
   "quote": "MAST found verification problems even in successful runs",
   "id": "verification-problems",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "failure-patterns-only-separate-fatal-from-non-fatal-when-measured-per-business-use-case",
@@ -30237,7 +30237,7 @@
   "type": "Method",
   "quote": "grouping failed seeds by cause turns a headline into a diagnosis",
   "id": "grouping-failed-seeds-by-cause",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "failure-patterns-only-separate-fatal-from-non-fatal-when-measured-per-business-use-case",
@@ -30246,7 +30246,7 @@
   "type": "Paper",
   "quote": "AI Agent Failure Patterns: A Field Guide | Papaya",
   "id": "ai-agent-failure-patterns-a-field-guide",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "failure-patterns-only-separate-fatal-from-non-fatal-when-measured-per-business-use-case",
@@ -30255,7 +30255,7 @@
   "type": "Organization",
   "quote": "AI Agent Failure Patterns: A Field Guide | Papaya",
   "id": "papaya",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "failure-patterns-only-separate-fatal-from-non-fatal-when-measured-per-business-use-case",
@@ -30264,7 +30264,7 @@
   "type": "Concept",
   "quote": "a failure-mode count does not say anything about fatality until it is split by workflow",
   "id": "fatality",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "failure-space-signals-beat-confidence-only-sampling-for-human-annotation-budgets",
@@ -39139,6 +39139,87 @@
   "quote": "You don't need a frontier model. You need a verifier. | AI21",
   "id": "ai21",
   "how": "alias"
+ },
+ {
+  "note": "interim-monitoring-across-delegation-hops-rests-on-trace-continuity-and-per-agent",
+  "kind": "evergreen",
+  "surface": "Interim monitoring",
+  "type": "Concept",
+  "quote": "Interim monitoring across trust domains reduces to trace continuity and per-agent attribution.",
+  "id": "interim-monitoring",
+  "how": "new"
+ },
+ {
+  "note": "interim-monitoring-across-delegation-hops-rests-on-trace-continuity-and-per-agent",
+  "kind": "evergreen",
+  "surface": "Trace continuity",
+  "type": "Concept",
+  "quote": "Interim monitoring across trust domains reduces to trace continuity and per-agent attribution.",
+  "id": "trace-continuity",
+  "how": "new"
+ },
+ {
+  "note": "interim-monitoring-across-delegation-hops-rests-on-trace-continuity-and-per-agent",
+  "kind": "evergreen",
+  "surface": "Per-agent attribution",
+  "type": "Concept",
+  "quote": "Interim monitoring across trust domains reduces to trace continuity and per-agent attribution.",
+  "id": "per-agent-attribution",
+  "how": "new"
+ },
+ {
+  "note": "interim-monitoring-across-delegation-hops-rests-on-trace-continuity-and-per-agent",
+  "kind": "evergreen",
+  "surface": "Action chain",
+  "type": "Concept",
+  "quote": "the action chain is the unit of detection for one agent in one session; the interim floor extends that idea to the full delegation graph",
+  "id": "action-chain",
+  "how": "new"
+ },
+ {
+  "note": "interim-monitoring-across-delegation-hops-rests-on-trace-continuity-and-per-agent",
+  "kind": "evergreen",
+  "surface": "Delegation graph",
+  "type": "Concept",
+  "quote": "the action chain is the unit of detection for one agent in one session; the interim floor extends that idea to the full delegation graph",
+  "id": "delegation-graph",
+  "how": "new"
+ },
+ {
+  "note": "interim-monitoring-across-delegation-hops-rests-on-trace-continuity-and-per-agent",
+  "kind": "evergreen",
+  "surface": "Drift",
+  "type": "Concept",
+  "quote": "Drift emerges from the interaction of agents, in the focused-graph evergreen, which is exactly the failure a rolled-up orchestrator view would miss.",
+  "id": "drift",
+  "how": "alias"
+ },
+ {
+  "note": "interim-monitoring-across-delegation-hops-rests-on-trace-continuity-and-per-agent",
+  "kind": "evergreen",
+  "surface": "Rolled-up orchestrator view",
+  "type": "Concept",
+  "quote": "Drift emerges from the interaction of agents, in the focused-graph evergreen, which is exactly the failure a rolled-up orchestrator view would miss.",
+  "id": "rolled-up-orchestrator-view",
+  "how": "new"
+ },
+ {
+  "note": "interim-monitoring-across-delegation-hops-rests-on-trace-continuity-and-per-agent",
+  "kind": "evergreen",
+  "surface": "Task-level cost attribution",
+  "type": "Concept",
+  "quote": "Task-level cost attribution by transaction, user, and feature replaces the end-of-month billing aggregate.",
+  "id": "task-level-cost-attribution",
+  "how": "new"
+ },
+ {
+  "note": "interim-monitoring-across-delegation-hops-rests-on-trace-continuity-and-per-agent",
+  "kind": "evergreen",
+  "surface": "End-of-month billing aggregate",
+  "type": "Concept",
+  "quote": "Task-level cost attribution by transaction, user, and feature replaces the end-of-month billing aggregate.",
+  "id": "end-of-month-billing-aggregate",
+  "how": "new"
  },
  {
   "note": "interleaved-reasoning-and-acting-ground-steps-in-external-sources",
@@ -54087,7 +54168,7 @@
   "type": "Concept",
   "quote": "Retry loops without strategy change are a distinct pattern.",
   "id": "retry-loops-without-strategy-change",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-failure-patterns-a-field-guide-papaya",
@@ -54096,7 +54177,7 @@
   "type": "Concept",
   "quote": "Ignoring errors is the direct route from tool problems to hallucination.",
   "id": "ignoring-errors",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-failure-patterns-a-field-guide-papaya",
@@ -54114,7 +54195,7 @@
   "type": "Concept",
   "quote": "Termination unawareness appears almost exclusively in failed runs, while verification problems show up frequently even in runs that succeeded.",
   "id": "termination-unawareness",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-failure-patterns-a-field-guide-papaya",
@@ -54141,7 +54222,7 @@
   "type": "Concept",
   "quote": "Stale-state decisions are intermittent and hard to reproduce by hand.",
   "id": "stale-state-decisions",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-goals-how-to-define-and-test-success",
@@ -120201,6 +120282,96 @@
   "type": "Metric",
   "quote": "Pass@1 is highest for GPT-4.1 alone (55.76).",
   "id": "pass-1",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-scaling-your-observability-for-multi-agent-ai-systems",
+  "kind": "source-note",
+  "surface": "trace continuity",
+  "type": "Concept",
+  "quote": "trace continuity across every agent handoff (the trace ID follows the task through the chain)",
+  "id": "trace-continuity",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-scaling-your-observability-for-multi-agent-ai-systems",
+  "kind": "source-note",
+  "surface": "per-agent span attribution",
+  "type": "Concept",
+  "quote": "Per-agent span attribution beats top-level latency rollups.",
+  "id": "per-agent-span-attribution",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-scaling-your-observability-for-multi-agent-ai-systems",
+  "kind": "source-note",
+  "surface": "top-level latency rollups",
+  "type": "Concept",
+  "quote": "Per-agent span attribution beats top-level latency rollups.",
+  "id": "top-level-latency-rollups",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-scaling-your-observability-for-multi-agent-ai-systems",
+  "kind": "source-note",
+  "surface": "AI errors",
+  "type": "Concept",
+  "quote": "Failure modes need differentiated handling, not lumped into 'AI errors'.",
+  "id": "ai-errors",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-scaling-your-observability-for-multi-agent-ai-systems",
+  "kind": "source-note",
+  "surface": "cost attribution",
+  "type": "Concept",
+  "quote": "Cost attribution happens per transaction, user, and feature, not at end-of-month.",
+  "id": "cost-attribution",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-scaling-your-observability-for-multi-agent-ai-systems",
+  "kind": "source-note",
+  "surface": "Sentry",
+  "type": "Tool",
+  "quote": "Sentry auto-instruments agents in Python and Node.",
+  "id": "sentry",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-scaling-your-observability-for-multi-agent-ai-systems",
+  "kind": "source-note",
+  "surface": "Seer",
+  "type": "Tool",
+  "quote": "Seer can surface likely degradation sources in a five-agent trace.",
+  "id": "seer",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-scaling-your-observability-for-multi-agent-ai-systems",
+  "kind": "source-note",
+  "surface": "gen_ai.* span conventions",
+  "type": "Method",
+  "quote": "manual instrumentation takes about 10 lines of code per span type using gen_ai.* span conventions",
+  "id": "gen_ai.-span-conventions",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-scaling-your-observability-for-multi-agent-ai-systems",
+  "kind": "source-note",
+  "surface": "Scaling your observability for multi-agent AI systems",
+  "type": "Paper",
+  "quote": "# Notes on: Scaling your observability for multi-agent AI systems",
+  "id": "scaling-your-observability-for-multi-agent-ai-systems",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-scaling-your-observability-for-multi-agent-ai-systems",
+  "kind": "source-note",
+  "surface": "Python",
+  "type": "Tool",
+  "quote": "Sentry auto-instruments agents in Python and Node.",
+  "id": "python",
   "how": "alias"
  },
  {

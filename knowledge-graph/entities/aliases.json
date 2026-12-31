@@ -69658,6 +69658,102 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "interim-monitoring": {
+   "name": "Interim monitoring",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "trace-continuity": {
+   "name": "Trace continuity",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-agent-attribution": {
+   "name": "Per-agent attribution",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "action-chain": {
+   "name": "Action chain",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "delegation-graph": {
+   "name": "Delegation graph",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rolled-up-orchestrator-view": {
+   "name": "Rolled-up orchestrator view",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "task-level-cost-attribution": {
+   "name": "Task-level cost attribution",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "end-of-month-billing-aggregate": {
+   "name": "End-of-month billing aggregate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-agent-span-attribution": {
+   "name": "per-agent span attribution",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "top-level-latency-rollups": {
+   "name": "top-level latency rollups",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ai-errors": {
+   "name": "AI errors",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cost-attribution": {
+   "name": "cost attribution",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sentry": {
+   "name": "Sentry",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "seer": {
+   "name": "Seer",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gen_ai.-span-conventions": {
+   "name": "gen_ai.* span conventions",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "scaling-your-observability-for-multi-agent-ai-systems": {
+   "name": "Scaling your observability for multi-agent AI systems",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -108653,6 +108749,96 @@
    "string": 0.769,
    "cosine": 0.759,
    "note": "notes-on-ai-agent-failure-patterns-a-field-guide-papaya",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Interim monitoring",
+   "b": "online monitoring",
+   "b_id": "online-monitoring",
+   "string": 0.8,
+   "cosine": 0.775,
+   "note": "interim-monitoring-across-delegation-hops-rests-on-trace-continuity-and-per-agent",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Trace continuity",
+   "b": "Cache continuity",
+   "b_id": "cache-continuity",
+   "string": 0.875,
+   "cosine": 0.824,
+   "note": "interim-monitoring-across-delegation-hops-rests-on-trace-continuity-and-per-agent",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Per-agent attribution",
+   "b": "per-agent calibration",
+   "b_id": "per-agent-calibration",
+   "string": 0.81,
+   "cosine": 0.85,
+   "note": "interim-monitoring-across-delegation-hops-rests-on-trace-continuity-and-per-agent",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Action chain",
+   "b": "action watching",
+   "b_id": "action-watching",
+   "string": 0.815,
+   "cosine": 0.761,
+   "note": "interim-monitoring-across-delegation-hops-rests-on-trace-continuity-and-per-agent",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Delegation graph",
+   "b": "Full delegation graph",
+   "b_id": "full-delegation-graph",
+   "string": 0.865,
+   "cosine": 0.922,
+   "note": "interim-monitoring-across-delegation-hops-rests-on-trace-continuity-and-per-agent",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "per-agent span attribution",
+   "b": "Per-agent attribution",
+   "b_id": "per-agent-attribution",
+   "string": 0.894,
+   "cosine": 0.911,
+   "note": "notes-on-scaling-your-observability-for-multi-agent-ai-systems",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "AI errors",
+   "b": "isError",
+   "b_id": "iserror",
+   "string": 0.8,
+   "cosine": 0.664,
+   "note": "notes-on-scaling-your-observability-for-multi-agent-ai-systems",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "cost attribution",
+   "b": "attribution",
+   "b_id": "attribution",
+   "string": 0.815,
+   "cosine": 0.876,
+   "note": "notes-on-scaling-your-observability-for-multi-agent-ai-systems",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Sentry",
+   "b": "Agent-Sentry",
+   "b_id": "agent-sentry",
+   "string": 0.667,
+   "cosine": 0.895,
+   "note": "notes-on-scaling-your-observability-for-multi-agent-ai-systems",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

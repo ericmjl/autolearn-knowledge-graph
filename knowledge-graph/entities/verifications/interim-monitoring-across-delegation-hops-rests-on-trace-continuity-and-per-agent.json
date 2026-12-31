@@ -1,0 +1,54 @@
+{
+ "note": "interim-monitoring-across-delegation-hops-rests-on-trace-continuity-and-per-agent",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1042,
+ "completion_tokens": 724,
+ "reasoning_tokens": 535,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.3,
+ "completion_tokens_all": 724,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Interim monitoring",
+   "relation": "depends_on",
+   "target": "Trace continuity",
+   "verdict": "supported",
+   "reason": "Quote says interim monitoring reduces to trace continuity."
+  },
+  {
+   "id": 1,
+   "source": "Interim monitoring",
+   "relation": "depends_on",
+   "target": "Per-agent attribution",
+   "verdict": "supported",
+   "reason": "Quote says interim monitoring reduces to per-agent attribution."
+  },
+  {
+   "id": 2,
+   "source": "Delegation graph",
+   "relation": "improves_on",
+   "target": "Action chain",
+   "verdict": "supported",
+   "reason": "Delegation graph extends the action-chain idea."
+  },
+  {
+   "id": 3,
+   "source": "Drift",
+   "relation": "contrasts_with",
+   "target": "Rolled-up orchestrator view",
+   "verdict": "supported",
+   "reason": "Drift is the failure a rolled-up view would miss."
+  },
+  {
+   "id": 4,
+   "source": "Task-level cost attribution",
+   "relation": "improves_on",
+   "target": "End-of-month billing aggregate",
+   "verdict": "supported",
+   "reason": "Task-level attribution replaces the billing aggregate."
+  }
+ ]
+}
