@@ -1035,6 +1035,13 @@
   "publication": "OpenRouter Blog",
   "date": "2026-09-30"
  },
+ "building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo": {
+  "title": "Building a Knowledge Base Drift Monitoring Pipeline for Production AI Agents — Armalo",
+  "url": "https://armalo.ai/blog/knowledge-base-drift-monitoring-pipeline",
+  "authors": "",
+  "publication": "Armalo",
+  "date": "2026-05-10"
+ },
  "building-a-least-privilege-ai-agent-gateway-for-infrastructure-automation-with-mcp-opa": {
   "title": "Building a Least-Privilege AI Agent Gateway for Infrastructure Automation with MCP, OPA, and Ephemeral Runners",
   "url": "https://www.infoq.com/articles/building-ai-agent-gateway-mcp/",
