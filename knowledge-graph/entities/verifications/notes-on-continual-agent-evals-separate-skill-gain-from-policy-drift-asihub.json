@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-continual-agent-evals-separate-skill-gain-from-policy-drift-asihub",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1027,
+ "completion_tokens": 659,
+ "reasoning_tokens": 468,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 13.8,
+ "completion_tokens_all": 659,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "continual-agent evaluation",
+   "relation": "proposed_by",
+   "target": "ASIHub",
+   "verdict": "co_mention",
+   "reason": "ASIHub discussion lays out requirements; it does not introduce the evaluation."
+  },
+  {
+   "id": 1,
+   "source": "rolling checkpoints",
+   "relation": "uses",
+   "target": "sealed task suite",
+   "verdict": "supported",
+   "reason": "Rolling checkpoints replay against the sealed task suite."
+  },
+  {
+   "id": 2,
+   "source": "forgetting",
+   "relation": "measured_by",
+   "target": "backward transfer",
+   "verdict": "supported",
+   "reason": "Forgetting is reported as backward transfer."
+  },
+  {
+   "id": 3,
+   "source": "forgetting",
+   "relation": "measured_by",
+   "target": "per-window retention",
+   "verdict": "supported",
+   "reason": "Forgetting is reported as per-window retention."
+  },
+  {
+   "id": 4,
+   "source": "policy drift",
+   "relation": "uses",
+   "target": "balanced adversarial and benign probes",
+   "verdict": "supported",
+   "reason": "Policy drift explicitly uses balanced adversarial and benign probes."
+  }
+ ]
+}

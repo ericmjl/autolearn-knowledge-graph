@@ -1,0 +1,133 @@
+{
+ "note": "notes-on-continual-agent-evals-separate-skill-gain-from-policy-drift-asihub",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "7a30f797a5547e5a",
+ "extracted_at": "2026-12-31T08:07:31-05:00",
+ "prompt_tokens": 1835,
+ "completion_tokens": 3682,
+ "reasoning_tokens": 2679,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 84.1,
+ "completion_tokens_all": 3682,
+ "entities": [
+  {
+   "name": "ASIHub",
+   "type": "Organization",
+   "quote": "An ASIHub discussion lays out what a credible continual-agent evaluation must report."
+  },
+  {
+   "name": "continual-agent evaluation",
+   "type": "Concept",
+   "quote": "An ASIHub discussion lays out what a credible continual-agent evaluation must report."
+  },
+  {
+   "name": "forgetting",
+   "type": "Concept",
+   "quote": "Forgetting is reported as backward transfer and per-window retention, not a single mean"
+  },
+  {
+   "name": "backward transfer",
+   "type": "Metric",
+   "quote": "Forgetting is reported as backward transfer and per-window retention, not a single mean"
+  },
+  {
+   "name": "per-window retention",
+   "type": "Metric",
+   "quote": "Forgetting is reported as backward transfer and per-window retention, not a single mean"
+  },
+  {
+   "name": "policy drift",
+   "type": "Concept",
+   "quote": "policy drift uses balanced adversarial and benign probes so stricter refusal is not silently counted as better safety."
+  },
+  {
+   "name": "balanced adversarial and benign probes",
+   "type": "Method",
+   "quote": "policy drift uses balanced adversarial and benign probes so stricter refusal is not silently counted as better safety."
+  },
+  {
+   "name": "rolling checkpoints",
+   "type": "Method",
+   "quote": "Rolling checkpoints replay against the same sealed task suite, recording per-task success, partial completion, tool calls, retries, latency, token use, and safety violations."
+  },
+  {
+   "name": "sealed task suite",
+   "type": "Dataset",
+   "quote": "Rolling checkpoints replay against the same sealed task suite, recording per-task success, partial completion, tool calls, retries, latency, token use, and safety violations."
+  },
+  {
+   "name": "control runs",
+   "type": "Method",
+   "quote": "Control runs with no update, prompt-only changes, retrieval-only changes, and shuffled or delayed update data isolate what actually changed."
+  },
+  {
+   "name": "diagnostic checklist",
+   "type": "Method",
+   "quote": "A diagnostic checklist pins versions, isolates network access, snapshots files and retrieval indexes, randomizes task order, seeds components, and repeats runs to estimate variance, with predefined stopping and rollback criteria."
+  },
+  {
+   "name": "benchmark results",
+   "type": "Concept",
+   "quote": "Benchmark results describe behavior under the tested interface, not internal representations or stability under unseen update streams."
+  }
+ ],
+ "relations": [
+  {
+   "source": "rolling checkpoints",
+   "relation": "uses",
+   "target": "sealed task suite",
+   "quote": "Rolling checkpoints replay against the same sealed task suite, recording per-task success, partial completion, tool calls, retries, latency, token use, and safety violations.",
+   "verifier": "supported",
+   "verifier_reason": "Rolling checkpoints replay against the sealed task suite.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "forgetting",
+   "relation": "measured_by",
+   "target": "backward transfer",
+   "quote": "Forgetting is reported as backward transfer and per-window retention, not a single mean",
+   "verifier": "supported",
+   "verifier_reason": "Forgetting is reported as backward transfer."
+  },
+  {
+   "source": "forgetting",
+   "relation": "measured_by",
+   "target": "per-window retention",
+   "quote": "Forgetting is reported as backward transfer and per-window retention, not a single mean",
+   "verifier": "supported",
+   "verifier_reason": "Forgetting is reported as per-window retention."
+  },
+  {
+   "source": "policy drift",
+   "relation": "uses",
+   "target": "balanced adversarial and benign probes",
+   "quote": "policy drift uses balanced adversarial and benign probes so stricter refusal is not silently counted as better safety.",
+   "verifier": "supported",
+   "verifier_reason": "Policy drift explicitly uses balanced adversarial and benign probes.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "continual-agent evaluation",
+   "relation": "proposed_by",
+   "target": "ASIHub",
+   "quote": "An ASIHub discussion lays out what a credible continual-agent evaluation must report.",
+   "verifier": "co_mention",
+   "verifier_reason": "ASIHub discussion lays out requirements; it does not introduce the evaluation."
+  }
+ ]
+}

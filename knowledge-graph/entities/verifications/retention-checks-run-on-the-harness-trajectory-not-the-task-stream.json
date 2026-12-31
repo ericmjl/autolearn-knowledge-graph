@@ -1,0 +1,70 @@
+{
+ "note": "retention-checks-run-on-the-harness-trajectory-not-the-task-stream",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1084,
+ "completion_tokens": 849,
+ "reasoning_tokens": 586,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.2,
+ "completion_tokens_all": 849,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Retention checks",
+   "relation": "uses",
+   "target": "harness trajectory",
+   "verdict": "supported",
+   "reason": "Retention checks run on the harness trajectory itself."
+  },
+  {
+   "id": 1,
+   "source": "harness trajectory",
+   "relation": "contrasts_with",
+   "target": "task stream",
+   "verdict": "supported",
+   "reason": "Harness trajectory is contrasted with a single scalar on the task stream."
+  },
+  {
+   "id": 2,
+   "source": "reproducible harness",
+   "relation": "evaluated_on",
+   "target": "sealed task suite",
+   "verdict": "supported",
+   "reason": "Reproducible harness replays checkpoints against the sealed task suite."
+  },
+  {
+   "id": 3,
+   "source": "Forgetting",
+   "relation": "measured_by",
+   "target": "backward transfer",
+   "verdict": "supported",
+   "reason": "Forgetting is reported as backward transfer."
+  },
+  {
+   "id": 4,
+   "source": "Forgetting",
+   "relation": "measured_by",
+   "target": "per-window retention",
+   "verdict": "supported",
+   "reason": "Forgetting is reported as per-window retention."
+  },
+  {
+   "id": 5,
+   "source": "harness expansion",
+   "relation": "contrasts_with",
+   "target": "frozen weights",
+   "verdict": "co_mention",
+   "reason": "Frozen weights are a condition, not an alternative to harness expansion."
+  },
+  {
+   "id": 6,
+   "source": "real learning",
+   "relation": "contrasts_with",
+   "target": "context drift",
+   "verdict": "supported",
+   "reason": "Control runs separate real learning from context drift."
+  }
+ ]
+}

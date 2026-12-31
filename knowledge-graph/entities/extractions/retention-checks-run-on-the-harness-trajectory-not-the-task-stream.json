@@ -1,0 +1,147 @@
+{
+ "note": "retention-checks-run-on-the-harness-trajectory-not-the-task-stream",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "9488bb8ffb55a76a",
+ "extracted_at": "2026-12-31T08:07:48-05:00",
+ "prompt_tokens": 1298,
+ "completion_tokens": 4906,
+ "reasoning_tokens": 3905,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 101.1,
+ "completion_tokens_all": 4906,
+ "entities": [
+  {
+   "name": "Retention checks",
+   "type": "Concept",
+   "quote": "Retention checks run on the harness trajectory itself, replayed stage by stage"
+  },
+  {
+   "name": "harness trajectory",
+   "type": "Concept",
+   "quote": "Retention checks run on the harness trajectory itself, replayed stage by stage"
+  },
+  {
+   "name": "task stream",
+   "type": "Concept",
+   "quote": "rather than from a single scalar on the task stream"
+  },
+  {
+   "name": "reproducible harness",
+   "type": "Method",
+   "quote": "a reproducible harness replays every checkpoint against the same sealed task suite"
+  },
+  {
+   "name": "sealed task suite",
+   "type": "Dataset",
+   "quote": "a reproducible harness replays every checkpoint against the same sealed task suite"
+  },
+  {
+   "name": "Forgetting",
+   "type": "Concept",
+   "quote": "Forgetting is reported as backward transfer and per-window retention, never a single mean"
+  },
+  {
+   "name": "backward transfer",
+   "type": "Metric",
+   "quote": "Forgetting is reported as backward transfer and per-window retention, never a single mean"
+  },
+  {
+   "name": "per-window retention",
+   "type": "Metric",
+   "quote": "Forgetting is reported as backward transfer and per-window retention, never a single mean"
+  },
+  {
+   "name": "harness expansion",
+   "type": "Concept",
+   "quote": "harness expansion alone degrading previously solved tasks, even with frozen weights and available capabilities"
+  },
+  {
+   "name": "frozen weights",
+   "type": "Concept",
+   "quote": "harness expansion alone degrading previously solved tasks, even with frozen weights and available capabilities"
+  },
+  {
+   "name": "real learning",
+   "type": "Concept",
+   "quote": "control runs with no update, prompt-only changes, retrieval-only changes, and shuffled or delayed updates separate real learning from context drift"
+  },
+  {
+   "name": "context drift",
+   "type": "Concept",
+   "quote": "control runs with no update, prompt-only changes, retrieval-only changes, and shuffled or delayed updates separate real learning from context drift"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Retention checks",
+   "relation": "uses",
+   "target": "harness trajectory",
+   "quote": "Retention checks run on the harness trajectory itself, replayed stage by stage",
+   "verifier": "supported",
+   "verifier_reason": "Retention checks run on the harness trajectory itself.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "harness trajectory",
+   "relation": "contrasts_with",
+   "target": "task stream",
+   "quote": "Retention checks run on the harness trajectory itself, replayed stage by stage, rather than from a single scalar on the task stream.",
+   "verifier": "supported",
+   "verifier_reason": "Harness trajectory is contrasted with a single scalar on the task stream."
+  },
+  {
+   "source": "reproducible harness",
+   "relation": "evaluated_on",
+   "target": "sealed task suite",
+   "quote": "a reproducible harness replays every checkpoint against the same sealed task suite",
+   "verifier": "supported",
+   "verifier_reason": "Reproducible harness replays checkpoints against the sealed task suite."
+  },
+  {
+   "source": "Forgetting",
+   "relation": "measured_by",
+   "target": "backward transfer",
+   "quote": "Forgetting is reported as backward transfer and per-window retention, never a single mean",
+   "verifier": "supported",
+   "verifier_reason": "Forgetting is reported as backward transfer."
+  },
+  {
+   "source": "Forgetting",
+   "relation": "measured_by",
+   "target": "per-window retention",
+   "quote": "Forgetting is reported as backward transfer and per-window retention, never a single mean",
+   "verifier": "supported",
+   "verifier_reason": "Forgetting is reported as per-window retention."
+  },
+  {
+   "source": "real learning",
+   "relation": "contrasts_with",
+   "target": "context drift",
+   "quote": "control runs with no update, prompt-only changes, retrieval-only changes, and shuffled or delayed updates separate real learning from context drift",
+   "verifier": "supported",
+   "verifier_reason": "Control runs separate real learning from context drift."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "harness expansion",
+   "relation": "contrasts_with",
+   "target": "frozen weights",
+   "quote": "harness expansion alone degrading previously solved tasks, even with frozen weights and available capabilities",
+   "verifier": "co_mention",
+   "verifier_reason": "Frozen weights are a condition, not an alternative to harness expansion."
+  }
+ ]
+}

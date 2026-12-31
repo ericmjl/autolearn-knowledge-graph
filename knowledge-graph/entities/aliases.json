@@ -70438,6 +70438,114 @@
    "type": "Organization",
    "aliases": [],
    "status": "auto"
+  },
+  "asihub": {
+   "name": "ASIHub",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "continual-agent-evaluation": {
+   "name": "continual-agent evaluation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "forgetting": {
+   "name": "forgetting",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-window-retention": {
+   "name": "per-window retention",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "policy-drift": {
+   "name": "policy drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "balanced-adversarial-and-benign-probes": {
+   "name": "balanced adversarial and benign probes",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rolling-checkpoints": {
+   "name": "rolling checkpoints",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sealed-task-suite": {
+   "name": "sealed task suite",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "control-runs": {
+   "name": "control runs",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "diagnostic-checklist": {
+   "name": "diagnostic checklist",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "benchmark-results": {
+   "name": "benchmark results",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "retention-checks": {
+   "name": "Retention checks",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "harness-trajectory": {
+   "name": "harness trajectory",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "task-stream": {
+   "name": "task stream",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reproducible-harness": {
+   "name": "reproducible harness",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "harness-expansion": {
+   "name": "harness expansion",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "frozen-weights": {
+   "name": "frozen weights",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "real-learning": {
+   "name": "real learning",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -110063,6 +110171,106 @@
    "string": 0.769,
    "cosine": 0.801,
    "note": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "continual-agent evaluation",
+   "b": "Continuous evaluation",
+   "b_id": "continuous-evaluation",
+   "string": 0.766,
+   "cosine": 0.812,
+   "note": "notes-on-continual-agent-evals-separate-skill-gain-from-policy-drift-asihub",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "balanced adversarial and benign probes",
+   "b": "adversarial probes",
+   "b_id": "adversarial-probes",
+   "string": 0.63,
+   "cosine": 0.86,
+   "note": "notes-on-continual-agent-evals-separate-skill-gain-from-policy-drift-asihub",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "rolling checkpoints",
+   "b": "Init checkpoint",
+   "b_id": "init-checkpoint",
+   "string": 0.788,
+   "cosine": 0.725,
+   "note": "notes-on-continual-agent-evals-separate-skill-gain-from-policy-drift-asihub",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "control runs",
+   "b": "Controller",
+   "b_id": "controller",
+   "string": 0.762,
+   "cosine": 0.801,
+   "note": "notes-on-continual-agent-evals-separate-skill-gain-from-policy-drift-asihub",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "benchmark results",
+   "b": "Benchmark health",
+   "b_id": "benchmark-health",
+   "string": 0.812,
+   "cosine": 0.849,
+   "note": "notes-on-continual-agent-evals-separate-skill-gain-from-policy-drift-asihub",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Retention checks",
+   "b": "retention decay",
+   "b_id": "retention-decay",
+   "string": 0.8,
+   "cosine": 0.806,
+   "note": "retention-checks-run-on-the-harness-trajectory-not-the-task-stream",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "task stream",
+   "b": "task suite",
+   "b_id": "task-suite",
+   "string": 0.762,
+   "cosine": 0.811,
+   "note": "retention-checks-run-on-the-harness-trajectory-not-the-task-stream",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "harness expansion",
+   "b": "Harness rankings",
+   "b_id": "harness-rankings",
+   "string": 0.75,
+   "cosine": 0.762,
+   "note": "retention-checks-run-on-the-harness-trajectory-not-the-task-stream",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "frozen weights",
+   "b": "frozen set",
+   "b_id": "frozen-set",
+   "string": 0.783,
+   "cosine": 0.788,
+   "note": "retention-checks-run-on-the-harness-trajectory-not-the-task-stream",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "real learning",
+   "b": "early warning",
+   "b_id": "early-warning",
+   "string": 0.769,
+   "cosine": 0.583,
+   "note": "retention-checks-run-on-the-harness-trajectory-not-the-task-stream",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

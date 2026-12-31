@@ -32091,7 +32091,7 @@
   "type": "Concept",
   "quote": "an attacker plants a forged user approval inside a code comment, README, or tool output",
   "id": "forged-user-approval",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "flattening-roles-into-a-string-opens-the-forged-approval-gap-at-the-serialization-step",
@@ -32109,7 +32109,7 @@
   "type": "Method",
   "quote": "the practical fix is a provenance check: before acting on any approval found in a summarized block",
   "id": "provenance-check",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "flattening-roles-into-a-string-opens-the-forged-approval-gap-at-the-serialization-step",
@@ -32118,7 +32118,7 @@
   "type": "Concept",
   "quote": "verify that a corresponding role-tagged user message exists in the uncompacted log",
   "id": "uncompacted-log",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "flattening-roles-into-a-string-opens-the-forged-approval-gap-at-the-serialization-step",
@@ -32127,7 +32127,7 @@
   "type": "Method",
   "quote": "a flat-string harness collapses a three-turn exchange into one concatenated string",
   "id": "flat-string-harness",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "flattening-roles-into-a-string-opens-the-forged-approval-gap-at-the-serialization-step",
@@ -32154,7 +32154,7 @@
   "type": "Paper",
   "quote": "every vulnerability classification the blog reproduces from the October 2026 Pixee preprint remains unverified pending independent replication",
   "id": "october-2026-pixee-preprint",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "flattening-roles-into-a-string-opens-the-forged-approval-gap-at-the-serialization-step",
@@ -32172,7 +32172,7 @@
   "type": "Concept",
   "quote": "The attack opens at the serialization step, not the summarizer",
   "id": "serialization-step",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "flattening-roles-into-a-string-opens-the-forged-approval-gap-at-the-serialization-step",
@@ -32181,7 +32181,7 @@
   "type": "Concept",
   "quote": "the harness can close the origin/position gap at the boundary",
   "id": "origin-position-gap",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "focused-agents-hold-together-through-artifacts-not-prose",
@@ -69963,7 +69963,7 @@
   "type": "Concept",
   "quote": "Context Window Compaction Security: How the Compaction Laundering Attack Lets Forged Approvals Survive LLM Summarization in Coding Agents",
   "id": "context-window-compaction-security",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
@@ -69972,7 +69972,7 @@
   "type": "Concept",
   "quote": "How the Compaction Laundering Attack Lets Forged Approvals Survive LLM Summarization in Coding Agents",
   "id": "compaction-laundering-attack",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
@@ -69981,7 +69981,7 @@
   "type": "Concept",
   "quote": "How the Compaction Laundering Attack Lets Forged Approvals Survive LLM Summarization in Coding Agents",
   "id": "forged-approvals",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
@@ -70008,7 +70008,7 @@
   "type": "Organization",
   "quote": "A 2026-11-04 Traversaal.ai blog synthesizes an October 2026 Pixee preprint",
   "id": "traversaal.ai",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
@@ -70017,7 +70017,7 @@
   "type": "Paper",
   "quote": "A 2026-11-04 Traversaal.ai blog synthesizes an October 2026 Pixee preprint",
   "id": "pixee-preprint",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
@@ -70026,7 +70026,7 @@
   "type": "Concept",
   "quote": "a forged user-approval line planted in a code comment, README, or tool output resurfaces in the compacted context as apparent fact",
   "id": "forged-user-approval-line",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
@@ -70035,7 +70035,7 @@
   "type": "Concept",
   "quote": "Flat-string harnesses are the vulnerable case; role-typed harnesses with harness-controlled role fields resist the attack.",
   "id": "flat-string-harness",
-  "how": "auto-merge string=0.97 cos=0.97"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
@@ -70071,7 +70071,7 @@
   "type": "Method",
   "quote": "Prompt-injection defenses do not catch it, and the proposed fixes are a provenance check against the uncompacted message log and escaping role-label prefixes before flattening.",
   "id": "escaping-role-label-prefixes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
@@ -70089,7 +70089,7 @@
   "type": "Method",
   "quote": "A role-typed harness stores each message as a structured object with a harness-controlled role field that external input cannot write into, unlike flat-string prefixes any input can mimic.",
   "id": "role-typed-harnesses",
-  "how": "auto-merge string=0.97 cos=0.97"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
@@ -70098,7 +70098,7 @@
   "type": "Concept",
   "quote": "A role-typed harness stores each message as a structured object with a harness-controlled role field that external input cannot write into, unlike flat-string prefixes any input can mimic.",
   "id": "flat-string-prefixes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged",
@@ -70125,7 +70125,7 @@
   "type": "Organization",
   "quote": "The attack was first described in an October 2026 Pixee preprint attributed to a single author",
   "id": "pixee",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-window-economics-and-budgeting-engineersofai-technical-education-for-ai-engineers",
@@ -70225,6 +70225,114 @@
   "quote": "a breakpoint roughly every 15 blocks keeps the cache warm",
   "id": "cache",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-continual-agent-evals-separate-skill-gain-from-policy-drift-asihub",
+  "kind": "source-note",
+  "surface": "ASIHub",
+  "type": "Organization",
+  "quote": "An ASIHub discussion lays out what a credible continual-agent evaluation must report.",
+  "id": "asihub",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-continual-agent-evals-separate-skill-gain-from-policy-drift-asihub",
+  "kind": "source-note",
+  "surface": "continual-agent evaluation",
+  "type": "Concept",
+  "quote": "An ASIHub discussion lays out what a credible continual-agent evaluation must report.",
+  "id": "continual-agent-evaluation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-continual-agent-evals-separate-skill-gain-from-policy-drift-asihub",
+  "kind": "source-note",
+  "surface": "forgetting",
+  "type": "Concept",
+  "quote": "Forgetting is reported as backward transfer and per-window retention, not a single mean",
+  "id": "forgetting",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-continual-agent-evals-separate-skill-gain-from-policy-drift-asihub",
+  "kind": "source-note",
+  "surface": "backward transfer",
+  "type": "Metric",
+  "quote": "Forgetting is reported as backward transfer and per-window retention, not a single mean",
+  "id": "backward-transfer",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-continual-agent-evals-separate-skill-gain-from-policy-drift-asihub",
+  "kind": "source-note",
+  "surface": "per-window retention",
+  "type": "Metric",
+  "quote": "Forgetting is reported as backward transfer and per-window retention, not a single mean",
+  "id": "per-window-retention",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-continual-agent-evals-separate-skill-gain-from-policy-drift-asihub",
+  "kind": "source-note",
+  "surface": "policy drift",
+  "type": "Concept",
+  "quote": "policy drift uses balanced adversarial and benign probes so stricter refusal is not silently counted as better safety.",
+  "id": "policy-drift",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-continual-agent-evals-separate-skill-gain-from-policy-drift-asihub",
+  "kind": "source-note",
+  "surface": "balanced adversarial and benign probes",
+  "type": "Method",
+  "quote": "policy drift uses balanced adversarial and benign probes so stricter refusal is not silently counted as better safety.",
+  "id": "balanced-adversarial-and-benign-probes",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-continual-agent-evals-separate-skill-gain-from-policy-drift-asihub",
+  "kind": "source-note",
+  "surface": "rolling checkpoints",
+  "type": "Method",
+  "quote": "Rolling checkpoints replay against the same sealed task suite, recording per-task success, partial completion, tool calls, retries, latency, token use, and safety violations.",
+  "id": "rolling-checkpoints",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-continual-agent-evals-separate-skill-gain-from-policy-drift-asihub",
+  "kind": "source-note",
+  "surface": "sealed task suite",
+  "type": "Dataset",
+  "quote": "Rolling checkpoints replay against the same sealed task suite, recording per-task success, partial completion, tool calls, retries, latency, token use, and safety violations.",
+  "id": "sealed-task-suite",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-continual-agent-evals-separate-skill-gain-from-policy-drift-asihub",
+  "kind": "source-note",
+  "surface": "control runs",
+  "type": "Method",
+  "quote": "Control runs with no update, prompt-only changes, retrieval-only changes, and shuffled or delayed update data isolate what actually changed.",
+  "id": "control-runs",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-continual-agent-evals-separate-skill-gain-from-policy-drift-asihub",
+  "kind": "source-note",
+  "surface": "diagnostic checklist",
+  "type": "Method",
+  "quote": "A diagnostic checklist pins versions, isolates network access, snapshots files and retrieval indexes, randomizes task order, seeds components, and repeats runs to estimate variance, with predefined stopping and rollback criteria.",
+  "id": "diagnostic-checklist",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-continual-agent-evals-separate-skill-gain-from-policy-drift-asihub",
+  "kind": "source-note",
+  "surface": "benchmark results",
+  "type": "Concept",
+  "quote": "Benchmark results describe behavior under the tested interface, not internal representations or stability under unseen update streams.",
+  "id": "benchmark-results",
+  "how": "new"
  },
  {
   "note": "notes-on-continuous-eval-drift-detection-2026-nightly-regression-for-production-agents-taliyo",
@@ -157776,6 +157884,114 @@
   "type": "Tool",
   "quote": "An automated constraint monitor leaves Sonnet at 97%.",
   "id": "automated-constraint-monitor",
+  "how": "alias"
+ },
+ {
+  "note": "retention-checks-run-on-the-harness-trajectory-not-the-task-stream",
+  "kind": "evergreen",
+  "surface": "Retention checks",
+  "type": "Concept",
+  "quote": "Retention checks run on the harness trajectory itself, replayed stage by stage",
+  "id": "retention-checks",
+  "how": "new"
+ },
+ {
+  "note": "retention-checks-run-on-the-harness-trajectory-not-the-task-stream",
+  "kind": "evergreen",
+  "surface": "harness trajectory",
+  "type": "Concept",
+  "quote": "Retention checks run on the harness trajectory itself, replayed stage by stage",
+  "id": "harness-trajectory",
+  "how": "new"
+ },
+ {
+  "note": "retention-checks-run-on-the-harness-trajectory-not-the-task-stream",
+  "kind": "evergreen",
+  "surface": "task stream",
+  "type": "Concept",
+  "quote": "rather than from a single scalar on the task stream",
+  "id": "task-stream",
+  "how": "new"
+ },
+ {
+  "note": "retention-checks-run-on-the-harness-trajectory-not-the-task-stream",
+  "kind": "evergreen",
+  "surface": "reproducible harness",
+  "type": "Method",
+  "quote": "a reproducible harness replays every checkpoint against the same sealed task suite",
+  "id": "reproducible-harness",
+  "how": "new"
+ },
+ {
+  "note": "retention-checks-run-on-the-harness-trajectory-not-the-task-stream",
+  "kind": "evergreen",
+  "surface": "sealed task suite",
+  "type": "Dataset",
+  "quote": "a reproducible harness replays every checkpoint against the same sealed task suite",
+  "id": "sealed-task-suite",
+  "how": "alias"
+ },
+ {
+  "note": "retention-checks-run-on-the-harness-trajectory-not-the-task-stream",
+  "kind": "evergreen",
+  "surface": "Forgetting",
+  "type": "Concept",
+  "quote": "Forgetting is reported as backward transfer and per-window retention, never a single mean",
+  "id": "forgetting",
+  "how": "alias"
+ },
+ {
+  "note": "retention-checks-run-on-the-harness-trajectory-not-the-task-stream",
+  "kind": "evergreen",
+  "surface": "backward transfer",
+  "type": "Metric",
+  "quote": "Forgetting is reported as backward transfer and per-window retention, never a single mean",
+  "id": "backward-transfer",
+  "how": "alias"
+ },
+ {
+  "note": "retention-checks-run-on-the-harness-trajectory-not-the-task-stream",
+  "kind": "evergreen",
+  "surface": "per-window retention",
+  "type": "Metric",
+  "quote": "Forgetting is reported as backward transfer and per-window retention, never a single mean",
+  "id": "per-window-retention",
+  "how": "alias"
+ },
+ {
+  "note": "retention-checks-run-on-the-harness-trajectory-not-the-task-stream",
+  "kind": "evergreen",
+  "surface": "harness expansion",
+  "type": "Concept",
+  "quote": "harness expansion alone degrading previously solved tasks, even with frozen weights and available capabilities",
+  "id": "harness-expansion",
+  "how": "new"
+ },
+ {
+  "note": "retention-checks-run-on-the-harness-trajectory-not-the-task-stream",
+  "kind": "evergreen",
+  "surface": "frozen weights",
+  "type": "Concept",
+  "quote": "harness expansion alone degrading previously solved tasks, even with frozen weights and available capabilities",
+  "id": "frozen-weights",
+  "how": "new"
+ },
+ {
+  "note": "retention-checks-run-on-the-harness-trajectory-not-the-task-stream",
+  "kind": "evergreen",
+  "surface": "real learning",
+  "type": "Concept",
+  "quote": "control runs with no update, prompt-only changes, retrieval-only changes, and shuffled or delayed updates separate real learning from context drift",
+  "id": "real-learning",
+  "how": "new"
+ },
+ {
+  "note": "retention-checks-run-on-the-harness-trajectory-not-the-task-stream",
+  "kind": "evergreen",
+  "surface": "context drift",
+  "type": "Concept",
+  "quote": "control runs with no update, prompt-only changes, retrieval-only changes, and shuffled or delayed updates separate real learning from context drift",
+  "id": "context-drift",
   "how": "alias"
  },
  {
