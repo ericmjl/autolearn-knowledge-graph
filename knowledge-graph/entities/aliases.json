@@ -14352,7 +14352,8 @@
    "name": "tau^2-bench",
    "type": "Dataset",
    "aliases": [
-    "tau2-bench"
+    "tau2-bench",
+    "tau-2-bench"
    ],
    "status": "auto"
   },
@@ -69585,6 +69586,78 @@
    "type": "Tool",
    "aliases": [],
    "status": "auto"
+  },
+  "failure-patterns": {
+   "name": "failure patterns",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "business-use-case": {
+   "name": "business use case",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "false-completion": {
+   "name": "false completion",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "verification-problems": {
+   "name": "verification problems",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "grouping-failed-seeds-by-cause": {
+   "name": "grouping failed seeds by cause",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ai-agent-failure-patterns-a-field-guide": {
+   "name": "AI Agent Failure Patterns: A Field Guide",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "papaya": {
+   "name": "Papaya",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fatality": {
+   "name": "fatality",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "retry-loops-without-strategy-change": {
+   "name": "Retry loops without strategy change",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ignoring-errors": {
+   "name": "Ignoring errors",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "termination-unawareness": {
+   "name": "termination unawareness",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stale-state-decisions": {
+   "name": "Stale-state decisions",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -108540,6 +108613,46 @@
    "string": 0.84,
    "cosine": 0.83,
    "note": "window-horizons-and-a-frozen-baseline-govern-production-drift-gates",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "failure patterns",
+   "b": "onFailure",
+   "b_id": "onfailure",
+   "string": 0.875,
+   "cosine": 0.552,
+   "note": "failure-patterns-only-separate-fatal-from-non-fatal-when-measured-per-business-use-case",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "false completion",
+   "b": "task completion",
+   "b_id": "task-completion",
+   "string": 0.839,
+   "cosine": 0.795,
+   "note": "failure-patterns-only-separate-fatal-from-non-fatal-when-measured-per-business-use-case",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "verification problems",
+   "b": "verification gap",
+   "b_id": "verification-gap",
+   "string": 0.778,
+   "cosine": 0.771,
+   "note": "failure-patterns-only-separate-fatal-from-non-fatal-when-measured-per-business-use-case",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Stale-state decisions",
+   "b": "four-state decision",
+   "b_id": "four-state-decision",
+   "string": 0.769,
+   "cosine": 0.759,
+   "note": "notes-on-ai-agent-failure-patterns-a-field-guide-papaya",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

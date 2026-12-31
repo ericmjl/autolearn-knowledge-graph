@@ -30177,6 +30177,96 @@
   "how": "alias"
  },
  {
+  "note": "failure-patterns-only-separate-fatal-from-non-fatal-when-measured-per-business-use-case",
+  "kind": "evergreen",
+  "surface": "failure patterns",
+  "type": "Concept",
+  "quote": "Failure patterns only separate fatal from non-fatal failures when measured per business use case",
+  "id": "failure-patterns",
+  "how": "new"
+ },
+ {
+  "note": "failure-patterns-only-separate-fatal-from-non-fatal-when-measured-per-business-use-case",
+  "kind": "evergreen",
+  "surface": "business use case",
+  "type": "Concept",
+  "quote": "the missing denominator is the business use case",
+  "id": "business-use-case",
+  "how": "new"
+ },
+ {
+  "note": "failure-patterns-only-separate-fatal-from-non-fatal-when-measured-per-business-use-case",
+  "kind": "evergreen",
+  "surface": "false completion",
+  "type": "Concept",
+  "quote": "false completion appears in 22% of tau-2-bench airline runs",
+  "id": "false-completion",
+  "how": "new"
+ },
+ {
+  "note": "failure-patterns-only-separate-fatal-from-non-fatal-when-measured-per-business-use-case",
+  "kind": "evergreen",
+  "surface": "tau-2-bench",
+  "type": "Dataset",
+  "quote": "false completion appears in 22% of tau-2-bench airline runs",
+  "id": "tau-2-bench",
+  "how": "alias"
+ },
+ {
+  "note": "failure-patterns-only-separate-fatal-from-non-fatal-when-measured-per-business-use-case",
+  "kind": "evergreen",
+  "surface": "verification problems",
+  "type": "Concept",
+  "quote": "MAST found verification problems even in successful runs",
+  "id": "verification-problems",
+  "how": "new"
+ },
+ {
+  "note": "failure-patterns-only-separate-fatal-from-non-fatal-when-measured-per-business-use-case",
+  "kind": "evergreen",
+  "surface": "retry loop",
+  "type": "Concept",
+  "quote": "The same retry loop costs seconds in a search workflow and can double-charge a customer in a payment workflow",
+  "id": "retry-loops",
+  "how": "alias"
+ },
+ {
+  "note": "failure-patterns-only-separate-fatal-from-non-fatal-when-measured-per-business-use-case",
+  "kind": "evergreen",
+  "surface": "grouping failed seeds by cause",
+  "type": "Method",
+  "quote": "grouping failed seeds by cause turns a headline into a diagnosis",
+  "id": "grouping-failed-seeds-by-cause",
+  "how": "new"
+ },
+ {
+  "note": "failure-patterns-only-separate-fatal-from-non-fatal-when-measured-per-business-use-case",
+  "kind": "evergreen",
+  "surface": "AI Agent Failure Patterns: A Field Guide",
+  "type": "Paper",
+  "quote": "AI Agent Failure Patterns: A Field Guide | Papaya",
+  "id": "ai-agent-failure-patterns-a-field-guide",
+  "how": "new"
+ },
+ {
+  "note": "failure-patterns-only-separate-fatal-from-non-fatal-when-measured-per-business-use-case",
+  "kind": "evergreen",
+  "surface": "Papaya",
+  "type": "Organization",
+  "quote": "AI Agent Failure Patterns: A Field Guide | Papaya",
+  "id": "papaya",
+  "how": "new"
+ },
+ {
+  "note": "failure-patterns-only-separate-fatal-from-non-fatal-when-measured-per-business-use-case",
+  "kind": "evergreen",
+  "surface": "fatality",
+  "type": "Concept",
+  "quote": "a failure-mode count does not say anything about fatality until it is split by workflow",
+  "id": "fatality",
+  "how": "new"
+ },
+ {
   "note": "failure-space-signals-beat-confidence-only-sampling-for-human-annotation-budgets",
   "kind": "evergreen",
   "surface": "failure-space analysis",
@@ -53964,6 +54054,96 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-ai-agent-failure-patterns-a-field-guide-papaya",
+  "kind": "source-note",
+  "surface": "AI Agent Failure Patterns: A Field Guide",
+  "type": "Paper",
+  "quote": "Notes on: AI Agent Failure Patterns: A Field Guide | Papaya",
+  "id": "ai-agent-failure-patterns-a-field-guide",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-failure-patterns-a-field-guide-papaya",
+  "kind": "source-note",
+  "surface": "τ²-bench",
+  "type": "Dataset",
+  "quote": "False completion appears in 22% of τ²-bench airline runs.",
+  "id": "τ-bench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-failure-patterns-a-field-guide-papaya",
+  "kind": "source-note",
+  "surface": "False completion",
+  "type": "Concept",
+  "quote": "False completion appears in 22% of τ²-bench airline runs.",
+  "id": "false-completion",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-failure-patterns-a-field-guide-papaya",
+  "kind": "source-note",
+  "surface": "Retry loops without strategy change",
+  "type": "Concept",
+  "quote": "Retry loops without strategy change are a distinct pattern.",
+  "id": "retry-loops-without-strategy-change",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-agent-failure-patterns-a-field-guide-papaya",
+  "kind": "source-note",
+  "surface": "Ignoring errors",
+  "type": "Concept",
+  "quote": "Ignoring errors is the direct route from tool problems to hallucination.",
+  "id": "ignoring-errors",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-agent-failure-patterns-a-field-guide-papaya",
+  "kind": "source-note",
+  "surface": "hallucination",
+  "type": "Concept",
+  "quote": "Ignoring errors is the direct route from tool problems to hallucination.",
+  "id": "hallucination",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-failure-patterns-a-field-guide-papaya",
+  "kind": "source-note",
+  "surface": "termination unawareness",
+  "type": "Concept",
+  "quote": "Termination unawareness appears almost exclusively in failed runs, while verification problems show up frequently even in runs that succeeded.",
+  "id": "termination-unawareness",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-agent-failure-patterns-a-field-guide-papaya",
+  "kind": "source-note",
+  "surface": "verification problems",
+  "type": "Concept",
+  "quote": "Termination unawareness appears almost exclusively in failed runs, while verification problems show up frequently even in runs that succeeded.",
+  "id": "verification-problems",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-failure-patterns-a-field-guide-papaya",
+  "kind": "source-note",
+  "surface": "Skipped verification",
+  "type": "Concept",
+  "quote": "Skipped verification hides until failure.",
+  "id": "skipped-verification",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-failure-patterns-a-field-guide-papaya",
+  "kind": "source-note",
+  "surface": "Stale-state decisions",
+  "type": "Concept",
+  "quote": "Stale-state decisions are intermittent and hard to reproduce by hand.",
+  "id": "stale-state-decisions",
+  "how": "new"
+ },
+ {
   "note": "notes-on-ai-agent-goals-how-to-define-and-test-success",
   "kind": "source-note",
   "surface": "specification gaming",
@@ -62637,7 +62817,7 @@
   "type": "Organization",
   "quote": "Notes on: Building a Knowledge Base Drift Monitoring Pipeline for Production AI Agents — Armalo",
   "id": "armalo",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
@@ -62646,7 +62826,7 @@
   "type": "Concept",
   "quote": "Building a Knowledge Base Drift Monitoring Pipeline for Production AI Agents",
   "id": "knowledge-base-drift-monitoring-pipeline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
@@ -62664,7 +62844,7 @@
   "type": "Concept",
   "quote": "across five layers: collection, extraction, detection, alerting, and remediation",
   "id": "collection",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
@@ -62691,7 +62871,7 @@
   "type": "Concept",
   "quote": "across five layers: collection, extraction, detection, alerting, and remediation",
   "id": "alerting",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
@@ -62700,7 +62880,7 @@
   "type": "Concept",
   "quote": "across five layers: collection, extraction, detection, alerting, and remediation",
   "id": "remediation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
@@ -62718,7 +62898,7 @@
   "type": "Method",
   "quote": "it spells out stratified sampling, window-based feature aggregation, multi-algorithm confirmation, threshold refinement, and resilience checks",
   "id": "window-based-feature-aggregation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
@@ -62727,7 +62907,7 @@
   "type": "Method",
   "quote": "it spells out stratified sampling, window-based feature aggregation, multi-algorithm confirmation, threshold refinement, and resilience checks",
   "id": "multi-algorithm-confirmation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
@@ -62736,7 +62916,7 @@
   "type": "Method",
   "quote": "it spells out stratified sampling, window-based feature aggregation, multi-algorithm confirmation, threshold refinement, and resilience checks",
   "id": "threshold-refinement",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
@@ -62754,7 +62934,7 @@
   "type": "Concept",
   "quote": "because the infrastructure is missing",
   "id": "infrastructure",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
@@ -62790,7 +62970,7 @@
   "type": "Method",
   "quote": "thresholds are analyzed with ROC analysis against historical events",
   "id": "roc-analysis",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
@@ -62799,7 +62979,7 @@
   "type": "Method",
   "quote": "the spec subsamples every k-th event and applies Bonferroni correction across feature dimensions",
   "id": "bonferroni-correction",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
@@ -62817,7 +62997,7 @@
   "type": "Metric",
   "quote": "it pairs the p-value with the KS statistic or Cohen's d to separate statistical from practical significance",
   "id": "ks-statistic",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
@@ -62826,7 +63006,7 @@
   "type": "Metric",
   "quote": "PSI above 0.10, KS p<0.05, ECE delta above 0.03, CUSUM alert, and embedding distance above 0.15 each count as signals",
   "id": "ece-delta",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
@@ -62835,7 +63015,7 @@
   "type": "Metric",
   "quote": "PSI above 0.10, KS p<0.05, ECE delta above 0.03, CUSUM alert, and embedding distance above 0.15 each count as signals",
   "id": "embedding-distance",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
@@ -62844,7 +63024,7 @@
   "type": "Concept",
   "quote": "Alert severity requires multi-signal confirmation.",
   "id": "alert-severity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
@@ -62853,7 +63033,7 @@
   "type": "Method",
   "quote": "Exponentially weighted moving-average baselines with a 7-14 day half-life adapt to slow shifts but also to real drift",
   "id": "exponentially-weighted-moving-average-baselines",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
@@ -62862,7 +63042,7 @@
   "type": "Concept",
   "quote": "running absolute comparisons against a frozen 3-month long-term baseline in parallel",
   "id": "frozen-3-month-long-term-baseline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
@@ -62871,7 +63051,7 @@
   "type": "Concept",
   "quote": "Adaptive baselines can absorb gradual drift",
   "id": "gradual-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
@@ -173094,7 +173274,7 @@
   "type": "Concept",
   "quote": "Features aggregate at three horizons (1-hour for sudden shifts, 24-hour for daily patterns, 7-day for gradual drift)",
   "id": "three-horizons",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "window-horizons-and-a-frozen-baseline-govern-production-drift-gates",
@@ -173121,7 +173301,7 @@
   "type": "Concept",
   "quote": "the adaptive baseline (EWMA, half-life 7-14 days)",
   "id": "adaptive-baseline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "window-horizons-and-a-frozen-baseline-govern-production-drift-gates",
@@ -173166,7 +173346,7 @@
   "type": "Method",
   "quote": "decorrelation of autocorrelated samples (subsample every k-th event)",
   "id": "decorrelation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "window-horizons-and-a-frozen-baseline-govern-production-drift-gates",
@@ -173175,7 +173355,7 @@
   "type": "Method",
   "quote": "multi-signal confirmation before any high-severity alert",
   "id": "multi-signal-confirmation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "window-horizons-and-a-frozen-baseline-govern-production-drift-gates",
@@ -173193,7 +173373,7 @@
   "type": "Tool",
   "quote": "The mechanics beneath both live in the drift-pipeline source",
   "id": "drift-pipeline-source",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "windowed-drift-monitoring-is-the-fence-that-catches-a-frozen-eval-set-lying",

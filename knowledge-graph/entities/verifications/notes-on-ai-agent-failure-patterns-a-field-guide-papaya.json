@@ -1,0 +1,30 @@
+{
+ "note": "notes-on-ai-agent-failure-patterns-a-field-guide-papaya",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 897,
+ "completion_tokens": 566,
+ "reasoning_tokens": 467,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.4,
+ "completion_tokens_all": 566,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "False completion",
+   "relation": "evaluated_on",
+   "target": "τ²-bench",
+   "verdict": "co_mention",
+   "reason": "Quote reports a statistic about false completion within τ²-bench runs, not an evaluation of it."
+  },
+  {
+   "id": 1,
+   "source": "termination unawareness",
+   "relation": "contrasts_with",
+   "target": "verification problems",
+   "verdict": "supported",
+   "reason": "Quote sets the two failure modes against each other with contrasting run outcomes."
+  }
+ ]
+}

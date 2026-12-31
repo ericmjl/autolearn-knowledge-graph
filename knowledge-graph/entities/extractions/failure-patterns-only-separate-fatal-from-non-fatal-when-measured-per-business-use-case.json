@@ -1,0 +1,94 @@
+{
+ "note": "failure-patterns-only-separate-fatal-from-non-fatal-when-measured-per-business-use-case",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "977764404317b15f",
+ "extracted_at": "2026-12-30T20:08:32-05:00",
+ "prompt_tokens": 1310,
+ "completion_tokens": 4076,
+ "reasoning_tokens": 3501,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 81.2,
+ "completion_tokens_all": 4076,
+ "entities": [
+  {
+   "name": "failure patterns",
+   "type": "Concept",
+   "quote": "Failure patterns only separate fatal from non-fatal failures when measured per business use case"
+  },
+  {
+   "name": "business use case",
+   "type": "Concept",
+   "quote": "the missing denominator is the business use case"
+  },
+  {
+   "name": "false completion",
+   "type": "Concept",
+   "quote": "false completion appears in 22% of tau-2-bench airline runs"
+  },
+  {
+   "name": "tau-2-bench",
+   "type": "Dataset",
+   "quote": "false completion appears in 22% of tau-2-bench airline runs"
+  },
+  {
+   "name": "verification problems",
+   "type": "Concept",
+   "quote": "MAST found verification problems even in successful runs"
+  },
+  {
+   "name": "retry loop",
+   "type": "Concept",
+   "quote": "The same retry loop costs seconds in a search workflow and can double-charge a customer in a payment workflow"
+  },
+  {
+   "name": "grouping failed seeds by cause",
+   "type": "Method",
+   "quote": "grouping failed seeds by cause turns a headline into a diagnosis"
+  },
+  {
+   "name": "AI Agent Failure Patterns: A Field Guide",
+   "type": "Paper",
+   "quote": "AI Agent Failure Patterns: A Field Guide | Papaya"
+  },
+  {
+   "name": "Papaya",
+   "type": "Organization",
+   "quote": "AI Agent Failure Patterns: A Field Guide | Papaya"
+  },
+  {
+   "name": "fatality",
+   "type": "Concept",
+   "quote": "a failure-mode count does not say anything about fatality until it is split by workflow"
+  }
+ ],
+ "relations": [
+  {
+   "source": "failure patterns",
+   "relation": "depends_on",
+   "target": "business use case",
+   "quote": "Failure patterns only separate fatal from non-fatal failures when measured per business use case",
+   "verifier": "supported",
+   "verifier_reason": "Quote says failure patterns only separate fatal/non-fatal when measured per business use case, implying dependence."
+  },
+  {
+   "source": "false completion",
+   "relation": "evaluated_on",
+   "target": "tau-2-bench",
+   "quote": "false completion appears in 22% of tau-2-bench airline runs",
+   "verifier": "supported",
+   "verifier_reason": "Quote states false completion appears in 22% of tau-2-bench airline runs, i.e., measured on tau-2-bench."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 2
+ },
+ "rejected_by_verifier": []
+}

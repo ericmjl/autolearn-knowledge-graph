@@ -1,0 +1,30 @@
+{
+ "note": "failure-patterns-only-separate-fatal-from-non-fatal-when-measured-per-business-use-case",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 887,
+ "completion_tokens": 537,
+ "reasoning_tokens": 421,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 8.6,
+ "completion_tokens_all": 537,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "failure patterns",
+   "relation": "depends_on",
+   "target": "business use case",
+   "verdict": "supported",
+   "reason": "Quote says failure patterns only separate fatal/non-fatal when measured per business use case, implying dependence."
+  },
+  {
+   "id": 1,
+   "source": "false completion",
+   "relation": "evaluated_on",
+   "target": "tau-2-bench",
+   "verdict": "supported",
+   "reason": "Quote states false completion appears in 22% of tau-2-bench airline runs, i.e., measured on tau-2-bench."
+  }
+ ]
+}
