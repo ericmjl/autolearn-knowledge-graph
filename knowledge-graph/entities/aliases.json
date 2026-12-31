@@ -57612,7 +57612,9 @@
   "internal-probe": {
    "name": "internal probe",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "internal probes"
+   ],
    "status": "auto"
   },
   "probe-based-detection": {
@@ -69812,6 +69814,30 @@
   "artificial-analysis-intelligence-index-v4.3": {
    "name": "Artificial Analysis Intelligence Index v4.3",
    "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "probe-gated-steering": {
+   "name": "Probe-Gated Steering",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "prompting": {
+   "name": "prompting",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "deepseek-r1-32b": {
+   "name": "DeepSeek R1-32b",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "guide-labs": {
+   "name": "Guide Labs",
+   "type": "Organization",
    "aliases": [],
    "status": "auto"
   }
@@ -108929,6 +108955,26 @@
    "string": 0.778,
    "cosine": 0.79,
    "note": "notes-on-reward-hacking-challenges-oversight-of-autonomous-research-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "prompting",
+   "b": "prompt",
+   "b_id": "prompt",
+   "string": 0.8,
+   "cosine": 0.881,
+   "note": "notes-on-reward-hacking-defenses-are-fragile",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "DeepSeek R1-32b",
+   "b": "DeepSeek-V3.2",
+   "b_id": "deepseek-v3.2",
+   "string": 0.786,
+   "cosine": 0.811,
+   "note": "notes-on-reward-hacking-defenses-are-fragile",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

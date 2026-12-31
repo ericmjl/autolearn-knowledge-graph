@@ -1,0 +1,30 @@
+{
+ "note": "reward-hacking-defenses-fail-on-unseen-hacks-and-the-wrong-route",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 965,
+ "completion_tokens": 400,
+ "reasoning_tokens": 299,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 7.4,
+ "completion_tokens_all": 400,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Qwen3-8B",
+   "relation": "uses",
+   "target": "probe-gated steering",
+   "verdict": "supported",
+   "reason": "Quote states probe-gated steering is used in Qwen3-8B, cutting hacking."
+  },
+  {
+   "id": 1,
+   "source": "LLM judge",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "co_mention",
+   "reason": "AUROC describes probes; LLM judge is only compared, not measured by it."
+  }
+ ]
+}

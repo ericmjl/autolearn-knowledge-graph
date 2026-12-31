@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-reward-hacking-defenses-are-fragile",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1292,
+ "completion_tokens": 1140,
+ "reasoning_tokens": 888,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 27.2,
+ "completion_tokens_all": 1140,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Guide Labs",
+   "relation": "uses",
+   "target": "Qwen3-8B",
+   "verdict": "supported",
+   "reason": "Guide Labs tests methods on Qwen3-8B, actively using it as the test subject."
+  },
+  {
+   "id": 1,
+   "source": "Guide Labs",
+   "relation": "uses",
+   "target": "DeepSeek R1-32b",
+   "verdict": "supported",
+   "reason": "Guide Labs tests methods on DeepSeek R1-32b as well."
+  },
+  {
+   "id": 2,
+   "source": "Probe-Gated Steering",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "Probe-Gated Steering probe is reported with AUROC values."
+  },
+  {
+   "id": 3,
+   "source": "linear probe",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "Linear probe is reported with AUROC values."
+  },
+  {
+   "id": 4,
+   "source": "LLM judge",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "LLM judge is reported with AUROC values."
+  },
+  {
+   "id": 5,
+   "source": "DeepSeek R1-32b",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "co_mention",
+   "reason": "AUROC is reported for six probes, not for DeepSeek R1-32b itself."
+  }
+ ]
+}

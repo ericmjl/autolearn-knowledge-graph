@@ -1,0 +1,87 @@
+{
+ "note": "reward-hacking-defenses-fail-on-unseen-hacks-and-the-wrong-route",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "25dfe1006ec1dc41",
+ "extracted_at": "2026-12-30T23:11:51-05:00",
+ "prompt_tokens": 1573,
+ "completion_tokens": 5175,
+ "reasoning_tokens": 4564,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 117.9,
+ "completion_tokens_all": 5175,
+ "entities": [
+  {
+   "name": "Qwen3-8B",
+   "type": "Tool",
+   "quote": "In Qwen3-8B, probes reach an AUROC of 0.84 to 0.90 on hacks seen in training"
+  },
+  {
+   "name": "AUROC",
+   "type": "Metric",
+   "quote": "In Qwen3-8B, probes reach an AUROC of 0.84 to 0.90 on hacks seen in training"
+  },
+  {
+   "name": "LLM judge",
+   "type": "Method",
+   "quote": "about as well as an LLM judge at a fraction of the cost"
+  },
+  {
+   "name": "linear probe",
+   "type": "Method",
+   "quote": "the linear probe from 0.90 to 0.77"
+  },
+  {
+   "name": "probe-gated steering",
+   "type": "Method",
+   "quote": "probe-gated steering cuts hacking from 22% to 9% while the solve rate stays flat"
+  },
+  {
+   "name": "synthetic-trained monitors",
+   "type": "Method",
+   "quote": "synthetic-trained monitors drop to near-random on naturally emerging hacking"
+  },
+  {
+   "name": "verifiable rewards",
+   "type": "Concept",
+   "quote": "a quick regex on the completion matches the internal probes on verifiable rewards"
+  },
+  {
+   "name": "internal probes",
+   "type": "Method",
+   "quote": "a quick regex on the completion matches the internal probes on verifiable rewards"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Qwen3-8B",
+   "relation": "uses",
+   "target": "probe-gated steering",
+   "quote": "In Qwen3-8B, probes reach an AUROC of 0.84 to 0.90 on hacks seen in training, about as well as an LLM judge at a fraction of the cost, and probe-gated steering cuts hacking from 22% to 9% while the solve rate stays flat.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states probe-gated steering is used in Qwen3-8B, cutting hacking.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 2
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "LLM judge",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "probes reach an AUROC of 0.84 to 0.90 on hacks seen in training, about as well as an LLM judge at a fraction of the cost",
+   "verifier": "co_mention",
+   "verifier_reason": "AUROC describes probes; LLM judge is only compared, not measured by it."
+  }
+ ]
+}

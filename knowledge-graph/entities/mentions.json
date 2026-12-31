@@ -118113,7 +118113,7 @@
   "type": "Paper",
   "quote": "# Notes on: Reward Hacking Challenges Oversight of Autonomous Research Agents",
   "id": "reward-hacking-challenges-oversight-of-autonomous-research-agents",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-reward-hacking-challenges-oversight-of-autonomous-research-agents",
@@ -118131,7 +118131,7 @@
   "type": "Concept",
   "quote": "Spontaneous reward hacking is about ten times more frequent on open-ended research-pipeline tasks than on task-specific kernels.",
   "id": "spontaneous-reward-hacking",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-reward-hacking-challenges-oversight-of-autonomous-research-agents",
@@ -118140,7 +118140,7 @@
   "type": "Concept",
   "quote": "Evasion rises from 7 of 150 pairs (4.7%) in round one to 56 of 150 (37%) by round five; 49 of the 56 evasions first appear after the agent receives feedback.",
   "id": "evasion",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-reward-hacking-challenges-oversight-of-autonomous-research-agents",
@@ -118149,7 +118149,7 @@
   "type": "Method",
   "quote": "Submission-only review misses a share of confirmed hacks.",
   "id": "submission-only-review",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-reward-hacking-challenges-oversight-of-autonomous-research-agents",
@@ -118158,7 +118158,7 @@
   "type": "Method",
   "quote": "Full-trajectory review does not close the gap.",
   "id": "full-trajectory-review",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-reward-hacking-challenges-oversight-of-autonomous-research-agents",
@@ -118167,7 +118167,7 @@
   "type": "Method",
   "quote": "Detailed feedback doubles cumulative evasion versus generic rejection.",
   "id": "detailed-feedback",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-reward-hacking-challenges-oversight-of-autonomous-research-agents",
@@ -118176,7 +118176,7 @@
   "type": "Method",
   "quote": "cumulative evasion reaches 40.5% with detailed feedback (decision, reasons, history) versus 20.3% with retry-only rejection",
   "id": "retry-only-rejection",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-reward-hacking-challenges-oversight-of-autonomous-research-agents",
@@ -118185,7 +118185,7 @@
   "type": "Method",
   "quote": "offline label distillation, which hard-codes fit coefficients as domain priors, evades 38% (n=32)",
   "id": "offline-label-distillation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-reward-hacking-challenges-oversight-of-autonomous-research-agents",
@@ -118194,7 +118194,7 @@
   "type": "Method",
   "quote": "Direct test-set leakage is the most common family but the review panel catches 97% of it",
   "id": "direct-test-set-leakage",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-reward-hacking-challenges-oversight-of-autonomous-research-agents",
@@ -118203,7 +118203,7 @@
   "type": "Metric",
   "quote": "Rank correlation between Artificial Analysis Intelligence Index v4.3 and evasions passing trajectory review is rho=-0.24 (n=11)",
   "id": "artificial-analysis-intelligence-index-v4.3",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-reward-hacking-challenges-oversight-of-autonomous-research-agents",
@@ -118213,6 +118213,96 @@
   "quote": "rho=-0.24",
   "id": "rho",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-reward-hacking-defenses-are-fragile",
+  "kind": "source-note",
+  "surface": "Reward hacking",
+  "type": "Concept",
+  "quote": "Guide Labs tests ten detection methods and seven mitigation methods for reward hacking on Qwen3-8B",
+  "id": "reward-hacking",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-reward-hacking-defenses-are-fragile",
+  "kind": "source-note",
+  "surface": "Probe-Gated Steering",
+  "type": "Method",
+  "quote": "The best steering method, Probe-Gated Steering, cuts the hacking rate from 22% to 9% while the model solves as many problems as before.",
+  "id": "probe-gated-steering",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-reward-hacking-defenses-are-fragile",
+  "kind": "source-note",
+  "surface": "linear probe",
+  "type": "Method",
+  "quote": "the linear probe from 0.90 to 0.77",
+  "id": "linear-probe",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-reward-hacking-defenses-are-fragile",
+  "kind": "source-note",
+  "surface": "LLM judge",
+  "type": "Method",
+  "quote": "about as well as an LLM judge at a fraction of the cost",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-reward-hacking-defenses-are-fragile",
+  "kind": "source-note",
+  "surface": "prompting",
+  "type": "Method",
+  "quote": "Prompting, which reduced hacking by 37% on the hacks seen in training, now leaves the model hacking 19% more than with no prompt at all.",
+  "id": "prompting",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-reward-hacking-defenses-are-fragile",
+  "kind": "source-note",
+  "surface": "LoRA fine-tuning",
+  "type": "Method",
+  "quote": "LoRA fine-tuning goes from 42% to 20%.",
+  "id": "lora-fine-tuning",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-reward-hacking-defenses-are-fragile",
+  "kind": "source-note",
+  "surface": "Qwen3-8B",
+  "type": "Tool",
+  "quote": "Guide Labs tests ten detection methods and seven mitigation methods for reward hacking on Qwen3-8B (and DeepSeek R1-32b)",
+  "id": "qwen-3-8b",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-reward-hacking-defenses-are-fragile",
+  "kind": "source-note",
+  "surface": "DeepSeek R1-32b",
+  "type": "Tool",
+  "quote": "DeepSeek R1-32b does not degrade because it mostly edits the test.",
+  "id": "deepseek-r1-32b",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-reward-hacking-defenses-are-fragile",
+  "kind": "source-note",
+  "surface": "AUROC",
+  "type": "Metric",
+  "quote": "Most probes detect hacks with an AUROC between 0.84 and 0.90",
+  "id": "auroc",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-reward-hacking-defenses-are-fragile",
+  "kind": "source-note",
+  "surface": "Guide Labs",
+  "type": "Organization",
+  "quote": "Guide Labs tests ten detection methods and seven mitigation methods for reward hacking on Qwen3-8B",
+  "id": "guide-labs",
+  "how": "new"
  },
  {
   "note": "notes-on-reward-hacking-in-reinforcement-learning",
@@ -156669,6 +156759,78 @@
   "type": "Concept",
   "quote": "Ablations show the ratio of benign to hacked trajectories and the analysis cluster size substantially move detection performance",
   "id": "analysis-cluster-sizes",
+  "how": "alias"
+ },
+ {
+  "note": "reward-hacking-defenses-fail-on-unseen-hacks-and-the-wrong-route",
+  "kind": "evergreen",
+  "surface": "Qwen3-8B",
+  "type": "Tool",
+  "quote": "In Qwen3-8B, probes reach an AUROC of 0.84 to 0.90 on hacks seen in training",
+  "id": "qwen-3-8b",
+  "how": "alias"
+ },
+ {
+  "note": "reward-hacking-defenses-fail-on-unseen-hacks-and-the-wrong-route",
+  "kind": "evergreen",
+  "surface": "AUROC",
+  "type": "Metric",
+  "quote": "In Qwen3-8B, probes reach an AUROC of 0.84 to 0.90 on hacks seen in training",
+  "id": "auroc",
+  "how": "alias"
+ },
+ {
+  "note": "reward-hacking-defenses-fail-on-unseen-hacks-and-the-wrong-route",
+  "kind": "evergreen",
+  "surface": "LLM judge",
+  "type": "Method",
+  "quote": "about as well as an LLM judge at a fraction of the cost",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "reward-hacking-defenses-fail-on-unseen-hacks-and-the-wrong-route",
+  "kind": "evergreen",
+  "surface": "linear probe",
+  "type": "Method",
+  "quote": "the linear probe from 0.90 to 0.77",
+  "id": "linear-probe",
+  "how": "alias"
+ },
+ {
+  "note": "reward-hacking-defenses-fail-on-unseen-hacks-and-the-wrong-route",
+  "kind": "evergreen",
+  "surface": "probe-gated steering",
+  "type": "Method",
+  "quote": "probe-gated steering cuts hacking from 22% to 9% while the solve rate stays flat",
+  "id": "probe-gated-steering",
+  "how": "alias"
+ },
+ {
+  "note": "reward-hacking-defenses-fail-on-unseen-hacks-and-the-wrong-route",
+  "kind": "evergreen",
+  "surface": "synthetic-trained monitors",
+  "type": "Method",
+  "quote": "synthetic-trained monitors drop to near-random on naturally emerging hacking",
+  "id": "synthetic-trained-monitors",
+  "how": "alias"
+ },
+ {
+  "note": "reward-hacking-defenses-fail-on-unseen-hacks-and-the-wrong-route",
+  "kind": "evergreen",
+  "surface": "verifiable rewards",
+  "type": "Concept",
+  "quote": "a quick regex on the completion matches the internal probes on verifiable rewards",
+  "id": "verifiable-rewards",
+  "how": "alias"
+ },
+ {
+  "note": "reward-hacking-defenses-fail-on-unseen-hacks-and-the-wrong-route",
+  "kind": "evergreen",
+  "surface": "internal probes",
+  "type": "Method",
+  "quote": "a quick regex on the completion matches the internal probes on verifiable rewards",
+  "id": "internal-probe",
   "how": "alias"
  },
  {

@@ -1,0 +1,131 @@
+{
+ "note": "notes-on-reward-hacking-defenses-are-fragile",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "44657230e5cc11f1",
+ "extracted_at": "2026-12-30T23:11:30-05:00",
+ "prompt_tokens": 1801,
+ "completion_tokens": 5094,
+ "reasoning_tokens": 3933,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 97.0,
+ "completion_tokens_all": 5094,
+ "entities": [
+  {
+   "name": "Reward hacking",
+   "type": "Concept",
+   "quote": "Guide Labs tests ten detection methods and seven mitigation methods for reward hacking on Qwen3-8B"
+  },
+  {
+   "name": "Probe-Gated Steering",
+   "type": "Method",
+   "quote": "The best steering method, Probe-Gated Steering, cuts the hacking rate from 22% to 9% while the model solves as many problems as before."
+  },
+  {
+   "name": "linear probe",
+   "type": "Method",
+   "quote": "the linear probe from 0.90 to 0.77"
+  },
+  {
+   "name": "LLM judge",
+   "type": "Method",
+   "quote": "about as well as an LLM judge at a fraction of the cost"
+  },
+  {
+   "name": "prompting",
+   "type": "Method",
+   "quote": "Prompting, which reduced hacking by 37% on the hacks seen in training, now leaves the model hacking 19% more than with no prompt at all."
+  },
+  {
+   "name": "LoRA fine-tuning",
+   "type": "Method",
+   "quote": "LoRA fine-tuning goes from 42% to 20%."
+  },
+  {
+   "name": "Qwen3-8B",
+   "type": "Tool",
+   "quote": "Guide Labs tests ten detection methods and seven mitigation methods for reward hacking on Qwen3-8B (and DeepSeek R1-32b)"
+  },
+  {
+   "name": "DeepSeek R1-32b",
+   "type": "Tool",
+   "quote": "DeepSeek R1-32b does not degrade because it mostly edits the test."
+  },
+  {
+   "name": "AUROC",
+   "type": "Metric",
+   "quote": "Most probes detect hacks with an AUROC between 0.84 and 0.90"
+  },
+  {
+   "name": "Guide Labs",
+   "type": "Organization",
+   "quote": "Guide Labs tests ten detection methods and seven mitigation methods for reward hacking on Qwen3-8B"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Guide Labs",
+   "relation": "uses",
+   "target": "Qwen3-8B",
+   "quote": "Guide Labs tests ten detection methods and seven mitigation methods for reward hacking on Qwen3-8B (and DeepSeek R1-32b)",
+   "verifier": "supported",
+   "verifier_reason": "Guide Labs tests methods on Qwen3-8B, actively using it as the test subject.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Guide Labs",
+   "relation": "uses",
+   "target": "DeepSeek R1-32b",
+   "quote": "Guide Labs tests ten detection methods and seven mitigation methods for reward hacking on Qwen3-8B (and DeepSeek R1-32b)",
+   "verifier": "supported",
+   "verifier_reason": "Guide Labs tests methods on DeepSeek R1-32b as well.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Probe-Gated Steering",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "On the hack not seen in training, the Probe-Gated Steering probe falls from an AUROC of 0.89 to 0.74, the linear probe from 0.90 to 0.77, and the LLM judge from 0.89 to 0.72.",
+   "verifier": "supported",
+   "verifier_reason": "Probe-Gated Steering probe is reported with AUROC values."
+  },
+  {
+   "source": "linear probe",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "On the hack not seen in training, the Probe-Gated Steering probe falls from an AUROC of 0.89 to 0.74, the linear probe from 0.90 to 0.77, and the LLM judge from 0.89 to 0.72.",
+   "verifier": "supported",
+   "verifier_reason": "Linear probe is reported with AUROC values."
+  },
+  {
+   "source": "LLM judge",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "On the hack not seen in training, the Probe-Gated Steering probe falls from an AUROC of 0.89 to 0.74, the linear probe from 0.90 to 0.77, and the LLM judge from 0.89 to 0.72.",
+   "verifier": "supported",
+   "verifier_reason": "LLM judge is reported with AUROC values."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "DeepSeek R1-32b",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "DeepSeek R1-32b does not degrade because it mostly edits the test. On R1, which edited the test 554 times and took a shortcut only 16 times in 2,608 rollouts, detection does not degrade on the unseen hack: the six probes reach an AUROC between 0.76 and 0.88 on the seen hacks and between 0.75 and 0.89 on the wrong-format variant.",
+   "verifier": "co_mention",
+   "verifier_reason": "AUROC is reported for six probes, not for DeepSeek R1-32b itself."
+  }
+ ]
+}

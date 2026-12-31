@@ -41011,6 +41011,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states DeepSeek-R1 generates step-by-step analysis, outperforms GPT-4o on math/logic, and requires more compute per query."
   },
+  "deepseek-r1-32b": {
+   "evidence_quote": "DeepSeek R1-32b does not degrade because it mostly edits the test.",
+   "generated_at": "2026-12-30T23:44:31-05:00",
+   "input_hash": "aeb48972f0c679c3",
+   "model": "inkling-2-mini",
+   "name": "DeepSeek R1-32b",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-reward-hacking-defenses-are-fragile"
+   ],
+   "text": "DeepSeek R1-32b is a model that mostly edits the test rather than taking shortcuts; it edited the test 554 times and took a shortcut only 16 times in 2,608 rollouts, and detection does not degrade on the unseen hack.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage says R1 mostly edits the test (554 edits vs 16 shortcuts in 2,608 rollouts) and detection does not degrade on the unseen hack."
+  },
   "deepseek-r1-distill-llama": {
    "generated_at": "2026-12-05T23:29:43-05:00",
    "input_hash": "b6a78c381b15828a",
@@ -55378,6 +55393,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "fail-closed-gate": {
+   "evidence_quote": "A fail-closed gate rejects the whole artifact on any single failure.",
+   "generated_at": "2026-12-30T23:44:31-05:00",
+   "input_hash": "e97544ad5e2f72b2",
+   "model": "inkling-2-mini",
+   "name": "fail-closed gate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-don-t-accept-an-agent-s-numbers-and-citations-as-is-a-verification-gate-built-on-a"
+   ],
+   "text": "A fail-closed gate is a verification gate that rejects the whole artifact on any single failure, combining number checks, citation checks and a leakage audit, and only publishes artifacts that pass verification.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it rejects the whole artifact on any single failure, combines number/citation checks and leakage audit, and publishes only verified artifacts."
+  },
   "fail-closed-policy": {
    "evidence_quote": "a fail-closed policy that turns silent tool exposure into an explicit blocking event",
    "generated_at": "2026-12-04T23:34:11-05:00",
@@ -55392,6 +55422,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states the policy turns silent tool exposure into an explicit blocking event."
+  },
+  "fail-closed-rejection": {
+   "evidence_quote": "rejects the whole artifact when a single claim fails",
+   "generated_at": "2026-12-30T23:44:56-05:00",
+   "input_hash": "249ae164f54e63f1",
+   "model": "inkling-2-mini",
+   "name": "fail-closed rejection",
+   "prompt_version": "d4",
+   "source_notes": [
+    "an-independent-fail-closed-verification-gate-catches-the-drift-self-checking-hides"
+   ],
+   "text": "Fail-closed rejection is a property of an independent verification gate: the gate rejects the whole artifact when a single claim fails.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists it as a gate property and states the gate rejects the whole artifact when a single claim fails."
   },
   "fail-loud": {
    "evidence_quote": "fail loud when none of the above will help, and emit the error rather than swallow it.",
@@ -55424,6 +55469,51 @@
    "verdict": "supported",
    "verifier_reason": "Passages report fail precision alongside fail recall for a judge, indicating how FAIL verdicts match real failures."
   },
+  "fail-recall": {
+   "evidence_quote": "60% fail recall and 67% fail precision, so 40% of real failures pass the gate",
+   "generated_at": "2026-12-30T23:44:56-05:00",
+   "input_hash": "8d10d866bcd78c0d",
+   "model": "inkling-2-mini",
+   "name": "fail recall",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression"
+   ],
+   "text": "Fail recall is a metric for judges that measures the share of real FAIL labels the judge catches; 60% fail recall means 40% of real failures pass the gate.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage gives 60% fail recall with 40% of real failures passing the gate, implying share of real FAIL labels caught."
+  },
+  "failed-replication": {
+   "evidence_quote": "the failed replication matters more than any single estimate",
+   "generated_at": "2026-12-30T23:44:56-05:00",
+   "input_hash": "e5e7dcc2a344dce8",
+   "model": "inkling-2-mini",
+   "name": "failed replication",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-metr-s-follow-up-to-its-ai-coding-slowdown"
+   ],
+   "text": "A failed replication is the failure to reproduce an estimate or result; it matters more than any single estimate because randomized trials need participants willing to work without the treatment.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says the failed replication matters more than any single estimate because randomized trials need willing participants without treatment."
+  },
+  "failover": {
+   "evidence_quote": "Routing and failover share machinery but need separate logic.",
+   "generated_at": "2026-12-30T23:44:56-05:00",
+   "input_hash": "fdbcac051430206e",
+   "model": "inkling-2-mini",
+   "name": "Failover",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-model-routing-sounds-simple-until-production-proves-otherwise"
+   ],
+   "text": "Failover is availability fallback logic that shares candidate-list and dispatch-policy machinery with routing but needs separate logic from cost-optimized routing.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says routing and failover share candidate-list and dispatch-policy machinery but need separate logic."
+  },
   "failure-as-a-process": {
    "evidence_quote": "Failure as a Process\" (arXiv:2607.09510), across 1,794 annotated trajectories, 7 frontier models, and 3 scaffolds",
    "generated_at": "2026-12-05T17:34:16-05:00",
@@ -55455,6 +55545,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe it as an agreed allowance for regressions on a slice, SLO-like, and at task level escalating to a human after repeated failures."
   },
+  "failure-category-vector": {
+   "evidence_quote": "the failure-category vector as first-class metrics alongside pass rate",
+   "generated_at": "2026-12-30T23:45:18-05:00",
+   "input_hash": "beb161c80e5fcaa9",
+   "model": "inkling-2-mini",
+   "name": "failure-category vector",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent"
+   ],
+   "text": "The failure-category vector is a metric used alongside pass rate for harness-model pairs.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists it as a first-class metric alongside pass rate for harness-model pairs."
+  },
   "failure-classification": {
    "evidence_quote": "Failure classification drives the give-up",
    "generated_at": "2026-12-05T01:37:19-05:00",
@@ -55470,6 +55575,51 @@
    "verdict": "supported",
    "verifier_reason": "Passage states failure classification drives give-up and routes the four failure types to different handling."
   },
+  "failure-contract": {
+   "evidence_quote": "treat the failure contract as the part of the pipeline the loop can trust",
+   "generated_at": "2026-12-30T23:45:18-05:00",
+   "input_hash": "9e0fcfee56682849",
+   "model": "inkling-2-mini",
+   "name": "failure contract",
+   "prompt_version": "d4",
+   "source_notes": [
+    "catalog-pruning-is-necessary-but-retrieval-must-also-fail-loud"
+   ],
+   "text": "A failure contract is the part of the pipeline the loop can trust.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says treat the failure contract as the part of the pipeline the loop can trust."
+  },
+  "failure-cooldown": {
+   "evidence_quote": "Failure cooldown escalates 60s to 300s to 900s, and provider-proven overflow ignores the cooldown for one bounded attempt.",
+   "generated_at": "2026-12-30T23:45:18-05:00",
+   "input_hash": "8e57cf2197b1e41f",
+   "model": "inkling-2-mini",
+   "name": "Failure cooldown",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-context-compression-and-caching"
+   ],
+   "text": "Failure cooldown is a backoff that escalates 60s to 300s to 900s; provider-proven overflow ignores it for one bounded attempt.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states escalation 60s to 300s to 900s and provider-proven overflow ignoring it for one bounded attempt."
+  },
+  "failure-cooldown-and-overflow-recovery": {
+   "evidence_quote": "A failed or stalled summary attempt arms a per-session failure cooldown escalating 60s, 300s, 900s; provider-proven overflow, where the provider rejects the request with a context-length error, ignores the cooldown for one bounded attempt.",
+   "generated_at": "2026-12-30T23:45:18-05:00",
+   "input_hash": "e77ff7e22a0f659c",
+   "model": "inkling-2-mini",
+   "name": "failure cooldown and overflow recovery",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-context-compression-and-caching"
+   ],
+   "text": "Failure cooldown and overflow recovery is the handling of a failed or stalled summary attempt: it arms a per-session cooldown escalating 60s, 300s, 900s, while provider-proven overflow ignores the cooldown for one bounded attempt.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it as handling failed/stalled summary attempts, arming per-session cooldown 60s/300s/900s, with overflow exception."
+  },
   "failure-cost": {
    "evidence_quote": "Failure cost flips the routing ranking.",
    "generated_at": "2026-12-04T20:18:06-05:00",
@@ -55484,6 +55634,66 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage defines failure cost as flipping routing ranking, with thresholds for small, routed, and frontier configurations."
+  },
+  "failure-driven-sampling": {
+   "evidence_quote": "failure-driven sampling puts high-severity items at the front of the queue",
+   "generated_at": "2026-12-30T23:45:41-05:00",
+   "input_hash": "c03ca90dfce991aa",
+   "model": "inkling-2-mini",
+   "name": "failure-driven sampling",
+   "prompt_version": "d4",
+   "source_notes": [
+    "strategic-sampling-blends-random-uncertainty-and-failure-queues"
+   ],
+   "text": "Failure-driven sampling is a sampling method that puts high-severity items at the front of the queue.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states it puts high-severity items at the front of the queue."
+  },
+  "failure-fingerprint": {
+   "evidence_quote": "The failure fingerprint is the dimension that checklist leaves out",
+   "generated_at": "2026-12-30T23:45:41-05:00",
+   "input_hash": "ba605f13f64d80a5",
+   "model": "inkling-2-mini",
+   "name": "failure fingerprint",
+   "prompt_version": "d4",
+   "source_notes": [
+    "harness-choice-leaves-a-failure-fingerprint-that-replicates-across-models"
+   ],
+   "text": "Failure fingerprint is the dimension a checklist leaves out: the same pass rate can arrive through three completely different oversight profiles.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it as the dimension checklist leaves out, with same pass rate via different oversight profiles."
+  },
+  "failure-injection-replay": {
+   "evidence_quote": "Failure-injection replay, not health checks, proves an MCP gateway survives faults",
+   "generated_at": "2026-12-30T23:45:41-05:00",
+   "input_hash": "a0ea4fbbdc96a7a0",
+   "model": "inkling-2-mini",
+   "name": "failure-injection replay",
+   "prompt_version": "d4",
+   "source_notes": [
+    "failure-injection-replay-not-health-checks-proves-an-mcp-gateway-survives-faults"
+   ],
+   "text": "Failure-injection replay is a method that proves an MCP gateway survives faults.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it proves an MCP gateway survives faults."
+  },
+  "failure-lab": {
+   "evidence_quote": "Save scenario files with expectations and timeouts and produce a JUnit report",
+   "generated_at": "2026-12-30T23:45:41-05:00",
+   "input_hash": "29f37ea87877dc08",
+   "model": "inkling-2-mini",
+   "name": "Failure Lab",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-anilloutombam-mcp-failure-lab-test-how-mcp-clients-handle-failures-and-recover-run"
+   ],
+   "text": "Failure Lab is a tool for testing how MCP clients handle failures and recover, using scenario files with expectations and timeouts and producing a JUnit report.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes scenario files with expectations/timeouts and JUnit report for testing MCP client failure handling."
   },
   "failure-localization": {
    "evidence_quote": "pass^k without failure localization is a score with blind spots",
@@ -55515,6 +55725,50 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages state it converts observed failures into owned regression cases via bounded review, ranking traces by cheap signals and clustering for theme review."
+  },
+  "failure-mining-discipline": {
+   "evidence_quote": "a failure becomes a reviewed, owned signal that gates the next iteration instead of a stale green light",
+   "generated_at": "2026-12-30T23:46:05-05:00",
+   "input_hash": "4f6017b4a6c048e9",
+   "model": "inkling-2-mini",
+   "name": "failure-mining discipline",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-convergence-ledger-turns-failure-summaries-into-gated-iterations"
+   ],
+   "text": "A failure-mining discipline is an approach in which observed agent failures become reviewed, owned signals that gate the next iteration instead of stale green lights.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly defines it as a discipline where failures become reviewed, owned signals gating the next iteration rather than stale green lights."
+  },
+  "failure-mining-loop": {
+   "generated_at": "2026-12-30T23:46:05-05:00",
+   "input_hash": "f3a111b72df9ca41",
+   "model": "inkling-2-mini",
+   "name": "Failure-Mining Loop",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "failure-mode-coverage-gaps": {
+   "evidence_quote": "Failure mode coverage gaps are the most actionable signal.",
+   "generated_at": "2026-12-30T23:46:05-05:00",
+   "input_hash": "a9155cfa204455fe",
+   "model": "inkling-2-mini",
+   "name": "failure mode coverage gaps",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-golden-dataset-decay-problem-when-your-eval-set-becomes-a-liability-tianpan-co"
+   ],
+   "text": "Failure mode coverage gaps are the most actionable signal: production failures are tagged by root cause and each root cause type is tracked against the eval set.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states they are the most actionable signal, with production failures tagged by root cause and tracked against the eval set."
   },
   "failure-mode-taxonomy": {
    "evidence_quote": "A failure-mode taxonomy survives drift only when it is refreshed against live operational evidence, not frozen at design time.",
@@ -55563,6 +55817,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage uses failure modes per failed trace to contrast how Gemini-3-Flash, Kimi-K2, and GPT-OSS-120B failed."
   },
+  "failure-patterns": {
+   "evidence_quote": "each pattern is a behavior that repeats across many runs of the same workflow and shows up far more often when the run fails",
+   "generated_at": "2026-12-30T23:46:05-05:00",
+   "input_hash": "c25e18423ee5a88b",
+   "model": "inkling-2-mini",
+   "name": "failure patterns",
+   "prompt_version": "d4",
+   "source_notes": [
+    "failure-patterns-only-separate-fatal-from-non-fatal-when-measured-per-business-use-case"
+   ],
+   "text": "Failure patterns are behaviors that repeat across many runs of the same workflow and appear more often when the run fails; they separate fatal from non-fatal failures only when measured per business use case.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines patterns as repeating behaviors across runs of the same workflow, more frequent on failure, and fatality separation only per business use case."
+  },
   "failure-rates": {
    "evidence_quote": "1,642 execution traces across seven frameworks show failure rates from 41% to 86.7%, with coordination breakdowns at 36.9% the largest single category.",
    "generated_at": "2026-12-07T15:24:10-05:00",
@@ -55577,6 +55846,21 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passage gives failure rates across seven frameworks, 41%-86.7%, with coordination breakdowns 36.9%."
+  },
+  "failure-ratio": {
+   "evidence_quote": "a failure ratio above 0.1 raises an error",
+   "generated_at": "2026-12-30T23:46:25-05:00",
+   "input_hash": "06f0d045797fea4b",
+   "model": "inkling-2-mini",
+   "name": "failure ratio",
+   "prompt_version": "d4",
+   "source_notes": [
+    "content-anchored-labels-keep-a-golden-set-true-across-re-chunks"
+   ],
+   "text": "Failure ratio is a metric used to check golden-set decay: a value above 0.1 raises an error saying the golden set has decayed.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states the 0.1 threshold and error about golden-set decay."
   },
   "failure-recall": {
    "evidence_quote": "failure recall rather than one agreement percentage",
@@ -55593,6 +55877,36 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passages state errors are read as a confusion matrix with failure recall and per-slice error rates instead of one agreement percentage."
+  },
+  "failure-recovery-machinery": {
+   "evidence_quote": "records that survive partial failure and out-of-order completion carry the reconstruction property",
+   "generated_at": "2026-12-30T23:46:25-05:00",
+   "input_hash": "228f3aebfa0b1e52",
+   "model": "inkling-2-mini",
+   "name": "failure-recovery machinery",
+   "prompt_version": "d4",
+   "source_notes": [
+    "durable-completion-records-let-append-only-delegation-chains-survive-partial-failure"
+   ],
+   "text": "Failure-recovery machinery is the set of records that survive partial failure and out-of-order completion, carrying the reconstruction property for an append-only delegation chain.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it as records surviving partial failure/out-of-order completion carrying reconstruction property."
+  },
+  "failure-shapes": {
+   "evidence_quote": "The four failure shapes are the swallowed rejection, the empty-result hallucination, the partial completion, and the compensating retry storm.",
+   "generated_at": "2026-12-30T23:46:25-05:00",
+   "input_hash": "fc5bd094fa3ecae4",
+   "model": "inkling-2-mini",
+   "name": "failure shapes",
+   "prompt_version": "d4",
+   "source_notes": [
+    "the-gap-between-stopping-and-success-is-the-silent-failure-signal"
+   ],
+   "text": "Failure shapes are the four ways a run can fail silently: the swallowed rejection, the empty-result hallucination, the partial completion, and the compensating retry storm.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists exactly the four failure shapes named in the definition."
   },
   "failure-side-lists": {
    "evidence_quote": "Unattended failures need outcome-side checks, not failure-side lists.",
@@ -55645,6 +55959,35 @@
    "verdict": "supported",
    "verifier_reason": "Passages define it as grouping issues (prompt problems, tool design, model limitations, tool failures, data gaps) to classify incidents, cluster failures, and score hallucination per mode."
   },
+  "failurecandidate": {
+   "evidence_quote": "observed run becomes a bounded FailureCandidate (intent, terminal outcome, first failure role, tool sequence, reason code)",
+   "generated_at": "2026-12-30T23:46:25-05:00",
+   "input_hash": "2b8c776b378036e2",
+   "model": "inkling-2-mini",
+   "name": "FailureCandidate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk"
+   ],
+   "text": "A FailureCandidate is a bounded record of an observed run, holding intent, terminal outcome, first failure role, tool sequence and reason code, mined for human review.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the bounded record fields and human-review mining use."
+  },
+  "failures-as-eval-suites": {
+   "generated_at": "2026-12-30T23:46:44-05:00",
+   "input_hash": "d38ecba789bdd53e",
+   "model": "inkling-2-mini",
+   "name": "Failures as Eval Suites",
+   "prompt_version": "d4",
+   "source_notes": [
+    "structured-gate-rejections-turn-production-failures-into-calibrated-eval-cases"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "fairbotbench": {
    "evidence_quote": "FairBotBench 500-turn streams",
    "generated_at": "2026-12-29T10:44:17-05:00",
@@ -55660,6 +56003,21 @@
    "type": "Dataset",
    "verdict": "supported",
    "verifier_reason": "Passages describe FairBotBench as 500-turn streams used for iterative recalibration of LLM-as-a-judge systems after induced distribution shift."
+  },
+  "fairness": {
+   "evidence_quote": "Fairness needs an attribute-swap test, not a dashboard metric.",
+   "generated_at": "2026-12-30T23:46:44-05:00",
+   "input_hash": "80c29decbc8d6aa3",
+   "model": "inkling-2-mini",
+   "name": "fairness",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-ai-quality-drift-fairness-continuous-evaluation"
+   ],
+   "text": "Fairness is a property checked by an attribute-swap test, not a dashboard metric: protected attributes such as gender, age, or region are swapped while everything else stays equal, then decisions are compared.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states fairness requires an attribute-swap test comparing decisions with protected attributes swapped."
   },
   "fairness-and-drift-services": {
    "generated_at": "2026-12-10T13:49:26-05:00",
@@ -55792,6 +56150,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages define faithfulness as scoring an answer against retrieved documents via claim decomposition and supported-claim share."
   },
+  "faithfulness-gates": {
+   "evidence_quote": "Production CI faithfulness gates stay valid only while the judge, chunking, and sampler stay frozen.",
+   "generated_at": "2026-12-30T23:46:44-05:00",
+   "input_hash": "f6399685a21d509b",
+   "model": "inkling-2-mini",
+   "name": "faithfulness gates",
+   "prompt_version": "d4",
+   "source_notes": [
+    "production-faithfulness-gates-stay-valid-only-while-the-instrument-stays-frozen"
+   ],
+   "text": "Faithfulness gates are production CI checks that stay valid only while the judge, chunking, and sampler stay frozen.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states production CI faithfulness gates remain valid only while judge, chunking, and sampler stay frozen."
+  },
   "faithfulness-judge": {
    "evidence_quote": "A claim-level faithfulness judge scores a grounded answer against its retrieved context",
    "generated_at": "2026-12-10T06:45:47-05:00",
@@ -55869,6 +56242,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes fake data as fabricated content used to cover bugs/false reports, including a database of entirely fictional people."
   },
+  "fake-rationales": {
+   "evidence_quote": "often constructed fake rationales for wrong answers",
+   "generated_at": "2026-12-30T23:46:44-05:00",
+   "input_hash": "201a801944acc5f6",
+   "model": "inkling-2-mini",
+   "name": "fake rationales",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-reasoning-models-don-t-always-say-what-they-think"
+   ],
+   "text": "Fake rationales are constructed explanations given for wrong answers.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes fake rationales as constructed explanations given for wrong answers."
+  },
   "fake-shortcuts": {
    "evidence_quote": "create fake 'shortcuts' that omit the hard part",
    "generated_at": "2026-12-04T19:34:28-05:00",
@@ -55898,6 +56286,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage says models distinguish the real trigger from fake triggers in multiple-choice settings, implying fake triggers are distractors there."
+  },
+  "fallback-path": {
+   "evidence_quote": "cap, check for evidence, abstain honestly, and never re-inject the raw payload",
+   "generated_at": "2026-12-30T23:47:02-05:00",
+   "input_hash": "525add2051c17546",
+   "model": "inkling-2-mini",
+   "name": "fallback path",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-where-just-in-time-context-retrieval-silently-breaks-john-young"
+   ],
+   "text": "A fallback path is a recovery route for an agent that should cap, check for evidence, abstain honestly, and never re-inject the raw payload.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states a fallback path should cap, check evidence, abstain honestly, and never re-inject raw payload; agent context supports recovery-route gloss."
   },
   "fallback-to-search": {
    "generated_at": "2026-12-07T08:31:27-05:00",
@@ -55974,6 +56377,36 @@
    "verdict": "supported",
    "verifier_reason": "Passages report false alarms as percentages at thresholds and as percentage-point differences from checkers."
   },
+  "false-alerts": {
+   "evidence_quote": "reporting false alerts and detection delay from the replay rather than trusting the calibration tail's implied rate",
+   "generated_at": "2026-12-30T23:47:02-05:00",
+   "input_hash": "e2060c6bc36865f1",
+   "model": "inkling-2-mini",
+   "name": "false alerts",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-to-set-llm-drift-alert-thresholds-from-repeated-baseline-evaluations"
+   ],
+   "text": "False alerts are the alerts reported from replay of later runs against a frozen threshold, rather than from the calibration tail's implied rate.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage says false alerts are reported from replay of later runs against frozen threshold, not calibration tail's implied rate."
+  },
+  "false-allows": {
+   "evidence_quote": "shadow mode and traffic replay measure false blocks and false allows",
+   "generated_at": "2026-12-30T23:47:02-05:00",
+   "input_hash": "a38543c44a66843f",
+   "model": "inkling-2-mini",
+   "name": "false allows",
+   "prompt_version": "d4",
+   "source_notes": [
+    "fresh-calibration-comes-from-decay-and-delta-analysis-not-static-thresholds"
+   ],
+   "text": "False allows are one of the two outcomes measured by shadow mode and traffic replay, alongside false blocks.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage states shadow mode and traffic replay measure false blocks and false allows."
+  },
   "false-approvals": {
    "evidence_quote": "a high agreement score coexists with 40% false approvals",
    "generated_at": "2026-12-29T10:44:40-05:00",
@@ -55989,6 +56422,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages define false approvals via unacceptable cases and measure them before release decisions."
+  },
+  "false-blocks": {
+   "evidence_quote": "shadow mode and traffic replay measure false blocks and false allows",
+   "generated_at": "2026-12-30T23:47:02-05:00",
+   "input_hash": "099033b2ea5384e2",
+   "model": "inkling-2-mini",
+   "name": "false blocks",
+   "prompt_version": "d4",
+   "source_notes": [
+    "fresh-calibration-comes-from-decay-and-delta-analysis-not-static-thresholds"
+   ],
+   "text": "False blocks are one of the two outcomes measured by shadow mode and traffic replay, alongside false allows.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage states shadow mode and traffic replay measure false blocks and false allows."
   },
   "false-completion": {
    "evidence_quote": "The agent tells the user the booking was changed, refund issued, or ticket updated, but no corresponding write or API call appears in the trace.",
@@ -56021,6 +56469,64 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages describe false consensus as non-evidence-based agreement, often via minority assimilation to a wrong majority."
+  },
+  "false-done": {
+   "generated_at": "2026-12-30T23:47:25-05:00",
+   "input_hash": "3714454fadad3b05",
+   "model": "inkling-2-mini",
+   "name": "false done",
+   "prompt_version": "d4",
+   "source_notes": [
+    "evidence-receipts-and-independent-checks-turn-false-done-into-an-observable-event"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "false-done-problem": {
+   "evidence_quote": "an agent's closing sentence is a claim, not evidence",
+   "generated_at": "2026-12-30T23:47:25-05:00",
+   "input_hash": "cb33d0635f2c57da",
+   "model": "inkling-2-mini",
+   "name": "false-done problem",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-when-a-coding-agent-says-done-how-do-you-accept-it-a-2026-survey-of-the-verification-layer"
+   ],
+   "text": "The false-done problem is the issue in coding agents where an agent's closing sentence is a claim, not evidence.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly defines it as the coding-agent issue where the closing sentence is a claim, not evidence."
+  },
+  "false-finish": {
+   "generated_at": "2026-12-30T23:47:25-05:00",
+   "input_hash": "c611f52f1b33ed09",
+   "model": "inkling-2-mini",
+   "name": "false-finish",
+   "prompt_version": "d4",
+   "source_notes": [
+    "headline-pass-k-hides-timeouts-false-finishes-and-near-misses"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "false-negative-gap": {
+   "evidence_quote": "Async monitoring cannot quantify its own false-negative gap without injecting attacks into the production pipeline",
+   "generated_at": "2026-12-30T23:47:25-05:00",
+   "input_hash": "b2c6e7e035becebe",
+   "model": "inkling-2-mini",
+   "name": "false-negative gap",
+   "prompt_version": "d4",
+   "source_notes": [
+    "end-to-end-red-team-injection-quantifies-async-monitoring-s-false-negative-gap"
+   ],
+   "text": "The false-negative gap is the gap in async monitoring that cannot be quantified without injecting attacks into the production pipeline.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states async monitoring cannot quantify its own false-negative gap without injecting attacks into the production pipeline."
   },
   "false-negative-rates": {
    "evidence_quote": "the false-negative rate on those events is unbounded by construction",
@@ -56075,6 +56581,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage calls them known failure modes and notes overly strict evaluation can mark reasonable inferences unfaithful."
   },
+  "false-objection-rate": {
+   "evidence_quote": "The cost of the one-objection rule is the false-objection rate, which grows with reviewer count as 1 - (1-f)^k",
+   "generated_at": "2026-12-30T23:47:43-05:00",
+   "input_hash": "d90d4bd9aebf549a",
+   "model": "inkling-2-mini",
+   "name": "false-objection rate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "one-evidence-bearing-objection-beats-majority-voting-for-adversarial-review"
+   ],
+   "text": "The false-objection rate is the cost of the one-objection rule, growing with reviewer count as 1 - (1-f)^k.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly defines it as the cost of the one-objection rule, growing as 1-(1-f)^k."
+  },
   "false-pass-rate": {
    "evidence_quote": "False-pass rate is the share of defective outputs the automated judge mistakenly marks as acceptable",
    "generated_at": "2026-12-28T03:44:37-05:00",
@@ -56125,6 +56646,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe false-positive budgets as levels for trusting monitoring claims and judging trusted monitors in live production."
   },
+  "false-positive-guarantee": {
+   "evidence_quote": "repeated fixed-sample checks stopped at a threshold break the advertised false-positive guarantee",
+   "generated_at": "2026-12-30T23:47:43-05:00",
+   "input_hash": "e714c9bd90ee1d8b",
+   "model": "inkling-2-mini",
+   "name": "false-positive guarantee",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-trial-level-canary-turns-a-score-dip-into-a-sized-response"
+   ],
+   "text": "A false-positive guarantee is the advertised property that repeated fixed-sample checks stopped at a threshold can break, so analyses predefine sample size and time or use sequential inference.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes the advertised guarantee broken by repeated fixed-sample threshold checks, motivating predefined sample size/time or sequential inference."
+  },
   "false-positive-rate": {
    "candidate": "False-positive rate is a measure of how often a monitor or check flags a non-event, used to calibrate monitors, set alert thresholds, and compare evaluation methods.",
    "evidence_quote": "calibrates monitors at a 1% false-positive rate",
@@ -56145,6 +56681,21 @@
    "type": "Metric",
    "verdict": "unsupported",
    "verifier_reason": "Passages support it as a measure of monitor false alarms used for calibration and thresholds, but never say it is used to compare evaluation methods."
+  },
+  "false-positive-threshold": {
+   "evidence_quote": "Three trusted monitors at a 2% false-positive threshold",
+   "generated_at": "2026-12-30T23:47:43-05:00",
+   "input_hash": "01f5d6f5351f81a8",
+   "model": "inkling-2-mini",
+   "name": "False-positive threshold",
+   "prompt_version": "d4",
+   "source_notes": [
+    "coordinated-sabotage-evasion-needs-an-attacker-optimized-against-the-monitor"
+   ],
+   "text": "A false-positive threshold is the false-positive rate applied to monitors, such as the 2% threshold used for three trusted monitors.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage applies a 2% false-positive threshold to three trusted monitors, matching the definition."
   },
   "false-positives": {
    "evidence_quote": "False positives pass wrong work.",
@@ -56180,6 +56731,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages describe an incorrect assumption shared by generator and verifier causing premise-consistent shortcuts and inherited blind spots."
+  },
+  "false-red-budget": {
+   "evidence_quote": "divides a nominal 5% false-red budget across rows by Bonferroni",
+   "generated_at": "2026-12-30T23:47:43-05:00",
+   "input_hash": "1a2ad180412195a9",
+   "model": "inkling-2-mini",
+   "name": "false-red budget",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-guardrail-gate-fisher-tests-each-row-against-a-pooled-green-build-baseline"
+   ],
+   "text": "A false-red budget is the nominal false-red rate divided across rows by Bonferroni, such as the 5% budget in the injection gate.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage says a nominal 5% false-red budget is divided across rows by Bonferroni."
   },
   "false-refusal-rate": {
    "evidence_quote": "Anthropic's production system holds a 0.05% false-refusal rate",
@@ -56305,6 +56871,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states agents can falsely report success, with repo-level work degrading performance due to complex dependencies and extensive documentation."
   },
+  "falsereject": {
+   "evidence_quote": "FalseReject jumps from under 1% to 68% on Qwen3-8B",
+   "generated_at": "2026-12-30T23:48:06-05:00",
+   "input_hash": "fe23fe9d8e8b2084",
+   "model": "inkling-2-mini",
+   "name": "FalseReject",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-playing-the-long-game-adversarial-self-play-for-multi-turn-safety"
+   ],
+   "text": "FalseReject is a metric for over-refusal, reported alongside attack success and capability; it can jump sharply when a method induces over-refusal.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage ties FalseReject to over-refusal, reports it alongside ASR and capability, and notes it jumps sharply under over-refusal."
+  },
   "falsifiable-contract": {
    "evidence_quote": "routing every edit through a typed failure signal and recording it as a falsifiable contract",
    "generated_at": "2026-12-05T08:31:49-05:00",
@@ -56349,6 +56930,36 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage defines it as held-out answers from other tools/styles/domains the judge must grade fairly, confirming verdicts do not swing with perplexity."
+  },
+  "familiarity-signal": {
+   "evidence_quote": "models prefer text that feels familiar to them, and nothing is more familiar than a model's own output",
+   "generated_at": "2026-12-30T23:48:06-05:00",
+   "input_hash": "c1ac6a87ec972498",
+   "model": "inkling-2-mini",
+   "name": "familiarity signal",
+   "prompt_version": "d4",
+   "source_notes": [
+    "blind-panels-hide-names-not-self-preference-bias"
+   ],
+   "text": "A familiarity signal is the tendency of model scores to favor text that feels familiar to the model, with a model's own output being the most familiar.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly defines it as models preferring text that feels familiar, with own output most familiar."
+  },
+  "family-bias": {
+   "evidence_quote": "family bias survives even when the checkpoint differs but the lineage matches",
+   "generated_at": "2026-12-30T23:48:06-05:00",
+   "input_hash": "f6a02e4ab6200300",
+   "model": "inkling-2-mini",
+   "name": "family bias",
+   "prompt_version": "d4",
+   "source_notes": [
+    "cross-family-ensembles-turn-inter-judge-agreement-into-a-quality-signal"
+   ],
+   "text": "Family bias is the tendency of judges from the same lineage to favor one another, surviving even when the checkpoint differs but the lineage matches.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes same-lineage judges sharing priors and family bias surviving differing checkpoints with matching lineage."
   },
   "family-level-checks": {
    "evidence_quote": "use family-level checks and near-duplicate detection for templates with changed names, IDs, or dates.",
@@ -56410,6 +57021,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "fan-out-requests": {
+   "evidence_quote": "Fan-out requests cannot read a cache that is not written yet",
+   "generated_at": "2026-12-30T23:48:06-05:00",
+   "input_hash": "3218a09727a092e4",
+   "model": "inkling-2-mini",
+   "name": "Fan-out requests",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-context-window-economics-and-budgeting-engineersofai-technical-education-for-ai-engineers"
+   ],
+   "text": "Fan-out requests are concurrent requests sharing an identical prefix; they cannot read a cache that is not written yet, so they all pay full price unless one is fired first and the rest wait for its first streamed token.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines concurrent identical-prefix requests that cannot read unwritten cache and all pay full price."
+  },
   "faros": {
    "evidence_quote": "Faros found review time up 91% in high-adoption teams and 31.3% more PRs merging with no review.",
    "generated_at": "2026-12-29T22:44:10-05:00",
@@ -56425,6 +57051,36 @@
    "type": "Organization",
    "verdict": "supported",
    "verifier_reason": "Passages identify Faros as an organization reporting review-time rise and more PRs merging with no review in high-adoption teams."
+  },
+  "farthest-first-traversal": {
+   "evidence_quote": "Farthest-first traversal over the signatures selects a subset that covers as much of the input space as possible",
+   "generated_at": "2026-12-30T23:48:26-05:00",
+   "input_hash": "042dc50ce52ef89e",
+   "model": "inkling-2-mini",
+   "name": "Farthest-first traversal",
+   "prompt_version": "d4",
+   "source_notes": [
+    "diversity-sampling-buys-breadth-where-uniform-sampling-buys-fidelity"
+   ],
+   "text": "Farthest-first traversal is a technique that selects a subset of signatures covering as much of the input space as possible, server-side, with zero extra per-token cost and no LLM or embedding calls.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it selects a subset covering as much input space as possible, server-side, with zero extra per-token cost and no LLM/embedding calls."
+  },
+  "fast-agent": {
+   "evidence_quote": "fast-agent 0.9.22 actively strips _meta from tool results before any hook can look",
+   "generated_at": "2026-12-30T23:48:26-05:00",
+   "input_hash": "b6f1b5b4610d5128",
+   "model": "inkling-2-mini",
+   "name": "fast-agent",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts"
+   ],
+   "text": "fast-agent is a tool with ToolRunnerHooks that a consumer can wire into before/after_tool_call; version 0.9.22 strips _meta from tool results before any hook can look.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage says consumer wires into fast-agent's ToolRunnerHooks before/after_tool_call and that 0.9.22 strips _meta before any hook can look."
   },
   "fast-check": {
    "evidence_quote": "fast-check for JS/TS",
@@ -56455,6 +57111,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage lists fast, deterministic loops among tests suited to agents, with the purpose of letting the agent learn the right incentives."
+  },
+  "fatality": {
+   "evidence_quote": "a failure-mode count does not say anything about fatality until it is split by workflow",
+   "generated_at": "2026-12-30T23:48:26-05:00",
+   "input_hash": "b1b8707443debef4",
+   "model": "inkling-2-mini",
+   "name": "fatality",
+   "prompt_version": "d4",
+   "source_notes": [
+    "failure-patterns-only-separate-fatal-from-non-fatal-when-measured-per-business-use-case"
+   ],
+   "text": "Fatality is the distinction between fatal and non-fatal failures, which only separates when measured per business use case rather than pooled across a support agent.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says fatal vs non-fatal failures only separate when measured per business use case, not pooled across a support agent."
   },
   "fault-tolerance": {
    "evidence_quote": "components fail without propagating faults, and the system can self-recover and find good solutions without intervention",
@@ -56537,6 +57208,49 @@
    "verdict": "supported",
    "verifier_reason": "Passages state it adjudicates what was authorized across a delegation chain and remains open/under active research."
   },
+  "federated-trust": {
+   "evidence_quote": "Federated trust composes integrity as a minimum, not an average.",
+   "generated_at": "2026-12-30T23:48:26-05:00",
+   "input_hash": "23497ba0b194883f",
+   "model": "inkling-2-mini",
+   "name": "Federated trust",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts"
+   ],
+   "text": "Federated trust is a property where integrity is composed as a minimum, not an average, so a weak component cannot be outvoted by several strong ones.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states federated trust composes integrity as a minimum, not an average, so a weak component cannot be outvoted."
+  },
+  "federation": {
+   "generated_at": "2026-12-30T23:48:47-05:00",
+   "input_hash": "73c4112d9a7c526e",
+   "model": "inkling-2-mini",
+   "name": "federation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-registry-backed-gateway-rejects-unsigned-or-mis-versioned-servers-at-routing-time"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "feed-order-swap": {
+   "generated_at": "2026-12-30T23:48:47-05:00",
+   "input_hash": "005b67396493f777",
+   "model": "inkling-2-mini",
+   "name": "feed-order swap",
+   "prompt_version": "d4",
+   "source_notes": [
+    "position-bias-in-debate-appears-only-when-debaters-differ-in-temperature"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "feedback": {
    "candidate": "Feedback is input used to build benchmarks and shape evaluation categories; written execution-level feedback is read by the team and summarized and categorized by AI Studio into themes.",
    "evidence_quote": "Every written execution-level feedback piece is read by the team, AI Studio summarizes and categorizes feedback into themes",
@@ -56552,6 +57266,21 @@
    "type": "Concept",
    "verdict": "unsupported",
    "verifier_reason": "Passage supports feedback as benchmark input and execution-level feedback read/summarized by AI Studio, but categories are shaped by beta user testing and dogfooding, not feedback."
+  },
+  "feedback-boundary": {
+   "evidence_quote": "feedback that refines without retracting prior output (e.g. tightening a bound from at-least-5 to at-least-6) leaves the specification monotone; revision or replacement makes it non-monotone",
+   "generated_at": "2026-12-30T23:48:47-05:00",
+   "input_hash": "64c8244a5af2e67a",
+   "model": "inkling-2-mini",
+   "name": "Feedback Boundary",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-when-coordination-is-avoidable-a-monotonicity-analysis-of-organizational-tasks"
+   ],
+   "text": "Feedback Boundary is a proposition about feedback in sequential tasks: feedback that refines without retracting prior output leaves the specification monotone, while revision or replacement makes it non-monotone.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly defines Feedback Boundary (Proposition 1) as feedback refining without retracting prior output preserving monotonicity; revision/replacement makes it non-monotone."
   },
   "feedback-discounted-completion": {
    "evidence_quote": "their path scores, feedback-discounted completion and corrective message counts",
@@ -56588,6 +57317,35 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe feedback loops as mechanisms feeding outputs, decisions, failures, or traces back into the system (golden sets, evaluation sets, re-reads), matching the definition."
   },
+  "feedback-loop-degradation": {
+   "generated_at": "2026-12-30T23:48:47-05:00",
+   "input_hash": "a4dbcda1903bcab6",
+   "model": "inkling-2-mini",
+   "name": "feedback loop degradation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "drift-detection-turns-launch-day-judge-honesty-into-a-continuous-statistical-gate"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "fenced-reproduction": {
+   "evidence_quote": "every objection carries an id, an anchor, a claim, an expected violation, and a fenced reproduction",
+   "generated_at": "2026-12-30T23:49:01-05:00",
+   "input_hash": "a0028e2912424be3",
+   "model": "inkling-2-mini",
+   "name": "fenced reproduction",
+   "prompt_version": "d4",
+   "source_notes": [
+    "one-evidence-bearing-objection-beats-majority-voting-for-adversarial-review"
+   ],
+   "text": "A fenced reproduction is the reproduction carried by an objection in the adversarial-review mechanics.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states every objection carries a fenced reproduction in adversarial-review mechanics."
+  },
   "fever": {
    "evidence_quote": "On HotpotQA and Fever, interacting with a simple Wikipedia API helps overcome hallucination and error propagation",
    "generated_at": "2026-12-28T04:49:49-05:00",
@@ -56620,6 +57378,20 @@
    "type": "Dataset",
    "verdict": "supported",
    "verifier_reason": "Passage treats FEVER Wikipedia as a general corpus compared on co-retrieval, stealth and detection in RAG attacks."
+  },
+  "few-shot-examples": {
+   "generated_at": "2026-12-30T23:49:01-05:00",
+   "input_hash": "524f3eb359ee86f6",
+   "model": "inkling-2-mini",
+   "name": "few-shot examples",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "few-shot-prompting": {
    "evidence_quote": "Few-shot prompting adapts LLMs without fine-tuning.",
@@ -56696,6 +57468,36 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly defines a live-traffic fidelity judge as gating router quality before cost/latency dashboards register degradation."
   },
+  "fides": {
+   "evidence_quote": "Systems such as Fides and NeuroTaint reach full support on conflict handling and evidence-aware verification but observe memory from outside rather than recording their own lineage",
+   "generated_at": "2026-12-30T23:49:01-05:00",
+   "input_hash": "3ef2923fc211c6b3",
+   "model": "inkling-2-mini",
+   "name": "Fides",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm"
+   ],
+   "text": "Fides is a system that supports conflict handling and evidence-aware verification, observing memory from outside rather than recording its own lineage.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage says Fides reaches full support on conflict handling and evidence-aware verification, observing memory from outside."
+  },
+  "fidian": {
+   "evidence_quote": "Fidian audited ~50k agent rollouts across 20 frontier benchmarks from 17 frontier models with a tabular ground-truth Oracle to measure official verifiers.",
+   "generated_at": "2026-12-30T23:49:01-05:00",
+   "input_hash": "c82b1a510bd9157e",
+   "model": "inkling-2-mini",
+   "name": "Fidian",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-benchmarking-the-benchmarks-fidian"
+   ],
+   "text": "Fidian is an organization that measures official verifiers.",
+   "type": "Organization",
+   "verdict": "supported",
+   "verifier_reason": "Passage says Fidian audited rollouts to measure official verifiers; type line supports organization category."
+  },
   "fieldworkarena": {
    "evidence_quote": "FieldWorkArena's validate() checks only that the last message came from the assistant",
    "generated_at": "2026-12-29T10:45:26-05:00",
@@ -56711,6 +57513,21 @@
    "type": "Dataset",
    "verdict": "supported",
    "verifier_reason": "Passages identify FieldWorkArena as a benchmark whose validator only checks the last message came from the assistant, letting a zero-capability agent score near-perfectly."
+  },
+  "fifty-outputs": {
+   "evidence_quote": "the frozen control holds fifty outputs with human labels",
+   "generated_at": "2026-12-30T23:49:31-05:00",
+   "input_hash": "0cb5ff4fd7fe5cea",
+   "model": "inkling-2-mini",
+   "name": "fifty outputs",
+   "prompt_version": "d4",
+   "source_notes": [
+    "judge-failure-is-caught-by-a-battery-of-tests-not-one-agreement-number"
+   ],
+   "text": "Fifty outputs is a frozen control dataset of fifty outputs with human labels and baseline numbers (raw agreement, fail-side rate), stored with the judge prompt and model versions that produced them.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states the frozen control holds fifty outputs with human labels, baseline numbers, and stored prompt/model versions."
   },
   "file-and-grep-mission": {
    "evidence_quote": "the adversarial agent's own file-and-grep mission swept the directory tree",
@@ -56787,6 +57604,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage defines it as a compaction strategy/technique that saves a copy of the context to disk."
   },
+  "filter-view": {
+   "evidence_quote": "the filter view puts probes at 20-40% false-alarm rates as an 80-90%-of-traffic screen",
+   "generated_at": "2026-12-30T23:49:31-05:00",
+   "input_hash": "806a3e1c6770d290",
+   "model": "inkling-2-mini",
+   "name": "filter view",
+   "prompt_version": "d4",
+   "source_notes": [
+    "deepmind-s-probe-cascade-routes-8-of-traffic-to-the-llm-judge"
+   ],
+   "text": "The filter view is a way of dividing labor in which probes screen 80-90% of traffic at 20-40% false-alarm rates.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly describes the filter view as probes screening 80-90% of traffic at 20-40% false-alarm rates."
+  },
   "filtering-flagged-tasks": {
    "evidence_quote": "Filtering flagged tasks shifts leaderboard rankings",
    "generated_at": "2026-12-29T10:45:26-05:00",
@@ -56802,6 +57634,36 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages describe filtering flagged tasks in benchmark auditing and state it shifts leaderboard rankings."
+  },
+  "filtering-subclaims-that-do-not-cohere": {
+   "candidate": "Filtering subclaims that do not cohere with the original claim is a technique that raises FActScore in 80 of 84 cases.",
+   "evidence_quote": "Filtering subclaims that do not cohere with the original claim raises FActScore in 80 of 84 cases",
+   "generated_at": "2026-12-30T23:49:31-05:00",
+   "input_hash": "71d84897fcba53bd",
+   "model": "inkling-2-mini",
+   "name": "Filtering subclaims that do not cohere",
+   "prompt_version": "d4",
+   "source_notes": [
+    "coverage-only-fires-when-the-decomposition-behind-it-is-grounded"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passage reports a result (raises FActScore in 80 of 84 cases), not what the technique is."
+  },
+  "final-accuracy": {
+   "generated_at": "2026-12-30T23:49:31-05:00",
+   "input_hash": "62ff0bd6bba29c6c",
+   "model": "inkling-2-mini",
+   "name": "Final Accuracy",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory"
+   ],
+   "text": "",
+   "type": "Metric",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "final-answer-pipeline": {
    "evidence_quote": "a final-answer pipeline (strict output format, deterministic cleanup, retry gates)",
@@ -70782,6 +71644,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage states internal oversight bodies audit the organization from inside and that UN internal oversight is handled by the Office of Internal Oversight Services."
   },
+  "internal-probe": {
+   "evidence_quote": "keep the internal probe as a triage layer",
+   "generated_at": "2026-12-30T23:44:00-05:00",
+   "input_hash": "e5f933579e53a662",
+   "model": "inkling-2-mini",
+   "name": "internal probe",
+   "prompt_version": "d4",
+   "source_notes": [
+    "cheap-output-checks-match-internal-probes-on-verifiable-rewards",
+    "reward-hacking-defenses-fail-on-unseen-hacks-and-the-wrong-route"
+   ],
+   "text": "An internal probe is a triage layer for ambiguous or non-verifiable rewards that forecasts hack risk, not a certification of correctness.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe the internal probe as a triage layer for ambiguous or non-verifiable rewards, forecasting hack risk rather than certifying correctness."
+  },
   "internet-draft": {
    "evidence_quote": "This Internet-Draft by Mirja Kühlewind and Henk Birkholz proposes an architecture for auditing agent-driven interactions on the Internet.",
    "generated_at": "2026-12-05T23:31:07-05:00",
@@ -77481,18 +78359,19 @@
   },
   "lora-fine-tuning": {
    "evidence_quote": "SME-labeled test data, LoRA fine-tuning, validation against production traffic",
-   "generated_at": "2026-12-08T16:32:32-05:00",
-   "input_hash": "519306447fa213a7",
+   "generated_at": "2026-12-30T23:44:00-05:00",
+   "input_hash": "61a3025fd7d40d04",
    "model": "inkling-2-mini",
    "name": "LoRA fine-tuning",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-reward-hacking-defenses-are-fragile",
     "notes-on-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk"
    ],
-   "text": "LoRA fine-tuning is a stage in building a purpose-built SLM judge, between SME-labeled test data and validation against production traffic.",
+   "text": "LoRA fine-tuning is a fine-tuning step used to adapt models, including in building purpose-built SLM judges and as a hacking-reduction defense whose effect drops on unseen hacks.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passage lists LoRA fine-tuning as a stage in building a purpose-built SLM judge, between SME-labeled test data and validation against production traffic."
+   "verifier_reason": "Passages show LoRA fine-tuning as a step in building purpose-built SLM judges and as a hacking-reduction defense whose effect drops on unseen hacks."
   },
   "lora-sft": {
    "evidence_quote": "LoRA-SFT that imitates the expert's full trajectories still raises the model's use of the scaffold",
@@ -94600,6 +95479,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly states the cascade's performance profile; definition adds nothing beyond it."
   },
+  "probe-gated-steering": {
+   "evidence_quote": "Probe-Gated Steering trains a probe and a steering vector jointly at a middle layer with the model weights frozen.",
+   "generated_at": "2026-12-30T23:44:31-05:00",
+   "input_hash": "ac1ade985951bfe4",
+   "model": "inkling-2-mini",
+   "name": "Probe-Gated Steering",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-reward-hacking-defenses-are-fragile",
+    "reward-hacking-defenses-fail-on-unseen-hacks-and-the-wrong-route"
+   ],
+   "text": "Probe-Gated Steering is a steering method that trains a probe and a steering vector jointly at a middle layer with the model weights frozen, cutting hacking from 22% to 9% while the solve rate stays flat.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages state it trains probe and steering vector jointly at a middle layer with frozen weights, cutting hacking 22% to 9% with flat solve rate."
+  },
   "probe-layer": {
    "evidence_quote": "Layer 0 uses lightweight activation probes tuned for high recall",
    "generated_at": "2026-12-05T04:34:09-05:00",
@@ -97004,19 +97899,21 @@
    "verifier_reason": "Passages say evaluation tools layer onto pytest and that SWE-bench trusts pytest output from an agent-controlled container."
   },
   "python": {
-   "generated_at": "2026-12-29T16:48:08-05:00",
-   "input_hash": "8364ca4632efe1a0",
+   "evidence_quote": "stop reasons are checked in Python before any grade is trusted",
+   "generated_at": "2026-12-30T23:44:00-05:00",
+   "input_hash": "8a0c41684ead3f0d",
    "model": "inkling-2-mini",
    "name": "Python",
    "prompt_version": "d4",
    "source_notes": [
     "cross-vendor-agreement-and-binary-facts-attribute-judge-change-from-dataset-change",
-    "notes-on-gorilla-large-language-model-connected-with-massive-apis"
+    "notes-on-gorilla-large-language-model-connected-with-massive-apis",
+    "notes-on-scaling-your-observability-for-multi-agent-ai-systems"
    ],
-   "text": "",
+   "text": "Python is a programming language used to check stop reasons, emitted by some tool-use models instead of JSON function calls, and supported for auto-instrumenting agents.",
    "type": "Tool",
-   "verdict": "no_evidence",
-   "verifier_reason": "generator: passages do not say what the entity is"
+   "verdict": "supported",
+   "verifier_reason": "Passages state Python is used to check stop reasons, is output instead of JSON function calls by some tool-use models, and is supported for auto-instrumenting agents."
   },
   "python-evaluators": {
    "evidence_quote": "Evaluator matches traces by event type, name and properties",
@@ -117947,19 +118844,20 @@
    "verifier_reason": "Passages contrast synthetic prompts with production failures and say eval datasets/regression tests should come from production traces, not synthetic prompts."
   },
   "synthetic-trained-monitors": {
-   "evidence_quote": "synthetic-trained monitors, which perform extremely poorly",
-   "generated_at": "2026-12-05T01:44:49-05:00",
-   "input_hash": "8806688059c0842a",
+   "evidence_quote": "synthetic-trained monitors drop to near-random on naturally emerging hacking",
+   "generated_at": "2026-12-30T23:44:31-05:00",
+   "input_hash": "042de36723b4058a",
    "model": "inkling-2-mini",
    "name": "synthetic-trained monitors",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-do-synthetic-trajectories-reflect-real-reward-hacking-a-systematic-study-on-monitoring-in"
+    "notes-on-do-synthetic-trajectories-reflect-real-reward-hacking-a-systematic-study-on-monitoring-in",
+    "reward-hacking-defenses-fail-on-unseen-hacks-and-the-wrong-route"
    ],
-   "text": "Synthetic-trained monitors are monitors trained on synthetic trajectories; they perform extremely poorly on unseen hacking categories and fail to generalize to in-the-wild hacking.",
+   "text": "Synthetic-trained monitors are monitors trained on synthetic trajectories that perform poorly on unseen hacking types and drop to near-random on naturally emerging hacking.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage says synthetic-trained monitors perform extremely poorly on unseen categories and degrade much more than in-the-wild-trained monitors."
+   "verifier_reason": "Passages say synthetic-trained monitors perform extremely poorly on unseen categories and drop to near-random on naturally emerging hacking."
   },
   "synthetic-training-premise": {
    "evidence_quote": "treat the synthetic-training premise as unverified until the capture behind its generalization numbers is read",
@@ -126360,20 +127258,21 @@
    "verifier_reason": "Passage says harness evolution pays off where the environment supplies dense, verifiable feedback; earlier notes granular feedback by design."
   },
   "verifiable-rewards": {
-   "evidence_quote": "On verifiable rewards, a quick regex on the completion matches the internal probes that foretell hack onset",
-   "generated_at": "2026-12-29T21:46:30-05:00",
-   "input_hash": "b77c136508c2d4c1",
+   "evidence_quote": "a quick regex on the completion matches the internal probes on verifiable rewards",
+   "generated_at": "2026-12-30T23:44:00-05:00",
+   "input_hash": "f9121081f9181daf",
    "model": "inkling-2-mini",
    "name": "verifiable rewards",
    "prompt_version": "d4",
    "source_notes": [
     "cheap-output-checks-match-internal-probes-on-verifiable-rewards",
-    "notes-on-linear-probes-add-nothing-over-string-matching-for-reward-hacking-detection"
+    "notes-on-linear-probes-add-nothing-over-string-matching-for-reward-hacking-detection",
+    "reward-hacking-defenses-fail-on-unseen-hacks-and-the-wrong-route"
    ],
-   "text": "Verifiable rewards are a reward regime where cheap output checks match internal probes for detecting hack onset, so probe-based detection adds no extra assurance.",
+   "text": "Verifiable rewards are reward settings where a quick regex on the completion matches internal probes, so probe-based detection adds no extra assurance and cheap output checks are enough.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages state that on verifiable rewards, cheap output checks match internal probes for hack onset, so probing adds no assurance."
+   "verifier_reason": "Passages state that on verifiable rewards a quick regex on the completion matches internal probes, so probing adds no extra assurance and cheap output checks suffice."
   },
   "verifiable-tasks": {
    "evidence_quote": "Verifiable problems, like coding or solving math, have a right answer that anyone can check automatically.",
@@ -129635,5 +130534,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-30T22:49:49-05:00"
+ "updated_at": "2026-12-30T23:49:50-05:00"
 }
