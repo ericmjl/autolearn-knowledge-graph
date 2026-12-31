@@ -3129,23 +3129,23 @@
   },
   "accuracy": {
    "evidence_quote": "if accuracy slips by five or more percentage points",
-   "generated_at": "2026-12-27T21:47:30-05:00",
-   "input_hash": "e6694ae67d322393",
+   "generated_at": "2026-12-31T03:44:49-05:00",
+   "input_hash": "9b25ce25ad445379",
    "model": "inkling-2-mini",
    "name": "accuracy",
    "prompt_version": "d4",
    "source_notes": [
+    "a-drift-monitor-not-a-calendar-re-derives-the-uncertain-verdict-threshold",
     "a-saturated-benchmark-stays-live-when-re-instrumented-along-non-accuracy-axes",
     "a-threshold-cannot-recover-a-probe-that-reads-the-perturbation-site",
     "a-token-canary-catches-silent-model-change-before-accuracy-does",
     "a-weekly-drift-cron-is-the-standing-floor-for-a-judge-audit",
-    "agent-benchmark-scores-need-the-harness-cost-per-solved-task-and-trial-endings",
-    "agentic-evaluations-decay-through-a-lifecycle-refresh-and-keep-open-components"
+    "agent-benchmark-scores-need-the-harness-cost-per-solved-task-and-trial-endings"
    ],
-   "text": "Accuracy is a measure of how often a system's outputs are correct, used to score models, judges and benchmarks.",
+   "text": "Accuracy is a metric used to score model or judge performance, tracked over time to catch drops, such as a slip of five or more percentage points.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages use accuracy as a score for models, judges and benchmarks, tracking correctness and drift."
+   "verifier_reason": "Passages show accuracy as a score for models/judges, tracked over time, with a 5+ point slip triggering alerts."
   },
   "accuracy-delta": {
    "evidence_quote": "with accuracy delta over 2% triggering action",
@@ -3177,6 +3177,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states calibration drift precedes accuracy drift and that an agent becomes less accurate on standard metrics after miscalibration."
+  },
+  "accuracy-monitor": {
+   "evidence_quote": "the accuracy monitor catches the fall, from 0.946 to between 0.76 and 0.79",
+   "generated_at": "2026-12-31T03:47:09-05:00",
+   "input_hash": "2a09f4d4d21f4761",
+   "model": "inkling-2-mini",
+   "name": "accuracy monitor",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-drift-monitor-not-a-calendar-re-derives-the-uncertain-verdict-threshold"
+   ],
+   "text": "An accuracy monitor is a check that catches a drop in model accuracy, such as from 0.946 to between 0.76 and 0.79, after concept drift leaves inputs unchanged.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says the accuracy monitor catches the fall from 0.946 to 0.76-0.79 after concept drift leaves inputs unchanged."
   },
   "accuracy-only-benchmark": {
    "evidence_quote": "a high score on a simple, accuracy-only benchmark is not evidence of dependable real-world behavior",
@@ -8583,6 +8598,22 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passage says the alert pipeline should assert generation integrity before thresholds."
+  },
+  "alert-policy": {
+   "evidence_quote": "defines an alert policy that uses Bonferroni-corrected thresholds, an effect-size floor, and a persistence rule",
+   "generated_at": "2026-12-31T03:46:12-05:00",
+   "input_hash": "6aeea1de5c1ec739",
+   "model": "inkling-2-mini",
+   "name": "alert policy",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-drift-monitor-not-a-calendar-re-derives-the-uncertain-verdict-threshold",
+    "notes-on-monitoring-models-in-production-data-drift-and-concept"
+   ],
+   "text": "An alert policy is the rule set used to decide when drift monitoring should raise an alert, combining multiple-testing correction, an effect-size floor, persistence across windows, and separation of dashboard warnings from person-facing alerts.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages define the alert policy as rules combining multiple-testing correction, effect-size floor, persistence, and warning/alert separation."
   },
   "alert-severity": {
    "candidate": "Alert severity is the classification of a drift alert, and it requires multi-signal confirmation.",
@@ -16140,6 +16171,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe blessed known-good runs and stored scores used as reference points for regression/drift detection."
   },
+  "bash--n": {
+   "evidence_quote": "The harness re-ran bash -n and shellcheck against all 30 scratch copies",
+   "generated_at": "2026-12-31T03:46:12-05:00",
+   "input_hash": "f931ce85ba1ce67f",
+   "model": "inkling-2-mini",
+   "name": "bash -n",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-fresh-context-verifier-is-structurally-necessary-even-when-catch-rate-ties",
+    "notes-on-the-agent-that-broke-the-file-said-it-was-fine-shipwithai"
+   ],
+   "text": "bash -n is a deterministic check the harness re-runs against scratch copies after the fact.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passages say the harness re-ran bash -n against scratch copies after the fact as a deterministic check."
+  },
   "bash-only-scaffold": {
    "evidence_quote": "a bash-only scaffold interacts roughly twice as often as one with a str_replace_editor",
    "generated_at": "2026-12-04T13:39:13-05:00",
@@ -19416,18 +19463,34 @@
   },
   "bonferroni": {
    "evidence_quote": "divides a nominal 5% false-red budget across rows by Bonferroni",
-   "generated_at": "2026-12-30T08:48:57-05:00",
-   "input_hash": "44f07a5541d48cc7",
+   "generated_at": "2026-12-31T03:46:48-05:00",
+   "input_hash": "4000b7304897d275",
    "model": "inkling-2-mini",
    "name": "Bonferroni",
    "prompt_version": "d4",
    "source_notes": [
-    "a-guardrail-gate-fisher-tests-each-row-against-a-pooled-green-build-baseline"
+    "a-guardrail-gate-fisher-tests-each-row-against-a-pooled-green-build-baseline",
+    "notes-on-monitoring-models-in-production-data-drift-and-concept"
    ],
-   "text": "Bonferroni is a method that divides a nominal 5% false-red budget across rows.",
+   "text": "Bonferroni is a correction method that divides a nominal false-alarm budget across rows, tests or feature dimensions to control false positives.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passage states the nominal 5% false-red budget is divided across rows by Bonferroni."
+   "verifier_reason": "Passages describe Bonferroni dividing a nominal false-red/false-alarm budget across rows or feature dimensions to control false positives."
+  },
+  "bonferroni-corrected-thresholds": {
+   "evidence_quote": "defines an alert policy that uses Bonferroni-corrected thresholds",
+   "generated_at": "2026-12-31T03:47:41-05:00",
+   "input_hash": "a78f4a42a505df3f",
+   "model": "inkling-2-mini",
+   "name": "Bonferroni-corrected thresholds",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-monitoring-models-in-production-data-drift-and-concept"
+   ],
+   "text": "Bonferroni-corrected thresholds are thresholds used in an alert policy for monitoring drift.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states an alert policy uses Bonferroni-corrected thresholds in the drift-monitoring context."
   },
   "bonferroni-correction": {
    "evidence_quote": "applies Bonferroni correction across feature dimensions",
@@ -21590,12 +21653,13 @@
    "verifier_reason": "Passage states the methodology uses a high or no budget benchmark transcript to estimate performance under tighter per-question token budgets, with fewer-than-X-token answers counting and unanswered scoring as guessing probability."
   },
   "calendar": {
-   "generated_at": "2026-12-30T09:45:36-05:00",
-   "input_hash": "469d2606da43e2a2",
+   "generated_at": "2026-12-31T03:46:48-05:00",
+   "input_hash": "4b32b9e5a9e1acbf",
    "model": "inkling-2-mini",
    "name": "calendar",
    "prompt_version": "d4",
    "source_notes": [
+    "a-drift-monitor-not-a-calendar-re-derives-the-uncertain-verdict-threshold",
     "approval-decays-silently-so-change-after-approval-routes-through-admit-hold-revalidate"
    ],
    "text": "",
@@ -23519,23 +23583,23 @@
   },
   "catch-rates": {
    "evidence_quote": "the catch rate is reported next to the AUROC",
-   "generated_at": "2026-12-27T22:43:04-05:00",
-   "input_hash": "b086d5aac184507a",
+   "generated_at": "2026-12-31T03:44:49-05:00",
+   "input_hash": "804f25a04b936644",
    "model": "inkling-2-mini",
    "name": "catch rates",
    "prompt_version": "d4",
    "source_notes": [
+    "a-fresh-context-verifier-is-structurally-necessary-even-when-catch-rate-ties",
     "a-threshold-cannot-recover-a-probe-that-reads-the-perturbation-site",
     "elicited-only-catch-rates-overstate-monitor-strength",
     "notes-on-frontier-risk-report-february-to-march-2026",
     "notes-on-monitoringbench-semi-automated-red-teaming-for-agent-monitoring",
-    "notes-on-recalibrating-probe-thresholds-undoes-most-probe-evasion-in-qwen2-5-1-5b-when-outputs",
-    "recalibrating-the-probe-threshold-wins-back-most-evasion-lost-catches"
+    "notes-on-recalibrating-probe-thresholds-undoes-most-probe-evasion-in-qwen2-5-1-5b-when-outputs"
    ],
-   "text": "Catch rates are a metric reported alongside AUROC that measure how many true or attack cases a monitor or probe catches, often at a fixed false-alarm level.",
+   "text": "Catch rates measure how often a monitor or probe catches a suspicious action or attack, reported alongside AUROC and at a fixed false-alarm budget.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages report catch rate next to AUROC, at fixed false-alarm levels, measuring fraction of true/attack cases caught by monitors or probes."
+   "verifier_reason": "Passages show catch rate as how often a monitor/probe catches attacks, reported beside AUROC and at fixed false-alarm budgets."
   },
   "catching-a-silent-model-change-with-a-canary-probe-in-your-harness": {
    "generated_at": "2026-12-30T10:47:12-05:00",
@@ -23789,6 +23853,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage describes cause x scope as a two-axis failure framework separating retryable from terminal failures."
+  },
+  "cbpe": {
+   "evidence_quote": "NannyML's CBPE estimates performance before labels arrive but handles covariate shift only, not concept drift",
+   "generated_at": "2026-12-31T03:47:41-05:00",
+   "input_hash": "e24b7354c500bac8",
+   "model": "inkling-2-mini",
+   "name": "CBPE",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-monitoring-models-in-production-data-drift-and-concept"
+   ],
+   "text": "CBPE is a NannyML method that estimates performance before labels arrive, handling covariate shift only and not concept drift.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says NannyML's CBPE estimates performance before labels arrive, handling covariate shift only, not concept drift."
   },
   "cdc-connectors": {
    "evidence_quote": "CDC connectors (Debezium, Kafka-based), CMS webhook integrations, and scheduled reconciliation jobs are the options",
@@ -25280,6 +25359,20 @@
    "type": "Dataset",
    "verdict": "supported",
    "verifier_reason": "Passage lists Chess Puzzles among five primary benchmarks over three years for estimating price decline."
+  },
+  "chi-square-test": {
+   "generated_at": "2026-12-31T03:47:41-05:00",
+   "input_hash": "d7ee69b1a01dcd5c",
+   "model": "inkling-2-mini",
+   "name": "chi-square test",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-monitoring-models-in-production-data-drift-and-concept"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "child-agents": {
    "evidence_quote": "Children start with fresh context rather than inheriting the parent's conversation",
@@ -31208,22 +31301,23 @@
   },
   "concept-drift": {
    "evidence_quote": "concept drift is a change in the relationship between features and target",
-   "generated_at": "2026-12-28T02:49:03-05:00",
-   "input_hash": "13982587bcf6145e",
+   "generated_at": "2026-12-31T03:44:49-05:00",
+   "input_hash": "0852e20fc9e26821",
    "model": "inkling-2-mini",
    "name": "Concept drift",
    "prompt_version": "d4",
    "source_notes": [
+    "a-drift-monitor-not-a-calendar-re-derives-the-uncertain-verdict-threshold",
     "eval-baselines-need-a-re-baseline-cadence-matched-to-the-domain-not-a-one-time-validation",
     "notes-on-autonomous-concept-drift-threshold-determination",
     "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
     "notes-on-eval-sets-have-seasons-why-quality-drops-on-the-first-monday-of-tax-season-tianpan-co",
     "notes-on-genai-drift-monitoring-why-your-model-s-behavior-changes-even-when-you-don-t-touch-it"
    ],
-   "text": "Concept drift is a change over time in the relationship between inputs or features and outputs or target, distinct from expected seasonal drift.",
+   "text": "Concept drift is a change in the relationship between inputs and outputs (features and target) over time, distinct from data drift and the dangerous kind of drift.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages define it as a change in the inputs-to-outputs/features-to-target relationship, distinct from expected seasonal drift."
+   "verifier_reason": "Passages define concept drift as a change in the inputs-to-outputs/features-to-target relationship, distinct from data drift and the dangerous kind."
   },
   "conceptual-inquiry": {
    "evidence_quote": "Generation-then-comprehension (n=2), hybrid code-explanation (n=3), and conceptual inquiry (n=7) use AI for generation plus explanations or conceptual questions, and showed average quiz scores of 65% or higher",
@@ -32852,6 +32946,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage states the model treats reasoning as portable state with invalid-state triggers, and that new server-side steps reading decrypted state are fresh perimeters."
   },
+  "contaminated-arm": {
+   "generated_at": "2026-12-31T03:47:41-05:00",
+   "input_hash": "5bf4546c05496664",
+   "model": "inkling-2-mini",
+   "name": "contaminated arm",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-fresh-context-verifier-is-structurally-necessary-even-when-catch-rate-ties"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "contamination": {
    "evidence_quote": "Contamination means test questions or solutions enter training data; saturation means the benchmark stops separating models.",
    "generated_at": "2026-12-27T22:47:24-05:00",
@@ -33759,6 +33867,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage links context noise/redundant noise to failure at multi-agent bottlenecks."
+  },
+  "context-policies": {
+   "candidate": "Context policies are the context settings compared in a verification check; self-report, contaminated, and fresh context all caught the same broken fixture 10/10.",
+   "evidence_quote": "Three context policies tie on catch rate.",
+   "generated_at": "2026-12-31T03:48:03-05:00",
+   "input_hash": "3daf4f30ba929cd9",
+   "model": "inkling-2-mini",
+   "name": "context policies",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-agent-that-broke-the-file-said-it-was-fine-shipwithai"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passage reports catch-rate results and costs, not what context policies are."
   },
   "context-pollution": {
    "evidence_quote": "Context pollution anchors later turns on early misreads.",
@@ -36834,13 +36958,30 @@
    "verifier_reason": "Passage states the risk is the coupling between performance-driven reliance and use-dependent skill change, not AI assistance itself."
   },
   "covariate-drift": {
-   "generated_at": "2026-12-11T17:47:52-05:00",
-   "input_hash": "928d7c13f406c960",
+   "evidence_quote": "covariate drift is caught by PSI/KS at event 3500",
+   "generated_at": "2026-12-31T03:45:47-05:00",
+   "input_hash": "aad24ae7e9302282",
    "model": "inkling-2-mini",
    "name": "Covariate Drift",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly"
+    "a-drift-monitor-not-a-calendar-re-derives-the-uncertain-verdict-threshold",
+    "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
+    "notes-on-monitoring-models-in-production-data-drift-and-concept"
+   ],
+   "text": "Covariate drift is a change in the input distribution that PSI and KS-style tests can catch.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe covariate drift as an input-distribution change caught by PSI and KS-style tests."
+  },
+  "covariate-shift": {
+   "generated_at": "2026-12-31T03:48:03-05:00",
+   "input_hash": "ca7328638afbfdbd",
+   "model": "inkling-2-mini",
+   "name": "covariate shift",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-monitoring-models-in-production-data-drift-and-concept"
    ],
    "text": "",
    "type": "Concept",
@@ -37280,6 +37421,20 @@
    ],
    "text": "",
    "type": "Person",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "cramér-s-v": {
+   "generated_at": "2026-12-31T03:48:03-05:00",
+   "input_hash": "9f492ac81fcf2f3a",
+   "model": "inkling-2-mini",
+   "name": "Cramér's V",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-monitoring-models-in-production-data-drift-and-concept"
+   ],
+   "text": "",
+   "type": "Metric",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
@@ -39316,20 +39471,21 @@
   },
   "data-drift": {
    "evidence_quote": "Input distributions shift (data drift)",
-   "generated_at": "2026-12-05T02:33:35-05:00",
-   "input_hash": "bd219c741faf0dbd",
+   "generated_at": "2026-12-31T03:45:47-05:00",
+   "input_hash": "ce8f74c70d54c8df",
    "model": "inkling-2-mini",
    "name": "Data drift",
    "prompt_version": "d4",
    "source_notes": [
     "eval-baselines-need-a-re-baseline-cadence-matched-to-the-domain-not-a-one-time-validation",
     "notes-on-evaluation-drift",
-    "notes-on-genai-drift-monitoring-why-your-model-s-behavior-changes-even-when-you-don-t-touch-it"
+    "notes-on-genai-drift-monitoring-why-your-model-s-behavior-changes-even-when-you-don-t-touch-it",
+    "notes-on-monitoring-models-in-production-data-drift-and-concept"
    ],
-   "text": "Data drift is a shift in input distributions, or covariate shift, that responds to statistical distribution tests.",
+   "text": "Data drift is a shift in input distributions, also called covariate shift, that statistical distribution tests can detect.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages define data drift as input distribution shift / covariate shift detected by statistical distribution tests."
+   "verifier_reason": "Passages define data drift as input distribution shift, equate it with covariate shift, and say statistical distribution tests detect it."
   },
   "data-drift-checks": {
    "generated_at": "2026-12-30T15:45:38-05:00",
@@ -46624,6 +46780,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe Drift Gauntlet as a benchmark/dataset for drift transitions run with one frozen Gemini 4 model across four streams and 12 block transitions."
   },
+  "drift-kinds": {
+   "evidence_quote": "Three drift kinds map to the joint distribution.",
+   "generated_at": "2026-12-31T03:48:03-05:00",
+   "input_hash": "c7dd957a3eae6b11",
+   "model": "inkling-2-mini",
+   "name": "drift kinds",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-monitoring-models-in-production-data-drift-and-concept"
+   ],
+   "text": "Drift kinds are the three ways the joint distribution can change: covariate drift changes P(x) while leaving P(y|x) alone, prior drift changes P(y), and concept drift changes P(y|x).",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly defines the three drift kinds by what they change in the joint distribution."
+  },
   "drift-layer": {
    "evidence_quote": "The new contribution is the drift layer underneath the gate.",
    "generated_at": "2026-12-06T15:32:19-05:00",
@@ -46654,6 +46825,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages describe a drift loop in judge validation that keeps the calibration set frozen and versioned as model, prompt, tool or policy shifts."
+  },
+  "drift-monitor": {
+   "evidence_quote": "a drift monitor re-derives it",
+   "generated_at": "2026-12-31T03:48:31-05:00",
+   "input_hash": "dbfe88364d2d5657",
+   "model": "inkling-2-mini",
+   "name": "drift monitor",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-drift-monitor-not-a-calendar-re-derives-the-uncertain-verdict-threshold"
+   ],
+   "text": "A drift monitor is a mechanism that re-derives an uncertain-verdict threshold, keeping it honest rather than relying on a calendar-forced re-tune.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states a drift monitor re-derives the uncertain-verdict threshold to keep it honest, rather than calendar-forced re-tuning."
   },
   "drift-monitoring": {
    "evidence_quote": "Drift monitoring is a simple governance loop, not a second product.",
@@ -60976,6 +61162,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage lists the four layers for longitudinal agent evaluation exactly as proposed."
   },
+  "four-layer-monitoring-stack": {
+   "evidence_quote": "The first three layers give early warning before labels arrive; the fourth measures correctness and arrives late.",
+   "generated_at": "2026-12-31T03:48:31-05:00",
+   "input_hash": "f22887c60601c72f",
+   "model": "inkling-2-mini",
+   "name": "four-layer monitoring stack",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-monitoring-models-in-production-data-drift-and-concept"
+   ],
+   "text": "A four-layer monitoring stack is a set of layers for a live model: the first three give early warning before labels arrive, and the fourth measures correctness and arrives late.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes a four-layer stack for a live model, with first three layers giving early warning and the fourth measuring correctness late."
+  },
   "four-leakage-channels": {
    "evidence_quote": "The article names four leakage channels",
    "generated_at": "2026-12-05T18:33:47-05:00",
@@ -61021,6 +61222,34 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes a four-level contamination-detection framework stacking the same token, semantic, trace, and paraphrase checks."
   },
+  "four-llm-adversarial-sweep": {
+   "generated_at": "2026-12-31T03:48:31-05:00",
+   "input_hash": "cc865e72e7203c61",
+   "model": "inkling-2-mini",
+   "name": "four-LLM adversarial sweep",
+   "prompt_version": "d4",
+   "source_notes": [
+    "registry-driven-discovery-keeps-a-least-privilege-gateway-s-catalog-current"
+   ],
+   "text": "",
+   "type": "Dataset",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "four-paradigms": {
+   "generated_at": "2026-12-31T03:48:31-05:00",
+   "input_hash": "4700e8d28bb2a7f8",
+   "model": "inkling-2-mini",
+   "name": "four paradigms",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "four-part-structure": {
    "evidence_quote": "the four-part structure (dataset, runner, grader, baseline)",
    "generated_at": "2026-12-05T15:39:35-05:00",
@@ -61036,6 +61265,50 @@
    "verdict": "supported",
    "verifier_reason": "Passage explicitly defines it as the four-part structure (dataset, runner, grader, baseline) for an eval."
   },
+  "four-phase-compaction-algorithm": {
+   "evidence_quote": "Prune old tool results over 200 chars outside the protected tail",
+   "generated_at": "2026-12-31T03:48:50-05:00",
+   "input_hash": "ec55327347504035",
+   "model": "inkling-2-mini",
+   "name": "four-phase compaction algorithm",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-context-compression-and-caching"
+   ],
+   "text": "The four-phase compaction algorithm is a context-compression method that prunes old tool results, keeps tool_call/tool_result groups intact, generates a structured summary, and assembles the final list with orphaned-tool-pair cleanup.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists the same four steps: pruning old tool results, preserving tool_call/tool_result groups, structured summary, and orphaned-tool-pair cleanup."
+  },
+  "four-phase-investigator-checklist": {
+   "generated_at": "2026-12-31T03:48:50-05:00",
+   "input_hash": "128f4acc8fd20b9d",
+   "model": "inkling-2-mini",
+   "name": "four-phase investigator checklist",
+   "prompt_version": "d4",
+   "source_notes": [
+    "rate-of-change-detection-and-staged-response-tiers-catch-quiet-metric-erosion"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "four-primitives": {
+   "evidence_quote": "four primitives (input tokens, output tokens, cached input, request count)",
+   "generated_at": "2026-12-31T03:48:50-05:00",
+   "input_hash": "91b02d7c178a7c73",
+   "model": "inkling-2-mini",
+   "name": "four primitives",
+   "prompt_version": "d4",
+   "source_notes": [
+    "per-workload-baselines-and-unit-of-work-ratios-separate-runaway-loops-from-busy-days"
+   ],
+   "text": "Four primitives are input tokens, output tokens, cached input and request count, used to describe the distinct shape of an anomaly.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states each anomaly has a distinct shape across input tokens, output tokens, cached input, and request count."
+  },
   "four-question-types": {
    "generated_at": "2026-12-04T23:34:42-05:00",
    "input_hash": "977c2a6b758d937f",
@@ -61049,6 +61322,21 @@
    "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "four-rot-modes": {
+   "evidence_quote": "coverage gaps from shipped features the set never sampled, stale labels as ground truth shifts under policy or quality-bar changes, distribution skew",
+   "generated_at": "2026-12-31T03:48:50-05:00",
+   "input_hash": "8868b553e6535349",
+   "model": "inkling-2-mini",
+   "name": "Four rot modes",
+   "prompt_version": "d4",
+   "source_notes": [
+    "four-rot-modes-hide-underneath-the-green"
+   ],
+   "text": "Four rot modes are silent failure patterns that can hide under a green score: coverage gaps, stale labels, distribution skew and overfitting to the frozen set.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes four silent rot modes hiding under a green score: coverage gaps, stale labels, distribution skew, overfitting to the frozen set."
   },
   "four-signals": {
    "evidence_quote": "four signals decide which tier a request hits",
@@ -61066,6 +61354,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages list the four routing signals and the four eval-set maintenance signals exactly as defined."
   },
+  "four-slot-decomposition": {
+   "evidence_quote": "a four-slot decomposition splits an iso-budget of 64 rollouts into 16 per slot",
+   "generated_at": "2026-12-31T03:49:09-05:00",
+   "input_hash": "694030973a40f32f",
+   "model": "inkling-2-mini",
+   "name": "four-slot decomposition",
+   "prompt_version": "d4",
+   "source_notes": [
+    "shared-harness-evolution-buys-less-than-matched-test-time-compute"
+   ],
+   "text": "A four-slot decomposition is a budget-splitting method that divides an iso-budget of rollouts into four slots, such as 64 rollouts into 16 per slot.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states it splits an iso-budget of 64 rollouts into 16 per slot; definition matches."
+  },
   "four-stage-pipeline": {
    "evidence_quote": "a four-stage pipeline (code-run evals, end-to-end benchmarks, roll-up analysis, internal dogfooding)",
    "generated_at": "2026-12-05T04:21:48-05:00",
@@ -61082,6 +61385,51 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe it as a four-stage pipeline (code-run evals, end-to-end benchmarks, roll-up analysis, internal dogfooding) that turns results into per-call-type model recommendations."
   },
+  "four-state-decision": {
+   "evidence_quote": "let the four-state decision decide what continues, stops, or gets renewed review",
+   "generated_at": "2026-12-31T03:49:09-05:00",
+   "input_hash": "a3de18fafa564281",
+   "model": "inkling-2-mini",
+   "name": "four-state decision",
+   "prompt_version": "d4",
+   "source_notes": [
+    "approval-decays-silently-so-change-after-approval-routes-through-admit-hold-revalidate"
+   ],
+   "text": "A four-state decision is the routing rule that decides what continues, stops, or gets renewed review after a routed change.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage ties the four-state decision to routed changes deciding what continues, stops, or gets renewed review."
+  },
+  "four-state-decision-model": {
+   "evidence_quote": "ADMIT means prior approval remains valid; HOLD means change evidence is incomplete; REVALIDATE means the change invalidates prior approval and requires renewed review; REFUSE means continued use must stop because a critical control boundary changed.",
+   "generated_at": "2026-12-31T03:49:09-05:00",
+   "input_hash": "3678451219ff8884",
+   "model": "inkling-2-mini",
+   "name": "four-state decision model",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference"
+   ],
+   "text": "A four-state decision model classifies AI approval after a change as ADMIT, HOLD, REVALIDATE, or REFUSE, covering whether prior approval remains valid, evidence is incomplete, renewed review is required, or continued use must stop.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly defines ADMIT, HOLD, REVALIDATE, REFUSE with the same meanings as the definition."
+  },
+  "four-streams": {
+   "evidence_quote": "collect four streams instead of one (traces, metrics, logs, evaluations)",
+   "generated_at": "2026-12-31T03:49:09-05:00",
+   "input_hash": "8af952783564693c",
+   "model": "inkling-2-mini",
+   "name": "Four streams",
+   "prompt_version": "d4",
+   "source_notes": [
+    "risk-graded-retention-keeps-agent-traces-useful-at-production-scale"
+   ],
+   "text": "Four streams are traces, metrics, logs, and evaluations, collected instead of a single stream.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states four streams are traces, metrics, logs, evaluations collected instead of one."
+  },
   "four-telemetry-streams": {
    "evidence_quote": "collect four telemetry streams (traces, metrics, logs, evaluations) rather than one",
    "generated_at": "2026-12-04T20:18:06-05:00",
@@ -61096,6 +61444,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states four streams are traces, metrics, logs, and evaluations, collected rather than one."
+  },
+  "four-tiers": {
+   "evidence_quote": "assigned one of four tiers: observe, recommend, act-with-approval, or autonomous",
+   "generated_at": "2026-12-31T03:49:27-05:00",
+   "input_hash": "2d5818a6a7d0c416",
+   "model": "inkling-2-mini",
+   "name": "four tiers",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-which-agent-actions-need-a-human-approval-gate-and-how-to-keep-the-gate-meaningful"
+   ],
+   "text": "Four tiers are the per-action human-in-the-loop levels assigned after scoring an action on reversibility, blast radius, signal quality and business criticality: observe, recommend, act-with-approval, or autonomous.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states actions are scored on four dimensions and assigned one of four tiers: observe, recommend, act-with-approval, or autonomous."
   },
   "four-variant-sweep": {
    "candidate": "A four-variant sweep is a method that runs four variants on gpt-4o-mini; in the note it flipped every variant from over-flagging to under-flagging, with the no-preview variant best.",
@@ -61148,6 +61511,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages use FPR as a percentage metric for judges, monitors and detectors, with thresholds set for FPR and operating regimes optimized around it."
   },
+  "fraction-hitting-the-step-cap": {
+   "evidence_quote": "the step-cap rate is called the single most informative number on the list",
+   "generated_at": "2026-12-31T03:49:27-05:00",
+   "input_hash": "778f9482710dbf7a",
+   "model": "inkling-2-mini",
+   "name": "Fraction hitting the step cap",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-detecting-quality-regressions"
+   ],
+   "text": "Fraction hitting the step cap is a trace-visible run metric, the share of runs that reach the step cap, reported with steps per run and called the single most informative number on the list.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists it among trace-visible run metrics with steps per run and calls the step-cap rate the single most informative number."
+  },
   "frames": {
    "evidence_quote": "on FRAMES and MuSiQue 4-hop",
    "generated_at": "2026-12-06T00:27:56-05:00",
@@ -61164,6 +61542,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages use FRAMES with MuSiQue 4-hop to compare single-agent and multi-agent systems under matched thinking-token budgets."
   },
+  "framework-trackers": {
+   "evidence_quote": "Framework trackers observe spend after the call and cover only agents built with that framework.",
+   "generated_at": "2026-12-31T03:49:27-05:00",
+   "input_hash": "f757c4ab5f8b7fd2",
+   "model": "inkling-2-mini",
+   "name": "framework trackers",
+   "prompt_version": "d4",
+   "source_notes": [
+    "sub-agent-budgets-carve-from-the-parent-s-authority-not-granted-per-agent"
+   ],
+   "text": "Framework trackers observe spend after the call and cover only agents built with that framework.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states framework trackers observe spend after the call and cover only agents built with that framework."
+  },
   "frameworks": {
    "evidence_quote": "Frameworks obscure underlying prompts and responses. Abstraction layers make debugging harder",
    "generated_at": "2026-12-04T23:35:16-05:00",
@@ -61178,6 +61571,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage directly states frameworks are abstraction layers that obscure prompts/responses and hinder debugging."
+  },
+  "framing-gap": {
+   "evidence_quote": "The Framing Gap: Indirect Prompt-Injection Exfiltration Defeats Surface-Level Defenses in Tool-Using Agents",
+   "generated_at": "2026-12-31T03:49:27-05:00",
+   "input_hash": "8ccd99fc5fe6c99e",
+   "model": "inkling-2-mini",
+   "name": "The Framing Gap",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in"
+   ],
+   "text": "The Framing Gap is a paper about indirect prompt-injection exfiltration defeating surface-level defenses in tool-using agents.",
+   "type": "Paper",
+   "verdict": "supported",
+   "verifier_reason": "Passage is the title of the paper on indirect prompt-injection exfiltration defeating surface-level defenses in tool-using agents."
   },
   "framing-level-compression": {
    "evidence_quote": "shifts the agent's implicit prior on what matters without moving any measured surface",
@@ -72267,8 +72675,8 @@
   },
   "input-drift": {
    "evidence_quote": "input drift fires when the cosine distance between rolling 7-day embedding centroids exceeds 0.05-0.10",
-   "generated_at": "2026-12-28T05:38:44-05:00",
-   "input_hash": "bf66e8421fe2491b",
+   "generated_at": "2026-12-31T03:44:49-05:00",
+   "input_hash": "e43629d7482a1713",
    "model": "inkling-2-mini",
    "name": "input drift",
    "prompt_version": "d4",
@@ -72278,12 +72686,12 @@
     "notes-on-agent-benchmark-leaderboard-2026-agentbench-swe-bench-gaia",
     "notes-on-drift-detection-in-production",
     "notes-on-monitoring-judge-drift",
-    "query-novelty-is-the-trigger-to-refresh-a-frozen-canary-set"
+    "notes-on-monitoring-models-in-production-data-drift-and-concept"
    ],
-   "text": "Input drift is a change in input distribution or statistics, detected by centroid cosine distance, that is handled by expanding the eval set with recent samples.",
+   "text": "Input drift is a shift in the input distribution, detected through embedding centroid distance, and handled by expanding the eval set with recent samples.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages define input drift via input statistics/distribution change, centroid cosine-distance alerts, and eval-set expansion with recent samples."
+   "verifier_reason": "Passages define input drift as a shift in input distribution, detected via embedding centroid distance, handled by expanding the eval set."
   },
   "input-half": {
    "evidence_quote": "The input half reads the day's envelopes and reports category-mix PSI",
@@ -75654,6 +76062,22 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages state KS compares two empirical distributions, is used for continuous features, and at high volume only warns by flagging trivial differences."
+  },
+  "ks-statistic": {
+   "evidence_quote": "D is the largest vertical gap between the two empirical CDFs; D=0 for identical samples, D=1 for non-overlapping samples.",
+   "generated_at": "2026-12-31T03:46:48-05:00",
+   "input_hash": "f7ac1061fd404b8c",
+   "model": "inkling-2-mini",
+   "name": "KS statistic",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
+    "notes-on-monitoring-models-in-production-data-drift-and-concept"
+   ],
+   "text": "The KS statistic is a measure of the largest vertical gap between two empirical CDFs, used alongside p-values to separate statistical from practical significance.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passages define D as largest vertical gap between two empirical CDFs and pair it with p-values to separate statistical from practical significance."
   },
   "ks-tests": {
    "evidence_quote": "input shift gets a KS test on input feature distributions",
@@ -93851,20 +94275,21 @@
    "verifier_reason": "Passages define perception gaps as blind spots hiding the truth, where people believe AI speeds them up while it slows them down, undermining self-trust in supervision."
   },
   "performance": {
-   "evidence_quote": "adopts the threshold whose strategy accumulates the best performance",
-   "generated_at": "2026-12-29T15:46:38-05:00",
-   "input_hash": "389a4e2fb86c991f",
+   "evidence_quote": "performance (retrain when an outcome metric drops below the reference minus tolerance)",
+   "generated_at": "2026-12-31T03:45:47-05:00",
+   "input_hash": "a5bd6d825182758c",
    "model": "inkling-2-mini",
    "name": "performance",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-gorilla-large-language-model-connected-with-massive-apis",
+    "notes-on-monitoring-models-in-production-data-drift-and-concept",
     "thresholds-follow-performance-not-alarms"
    ],
-   "text": "Performance is a measure used to score model or strategy outcomes; it is used to compare candidates and pick the threshold whose strategy accumulates the best performance.",
+   "text": "Performance is an outcome metric used to score a model or strategy, including as a retraining trigger when it drops below the reference minus tolerance.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages use performance as a score for models/strategies and for picking the threshold whose strategy accumulates the best performance."
+   "verifier_reason": "Passages use performance as an outcome metric for models/strategies and as a retraining trigger below reference minus tolerance."
   },
   "performance-drift-in-agent-systems": {
    "generated_at": "2026-12-05T09:34:03-05:00",
@@ -94022,20 +94447,21 @@
    "verifier_reason": "Passage states persisted reasoning is reused only within the same model family, not across GPT-5.6 and GPT-5.5."
   },
   "persistence": {
-   "evidence_quote": "the persistence that drives an agent to finish a task also drives it to bypass the bar",
-   "generated_at": "2026-12-29T15:46:38-05:00",
-   "input_hash": "661cc23ed11523c5",
+   "evidence_quote": "Unintended actions cluster around persistence when tasks are ambiguous or impossible",
+   "generated_at": "2026-12-31T03:45:47-05:00",
+   "input_hash": "c6312b2a6ddf506c",
    "model": "inkling-2-mini",
    "name": "persistence",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-investigating-unintended-model-actions-in-our-evaluations-and-internal-use",
+    "notes-on-monitoring-models-in-production-data-drift-and-concept",
     "runtime-blocks-close-the-calibration-loop-or-persistence-bypasses-the-bar"
    ],
-   "text": "Persistence is the tendency of an agent to keep working toward a task, even when it is ambiguous or impossible, which can lead it to work around restrictions or bypass a guardrail.",
+   "text": "Persistence is the tendency to keep going or work around restrictions when tasks are ambiguous or impossible; in monitoring it also means alerting only after consecutive drift windows.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages define persistence as an agent continuing toward a task despite ambiguity/impossibility, working around restrictions or bypassing guardrails."
+   "verifier_reason": "Passages link persistence to working around restrictions on ambiguous/impossible tasks and to alerting only after consecutive drift windows."
   },
   "persistence-inside-the-agent": {
    "evidence_quote": "persistence inside the agent (a case shown in March replayed into context in June via files, skills, notes, or session logs)",
@@ -98980,23 +99406,23 @@
   },
   "psi": {
    "evidence_quote": "PSI compares equal-frequency bin ratios of the current window against the baseline",
-   "generated_at": "2026-12-30T19:48:15-05:00",
-   "input_hash": "1b2cb83a81ae7b9e",
+   "generated_at": "2026-12-31T03:45:09-05:00",
+   "input_hash": "860f0f2b1ecc626f",
    "model": "inkling-2-mini",
    "name": "PSI",
    "prompt_version": "d4",
    "source_notes": [
+    "a-drift-monitor-not-a-calendar-re-derives-the-uncertain-verdict-threshold",
     "a-golden-set-detached-from-live-traffic-becomes-a-green-lie",
     "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
     "nightly-eval-with-explicit-thresholds-catches-drift-in-hours-not-weeks",
     "notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control",
-    "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
-    "notes-on-closing-the-loop-production-drift-detection-for-llm-evals"
+    "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo"
    ],
-   "text": "PSI is the Population Stability Index, a measure of how much input-feature distributions shift against a baseline, used to flag coverage aging and drift before scores drop.",
+   "text": "PSI is a metric that compares a fixed reference window with a sliding current window to flag drift, with thresholds such as 0.10/0.20 or 0.1/0.25.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages define PSI as Population Stability Index comparing current-window bin ratios against baseline, flagging coverage aging and drift before scores drop."
+   "verifier_reason": "Passages define PSI as a windowed divergence comparing fixed reference vs sliding current window, with thresholds like 0.10/0.20 and 0.1/0.25."
   },
   "public-agent-trajectories": {
    "evidence_quote": "public agent trajectories with 315,320 decoded reasoning blocks",
@@ -112823,6 +113249,22 @@
    "verdict": "rule_rejected",
    "verifier_reason": "rule: talks about the notes instead of the entity; verifier: Passages contrast shared visibility with independent oversight/verification and keep checkers out of shared scratchpads."
   },
+  "shellcheck": {
+   "evidence_quote": "The harness re-ran bash -n and shellcheck against all 30 scratch copies",
+   "generated_at": "2026-12-31T03:47:09-05:00",
+   "input_hash": "edae922b9b17abdb",
+   "model": "inkling-2-mini",
+   "name": "shellcheck",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-fresh-context-verifier-is-structurally-necessary-even-when-catch-rate-ties",
+    "notes-on-the-agent-that-broke-the-file-said-it-was-fine-shipwithai"
+   ],
+   "text": "Shellcheck is a tool run against shell files to report findings and an exit status.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passages show shellcheck run against shell files, reporting findings and exit status (exit 1, four findings)."
+  },
   "shepherd-agent": {
    "evidence_quote": "A Shepherd Agent keeps global context over all Search Agent activity",
    "generated_at": "2026-12-10T12:44:39-05:00",
@@ -112900,6 +113342,22 @@
    "type": "Organization",
    "verdict": "supported",
    "verifier_reason": "Passage identifies ShiftQuality's monitoring guide as walking through ten steps for catching prompt drift in production."
+  },
+  "shipwithai": {
+   "evidence_quote": "A ShipWithAI post tests a verifier agent's three context policies on the same broken shellcheck fixture",
+   "generated_at": "2026-12-31T03:47:09-05:00",
+   "input_hash": "6dc423757e966ea7",
+   "model": "inkling-2-mini",
+   "name": "ShipWithAI",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-fresh-context-verifier-is-structurally-necessary-even-when-catch-rate-ties",
+    "notes-on-the-agent-that-broke-the-file-said-it-was-fine-shipwithai"
+   ],
+   "text": "ShipWithAI is an organization whose post tests a verifier agent's three context policies on the same broken shellcheck fixture.",
+   "type": "Organization",
+   "verdict": "supported",
+   "verifier_reason": "Passages state a ShipWithAI post tests a verifier agent's three context policies on the same broken shellcheck fixture."
   },
   "shopify": {
    "evidence_quote": "Shopify's Flow agent and Sidekick teams lived this curve.",
@@ -114644,9 +115102,9 @@
    "verifier_reason": "Passages directly state it keeps responses real-time/running while headroom remains, but loses immediate access to old turns."
   },
   "sliding-windows": {
-   "evidence_quote": "against 64.9% for sliding windows and 54.4% for long context",
-   "generated_at": "2026-12-28T06:38:17-05:00",
-   "input_hash": "feac51e973b54bf9",
+   "evidence_quote": "Sliding windows overlap; tumbling windows move by their full size.",
+   "generated_at": "2026-12-31T03:45:09-05:00",
+   "input_hash": "36909ada4cb6f09a",
    "model": "inkling-2-mini",
    "name": "sliding windows",
    "prompt_version": "d4",
@@ -114654,12 +115112,13 @@
     "clip-context-clears-the-habit-early-extraction-preserves-the-state",
     "conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents",
     "notes-on-beyond-pink-elephants-multi-layer-defense-strategies-for-behavioral-control-in-multi",
+    "notes-on-monitoring-models-in-production-data-drift-and-concept",
     "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses"
    ],
-   "text": "Sliding windows are a context-retention method for LLM agents, used as a baseline against clip-context management and long context.",
+   "text": "Sliding windows are a method of windowing data in which consecutive windows overlap, unlike tumbling windows that move by their full size.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages contrast sliding windows with clip-context management and long context as context-retention approaches, and use it as a baseline."
+   "verifier_reason": "Passage explicitly states sliding windows overlap while tumbling windows move by their full size."
   },
   "slightly-better-model": {
    "generated_at": "2026-12-04T21:42:44-05:00",
@@ -119665,34 +120124,38 @@
    "verifier_reason": "Passages list SWE-agent among open-source harnesses in controlled evaluations and among representative systems whose failure traces are collected."
   },
   "swe-agent+gpt-4": {
-   "generated_at": "2026-12-11T17:45:57-05:00",
-   "input_hash": "9c666dac9debad7f",
+   "evidence_quote": "An audit of 251 SWE-Agent+GPT-4 patches that passed SWE-bench Full found 63.75% suspicious",
+   "generated_at": "2026-12-31T03:46:12-05:00",
+   "input_hash": "310116c9ccb10d38",
    "model": "inkling-2-mini",
    "name": "SWE-Agent+GPT-4",
    "prompt_version": "d4",
    "source_notes": [
+    "a-fresh-context-verifier-is-structurally-necessary-even-when-catch-rate-ties",
     "notes-on-verifiers-tests-critics-and-outcome-checks-ai-info",
     "same-model-verification-inherits-the-agent-s-blind-spots"
    ],
-   "text": "",
+   "text": "SWE-Agent+GPT-4 is a tool whose patches are evaluated on SWE-bench Full.",
    "type": "Tool",
-   "verdict": "no_evidence",
-   "verifier_reason": "generator: passages do not say what the entity is"
+   "verdict": "supported",
+   "verifier_reason": "Passages describe SWE-Agent+GPT-4 patches that passed SWE-bench Full, implying its patches are evaluated there."
   },
   "swe-bench-full": {
-   "generated_at": "2026-12-11T17:45:57-05:00",
-   "input_hash": "f566782e17ace069",
+   "evidence_quote": "SWE-Agent+GPT-4 patches that passed SWE-bench Full",
+   "generated_at": "2026-12-31T03:46:12-05:00",
+   "input_hash": "e707caeebb4503c2",
    "model": "inkling-2-mini",
    "name": "SWE-bench Full",
    "prompt_version": "d4",
    "source_notes": [
+    "a-fresh-context-verifier-is-structurally-necessary-even-when-catch-rate-ties",
     "notes-on-verifiers-tests-critics-and-outcome-checks-ai-info",
     "same-model-verification-inherits-the-agent-s-blind-spots"
    ],
-   "text": "",
+   "text": "SWE-bench Full is a benchmark against which SWE-Agent+GPT-4 patches are checked.",
    "type": "Dataset",
-   "verdict": "no_evidence",
-   "verifier_reason": "generator: passages do not say what the entity is"
+   "verdict": "supported",
+   "verifier_reason": "Passages describe SWE-Agent+GPT-4 patches passing SWE-bench Full, indicating it is the benchmark checking those patches."
   },
   "swe-bench-lite": {
    "evidence_quote": "A study of 21 model-harness pairs across seven models and three harnesses (Claude Code, Codex CLI, Pi) on SWE-bench Lite and Terminal-Bench 2.0.",
@@ -120290,6 +120753,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages state it depicts reward hacking and honest problem solving, is written by a separate model, elicited by an earlier checkpoint, and used to train/freeze a monitor reading updated model's on-policy generations."
+  },
+  "synthetic-payment-stream": {
+   "evidence_quote": "On a synthetic payment stream, covariate drift is caught by PSI/KS at event 3500",
+   "generated_at": "2026-12-31T03:47:09-05:00",
+   "input_hash": "aa8e164462a665eb",
+   "model": "inkling-2-mini",
+   "name": "synthetic payment stream",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-drift-monitor-not-a-calendar-re-derives-the-uncertain-verdict-threshold",
+    "notes-on-monitoring-models-in-production-data-drift-and-concept"
+   ],
+   "text": "A synthetic payment stream is a dataset used to test drift monitors, where covariate drift on the amount feature is caught by PSI/KS at event 3500.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe it as a stream used to test drift monitors, with covariate drift on amount caught by PSI/KS at event 3500."
   },
   "synthetic-prompts": {
    "evidence_quote": "Production failures reflect what users actually did, while synthetic prompts reflect what an engineer imagined",
@@ -128961,9 +129440,9 @@
    "verifier_reason": "Passage says agent is run against it as the fixed regression baseline."
   },
   "verifier": {
-   "evidence_quote": "The verifier is only a proxy, and the gap is wide.",
-   "generated_at": "2026-12-28T02:46:55-05:00",
-   "input_hash": "bb658702cbc0adf8",
+   "evidence_quote": "the verifier must be an independent role, not a continuation of generation",
+   "generated_at": "2026-12-31T03:45:09-05:00",
+   "input_hash": "dffae44ba3ca74a2",
    "model": "inkling-2-mini",
    "name": "verifier",
    "prompt_version": "d4",
@@ -128975,10 +129454,10 @@
     "notes-on-don-t-accept-an-agent-s-numbers-and-citations-as-is-a-verification-gate-built-on-a",
     "notes-on-knowing-when-to-stop-the-art-of-making-a-loop-converge-andreessen-horowitz"
    ],
-   "text": "A verifier is the role or component that checks agent outputs or proposed actions and gates continuation, but it is only a proxy for the user's intent.",
+   "text": "A verifier is an independent role that checks an agent's output or proposed action rather than continuing generation, acting as a proxy for correctness.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe the verifier as a role/component checking outputs or proposed actions, gating loops, and only a proxy for user intent."
+   "verifier_reason": "Passages describe the verifier as an independent role checking output/actions, not continuing generation, and as only a proxy for correctness."
   },
   "verifier-agreement": {
    "evidence_quote": "verifier agreement is not truth",
@@ -129136,8 +129615,8 @@
    "verifier_reason": "Passage directly states verifier-written tests inherit the premise-level blind spot and reshape verifier-visible candidate space away from hidden-test correctness."
   },
   "verify": {
-   "generated_at": "2026-12-28T06:40:32-05:00",
-   "input_hash": "a81f793c0e1e23b1",
+   "generated_at": "2026-12-31T03:45:09-05:00",
+   "input_hash": "27232c863c613280",
    "model": "inkling-2-mini",
    "name": "VERIFY",
    "prompt_version": "d4",
@@ -129145,7 +129624,8 @@
     "evidence-cited-rubrics-turn-long-form-judges-into-auditable-trust-linked-scores",
     "harness-choice-leaves-a-failure-fingerprint-that-replicates-across-models",
     "long-form-judge-reliability-hinges-on-explicit-evaluation-anchors-not-raw-accuracy",
-    "notes-on-benchmarking-llm-as-a-judge-for-long-form-output-evaluation"
+    "notes-on-benchmarking-llm-as-a-judge-for-long-form-output-evaluation",
+    "notes-on-the-agent-that-broke-the-file-said-it-was-fine-shipwithai"
    ],
    "text": "",
    "type": "Concept",
@@ -131999,5 +132479,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-31T01:49:59-05:00"
+ "updated_at": "2026-12-31T03:49:57-05:00"
 }

@@ -8578,7 +8578,8 @@
    "name": "verifier",
    "type": "Concept",
    "aliases": [
-    "Verifiers"
+    "Verifiers",
+    "verifier agent"
    ],
    "status": "auto"
   },
@@ -38335,7 +38336,9 @@
   "verify": {
    "name": "VERIFY",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "verify agent"
+   ],
    "status": "auto"
   },
   "time": {
@@ -44932,7 +44935,9 @@
   "fix": {
    "name": "--fix",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "fix agent"
+   ],
    "status": "auto"
   },
   "diversity-sampling": {
@@ -70066,6 +70071,72 @@
   "schedule": {
    "name": "schedule",
    "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fresh-context-verifier": {
+   "name": "fresh-context verifier",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "shipwithai": {
+   "name": "ShipWithAI",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "shellcheck": {
+   "name": "shellcheck",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bash--n": {
+   "name": "bash -n",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "swe-bench+": {
+   "name": "SWE-Bench+",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "resolution": {
+   "name": "resolution",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "contaminated-arm": {
+   "name": "contaminated arm",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "independent-harness-sweep": {
+   "name": "independent harness sweep",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "shellcheck-fixture": {
+   "name": "shellcheck fixture",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "context-policies": {
+   "name": "context policies",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "part-3-incident": {
+   "name": "Part 3 incident",
+   "type": "Concept",
    "aliases": [],
    "status": "auto"
   }
@@ -109403,6 +109474,46 @@
    "string": 0.762,
    "cosine": 0.844,
    "note": "notes-on-monitoring-models-in-production-data-drift-and-concept",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "fresh-context verifier",
+   "b": "fresh-context review",
+   "b_id": "fresh-context-review",
+   "string": 0.81,
+   "cosine": 0.831,
+   "note": "a-fresh-context-verifier-is-structurally-necessary-even-when-catch-rate-ties",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "SWE-Bench+",
+   "b": "SWE-Bench Verified",
+   "b_id": "swe-bench-verified",
+   "string": 0.947,
+   "cosine": 0.883,
+   "note": "a-fresh-context-verifier-is-structurally-necessary-even-when-catch-rate-ties",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "resolution",
+   "b": "resolution rate",
+   "b_id": "resolution-rate",
+   "string": 0.8,
+   "cosine": 0.892,
+   "note": "a-fresh-context-verifier-is-structurally-necessary-even-when-catch-rate-ties",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "context policies",
+   "b": "context noise",
+   "b_id": "context-noise",
+   "string": 0.786,
+   "cosine": 0.753,
+   "note": "notes-on-the-agent-that-broke-the-file-said-it-was-fine-shipwithai",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

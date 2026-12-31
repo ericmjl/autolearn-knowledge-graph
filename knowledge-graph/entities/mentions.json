@@ -1581,7 +1581,7 @@
   "type": "Concept",
   "quote": "An uncertain-verdict threshold stays honest only when a drift monitor re-derives it",
   "id": "uncertain-verdict-threshold",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-drift-monitor-not-a-calendar-re-derives-the-uncertain-verdict-threshold",
@@ -1590,7 +1590,7 @@
   "type": "Concept",
   "quote": "An uncertain-verdict threshold stays honest only when a drift monitor re-derives it",
   "id": "drift-monitor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-drift-monitor-not-a-calendar-re-derives-the-uncertain-verdict-threshold",
@@ -1644,7 +1644,7 @@
   "type": "Concept",
   "quote": "the accuracy monitor catches the fall, from 0.946 to between 0.76 and 0.79",
   "id": "accuracy-monitor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-drift-monitor-not-a-calendar-re-derives-the-uncertain-verdict-threshold",
@@ -1653,7 +1653,7 @@
   "type": "Dataset",
   "quote": "On a synthetic payment stream, covariate drift on the amount feature fired the PSI and KS alerts",
   "id": "synthetic-payment-stream",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-drift-monitor-not-a-calendar-re-derives-the-uncertain-verdict-threshold",
@@ -1662,7 +1662,7 @@
   "type": "Concept",
   "quote": "the alert policy that makes the re-derivation cheap applies four rules",
   "id": "alert-policy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-failure-mode-taxonomy-is-a-living-threat-modeling-tool-not-a-static-checklist",
@@ -2140,6 +2140,105 @@
   "quote": "send a low-readout run to an independent re-score and pass^k before treating it as controlled",
   "id": "low-readout-run",
   "how": "alias"
+ },
+ {
+  "note": "a-fresh-context-verifier-is-structurally-necessary-even-when-catch-rate-ties",
+  "kind": "evergreen",
+  "surface": "fresh-context verifier",
+  "type": "Concept",
+  "quote": "A fresh-context verifier is structurally necessary even when measured catch rate ties across context policies.",
+  "id": "fresh-context-verifier",
+  "how": "new"
+ },
+ {
+  "note": "a-fresh-context-verifier-is-structurally-necessary-even-when-catch-rate-ties",
+  "kind": "evergreen",
+  "surface": "ShipWithAI",
+  "type": "Organization",
+  "quote": "In the ShipWithAI source, the identical broken fixture produced 10/10 catches across self-report, contaminated, and fresh context",
+  "id": "shipwithai",
+  "how": "new"
+ },
+ {
+  "note": "a-fresh-context-verifier-is-structurally-necessary-even-when-catch-rate-ties",
+  "kind": "evergreen",
+  "surface": "shellcheck",
+  "type": "Tool",
+  "quote": "forced to run shellcheck itself and report that run's actual output",
+  "id": "shellcheck",
+  "how": "new"
+ },
+ {
+  "note": "a-fresh-context-verifier-is-structurally-necessary-even-when-catch-rate-ties",
+  "kind": "evergreen",
+  "surface": "bash -n",
+  "type": "Tool",
+  "quote": "An independent harness sweep confirmed bash -n exit 2 and shellcheck exit 1 on all 30 scratch copies",
+  "id": "bash--n",
+  "how": "new"
+ },
+ {
+  "note": "a-fresh-context-verifier-is-structurally-necessary-even-when-catch-rate-ties",
+  "kind": "evergreen",
+  "surface": "SWE-bench Full",
+  "type": "Dataset",
+  "quote": "human audit flagged 63.75% of SWE-Agent+GPT-4 patches that passed SWE-bench Full as suspicious",
+  "id": "swe-bench-full",
+  "how": "alias"
+ },
+ {
+  "note": "a-fresh-context-verifier-is-structurally-necessary-even-when-catch-rate-ties",
+  "kind": "evergreen",
+  "surface": "SWE-Bench+",
+  "type": "Dataset",
+  "quote": "resolution fell from 12.47% to 3.97% and 0.55% on leakage-free SWE-Bench+",
+  "id": "swe-bench+",
+  "how": "new"
+ },
+ {
+  "note": "a-fresh-context-verifier-is-structurally-necessary-even-when-catch-rate-ties",
+  "kind": "evergreen",
+  "surface": "SWE-Agent+GPT-4",
+  "type": "Tool",
+  "quote": "human audit flagged 63.75% of SWE-Agent+GPT-4 patches that passed SWE-bench Full as suspicious",
+  "id": "swe-agent+gpt-4",
+  "how": "alias"
+ },
+ {
+  "note": "a-fresh-context-verifier-is-structurally-necessary-even-when-catch-rate-ties",
+  "kind": "evergreen",
+  "surface": "catch rate",
+  "type": "Metric",
+  "quote": "A fresh-context verifier is structurally necessary even when measured catch rate ties across context policies.",
+  "id": "catch-rates",
+  "how": "alias"
+ },
+ {
+  "note": "a-fresh-context-verifier-is-structurally-necessary-even-when-catch-rate-ties",
+  "kind": "evergreen",
+  "surface": "resolution",
+  "type": "Metric",
+  "quote": "resolution fell from 12.47% to 3.97% and 0.55% on leakage-free SWE-Bench+",
+  "id": "resolution",
+  "how": "new"
+ },
+ {
+  "note": "a-fresh-context-verifier-is-structurally-necessary-even-when-catch-rate-ties",
+  "kind": "evergreen",
+  "surface": "contaminated arm",
+  "type": "Concept",
+  "quote": "the contaminated arm handed a false file-is-clean claim still caught the break 10/10",
+  "id": "contaminated-arm",
+  "how": "new"
+ },
+ {
+  "note": "a-fresh-context-verifier-is-structurally-necessary-even-when-catch-rate-ties",
+  "kind": "evergreen",
+  "surface": "independent harness sweep",
+  "type": "Method",
+  "quote": "An independent harness sweep confirmed bash -n exit 2 and shellcheck exit 1 on all 30 scratch copies",
+  "id": "independent-harness-sweep",
+  "how": "new"
  },
  {
   "note": "a-frozen-canary-settles-model-drift-apart-from-input-drift-in-minutes",
@@ -106854,7 +106953,7 @@
   "type": "Concept",
   "quote": "Monitoring Models in Production — Data Drift and Concept…",
   "id": "monitoring-models-in-production",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitoring-models-in-production-data-drift-and-concept",
@@ -106863,7 +106962,7 @@
   "type": "Paper",
   "quote": "Monitoring Models in Production, Data Drift and Concept Drift lays out a four-layer monitoring stack for a live model",
   "id": "monitoring-models-in-production-data-drift-and-concept-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitoring-models-in-production-data-drift-and-concept",
@@ -106872,7 +106971,7 @@
   "type": "Concept",
   "quote": "lays out a four-layer monitoring stack for a live model",
   "id": "four-layer-monitoring-stack",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitoring-models-in-production-data-drift-and-concept",
@@ -106899,7 +106998,7 @@
   "type": "Metric",
   "quote": "covariate drift is caught by PSI/KS at event 3500",
   "id": "psi-ks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitoring-models-in-production-data-drift-and-concept",
@@ -106908,7 +107007,7 @@
   "type": "Method",
   "quote": "The source builds PSI, the two-sample KS statistic, and a chi-square test from scratch",
   "id": "chi-square-test",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitoring-models-in-production-data-drift-and-concept",
@@ -106926,7 +107025,7 @@
   "type": "Method",
   "quote": "defines an alert policy that uses Bonferroni-corrected thresholds",
   "id": "bonferroni-corrected-thresholds",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitoring-models-in-production-data-drift-and-concept",
@@ -106944,7 +107043,7 @@
   "type": "Concept",
   "quote": "only revealed by the outcome monitor",
   "id": "outcome-monitor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitoring-models-in-production-data-drift-and-concept",
@@ -106953,7 +107052,7 @@
   "type": "Concept",
   "quote": "Three drift kinds map to the joint distribution.",
   "id": "drift-kinds",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitoring-models-in-production-data-drift-and-concept",
@@ -106962,7 +107061,7 @@
   "type": "Concept",
   "quote": "prior drift changes P(y)",
   "id": "prior-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitoring-models-in-production-data-drift-and-concept",
@@ -106980,7 +107079,7 @@
   "type": "Method",
   "quote": "Sliding windows overlap; tumbling windows move by their full size.",
   "id": "tumbling-windows",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitoring-models-in-production-data-drift-and-concept",
@@ -107007,7 +107106,7 @@
   "type": "Metric",
   "quote": "require an effect size (PSI/D/Cramér's V above threshold)",
   "id": "cramér-s-v",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitoring-models-in-production-data-drift-and-concept",
@@ -107043,7 +107142,7 @@
   "type": "Tool",
   "quote": "NannyML's CBPE estimates performance before labels arrive",
   "id": "nannyml",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitoring-models-in-production-data-drift-and-concept",
@@ -107052,7 +107151,7 @@
   "type": "Method",
   "quote": "NannyML's CBPE estimates performance before labels arrive",
   "id": "cbpe",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitoring-models-in-production-data-drift-and-concept",
@@ -107061,7 +107160,7 @@
   "type": "Concept",
   "quote": "handles covariate shift only, not concept drift",
   "id": "covariate-shift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitoring-models-in-production-data-drift-and-concept",
@@ -107070,7 +107169,7 @@
   "type": "Method",
   "quote": "schedule (retrain weekly/monthly, ignores need)",
   "id": "schedule",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitoring-models-in-production-data-drift-and-concept",
@@ -128472,6 +128571,114 @@
   "type": "Tool",
   "quote": "The Agent Activity Log is an append-only record of activity captured by the Identity Broker, Access Engine, harness, Trust Ratchet state store, and network enforcement point",
   "id": "agent-activity-log",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-agent-that-broke-the-file-said-it-was-fine-shipwithai",
+  "kind": "source-note",
+  "surface": "ShipWithAI",
+  "type": "Organization",
+  "quote": "A ShipWithAI post tests a verifier agent's three context policies on the same broken shellcheck fixture",
+  "id": "shipwithai",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-agent-that-broke-the-file-said-it-was-fine-shipwithai",
+  "kind": "source-note",
+  "surface": "verifier agent",
+  "type": "Concept",
+  "quote": "A ShipWithAI post tests a verifier agent's three context policies on the same broken shellcheck fixture",
+  "id": "verifier",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-agent-that-broke-the-file-said-it-was-fine-shipwithai",
+  "kind": "source-note",
+  "surface": "shellcheck",
+  "type": "Tool",
+  "quote": "The harness re-ran bash -n and shellcheck against all 30 scratch copies",
+  "id": "shellcheck",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-agent-that-broke-the-file-said-it-was-fine-shipwithai",
+  "kind": "source-note",
+  "surface": "shellcheck fixture",
+  "type": "Concept",
+  "quote": "A ShipWithAI post tests a verifier agent's three context policies on the same broken shellcheck fixture",
+  "id": "shellcheck-fixture",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-agent-that-broke-the-file-said-it-was-fine-shipwithai",
+  "kind": "source-note",
+  "surface": "context policies",
+  "type": "Concept",
+  "quote": "Three context policies tie on catch rate.",
+  "id": "context-policies",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-agent-that-broke-the-file-said-it-was-fine-shipwithai",
+  "kind": "source-note",
+  "surface": "catch rate",
+  "type": "Metric",
+  "quote": "Three context policies tie on catch rate.",
+  "id": "catch-rates",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-agent-that-broke-the-file-said-it-was-fine-shipwithai",
+  "kind": "source-note",
+  "surface": "tokens",
+  "type": "Concept",
+  "quote": "Roughly 34,884 tokens per verify call in this run's fixture",
+  "id": "tokens",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-agent-that-broke-the-file-said-it-was-fine-shipwithai",
+  "kind": "source-note",
+  "surface": "Part 3 incident",
+  "type": "Concept",
+  "quote": "the Part 3 incident (a fix agent that self-reported success after breaking a file, caught by a fresh verify agent)",
+  "id": "part-3-incident",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-agent-that-broke-the-file-said-it-was-fine-shipwithai",
+  "kind": "source-note",
+  "surface": "fix agent",
+  "type": "Concept",
+  "quote": "a fix agent added a shellcheck directive inside a case branch",
+  "id": "fix",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-agent-that-broke-the-file-said-it-was-fine-shipwithai",
+  "kind": "source-note",
+  "surface": "verify agent",
+  "type": "Concept",
+  "quote": "a separate verify agent with no memory of the fix caught it",
+  "id": "verify",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-agent-that-broke-the-file-said-it-was-fine-shipwithai",
+  "kind": "source-note",
+  "surface": "harness",
+  "type": "Tool",
+  "quote": "The harness re-ran bash -n and shellcheck against all 30 scratch copies",
+  "id": "harness",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-agent-that-broke-the-file-said-it-was-fine-shipwithai",
+  "kind": "source-note",
+  "surface": "bash -n",
+  "type": "Tool",
+  "quote": "The harness re-ran bash -n and shellcheck against all 30 scratch copies",
+  "id": "bash--n",
   "how": "alias"
  },
  {

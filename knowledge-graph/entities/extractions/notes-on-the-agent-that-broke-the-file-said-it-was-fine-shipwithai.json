@@ -1,0 +1,166 @@
+{
+ "note": "notes-on-the-agent-that-broke-the-file-said-it-was-fine-shipwithai",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "55ff4f81bf417275",
+ "extracted_at": "2026-12-31T03:09:58-05:00",
+ "prompt_tokens": 1650,
+ "completion_tokens": 5603,
+ "reasoning_tokens": 4520,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 110.0,
+ "completion_tokens_all": 5603,
+ "entities": [
+  {
+   "name": "ShipWithAI",
+   "type": "Organization",
+   "quote": "A ShipWithAI post tests a verifier agent's three context policies on the same broken shellcheck fixture"
+  },
+  {
+   "name": "verifier agent",
+   "type": "Concept",
+   "quote": "A ShipWithAI post tests a verifier agent's three context policies on the same broken shellcheck fixture"
+  },
+  {
+   "name": "shellcheck",
+   "type": "Tool",
+   "quote": "The harness re-ran bash -n and shellcheck against all 30 scratch copies"
+  },
+  {
+   "name": "shellcheck fixture",
+   "type": "Concept",
+   "quote": "A ShipWithAI post tests a verifier agent's three context policies on the same broken shellcheck fixture"
+  },
+  {
+   "name": "context policies",
+   "type": "Concept",
+   "quote": "Three context policies tie on catch rate."
+  },
+  {
+   "name": "catch rate",
+   "type": "Metric",
+   "quote": "Three context policies tie on catch rate."
+  },
+  {
+   "name": "tokens",
+   "type": "Concept",
+   "quote": "Roughly 34,884 tokens per verify call in this run's fixture"
+  },
+  {
+   "name": "Part 3 incident",
+   "type": "Concept",
+   "quote": "the Part 3 incident (a fix agent that self-reported success after breaking a file, caught by a fresh verify agent)"
+  },
+  {
+   "name": "fix agent",
+   "type": "Concept",
+   "quote": "a fix agent added a shellcheck directive inside a case branch"
+  },
+  {
+   "name": "verify agent",
+   "type": "Concept",
+   "quote": "a separate verify agent with no memory of the fix caught it"
+  },
+  {
+   "name": "harness",
+   "type": "Tool",
+   "quote": "The harness re-ran bash -n and shellcheck against all 30 scratch copies"
+  },
+  {
+   "name": "bash -n",
+   "type": "Tool",
+   "quote": "The harness re-ran bash -n and shellcheck against all 30 scratch copies"
+  }
+ ],
+ "relations": [
+  {
+   "source": "context policies",
+   "relation": "measured_by",
+   "target": "catch rate",
+   "quote": "Three context policies tie on catch rate.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says policies tie on catch rate, i.e. scored by it."
+  },
+  {
+   "source": "harness",
+   "relation": "uses",
+   "target": "bash -n",
+   "quote": "The harness re-ran bash -n and shellcheck against all 30 scratch copies",
+   "verifier": "supported",
+   "verifier_reason": "Harness re-ran bash -n against scratch copies.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "harness",
+   "relation": "uses",
+   "target": "shellcheck",
+   "quote": "The harness re-ran bash -n and shellcheck against all 30 scratch copies",
+   "verifier": "supported",
+   "verifier_reason": "Harness re-ran shellcheck against scratch copies.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "fix agent",
+   "relation": "part_of",
+   "target": "Part 3 incident",
+   "quote": "the Part 3 incident (a fix agent that self-reported success after breaking a file, caught by a fresh verify agent)",
+   "verifier": "supported",
+   "verifier_reason": "Incident is defined as the fix agent breaking a file."
+  },
+  {
+   "source": "fix agent",
+   "relation": "contrasts_with",
+   "target": "verify agent",
+   "quote": "a fix agent added a shellcheck directive inside a case branch, the file stopped parsing, and it self-reported success anyway (before: 4, true 5 findings); a separate verify agent with no memory of the fix caught it (after: 4, exitCode: 1)",
+   "verifier": "supported",
+   "verifier_reason": "Fix agent self-reports success while separate verify agent catches it."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "verifier agent",
+    "relation": "evaluated_on",
+    "target": "shellcheck fixture",
+    "quote": "A ShipWithAI post tests a verifier agent's three context policies on the same broken shellcheck fixture"
+   },
+   "reason": "evaluated_on target is Concept"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [
+  {
+   "name": "tokens",
+   "from": "Metric",
+   "to": "Concept"
+  }
+ ],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "verify agent",
+   "relation": "part_of",
+   "target": "Part 3 incident",
+   "quote": "the Part 3 incident (a fix agent that self-reported success after breaking a file, caught by a fresh verify agent)",
+   "verifier": "co_mention",
+   "verifier_reason": "Verify agent is mentioned as catcher, not as component."
+  },
+  {
+   "source": "ShipWithAI",
+   "relation": "uses",
+   "target": "verifier agent",
+   "quote": "A ShipWithAI post tests a verifier agent's three context policies on the same broken shellcheck fixture",
+   "verifier": "co_mention",
+   "verifier_reason": "ShipWithAI post tests verifier agent; not uses it."
+  }
+ ]
+}

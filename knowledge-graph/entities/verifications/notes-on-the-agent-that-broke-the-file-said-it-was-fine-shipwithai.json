@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-the-agent-that-broke-the-file-said-it-was-fine-shipwithai",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1117,
+ "completion_tokens": 1443,
+ "reasoning_tokens": 1171,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 38.3,
+ "completion_tokens_all": 1443,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "context policies",
+   "relation": "measured_by",
+   "target": "catch rate",
+   "verdict": "supported",
+   "reason": "Quote says policies tie on catch rate, i.e. scored by it."
+  },
+  {
+   "id": 1,
+   "source": "harness",
+   "relation": "uses",
+   "target": "bash -n",
+   "verdict": "supported",
+   "reason": "Harness re-ran bash -n against scratch copies."
+  },
+  {
+   "id": 2,
+   "source": "harness",
+   "relation": "uses",
+   "target": "shellcheck",
+   "verdict": "supported",
+   "reason": "Harness re-ran shellcheck against scratch copies."
+  },
+  {
+   "id": 3,
+   "source": "fix agent",
+   "relation": "part_of",
+   "target": "Part 3 incident",
+   "verdict": "supported",
+   "reason": "Incident is defined as the fix agent breaking a file."
+  },
+  {
+   "id": 4,
+   "source": "verify agent",
+   "relation": "part_of",
+   "target": "Part 3 incident",
+   "verdict": "co_mention",
+   "reason": "Verify agent is mentioned as catcher, not as component."
+  },
+  {
+   "id": 5,
+   "source": "fix agent",
+   "relation": "contrasts_with",
+   "target": "verify agent",
+   "verdict": "supported",
+   "reason": "Fix agent self-reports success while separate verify agent catches it."
+  },
+  {
+   "id": 6,
+   "source": "ShipWithAI",
+   "relation": "uses",
+   "target": "verifier agent",
+   "verdict": "co_mention",
+   "reason": "ShipWithAI post tests verifier agent; not uses it."
+  }
+ ]
+}

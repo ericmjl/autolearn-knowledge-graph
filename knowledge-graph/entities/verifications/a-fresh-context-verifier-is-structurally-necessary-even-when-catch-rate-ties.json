@@ -1,0 +1,70 @@
+{
+ "note": "a-fresh-context-verifier-is-structurally-necessary-even-when-catch-rate-ties",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1234,
+ "completion_tokens": 1025,
+ "reasoning_tokens": 760,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.6,
+ "completion_tokens_all": 1025,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "fresh-context verifier",
+   "relation": "measured_by",
+   "target": "catch rate",
+   "verdict": "supported",
+   "reason": "Quote explicitly says verifier is measured by catch rate."
+  },
+  {
+   "id": 1,
+   "source": "SWE-Agent+GPT-4",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Full",
+   "verdict": "supported",
+   "reason": "Quote references SWE-Agent+GPT-4 patches passing SWE-bench Full."
+  },
+  {
+   "id": 2,
+   "source": "SWE-Agent+GPT-4",
+   "relation": "evaluated_on",
+   "target": "SWE-Bench+",
+   "verdict": "supported",
+   "reason": "Quote reports resolution on leakage-free SWE-Bench+."
+  },
+  {
+   "id": 3,
+   "source": "SWE-Agent+GPT-4",
+   "relation": "measured_by",
+   "target": "resolution",
+   "verdict": "supported",
+   "reason": "Quote reports resolution values for the patches."
+  },
+  {
+   "id": 4,
+   "source": "contaminated arm",
+   "relation": "uses",
+   "target": "shellcheck",
+   "verdict": "supported",
+   "reason": "Quote says contaminated arm was forced to run shellcheck itself."
+  },
+  {
+   "id": 5,
+   "source": "independent harness sweep",
+   "relation": "uses",
+   "target": "bash -n",
+   "verdict": "supported",
+   "reason": "Quote says sweep confirmed bash -n exit 2."
+  },
+  {
+   "id": 6,
+   "source": "independent harness sweep",
+   "relation": "uses",
+   "target": "shellcheck",
+   "verdict": "supported",
+   "reason": "Quote says sweep confirmed shellcheck exit 1."
+  }
+ ]
+}

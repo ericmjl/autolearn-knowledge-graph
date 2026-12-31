@@ -1,0 +1,145 @@
+{
+ "note": "a-fresh-context-verifier-is-structurally-necessary-even-when-catch-rate-ties",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "237390637adc0e53",
+ "extracted_at": "2026-12-31T03:12:20-05:00",
+ "prompt_tokens": 1526,
+ "completion_tokens": 5551,
+ "reasoning_tokens": 4356,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 249.1,
+ "completion_tokens_all": 17551,
+ "entities": [
+  {
+   "name": "fresh-context verifier",
+   "type": "Concept",
+   "quote": "A fresh-context verifier is structurally necessary even when measured catch rate ties across context policies."
+  },
+  {
+   "name": "ShipWithAI",
+   "type": "Organization",
+   "quote": "In the ShipWithAI source, the identical broken fixture produced 10/10 catches across self-report, contaminated, and fresh context"
+  },
+  {
+   "name": "shellcheck",
+   "type": "Tool",
+   "quote": "forced to run shellcheck itself and report that run's actual output"
+  },
+  {
+   "name": "bash -n",
+   "type": "Tool",
+   "quote": "An independent harness sweep confirmed bash -n exit 2 and shellcheck exit 1 on all 30 scratch copies"
+  },
+  {
+   "name": "SWE-bench Full",
+   "type": "Dataset",
+   "quote": "human audit flagged 63.75% of SWE-Agent+GPT-4 patches that passed SWE-bench Full as suspicious"
+  },
+  {
+   "name": "SWE-Bench+",
+   "type": "Dataset",
+   "quote": "resolution fell from 12.47% to 3.97% and 0.55% on leakage-free SWE-Bench+"
+  },
+  {
+   "name": "SWE-Agent+GPT-4",
+   "type": "Tool",
+   "quote": "human audit flagged 63.75% of SWE-Agent+GPT-4 patches that passed SWE-bench Full as suspicious"
+  },
+  {
+   "name": "catch rate",
+   "type": "Metric",
+   "quote": "A fresh-context verifier is structurally necessary even when measured catch rate ties across context policies."
+  },
+  {
+   "name": "resolution",
+   "type": "Metric",
+   "quote": "resolution fell from 12.47% to 3.97% and 0.55% on leakage-free SWE-Bench+"
+  },
+  {
+   "name": "contaminated arm",
+   "type": "Concept",
+   "quote": "the contaminated arm handed a false file-is-clean claim still caught the break 10/10"
+  },
+  {
+   "name": "independent harness sweep",
+   "type": "Method",
+   "quote": "An independent harness sweep confirmed bash -n exit 2 and shellcheck exit 1 on all 30 scratch copies"
+  }
+ ],
+ "relations": [
+  {
+   "source": "fresh-context verifier",
+   "relation": "measured_by",
+   "target": "catch rate",
+   "quote": "A fresh-context verifier is structurally necessary even when measured catch rate ties across context policies.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says verifier is measured by catch rate."
+  },
+  {
+   "source": "SWE-Agent+GPT-4",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Full",
+   "quote": "human audit flagged 63.75% of SWE-Agent+GPT-4 patches that passed SWE-bench Full as suspicious",
+   "verifier": "supported",
+   "verifier_reason": "Quote references SWE-Agent+GPT-4 patches passing SWE-bench Full."
+  },
+  {
+   "source": "SWE-Agent+GPT-4",
+   "relation": "evaluated_on",
+   "target": "SWE-Bench+",
+   "quote": "human audit flagged 63.75% of SWE-Agent+GPT-4 patches that passed SWE-bench Full as suspicious, and once suspicious patches left the set, resolution fell from 12.47% to 3.97% and 0.55% on leakage-free SWE-Bench+",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports resolution on leakage-free SWE-Bench+."
+  },
+  {
+   "source": "SWE-Agent+GPT-4",
+   "relation": "measured_by",
+   "target": "resolution",
+   "quote": "human audit flagged 63.75% of SWE-Agent+GPT-4 patches that passed SWE-bench Full as suspicious, and once suspicious patches left the set, resolution fell from 12.47% to 3.97% and 0.55% on leakage-free SWE-Bench+",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports resolution values for the patches."
+  },
+  {
+   "source": "contaminated arm",
+   "relation": "uses",
+   "target": "shellcheck",
+   "quote": "the contaminated arm handed a false file-is-clean claim still caught the break 10/10, forced to run shellcheck itself and report that run's actual output",
+   "verifier": "supported",
+   "verifier_reason": "Quote says contaminated arm was forced to run shellcheck itself.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "independent harness sweep",
+   "relation": "uses",
+   "target": "bash -n",
+   "quote": "An independent harness sweep confirmed bash -n exit 2 and shellcheck exit 1 on all 30 scratch copies",
+   "verifier": "supported",
+   "verifier_reason": "Quote says sweep confirmed bash -n exit 2.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "independent harness sweep",
+   "relation": "uses",
+   "target": "shellcheck",
+   "quote": "An independent harness sweep confirmed bash -n exit 2 and shellcheck exit 1 on all 30 scratch copies",
+   "verifier": "supported",
+   "verifier_reason": "Quote says sweep confirmed shellcheck exit 1.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}
