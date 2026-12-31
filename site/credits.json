@@ -1469,6 +1469,13 @@
   "publication": "trychroma.com",
   "date": "2025-07-14"
  },
+ "context-window-compaction-security-how-the-compaction-laundering-attack-lets-forged": {
+  "title": "Context Window Compaction Security: How the Compaction Laundering Attack Lets Forged Approvals Survive LLM Summarization in Coding Agents",
+  "url": "https://traversaal.ai/blog/context-window-compaction-security-compaction-laundering-attack",
+  "authors": "Hamza Farooq",
+  "publication": "Traversaal.ai",
+  "date": "2026-11-04"
+ },
  "context-window-economics-and-budgeting-engineersofai-technical-education-for-ai-engineers": {
   "title": "Context Window Economics and Budgeting | EngineersOfAI - Technical Education for AI Engineers",
   "url": "https://engineersofai.com/docs/agentic-ai/context-engineering/context-window-economics-and-budgeting",
