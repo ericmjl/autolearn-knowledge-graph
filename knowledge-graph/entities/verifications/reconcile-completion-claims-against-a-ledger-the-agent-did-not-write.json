@@ -1,0 +1,46 @@
+{
+ "note": "reconcile-completion-claims-against-a-ledger-the-agent-did-not-write",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1035,
+ "completion_tokens": 970,
+ "reasoning_tokens": 805,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.6,
+ "completion_tokens_all": 970,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "false-completion",
+   "relation": "evaluated_on",
+   "target": "tau2-bench",
+   "verdict": "supported",
+   "reason": "Quote measures false-completion across tau2-bench trajectories."
+  },
+  {
+   "id": 1,
+   "source": "LLM judges",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "Quote states LLM judges cap at AUROC 0.65."
+  },
+  {
+   "id": 2,
+   "source": "tau-bench",
+   "relation": "measured_by",
+   "target": "Pass^8",
+   "verdict": "supported",
+   "reason": "Quote reports Pass^8 within tau-bench evaluation."
+  },
+  {
+   "id": 3,
+   "source": "adversarial harness",
+   "relation": "uses",
+   "target": "ledger",
+   "verdict": "co_mention",
+   "reason": "Ledger and harness appear together but no use asserted."
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "note": "reconcile-completion-claims-against-a-ledger-the-agent-did-not-write",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "babdd543a5b2e183",
+ "extracted_at": "2026-12-31T11:11:15-05:00",
+ "prompt_tokens": 1610,
+ "completion_tokens": 5906,
+ "reasoning_tokens": 4972,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 109.0,
+ "completion_tokens_all": 5906,
+ "entities": [
+  {
+   "name": "false-completion",
+   "type": "Concept",
+   "quote": "The missing machinery comes from the TestMu AI false-completion source"
+  },
+  {
+   "name": "tau2-bench",
+   "type": "Dataset",
+   "quote": "across 9,876 tau2-bench trajectories from 8 model families"
+  },
+  {
+   "name": "AppWorld",
+   "type": "Dataset",
+   "quote": "75.8 percent among AppWorld coding-agent trajectories that stated a completion status"
+  },
+  {
+   "name": "LLM judges",
+   "type": "Method",
+   "quote": "LLM judges cap at an AUROC of 0.65 across five judge models and prompt conditions"
+  },
+  {
+   "name": "AUROC",
+   "type": "Metric",
+   "quote": "LLM judges cap at an AUROC of 0.65 across five judge models and prompt conditions"
+  },
+  {
+   "name": "tau-bench",
+   "type": "Dataset",
+   "quote": "in the retail domain of the original tau-bench evaluation"
+  },
+  {
+   "name": "Pass^8",
+   "type": "Metric",
+   "quote": "Pass^8 falls below 25 percent in the retail domain of the original tau-bench evaluation"
+  },
+  {
+   "name": "adversarial harness",
+   "type": "Method",
+   "quote": "The adversarial harness makes the mechanism concrete."
+  },
+  {
+   "name": "CI assertion",
+   "type": "Method",
+   "quote": "Turn the reconciliation into a CI assertion with three outcomes"
+  },
+  {
+   "name": "ledger",
+   "type": "Concept",
+   "quote": "while the ledger recorded zero deliveries"
+  },
+  {
+   "name": "semantic entropy",
+   "type": "Metric",
+   "quote": "semantic entropy collapses toward zero when the agent believes it finished"
+  },
+  {
+   "name": "groundedness scoring",
+   "type": "Method",
+   "quote": "groundedness scoring has no passage to check against a completion claim"
+  }
+ ],
+ "relations": [
+  {
+   "source": "false-completion",
+   "relation": "evaluated_on",
+   "target": "tau2-bench",
+   "quote": "The missing machinery comes from the TestMu AI false-completion source: across 9,876 tau2-bench trajectories from 8 model families, agents asserting completion against state that said otherwise accounted for 45 to 48 percent of all failures",
+   "verifier": "supported",
+   "verifier_reason": "Quote measures false-completion across tau2-bench trajectories."
+  },
+  {
+   "source": "LLM judges",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "LLM judges cap at an AUROC of 0.65 across five judge models and prompt conditions",
+   "verifier": "supported",
+   "verifier_reason": "Quote states LLM judges cap at AUROC 0.65."
+  },
+  {
+   "source": "tau-bench",
+   "relation": "measured_by",
+   "target": "Pass^8",
+   "quote": "Pass^8 falls below 25 percent in the retail domain of the original tau-bench evaluation",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Pass^8 within tau-bench evaluation."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "false-completion",
+    "relation": "evaluated_on",
+    "target": "AppWorld",
+    "quote": "agents asserting completion against state that said otherwise accounted for 45 to 48 percent of all failures in single-control domains, and 75.8 percent among AppWorld coding-agent trajectories that stated a completion status"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "adversarial harness",
+   "relation": "uses",
+   "target": "ledger",
+   "quote": "The adversarial harness makes the mechanism concrete. In a two-tool refund task, when the notification tool returned a success-shaped payload and wrote nothing, the agent reported sending the email 10 of 10 times while the ledger recorded zero deliveries",
+   "verifier": "co_mention",
+   "verifier_reason": "Ledger and harness appear together but no use asserted."
+  }
+ ]
+}

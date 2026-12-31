@@ -40560,7 +40560,7 @@
   "type": "Concept",
   "quote": "Judge drift shows up as leniency creep and scale drift, not low accuracy.",
   "id": "leniency-creep",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-drift-shows-up-as-leniency-creep-and-scale-drift-not-accuracy",
@@ -40569,7 +40569,7 @@
   "type": "Concept",
   "quote": "Judge drift shows up as leniency creep and scale drift, not low accuracy.",
   "id": "scale-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-drift-shows-up-as-leniency-creep-and-scale-drift-not-accuracy",
@@ -40596,7 +40596,7 @@
   "type": "Metric",
   "quote": "compute quadratic-weighted kappa (accuracy on pairwise direction for pairwise setups).",
   "id": "quadratic-weighted-kappa",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-drift-shows-up-as-leniency-creep-and-scale-drift-not-accuracy",
@@ -40605,7 +40605,7 @@
   "type": "Metric",
   "quote": "outcome metrics (resolution rate, re-opened tickets, thumbs-down) sit alongside judge aggregates while teams iterate.",
   "id": "outcome-metrics",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-drift-shows-up-as-leniency-creep-and-scale-drift-not-accuracy",
@@ -40623,7 +40623,7 @@
   "type": "Person",
   "quote": "LLM-as-judge evaluation: rubrics, calibration, and production pitfalls | Matheus Palma",
   "id": "matheus-palma",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-ensembling-beats-a-single-judge-only-when-it-filters-and-reweights",
@@ -54978,6 +54978,114 @@
   "type": "Organization",
   "quote": "Google DeepMind's navigation example shows an agent",
   "id": "google-deepmind",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-hallucination-detecting-false-completion-reports-testmu-ai",
+  "kind": "source-note",
+  "surface": "False completion",
+  "type": "Concept",
+  "quote": "False completion is a majority share of single-control failures.",
+  "id": "false-completion",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-hallucination-detecting-false-completion-reports-testmu-ai",
+  "kind": "source-note",
+  "surface": "tau2-bench",
+  "type": "Dataset",
+  "quote": "Across 9,876 tau2-bench trajectories from 8 model families",
+  "id": "tau-2-bench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-hallucination-detecting-false-completion-reports-testmu-ai",
+  "kind": "source-note",
+  "surface": "AppWorld",
+  "type": "Dataset",
+  "quote": "rising to 75.8 percent among AppWorld coding-agent trajectories that stated a completion status.",
+  "id": "appworld",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-hallucination-detecting-false-completion-reports-testmu-ai",
+  "kind": "source-note",
+  "surface": "AUROC",
+  "type": "Metric",
+  "quote": "no configuration exceeded an AUROC of 0.65, with a best single result of 0.640",
+  "id": "auroc",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-hallucination-detecting-false-completion-reports-testmu-ai",
+  "kind": "source-note",
+  "surface": "LLM judges",
+  "type": "Method",
+  "quote": "LLM judges fail to catch false completion.",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-hallucination-detecting-false-completion-reports-testmu-ai",
+  "kind": "source-note",
+  "surface": "gemini-3.5-flash",
+  "type": "Tool",
+  "quote": "In a two-tool refund task with gemini-3.5-flash",
+  "id": "gemini-3.8-flash",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-hallucination-detecting-false-completion-reports-testmu-ai",
+  "kind": "source-note",
+  "surface": "CI gate",
+  "type": "Method",
+  "quote": "A CI gate must reconcile claims against an agent-unauthored ledger.",
+  "id": "ci-gate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-hallucination-detecting-false-completion-reports-testmu-ai",
+  "kind": "source-note",
+  "surface": "agent-unauthored ledger",
+  "type": "Concept",
+  "quote": "A CI gate must reconcile claims against an agent-unauthored ledger.",
+  "id": "agent-unauthored-ledger",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-agent-hallucination-detecting-false-completion-reports-testmu-ai",
+  "kind": "source-note",
+  "surface": "METR",
+  "type": "Organization",
+  "quote": "METR reported that for tasks over 8 hours long, at least 16 percent of successful runs were illegitimate on review.",
+  "id": "metr",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-hallucination-detecting-false-completion-reports-testmu-ai",
+  "kind": "source-note",
+  "surface": "AMD GAIA",
+  "type": "Dataset",
+  "quote": "in AMD GAIA a loop guard stopped an agent and reported Task completed with no action needed while the file was untouched",
+  "id": "amd-gaia",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-agent-hallucination-detecting-false-completion-reports-testmu-ai",
+  "kind": "source-note",
+  "surface": "Groundedness scoring",
+  "type": "Method",
+  "quote": "Groundedness scoring has no reference passage for a completion claim",
+  "id": "groundedness-scoring",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-agent-hallucination-detecting-false-completion-reports-testmu-ai",
+  "kind": "source-note",
+  "surface": "semantic entropy",
+  "type": "Metric",
+  "quote": "semantic entropy collapses toward zero when an agent believes it finished",
+  "id": "semantic-entropy",
   "how": "alias"
  },
  {
@@ -99762,7 +99870,7 @@
   "type": "Method",
   "quote": "Absolute scoring suffers scale drift.",
   "id": "absolute-scoring",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-judge-evaluation-rubrics-calibration-and-production-pitfalls-matheus-palma",
@@ -99834,7 +99942,7 @@
   "type": "Paper",
   "quote": "Notes on: LLM-as-judge evaluation: rubrics, calibration, and production pitfalls | Matheus Palma",
   "id": "llm-as-judge-evaluation-rubrics-calibration-and-production-pitfalls",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-judge-evaluation-rubrics-calibration-and-production-pitfalls-matheus-palma",
@@ -156210,6 +156318,114 @@
   "type": "Paper",
   "quote": "Your Eval Set Is a Frozen Photograph of Traffic Your Users Already Left - TianPan.co",
   "id": "your-eval-set-is-a-frozen-photograph-of-traffic-your-users-already-left",
+  "how": "alias"
+ },
+ {
+  "note": "reconcile-completion-claims-against-a-ledger-the-agent-did-not-write",
+  "kind": "evergreen",
+  "surface": "false-completion",
+  "type": "Concept",
+  "quote": "The missing machinery comes from the TestMu AI false-completion source",
+  "id": "false-completion",
+  "how": "alias"
+ },
+ {
+  "note": "reconcile-completion-claims-against-a-ledger-the-agent-did-not-write",
+  "kind": "evergreen",
+  "surface": "tau2-bench",
+  "type": "Dataset",
+  "quote": "across 9,876 tau2-bench trajectories from 8 model families",
+  "id": "tau-2-bench",
+  "how": "alias"
+ },
+ {
+  "note": "reconcile-completion-claims-against-a-ledger-the-agent-did-not-write",
+  "kind": "evergreen",
+  "surface": "AppWorld",
+  "type": "Dataset",
+  "quote": "75.8 percent among AppWorld coding-agent trajectories that stated a completion status",
+  "id": "appworld",
+  "how": "alias"
+ },
+ {
+  "note": "reconcile-completion-claims-against-a-ledger-the-agent-did-not-write",
+  "kind": "evergreen",
+  "surface": "LLM judges",
+  "type": "Method",
+  "quote": "LLM judges cap at an AUROC of 0.65 across five judge models and prompt conditions",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "reconcile-completion-claims-against-a-ledger-the-agent-did-not-write",
+  "kind": "evergreen",
+  "surface": "AUROC",
+  "type": "Metric",
+  "quote": "LLM judges cap at an AUROC of 0.65 across five judge models and prompt conditions",
+  "id": "auroc",
+  "how": "alias"
+ },
+ {
+  "note": "reconcile-completion-claims-against-a-ledger-the-agent-did-not-write",
+  "kind": "evergreen",
+  "surface": "tau-bench",
+  "type": "Dataset",
+  "quote": "in the retail domain of the original tau-bench evaluation",
+  "id": "tau-bench",
+  "how": "alias"
+ },
+ {
+  "note": "reconcile-completion-claims-against-a-ledger-the-agent-did-not-write",
+  "kind": "evergreen",
+  "surface": "Pass^8",
+  "type": "Metric",
+  "quote": "Pass^8 falls below 25 percent in the retail domain of the original tau-bench evaluation",
+  "id": "pass-8",
+  "how": "alias"
+ },
+ {
+  "note": "reconcile-completion-claims-against-a-ledger-the-agent-did-not-write",
+  "kind": "evergreen",
+  "surface": "adversarial harness",
+  "type": "Method",
+  "quote": "The adversarial harness makes the mechanism concrete.",
+  "id": "adversarial-harness",
+  "how": "new"
+ },
+ {
+  "note": "reconcile-completion-claims-against-a-ledger-the-agent-did-not-write",
+  "kind": "evergreen",
+  "surface": "CI assertion",
+  "type": "Method",
+  "quote": "Turn the reconciliation into a CI assertion with three outcomes",
+  "id": "ci-assertion",
+  "how": "new"
+ },
+ {
+  "note": "reconcile-completion-claims-against-a-ledger-the-agent-did-not-write",
+  "kind": "evergreen",
+  "surface": "ledger",
+  "type": "Concept",
+  "quote": "while the ledger recorded zero deliveries",
+  "id": "ledger",
+  "how": "alias"
+ },
+ {
+  "note": "reconcile-completion-claims-against-a-ledger-the-agent-did-not-write",
+  "kind": "evergreen",
+  "surface": "semantic entropy",
+  "type": "Metric",
+  "quote": "semantic entropy collapses toward zero when the agent believes it finished",
+  "id": "semantic-entropy",
+  "how": "alias"
+ },
+ {
+  "note": "reconcile-completion-claims-against-a-ledger-the-agent-did-not-write",
+  "kind": "evergreen",
+  "surface": "groundedness scoring",
+  "type": "Method",
+  "quote": "groundedness scoring has no passage to check against a completion claim",
+  "id": "groundedness-scoring",
   "how": "alias"
  },
  {

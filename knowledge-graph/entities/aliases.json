@@ -16175,7 +16175,8 @@
    "name": "Gemini 3.8 Flash",
    "type": "Tool",
    "aliases": [
-    "Gemini 3.5 Flash"
+    "Gemini 3.5 Flash",
+    "gemini-3.5-flash"
    ],
    "status": "auto"
   },
@@ -69620,7 +69621,9 @@
   "false-completion": {
    "name": "false completion",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "false-completion"
+   ],
    "status": "auto"
   },
   "verification-problems": {
@@ -70678,6 +70681,36 @@
   "llm-as-judge-evaluation-rubrics-calibration-and-production-pitfalls": {
    "name": "LLM-as-judge evaluation: rubrics, calibration, and production pitfalls",
    "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agent-unauthored-ledger": {
+   "name": "agent-unauthored ledger",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "amd-gaia": {
+   "name": "AMD GAIA",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "groundedness-scoring": {
+   "name": "Groundedness scoring",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "adversarial-harness": {
+   "name": "adversarial harness",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ci-assertion": {
+   "name": "CI assertion",
+   "type": "Method",
    "aliases": [],
    "status": "auto"
   }
@@ -110495,6 +110528,26 @@
    "string": 0.889,
    "cosine": 0.883,
    "note": "notes-on-llm-as-judge-evaluation-rubrics-calibration-and-production-pitfalls-matheus-palma",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "adversarial harness",
+   "b": "adversarial probes",
+   "b_id": "adversarial-probes",
+   "string": 0.778,
+   "cosine": 0.727,
+   "note": "reconcile-completion-claims-against-a-ledger-the-agent-did-not-write",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "CI assertion",
+   "b": "Control assertions",
+   "b_id": "control-assertions",
+   "string": 0.759,
+   "cosine": 0.76,
+   "note": "reconcile-completion-claims-against-a-ledger-the-agent-did-not-write",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

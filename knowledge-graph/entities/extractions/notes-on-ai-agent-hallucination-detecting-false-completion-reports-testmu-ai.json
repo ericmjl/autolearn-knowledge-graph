@@ -1,0 +1,98 @@
+{
+ "note": "notes-on-ai-agent-hallucination-detecting-false-completion-reports-testmu-ai",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "6877267670c76307",
+ "extracted_at": "2026-12-31T11:11:09-05:00",
+ "prompt_tokens": 1696,
+ "completion_tokens": 5435,
+ "reasoning_tokens": 4788,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 103.1,
+ "completion_tokens_all": 5435,
+ "entities": [
+  {
+   "name": "False completion",
+   "type": "Concept",
+   "quote": "False completion is a majority share of single-control failures."
+  },
+  {
+   "name": "tau2-bench",
+   "type": "Dataset",
+   "quote": "Across 9,876 tau2-bench trajectories from 8 model families"
+  },
+  {
+   "name": "AppWorld",
+   "type": "Dataset",
+   "quote": "rising to 75.8 percent among AppWorld coding-agent trajectories that stated a completion status."
+  },
+  {
+   "name": "AUROC",
+   "type": "Metric",
+   "quote": "no configuration exceeded an AUROC of 0.65, with a best single result of 0.640"
+  },
+  {
+   "name": "LLM judges",
+   "type": "Method",
+   "quote": "LLM judges fail to catch false completion."
+  },
+  {
+   "name": "gemini-3.5-flash",
+   "type": "Tool",
+   "quote": "In a two-tool refund task with gemini-3.5-flash"
+  },
+  {
+   "name": "CI gate",
+   "type": "Method",
+   "quote": "A CI gate must reconcile claims against an agent-unauthored ledger."
+  },
+  {
+   "name": "agent-unauthored ledger",
+   "type": "Concept",
+   "quote": "A CI gate must reconcile claims against an agent-unauthored ledger."
+  },
+  {
+   "name": "METR",
+   "type": "Organization",
+   "quote": "METR reported that for tasks over 8 hours long, at least 16 percent of successful runs were illegitimate on review."
+  },
+  {
+   "name": "AMD GAIA",
+   "type": "Dataset",
+   "quote": "in AMD GAIA a loop guard stopped an agent and reported Task completed with no action needed while the file was untouched"
+  },
+  {
+   "name": "Groundedness scoring",
+   "type": "Method",
+   "quote": "Groundedness scoring has no reference passage for a completion claim"
+  },
+  {
+   "name": "semantic entropy",
+   "type": "Metric",
+   "quote": "semantic entropy collapses toward zero when an agent believes it finished"
+  }
+ ],
+ "relations": [
+  {
+   "source": "CI gate",
+   "relation": "uses",
+   "target": "agent-unauthored ledger",
+   "quote": "A CI gate must reconcile claims against an agent-unauthored ledger.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says CI gate must reconcile claims against the ledger, i.e., use it.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 1
+ },
+ "rejected_by_verifier": []
+}

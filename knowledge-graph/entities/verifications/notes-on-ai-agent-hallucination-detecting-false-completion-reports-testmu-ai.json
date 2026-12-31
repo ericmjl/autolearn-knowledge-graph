@@ -1,0 +1,22 @@
+{
+ "note": "notes-on-ai-agent-hallucination-detecting-false-completion-reports-testmu-ai",
+ "verifier_version": "v2",
+ "candidates": 1,
+ "prompt_tokens": 854,
+ "completion_tokens": 219,
+ "reasoning_tokens": 161,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 5.3,
+ "completion_tokens_all": 219,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "CI gate",
+   "relation": "uses",
+   "target": "agent-unauthored ledger",
+   "verdict": "supported",
+   "reason": "Quote says CI gate must reconcile claims against the ledger, i.e., use it."
+  }
+ ]
+}
