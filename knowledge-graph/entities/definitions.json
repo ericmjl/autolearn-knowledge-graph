@@ -8463,19 +8463,20 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "alert-fatigue": {
-   "evidence_quote": "most alert fatigue comes from too-small windows",
-   "generated_at": "2026-12-11T17:46:22-05:00",
-   "input_hash": "daf3504c95c03baa",
+   "evidence_quote": "Alert fatigue is a monitored failure mode",
+   "generated_at": "2026-12-30T19:49:33-05:00",
+   "input_hash": "1fa20e8c6d774391",
    "model": "inkling-2-mini",
    "name": "alert fatigue",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
     "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly"
    ],
-   "text": "Alert fatigue is a monitoring problem that mostly comes from too-small windows.",
+   "text": "Alert fatigue is a monitored failure mode in production monitoring, linked to too-small windows and tracked through false-positive rates, with recalibration when false positives exceed 40% in any 7-day window.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage frames alert fatigue in drift-detection monitoring and says most of it comes from too-small windows."
+   "verifier_reason": "Passages state it is a monitored failure mode, linked to too-small windows, tracked via false-positive rates, with recalibration above 40% in any 7-day window."
   },
   "alert-on-shape": {
    "evidence_quote": "Alert on shape, not just volume.",
@@ -19293,6 +19294,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage states the nominal 5% false-red budget is divided across rows by Bonferroni."
   },
+  "bonferroni-correction": {
+   "evidence_quote": "applies Bonferroni correction across feature dimensions",
+   "generated_at": "2026-12-30T19:49:33-05:00",
+   "input_hash": "ca708134c27fd23b",
+   "model": "inkling-2-mini",
+   "name": "Bonferroni correction",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
+    "window-horizons-and-a-frozen-baseline-govern-production-drift-gates"
+   ],
+   "text": "Bonferroni correction is a method used in drift monitoring to correct across feature dimensions after subsampling every k-th event from autocorrelated samples.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages state it is applied across feature dimensions after subsampling every k-th event from autocorrelated samples in drift monitoring."
+  },
   "book_table": {
    "evidence_quote": "calls search_restaurants and book_table in order",
    "generated_at": "2026-12-28T13:43:11-05:00",
@@ -28895,23 +28912,24 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "cohen-s-d": {
-   "evidence_quote": "Cohen's d above the per-dimension floor",
-   "generated_at": "2026-12-28T02:49:03-05:00",
-   "input_hash": "5da37539f9d5e758",
+   "evidence_quote": "it pairs the p-value with the KS statistic or Cohen's d to separate statistical from practical significance",
+   "generated_at": "2026-12-30T19:47:42-05:00",
+   "input_hash": "315c84d445252db7",
    "model": "inkling-2-mini",
    "name": "Cohen's d",
    "prompt_version": "d4",
    "source_notes": [
     "ai-delegation-atrophies-skill-ai-for-comprehension-preserves-it",
     "notes-on-ai-evaluation-for-ml-engineers-calibration-judges-as-code-and-failure-mode-driven-test",
+    "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
     "notes-on-how-ai-assistance-impacts-the-formation-of-coding-skills",
     "notes-on-how-ai-impacts-skill-formation",
     "notes-on-tasr-training-free-adaptive-stopping-for-iterative-retrieval"
    ],
-   "text": "Cohen's d is a measure of effect size used to judge whether score gaps are meaningful, such as in significance and effect-size gates.",
+   "text": "Cohen's d is a metric used to quantify the size of a difference between groups or scores, often alongside a p-value to separate statistical from practical significance.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages use Cohen's d as an effect-size measure gating significance/score gaps."
+   "verifier_reason": "Passages use Cohen's d as an effect-size measure for score gaps, paired with p-values to separate statistical from practical significance."
   },
   "cohen-s-kappa": {
    "evidence_quote": "computes inter-annotator kappa before trusting the gold set",
@@ -38551,22 +38569,24 @@
    "verifier_reason": "Passage states easy-to-use customizable scanners let any developer with regex or LLM prompt skills update agent security guardrails."
   },
   "cusum": {
-   "evidence_quote": "a CUSUM chart flags a sustained shift earlier",
-   "generated_at": "2026-12-28T04:47:18-05:00",
-   "input_hash": "f5ec375d2f2dfe3d",
+   "evidence_quote": "CUSUM tracks cumulative deviations from a target value.",
+   "generated_at": "2026-12-30T19:47:42-05:00",
+   "input_hash": "39a19420f156a6e5",
    "model": "inkling-2-mini",
    "name": "CUSUM",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
     "notes-on-closing-the-loop-production-drift-detection-for-llm-evals",
     "notes-on-drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted",
     "notes-on-quality-monitoring-drift-detection",
-    "production-drift-detection-inverts-the-eval-budget"
+    "production-drift-detection-inverts-the-eval-budget",
+    "window-horizons-and-a-frozen-baseline-govern-production-drift-gates"
    ],
-   "text": "CUSUM is a statistical process control method that accumulates evidence one observation at a time to flag sustained shifts in scores earlier than fixed-value alerts, used for slow drifts.",
+   "text": "CUSUM is a statistical process control method that accumulates evidence one observation at a time to flag sustained shifts, using an allowance and a decision threshold.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages state CUSUM accumulates evidence one observation at a time, flags sustained shifts earlier than fixed-value alerts, and is used for slow drifts."
+   "verifier_reason": "Passages describe CUSUM as tracking cumulative deviations from a target, accumulating evidence observation-by-observation with allowance and decision threshold."
   },
   "cut": {
    "evidence_quote": "the cheap single-point Cut variant, roughly one fifth of SCL's continuation compute",
@@ -42630,8 +42650,8 @@
   },
   "detection": {
    "evidence_quote": "TRACE reports 63% detection in a contrastive setting against 45% in isolated classification",
-   "generated_at": "2026-12-28T02:49:53-05:00",
-   "input_hash": "9be3b4288d29c2be",
+   "generated_at": "2026-12-30T19:47:42-05:00",
+   "input_hash": "93553cf484695aff",
    "model": "inkling-2-mini",
    "name": "detection",
    "prompt_version": "d4",
@@ -42639,13 +42659,14 @@
     "benchmark-design-moves-the-measured-reward-hack-rate",
     "execution-suppression-beats-result-filtering-for-flaky-tests-at-fleet-scale",
     "notes-on-benchmarking-reward-hack-detection-in-code-environments-via-contrastive-analysis",
+    "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
     "notes-on-don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window-thinkpol",
     "reward-hack-detection-benchmarks-change-the-number-you-trust"
    ],
-   "text": "Detection is a measure of how well a system identifies anomalies, such as reward hacks or flaky tests, and the reported rate depends on benchmark design.",
+   "text": "Detection is a measure of how well a system identifies anomalies or failures, reported as a rate, and also names the detection layer or pipeline that carries that signal.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages describe detection as measuring how well systems identify anomalies like reward hacks or flaky tests, with rates depending on benchmark design."
+   "verifier_reason": "Passages report detection as a rate (e.g., 63% detection) and name detection as a pipeline/layer carrying the signal."
   },
   "detection-accuracy": {
    "evidence_quote": "measures detection accuracy against production incidents",
@@ -46226,23 +46247,23 @@
   },
   "drift-detection": {
    "evidence_quote": "Drift detection keeps a calibrated judge honest after launch day by turning quality monitoring into a statistical gate",
-   "generated_at": "2026-12-27T22:49:46-05:00",
-   "input_hash": "56cbb69825db363a",
+   "generated_at": "2026-12-30T19:47:42-05:00",
+   "input_hash": "f7da31233a5222fe",
    "model": "inkling-2-mini",
    "name": "drift detection",
    "prompt_version": "d4",
    "source_notes": [
     "drift-detection-turns-launch-day-judge-honesty-into-a-continuous-statistical-gate",
     "latent-reasoning-removes-the-readable-trace-controls-move-to-the-action-boundary",
+    "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
     "notes-on-building-trust-in-ai-agents-a-production-ready-evaluation-framework-with-amazon-bedrock",
     "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
-    "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
-    "notes-on-drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted"
+    "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly"
    ],
-   "text": "Drift detection is a method that monitors production systems for quality and distribution decay, turning quality monitoring into a statistical gate rather than a calendar check. It uses statistical tests and tiered checks to catch drift across axes offline suites cannot see.",
+   "text": "Drift detection is a method for monitoring production systems and models for changes over time, turning quality monitoring into a statistical gate so drift is caught before it causes harm.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages describe drift detection as a production monitoring method turning quality monitoring into a statistical gate, using statistical tests and tiered checks to catch decay offline suites miss."
+   "verifier_reason": "Passages describe drift detection as monitoring production systems/models for changes over time, turning quality monitoring into a statistical gate."
   },
   "drift-detector": {
    "evidence_quote": "the drift detector applies PSI, KL, embedding-shift, accuracy-delta, and hallucination-rate thresholds",
@@ -46295,8 +46316,8 @@
   },
   "drift-gate": {
    "evidence_quote": "the drift gate exits non-zero before scoring",
-   "generated_at": "2026-12-28T04:48:17-05:00",
-   "input_hash": "d2573c4d762788f4",
+   "generated_at": "2026-12-30T19:48:15-05:00",
+   "input_hash": "75298d05f98066de",
    "model": "inkling-2-mini",
    "name": "Drift gate",
    "prompt_version": "d4",
@@ -46304,12 +46325,13 @@
     "a-decayed-golden-set-must-be-re-baselined-before-any-score-can-be-compared",
     "conformal-set-size-plus-a-drift-gate-re-derive-the-risk-band",
     "deterministic-replay-of-stored-traces-keeps-unstructured-dialogue-auditable",
-    "size-the-routing-split-from-traffic-samples-and-four-signals"
+    "size-the-routing-split-from-traffic-samples-and-four-signals",
+    "window-horizons-and-a-frozen-baseline-govern-production-drift-gates"
    ],
-   "text": "A drift gate is a check that detects staleness or output-distribution drift and fails or flags the run before scoring, or keeps a routing split honest.",
+   "text": "A drift gate is a check that compares current behavior against a baseline and blocks or flags the run when distributions shift, keeping scoring, routing splits, and risk bands honest.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe drift gates detecting staleness/output-distribution drift, failing runs before scoring, and keeping routing splits honest."
+   "verifier_reason": "Passages describe drift gates comparing current behavior/distributions against a baseline, alarming or failing the run, keeping scoring, routing splits and risk bands honest."
   },
   "drift-gauntlet": {
    "evidence_quote": "On Drift Gauntlet with one frozen Gemini 4 model served four streams across 12 block transitions",
@@ -46361,21 +46383,22 @@
   },
   "drift-monitoring": {
    "evidence_quote": "Drift monitoring is a simple governance loop, not a second product.",
-   "generated_at": "2026-12-28T04:48:52-05:00",
-   "input_hash": "802f2f51aabdae16",
+   "generated_at": "2026-12-30T19:49:01-05:00",
+   "input_hash": "9ff46f5a3bdc498f",
    "model": "inkling-2-mini",
    "name": "drift monitoring",
    "prompt_version": "d4",
    "source_notes": [
     "drift-monitoring-cannot-stand-in-for-a-fresh-golden-set",
     "notes-on-ai-engineering-evals-regression-gates-in-ci",
+    "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
     "notes-on-github-paradime-io-dbt-llm-evals-the-warehouse-native-llm-evaluation-package-for-dbt",
     "per-class-abstention-thresholds-make-restraint-a-product-decision"
    ],
-   "text": "Drift monitoring is a simple governance loop and triage trigger that watches for shifts such as fallback/deflection, tool errors, retrieval outcomes, and input length or language distribution, but it is not a substitute for a fresh golden set.",
+   "text": "Drift monitoring is a governance loop and pipeline that watches for shifts in traffic, scores, errors, retrieval outcomes and input distributions so drift is caught before it causes user harm.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages state it is a triage trigger/simple governance loop watching fallback/deflection, tool errors, retrieval outcomes, and input length/language shifts, not a substitute for a fresh golden set."
+   "verifier_reason": "Passages describe it as a governance loop/pipeline watching shifts in scores, errors, retrieval outcomes, input distributions and traffic, catching drift before user harm."
   },
   "drift-rate": {
    "evidence_quote": "the workload's drift rate",
@@ -51084,19 +51107,21 @@
    "verifier_reason": "Passage identifies EvoX as LLM-guided evolution and compares it as a baseline."
   },
   "ewma": {
-   "generated_at": "2026-12-08T00:32:38-05:00",
-   "input_hash": "a94b3446f13c0e77",
+   "evidence_quote": "CUSUM and EWMA for slow drifts",
+   "generated_at": "2026-12-30T19:49:01-05:00",
+   "input_hash": "468c5479fe341cb7",
    "model": "inkling-2-mini",
    "name": "EWMA",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted",
-    "production-drift-detection-inverts-the-eval-budget"
+    "production-drift-detection-inverts-the-eval-budget",
+    "window-horizons-and-a-frozen-baseline-govern-production-drift-gates"
    ],
-   "text": "",
+   "text": "EWMA is a statistical process control method for slow drifts, used as an adaptive baseline with a half-life of 7-14 days.",
    "type": "Method",
-   "verdict": "no_evidence",
-   "verifier_reason": "generator: passages do not say what the entity is"
+   "verdict": "supported",
+   "verifier_reason": "Passages call EWMA a statistical process control method for slow drifts and an adaptive baseline with 7-14 day half-life."
   },
   "exact-agreement": {
    "evidence_quote": "Exact agreement and Cohen's kappa are computed per criterion",
@@ -52086,6 +52111,22 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage defines external verification gates as hard tool-mediated evidence before exit."
+  },
+  "extraction": {
+   "evidence_quote": "the extraction itself is the trust boundary",
+   "generated_at": "2026-12-30T19:49:33-05:00",
+   "input_hash": "348487565e81953b",
+   "model": "inkling-2-mini",
+   "name": "extraction",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
+    "signing-protects-transit-not-the-extraction-upstream"
+   ],
+   "text": "Extraction is a stage in a five-layer production drift monitoring pipeline and, in the signing note, the trust boundary upstream of transit protection.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages identify extraction as a stage in the five-layer drift pipeline and, in the signing note, the trust boundary upstream of transit protection."
   },
   "extraction-fidelity-audits": {
    "evidence_quote": "extraction fidelity audits against API-reported token counts",
@@ -53112,9 +53153,10 @@
    "verifier_reason": "Passages describe false-positive budgets as levels for trusting monitoring claims and judging trusted monitors in live production."
   },
   "false-positive-rate": {
-   "evidence_quote": "calibrates monitors at a 1% false-positive rate on that benchmark",
-   "generated_at": "2026-12-27T23:44:08-05:00",
-   "input_hash": "53d8a4871bd78844",
+   "candidate": "False-positive rate is a measure of how often a monitor or check flags a non-event, used to calibrate monitors, set alert thresholds, and compare evaluation methods.",
+   "evidence_quote": "calibrates monitors at a 1% false-positive rate",
+   "generated_at": "2026-12-30T19:48:15-05:00",
+   "input_hash": "e28aadb28614c119",
    "model": "inkling-2-mini",
    "name": "false positive rate",
    "prompt_version": "d4",
@@ -53122,14 +53164,14 @@
     "a-monitoring-promise-is-only-as-strong-as-its-capture",
     "evidence-trails-not-single-sentence-verdicts-catch-deceptive-agents",
     "notes-on-auditing-harness-tampering-in-self-improving-agents",
+    "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
     "notes-on-how-to-detect-ai-agent-deception-tests-monitors-and-limits",
-    "notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability",
-    "notes-on-ragshield-provenance-verified-defense-in-depth-against-knowledge-base-poisoning-in"
+    "notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability"
    ],
-   "text": "False-positive rate is a measure of how often a monitor or detector flags something that is not actually present, reported per slice or per benchmark.",
+   "text": "",
    "type": "Metric",
-   "verdict": "supported",
-   "verifier_reason": "Passages report false-positive rates for monitors/detectors per slice or benchmark, e.g. 1% FPR calibration."
+   "verdict": "unsupported",
+   "verifier_reason": "Passages support it as a measure of monitor false alarms used for calibration and thresholds, but never say it is used to compare evaluation methods."
   },
   "false-positives": {
    "evidence_quote": "False positives pass wrong work.",
@@ -56576,20 +56618,21 @@
    "verifier_reason": "Passages describe a small stable set of fifty to a few hundred outputs spanning the full quality range, never changed, acting as eval calibration weight."
   },
   "frozen-baseline": {
-   "evidence_quote": "stratified sampling of live traffic scored against a frozen baseline",
-   "generated_at": "2026-12-07T08:30:02-05:00",
-   "input_hash": "e944118f8d8fc6b2",
+   "evidence_quote": "recall, citation precision, and abstention accuracy should gate merges against a frozen baseline",
+   "generated_at": "2026-12-30T19:49:01-05:00",
+   "input_hash": "0260b70cec19ba94",
    "model": "inkling-2-mini",
    "name": "frozen baseline",
    "prompt_version": "d4",
    "source_notes": [
     "corpus-growth-re-gates-a-fused-retriever",
-    "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest"
+    "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
+    "window-horizons-and-a-frozen-baseline-govern-production-drift-gates"
    ],
-   "text": "A frozen baseline is a fixed reference set against which live traffic or merges are scored, used to detect drift and regressions.",
+   "text": "A frozen baseline is a fixed reference used to score live traffic or gate merges, so drift hidden by a rolling baseline still surfaces.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages describe live traffic and merges scored against a frozen baseline to detect regressions and drift."
+   "verifier_reason": "Passages describe a fixed reference used to score live traffic and gate merges, surfacing drift hidden by a rolling baseline."
   },
   "frozen-calibration-set": {
    "evidence_quote": "Label a frozen calibration set of agent transcripts with the same rubric CI will use",
@@ -70334,22 +70377,23 @@
   },
   "ks-tests": {
    "evidence_quote": "input shift gets a KS test on input feature distributions",
-   "generated_at": "2026-12-28T03:46:52-05:00",
-   "input_hash": "bceda038ca1e3473",
+   "generated_at": "2026-12-30T19:48:15-05:00",
+   "input_hash": "aaa2316fd2dd2c67",
    "model": "inkling-2-mini",
    "name": "KS tests",
    "prompt_version": "d4",
    "source_notes": [
     "a-golden-set-detached-from-live-traffic-becomes-a-green-lie",
     "drift-detection-turns-launch-day-judge-honesty-into-a-continuous-statistical-gate",
+    "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
     "notes-on-drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted",
     "production-drift-detection-inverts-the-eval-budget",
     "severity-tiered-alerts-and-multi-window-confirmation-stop-drift-alarm-fatigue"
    ],
-   "text": "KS tests are statistical tests that compare input distributions or continuous features against baselines, with higher sensitivity to location shifts.",
+   "text": "KS tests are statistical tests that compare distributions, especially input feature distributions against baselines, to detect shift; they are paired with decorrelation and effect-size companions for autocorrelated streams.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages state KS tests compare input distributions/features against baselines and carry continuous features with higher sensitivity to location shifts."
+   "verifier_reason": "Passages describe KS tests comparing input feature distributions against baselines to detect shift, paired with decorrelation and effect-size companions."
   },
   "kubectl": {
    "evidence_quote": "executes the plan with kubectl and tofu",
@@ -93621,9 +93665,9 @@
    "verifier_reason": "Passage places proxy routing in agent egress control and states it adds latency compounding across tool chains."
   },
   "psi": {
-   "evidence_quote": "The Population Stability Index on features like query length, intent label distribution, or retrieved-document identity",
-   "generated_at": "2026-12-28T02:39:15-05:00",
-   "input_hash": "7fcbcdd7aa8a8011",
+   "evidence_quote": "PSI compares equal-frequency bin ratios of the current window against the baseline",
+   "generated_at": "2026-12-30T19:48:15-05:00",
+   "input_hash": "1b2cb83a81ae7b9e",
    "model": "inkling-2-mini",
    "name": "PSI",
    "prompt_version": "d4",
@@ -93632,13 +93676,13 @@
     "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
     "nightly-eval-with-explicit-thresholds-catches-drift-in-hours-not-weeks",
     "notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control",
-    "notes-on-closing-the-loop-production-drift-detection-for-llm-evals",
-    "notes-on-continuous-eval-drift-detection-2026-nightly-regression-for-production-agents-taliyo"
+    "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
+    "notes-on-closing-the-loop-production-drift-detection-for-llm-evals"
    ],
-   "text": "PSI is the Population Stability Index used to detect distribution shift in input features, flagging golden-set coverage aging before scores drop.",
+   "text": "PSI is the Population Stability Index, a measure of how much input-feature distributions shift against a baseline, used to flag coverage aging and drift before scores drop.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages define PSI as Population Stability Index on input features, flagging golden-set coverage aging before scores drop."
+   "verifier_reason": "Passages define PSI as Population Stability Index comparing current-window bin ratios against baseline, flagging coverage aging and drift before scores drop."
   },
   "public-agent-trajectories": {
    "evidence_quote": "public agent trajectories with 315,320 decoded reasoning blocks",
@@ -101610,6 +101654,22 @@
    "type": "Tool",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "roc-analysis": {
+   "evidence_quote": "ROC analysis against historical user-impacting events",
+   "generated_at": "2026-12-30T19:49:33-05:00",
+   "input_hash": "60c81ba376cb6245",
+   "model": "inkling-2-mini",
+   "name": "ROC analysis",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
+    "window-horizons-and-a-frozen-baseline-govern-production-drift-gates"
+   ],
+   "text": "ROC analysis is a method used to analyze thresholds against historical user-impacting events, trading false positives against false negatives and favoring low false-negative rates.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages state ROC analysis analyzes thresholds against historical user-impacting events, trading false positives against false negatives and favoring low false-negative rates."
   },
   "roc-auc": {
    "evidence_quote": "ROC-AUC is robust to class imbalance",
@@ -112769,21 +112829,22 @@
   },
   "stratified-sampling": {
    "evidence_quote": "uniform sampling is replaced by stratified sampling with a floor per segment",
-   "generated_at": "2026-12-28T06:38:50-05:00",
-   "input_hash": "f69ecc3a04c52c11",
+   "generated_at": "2026-12-30T19:49:01-05:00",
+   "input_hash": "8a2d84ad76368e23",
    "model": "inkling-2-mini",
    "name": "stratified sampling",
    "prompt_version": "d4",
    "source_notes": [
     "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
     "notes-on-aggregate-eval-scores-hid-a-14-point-regression-in-one-user-segment",
+    "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
     "notes-on-llm-evaluation-infrastructure-the-complete-guide",
     "notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments-73e504"
    ],
-   "text": "Stratified sampling is a sampling technique that draws cases or tasks within strata, often with a floor per segment or grouping by baseline failure modes, initial scores and verifier pass rates.",
+   "text": "Stratified sampling is a technique that samples cases or tasks across strata so each group is represented, often with a floor per segment.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages describe stratified sampling as drawing cases/tasks within strata, with per-segment floors and grouping by failure modes, scores, and verifier pass rates."
+   "verifier_reason": "Passages describe sampling live traffic/tasks across strata, with floors per segment and grouping by failure modes, scores, pass rates."
   },
   "stratified-split": {
    "evidence_quote": "A stratified split over judgement tasks would still look honest on the surface, matching baseline score and pass rate across the slices",
@@ -126566,5 +126627,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-30T18:49:52-05:00"
+ "updated_at": "2026-12-30T19:49:56-05:00"
 }

@@ -2655,7 +2655,9 @@
   "drift-monitoring": {
    "name": "drift monitoring",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "drift monitoring pipeline"
+   ],
    "status": "auto"
   },
   "accuracy": {
@@ -69445,6 +69447,144 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "armalo": {
+   "name": "Armalo",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "knowledge-base-drift-monitoring-pipeline": {
+   "name": "Knowledge base drift monitoring pipeline",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "collection": {
+   "name": "collection",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "alerting": {
+   "name": "alerting",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "remediation": {
+   "name": "remediation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "window-based-feature-aggregation": {
+   "name": "window-based feature aggregation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "multi-algorithm-confirmation": {
+   "name": "multi-algorithm confirmation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "threshold-refinement": {
+   "name": "threshold refinement",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "infrastructure": {
+   "name": "infrastructure",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "roc-analysis": {
+   "name": "ROC analysis",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bonferroni-correction": {
+   "name": "Bonferroni correction",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ks-statistic": {
+   "name": "KS statistic",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ece-delta": {
+   "name": "ECE delta",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "embedding-distance": {
+   "name": "embedding distance",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "alert-severity": {
+   "name": "Alert severity",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "exponentially-weighted-moving-average-baselines": {
+   "name": "Exponentially weighted moving-average baselines",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "frozen-3-month-long-term-baseline": {
+   "name": "frozen 3-month long-term baseline",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gradual-drift": {
+   "name": "gradual drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "three-horizons": {
+   "name": "three horizons",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "adaptive-baseline": {
+   "name": "adaptive baseline",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "decorrelation": {
+   "name": "decorrelation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "multi-signal-confirmation": {
+   "name": "multi-signal confirmation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "drift-pipeline-source": {
+   "name": "drift-pipeline source",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -108250,6 +108390,156 @@
    "string": 0.714,
    "cosine": 0.903,
    "note": "notes-on-when-a-coding-agent-says-done-how-do-you-accept-it-a-2026-survey-of-the-verification-layer",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Armalo",
+   "b": "ARMO",
+   "b_id": "armo",
+   "string": 0.8,
+   "cosine": 0.829,
+   "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Knowledge base drift monitoring pipeline",
+   "b": "Windowed drift monitoring",
+   "b_id": "windowed-drift-monitoring",
+   "string": 0.786,
+   "cosine": 0.731,
+   "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "collection",
+   "b": "collective",
+   "b_id": "collective",
+   "string": 0.8,
+   "cosine": 0.756,
+   "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "alerting",
+   "b": "Clearing",
+   "b_id": "clearing",
+   "string": 0.75,
+   "cosine": 0.698,
+   "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "remediation",
+   "b": "re-derivation",
+   "b_id": "re-derivation",
+   "string": 0.75,
+   "cosine": 0.712,
+   "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "multi-algorithm confirmation",
+   "b": "Multi-window confirmation",
+   "b_id": "multi-window-confirmation",
+   "string": 0.755,
+   "cosine": 0.809,
+   "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "infrastructure",
+   "b": "eval infrastructure",
+   "b_id": "eval-infrastructure",
+   "string": 0.848,
+   "cosine": 0.758,
+   "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "ROC analysis",
+   "b": "error analysis",
+   "b_id": "error-analysis",
+   "string": 0.833,
+   "cosine": 0.712,
+   "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "ECE delta",
+   "b": "score delta",
+   "b_id": "score-delta",
+   "string": 0.8,
+   "cosine": 0.721,
+   "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Alert severity",
+   "b": "alert event",
+   "b_id": "alert-event",
+   "string": 0.8,
+   "cosine": 0.784,
+   "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "gradual drift",
+   "b": "goal drift",
+   "b_id": "goal-drift",
+   "string": 0.783,
+   "cosine": 0.842,
+   "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "three horizons",
+   "b": "time horizon",
+   "b_id": "time-horizon",
+   "string": 0.8,
+   "cosine": 0.75,
+   "note": "window-horizons-and-a-frozen-baseline-govern-production-drift-gates",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "adaptive baseline",
+   "b": "MAD baseline",
+   "b_id": "mad-baseline",
+   "string": 0.759,
+   "cosine": 0.827,
+   "note": "window-horizons-and-a-frozen-baseline-govern-production-drift-gates",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "decorrelation",
+   "b": "correlation ID",
+   "b_id": "correlation-id",
+   "string": 0.815,
+   "cosine": 0.679,
+   "note": "window-horizons-and-a-frozen-baseline-govern-production-drift-gates",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "multi-signal confirmation",
+   "b": "Multi-window confirmation",
+   "b_id": "multi-window-confirmation",
+   "string": 0.84,
+   "cosine": 0.83,
+   "note": "window-horizons-and-a-frozen-baseline-govern-production-drift-gates",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

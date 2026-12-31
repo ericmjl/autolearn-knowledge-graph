@@ -29139,7 +29139,7 @@
   "type": "Concept",
   "quote": "Evidence receipts and independent checks turn false done into an observable event",
   "id": "false-done",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evidence-receipts-and-independent-checks-turn-false-done-into-an-observable-event",
@@ -29157,7 +29157,7 @@
   "type": "Method",
   "quote": "A pre-done gate refuses the word done until project tests and linters run, then retries up to a cap before rolling the run back.",
   "id": "pre-done-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evidence-receipts-and-independent-checks-turn-false-done-into-an-observable-event",
@@ -29166,7 +29166,7 @@
   "type": "Method",
   "quote": "Platform Stop hooks run the check as an external process rather than a prompt instruction.",
   "id": "platform-stop-hooks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evidence-receipts-and-independent-checks-turn-false-done-into-an-observable-event",
@@ -29175,7 +29175,7 @@
   "type": "Method",
   "quote": "Side-channel records hook the tool lifecycle and compare the closing summary against the actual calls.",
   "id": "side-channel-records",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evidence-receipts-and-independent-checks-turn-false-done-into-an-observable-event",
@@ -29184,7 +29184,7 @@
   "type": "Method",
   "quote": "Sandboxed implement runs the worker in an isolated worktree, and the harness reads the diff from git, re-runs in a fresh sandbox, and reverts production changes",
   "id": "sandboxed-implement-runs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evidence-receipts-and-independent-checks-turn-false-done-into-an-observable-event",
@@ -29193,7 +29193,7 @@
   "type": "Method",
   "quote": "Front-loaded acceptance makes vague criteria unable to start, and a parity harness stands old and new APIs side by side for rewrites.",
   "id": "front-loaded-acceptance",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evidence-receipts-and-independent-checks-turn-false-done-into-an-observable-event",
@@ -29202,7 +29202,7 @@
   "type": "Method",
   "quote": "Front-loaded acceptance makes vague criteria unable to start, and a parity harness stands old and new APIs side by side for rewrites.",
   "id": "parity-harness",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evidence-receipts-and-independent-checks-turn-false-done-into-an-observable-event",
@@ -29211,7 +29211,7 @@
   "type": "Concept",
   "quote": "Naming the inert-test failure mode in the brief moved an identical job from 1 of 3 real tests to 3 of 3.",
   "id": "inert-test-failure-mode",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evidence-receipts-and-independent-checks-turn-false-done-into-an-observable-event",
@@ -29220,7 +29220,7 @@
   "type": "Metric",
   "quote": "Gate strength is the number that matters: measured breakage is 13% when gates catch injected mutants, 8% when they miss, and 0% when the gate is vacuous",
   "id": "gate-strength",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evidence-receipts-and-independent-checks-turn-false-done-into-an-observable-event",
@@ -29238,7 +29238,7 @@
   "type": "Metric",
   "quote": "measured breakage is 13% when gates catch injected mutants",
   "id": "measured-breakage",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evidence-saturation-not-verbal-agreement-ends-a-multi-agent-debate",
@@ -62628,6 +62628,267 @@
   "type": "Method",
   "quote": "Binary criteria and a no-prose instruction keep judge output parseable",
   "id": "no-prose-instruction",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
+  "kind": "source-note",
+  "surface": "Armalo",
+  "type": "Organization",
+  "quote": "Notes on: Building a Knowledge Base Drift Monitoring Pipeline for Production AI Agents — Armalo",
+  "id": "armalo",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
+  "kind": "source-note",
+  "surface": "Knowledge base drift monitoring pipeline",
+  "type": "Concept",
+  "quote": "Building a Knowledge Base Drift Monitoring Pipeline for Production AI Agents",
+  "id": "knowledge-base-drift-monitoring-pipeline",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
+  "kind": "source-note",
+  "surface": "drift monitoring pipeline",
+  "type": "Concept",
+  "quote": "An engineering specification for a production drift monitoring pipeline across five layers",
+  "id": "drift-monitoring",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
+  "kind": "source-note",
+  "surface": "collection",
+  "type": "Concept",
+  "quote": "across five layers: collection, extraction, detection, alerting, and remediation",
+  "id": "collection",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
+  "kind": "source-note",
+  "surface": "extraction",
+  "type": "Concept",
+  "quote": "across five layers: collection, extraction, detection, alerting, and remediation",
+  "id": "extraction",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
+  "kind": "source-note",
+  "surface": "detection",
+  "type": "Concept",
+  "quote": "across five layers: collection, extraction, detection, alerting, and remediation",
+  "id": "detection",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
+  "kind": "source-note",
+  "surface": "alerting",
+  "type": "Concept",
+  "quote": "across five layers: collection, extraction, detection, alerting, and remediation",
+  "id": "alerting",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
+  "kind": "source-note",
+  "surface": "remediation",
+  "type": "Concept",
+  "quote": "across five layers: collection, extraction, detection, alerting, and remediation",
+  "id": "remediation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
+  "kind": "source-note",
+  "surface": "stratified sampling",
+  "type": "Method",
+  "quote": "it spells out stratified sampling, window-based feature aggregation, multi-algorithm confirmation, threshold refinement, and resilience checks",
+  "id": "stratified-sampling",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
+  "kind": "source-note",
+  "surface": "window-based feature aggregation",
+  "type": "Method",
+  "quote": "it spells out stratified sampling, window-based feature aggregation, multi-algorithm confirmation, threshold refinement, and resilience checks",
+  "id": "window-based-feature-aggregation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
+  "kind": "source-note",
+  "surface": "multi-algorithm confirmation",
+  "type": "Method",
+  "quote": "it spells out stratified sampling, window-based feature aggregation, multi-algorithm confirmation, threshold refinement, and resilience checks",
+  "id": "multi-algorithm-confirmation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
+  "kind": "source-note",
+  "surface": "threshold refinement",
+  "type": "Method",
+  "quote": "it spells out stratified sampling, window-based feature aggregation, multi-algorithm confirmation, threshold refinement, and resilience checks",
+  "id": "threshold-refinement",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
+  "kind": "source-note",
+  "surface": "drift detection",
+  "type": "Concept",
+  "quote": "drift detection fails in production not because the statistics are wrong but because the infrastructure is missing",
+  "id": "drift-detection",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
+  "kind": "source-note",
+  "surface": "infrastructure",
+  "type": "Concept",
+  "quote": "because the infrastructure is missing",
+  "id": "infrastructure",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
+  "kind": "source-note",
+  "surface": "KS test",
+  "type": "Method",
+  "quote": "The two-sample KS test assumes i.i.d. samples, which breaks on temporally autocorrelated inference streams",
+  "id": "ks-tests",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
+  "kind": "source-note",
+  "surface": "CUSUM",
+  "type": "Method",
+  "quote": "CUSUM tracks cumulative deviations from a target value.",
+  "id": "cusum",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
+  "kind": "source-note",
+  "surface": "PSI",
+  "type": "Metric",
+  "quote": "PSI compares equal-frequency bin ratios of the current window against the baseline",
+  "id": "psi",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
+  "kind": "source-note",
+  "surface": "ROC analysis",
+  "type": "Method",
+  "quote": "thresholds are analyzed with ROC analysis against historical events",
+  "id": "roc-analysis",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
+  "kind": "source-note",
+  "surface": "Bonferroni correction",
+  "type": "Method",
+  "quote": "the spec subsamples every k-th event and applies Bonferroni correction across feature dimensions",
+  "id": "bonferroni-correction",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
+  "kind": "source-note",
+  "surface": "Cohen's d",
+  "type": "Metric",
+  "quote": "it pairs the p-value with the KS statistic or Cohen's d to separate statistical from practical significance",
+  "id": "cohen-s-d",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
+  "kind": "source-note",
+  "surface": "KS statistic",
+  "type": "Metric",
+  "quote": "it pairs the p-value with the KS statistic or Cohen's d to separate statistical from practical significance",
+  "id": "ks-statistic",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
+  "kind": "source-note",
+  "surface": "ECE delta",
+  "type": "Metric",
+  "quote": "PSI above 0.10, KS p<0.05, ECE delta above 0.03, CUSUM alert, and embedding distance above 0.15 each count as signals",
+  "id": "ece-delta",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
+  "kind": "source-note",
+  "surface": "embedding distance",
+  "type": "Metric",
+  "quote": "PSI above 0.10, KS p<0.05, ECE delta above 0.03, CUSUM alert, and embedding distance above 0.15 each count as signals",
+  "id": "embedding-distance",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
+  "kind": "source-note",
+  "surface": "Alert severity",
+  "type": "Concept",
+  "quote": "Alert severity requires multi-signal confirmation.",
+  "id": "alert-severity",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
+  "kind": "source-note",
+  "surface": "Exponentially weighted moving-average baselines",
+  "type": "Method",
+  "quote": "Exponentially weighted moving-average baselines with a 7-14 day half-life adapt to slow shifts but also to real drift",
+  "id": "exponentially-weighted-moving-average-baselines",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
+  "kind": "source-note",
+  "surface": "frozen 3-month long-term baseline",
+  "type": "Concept",
+  "quote": "running absolute comparisons against a frozen 3-month long-term baseline in parallel",
+  "id": "frozen-3-month-long-term-baseline",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
+  "kind": "source-note",
+  "surface": "gradual drift",
+  "type": "Concept",
+  "quote": "Adaptive baselines can absorb gradual drift",
+  "id": "gradual-drift",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
+  "kind": "source-note",
+  "surface": "Alert fatigue",
+  "type": "Concept",
+  "quote": "Alert fatigue is a monitored failure mode",
+  "id": "alert-fatigue",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
+  "kind": "source-note",
+  "surface": "false positive rate",
+  "type": "Metric",
+  "quote": "If the false positive rate exceeds 40% in any 7-day window, thresholds need recalibration",
+  "id": "false-positive-rate",
   "how": "alias"
  },
  {
@@ -136509,7 +136770,7 @@
   "type": "Concept",
   "quote": "A survey of the false-done problem in coding agents: an agent's closing sentence is a claim, not evidence.",
   "id": "false-done-problem",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-a-coding-agent-says-done-how-do-you-accept-it-a-2026-survey-of-the-verification-layer",
@@ -136518,7 +136779,7 @@
   "type": "Tool",
   "quote": "A field record from the Nom Army harness (16 days, 547 jobs, 265 self-reported done claims, 24 that did not hold)",
   "id": "nom-army-harness",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-a-coding-agent-says-done-how-do-you-accept-it-a-2026-survey-of-the-verification-layer",
@@ -136608,7 +136869,7 @@
   "type": "Concept",
   "quote": "shared misunderstanding across implementation and tests (the AI Agreement Loop)",
   "id": "ai-agreement-loop",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and",
@@ -172825,6 +173086,114 @@
   "quote": "Evals are product-specific checks run on a cadence, from fast unit tests on every change to human/model eval and A/B testing at higher cost",
   "id": "b-testing",
   "how": "alias"
+ },
+ {
+  "note": "window-horizons-and-a-frozen-baseline-govern-production-drift-gates",
+  "kind": "evergreen",
+  "surface": "three horizons",
+  "type": "Concept",
+  "quote": "Features aggregate at three horizons (1-hour for sudden shifts, 24-hour for daily patterns, 7-day for gradual drift)",
+  "id": "three-horizons",
+  "how": "new"
+ },
+ {
+  "note": "window-horizons-and-a-frozen-baseline-govern-production-drift-gates",
+  "kind": "evergreen",
+  "surface": "drift gate",
+  "type": "Concept",
+  "quote": "Window size and baseline width govern what a drift gate can see.",
+  "id": "drift-gate",
+  "how": "alias"
+ },
+ {
+  "note": "window-horizons-and-a-frozen-baseline-govern-production-drift-gates",
+  "kind": "evergreen",
+  "surface": "frozen baseline",
+  "type": "Concept",
+  "quote": "divergence from the three-month frozen baseline that the adaptive baseline hides is itself a drift signal.",
+  "id": "frozen-baseline",
+  "how": "alias"
+ },
+ {
+  "note": "window-horizons-and-a-frozen-baseline-govern-production-drift-gates",
+  "kind": "evergreen",
+  "surface": "adaptive baseline",
+  "type": "Concept",
+  "quote": "the adaptive baseline (EWMA, half-life 7-14 days)",
+  "id": "adaptive-baseline",
+  "how": "new"
+ },
+ {
+  "note": "window-horizons-and-a-frozen-baseline-govern-production-drift-gates",
+  "kind": "evergreen",
+  "surface": "EWMA",
+  "type": "Method",
+  "quote": "the adaptive baseline (EWMA, half-life 7-14 days)",
+  "id": "ewma",
+  "how": "alias"
+ },
+ {
+  "note": "window-horizons-and-a-frozen-baseline-govern-production-drift-gates",
+  "kind": "evergreen",
+  "surface": "PSI",
+  "type": "Method",
+  "quote": "PSI in 10 equal-frequency bins with domain-specific thresholds",
+  "id": "psi",
+  "how": "alias"
+ },
+ {
+  "note": "window-horizons-and-a-frozen-baseline-govern-production-drift-gates",
+  "kind": "evergreen",
+  "surface": "CUSUM",
+  "type": "Method",
+  "quote": "CUSUM allowance at half the in-control standard deviation with a 4-5x-sigma decision threshold",
+  "id": "cusum",
+  "how": "alias"
+ },
+ {
+  "note": "window-horizons-and-a-frozen-baseline-govern-production-drift-gates",
+  "kind": "evergreen",
+  "surface": "Bonferroni correction",
+  "type": "Method",
+  "quote": "Bonferroni correction across feature dimensions",
+  "id": "bonferroni-correction",
+  "how": "alias"
+ },
+ {
+  "note": "window-horizons-and-a-frozen-baseline-govern-production-drift-gates",
+  "kind": "evergreen",
+  "surface": "decorrelation",
+  "type": "Method",
+  "quote": "decorrelation of autocorrelated samples (subsample every k-th event)",
+  "id": "decorrelation",
+  "how": "new"
+ },
+ {
+  "note": "window-horizons-and-a-frozen-baseline-govern-production-drift-gates",
+  "kind": "evergreen",
+  "surface": "multi-signal confirmation",
+  "type": "Method",
+  "quote": "multi-signal confirmation before any high-severity alert",
+  "id": "multi-signal-confirmation",
+  "how": "new"
+ },
+ {
+  "note": "window-horizons-and-a-frozen-baseline-govern-production-drift-gates",
+  "kind": "evergreen",
+  "surface": "ROC analysis",
+  "type": "Method",
+  "quote": "ROC analysis against historical user-impacting events",
+  "id": "roc-analysis",
+  "how": "alias"
+ },
+ {
+  "note": "window-horizons-and-a-frozen-baseline-govern-production-drift-gates",
+  "kind": "evergreen",
+  "surface": "drift-pipeline source",
+  "type": "Tool",
+  "quote": "The mechanics beneath both live in the drift-pipeline source",
+  "id": "drift-pipeline-source",
+  "how": "new"
  },
  {
   "note": "windowed-drift-monitoring-is-the-fence-that-catches-a-frozen-eval-set-lying",

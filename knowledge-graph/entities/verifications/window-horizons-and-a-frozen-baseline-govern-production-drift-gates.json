@@ -1,0 +1,78 @@
+{
+ "note": "window-horizons-and-a-frozen-baseline-govern-production-drift-gates",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1321,
+ "completion_tokens": 867,
+ "reasoning_tokens": 554,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.5,
+ "completion_tokens_all": 867,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "three horizons",
+   "relation": "part_of",
+   "target": "drift gate",
+   "verdict": "co_mention",
+   "reason": "Three horizons are mentioned as feature aggregation levels, not as part of the drift gate."
+  },
+  {
+   "id": 1,
+   "source": "adaptive baseline",
+   "relation": "uses",
+   "target": "EWMA",
+   "verdict": "supported",
+   "reason": "Quote explicitly identifies the adaptive baseline as EWMA."
+  },
+  {
+   "id": 2,
+   "source": "frozen baseline",
+   "relation": "contrasts_with",
+   "target": "adaptive baseline",
+   "verdict": "supported",
+   "reason": "Quote sets frozen baseline divergence against what the adaptive baseline hides."
+  },
+  {
+   "id": 3,
+   "source": "PSI",
+   "relation": "part_of",
+   "target": "drift-pipeline source",
+   "verdict": "supported",
+   "reason": "PSI is listed among mechanics in the drift-pipeline source."
+  },
+  {
+   "id": 4,
+   "source": "CUSUM",
+   "relation": "part_of",
+   "target": "drift-pipeline source",
+   "verdict": "supported",
+   "reason": "CUSUM allowance is listed among drift-pipeline source mechanics."
+  },
+  {
+   "id": 5,
+   "source": "Bonferroni correction",
+   "relation": "part_of",
+   "target": "drift-pipeline source",
+   "verdict": "supported",
+   "reason": "Bonferroni correction is listed among drift-pipeline source mechanics."
+  },
+  {
+   "id": 6,
+   "source": "decorrelation",
+   "relation": "part_of",
+   "target": "drift-pipeline source",
+   "verdict": "supported",
+   "reason": "Decorrelation is listed among drift-pipeline source mechanics."
+  },
+  {
+   "id": 7,
+   "source": "multi-signal confirmation",
+   "relation": "part_of",
+   "target": "drift-pipeline source",
+   "verdict": "supported",
+   "reason": "Multi-signal confirmation is listed among drift-pipeline source mechanics."
+  }
+ ]
+}

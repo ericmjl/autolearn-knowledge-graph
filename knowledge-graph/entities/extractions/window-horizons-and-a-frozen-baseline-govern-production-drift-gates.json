@@ -1,0 +1,155 @@
+{
+ "note": "window-horizons-and-a-frozen-baseline-govern-production-drift-gates",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "67c4939b773a2f91",
+ "extracted_at": "2026-12-30T19:09:13-05:00",
+ "prompt_tokens": 1457,
+ "completion_tokens": 4160,
+ "reasoning_tokens": 2925,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 109.1,
+ "completion_tokens_all": 4160,
+ "entities": [
+  {
+   "name": "three horizons",
+   "type": "Concept",
+   "quote": "Features aggregate at three horizons (1-hour for sudden shifts, 24-hour for daily patterns, 7-day for gradual drift)"
+  },
+  {
+   "name": "drift gate",
+   "type": "Concept",
+   "quote": "Window size and baseline width govern what a drift gate can see."
+  },
+  {
+   "name": "frozen baseline",
+   "type": "Concept",
+   "quote": "divergence from the three-month frozen baseline that the adaptive baseline hides is itself a drift signal."
+  },
+  {
+   "name": "adaptive baseline",
+   "type": "Concept",
+   "quote": "the adaptive baseline (EWMA, half-life 7-14 days)"
+  },
+  {
+   "name": "EWMA",
+   "type": "Method",
+   "quote": "the adaptive baseline (EWMA, half-life 7-14 days)"
+  },
+  {
+   "name": "PSI",
+   "type": "Method",
+   "quote": "PSI in 10 equal-frequency bins with domain-specific thresholds"
+  },
+  {
+   "name": "CUSUM",
+   "type": "Method",
+   "quote": "CUSUM allowance at half the in-control standard deviation with a 4-5x-sigma decision threshold"
+  },
+  {
+   "name": "Bonferroni correction",
+   "type": "Method",
+   "quote": "Bonferroni correction across feature dimensions"
+  },
+  {
+   "name": "decorrelation",
+   "type": "Method",
+   "quote": "decorrelation of autocorrelated samples (subsample every k-th event)"
+  },
+  {
+   "name": "multi-signal confirmation",
+   "type": "Method",
+   "quote": "multi-signal confirmation before any high-severity alert"
+  },
+  {
+   "name": "ROC analysis",
+   "type": "Method",
+   "quote": "ROC analysis against historical user-impacting events"
+  },
+  {
+   "name": "drift-pipeline source",
+   "type": "Tool",
+   "quote": "The mechanics beneath both live in the drift-pipeline source"
+  }
+ ],
+ "relations": [
+  {
+   "source": "adaptive baseline",
+   "relation": "uses",
+   "target": "EWMA",
+   "quote": "the adaptive baseline (EWMA, half-life 7-14 days)",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly identifies the adaptive baseline as EWMA.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "frozen baseline",
+   "relation": "contrasts_with",
+   "target": "adaptive baseline",
+   "quote": "divergence from the three-month frozen baseline that the adaptive baseline hides is itself a drift signal.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets frozen baseline divergence against what the adaptive baseline hides."
+  },
+  {
+   "source": "PSI",
+   "relation": "part_of",
+   "target": "drift-pipeline source",
+   "quote": "The mechanics beneath both live in the drift-pipeline source: decorrelation of autocorrelated samples (subsample every k-th event), Bonferroni correction across feature dimensions, PSI in 10 equal-frequency bins with domain-specific thresholds",
+   "verifier": "supported",
+   "verifier_reason": "PSI is listed among mechanics in the drift-pipeline source."
+  },
+  {
+   "source": "CUSUM",
+   "relation": "part_of",
+   "target": "drift-pipeline source",
+   "quote": "The mechanics beneath both live in the drift-pipeline source: decorrelation of autocorrelated samples (subsample every k-th event), Bonferroni correction across feature dimensions, PSI in 10 equal-frequency bins with domain-specific thresholds, CUSUM allowance at half the in-control standard deviation",
+   "verifier": "supported",
+   "verifier_reason": "CUSUM allowance is listed among drift-pipeline source mechanics."
+  },
+  {
+   "source": "Bonferroni correction",
+   "relation": "part_of",
+   "target": "drift-pipeline source",
+   "quote": "The mechanics beneath both live in the drift-pipeline source: decorrelation of autocorrelated samples (subsample every k-th event), Bonferroni correction across feature dimensions",
+   "verifier": "supported",
+   "verifier_reason": "Bonferroni correction is listed among drift-pipeline source mechanics."
+  },
+  {
+   "source": "decorrelation",
+   "relation": "part_of",
+   "target": "drift-pipeline source",
+   "quote": "The mechanics beneath both live in the drift-pipeline source: decorrelation of autocorrelated samples (subsample every k-th event)",
+   "verifier": "supported",
+   "verifier_reason": "Decorrelation is listed among drift-pipeline source mechanics."
+  },
+  {
+   "source": "multi-signal confirmation",
+   "relation": "part_of",
+   "target": "drift-pipeline source",
+   "quote": "The mechanics beneath both live in the drift-pipeline source: decorrelation of autocorrelated samples (subsample every k-th event), Bonferroni correction across feature dimensions, PSI in 10 equal-frequency bins with domain-specific thresholds, CUSUM allowance at half the in-control standard deviation with a 4-5x-sigma decision threshold, and multi-signal confirmation before any high-severity alert.",
+   "verifier": "supported",
+   "verifier_reason": "Multi-signal confirmation is listed among drift-pipeline source mechanics."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "three horizons",
+   "relation": "part_of",
+   "target": "drift gate",
+   "quote": "Window size and baseline width govern what a drift gate can see. Features aggregate at three horizons (1-hour for sudden shifts, 24-hour for daily patterns, 7-day for gradual drift)",
+   "verifier": "co_mention",
+   "verifier_reason": "Three horizons are mentioned as feature aggregation levels, not as part of the drift gate."
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
+ "verifier_version": "v2",
+ "candidates": 14,
+ "prompt_tokens": 1587,
+ "completion_tokens": 1987,
+ "reasoning_tokens": 1458,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 28.3,
+ "completion_tokens_all": 1987,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "collection",
+   "relation": "part_of",
+   "target": "drift monitoring pipeline",
+   "verdict": "supported",
+   "reason": "Quote lists collection as one of five pipeline layers."
+  },
+  {
+   "id": 1,
+   "source": "extraction",
+   "relation": "part_of",
+   "target": "drift monitoring pipeline",
+   "verdict": "supported",
+   "reason": "Quote lists extraction as one of five pipeline layers."
+  },
+  {
+   "id": 2,
+   "source": "detection",
+   "relation": "part_of",
+   "target": "drift monitoring pipeline",
+   "verdict": "supported",
+   "reason": "Quote lists detection as one of five pipeline layers."
+  },
+  {
+   "id": 3,
+   "source": "alerting",
+   "relation": "part_of",
+   "target": "drift monitoring pipeline",
+   "verdict": "supported",
+   "reason": "Quote lists alerting as one of five pipeline layers."
+  },
+  {
+   "id": 4,
+   "source": "remediation",
+   "relation": "part_of",
+   "target": "drift monitoring pipeline",
+   "verdict": "supported",
+   "reason": "Quote lists remediation as one of five pipeline layers."
+  },
+  {
+   "id": 5,
+   "source": "drift detection",
+   "relation": "depends_on",
+   "target": "infrastructure",
+   "verdict": "supported",
+   "reason": "Quote says drift detection fails because infrastructure is missing."
+  },
+  {
+   "id": 6,
+   "source": "KS test",
+   "relation": "uses",
+   "target": "Bonferroni correction",
+   "verdict": "co_mention",
+   "reason": "Spec applies Bonferroni correction; KS test only mentioned separately."
+  },
+  {
+   "id": 7,
+   "source": "KS test",
+   "relation": "measured_by",
+   "target": "KS statistic",
+   "verdict": "supported",
+   "reason": "Quote says the test pairs the p-value with the KS statistic."
+  },
+  {
+   "id": 8,
+   "source": "Alert severity",
+   "relation": "uses",
+   "target": "PSI",
+   "verdict": "supported",
+   "reason": "PSI above 0.10 counts as a signal for alert severity."
+  },
+  {
+   "id": 9,
+   "source": "Alert severity",
+   "relation": "uses",
+   "target": "CUSUM",
+   "verdict": "supported",
+   "reason": "CUSUM alert counts as a signal for alert severity."
+  },
+  {
+   "id": 10,
+   "source": "Alert severity",
+   "relation": "uses",
+   "target": "ECE delta",
+   "verdict": "supported",
+   "reason": "ECE delta above 0.03 counts as a signal for alert severity."
+  },
+  {
+   "id": 11,
+   "source": "Alert severity",
+   "relation": "uses",
+   "target": "embedding distance",
+   "verdict": "supported",
+   "reason": "Embedding distance above 0.15 counts as a signal for alert severity."
+  },
+  {
+   "id": 12,
+   "source": "Exponentially weighted moving-average baselines",
+   "relation": "contrasts_with",
+   "target": "frozen 3-month long-term baseline",
+   "verdict": "supported",
+   "reason": "Quote sets EWMA baselines against frozen 3-month baseline in parallel."
+  },
+  {
+   "id": 13,
+   "source": "Alert fatigue",
+   "relation": "measured_by",
+   "target": "false positive rate",
+   "verdict": "supported",
+   "reason": "False positive rate exceeding 40% triggers recalibration of alert fatigue."
+  }
+ ]
+}

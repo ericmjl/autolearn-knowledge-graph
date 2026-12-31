@@ -1,0 +1,289 @@
+{
+ "note": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "90ddb6164b79649c",
+ "extracted_at": "2026-12-30T19:15:19-05:00",
+ "seconds": 469.0,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 11102,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Armalo",
+   "type": "Organization",
+   "quote": "Notes on: Building a Knowledge Base Drift Monitoring Pipeline for Production AI Agents — Armalo"
+  },
+  {
+   "name": "Knowledge base drift monitoring pipeline",
+   "type": "Concept",
+   "quote": "Building a Knowledge Base Drift Monitoring Pipeline for Production AI Agents"
+  },
+  {
+   "name": "drift monitoring pipeline",
+   "type": "Concept",
+   "quote": "An engineering specification for a production drift monitoring pipeline across five layers"
+  },
+  {
+   "name": "collection",
+   "type": "Concept",
+   "quote": "across five layers: collection, extraction, detection, alerting, and remediation"
+  },
+  {
+   "name": "extraction",
+   "type": "Concept",
+   "quote": "across five layers: collection, extraction, detection, alerting, and remediation"
+  },
+  {
+   "name": "detection",
+   "type": "Concept",
+   "quote": "across five layers: collection, extraction, detection, alerting, and remediation"
+  },
+  {
+   "name": "alerting",
+   "type": "Concept",
+   "quote": "across five layers: collection, extraction, detection, alerting, and remediation"
+  },
+  {
+   "name": "remediation",
+   "type": "Concept",
+   "quote": "across five layers: collection, extraction, detection, alerting, and remediation"
+  },
+  {
+   "name": "stratified sampling",
+   "type": "Method",
+   "quote": "it spells out stratified sampling, window-based feature aggregation, multi-algorithm confirmation, threshold refinement, and resilience checks"
+  },
+  {
+   "name": "window-based feature aggregation",
+   "type": "Method",
+   "quote": "it spells out stratified sampling, window-based feature aggregation, multi-algorithm confirmation, threshold refinement, and resilience checks"
+  },
+  {
+   "name": "multi-algorithm confirmation",
+   "type": "Method",
+   "quote": "it spells out stratified sampling, window-based feature aggregation, multi-algorithm confirmation, threshold refinement, and resilience checks"
+  },
+  {
+   "name": "threshold refinement",
+   "type": "Method",
+   "quote": "it spells out stratified sampling, window-based feature aggregation, multi-algorithm confirmation, threshold refinement, and resilience checks"
+  },
+  {
+   "name": "drift detection",
+   "type": "Concept",
+   "quote": "drift detection fails in production not because the statistics are wrong but because the infrastructure is missing"
+  },
+  {
+   "name": "infrastructure",
+   "type": "Concept",
+   "quote": "because the infrastructure is missing"
+  },
+  {
+   "name": "KS test",
+   "type": "Method",
+   "quote": "The two-sample KS test assumes i.i.d. samples, which breaks on temporally autocorrelated inference streams"
+  },
+  {
+   "name": "CUSUM",
+   "type": "Method",
+   "quote": "CUSUM tracks cumulative deviations from a target value."
+  },
+  {
+   "name": "PSI",
+   "type": "Metric",
+   "quote": "PSI compares equal-frequency bin ratios of the current window against the baseline"
+  },
+  {
+   "name": "ROC analysis",
+   "type": "Method",
+   "quote": "thresholds are analyzed with ROC analysis against historical events"
+  },
+  {
+   "name": "Bonferroni correction",
+   "type": "Method",
+   "quote": "the spec subsamples every k-th event and applies Bonferroni correction across feature dimensions"
+  },
+  {
+   "name": "Cohen's d",
+   "type": "Metric",
+   "quote": "it pairs the p-value with the KS statistic or Cohen's d to separate statistical from practical significance"
+  },
+  {
+   "name": "KS statistic",
+   "type": "Metric",
+   "quote": "it pairs the p-value with the KS statistic or Cohen's d to separate statistical from practical significance"
+  },
+  {
+   "name": "ECE delta",
+   "type": "Metric",
+   "quote": "PSI above 0.10, KS p<0.05, ECE delta above 0.03, CUSUM alert, and embedding distance above 0.15 each count as signals"
+  },
+  {
+   "name": "embedding distance",
+   "type": "Metric",
+   "quote": "PSI above 0.10, KS p<0.05, ECE delta above 0.03, CUSUM alert, and embedding distance above 0.15 each count as signals"
+  },
+  {
+   "name": "Alert severity",
+   "type": "Concept",
+   "quote": "Alert severity requires multi-signal confirmation."
+  },
+  {
+   "name": "Exponentially weighted moving-average baselines",
+   "type": "Method",
+   "quote": "Exponentially weighted moving-average baselines with a 7-14 day half-life adapt to slow shifts but also to real drift"
+  },
+  {
+   "name": "frozen 3-month long-term baseline",
+   "type": "Concept",
+   "quote": "running absolute comparisons against a frozen 3-month long-term baseline in parallel"
+  },
+  {
+   "name": "gradual drift",
+   "type": "Concept",
+   "quote": "Adaptive baselines can absorb gradual drift"
+  },
+  {
+   "name": "Alert fatigue",
+   "type": "Concept",
+   "quote": "Alert fatigue is a monitored failure mode"
+  },
+  {
+   "name": "false positive rate",
+   "type": "Metric",
+   "quote": "If the false positive rate exceeds 40% in any 7-day window, thresholds need recalibration"
+  }
+ ],
+ "relations": [
+  {
+   "source": "collection",
+   "relation": "part_of",
+   "target": "drift monitoring pipeline",
+   "quote": "An engineering specification for a production drift monitoring pipeline across five layers: collection, extraction, detection, alerting, and remediation",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists collection as one of five pipeline layers."
+  },
+  {
+   "source": "extraction",
+   "relation": "part_of",
+   "target": "drift monitoring pipeline",
+   "quote": "An engineering specification for a production drift monitoring pipeline across five layers: collection, extraction, detection, alerting, and remediation",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists extraction as one of five pipeline layers."
+  },
+  {
+   "source": "detection",
+   "relation": "part_of",
+   "target": "drift monitoring pipeline",
+   "quote": "An engineering specification for a production drift monitoring pipeline across five layers: collection, extraction, detection, alerting, and remediation",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists detection as one of five pipeline layers."
+  },
+  {
+   "source": "alerting",
+   "relation": "part_of",
+   "target": "drift monitoring pipeline",
+   "quote": "An engineering specification for a production drift monitoring pipeline across five layers: collection, extraction, detection, alerting, and remediation",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists alerting as one of five pipeline layers."
+  },
+  {
+   "source": "remediation",
+   "relation": "part_of",
+   "target": "drift monitoring pipeline",
+   "quote": "An engineering specification for a production drift monitoring pipeline across five layers: collection, extraction, detection, alerting, and remediation",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists remediation as one of five pipeline layers."
+  },
+  {
+   "source": "drift detection",
+   "relation": "depends_on",
+   "target": "infrastructure",
+   "quote": "drift detection fails in production not because the statistics are wrong but because the infrastructure is missing",
+   "verifier": "supported",
+   "verifier_reason": "Quote says drift detection fails because infrastructure is missing."
+  },
+  {
+   "source": "KS test",
+   "relation": "measured_by",
+   "target": "KS statistic",
+   "quote": "KS test assumes i.i.d. samples, which breaks on temporally autocorrelated inference streams; the spec subsamples every k-th event and applies Bonferroni correction across feature dimensions. Large samples make tiny differences significant, so it pairs the p-value with the KS statistic",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the test pairs the p-value with the KS statistic."
+  },
+  {
+   "source": "Alert severity",
+   "relation": "uses",
+   "target": "CUSUM",
+   "quote": "Alert severity requires multi-signal confirmation. PSI above 0.10, KS p<0.05, ECE delta above 0.03, CUSUM alert, and embedding distance above 0.15 each count as signals.",
+   "verifier": "supported",
+   "verifier_reason": "CUSUM alert counts as a signal for alert severity.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Exponentially weighted moving-average baselines",
+   "relation": "contrasts_with",
+   "target": "frozen 3-month long-term baseline",
+   "quote": "Exponentially weighted moving-average baselines with a 7-14 day half-life adapt to slow shifts but also to real drift; the spec counters by running absolute comparisons against a frozen 3-month long-term baseline in parallel",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets EWMA baselines against frozen 3-month baseline in parallel."
+  },
+  {
+   "source": "Alert fatigue",
+   "relation": "measured_by",
+   "target": "false positive rate",
+   "quote": "Alert fatigue is a monitored failure mode. If the false positive rate exceeds 40% in any 7-day window, thresholds need recalibration",
+   "verifier": "supported",
+   "verifier_reason": "False positive rate exceeding 40% triggers recalibration of alert fatigue."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 29,
+  "relations": 14
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "KS test",
+   "relation": "uses",
+   "target": "Bonferroni correction",
+   "quote": "KS test assumes i.i.d. samples, which breaks on temporally autocorrelated inference streams; the spec subsamples every k-th event and applies Bonferroni correction across feature dimensions.",
+   "verifier": "co_mention",
+   "verifier_reason": "Spec applies Bonferroni correction; KS test only mentioned separately."
+  },
+  {
+   "source": "Alert severity",
+   "relation": "uses",
+   "target": "PSI",
+   "quote": "Alert severity requires multi-signal confirmation. PSI above 0.10, KS p<0.05, ECE delta above 0.03, CUSUM alert, and embedding distance above 0.15 each count as signals.",
+   "verifier": "supported",
+   "verifier_reason": "PSI above 0.10 counts as a signal for alert severity.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "Alert severity",
+   "relation": "uses",
+   "target": "ECE delta",
+   "quote": "Alert severity requires multi-signal confirmation. PSI above 0.10, KS p<0.05, ECE delta above 0.03, CUSUM alert, and embedding distance above 0.15 each count as signals.",
+   "verifier": "supported",
+   "verifier_reason": "ECE delta above 0.03 counts as a signal for alert severity.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "Alert severity",
+   "relation": "uses",
+   "target": "embedding distance",
+   "quote": "Alert severity requires multi-signal confirmation. PSI above 0.10, KS p<0.05, ECE delta above 0.03, CUSUM alert, and embedding distance above 0.15 each count as signals.",
+   "verifier": "supported",
+   "verifier_reason": "Embedding distance above 0.15 counts as a signal for alert severity.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}
