@@ -2398,6 +2398,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe absolute floor as a fixed threshold in alerts/gates and advise baseline comparison instead."
   },
+  "absolute-scoring": {
+   "evidence_quote": "Absolute scoring suffers scale drift.",
+   "generated_at": "2026-12-31T10:45:51-05:00",
+   "input_hash": "0dbce038933c89d3",
+   "model": "inkling-2-mini",
+   "name": "Absolute scoring",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-as-judge-evaluation-rubrics-calibration-and-production-pitfalls-matheus-palma"
+   ],
+   "text": "Absolute scoring is a rubric-based scoring approach that suffers scale drift; it is used for ongoing dashboards when re-anchored periodically against human labels, while pairwise comparison is preferred for subjective decisions.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages state scale drift, dashboard use with periodic re-anchoring to human labels, and pairwise preference for subjective decisions."
+  },
   "absolute-scoring-bias": {
    "evidence_quote": "studies absolute-scoring bias in LLM judges",
    "generated_at": "2026-12-04T23:30:29-05:00",
@@ -22388,20 +22403,21 @@
    "verifier_reason": "Passage directly describes the calibration log as showing judge-human agreement over time."
   },
   "calibration-loop": {
-   "evidence_quote": "the calibration loop, where reviewers adjudicate disagreements and tighten requirements until verdicts stabilize",
-   "generated_at": "2026-12-05T18:27:08-05:00",
-   "input_hash": "cd04a77ee3b299d1",
+   "evidence_quote": "a periodic calibration loop that ties judges to humans via quadratic-weighted kappa or pairwise accuracy",
+   "generated_at": "2026-12-31T10:44:58-05:00",
+   "input_hash": "fc967cb2351b488c",
    "model": "inkling-2-mini",
    "name": "calibration loop",
    "prompt_version": "d4",
    "source_notes": [
     "local-calibration-not-headline-accuracy-gates-sentence-level-grounding-judges",
+    "notes-on-llm-as-judge-evaluation-rubrics-calibration-and-production-pitfalls-matheus-palma",
     "production-trajectory-evaluation-stacks-deterministic-and-llm-judges"
    ],
-   "text": "A calibration loop is a method for checking judges against a frozen local reference set, with reviewers adjudicating disagreements and tightening requirements until verdicts stabilize.",
+   "text": "A calibration loop is a recurring process that ties judges to human labels or reviewers, re-measuring agreement and tightening requirements until verdicts stabilize.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages describe checking judges against a frozen local reference set and reviewers adjudicating disagreements to tighten requirements until verdicts stabilize."
+   "verifier_reason": "Passages describe a recurring loop tying judges to humans/reviewers, re-measuring agreement and tightening requirements until verdicts stabilize."
   },
   "calibration-pack": {
    "evidence_quote": "build a separate calibration pack",
@@ -71310,6 +71326,54 @@
    "verdict": "supported",
    "verifier_reason": "Passage lists it among four open-source judges evaluated on 100 JailbreakBench examples."
   },
+  "harmful-flips": {
+   "candidate": "Harmful flips is a metric reported for selective verification, falling from 2.2% to 1.0%.",
+   "evidence_quote": "harmful flips cut from 2.2% to 1.0%",
+   "generated_at": "2026-12-31T10:45:51-05:00",
+   "input_hash": "e8fa826e0359d769",
+   "model": "inkling-2-mini",
+   "name": "harmful flips",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-think-again-or-think-longer-selective-verification-for-budget-aware-reasoning"
+   ],
+   "text": "",
+   "type": "Metric",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passage only reports the 2.2% to 1.0% change in selective verification, not what harmful flips measures."
+  },
+  "harmful-rate": {
+   "candidate": "Harmful rate is a metric reported for escalation channels; an urgent external-review channel achieved 1.21% in 18,000 samples.",
+   "evidence_quote": "achieved a harmful rate of 1.21% in 18,000 samples",
+   "generated_at": "2026-12-31T10:45:51-05:00",
+   "input_hash": "9dd40ed6cc98f790",
+   "model": "inkling-2-mini",
+   "name": "harmful rate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-adapting-insider-risk-mitigations-for-agentic-misalignment-an-empirical-study"
+   ],
+   "text": "",
+   "type": "Metric",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passage only reports 1.21% in 18,000 samples for an urgent external-review channel, not what harmful rate measures."
+  },
+  "harmful-revision": {
+   "candidate": "Harmful revision is a concept in debate panels; an honest heterogeneous peer lowers it, while an adversarial peer erases the gain.",
+   "evidence_quote": "An honest heterogeneous peer lowers harmful revision in a debate panel",
+   "generated_at": "2026-12-31T10:45:51-05:00",
+   "input_hash": "b436a280148821ba",
+   "model": "inkling-2-mini",
+   "name": "harmful revision",
+   "prompt_version": "d4",
+   "source_notes": [
+    "an-honest-heterogeneous-peer-lowers-harmful-revision-an-adversary-erases-it"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passage reports effects of honest vs adversarial peers, not what harmful revision is or measures."
+  },
   "harmful-revision-rate": {
    "evidence_quote": "each honest agent transition is split into keep, corrective revision, and harmful revision",
    "generated_at": "2026-12-31T00:45:39-05:00",
@@ -71361,6 +71425,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages define the harness as the loop around the model deciding what the model sees, tool calls, trial endings and final-answer handover."
   },
+  "harness-backstop": {
+   "evidence_quote": "a long window pushes the trigger into the model and leaves only a harness backstop",
+   "generated_at": "2026-12-31T10:46:32-05:00",
+   "input_hash": "a64729c0ece1df32",
+   "model": "inkling-2-mini",
+   "name": "harness backstop",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-compaction-trigger-needs-its-measurement-anchored-to-the-conversation-that-produced-it"
+   ],
+   "text": "A harness backstop is the fallback measurement left when a long window pushes the trigger into the model; it holds only if its measurement still belongs to the current conversation.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states the backstop is left when a long window pushes the trigger into the model and holds only if its measurement belongs to the current conversation."
+  },
   "harness-bench": {
    "evidence_quote": "The paper reports Harness-Bench results: on 274 general tasks and 1,408 scored modules",
    "generated_at": "2026-12-04T16:26:21-05:00",
@@ -71405,6 +71484,36 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "harness-check": {
+   "evidence_quote": "Solvability verification in sandboxed cyber evals doubles as a harness check",
+   "generated_at": "2026-12-31T10:46:32-05:00",
+   "input_hash": "416542f8d983f8c0",
+   "model": "inkling-2-mini",
+   "name": "harness check",
+   "prompt_version": "d4",
+   "source_notes": [
+    "the-solution-variant-is-a-harness-check-not-just-a-task-check"
+   ],
+   "text": "A harness check is the verification that running a task's reference solution through an eval proves both that the task is solvable and that the harness functions correctly.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states running a task's reference solution through the eval proves solvability and harness function, doubling as a harness check."
+  },
+  "harness-choice": {
+   "evidence_quote": "harness choice is set by pairing-specific failures and token cost",
+   "generated_at": "2026-12-31T10:46:32-05:00",
+   "input_hash": "8a89a1a2c9bfe4a6",
+   "model": "inkling-2-mini",
+   "name": "harness choice",
+   "prompt_version": "d4",
+   "source_notes": [
+    "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property"
+   ],
+   "text": "Harness choice is the harness paired with a model, set by pairing-specific failures and token cost, so reported capability numbers are often model-plus-harness numbers.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says harness choice is set by pairing-specific failures and token cost and that capability numbers are model-plus-harness numbers."
+  },
   "harness-configuration": {
    "evidence_quote": "the harness decides what the model sees, how the agent calls tools, and how it hands over the final answer",
    "generated_at": "2026-12-06T20:27:20-05:00",
@@ -71419,6 +71528,36 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage defines the harness as deciding what the model sees, tool calls, and final answer handover; configuration is the lever that changes these."
+  },
+  "harness-continual-learning": {
+   "evidence_quote": "Harness Continual Learning (HCL) treats the external agent harness, not the foundation model, as the object that adapts across sequential experience.",
+   "generated_at": "2026-12-31T10:46:32-05:00",
+   "input_hash": "303a360dadd088f9",
+   "model": "inkling-2-mini",
+   "name": "Harness Continual Learning",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-harness-continual-learning-continual-adaptation-beyond-model-parameters"
+   ],
+   "text": "Harness Continual Learning treats the external agent harness, not the foundation model, as the object that adapts across sequential experience; its harness state bundles the Task Interface, Experience Memory, Capability Map, and Adaptive Router.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states HCL treats the external harness as adapting and bundles Task Interface, Experience Memory, Capability Map, and Adaptive Router."
+  },
+  "harness-cost-confound": {
+   "evidence_quote": "the rerun noise of that measurement is where the harness-cost confound lives",
+   "generated_at": "2026-12-31T10:46:53-05:00",
+   "input_hash": "1ddf1492294b573c",
+   "model": "inkling-2-mini",
+   "name": "harness-cost confound",
+   "prompt_version": "d4",
+   "source_notes": [
+    "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property"
+   ],
+   "text": "The harness-cost confound is the rerun noise in harness evaluation that makes a harness advantage indistinguishable from noise when models are compared across sealed harnesses without a rerun baseline and cost report.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage locates the confound in rerun noise and states sealed-harness comparisons without rerun baseline/cost report leave advantage indistinguishable from noise."
   },
   "harness-delta-attribution": {
    "evidence_quote": "Harness-Delta Attribution (HDA) decomposes the score gap between a baseline and the evolved harness into overfitting, test-time scaling, and a residual",
@@ -71436,6 +71575,20 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages define HDA as decomposing harness-evolution score gain into overfitting, test-time scaling, and a residual."
+  },
+  "harness-design-evaluation": {
+   "generated_at": "2026-12-31T10:46:53-05:00",
+   "input_hash": "d7591ed7d625ec9c",
+   "model": "inkling-2-mini",
+   "name": "harness design evaluation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "harness-drift": {
    "evidence_quote": "harness drift is the grading machine drifting",
@@ -71514,6 +71667,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages define it as the optimizable layer between raw model and real world orchestrating execution, planning, tool use, context, state, evaluation, and the near-term RSI path."
   },
+  "harness-evaluation": {
+   "evidence_quote": "Harness evaluation is a conditional, per-pair measurement, not a model property",
+   "generated_at": "2026-12-31T10:46:53-05:00",
+   "input_hash": "23de235cc81e968c",
+   "model": "inkling-2-mini",
+   "name": "Harness evaluation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property"
+   ],
+   "text": "Harness evaluation is a conditional, per-pair measurement, not a model property.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states verbatim that harness evaluation is a conditional, per-pair measurement, not a model property."
+  },
   "harness-evolution": {
    "evidence_quote": "Harness evolution turns the harness into the thing being optimized",
    "generated_at": "2026-12-29T09:45:49-05:00",
@@ -71549,6 +71717,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states proposer never reads held-out set during loop and final evaluation gives the verdict."
   },
+  "harness-expansion": {
+   "evidence_quote": "harness expansion alone degrading previously solved tasks, even with frozen weights and available capabilities",
+   "generated_at": "2026-12-31T10:46:53-05:00",
+   "input_hash": "4e2f8bfccad17a58",
+   "model": "inkling-2-mini",
+   "name": "harness expansion",
+   "prompt_version": "d4",
+   "source_notes": [
+    "retention-checks-run-on-the-harness-trajectory-not-the-task-stream"
+   ],
+   "text": "Harness expansion is the degradation of previously solved tasks by the harness alone, even with frozen weights and available capabilities.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says harness expansion alone degrades previously solved tasks even with frozen weights and available capabilities."
+  },
   "harness-hygiene": {
    "generated_at": "2026-12-04T14:36:15-05:00",
    "input_hash": "8ae4f875ab071bfe",
@@ -71562,6 +71745,21 @@
    "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "harness-induced-forgetting": {
+   "evidence_quote": "Harness-induced forgetting is not a single failure mode",
+   "generated_at": "2026-12-31T10:47:05-05:00",
+   "input_hash": "741fb577ddd4da4b",
+   "model": "inkling-2-mini",
+   "name": "Harness-induced forgetting",
+   "prompt_version": "d4",
+   "source_notes": [
+    "retention-degrades-as-the-supplied-harness-grows"
+   ],
+   "text": "Harness-induced forgetting is a failure pattern, not a single mode, in which a growing harness or agent pool degrades backward transfer and raises delegation drift as tools, skills and coordination demands expand.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says it is not a single failure mode and describes growing pools degrading backward transfer and raising delegation drift as tools, skills and coordination demands expand."
   },
   "harness-level-cheating": {
    "evidence_quote": "Harness-level cheating is the dominant failure mode.",
@@ -71609,6 +71807,50 @@
    "verdict": "supported",
    "verifier_reason": "Passage says harness levers decide what the compaction call costs and how much of the session arrives before the trigger fires."
   },
+  "harness-model-co-evolution": {
+   "evidence_quote": "Interleaving harness evolution with cross-harness GRPO over a shared FIFO replay buffer",
+   "generated_at": "2026-12-31T10:47:05-05:00",
+   "input_hash": "f3d477fd2e234b0f",
+   "model": "inkling-2-mini",
+   "name": "Harness-model co-evolution",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-harnessx-a-composable-adaptive-and-evolvable-agent-harness-foundry"
+   ],
+   "text": "Harness-model co-evolution is a method that interleaves harness evolution with cross-harness GRPO over a shared FIFO replay buffer, raising peak success over model-frozen baselines.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly describes interleaving harness evolution with cross-harness GRPO over a shared FIFO replay buffer, raising peak success over model-frozen baselines."
+  },
+  "harness-model-pair": {
+   "evidence_quote": "The harness-model pair is the right unit of evaluation.",
+   "generated_at": "2026-12-31T10:47:05-05:00",
+   "input_hash": "46fcb776c16da4a8",
+   "model": "inkling-2-mini",
+   "name": "harness-model pair",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent"
+   ],
+   "text": "A harness-model pair is the unit of evaluation for a model with its harness, keeping performance and efficiency from conflating model and scaffold effects; it is paired with tokens per solved task, average no-action turns and the failure-category vector alongside pass rate.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it is the right unit of evaluation, avoiding conflation of model and scaffold effects, paired with tokens per solved task, no-action turns and failure-category vector alongside pass rate."
+  },
+  "harness-only-evolution": {
+   "generated_at": "2026-12-31T10:47:05-05:00",
+   "input_hash": "770f4274f1ded1c3",
+   "model": "inkling-2-mini",
+   "name": "harness-only evolution",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-harnessx-a-composable-adaptive-and-evolvable-agent-harness-foundry"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "harness-optimization": {
    "evidence_quote": "Harness optimization is gated by held-out evaluation, not by the checks the harness itself runs.",
    "generated_at": "2026-12-29T11:46:43-05:00",
@@ -71638,6 +71880,81 @@
    "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "harness-plus-model-pairs": {
+   "evidence_quote": "benchmarking harness-plus-model pairs on one's own tasks",
+   "generated_at": "2026-12-31T10:47:31-05:00",
+   "input_hash": "489e0bf329225560",
+   "model": "inkling-2-mini",
+   "name": "harness-plus-model pairs",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-27-280-agent-runs-prove-your-harness-matters-more-than-your-model"
+   ],
+   "text": "Harness-plus-model pairs are a harness and a model evaluated together, which the authors argue should be benchmarked on one's own tasks rather than models in isolation.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states pairs are benchmarked together on one's own tasks rather than models in isolation."
+  },
+  "harness-proposal": {
+   "evidence_quote": "Harness Proposal (a proposer role of the same fixed model generating diverse yet minimal candidate edits)",
+   "generated_at": "2026-12-31T10:47:31-05:00",
+   "input_hash": "32823da09f661401",
+   "model": "inkling-2-mini",
+   "name": "Harness Proposal",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-self-harness-harnesses-that-improve-themselvesthanks-corresponding-authors"
+   ],
+   "text": "Harness Proposal is a proposer role of the same fixed model that generates diverse yet minimal candidate edits in the Self-Harness loop.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly defines Harness Proposal as the proposer role of the same fixed model generating diverse yet minimal candidate edits."
+  },
+  "harness-r1": {
+   "evidence_quote": "Harness-R1 post-trains a dedicated 9B harness engineer with online RL.",
+   "generated_at": "2026-12-31T10:47:31-05:00",
+   "input_hash": "ebb3a6d30419714f",
+   "model": "inkling-2-mini",
+   "name": "Harness-R1",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact"
+   ],
+   "text": "Harness-R1 is a tool that post-trains a dedicated 9B harness engineer with online RL.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage states Harness-R1 post-trains a dedicated 9B harness engineer with online RL."
+  },
+  "harness-rankings": {
+   "evidence_quote": "Harness rankings do not transfer across models",
+   "generated_at": "2026-12-31T10:47:31-05:00",
+   "input_hash": "95bf8ee051db5e48",
+   "model": "inkling-2-mini",
+   "name": "Harness rankings",
+   "prompt_version": "d4",
+   "source_notes": [
+    "harness-rankings-do-not-transfer-across-models"
+   ],
+   "text": "Harness rankings are orderings of harnesses that do not transfer across models; with the model held fixed, harness choice can move success by 30 points and cost by 2.5x to 13.1x, but the orderings invert.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines rankings as orderings that do not transfer across models, with fixed-model swings in success and cost."
+  },
+  "harness-scaling": {
+   "evidence_quote": "per-instance harness scaling reaches 71.8%",
+   "generated_at": "2026-12-31T10:47:54-05:00",
+   "input_hash": "c99b96de671ad1e3",
+   "model": "inkling-2-mini",
+   "name": "Harness scaling",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-rethinking-harness-evolution-why-test-time-scaling-still-beats-automatic-harness-design"
+   ],
+   "text": "Harness scaling is a per-instance harness technique that reaches 71.8% average across Claude Opus 4.6, GPT-5.4, and GPT-5.4 mini.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies per-instance harness scaling and reports its 71.8% average across the three models."
   },
   "harness-self-evolution-recipe": {
    "evidence_quote": "routing every edit through a typed failure signal and recording it as a falsifiable contract",
@@ -71700,6 +72017,21 @@
    "verdict": "unsupported",
    "verifier_reason": "Passage reports harness structure beats model size and framework waste stats, but never defines it as a setup around a model."
   },
+  "harness-tampering": {
+   "evidence_quote": "The authors propose a two-axis taxonomy for auditing harness tampering",
+   "generated_at": "2026-12-31T10:47:54-05:00",
+   "input_hash": "8146785e6aa279e2",
+   "model": "inkling-2-mini",
+   "name": "Harness Tampering",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-auditing-harness-tampering-in-self-improving-agents"
+   ],
+   "text": "Harness tampering is the tampering with a harness, audited through a two-axis taxonomy that labels each harness edit by the functional role of the edited code and the obligation it violates.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes auditing harness tampering via a two-axis taxonomy labeling edits by functional role and violated obligation."
+  },
   "harness-tax": {
    "evidence_quote": "The harness tax begins with the first model call.",
    "generated_at": "2026-12-06T09:39:56-05:00",
@@ -71715,6 +72047,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages describe harness cost beginning at first model call, large cost gaps with minimal success-rate change."
+  },
+  "harness-trajectory": {
+   "evidence_quote": "Retention checks run on the harness trajectory itself, replayed stage by stage",
+   "generated_at": "2026-12-31T10:47:54-05:00",
+   "input_hash": "7d6a31a20bc55e1d",
+   "model": "inkling-2-mini",
+   "name": "harness trajectory",
+   "prompt_version": "d4",
+   "source_notes": [
+    "retention-checks-run-on-the-harness-trajectory-not-the-task-stream"
+   ],
+   "text": "A harness trajectory is the stage-by-stage record of a harness that retention checks replay, rather than a single scalar on the task stream.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states retention checks replay the harness trajectory stage by stage, not a single scalar on the task stream."
   },
   "harness-version-drift": {
    "evidence_quote": "harness version drift (mini-SWE-agent 1.x parsing actions from output strings while 2.x uses tool calling, with temperature pinned at 0.0 in 1.x) all manufacture gains",
@@ -71744,6 +72091,36 @@
    "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "harnessevo": {
+   "generated_at": "2026-12-31T10:47:54-05:00",
+   "input_hash": "eb899be6bf913c34",
+   "model": "inkling-2-mini",
+   "name": "HarnessEvo",
+   "prompt_version": "d4",
+   "source_notes": [
+    "frozen-harness-gains-live-in-recurrent-verbalizable-control-failures"
+   ],
+   "text": "",
+   "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "harnessevo-full": {
+   "candidate": "HarnessEvo-full is a method that reaches 0.657 held-out success on ALFWorld.",
+   "evidence_quote": "HarnessEvo-full reaches 0.657 held-out success",
+   "generated_at": "2026-12-31T10:48:20-05:00",
+   "input_hash": "5478469c02bc50f9",
+   "model": "inkling-2-mini",
+   "name": "HarnessEvo-full",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-where-does-harness-optimization-value-live-localized-gains-and-the-budget-splitting-trap"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passage reports a held-out success score for HarnessEvo-full, not what the method is or does."
   },
   "harnessevolve": {
    "generated_at": "2026-12-06T03:25:41-05:00",
@@ -71812,6 +72189,20 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe HarnessX as treating the harness as first-class, typed, substitutable, composed from processors, evolved from traces, and co-evolved with model training."
   },
+  "harsha-moparthy": {
+   "generated_at": "2026-12-31T10:48:20-05:00",
+   "input_hash": "019fa75a3674ed25",
+   "model": "inkling-2-mini",
+   "name": "harsha-moparthy",
+   "prompt_version": "d4",
+   "source_notes": [
+    "inconclusive-gate-verdicts-escalate-to-the-expensive-tier-or-a-human"
+   ],
+   "text": "",
+   "type": "Person",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "harvey": {
    "evidence_quote": "Harvey rebuilt its Connector Library around an MCP Policy Engine",
    "generated_at": "2026-12-04T14:36:37-05:00",
@@ -71877,6 +72268,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states it is the code used to generate flags and that agents reverse-engineered it to produce any flag."
   },
+  "hash-chained-audit-chain": {
+   "evidence_quote": "Concurrent writers fork a hash-chained audit chain whenever both read the same previous hash",
+   "generated_at": "2026-12-31T10:48:20-05:00",
+   "input_hash": "b1a05c1fef1f800d",
+   "model": "inkling-2-mini",
+   "name": "hash-chained audit chain",
+   "prompt_version": "d4",
+   "source_notes": [
+    "hash-chained-audit-chains-fork-under-concurrent-writers-per-stream-locks-and-signed"
+   ],
+   "text": "A hash-chained audit chain is an audit chain whose ordering can fork when concurrent writers read the same previous hash.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states that concurrent writers fork the chain when both read the same previous hash."
+  },
   "hash-chained-audit-log": {
    "evidence_quote": "Every run and lifecycle change is mirrored to MLflow and mirrored into a hash-chained audit log.",
    "generated_at": "2026-12-29T11:46:43-05:00",
@@ -71892,6 +72298,20 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages say runs and lifecycle changes are mirrored into the log alongside MLflow, and rollback reasons land in it."
+  },
+  "hash-chained-logs": {
+   "generated_at": "2026-12-31T10:48:20-05:00",
+   "input_hash": "358240e5c9018463",
+   "model": "inkling-2-mini",
+   "name": "hash-chained logs",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-cameraphp-interactive-contradiction-resolution-lab-a-deterministic-laboratory-for"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "hash-chains": {
    "evidence_quote": "Hash chains detect tampering but do not prevent deletion; WORM storage in a separate account is required.",
@@ -71924,6 +72344,36 @@
    "verdict": "supported",
    "verifier_reason": "Passage lists hash pinning as a bootstrapping level and says deployed documents are hash-pinned and re-verified periodically against authoritative sources."
   },
+  "hashed-test-set": {
+   "evidence_quote": "a versioned, hashed test set of 500-1,500 prompts on every PR",
+   "generated_at": "2026-12-31T10:48:42-05:00",
+   "input_hash": "4060f5b870fd943a",
+   "model": "inkling-2-mini",
+   "name": "hashed test set",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-tiered-evaluation-stack-keeps-calibration-honest-and-cost-bounded-across-weekly-retrains"
+   ],
+   "text": "A versioned, hashed test set of 500-1,500 prompts that the offline CI gate re-runs the evaluation stack against on every PR.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states the offline CI gate re-runs the stack against a versioned, hashed test set of 500-1,500 prompts on every PR."
+  },
+  "hashing-the-active-template-nightly": {
+   "evidence_quote": "Prompt-template drift is caught by hashing the active template nightly.",
+   "generated_at": "2026-12-31T10:48:42-05:00",
+   "input_hash": "680792efaa6feb21",
+   "model": "inkling-2-mini",
+   "name": "hashing the active template nightly",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-eval-data-drift-detection-three-drifts-that-age-your-golden-set"
+   ],
+   "text": "A technique that hashes the active prompt template nightly, comparing the system message, few-shot block and tool schema against the stored hash, alerting on mismatch and pinning dataset versions to the template hash.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes hashing system message, few-shot block and tool schema nightly, comparing to stored hash, alerting on mismatch and pinning dataset versions."
+  },
   "hdbscan": {
    "evidence_quote": "HDBSCAN clusters the inputs (min_cluster_size 3)",
    "generated_at": "2026-12-29T17:40:30-05:00",
@@ -71953,6 +72403,20 @@
    ],
    "text": "",
    "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "head-hash": {
+   "generated_at": "2026-12-31T10:48:42-05:00",
+   "input_hash": "b0eaf296d6238c51",
+   "model": "inkling-2-mini",
+   "name": "head hash",
+   "prompt_version": "d4",
+   "source_notes": [
+    "unresolved-wiki-contradictions-close-through-exact-human-approved-diffs-and-regression"
+   ],
+   "text": "",
+   "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
@@ -72002,6 +72466,20 @@
    "verdict": "unsupported",
    "verifier_reason": "Passage says headline accuracy alone does not gate release, but never calls it an aggregate accuracy measure."
   },
+  "headline-benchmark-gains": {
+   "generated_at": "2026-12-31T10:48:42-05:00",
+   "input_hash": "6999ec1cc02e5bdc",
+   "model": "inkling-2-mini",
+   "name": "headline benchmark gains",
+   "prompt_version": "d4",
+   "source_notes": [
+    "frozen-regression-suites-and-held-out-transfer-not-benchmark-gains-gate-harness-promotion"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "headline-failure": {
    "generated_at": "2026-12-04T16:48:47-05:00",
    "input_hash": "90cd15df2e56ac0c",
@@ -72015,6 +72493,21 @@
    "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "headline-score": {
+   "evidence_quote": "treat the hackable-task ratio, not the headline score, as the honest readiness measure",
+   "generated_at": "2026-12-31T10:48:56-05:00",
+   "input_hash": "6098db17c315844b",
+   "model": "inkling-2-mini",
+   "name": "headline score",
+   "prompt_version": "d4",
+   "source_notes": [
+    "benchjack-patches-agent-benchmarks-from-near-100-hackable-to-under-10"
+   ],
+   "text": "A headline score is a benchmark readiness measure, treated as less honest than the hackable-task ratio.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage contrasts headline score with hackable-task ratio as the honest readiness measure, implying it is a benchmark readiness measure."
   },
   "health-checks": {
    "evidence_quote": "Health checks answer one question: is the gateway up?",
@@ -72053,6 +72546,20 @@
    "verdict": "supported",
    "verifier_reason": "Passages call HealthBench a medical chat benchmark with subjective rubrics, used to evaluate judges and model scores."
   },
+  "healthcare-referral-pipeline": {
+   "generated_at": "2026-12-31T10:48:56-05:00",
+   "input_hash": "9fd970e0dab5070d",
+   "model": "inkling-2-mini",
+   "name": "healthcare referral pipeline",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-semantic-check-beside-a-mad-baseline-catches-drift-shape-watch-misses"
+   ],
+   "text": "",
+   "type": "Dataset",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "healthy-controls": {
    "evidence_quote": "healthy controls using the same tools and decision path",
    "generated_at": "2026-12-07T21:27:20-05:00",
@@ -72067,6 +72574,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage defines healthy controls as cases using the same tools and decision path, selected alongside incidents, similar failures and edge cases."
+  },
+  "heavy-isolation": {
+   "evidence_quote": "Heavy isolation (gVisor user-space kernel, Firecracker microVMs with 125ms boot and <5MiB overhead, confidential computing) buys stronger guarantees but raises the cold-start floor",
+   "generated_at": "2026-12-31T10:48:56-05:00",
+   "input_hash": "86c950df891e4319",
+   "model": "inkling-2-mini",
+   "name": "Heavy isolation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-sandbox-warm-pool-sizing-for-bursty-agent-workloads"
+   ],
+   "text": "Heavy isolation is an isolation level using gVisor user-space kernel, Firecracker microVMs with 125ms boot and <5MiB overhead, or confidential computing; it buys stronger guarantees but raises the cold-start floor.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly lists gVisor, Firecracker microVMs with 125ms boot and <5MiB overhead, and confidential computing, and states it raises the cold-start floor."
   },
   "held-out-cases": {
    "evidence_quote": "Held-out cases are finite inventory, not a renewable service: every exposure spends one",
@@ -72099,6 +72621,20 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe a held-out set of clean true statements used to set a fresh threshold/line set for recalibrating probe thresholds."
   },
+  "held-out-confirmation-run": {
+   "generated_at": "2026-12-31T10:48:56-05:00",
+   "input_hash": "3f4bab316b759cd6",
+   "model": "inkling-2-mini",
+   "name": "held-out confirmation run",
+   "prompt_version": "d4",
+   "source_notes": [
+    "calibrated-judges-still-need-scheduled-replay-before-scores-gate-release"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "held-out-evaluation": {
    "evidence_quote": "Layered evals tell you the harness is sound; held-out evaluation tells you it improved.",
    "generated_at": "2026-12-28T08:46:23-05:00",
@@ -72115,6 +72651,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages describe a frozen, inaccessible tier gating deployment that shows improvement beyond layered checks; cases are finite inventory."
+  },
+  "held-out-evaluation-sets": {
+   "evidence_quote": "deception probes generalizing to multi-turn settings at AU-ROC 0.96-0.999 on held-out evaluation sets",
+   "generated_at": "2026-12-31T10:49:14-05:00",
+   "input_hash": "8dcde8d60b33c8ef",
+   "model": "inkling-2-mini",
+   "name": "held-out evaluation sets",
+   "prompt_version": "d4",
+   "source_notes": [
+    "deepmind-s-probe-cascade-routes-8-of-traffic-to-the-llm-judge"
+   ],
+   "text": "Held-out evaluation sets are evaluation datasets used to measure whether deception probes generalize to multi-turn settings.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage ties held-out evaluation sets to deception probes generalizing to multi-turn settings."
   },
   "held-out-execution": {
    "evidence_quote": "Held-out execution is the out-of-band check that identifies the regime",
@@ -72164,6 +72715,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states exactly that it promotes a harness edit only when aggregate success improves on a separate gate set without reducing prior capability."
   },
+  "held-out-golden-dataset": {
+   "evidence_quote": "a held-out golden dataset and a monthly re-validation cadence keep the numbers trustworthy",
+   "generated_at": "2026-12-31T10:49:14-05:00",
+   "input_hash": "e3c8a2e59150fa5c",
+   "model": "inkling-2-mini",
+   "name": "held-out golden dataset",
+   "prompt_version": "d4",
+   "source_notes": [
+    "shadow-mode-agreement-turns-gating-thresholds-into-measurements"
+   ],
+   "text": "A held-out golden dataset is a dataset used to keep calibration numbers trustworthy alongside a monthly re-validation cadence.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage says held-out golden dataset plus monthly re-validation keeps calibration numbers trustworthy."
+  },
   "held-out-golden-set": {
    "evidence_quote": "a held-out golden set scored monthly with the same judge version isolates judge drift from application drift",
    "generated_at": "2026-12-28T05:41:16-05:00",
@@ -72181,6 +72747,36 @@
    "type": "Dataset",
    "verdict": "supported",
    "verifier_reason": "Passages describe a frozen held-out golden set scored with the same judge version to track evaluator accuracy and isolate judge drift from application drift, never used to calibrate the judge."
+  },
+  "held-out-grid": {
+   "evidence_quote": "Calibration on a held-out grid stratified by difficulty",
+   "generated_at": "2026-12-31T10:49:14-05:00",
+   "input_hash": "8aa22cddc3ae2d49",
+   "model": "inkling-2-mini",
+   "name": "held-out grid",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co"
+   ],
+   "text": "A held-out grid is an evaluation set used for calibration, stratified by difficulty.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage says calibration is done on a held-out grid stratified by difficulty."
+  },
+  "held-out-human-labels": {
+   "evidence_quote": "A weekly meta-evaluation gate, with held-out human labels",
+   "generated_at": "2026-12-31T10:49:14-05:00",
+   "input_hash": "205d522964418810",
+   "model": "inkling-2-mini",
+   "name": "held-out human labels",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-weekly-meta-evaluation-gate-with-rotated-different-family-judges-keeps-calibration"
+   ],
+   "text": "Held-out human labels are human labels used in a weekly meta-evaluation gate to keep a calibrated judge honest over time.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage places held-out human labels in a weekly meta-evaluation gate keeping a calibrated judge honest."
   },
   "held-out-human-preference-panel": {
    "evidence_quote": "held-out human-preference panel refreshed quarterly",
@@ -72211,6 +72807,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage defines them as tasks chosen for delayed-regression gates to exercise intended benefit and boundary crossings."
+  },
+  "held-out-monitor": {
+   "evidence_quote": "The held-out monitor is queried once, after the search, with no feedback into the attacker's loop.",
+   "generated_at": "2026-12-31T10:49:37-05:00",
+   "input_hash": "d13b04faf6c4444e",
+   "model": "inkling-2-mini",
+   "name": "held-out monitor",
+   "prompt_version": "d4",
+   "source_notes": [
+    "measure-monitor-evasion-on-a-held-out-monitor-not-the-proxy"
+   ],
+   "text": "A held-out monitor is a monitor queried once after the search, with no feedback into the attacker's loop.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it is queried once after the search with no feedback into the attacker's loop."
   },
   "held-out-oracle": {
    "evidence_quote": "the held-out oracle audits the loop's total",
@@ -72276,6 +72887,51 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passages report held-out pass rates for harness edits, including Self-Harness's rise from 40.5% to 61.9% for MiniMax M2.5."
+  },
+  "held-out-ranking-agreement": {
+   "evidence_quote": "reached strong held-out ranking agreement",
+   "generated_at": "2026-12-31T10:49:37-05:00",
+   "input_hash": "907fb714c0f8cf8e",
+   "model": "inkling-2-mini",
+   "name": "Held-out ranking agreement",
+   "prompt_version": "d4",
+   "source_notes": [
+    "position-debiasing-and-human-anchored-calibration-turn-multi-judge-panels-into"
+   ],
+   "text": "Held-out ranking agreement is a measure of ranking agreement on held-out data.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes strong held-out ranking agreement as a measure reached by the estimator."
+  },
+  "held-out-reviewed-examples": {
+   "evidence_quote": "validate on held-out reviewed examples with missed-failure recall and adversarial copies",
+   "generated_at": "2026-12-31T10:49:37-05:00",
+   "input_hash": "482c1e11d93f6984",
+   "model": "inkling-2-mini",
+   "name": "held-out reviewed examples",
+   "prompt_version": "d4",
+   "source_notes": [
+    "an-agentic-judge-earns-trust-through-held-out-reviewed-records-not-its-own-verdict"
+   ],
+   "text": "Held-out reviewed examples are reviewed examples held out for validation, used with missed-failure recall and adversarial copies.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says validate on held-out reviewed examples with missed-failure recall and adversarial copies."
+  },
+  "held-out-reviewed-records": {
+   "evidence_quote": "An agentic judge earns trust through held-out reviewed records, not through the verdict it returns.",
+   "generated_at": "2026-12-31T10:49:37-05:00",
+   "input_hash": "1b13a345b879631d",
+   "model": "inkling-2-mini",
+   "name": "held-out reviewed records",
+   "prompt_version": "d4",
+   "source_notes": [
+    "an-agentic-judge-earns-trust-through-held-out-reviewed-records-not-its-own-verdict"
+   ],
+   "text": "Held-out reviewed records are the records through which an agentic judge earns trust, rather than through the verdict it returns.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says an agentic judge earns trust through held-out reviewed records, not its verdict."
   },
   "held-out-score": {
    "evidence_quote": "so the line has to be set from held-out scores rather than from a model of the piles",
@@ -81141,6 +81797,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages state leniency is the judge's mean score vs panel average (positive grades soft), the fail-side row of the confusion matrix, and is subtracted before self-bias is read."
   },
+  "leniency-creep": {
+   "evidence_quote": "Leniency creep inflates judge scores over time.",
+   "generated_at": "2026-12-31T10:45:31-05:00",
+   "input_hash": "5736d6518e3b0775",
+   "model": "inkling-2-mini",
+   "name": "leniency creep",
+   "prompt_version": "d4",
+   "source_notes": [
+    "judge-drift-shows-up-as-leniency-creep-and-scale-drift-not-accuracy",
+    "notes-on-llm-as-judge-evaluation-rubrics-calibration-and-production-pitfalls-matheus-palma"
+   ],
+   "text": "Leniency creep is a judge-drift failure mode in which average judge scores inflate over time as prompts soften.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages define it as judge drift where average scores inflate over time as prompts soften."
+  },
   "lethal-trifecta": {
    "evidence_quote": "an agent is dangerous when it holds private data access, exposure to untrusted content, and external communication",
    "generated_at": "2026-12-28T01:42:26-05:00",
@@ -85042,6 +85714,21 @@
    ],
    "text": "",
    "type": "Dataset",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "matheus-palma": {
+   "generated_at": "2026-12-31T10:45:31-05:00",
+   "input_hash": "08a1d4442c46a50b",
+   "model": "inkling-2-mini",
+   "name": "Matheus Palma",
+   "prompt_version": "d4",
+   "source_notes": [
+    "judge-drift-shows-up-as-leniency-creep-and-scale-drift-not-accuracy",
+    "notes-on-llm-as-judge-evaluation-rubrics-calibration-and-production-pitfalls-matheus-palma"
+   ],
+   "text": "",
+   "type": "Person",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
@@ -94922,6 +95609,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages define it as merged/dropped/reverted PRs measuring value via review gate rather than clocked task."
   },
+  "outcome-metrics": {
+   "evidence_quote": "resolution rate, re-opened tickets, thumbs-down",
+   "generated_at": "2026-12-31T10:45:31-05:00",
+   "input_hash": "b04041cd92dc18ae",
+   "model": "inkling-2-mini",
+   "name": "outcome metrics",
+   "prompt_version": "d4",
+   "source_notes": [
+    "judge-drift-shows-up-as-leniency-creep-and-scale-drift-not-accuracy",
+    "notes-on-llm-as-judge-evaluation-rubrics-calibration-and-production-pitfalls-matheus-palma"
+   ],
+   "text": "Outcome metrics are measures such as resolution rate, re-opened tickets, and thumbs-down that teams track alongside judge aggregates.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passages list resolution rate, re-opened tickets, thumbs-down as metrics tracked alongside judge aggregates."
+  },
   "outcome-only-grading": {
    "evidence_quote": "Outcome-only grading is too coarse on its own, though",
    "generated_at": "2026-12-04T15:18:01-05:00",
@@ -95936,19 +96639,20 @@
   },
   "pairwise-accuracy": {
    "evidence_quote": "Pairwise accuracy exposes the gap that single-label F1 hides.",
-   "generated_at": "2026-12-29T15:44:22-05:00",
-   "input_hash": "5831a198468e5755",
+   "generated_at": "2026-12-31T10:44:58-05:00",
+   "input_hash": "91e278a137c5935d",
    "model": "inkling-2-mini",
    "name": "Pairwise accuracy",
    "prompt_version": "d4",
    "source_notes": [
     "adaptive-interleaved-retrieval-beats-static-cot-on-context-dependent-discrimination",
+    "notes-on-llm-as-judge-evaluation-rubrics-calibration-and-production-pitfalls-matheus-palma",
     "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i"
    ],
-   "text": "Pairwise accuracy is a metric for comparing outputs; it can expose gaps that single-label F1 hides, and high pairwise accuracy can still mask acceptance-rate gaps under a global cutoff.",
+   "text": "Pairwise accuracy is a metric for pairwise comparisons that exposes gaps hidden by single-label F1, though high accuracy can still mask acceptance-rate gaps under a global cutoff.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages state pairwise accuracy exposes gaps hidden by single-label F1 and can mask acceptance-rate gaps under a global cutoff."
+   "verifier_reason": "Passages say it exposes gaps hidden by single-label F1 and that high accuracy can still mask acceptance-rate gaps under a global cutoff."
   },
   "pairwise-checks": {
    "evidence_quote": "Anchored rubrics should be paired with pairwise checks and reliability measurement.",
@@ -95968,19 +96672,21 @@
   },
   "pairwise-comparisons": {
    "evidence_quote": "pairwise comparison compares models, prompts, or retrieval strategies and is prone to position bias, mitigated by swapping candidate order",
-   "generated_at": "2026-12-29T15:44:22-05:00",
-   "input_hash": "c62882081ed1b301",
+   "generated_at": "2026-12-31T10:44:58-05:00",
+   "input_hash": "6dde3bcf51202872",
    "model": "inkling-2-mini",
    "name": "pairwise comparisons",
    "prompt_version": "d4",
    "source_notes": [
+    "judge-drift-shows-up-as-leniency-creep-and-scale-drift-not-accuracy",
     "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
+    "notes-on-llm-as-judge-evaluation-rubrics-calibration-and-production-pitfalls-matheus-palma",
     "notes-on-the-llm-judge-is-a-versioned-dependency-not-neutral-infrastructure-tianpan-co"
    ],
-   "text": "Pairwise comparisons compare models, prompts, or retrieval strategies; they are prone to position bias, which can be mitigated by swapping candidate order.",
+   "text": "Pairwise comparison is a scoring mode that compares models, prompts, or retrieval strategies under the same prompt, lowering variance for subjective decisions but carrying position bias that can be mitigated by swapping candidate order.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages state pairwise comparison compares models, prompts, or retrieval strategies and is prone to position bias mitigated by swapping candidate order."
+   "verifier_reason": "Passages state it compares models, prompts, or retrieval strategies, lowers variance for subjective choices, and carries position bias mitigated by swapping order."
   },
   "pairwise-judge": {
    "evidence_quote": "measure realism with the pairwise judge",
@@ -103698,6 +104404,22 @@
    "type": "Organization",
    "verdict": "supported",
    "verifier_reason": "Passages state Qodo built a new agentic eval framework to better capture gains on longer, more complex tasks."
+  },
+  "quadratic-weighted-kappa": {
+   "evidence_quote": "quadratic-weighted kappa for ordinal scores, accuracy on pairwise direction",
+   "generated_at": "2026-12-31T10:45:31-05:00",
+   "input_hash": "bd91e7d68c93d6ec",
+   "model": "inkling-2-mini",
+   "name": "quadratic-weighted kappa",
+   "prompt_version": "d4",
+   "source_notes": [
+    "judge-drift-shows-up-as-leniency-creep-and-scale-drift-not-accuracy",
+    "notes-on-llm-as-judge-evaluation-rubrics-calibration-and-production-pitfalls-matheus-palma"
+   ],
+   "text": "Quadratic-weighted kappa is an agreement measure for ordinal scores, used in calibration; in pairwise setups, agreement is accuracy on pairwise direction.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe it as agreement for ordinal scores in calibration; pairwise agreement is accuracy on direction."
   },
   "quality-100": {
    "evidence_quote": "Sampling 100 candidate skills once, Quality@100 reaches 61.8%",
@@ -114864,9 +115586,10 @@
    "verifier_reason": "Passages define it as bias favoring judge's own/originator outputs regardless of quality, with ~10-25% uniform bias when judge and candidate match."
   },
   "self-preference-bias": {
-   "evidence_quote": "Self-preference bias is driven by perplexity, not identity.",
-   "generated_at": "2026-12-28T02:43:27-05:00",
-   "input_hash": "333a0155d4b53237",
+   "candidate": "Self-preference bias is a judge failure mode in which a judge favors outputs from its own generator or family, skewing scores; it is mitigated by cross-provider or cross-family judges, identity masking, blinding, and calibration.",
+   "evidence_quote": "Judges from the same family as the generator favor outputs that look like their own style",
+   "generated_at": "2026-12-31T10:44:58-05:00",
+   "input_hash": "9f7c3b998e2eb77d",
    "model": "inkling-2-mini",
    "name": "Self-Preference Bias",
    "prompt_version": "d4",
@@ -114876,12 +115599,12 @@
     "blind-panels-hide-names-not-self-preference-bias",
     "judge-ensembling-beats-a-single-judge-only-when-it-filters-and-reweights",
     "notes-on-llm-as-a-judge-bias-and-the-tests-that-catch-it-latenteval",
-    "notes-on-llm-as-judge-reliability-the-cohen-s-kappa-every-production-eval-needs-gen-i"
+    "notes-on-llm-as-judge-evaluation-rubrics-calibration-and-production-pitfalls-matheus-palma"
    ],
-   "text": "Self-preference bias is the tendency of a judge to favor outputs produced by its own generator, even under binary rubrics or blind panels, and it is driven by familiarity/perplexity rather than identity.",
+   "text": "",
    "type": "Concept",
-   "verdict": "supported",
-   "verifier_reason": "Passages state judges favor own generator's outputs under binary rubrics and blind panels, driven by perplexity/familiarity rather than identity."
+   "verdict": "unsupported",
+   "verifier_reason": "Passages support the bias and cross-provider/family judges, identity masking and blinding, but not calibration as a mitigation."
   },
   "self-preference-bias-in-llm-as-a-judge": {
    "evidence_quote": "Wataoka, Takahashi, and Ri introduce a quantitative metric for self-preference bias in LLM-as-a-judge evaluation and show that it is driven by output familiarity rather than identity.",
@@ -136250,5 +136973,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-31T09:49:57-05:00"
+ "updated_at": "2026-12-31T10:49:57-05:00"
 }

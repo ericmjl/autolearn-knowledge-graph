@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-llm-as-judge-evaluation-rubrics-calibration-and-production-pitfalls-matheus-palma",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 940,
+ "completion_tokens": 580,
+ "reasoning_tokens": 463,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.0,
+ "completion_tokens_all": 580,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Pairwise comparison",
+   "relation": "improves_on",
+   "target": "Absolute scoring",
+   "verdict": "supported",
+   "reason": "Quote says pairwise comparison beats absolute scoring."
+  },
+  {
+   "id": 1,
+   "source": "calibration loop",
+   "relation": "uses",
+   "target": "Pairwise accuracy",
+   "verdict": "supported",
+   "reason": "Loop ties judges to humans via pairwise accuracy."
+  },
+  {
+   "id": 2,
+   "source": "LLM-as-judge evaluation: rubrics, calibration, and production pitfalls",
+   "relation": "proposed_by",
+   "target": "Matheus Palma",
+   "verdict": "supported",
+   "reason": "Title lists Matheus Palma as author/source of the notes."
+  }
+ ]
+}

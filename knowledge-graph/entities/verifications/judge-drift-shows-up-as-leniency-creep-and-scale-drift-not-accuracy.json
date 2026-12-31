@@ -1,0 +1,38 @@
+{
+ "note": "judge-drift-shows-up-as-leniency-creep-and-scale-drift-not-accuracy",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 948,
+ "completion_tokens": 847,
+ "reasoning_tokens": 718,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.8,
+ "completion_tokens_all": 847,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "leniency creep",
+   "relation": "part_of",
+   "target": "Judge drift",
+   "verdict": "supported",
+   "reason": "Quote says Judge drift shows up as leniency creep."
+  },
+  {
+   "id": 1,
+   "source": "scale drift",
+   "relation": "part_of",
+   "target": "Judge drift",
+   "verdict": "supported",
+   "reason": "Quote says Judge drift shows up as scale drift."
+  },
+  {
+   "id": 2,
+   "source": "Calibration",
+   "relation": "uses",
+   "target": "quadratic-weighted kappa",
+   "verdict": "co_mention",
+   "reason": "Quadratic-weighted kappa is a metric Calibration computes, not a tool it uses."
+  }
+ ]
+}

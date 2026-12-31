@@ -1,0 +1,99 @@
+{
+ "note": "judge-drift-shows-up-as-leniency-creep-and-scale-drift-not-accuracy",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "c3082b0c403cf98d",
+ "extracted_at": "2026-12-31T10:09:59-05:00",
+ "prompt_tokens": 1313,
+ "completion_tokens": 3909,
+ "reasoning_tokens": 3260,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 80.5,
+ "completion_tokens_all": 3909,
+ "entities": [
+  {
+   "name": "Judge drift",
+   "type": "Concept",
+   "quote": "Judge drift shows up as leniency creep and scale drift, not low accuracy."
+  },
+  {
+   "name": "leniency creep",
+   "type": "Concept",
+   "quote": "Judge drift shows up as leniency creep and scale drift, not low accuracy."
+  },
+  {
+   "name": "scale drift",
+   "type": "Concept",
+   "quote": "Judge drift shows up as leniency creep and scale drift, not low accuracy."
+  },
+  {
+   "name": "Pairwise comparison",
+   "type": "Method",
+   "quote": "Pairwise comparison lowers variance for subjective choices, but it carries no built-in re-anchoring cadence."
+  },
+  {
+   "name": "Calibration",
+   "type": "Method",
+   "quote": "Calibration runs as a periodic stratified re-measurement."
+  },
+  {
+   "name": "quadratic-weighted kappa",
+   "type": "Metric",
+   "quote": "compute quadratic-weighted kappa (accuracy on pairwise direction for pairwise setups)."
+  },
+  {
+   "name": "outcome metrics",
+   "type": "Metric",
+   "quote": "outcome metrics (resolution rate, re-opened tickets, thumbs-down) sit alongside judge aggregates while teams iterate."
+  },
+  {
+   "name": "golden set",
+   "type": "Concept",
+   "quote": "Re-anchor the golden set on a schedule, keep outcome metrics beside judge aggregates"
+  },
+  {
+   "name": "Matheus Palma",
+   "type": "Person",
+   "quote": "LLM-as-judge evaluation: rubrics, calibration, and production pitfalls | Matheus Palma"
+  }
+ ],
+ "relations": [
+  {
+   "source": "leniency creep",
+   "relation": "part_of",
+   "target": "Judge drift",
+   "quote": "Judge drift shows up as leniency creep and scale drift, not low accuracy.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Judge drift shows up as leniency creep."
+  },
+  {
+   "source": "scale drift",
+   "relation": "part_of",
+   "target": "Judge drift",
+   "quote": "Judge drift shows up as leniency creep and scale drift, not low accuracy.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Judge drift shows up as scale drift."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Calibration",
+   "relation": "uses",
+   "target": "quadratic-weighted kappa",
+   "quote": "Calibration runs as a periodic stratified re-measurement. Teams sample N examples stratified by route, segment, or risk tier, have humans score the same rubric, and compute quadratic-weighted kappa",
+   "verifier": "co_mention",
+   "verifier_reason": "Quadratic-weighted kappa is a metric Calibration computes, not a tool it uses.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

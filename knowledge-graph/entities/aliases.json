@@ -70638,6 +70638,48 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "leniency-creep": {
+   "name": "leniency creep",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "scale-drift": {
+   "name": "scale drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "quadratic-weighted-kappa": {
+   "name": "quadratic-weighted kappa",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "outcome-metrics": {
+   "name": "outcome metrics",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "matheus-palma": {
+   "name": "Matheus Palma",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "absolute-scoring": {
+   "name": "Absolute scoring",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "llm-as-judge-evaluation-rubrics-calibration-and-production-pitfalls": {
+   "name": "LLM-as-judge evaluation: rubrics, calibration, and production pitfalls",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -110423,6 +110465,36 @@
    "string": 0.757,
    "cosine": 0.89,
    "note": "predicting-reward-hacking-onset-before-training-turns-detection-into-recipe-selection",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "scale drift",
+   "b": "Cascade drift",
+   "b_id": "cascade-drift",
+   "string": 0.833,
+   "cosine": 0.835,
+   "note": "judge-drift-shows-up-as-leniency-creep-and-scale-drift-not-accuracy",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "outcome metrics",
+   "b": "Aggregate outcome metrics",
+   "b_id": "aggregate-outcome-metrics",
+   "string": 0.737,
+   "cosine": 0.906,
+   "note": "judge-drift-shows-up-as-leniency-creep-and-scale-drift-not-accuracy",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Absolute scoring",
+   "b": "absolute-scoring bias",
+   "b_id": "absolute-scoring-bias",
+   "string": 0.889,
+   "cosine": 0.883,
+   "note": "notes-on-llm-as-judge-evaluation-rubrics-calibration-and-production-pitfalls-matheus-palma",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

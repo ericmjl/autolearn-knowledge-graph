@@ -40545,6 +40545,87 @@
   "how": "alias"
  },
  {
+  "note": "judge-drift-shows-up-as-leniency-creep-and-scale-drift-not-accuracy",
+  "kind": "evergreen",
+  "surface": "Judge drift",
+  "type": "Concept",
+  "quote": "Judge drift shows up as leniency creep and scale drift, not low accuracy.",
+  "id": "judge-drift",
+  "how": "alias"
+ },
+ {
+  "note": "judge-drift-shows-up-as-leniency-creep-and-scale-drift-not-accuracy",
+  "kind": "evergreen",
+  "surface": "leniency creep",
+  "type": "Concept",
+  "quote": "Judge drift shows up as leniency creep and scale drift, not low accuracy.",
+  "id": "leniency-creep",
+  "how": "new"
+ },
+ {
+  "note": "judge-drift-shows-up-as-leniency-creep-and-scale-drift-not-accuracy",
+  "kind": "evergreen",
+  "surface": "scale drift",
+  "type": "Concept",
+  "quote": "Judge drift shows up as leniency creep and scale drift, not low accuracy.",
+  "id": "scale-drift",
+  "how": "new"
+ },
+ {
+  "note": "judge-drift-shows-up-as-leniency-creep-and-scale-drift-not-accuracy",
+  "kind": "evergreen",
+  "surface": "Pairwise comparison",
+  "type": "Method",
+  "quote": "Pairwise comparison lowers variance for subjective choices, but it carries no built-in re-anchoring cadence.",
+  "id": "pairwise-comparisons",
+  "how": "alias"
+ },
+ {
+  "note": "judge-drift-shows-up-as-leniency-creep-and-scale-drift-not-accuracy",
+  "kind": "evergreen",
+  "surface": "Calibration",
+  "type": "Method",
+  "quote": "Calibration runs as a periodic stratified re-measurement.",
+  "id": "calibration",
+  "how": "alias"
+ },
+ {
+  "note": "judge-drift-shows-up-as-leniency-creep-and-scale-drift-not-accuracy",
+  "kind": "evergreen",
+  "surface": "quadratic-weighted kappa",
+  "type": "Metric",
+  "quote": "compute quadratic-weighted kappa (accuracy on pairwise direction for pairwise setups).",
+  "id": "quadratic-weighted-kappa",
+  "how": "new"
+ },
+ {
+  "note": "judge-drift-shows-up-as-leniency-creep-and-scale-drift-not-accuracy",
+  "kind": "evergreen",
+  "surface": "outcome metrics",
+  "type": "Metric",
+  "quote": "outcome metrics (resolution rate, re-opened tickets, thumbs-down) sit alongside judge aggregates while teams iterate.",
+  "id": "outcome-metrics",
+  "how": "new"
+ },
+ {
+  "note": "judge-drift-shows-up-as-leniency-creep-and-scale-drift-not-accuracy",
+  "kind": "evergreen",
+  "surface": "golden set",
+  "type": "Concept",
+  "quote": "Re-anchor the golden set on a schedule, keep outcome metrics beside judge aggregates",
+  "id": "golden-set",
+  "how": "alias"
+ },
+ {
+  "note": "judge-drift-shows-up-as-leniency-creep-and-scale-drift-not-accuracy",
+  "kind": "evergreen",
+  "surface": "Matheus Palma",
+  "type": "Person",
+  "quote": "LLM-as-judge evaluation: rubrics, calibration, and production pitfalls | Matheus Palma",
+  "id": "matheus-palma",
+  "how": "new"
+ },
+ {
   "note": "judge-ensembling-beats-a-single-judge-only-when-it-filters-and-reweights",
   "kind": "evergreen",
   "surface": "judge ensemble",
@@ -99657,6 +99738,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-llm-as-judge-evaluation-rubrics-calibration-and-production-pitfalls-matheus-palma",
+  "kind": "source-note",
+  "surface": "LLM-as-judge",
+  "type": "Method",
+  "quote": "A senior software engineer's guide to LLM-as-judge design: rubrics with concrete anchors",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-judge-evaluation-rubrics-calibration-and-production-pitfalls-matheus-palma",
+  "kind": "source-note",
+  "surface": "Pairwise comparison",
+  "type": "Method",
+  "quote": "Pairwise comparison beats absolute scoring for subjective decisions.",
+  "id": "pairwise-comparisons",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-judge-evaluation-rubrics-calibration-and-production-pitfalls-matheus-palma",
+  "kind": "source-note",
+  "surface": "Absolute scoring",
+  "type": "Method",
+  "quote": "Absolute scoring suffers scale drift.",
+  "id": "absolute-scoring",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-judge-evaluation-rubrics-calibration-and-production-pitfalls-matheus-palma",
+  "kind": "source-note",
+  "surface": "Leniency creep",
+  "type": "Concept",
+  "quote": "Leniency creep inflates judge scores over time.",
+  "id": "leniency-creep",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-judge-evaluation-rubrics-calibration-and-production-pitfalls-matheus-palma",
+  "kind": "source-note",
+  "surface": "Quadratic-weighted kappa",
+  "type": "Metric",
+  "quote": "compute agreement (quadratic-weighted kappa for ordinal scores, accuracy on pairwise direction)",
+  "id": "quadratic-weighted-kappa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-judge-evaluation-rubrics-calibration-and-production-pitfalls-matheus-palma",
+  "kind": "source-note",
+  "surface": "Pairwise accuracy",
+  "type": "Metric",
+  "quote": "a periodic calibration loop that ties judges to humans via quadratic-weighted kappa or pairwise accuracy",
+  "id": "pairwise-accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-judge-evaluation-rubrics-calibration-and-production-pitfalls-matheus-palma",
+  "kind": "source-note",
+  "surface": "Self-preference bias",
+  "type": "Concept",
+  "quote": "**Self-preference bias hides correlated errors.**",
+  "id": "self-preference-bias",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-judge-evaluation-rubrics-calibration-and-production-pitfalls-matheus-palma",
+  "kind": "source-note",
+  "surface": "calibration loop",
+  "type": "Concept",
+  "quote": "a periodic calibration loop that ties judges to humans via quadratic-weighted kappa or pairwise accuracy",
+  "id": "calibration-loop",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-judge-evaluation-rubrics-calibration-and-production-pitfalls-matheus-palma",
+  "kind": "source-note",
+  "surface": "Outcome metrics",
+  "type": "Concept",
+  "quote": "Judge aggregates must sit next to outcome metrics.",
+  "id": "outcome-metrics",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-judge-evaluation-rubrics-calibration-and-production-pitfalls-matheus-palma",
+  "kind": "source-note",
+  "surface": "Matheus Palma",
+  "type": "Person",
+  "quote": "Notes on: LLM-as-judge evaluation: rubrics, calibration, and production pitfalls | Matheus Palma",
+  "id": "matheus-palma",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-judge-evaluation-rubrics-calibration-and-production-pitfalls-matheus-palma",
+  "kind": "source-note",
+  "surface": "LLM-as-judge evaluation: rubrics, calibration, and production pitfalls",
+  "type": "Paper",
+  "quote": "Notes on: LLM-as-judge evaluation: rubrics, calibration, and production pitfalls | Matheus Palma",
+  "id": "llm-as-judge-evaluation-rubrics-calibration-and-production-pitfalls",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-judge-evaluation-rubrics-calibration-and-production-pitfalls-matheus-palma",
+  "kind": "source-note",
+  "surface": "Reward hacking",
+  "type": "Concept",
+  "quote": "bias risks (self-preference, position bias, leniency creep, reward hacking)",
+  "id": "reward-hacking",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-llm-as-judge-in-production-agent-reasoning-verification-self-correction-and-hallucination",
   "kind": "source-note",
   "surface": "LLM-as-judge",
@@ -124368,7 +124557,7 @@
   "type": "Method",
   "quote": "SimHack is a behavioral simulator that predicts when reward hacking becomes dominant during RL training, without running the training.",
   "id": "simhack",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-simhack-predicting-the-onset-of-detectable-reward-hacking-before-rl-training",
@@ -124386,7 +124575,7 @@
   "type": "Concept",
   "quote": "SimHack is a behavioral simulator that predicts when reward hacking becomes dominant during RL training, without running the training.",
   "id": "rl-training",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-simhack-predicting-the-onset-of-detectable-reward-hacking-before-rl-training",
@@ -124404,7 +124593,7 @@
   "type": "Metric",
   "quote": "it achieves median onset relative error 11.3%, p20 pinball loss 7.9%",
   "id": "p20-pinball-loss",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-simhack-predicting-the-onset-of-detectable-reward-hacking-before-rl-training",
@@ -124413,7 +124602,7 @@
   "type": "Metric",
   "quote": "and across-recipe rank correlation 0.852",
   "id": "across-recipe-rank-correlation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-simhack-predicting-the-onset-of-detectable-reward-hacking-before-rl-training",
@@ -124431,7 +124620,7 @@
   "type": "Metric",
   "quote": "with a 4.7% relative gain in clean accuracy",
   "id": "clean-accuracy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-simhack-predicting-the-onset-of-detectable-reward-hacking-before-rl-training",
@@ -124440,7 +124629,7 @@
   "type": "Method",
   "quote": "Four simulator-selected curricula reach real hacking onset 96.6% later than four baseline curricula",
   "id": "simulator-selected-curricula",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-simhack-predicting-the-onset-of-detectable-reward-hacking-before-rl-training",
@@ -124449,7 +124638,7 @@
   "type": "Method",
   "quote": "Four simulator-selected curricula reach real hacking onset 96.6% later than four baseline curricula",
   "id": "baseline-curricula",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-simhack-predicting-the-onset-of-detectable-reward-hacking-before-rl-training",
@@ -124458,7 +124647,7 @@
   "type": "Concept",
   "quote": "Four simulator-selected curricula reach real hacking onset 96.6% later than four baseline curricula",
   "id": "hacking-onset",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-single-agent-llms-outperform-multi-agent-systems-on-multi-hop-reasoning-under-equal",
@@ -150801,7 +150990,7 @@
   "type": "Method",
   "quote": "the simulator predicts the median onset to 11.3% relative error",
   "id": "simulator",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "predicting-reward-hacking-onset-before-training-turns-detection-into-recipe-selection",
@@ -150819,7 +151008,7 @@
   "type": "Method",
   "quote": "recipe simulation says which trajectory the run will take",
   "id": "recipe-simulation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "predicting-reward-hacking-onset-before-training-turns-detection-into-recipe-selection",
@@ -150828,7 +151017,7 @@
   "type": "Metric",
   "quote": "the median onset to 11.3% relative error",
   "id": "relative-error",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "predicting-reward-hacking-onset-before-training-turns-detection-into-recipe-selection",
@@ -150846,7 +151035,7 @@
   "type": "Metric",
   "quote": "gain 4.7% relative clean accuracy",
   "id": "relative-clean-accuracy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "predicting-reward-hacking-onset-before-training-turns-detection-into-recipe-selection",
@@ -150855,7 +151044,7 @@
   "type": "Tool",
   "quote": "The runtime instrument compares early and late checkpoints",
   "id": "runtime-instrument",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "predicting-reward-hacking-onset-before-training-turns-detection-into-recipe-selection",
@@ -150864,7 +151053,7 @@
   "type": "Concept",
   "quote": "The initial hacking rate is not a reliable predictor",
   "id": "initial-hacking-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "predicting-reward-hacking-onset-before-training-turns-detection-into-recipe-selection",
@@ -150873,7 +151062,7 @@
   "type": "Method",
   "quote": "easy-to-hard curricula can accelerate onset too",
   "id": "easy-to-hard-curricula",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "predicting-reward-hacking-onset-before-training-turns-detection-into-recipe-selection",
