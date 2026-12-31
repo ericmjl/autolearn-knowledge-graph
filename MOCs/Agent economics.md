@@ -39,6 +39,7 @@
 - [[notes-on-ai-cost-anomaly-detection-that-catches-real-problems|AI Cost Anomaly Detection That Catches Real Problems]]
 - [[notes-on-let-models-speak-ciphers-multiagent-debate-through-embeddings|Let Models Speak Ciphers: Multiagent Debate through Embeddings]]
 - [[notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing|How to measure agentic workflow costs beyond token pricing]]
+- [[notes-on-conformal-risk-sharing-certified-cost-allocation-with-participation-guarantees|Conformal Risk Sharing: Certified Cost Allocation with Participation Guarantees]]
 
 ## Notes
 

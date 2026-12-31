@@ -434,6 +434,7 @@
 - [[notes-on-continual-agent-evals-separate-skill-gain-from-policy-drift-asihub|Continual-agent evals: separate skill gain from policy drift · ASIHub]]
 - [[notes-on-llm-as-judge-evaluation-rubrics-calibration-and-production-pitfalls-matheus-palma|LLM-as-judge evaluation: rubrics, calibration, and production pitfalls | Matheus Palma]]
 - [[notes-on-ai-agent-hallucination-detecting-false-completion-reports-testmu-ai|AI Agent Hallucination: Detecting False Completion Reports | TestMu AI]]
+- [[notes-on-conformal-risk-sharing-certified-cost-allocation-with-participation-guarantees|Conformal Risk Sharing: Certified Cost Allocation with Participation Guarantees]]
 
 ## Notes
 
@@ -899,6 +900,7 @@
 - [[autonomy-is-set-by-the-gate-s-independence-not-by-the-agent-s-scope|Autonomy is set by the gate's independence, not by the agent's scope]]
 - [[judge-drift-shows-up-as-leniency-creep-and-scale-drift-not-accuracy|Judge drift shows up as leniency creep and scale drift, not accuracy]]
 - [[reconcile-completion-claims-against-a-ledger-the-agent-did-not-write|Reconcile completion claims against a ledger the agent did not write]]
+- [[conformal-risk-sharing-needs-selection-calibration-and-participation-audit-kept-apart|Conformal risk sharing needs selection, calibration, and participation audit kept apart]]
 
 ## Open questions
 

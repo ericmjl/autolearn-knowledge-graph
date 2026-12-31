@@ -50742,6 +50742,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/reconcile-completion-claims-against-a-ledger-the-agent-did-not-write.md"
+    },
+    {
+      "id": "raw-conformal-risk-sharing-certified-cost-allocation-with-participation-guarantees",
+      "type": "RawArticle",
+      "label": "Conformal Risk Sharing: Certified Cost Allocation with Participation Guarantees",
+      "title": "Conformal Risk Sharing: Certified Cost Allocation with Participation Guarantees",
+      "url": "https://arxiv.org/html/2606.06391",
+      "hash_sha256": "86c6a484008bf6fb",
+      "fetched_at": "2026-12-31T17:01:09Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/conformal-risk-sharing-certified-cost-allocation-with-participation-guarantees.md",
+      "created_at": "2026-12-31T17:06:00Z"
+    },
+    {
+      "id": "notes-on-conformal-risk-sharing-certified-cost-allocation-with-participation-guarantees",
+      "type": "SourceNote",
+      "label": "Notes on: Conformal Risk Sharing: Certified Cost Allocation with Participation Guarantees",
+      "title": "Notes on: Conformal Risk Sharing: Certified Cost Allocation with Participation Guarantees",
+      "raw": "conformal-risk-sharing-certified-cost-allocation-with-participation-guarantees",
+      "url": "https://arxiv.org/html/2606.06391",
+      "created_at": "2026-12-31T17:02:12Z",
+      "updated_at": "2026-12-31T17:02:12Z",
+      "path": "source-notes/notes-on-conformal-risk-sharing-certified-cost-allocation-with-participation-guarantees.md"
+    },
+    {
+      "id": "conformal-risk-sharing-needs-selection-calibration-and-participation-audit-kept-apart",
+      "type": "EvergreenNote",
+      "label": "Conformal risk sharing needs selection, calibration, and participation audit kept apart",
+      "title": "Conformal risk sharing needs selection, calibration, and participation audit kept apart",
+      "slug": "conformal-risk-sharing-needs-selection-calibration-and-participation-audit-kept-apart",
+      "inputs": [
+        "notes-on-conformal-risk-sharing-certified-cost-allocation-with-participation-guarantees",
+        "per-turn-conformal-error-budgets-turn-stopping-into-a-coverage-guaranteed-rule"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2606.06391",
+        "https://arxiv.org/html/2604.01413",
+        "https://arxiv.org/html/2606.13814",
+        "https://arxiv.org/html/2503.03586",
+        "https://arxiv.org/abs/2210.03629",
+        "https://arxiv.org/abs/2005.11401"
+      ],
+      "created_at": "2026-12-31T17:04:47Z",
+      "updated_at": "2026-12-31T17:04:47Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/conformal-risk-sharing-needs-selection-calibration-and-participation-audit-kept-apart.md"
     }
   ],
   "edges": [
@@ -78083,6 +78132,48 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-agent-hallucination-detecting-false-completion-reports-testmu-ai",
+      "target": "agent-action",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-agent-hallucination-detecting-false-completion-reports-testmu-ai",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-agent-hallucination-detecting-false-completion-reports-testmu-ai",
+      "target": "agent-trajectories",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "reconcile-completion-claims-against-a-ledger-the-agent-did-not-write",
+      "target": "exit-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "reconcile-completion-claims-against-a-ledger-the-agent-did-not-write",
+      "target": "every-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "reconcile-completion-claims-against-a-ledger-the-agent-did-not-write",
+      "target": "agent-trajectories",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -79081,6 +79172,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-confidence-thresholds-for-model-escalation-routing",
       "target": "raw-confidence-thresholds-for-model-escalation-routing"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-conformal-risk-sharing-certified-cost-allocation-with-participation-guarantees",
+      "target": "raw-conformal-risk-sharing-certified-cost-allocation-with-participation-guarantees"
     },
     {
       "type": "SUMMARIZES",
@@ -85682,6 +85778,16 @@
       "type": "SYNTHESIZES",
       "source": "concealment-pressure-comes-from-the-rewards-not-the-model",
       "target": "probe-flags-trigger-pauses-and-escalations-in-production-not-just-logs"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "conformal-risk-sharing-needs-selection-calibration-and-participation-audit-kept-apart",
+      "target": "notes-on-conformal-risk-sharing-certified-cost-allocation-with-participation-guarantees"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "conformal-risk-sharing-needs-selection-calibration-and-participation-audit-kept-apart",
+      "target": "per-turn-conformal-error-budgets-turn-stopping-into-a-coverage-guaranteed-rule"
     },
     {
       "type": "SYNTHESIZES",
@@ -94022,43 +94128,15 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-ai-agent-hallucination-detecting-false-completion-reports-testmu-ai",
-      "target": "agent-action",
+      "source": "notes-on-conformal-risk-sharing-certified-cost-allocation-with-participation-guarantees",
+      "target": "agent-keeps",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-ai-agent-hallucination-detecting-false-completion-reports-testmu-ai",
-      "target": "tool-calls",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-ai-agent-hallucination-detecting-false-completion-reports-testmu-ai",
-      "target": "agent-trajectories",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "reconcile-completion-claims-against-a-ledger-the-agent-did-not-write",
-      "target": "exit-code",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "reconcile-completion-claims-against-a-ledger-the-agent-did-not-write",
-      "target": "every-tool",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "reconcile-completion-claims-against-a-ledger-the-agent-did-not-write",
-      "target": "agent-trajectories",
+      "source": "conformal-risk-sharing-needs-selection-calibration-and-participation-audit-kept-apart",
+      "target": "agent-cost",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
