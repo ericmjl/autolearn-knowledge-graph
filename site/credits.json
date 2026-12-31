@@ -2085,6 +2085,13 @@
   "publication": "MLflow AI Platform",
   "date": "2026-09-28"
  },
+ "flaky-test-quarantine-policy-rate-owner-expiry-exit": {
+  "title": "Flaky Test Quarantine Policy: Rate, Owner, Expiry, Exit",
+  "url": "https://testland.io/blog/flaky-test-quarantine-policy",
+  "authors": "",
+  "publication": "Testland",
+  "date": "2026-12-05"
+ },
  "flaky-test-triage-separating-infrastructure-noise-from-real-code-signal-at-scale": {
   "title": "Flaky Test Triage: Separating Infrastructure Noise from Real Code Signal at Scale",
   "url": "https://openthunder.dev/articles/flaky-test-triage-signal-versus-noise-at-scale",
