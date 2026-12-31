@@ -126,6 +126,7 @@
 - [[notes-on-diagnosing-and-mitigating-context-rot-in-long-horizon-search|Diagnosing and Mitigating Context Rot in Long-horizon Search]]
 - [[notes-on-task-ambiguity-in-humans-and-language-models|Task Ambiguity in Humans and Language Models]]
 - [[notes-on-ai-agent-failure-patterns-a-field-guide-papaya|AI Agent Failure Patterns: A Field Guide | Papaya]]
+- [[notes-on-scaling-your-observability-for-multi-agent-ai-systems|Scaling your observability for multi-agent AI systems]]
 
 ## Notes
 
@@ -208,6 +209,7 @@
 - [[inconclusive-failure-rate-extends-the-focused-vs-full-gap-to-multi-turn-trajectories|Inconclusive-failure rate extends the focused-vs-full gap to multi-turn trajectories]]
 - [[task-ambiguity-is-answered-with-in-context-examples-not-negative-space-specs-alone|Task ambiguity is answered with in-context examples, not negative-space specs alone]]
 - [[failure-patterns-only-separate-fatal-from-non-fatal-when-measured-per-business-use-case|Failure patterns only separate fatal from non-fatal when measured per business use case]]
+- [[interim-monitoring-across-delegation-hops-rests-on-trace-continuity-and-per-agent|Interim monitoring across delegation hops rests on trace continuity and per-agent attribution]]
 
 ## Open questions
 

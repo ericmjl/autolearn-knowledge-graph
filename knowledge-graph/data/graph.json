@@ -49894,6 +49894,57 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/failure-patterns-only-separate-fatal-from-non-fatal-when-measured-per-business-use-case.md"
+    },
+    {
+      "id": "raw-scaling-your-observability-for-multi-agent-ai-systems",
+      "type": "RawArticle",
+      "label": "Scaling your observability for multi-agent AI systems",
+      "title": "Scaling your observability for multi-agent AI systems",
+      "url": "https://blog.sentry.io/scaling-observability-for-multi-agent-ai-systems/",
+      "hash_sha256": "93b802643b08b36a",
+      "fetched_at": "2026-12-31T02:02:01Z",
+      "fetch_status": "ok",
+      "domain": "blog.sentry.io",
+      "path": "raw/scaling-your-observability-for-multi-agent-ai-systems.md",
+      "created_at": "2026-12-31T02:06:56Z"
+    },
+    {
+      "id": "notes-on-scaling-your-observability-for-multi-agent-ai-systems",
+      "type": "SourceNote",
+      "label": "Notes on: Scaling your observability for multi-agent AI systems",
+      "title": "Notes on: Scaling your observability for multi-agent AI systems",
+      "raw": "scaling-your-observability-for-multi-agent-ai-systems",
+      "url": "https://blog.sentry.io/scaling-observability-for-multi-agent-ai-systems/",
+      "created_at": "2026-12-31T02:02:40Z",
+      "updated_at": "2026-12-31T02:02:40Z",
+      "path": "source-notes/notes-on-scaling-your-observability-for-multi-agent-ai-systems.md"
+    },
+    {
+      "id": "interim-monitoring-across-delegation-hops-rests-on-trace-continuity-and-per-agent",
+      "type": "EvergreenNote",
+      "label": "Interim monitoring across delegation hops rests on trace continuity and per-agent attribution",
+      "title": "Interim monitoring across delegation hops rests on trace continuity and per-agent attribution",
+      "slug": "interim-monitoring-across-delegation-hops-rests-on-trace-continuity-and-per-agent",
+      "inputs": [
+        "notes-on-scaling-your-observability-for-multi-agent-ai-systems",
+        "delegation-breaks-the-single-chain-action-baseline",
+        "focused-multi-agent-graphs-still-drift-so-stability-needs-instrumentation"
+      ],
+      "provenance_urls": [
+        "https://blog.sentry.io/scaling-observability-for-multi-agent-ai-systems/",
+        "https://arxiv.org/html/2602.09433",
+        "https://www.armosec.io/blog/detecting-intent-drift-in-ai-agents-with-runtime-behavioral-data/",
+        "https://arxiv.org/abs/2601.04170",
+        "https://blog.langchain.dev/langgraph-multi-agent-workflows/",
+        "https://en.wikipedia.org/wiki/Multi-agent_system",
+        "https://arxiv.org/html/2505.24201v1"
+      ],
+      "created_at": "2026-12-31T02:05:48Z",
+      "updated_at": "2026-12-31T02:05:48Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/interim-monitoring-across-delegation-hops-rests-on-trace-continuity-and-per-agent.md"
     }
   ],
   "edges": [
@@ -76794,6 +76845,41 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-agent-failure-patterns-a-field-guide-papaya",
+      "target": "agent-traces",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-agent-failure-patterns-a-field-guide-papaya",
+      "target": "agent-reads",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-agent-failure-patterns-a-field-guide-papaya",
+      "target": "tool-errors",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-agent-failure-patterns-a-field-guide-papaya",
+      "target": "wrong-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-agent-failure-patterns-a-field-guide-papaya",
+      "target": "context-bloat",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -80157,6 +80243,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-scaling-test-time-compute-for-llm-agents",
       "target": "raw-scaling-test-time-compute-for-llm-agents"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-scaling-your-observability-for-multi-agent-ai-systems",
+      "target": "raw-scaling-your-observability-for-multi-agent-ai-systems"
     },
     {
       "type": "SUMMARIZES",
@@ -87143,6 +87234,21 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "interim-monitoring-across-delegation-hops-rests-on-trace-continuity-and-per-agent",
+      "target": "notes-on-scaling-your-observability-for-multi-agent-ai-systems"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "interim-monitoring-across-delegation-hops-rests-on-trace-continuity-and-per-agent",
+      "target": "delegation-breaks-the-single-chain-action-baseline"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "interim-monitoring-across-delegation-hops-rests-on-trace-continuity-and-per-agent",
+      "target": "focused-multi-agent-graphs-still-drift-so-stability-needs-instrumentation"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "interleaved-reasoning-and-acting-ground-steps-in-external-sources",
       "target": "notes-on-react-synergizing-reasoning-and-acting-in-language-models-yao-et-al-iclr-2023"
     },
@@ -92498,36 +92604,64 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-ai-agent-failure-patterns-a-field-guide-papaya",
-      "target": "agent-traces",
+      "source": "notes-on-scaling-your-observability-for-multi-agent-ai-systems",
+      "target": "every-agent",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-ai-agent-failure-patterns-a-field-guide-papaya",
-      "target": "agent-reads",
+      "source": "notes-on-scaling-your-observability-for-multi-agent-ai-systems",
+      "target": "context-window",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-ai-agent-failure-patterns-a-field-guide-papaya",
-      "target": "tool-errors",
+      "source": "notes-on-scaling-your-observability-for-multi-agent-ai-systems",
+      "target": "multi-agent-systems",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-ai-agent-failure-patterns-a-field-guide-papaya",
-      "target": "wrong-tool",
+      "source": "notes-on-scaling-your-observability-for-multi-agent-ai-systems",
+      "target": "langgraph",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-ai-agent-failure-patterns-a-field-guide-papaya",
-      "target": "context-bloat",
+      "source": "notes-on-scaling-your-observability-for-multi-agent-ai-systems",
+      "target": "token-usage",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-scaling-your-observability-for-multi-agent-ai-systems",
+      "target": "tool-output",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "interim-monitoring-across-delegation-hops-rests-on-trace-continuity-and-per-agent",
+      "target": "every-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "interim-monitoring-across-delegation-hops-rests-on-trace-continuity-and-per-agent",
+      "target": "token-usage",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "interim-monitoring-across-delegation-hops-rests-on-trace-continuity-and-per-agent",
+      "target": "agent-cannot",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

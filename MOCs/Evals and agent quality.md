@@ -425,6 +425,7 @@
 - [[notes-on-why-cohen-s-kappa-drifts-week-to-week-and-what-to-do-about-it|why Cohen's kappa drifts week to week (and what to do about it)]]
 - [[notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts|Signed provenance for MCP tool results: the envelope, and the consumer that acts]]
 - [[notes-on-when-a-coding-agent-says-done-how-do-you-accept-it-a-2026-survey-of-the-verification-layer|When a Coding Agent Says Done: How Do You Accept It — A 2026 Survey of the Verification Layer]]
+- [[notes-on-scaling-your-observability-for-multi-agent-ai-systems|Scaling your observability for multi-agent AI systems]]
 
 ## Notes
 
@@ -881,6 +882,7 @@
 - [[task-ambiguity-is-answered-with-in-context-examples-not-negative-space-specs-alone|Task ambiguity is answered with in-context examples, not negative-space specs alone]]
 - [[span-level-output-validation-turns-silent-failures-into-visible-anomalies|Span-level output validation turns silent failures into visible anomalies]]
 - [[evidence-receipts-and-independent-checks-turn-false-done-into-an-observable-event|Evidence receipts and independent checks turn false done into an observable event]]
+- [[interim-monitoring-across-delegation-hops-rests-on-trace-continuity-and-per-agent|Interim monitoring across delegation hops rests on trace continuity and per-agent attribution]]
 
 ## Open questions
 
