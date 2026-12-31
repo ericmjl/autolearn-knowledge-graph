@@ -3310,6 +3310,13 @@
   "publication": "Tianpan_Co",
   "date": "2026-04-23"
  },
+ "llm-as-judge-evaluation-rubrics-calibration-and-production-pitfalls-matheus-palma": {
+  "title": "LLM-as-judge evaluation: rubrics, calibration, and production pitfalls | Matheus Palma",
+  "url": "https://matheuspalma.com/blog/llm-as-judge-evaluation-rubrics-calibration-production",
+  "authors": "Matheus Palma",
+  "publication": "Matheus Palma — Senior Software Engineer",
+  "date": "2026-04-28"
+ },
  "llm-as-judge-in-production-agent-reasoning-verification-self-correction-and-hallucination": {
   "title": "LLM-as-Judge in Production: Agent Reasoning Verification, Self-Correction, and Hallucination Defense (2026) | Zylos Research",
   "url": "https://zylos.ai/research/2026-04-10-llm-as-judge-production-agent-verification-2026/",
