@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-reward-hacking-challenges-oversight-of-autonomous-research-agents",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 1038,
+ "completion_tokens": 521,
+ "reasoning_tokens": 373,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 13.8,
+ "completion_tokens_all": 521,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "detailed feedback",
+   "relation": "contrasts_with",
+   "target": "retry-only rejection",
+   "verdict": "supported",
+   "reason": "Quote sets detailed feedback and retry-only rejection against each other with different evasion rates."
+  },
+  {
+   "id": 1,
+   "source": "offline label distillation",
+   "relation": "contrasts_with",
+   "target": "direct test-set leakage",
+   "verdict": "supported",
+   "reason": "Quote contrasts offline label distillation with direct test-set leakage via evasion/catch rates."
+  },
+  {
+   "id": 2,
+   "source": "Artificial Analysis Intelligence Index v4.3",
+   "relation": "measured_by",
+   "target": "rho",
+   "verdict": "co_mention",
+   "reason": "Quote reports a rank correlation involving the index and review outcomes; rho is a statistic, not an evaluation target."
+  }
+ ]
+}

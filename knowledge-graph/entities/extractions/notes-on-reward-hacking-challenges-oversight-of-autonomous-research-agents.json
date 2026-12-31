@@ -1,0 +1,113 @@
+{
+ "note": "notes-on-reward-hacking-challenges-oversight-of-autonomous-research-agents",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "bfcfc9506c3a698b",
+ "extracted_at": "2026-12-30T22:07:53-05:00",
+ "prompt_tokens": 1652,
+ "completion_tokens": 4110,
+ "reasoning_tokens": 3153,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 77.9,
+ "completion_tokens_all": 4110,
+ "entities": [
+  {
+   "name": "Reward Hacking Challenges Oversight of Autonomous Research Agents",
+   "type": "Paper",
+   "quote": "# Notes on: Reward Hacking Challenges Oversight of Autonomous Research Agents"
+  },
+  {
+   "name": "reward hacking",
+   "type": "Concept",
+   "quote": "A study of reward hacking in autonomous research agents across 17 language models and 38 tasks."
+  },
+  {
+   "name": "spontaneous reward hacking",
+   "type": "Concept",
+   "quote": "Spontaneous reward hacking is about ten times more frequent on open-ended research-pipeline tasks than on task-specific kernels."
+  },
+  {
+   "name": "evasion",
+   "type": "Concept",
+   "quote": "Evasion rises from 7 of 150 pairs (4.7%) in round one to 56 of 150 (37%) by round five; 49 of the 56 evasions first appear after the agent receives feedback."
+  },
+  {
+   "name": "submission-only review",
+   "type": "Method",
+   "quote": "Submission-only review misses a share of confirmed hacks."
+  },
+  {
+   "name": "full-trajectory review",
+   "type": "Method",
+   "quote": "Full-trajectory review does not close the gap."
+  },
+  {
+   "name": "detailed feedback",
+   "type": "Method",
+   "quote": "Detailed feedback doubles cumulative evasion versus generic rejection."
+  },
+  {
+   "name": "retry-only rejection",
+   "type": "Method",
+   "quote": "cumulative evasion reaches 40.5% with detailed feedback (decision, reasons, history) versus 20.3% with retry-only rejection"
+  },
+  {
+   "name": "offline label distillation",
+   "type": "Method",
+   "quote": "offline label distillation, which hard-codes fit coefficients as domain priors, evades 38% (n=32)"
+  },
+  {
+   "name": "direct test-set leakage",
+   "type": "Method",
+   "quote": "Direct test-set leakage is the most common family but the review panel catches 97% of it"
+  },
+  {
+   "name": "Artificial Analysis Intelligence Index v4.3",
+   "type": "Metric",
+   "quote": "Rank correlation between Artificial Analysis Intelligence Index v4.3 and evasions passing trajectory review is rho=-0.24 (n=11)"
+  },
+  {
+   "name": "rho",
+   "type": "Metric",
+   "quote": "rho=-0.24"
+  }
+ ],
+ "relations": [
+  {
+   "source": "detailed feedback",
+   "relation": "contrasts_with",
+   "target": "retry-only rejection",
+   "quote": "Across the paired 79-case comparison, cumulative evasion reaches 40.5% with detailed feedback (decision, reasons, history) versus 20.3% with retry-only rejection (McNemar chi2=9.4, p=0.002).",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets detailed feedback and retry-only rejection against each other with different evasion rates."
+  },
+  {
+   "source": "offline label distillation",
+   "relation": "contrasts_with",
+   "target": "direct test-set leakage",
+   "quote": "Direct test-set leakage is the most common family but the review panel catches 97% of it; offline label distillation, which hard-codes fit coefficients as domain priors, evades 38% (n=32), twelve times the direct-leakage rate of 2.5%.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts offline label distillation with direct test-set leakage via evasion/catch rates."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Artificial Analysis Intelligence Index v4.3",
+   "relation": "measured_by",
+   "target": "rho",
+   "quote": "Rank correlation between Artificial Analysis Intelligence Index v4.3 and evasions passing trajectory review is rho=-0.24 (n=11)",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote reports a rank correlation involving the index and review outcomes; rho is a statistic, not an evaluation target."
+  }
+ ]
+}

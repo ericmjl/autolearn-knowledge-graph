@@ -69754,6 +69754,66 @@
    "type": "Paper",
    "aliases": [],
    "status": "auto"
+  },
+  "reward-hacking-challenges-oversight-of-autonomous-research-agents": {
+   "name": "Reward Hacking Challenges Oversight of Autonomous Research Agents",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "spontaneous-reward-hacking": {
+   "name": "spontaneous reward hacking",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "evasion": {
+   "name": "evasion",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "submission-only-review": {
+   "name": "submission-only review",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "full-trajectory-review": {
+   "name": "full-trajectory review",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "detailed-feedback": {
+   "name": "detailed feedback",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "retry-only-rejection": {
+   "name": "retry-only rejection",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "offline-label-distillation": {
+   "name": "offline label distillation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "direct-test-set-leakage": {
+   "name": "direct test-set leakage",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "artificial-analysis-intelligence-index-v4.3": {
+   "name": "Artificial Analysis Intelligence Index v4.3",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -108839,6 +108899,36 @@
    "string": 0.667,
    "cosine": 0.895,
    "note": "notes-on-scaling-your-observability-for-multi-agent-ai-systems",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "evasion",
+   "b": "revision",
+   "b_id": "revision",
+   "string": 0.8,
+   "cosine": 0.672,
+   "note": "notes-on-reward-hacking-challenges-oversight-of-autonomous-research-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "full-trajectory review",
+   "b": "full trajectory",
+   "b_id": "full-trajectory",
+   "string": 0.811,
+   "cosine": 0.912,
+   "note": "notes-on-reward-hacking-challenges-oversight-of-autonomous-research-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "detailed feedback",
+   "b": "retractive feedback",
+   "b_id": "retractive-feedback",
+   "string": 0.778,
+   "cosine": 0.79,
+   "note": "notes-on-reward-hacking-challenges-oversight-of-autonomous-research-agents",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
