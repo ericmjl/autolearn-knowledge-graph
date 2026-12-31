@@ -4591,6 +4591,13 @@
   "publication": "arXiv",
   "date": "2026-09-24"
  },
+ "reward-hacking-defenses-are-fragile": {
+  "title": "Reward Hacking Defenses Are Fragile",
+  "url": "https://guidelabs.ai/post/reward-hacking-defenses/",
+  "authors": "D Amodei, C Olah, J Steinhardt et al",
+  "publication": "Guide Labs",
+  "date": "2026-11-19"
+ },
  "reward-hacking-in-reinforcement-learning": {
   "title": "Reward Hacking in Reinforcement Learning",
   "url": "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
