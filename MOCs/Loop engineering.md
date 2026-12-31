@@ -490,6 +490,7 @@
 - [[a-held-out-gate-is-a-hard-non-regression-constraint-not-a-tolerance-band|A held-out gate is a hard non-regression constraint, not a tolerance band]]
 - [[retention-checks-run-on-the-harness-trajectory-not-the-task-stream|Retention checks run on the harness trajectory, not the task stream]]
 - [[predicting-reward-hacking-onset-before-training-turns-detection-into-recipe-selection|Predicting reward-hacking onset before training turns detection into recipe selection]]
+- [[pr-time-simulation-gates-keep-drift-attributable-to-the-change|PR-time simulation gates keep drift attributable to the change]]
 
 ## Open questions
 

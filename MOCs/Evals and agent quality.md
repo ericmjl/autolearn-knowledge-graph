@@ -436,6 +436,7 @@
 - [[notes-on-ai-agent-hallucination-detecting-false-completion-reports-testmu-ai|AI Agent Hallucination: Detecting False Completion Reports | TestMu AI]]
 - [[notes-on-conformal-risk-sharing-certified-cost-allocation-with-participation-guarantees|Conformal Risk Sharing: Certified Cost Allocation with Participation Guarantees]]
 - [[notes-on-github-regulusv-agentic-gtheory|GitHub - regulusv/agentic-gtheory]]
+- [[notes-on-how-we-test-our-agents-by-committing-fraud|How we test our agents: by committing fraud]]
 
 ## Notes
 
@@ -903,6 +904,7 @@
 - [[reconcile-completion-claims-against-a-ledger-the-agent-did-not-write|Reconcile completion claims against a ledger the agent did not write]]
 - [[conformal-risk-sharing-needs-selection-calibration-and-participation-audit-kept-apart|Conformal risk sharing needs selection, calibration, and participation audit kept apart]]
 - [[agent-level-d-study-sizing-moves-the-variance-unit-from-a-call-to-a-trajectory|Agent-level D-study sizing moves the variance unit from a call to a trajectory]]
+- [[pr-time-simulation-gates-keep-drift-attributable-to-the-change|PR-time simulation gates keep drift attributable to the change]]
 
 ## Open questions
 

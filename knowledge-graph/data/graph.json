@@ -50935,6 +50935,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/agent-level-d-study-sizing-moves-the-variance-unit-from-a-call-to-a-trajectory.md"
+    },
+    {
+      "id": "raw-how-we-test-our-agents-by-committing-fraud",
+      "type": "RawArticle",
+      "label": "How we test our agents: by committing fraud",
+      "title": "How we test our agents: by committing fraud",
+      "url": "https://brex-website.vercel.app/journal/articles/simulation-testing-ai-audit-agent",
+      "hash_sha256": "d3650b936c963569",
+      "fetched_at": "2026-12-31T21:00:52Z",
+      "fetch_status": "ok",
+      "domain": "brex-website.vercel.app",
+      "path": "raw/how-we-test-our-agents-by-committing-fraud.md",
+      "created_at": "2026-12-31T21:07:01Z"
+    },
+    {
+      "id": "notes-on-how-we-test-our-agents-by-committing-fraud",
+      "type": "SourceNote",
+      "label": "Notes on: How we test our agents: by committing fraud",
+      "title": "Notes on: How we test our agents: by committing fraud",
+      "raw": "how-we-test-our-agents-by-committing-fraud",
+      "url": "https://brex-website.vercel.app/journal/articles/simulation-testing-ai-audit-agent",
+      "created_at": "2026-12-31T21:01:14Z",
+      "updated_at": "2026-12-31T21:01:14Z",
+      "path": "source-notes/notes-on-how-we-test-our-agents-by-committing-fraud.md"
+    },
+    {
+      "id": "pr-time-simulation-gates-keep-drift-attributable-to-the-change",
+      "type": "EvergreenNote",
+      "label": "PR-time simulation gates keep drift attributable to the change",
+      "title": "PR-time simulation gates keep drift attributable to the change",
+      "slug": "pr-time-simulation-gates-keep-drift-attributable-to-the-change",
+      "inputs": [
+        "notes-on-how-we-test-our-agents-by-committing-fraud",
+        "calibrated-simulator-drift-keeps-pass-rate-movement-attributable"
+      ],
+      "provenance_urls": [
+        "https://brex-website.vercel.app/journal/articles/simulation-testing-ai-audit-agent",
+        "https://opennash.com/blog/agent-simulation-testing-put-a-simulated-user-in-front-of/",
+        "https://agentswarms.fyi/blog/multi-agent-simulation-testing-agentic-workflows-sandbox",
+        "https://en.wikipedia.org/wiki/Multi-agent_system",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2026-12-31T21:05:50Z",
+      "updated_at": "2026-12-31T21:05:50Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/pr-time-simulation-gates-keep-drift-attributable-to-the-change.md"
     }
   ],
   "edges": [
@@ -78402,6 +78450,34 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-github-regulusv-agentic-gtheory",
+      "target": "agent-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-github-regulusv-agentic-gtheory",
+      "target": "tool-use",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-github-regulusv-agentic-gtheory",
+      "target": "benchmark-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "agent-level-d-study-sizing-moves-the-variance-unit-from-a-call-to-a-trajectory",
+      "target": "tool-use",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -80465,6 +80541,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-how-we-monitor-internal-coding-agents-for-misalignment",
       "target": "raw-how-we-monitor-internal-coding-agents-for-misalignment"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-how-we-test-our-agents-by-committing-fraud",
+      "target": "raw-how-we-test-our-agents-by-committing-fraud"
     },
     {
       "type": "SUMMARIZES",
@@ -90589,6 +90670,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "pr-time-simulation-gates-keep-drift-attributable-to-the-change",
+      "target": "notes-on-how-we-test-our-agents-by-committing-fraud"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "pr-time-simulation-gates-keep-drift-attributable-to-the-change",
+      "target": "calibrated-simulator-drift-keeps-pass-rate-movement-attributable"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "pre-execution-budget-ceilings-not-dashboards-stop-agent-spend-at-the-wall",
       "target": "notes-on-ai-agent-cost-enforcement-before-vs-after-2026"
     },
@@ -94401,29 +94492,36 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-github-regulusv-agentic-gtheory",
-      "target": "agent-tool",
+      "source": "notes-on-how-we-test-our-agents-by-committing-fraud",
+      "target": "agent-quality",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-github-regulusv-agentic-gtheory",
-      "target": "tool-use",
+      "source": "notes-on-how-we-test-our-agents-by-committing-fraud",
+      "target": "agent-runs",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-github-regulusv-agentic-gtheory",
-      "target": "benchmark-scores",
+      "source": "pr-time-simulation-gates-keep-drift-attributable-to-the-change",
+      "target": "agent-quality",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "agent-level-d-study-sizing-moves-the-variance-unit-from-a-call-to-a-trajectory",
-      "target": "tool-use",
+      "source": "pr-time-simulation-gates-keep-drift-attributable-to-the-change",
+      "target": "costs-roughly",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "pr-time-simulation-gates-keep-drift-attributable-to-the-change",
+      "target": "like-code",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
