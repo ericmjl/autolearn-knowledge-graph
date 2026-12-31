@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-conformal-risk-sharing-certified-cost-allocation-with-participation-guarantees",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1063,
+ "completion_tokens": 1312,
+ "reasoning_tokens": 1151,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 34.0,
+ "completion_tokens_all": 1312,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Conformal Risk Sharing",
+   "relation": "uses",
+   "target": "split conformal calibration",
+   "verdict": "supported",
+   "reason": "Quote says result is certified via split conformal calibration."
+  },
+  {
+   "id": 1,
+   "source": "Conformal Risk Sharing",
+   "relation": "uses",
+   "target": "interpretable linear sharing policy",
+   "verdict": "supported",
+   "reason": "Quote says the method tunes an interpretable linear sharing policy."
+  },
+  {
+   "id": 2,
+   "source": "small-sample undercoverage",
+   "relation": "depends_on",
+   "target": "aggressive pooling",
+   "verdict": "supported",
+   "reason": "Quote attributes small-sample undercoverage to aggressive pooling."
+  },
+  {
+   "id": 3,
+   "source": "nonstationarity",
+   "relation": "measured_by",
+   "target": "coverage",
+   "verdict": "co_mention",
+   "reason": "Coverage is reported falling under nonstationarity, not used to measure it."
+  }
+ ]
+}

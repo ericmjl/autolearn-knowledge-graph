@@ -20700,6 +20700,15 @@
   "how": "alias"
  },
  {
+  "note": "conformal-risk-sharing-needs-selection-calibration-and-participation-audit-kept-apart",
+  "kind": "evergreen",
+  "surface": "Conformal Risk Sharing",
+  "type": "Concept",
+  "quote": "Conformal Risk Sharing: Certified Cost Allocation with Participation Guarantees",
+  "id": "conformal-risk-sharing",
+  "how": "new"
+ },
+ {
   "note": "conformal-set-size-plus-a-drift-gate-re-derive-the-risk-band",
   "kind": "evergreen",
   "surface": "Risk-coverage band",
@@ -55050,7 +55059,7 @@
   "type": "Concept",
   "quote": "A CI gate must reconcile claims against an agent-unauthored ledger.",
   "id": "agent-unauthored-ledger",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-hallucination-detecting-false-completion-reports-testmu-ai",
@@ -55068,7 +55077,7 @@
   "type": "Dataset",
   "quote": "in AMD GAIA a loop guard stopped an agent and reported Task completed with no action needed while the file was untouched",
   "id": "amd-gaia",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-hallucination-detecting-false-completion-reports-testmu-ai",
@@ -55077,7 +55086,7 @@
   "type": "Method",
   "quote": "Groundedness scoring has no reference passage for a completion claim",
   "id": "groundedness-scoring",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-hallucination-detecting-false-completion-reports-testmu-ai",
@@ -68982,6 +68991,96 @@
   "type": "Concept",
   "quote": "a cheap model answers each request and reports a numeric self-confidence score, and the routing code sends requests below a threshold to a stronger model.",
   "id": "stronger-model",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-conformal-risk-sharing-certified-cost-allocation-with-participation-guarantees",
+  "kind": "source-note",
+  "surface": "Conformal Risk Sharing",
+  "type": "Concept",
+  "quote": "Notes on: Conformal Risk Sharing: Certified Cost Allocation with Participation Guarantees",
+  "id": "conformal-risk-sharing",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-conformal-risk-sharing-certified-cost-allocation-with-participation-guarantees",
+  "kind": "source-note",
+  "surface": "split conformal calibration",
+  "type": "Method",
+  "quote": "certifies the result once on a held-out calibration set via split conformal calibration",
+  "id": "split-conformal-calibration",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-conformal-risk-sharing-certified-cost-allocation-with-participation-guarantees",
+  "kind": "source-note",
+  "surface": "interpretable linear sharing policy",
+  "type": "Method",
+  "quote": "Conformal Risk Sharing tunes an interpretable linear sharing policy",
+  "id": "interpretable-linear-sharing-policy",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-conformal-risk-sharing-certified-cost-allocation-with-participation-guarantees",
+  "kind": "source-note",
+  "surface": "hard audit gate",
+  "type": "Concept",
+  "quote": "with participation enforced as a hard audit gate",
+  "id": "hard-audit-gate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-conformal-risk-sharing-certified-cost-allocation-with-participation-guarantees",
+  "kind": "source-note",
+  "surface": "Certified Allocation Problem",
+  "type": "Concept",
+  "quote": "The paper formalizes the Certified Allocation Problem",
+  "id": "certified-allocation-problem",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-conformal-risk-sharing-certified-cost-allocation-with-participation-guarantees",
+  "kind": "source-note",
+  "surface": "aggressive pooling",
+  "type": "Method",
+  "quote": "Small-sample undercoverage from aggressive pooling",
+  "id": "aggressive-pooling",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-conformal-risk-sharing-certified-cost-allocation-with-participation-guarantees",
+  "kind": "source-note",
+  "surface": "small-sample undercoverage",
+  "type": "Concept",
+  "quote": "Small-sample undercoverage from aggressive pooling",
+  "id": "small-sample-undercoverage",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-conformal-risk-sharing-certified-cost-allocation-with-participation-guarantees",
+  "kind": "source-note",
+  "surface": "nonstationarity",
+  "type": "Concept",
+  "quote": "Nonstationarity breaks the certificate.",
+  "id": "nonstationarity",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-conformal-risk-sharing-certified-cost-allocation-with-participation-guarantees",
+  "kind": "source-note",
+  "surface": "Portuguese energy cooperative",
+  "type": "Dataset",
+  "quote": "in the 153-household Portuguese energy cooperative, the tight budget",
+  "id": "portuguese-energy-cooperative",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-conformal-risk-sharing-certified-cost-allocation-with-participation-guarantees",
+  "kind": "source-note",
+  "surface": "coverage",
+  "type": "Metric",
+  "quote": "near-nominal coverage (mean ~0.91)",
+  "id": "coverage",
   "how": "alias"
  },
  {
@@ -156390,7 +156489,7 @@
   "type": "Method",
   "quote": "The adversarial harness makes the mechanism concrete.",
   "id": "adversarial-harness",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "reconcile-completion-claims-against-a-ledger-the-agent-did-not-write",
@@ -156399,7 +156498,7 @@
   "type": "Method",
   "quote": "Turn the reconciliation into a CI assertion with three outcomes",
   "id": "ci-assertion",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "reconcile-completion-claims-against-a-ledger-the-agent-did-not-write",

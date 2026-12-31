@@ -70713,6 +70713,60 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "conformal-risk-sharing": {
+   "name": "Conformal Risk Sharing",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "split-conformal-calibration": {
+   "name": "split conformal calibration",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "interpretable-linear-sharing-policy": {
+   "name": "interpretable linear sharing policy",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hard-audit-gate": {
+   "name": "hard audit gate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "certified-allocation-problem": {
+   "name": "Certified Allocation Problem",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "aggressive-pooling": {
+   "name": "aggressive pooling",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "small-sample-undercoverage": {
+   "name": "small-sample undercoverage",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "nonstationarity": {
+   "name": "nonstationarity",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "portuguese-energy-cooperative": {
+   "name": "Portuguese energy cooperative",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -110548,6 +110602,46 @@
    "string": 0.759,
    "cosine": 0.76,
    "note": "reconcile-completion-claims-against-a-ledger-the-agent-did-not-write",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "split conformal calibration",
+   "b": "Conformal calibrator",
+   "b_id": "conformal-calibrator",
+   "string": 0.809,
+   "cosine": 0.855,
+   "note": "notes-on-conformal-risk-sharing-certified-cost-allocation-with-participation-guarantees",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "hard audit gate",
+   "b": "hard gates",
+   "b_id": "hard-gates",
+   "string": 0.75,
+   "cosine": 0.856,
+   "note": "notes-on-conformal-risk-sharing-certified-cost-allocation-with-participation-guarantees",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Certified Allocation Problem",
+   "b": "verification problems",
+   "b_id": "verification-problems",
+   "string": 0.792,
+   "cosine": 0.713,
+   "note": "notes-on-conformal-risk-sharing-certified-cost-allocation-with-participation-guarantees",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "aggressive pooling",
+   "b": "Aggressive caching",
+   "b_id": "aggressive-caching",
+   "string": 0.778,
+   "cosine": 0.806,
+   "note": "notes-on-conformal-risk-sharing-certified-cost-allocation-with-participation-guarantees",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

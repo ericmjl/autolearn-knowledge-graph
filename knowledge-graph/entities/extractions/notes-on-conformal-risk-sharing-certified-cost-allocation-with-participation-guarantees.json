@@ -1,0 +1,132 @@
+{
+ "note": "notes-on-conformal-risk-sharing-certified-cost-allocation-with-participation-guarantees",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "3baf79cb1ea96572",
+ "extracted_at": "2026-12-31T12:08:31-05:00",
+ "prompt_tokens": 1935,
+ "completion_tokens": 5449,
+ "reasoning_tokens": 4606,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 105.6,
+ "completion_tokens_all": 5449,
+ "entities": [
+  {
+   "name": "Conformal Risk Sharing",
+   "type": "Concept",
+   "quote": "Notes on: Conformal Risk Sharing: Certified Cost Allocation with Participation Guarantees"
+  },
+  {
+   "name": "split conformal calibration",
+   "type": "Method",
+   "quote": "certifies the result once on a held-out calibration set via split conformal calibration"
+  },
+  {
+   "name": "interpretable linear sharing policy",
+   "type": "Method",
+   "quote": "Conformal Risk Sharing tunes an interpretable linear sharing policy"
+  },
+  {
+   "name": "hard audit gate",
+   "type": "Concept",
+   "quote": "with participation enforced as a hard audit gate"
+  },
+  {
+   "name": "Certified Allocation Problem",
+   "type": "Concept",
+   "quote": "The paper formalizes the Certified Allocation Problem"
+  },
+  {
+   "name": "aggressive pooling",
+   "type": "Method",
+   "quote": "Small-sample undercoverage from aggressive pooling"
+  },
+  {
+   "name": "small-sample undercoverage",
+   "type": "Concept",
+   "quote": "Small-sample undercoverage from aggressive pooling"
+  },
+  {
+   "name": "nonstationarity",
+   "type": "Concept",
+   "quote": "Nonstationarity breaks the certificate."
+  },
+  {
+   "name": "Portuguese energy cooperative",
+   "type": "Dataset",
+   "quote": "in the 153-household Portuguese energy cooperative, the tight budget"
+  },
+  {
+   "name": "coverage",
+   "type": "Metric",
+   "quote": "near-nominal coverage (mean ~0.91)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Conformal Risk Sharing",
+   "relation": "uses",
+   "target": "split conformal calibration",
+   "quote": "Conformal Risk Sharing tunes an interpretable linear sharing policy (a single scalar mutualisation level alpha between identity and a base pooling rule) on training data, selects alpha on validation data under a certified harm budget, and certifies the result once on a held-out calibration set via split conformal calibration",
+   "verifier": "supported",
+   "verifier_reason": "Quote says result is certified via split conformal calibration.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Conformal Risk Sharing",
+   "relation": "uses",
+   "target": "interpretable linear sharing policy",
+   "quote": "Conformal Risk Sharing tunes an interpretable linear sharing policy (a single scalar mutualisation level alpha between identity and a base pooling rule) on training data",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the method tunes an interpretable linear sharing policy.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "small-sample undercoverage",
+   "relation": "depends_on",
+   "target": "aggressive pooling",
+   "quote": "Small-sample undercoverage from aggressive pooling. Global pooling with alpha ~0.5 thins the effective tail from which conformal caps are estimated",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes small-sample undercoverage to aggressive pooling."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Conformal Risk Sharing",
+    "relation": "uses",
+    "target": "hard audit gate",
+    "quote": "certifies the result once on a held-out calibration set via split conformal calibration, with participation enforced as a hard audit gate"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [
+  {
+   "name": "Conformal Risk Sharing",
+   "from": "Paper",
+   "to": "Concept"
+  }
+ ],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "nonstationarity",
+   "relation": "measured_by",
+   "target": "coverage",
+   "quote": "Nonstationarity breaks the certificate. Under time-ordered splits, global pooling coverage falls from mean 0.868 (n_C 10) to 0.742 (n_C 50)",
+   "verifier": "co_mention",
+   "verifier_reason": "Coverage is reported falling under nonstationarity, not used to measure it."
+  }
+ ]
+}

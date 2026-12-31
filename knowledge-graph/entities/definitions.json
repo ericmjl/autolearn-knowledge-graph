@@ -7487,6 +7487,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says structured summarization preserves more useful information than aggressive compression."
   },
+  "aggressive-pooling": {
+   "evidence_quote": "Global pooling with alpha ~0.5 thins the effective tail from which conformal caps are estimated, giving empirical undercoverage",
+   "generated_at": "2026-12-31T12:49:33-05:00",
+   "input_hash": "d2d99450d518ee65",
+   "model": "inkling-2-mini",
+   "name": "aggressive pooling",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-conformal-risk-sharing-certified-cost-allocation-with-participation-guarantees"
+   ],
+   "text": "Aggressive pooling is global pooling with alpha around 0.5 that thins the effective tail used to estimate conformal caps, causing small-sample undercoverage.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states global pooling with alpha ~0.5 thins the effective tail used to estimate conformal caps, causing small-sample empirical undercoverage."
+  },
   "aging-rules": {
    "evidence_quote": "a slice goes stale on traffic evidence, six months past the freeze, scores stalled near 90% while user impact does not improve, or a benchmark-to-production gap",
    "generated_at": "2026-12-11T11:47:36-05:00",
@@ -24297,6 +24312,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says decaying scores can drop below certification tier, implying it is a score threshold."
   },
+  "certified-allocation-problem": {
+   "evidence_quote": "redistribute a random cost vector across agents under conservation, give every participant a distribution-free cap on future obligations, and verify that no participant is made materially worse off",
+   "generated_at": "2026-12-31T12:49:33-05:00",
+   "input_hash": "8c28370ce8f1b20d",
+   "model": "inkling-2-mini",
+   "name": "Certified Allocation Problem",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-conformal-risk-sharing-certified-cost-allocation-with-participation-guarantees"
+   ],
+   "text": "The Certified Allocation Problem is the task of redistributing a random cost vector across agents under conservation, giving every participant a distribution-free cap on future obligations, and verifying that no participant is made materially worse off.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it exactly as redistributing a random cost vector across agents under conservation, giving distribution-free caps on future obligations and verifying no participant is materially worse off."
+  },
   "cged": {
    "evidence_quote": "consensus-guided expert decision (CGED) to pick the final answer",
    "generated_at": "2026-12-04T13:43:18-05:00",
@@ -32450,6 +32480,22 @@
    "type": "Paper",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "conformal-risk-sharing": {
+   "evidence_quote": "n agents share a random cost vector under a conservation constraint, and each agent receives a marginal cap valid with probability at least 1-delta over a fresh exchangeable block",
+   "generated_at": "2026-12-31T12:49:33-05:00",
+   "input_hash": "49075d60eaa96168",
+   "model": "inkling-2-mini",
+   "name": "Conformal Risk Sharing",
+   "prompt_version": "d4",
+   "source_notes": [
+    "conformal-risk-sharing-needs-selection-calibration-and-participation-audit-kept-apart",
+    "notes-on-conformal-risk-sharing-certified-cost-allocation-with-participation-guarantees"
+   ],
+   "text": "Conformal Risk Sharing is a split-conformal approach that splits a random cost vector across agents under a conservation constraint, giving each agent a marginal cap valid with probability at least 1-delta over a fresh exchangeable block.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages state it is a split-conformal approach splitting a random cost vector across agents under conservation, giving marginal caps valid with probability at least 1-delta over a fresh exchangeable block."
   },
   "conformal-set-size": {
    "generated_at": "2026-12-10T12:46:00-05:00",
@@ -71055,6 +71101,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage defines them as intrinsic refusals that decay far less than soft org rules."
+  },
+  "hard-audit-gate": {
+   "evidence_quote": "with participation enforced as a hard audit gate",
+   "generated_at": "2026-12-31T12:49:33-05:00",
+   "input_hash": "f9522d511100d90b",
+   "model": "inkling-2-mini",
+   "name": "hard audit gate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-conformal-risk-sharing-certified-cost-allocation-with-participation-guarantees"
+   ],
+   "text": "A hard audit gate is the enforcement mechanism that requires participation in Conformal Risk Sharing.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says participation is enforced as a hard audit gate, directly supporting it as the enforcement mechanism for participation."
   },
   "hard-cap": {
    "evidence_quote": "alert at 70% of session budget and kill at 100% with the kill enforced below the application layer",
@@ -137736,5 +137797,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-31T11:50:00-05:00"
+ "updated_at": "2026-12-31T12:49:57-05:00"
 }
