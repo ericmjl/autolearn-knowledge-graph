@@ -3534,6 +3534,13 @@
   "publication": "Enterprise Unified LLM API Gateway (One Key for All Models) | n1n.ai",
   "date": "2026-10-05"
  },
+ "llm-routers-cut-inference-costs-30-governance-challenges-bureau-of-ai-ai-governance-model": {
+  "title": "LLM Routers Cut Inference Costs 30%: Governance Challenges - Bureau of AI – AI Governance & Model Risk Management",
+  "url": "https://bureauofai.org/blog/llm-routers-just-cut-your-inference-bill-30-now-what",
+  "authors": "",
+  "publication": "Bureau of AI",
+  "date": "2026-08-04"
+ },
  "llm-wiki-is-not-a-rag-replacement-it-s-a-synthesis-time-decision": {
   "title": "LLM Wiki Is Not a RAG Replacement - It's a Synthesis-Time Decision",
   "url": "https://ranjankumar.in/llm-wiki-synthesis-time-decision-rag-agentic-memory",
