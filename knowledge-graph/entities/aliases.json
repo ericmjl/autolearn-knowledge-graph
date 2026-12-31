@@ -25299,7 +25299,9 @@
   "trajectory-tracking": {
    "name": "trajectory-tracking",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "trajectory tracking"
+   ],
    "status": "auto"
   },
   "score-watching": {
@@ -70546,6 +70548,96 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "simhack": {
+   "name": "SimHack",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rl-training": {
+   "name": "RL training",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "p20-pinball-loss": {
+   "name": "p20 pinball loss",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "across-recipe-rank-correlation": {
+   "name": "across-recipe rank correlation",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "clean-accuracy": {
+   "name": "clean accuracy",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "simulator-selected-curricula": {
+   "name": "simulator-selected curricula",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "baseline-curricula": {
+   "name": "baseline curricula",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hacking-onset": {
+   "name": "hacking onset",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "simulator": {
+   "name": "simulator",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "recipe-simulation": {
+   "name": "recipe simulation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "relative-error": {
+   "name": "relative error",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "relative-clean-accuracy": {
+   "name": "relative clean accuracy",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "runtime-instrument": {
+   "name": "runtime instrument",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "initial-hacking-rate": {
+   "name": "initial hacking rate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "easy-to-hard-curricula": {
+   "name": "easy-to-hard curricula",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -110271,6 +110363,66 @@
    "string": 0.769,
    "cosine": 0.583,
    "note": "retention-checks-run-on-the-harness-trajectory-not-the-task-stream",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "RL training",
+   "b": "pre-training",
+   "b_id": "pre-training",
+   "string": 0.87,
+   "cosine": 0.738,
+   "note": "notes-on-simhack-predicting-the-onset-of-detectable-reward-hacking-before-rl-training",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "clean accuracy",
+   "b": "mean accuracy",
+   "b_id": "mean-accuracy",
+   "string": 0.889,
+   "cosine": 0.764,
+   "note": "notes-on-simhack-predicting-the-onset-of-detectable-reward-hacking-before-rl-training",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "hacking onset",
+   "b": "hacking incident",
+   "b_id": "hacking-incident",
+   "string": 0.759,
+   "cosine": 0.793,
+   "note": "notes-on-simhack-predicting-the-onset-of-detectable-reward-hacking-before-rl-training",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "simulator",
+   "b": "simulation",
+   "b_id": "simulation",
+   "string": 0.842,
+   "cosine": 0.906,
+   "note": "predicting-reward-hacking-onset-before-training-turns-detection-into-recipe-selection",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "recipe simulation",
+   "b": "simulation",
+   "b_id": "simulation",
+   "string": 0.741,
+   "cosine": 0.868,
+   "note": "predicting-reward-hacking-onset-before-training-turns-detection-into-recipe-selection",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "relative clean accuracy",
+   "b": "clean accuracy",
+   "b_id": "clean-accuracy",
+   "string": 0.757,
+   "cosine": 0.89,
+   "note": "predicting-reward-hacking-onset-before-training-turns-detection-into-recipe-selection",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

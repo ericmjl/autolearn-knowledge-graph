@@ -70233,7 +70233,7 @@
   "type": "Organization",
   "quote": "An ASIHub discussion lays out what a credible continual-agent evaluation must report.",
   "id": "asihub",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-continual-agent-evals-separate-skill-gain-from-policy-drift-asihub",
@@ -70242,7 +70242,7 @@
   "type": "Concept",
   "quote": "An ASIHub discussion lays out what a credible continual-agent evaluation must report.",
   "id": "continual-agent-evaluation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-continual-agent-evals-separate-skill-gain-from-policy-drift-asihub",
@@ -70251,7 +70251,7 @@
   "type": "Concept",
   "quote": "Forgetting is reported as backward transfer and per-window retention, not a single mean",
   "id": "forgetting",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-continual-agent-evals-separate-skill-gain-from-policy-drift-asihub",
@@ -70269,7 +70269,7 @@
   "type": "Metric",
   "quote": "Forgetting is reported as backward transfer and per-window retention, not a single mean",
   "id": "per-window-retention",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-continual-agent-evals-separate-skill-gain-from-policy-drift-asihub",
@@ -70278,7 +70278,7 @@
   "type": "Concept",
   "quote": "policy drift uses balanced adversarial and benign probes so stricter refusal is not silently counted as better safety.",
   "id": "policy-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-continual-agent-evals-separate-skill-gain-from-policy-drift-asihub",
@@ -70287,7 +70287,7 @@
   "type": "Method",
   "quote": "policy drift uses balanced adversarial and benign probes so stricter refusal is not silently counted as better safety.",
   "id": "balanced-adversarial-and-benign-probes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-continual-agent-evals-separate-skill-gain-from-policy-drift-asihub",
@@ -70296,7 +70296,7 @@
   "type": "Method",
   "quote": "Rolling checkpoints replay against the same sealed task suite, recording per-task success, partial completion, tool calls, retries, latency, token use, and safety violations.",
   "id": "rolling-checkpoints",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-continual-agent-evals-separate-skill-gain-from-policy-drift-asihub",
@@ -70305,7 +70305,7 @@
   "type": "Dataset",
   "quote": "Rolling checkpoints replay against the same sealed task suite, recording per-task success, partial completion, tool calls, retries, latency, token use, and safety violations.",
   "id": "sealed-task-suite",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-continual-agent-evals-separate-skill-gain-from-policy-drift-asihub",
@@ -70314,7 +70314,7 @@
   "type": "Method",
   "quote": "Control runs with no update, prompt-only changes, retrieval-only changes, and shuffled or delayed update data isolate what actually changed.",
   "id": "control-runs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-continual-agent-evals-separate-skill-gain-from-policy-drift-asihub",
@@ -70323,7 +70323,7 @@
   "type": "Method",
   "quote": "A diagnostic checklist pins versions, isolates network access, snapshots files and retrieval indexes, randomizes task order, seeds components, and repeats runs to estimate variance, with predefined stopping and rollback criteria.",
   "id": "diagnostic-checklist",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-continual-agent-evals-separate-skill-gain-from-policy-drift-asihub",
@@ -70332,7 +70332,7 @@
   "type": "Concept",
   "quote": "Benchmark results describe behavior under the tested interface, not internal representations or stability under unseen update streams.",
   "id": "benchmark-results",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-continuous-eval-drift-detection-2026-nightly-regression-for-production-agents-taliyo",
@@ -124362,6 +124362,105 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-simhack-predicting-the-onset-of-detectable-reward-hacking-before-rl-training",
+  "kind": "source-note",
+  "surface": "SimHack",
+  "type": "Method",
+  "quote": "SimHack is a behavioral simulator that predicts when reward hacking becomes dominant during RL training, without running the training.",
+  "id": "simhack",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-simhack-predicting-the-onset-of-detectable-reward-hacking-before-rl-training",
+  "kind": "source-note",
+  "surface": "reward hacking",
+  "type": "Concept",
+  "quote": "SimHack is a behavioral simulator that predicts when reward hacking becomes dominant during RL training, without running the training.",
+  "id": "reward-hacking",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-simhack-predicting-the-onset-of-detectable-reward-hacking-before-rl-training",
+  "kind": "source-note",
+  "surface": "RL training",
+  "type": "Concept",
+  "quote": "SimHack is a behavioral simulator that predicts when reward hacking becomes dominant during RL training, without running the training.",
+  "id": "rl-training",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-simhack-predicting-the-onset-of-detectable-reward-hacking-before-rl-training",
+  "kind": "source-note",
+  "surface": "Qwen3-0.6B",
+  "type": "Tool",
+  "quote": "Fitted only on Qwen3-0.6B reference runs, it predicts median onset to 11.3% relative error",
+  "id": "qwen3-0.6b",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-simhack-predicting-the-onset-of-detectable-reward-hacking-before-rl-training",
+  "kind": "source-note",
+  "surface": "p20 pinball loss",
+  "type": "Metric",
+  "quote": "it achieves median onset relative error 11.3%, p20 pinball loss 7.9%",
+  "id": "p20-pinball-loss",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-simhack-predicting-the-onset-of-detectable-reward-hacking-before-rl-training",
+  "kind": "source-note",
+  "surface": "across-recipe rank correlation",
+  "type": "Metric",
+  "quote": "and across-recipe rank correlation 0.852",
+  "id": "across-recipe-rank-correlation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-simhack-predicting-the-onset-of-detectable-reward-hacking-before-rl-training",
+  "kind": "source-note",
+  "surface": "Spearman rho",
+  "type": "Metric",
+  "quote": "simulated onset correlates with real onset at Spearman rho = 0.79",
+  "id": "spearman-rho",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-simhack-predicting-the-onset-of-detectable-reward-hacking-before-rl-training",
+  "kind": "source-note",
+  "surface": "clean accuracy",
+  "type": "Metric",
+  "quote": "with a 4.7% relative gain in clean accuracy",
+  "id": "clean-accuracy",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-simhack-predicting-the-onset-of-detectable-reward-hacking-before-rl-training",
+  "kind": "source-note",
+  "surface": "simulator-selected curricula",
+  "type": "Method",
+  "quote": "Four simulator-selected curricula reach real hacking onset 96.6% later than four baseline curricula",
+  "id": "simulator-selected-curricula",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-simhack-predicting-the-onset-of-detectable-reward-hacking-before-rl-training",
+  "kind": "source-note",
+  "surface": "baseline curricula",
+  "type": "Method",
+  "quote": "Four simulator-selected curricula reach real hacking onset 96.6% later than four baseline curricula",
+  "id": "baseline-curricula",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-simhack-predicting-the-onset-of-detectable-reward-hacking-before-rl-training",
+  "kind": "source-note",
+  "surface": "hacking onset",
+  "type": "Concept",
+  "quote": "Four simulator-selected curricula reach real hacking onset 96.6% later than four baseline curricula",
+  "id": "hacking-onset",
+  "how": "new"
+ },
+ {
   "note": "notes-on-single-agent-llms-outperform-multi-agent-systems-on-multi-hop-reasoning-under-equal",
   "kind": "source-note",
   "surface": "SAS",
@@ -150678,6 +150777,114 @@
   "how": "alias"
  },
  {
+  "note": "predicting-reward-hacking-onset-before-training-turns-detection-into-recipe-selection",
+  "kind": "evergreen",
+  "surface": "SimHack",
+  "type": "Method",
+  "quote": "The mechanism comes from the SimHack source",
+  "id": "simhack",
+  "how": "alias"
+ },
+ {
+  "note": "predicting-reward-hacking-onset-before-training-turns-detection-into-recipe-selection",
+  "kind": "evergreen",
+  "surface": "Qwen3-0.6B",
+  "type": "Tool",
+  "quote": "Fitted only on Qwen3-0.6B reference runs",
+  "id": "qwen3-0.6b",
+  "how": "alias"
+ },
+ {
+  "note": "predicting-reward-hacking-onset-before-training-turns-detection-into-recipe-selection",
+  "kind": "evergreen",
+  "surface": "simulator",
+  "type": "Method",
+  "quote": "the simulator predicts the median onset to 11.3% relative error",
+  "id": "simulator",
+  "how": "new"
+ },
+ {
+  "note": "predicting-reward-hacking-onset-before-training-turns-detection-into-recipe-selection",
+  "kind": "evergreen",
+  "surface": "trajectory tracking",
+  "type": "Method",
+  "quote": "trajectory tracking reads a trajectory once it exists",
+  "id": "trajectory-tracking",
+  "how": "alias"
+ },
+ {
+  "note": "predicting-reward-hacking-onset-before-training-turns-detection-into-recipe-selection",
+  "kind": "evergreen",
+  "surface": "recipe simulation",
+  "type": "Method",
+  "quote": "recipe simulation says which trajectory the run will take",
+  "id": "recipe-simulation",
+  "how": "new"
+ },
+ {
+  "note": "predicting-reward-hacking-onset-before-training-turns-detection-into-recipe-selection",
+  "kind": "evergreen",
+  "surface": "relative error",
+  "type": "Metric",
+  "quote": "the median onset to 11.3% relative error",
+  "id": "relative-error",
+  "how": "new"
+ },
+ {
+  "note": "predicting-reward-hacking-onset-before-training-turns-detection-into-recipe-selection",
+  "kind": "evergreen",
+  "surface": "rank correlation",
+  "type": "Metric",
+  "quote": "the across-recipe rank correlation at 0.852",
+  "id": "rank-correlation",
+  "how": "alias"
+ },
+ {
+  "note": "predicting-reward-hacking-onset-before-training-turns-detection-into-recipe-selection",
+  "kind": "evergreen",
+  "surface": "relative clean accuracy",
+  "type": "Metric",
+  "quote": "gain 4.7% relative clean accuracy",
+  "id": "relative-clean-accuracy",
+  "how": "new"
+ },
+ {
+  "note": "predicting-reward-hacking-onset-before-training-turns-detection-into-recipe-selection",
+  "kind": "evergreen",
+  "surface": "runtime instrument",
+  "type": "Tool",
+  "quote": "The runtime instrument compares early and late checkpoints",
+  "id": "runtime-instrument",
+  "how": "new"
+ },
+ {
+  "note": "predicting-reward-hacking-onset-before-training-turns-detection-into-recipe-selection",
+  "kind": "evergreen",
+  "surface": "initial hacking rate",
+  "type": "Concept",
+  "quote": "The initial hacking rate is not a reliable predictor",
+  "id": "initial-hacking-rate",
+  "how": "new"
+ },
+ {
+  "note": "predicting-reward-hacking-onset-before-training-turns-detection-into-recipe-selection",
+  "kind": "evergreen",
+  "surface": "easy-to-hard curricula",
+  "type": "Method",
+  "quote": "easy-to-hard curricula can accelerate onset too",
+  "id": "easy-to-hard-curricula",
+  "how": "new"
+ },
+ {
+  "note": "predicting-reward-hacking-onset-before-training-turns-detection-into-recipe-selection",
+  "kind": "evergreen",
+  "surface": "reward hacking",
+  "type": "Concept",
+  "quote": "Knowing when reward hacking becomes dominant before training happens",
+  "id": "reward-hacking",
+  "how": "alias"
+ },
+ {
   "note": "prefill-stage-signals-attribute-failure-before-the-model-writes-it",
   "kind": "evergreen",
   "surface": "MASPrism",
@@ -157893,7 +158100,7 @@
   "type": "Concept",
   "quote": "Retention checks run on the harness trajectory itself, replayed stage by stage",
   "id": "retention-checks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "retention-checks-run-on-the-harness-trajectory-not-the-task-stream",
@@ -157902,7 +158109,7 @@
   "type": "Concept",
   "quote": "Retention checks run on the harness trajectory itself, replayed stage by stage",
   "id": "harness-trajectory",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "retention-checks-run-on-the-harness-trajectory-not-the-task-stream",
@@ -157911,7 +158118,7 @@
   "type": "Concept",
   "quote": "rather than from a single scalar on the task stream",
   "id": "task-stream",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "retention-checks-run-on-the-harness-trajectory-not-the-task-stream",
@@ -157920,7 +158127,7 @@
   "type": "Method",
   "quote": "a reproducible harness replays every checkpoint against the same sealed task suite",
   "id": "reproducible-harness",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "retention-checks-run-on-the-harness-trajectory-not-the-task-stream",
@@ -157965,7 +158172,7 @@
   "type": "Concept",
   "quote": "harness expansion alone degrading previously solved tasks, even with frozen weights and available capabilities",
   "id": "harness-expansion",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "retention-checks-run-on-the-harness-trajectory-not-the-task-stream",
@@ -157974,7 +158181,7 @@
   "type": "Concept",
   "quote": "harness expansion alone degrading previously solved tasks, even with frozen weights and available capabilities",
   "id": "frozen-weights",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "retention-checks-run-on-the-harness-trajectory-not-the-task-stream",
@@ -157983,7 +158190,7 @@
   "type": "Concept",
   "quote": "control runs with no update, prompt-only changes, retrieval-only changes, and shuffled or delayed updates separate real learning from context drift",
   "id": "real-learning",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "retention-checks-run-on-the-harness-trajectory-not-the-task-stream",

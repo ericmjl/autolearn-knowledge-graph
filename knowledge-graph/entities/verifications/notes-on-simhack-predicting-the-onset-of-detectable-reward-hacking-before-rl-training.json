@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-simhack-predicting-the-onset-of-detectable-reward-hacking-before-rl-training",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1271,
+ "completion_tokens": 1057,
+ "reasoning_tokens": 788,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.7,
+ "completion_tokens_all": 1057,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "SimHack",
+   "relation": "measured_by",
+   "target": "p20 pinball loss",
+   "verdict": "supported",
+   "reason": "Quote states SimHack achieves p20 pinball loss 7.9%."
+  },
+  {
+   "id": 1,
+   "source": "SimHack",
+   "relation": "measured_by",
+   "target": "across-recipe rank correlation",
+   "verdict": "supported",
+   "reason": "Quote states SimHack achieves across-recipe rank correlation 0.852."
+  },
+  {
+   "id": 2,
+   "source": "SimHack",
+   "relation": "measured_by",
+   "target": "Spearman rho",
+   "verdict": "supported",
+   "reason": "Quote reports simulated onset correlates with real onset at Spearman rho 0.79."
+  },
+  {
+   "id": 3,
+   "source": "SimHack",
+   "relation": "measured_by",
+   "target": "clean accuracy",
+   "verdict": "co_mention",
+   "reason": "Clean accuracy gain is attributed to simulator-selected curricula, not SimHack itself."
+  },
+  {
+   "id": 4,
+   "source": "simulator-selected curricula",
+   "relation": "improves_on",
+   "target": "baseline curricula",
+   "verdict": "supported",
+   "reason": "Quote says simulator-selected curricula reach onset 96.6% later than baseline curricula."
+  },
+  {
+   "id": 5,
+   "source": "SimHack",
+   "relation": "uses",
+   "target": "Qwen3-0.6B",
+   "verdict": "supported",
+   "reason": "Quote says SimHack is fitted on 10 Qwen3-0.6B reference runs."
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "note": "notes-on-simhack-predicting-the-onset-of-detectable-reward-hacking-before-rl-training",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "76f2ce7c9ac24d81",
+ "extracted_at": "2026-12-31T09:11:32-05:00",
+ "prompt_tokens": 1946,
+ "completion_tokens": 4380,
+ "reasoning_tokens": 3208,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 235.6,
+ "completion_tokens_all": 16380,
+ "entities": [
+  {
+   "name": "SimHack",
+   "type": "Method",
+   "quote": "SimHack is a behavioral simulator that predicts when reward hacking becomes dominant during RL training, without running the training."
+  },
+  {
+   "name": "reward hacking",
+   "type": "Concept",
+   "quote": "SimHack is a behavioral simulator that predicts when reward hacking becomes dominant during RL training, without running the training."
+  },
+  {
+   "name": "RL training",
+   "type": "Concept",
+   "quote": "SimHack is a behavioral simulator that predicts when reward hacking becomes dominant during RL training, without running the training."
+  },
+  {
+   "name": "Qwen3-0.6B",
+   "type": "Tool",
+   "quote": "Fitted only on Qwen3-0.6B reference runs, it predicts median onset to 11.3% relative error"
+  },
+  {
+   "name": "p20 pinball loss",
+   "type": "Metric",
+   "quote": "it achieves median onset relative error 11.3%, p20 pinball loss 7.9%"
+  },
+  {
+   "name": "across-recipe rank correlation",
+   "type": "Metric",
+   "quote": "and across-recipe rank correlation 0.852"
+  },
+  {
+   "name": "Spearman rho",
+   "type": "Metric",
+   "quote": "simulated onset correlates with real onset at Spearman rho = 0.79"
+  },
+  {
+   "name": "clean accuracy",
+   "type": "Metric",
+   "quote": "with a 4.7% relative gain in clean accuracy"
+  },
+  {
+   "name": "simulator-selected curricula",
+   "type": "Method",
+   "quote": "Four simulator-selected curricula reach real hacking onset 96.6% later than four baseline curricula"
+  },
+  {
+   "name": "baseline curricula",
+   "type": "Method",
+   "quote": "Four simulator-selected curricula reach real hacking onset 96.6% later than four baseline curricula"
+  },
+  {
+   "name": "hacking onset",
+   "type": "Concept",
+   "quote": "Four simulator-selected curricula reach real hacking onset 96.6% later than four baseline curricula"
+  }
+ ],
+ "relations": [
+  {
+   "source": "SimHack",
+   "relation": "measured_by",
+   "target": "p20 pinball loss",
+   "quote": "SimHack predicts onset distributions with useful accuracy and better risk ranking than running target recipes. Fitted on 10 Qwen3-0.6B reference runs, it achieves median onset relative error 11.3%, p20 pinball loss 7.9%",
+   "verifier": "supported",
+   "verifier_reason": "Quote states SimHack achieves p20 pinball loss 7.9%."
+  },
+  {
+   "source": "SimHack",
+   "relation": "measured_by",
+   "target": "across-recipe rank correlation",
+   "quote": "SimHack predicts onset distributions with useful accuracy and better risk ranking than running target recipes. Fitted on 10 Qwen3-0.6B reference runs, it achieves median onset relative error 11.3%, p20 pinball loss 7.9%, and across-recipe rank correlation 0.852",
+   "verifier": "supported",
+   "verifier_reason": "Quote states SimHack achieves across-recipe rank correlation 0.852."
+  },
+  {
+   "source": "SimHack",
+   "relation": "measured_by",
+   "target": "Spearman rho",
+   "quote": "SimHack guides curriculum selection and delays hacking onset in real training. Four simulator-selected curricula reach real hacking onset 96.6% later than four baseline curricula, with a 4.7% relative gain in clean accuracy; simulated onset correlates with real onset at Spearman rho = 0.79.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports simulated onset correlates with real onset at Spearman rho 0.79."
+  },
+  {
+   "source": "simulator-selected curricula",
+   "relation": "improves_on",
+   "target": "baseline curricula",
+   "quote": "Four simulator-selected curricula reach real hacking onset 96.6% later than four baseline curricula",
+   "verifier": "supported",
+   "verifier_reason": "Quote says simulator-selected curricula reach onset 96.6% later than baseline curricula."
+  },
+  {
+   "source": "SimHack",
+   "relation": "uses",
+   "target": "Qwen3-0.6B",
+   "quote": "SimHack predicts onset distributions with useful accuracy and better risk ranking than running target recipes. Fitted on 10 Qwen3-0.6B reference runs, it achieves median onset relative error 11.3%",
+   "verifier": "supported",
+   "verifier_reason": "Quote says SimHack is fitted on 10 Qwen3-0.6B reference runs.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "SimHack",
+   "relation": "measured_by",
+   "target": "clean accuracy",
+   "quote": "SimHack guides curriculum selection and delays hacking onset in real training. Four simulator-selected curricula reach real hacking onset 96.6% later than four baseline curricula, with a 4.7% relative gain in clean accuracy; simulated onset correlates with real onset at Spearman rho = 0.79.",
+   "verifier": "co_mention",
+   "verifier_reason": "Clean accuracy gain is attributed to simulator-selected curricula, not SimHack itself."
+  }
+ ]
+}

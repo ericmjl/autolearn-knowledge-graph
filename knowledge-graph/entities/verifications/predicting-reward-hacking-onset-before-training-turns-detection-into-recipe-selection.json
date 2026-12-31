@@ -1,0 +1,46 @@
+{
+ "note": "predicting-reward-hacking-onset-before-training-turns-detection-into-recipe-selection",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 984,
+ "completion_tokens": 753,
+ "reasoning_tokens": 587,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 17.6,
+ "completion_tokens_all": 753,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "simulator",
+   "relation": "uses",
+   "target": "Qwen3-0.6B",
+   "verdict": "supported",
+   "reason": "Simulator is fitted on Qwen3-0.6B reference runs."
+  },
+  {
+   "id": 1,
+   "source": "simulator",
+   "relation": "measured_by",
+   "target": "relative error",
+   "verdict": "supported",
+   "reason": "Quote reports simulator prediction error as 11.3% relative error."
+  },
+  {
+   "id": 2,
+   "source": "simulator",
+   "relation": "measured_by",
+   "target": "rank correlation",
+   "verdict": "supported",
+   "reason": "Quote reports across-recipe rank correlation at 0.852."
+  },
+  {
+   "id": 3,
+   "source": "trajectory tracking",
+   "relation": "contrasts_with",
+   "target": "recipe simulation",
+   "verdict": "supported",
+   "reason": "Quote sets trajectory tracking against recipe simulation with \"while\"."
+  }
+ ]
+}
