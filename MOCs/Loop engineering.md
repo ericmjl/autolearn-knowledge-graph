@@ -230,6 +230,7 @@
 - [[notes-on-measuring-ai-productivity-why-your-numbers-are-flat-and-your-rework-is-up-unblocked|Measuring AI productivity: Why your numbers are flat and your rework is up | Unblocked]]
 - [[notes-on-what-is-rlvr-verifiable-rewards-explained-vencur|What is RLVR? Verifiable rewards explained | Vencur]]
 - [[notes-on-why-cohen-s-kappa-drifts-week-to-week-and-what-to-do-about-it|why Cohen's kappa drifts week to week (and what to do about it)]]
+- [[notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo|Building a Knowledge Base Drift Monitoring Pipeline for Production AI Agents — Armalo]]
 
 ## Notes
 
@@ -479,6 +480,7 @@
 - [[a-floor-monitor-readout-pushes-the-behavioral-gate-to-out-of-band-held-out-signals|A floor monitor readout pushes the behavioral gate to out-of-band held-out signals]]
 - [[trajectory-memory-fails-without-event-and-strategy-layers|Trajectory memory fails without event and strategy layers]]
 - [[binary-kappa-gates-miss-slow-drift-per-class-alarms-catch-it|Binary kappa gates miss slow drift; per-class alarms catch it]]
+- [[window-horizons-and-a-frozen-baseline-govern-production-drift-gates|Window horizons and a frozen baseline govern production drift gates]]
 
 ## Open questions
 

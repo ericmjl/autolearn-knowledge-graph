@@ -49775,6 +49775,77 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/evidence-receipts-and-independent-checks-turn-false-done-into-an-observable-event.md"
+    },
+    {
+      "id": "raw-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
+      "type": "RawArticle",
+      "label": "Building a Knowledge Base Drift Monitoring Pipeline for Production AI Agents \u2014 Armalo",
+      "title": "Building a Knowledge Base Drift Monitoring Pipeline for Production AI Agents \u2014 Armalo",
+      "url": "https://armalo.ai/blog/knowledge-base-drift-monitoring-pipeline",
+      "hash_sha256": "8c7b5fd8c49d35ce",
+      "fetched_at": "2026-12-31T00:01:18Z",
+      "fetch_status": "ok",
+      "domain": "armalo.ai",
+      "path": "raw/building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo.md",
+      "created_at": "2026-12-31T00:06:31Z"
+    },
+    {
+      "id": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
+      "type": "SourceNote",
+      "label": "Notes on: Building a Knowledge Base Drift Monitoring Pipeline for Production AI Agents \u2014 Armalo",
+      "title": "Notes on: Building a Knowledge Base Drift Monitoring Pipeline for Production AI Agents \u2014 Armalo",
+      "raw": "building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
+      "url": "https://armalo.ai/blog/knowledge-base-drift-monitoring-pipeline",
+      "created_at": "2026-12-31T00:01:46Z",
+      "updated_at": "2026-12-31T00:01:46Z",
+      "path": "source-notes/notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo.md"
+    },
+    {
+      "id": "window-horizons-and-a-frozen-baseline-govern-production-drift-gates",
+      "type": "EvergreenNote",
+      "label": "Window horizons and a frozen baseline govern production drift gates",
+      "title": "Window horizons and a frozen baseline govern production drift gates",
+      "slug": "window-horizons-and-a-frozen-baseline-govern-production-drift-gates",
+      "inputs": [
+        "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
+        "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts",
+        "drift-detection-turns-launch-day-judge-honesty-into-a-continuous-statistical-gate"
+      ],
+      "provenance_urls": [
+        "https://armalo.ai/blog/knowledge-base-drift-monitoring-pipeline",
+        "https://turingpulse.ai/blog/drift-detection-ai-agents",
+        "https://madhavrao.in/garden/drift-is-the-production-eval.html",
+        "https://iris-eval.com/blog/self-calibrating-eval",
+        "https://hamel.dev/blog/posts/decision-model-evals/",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502",
+        "https://agility-at-scale.com/ai/generative/continuous-evaluation-and-drift-monitoring/",
+        "https://www.endorlabs.com/learn/why-evals-are-the-missing-layer-in-integration-testing",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2401.07339",
+        "https://wandb.ai/site/articles/evaluating-llms-in-production/",
+        "https://mlflow.org/articles/judge-consistency-llm/",
+        "https://arxiv.org/html/2606.19544v1",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model",
+        "https://mlflow.org/articles/continuous-llm-evaluation/",
+        "https://arxiv.org/html/2608.18300v3",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/",
+        "https://mbrenndoerfer.com/writing/quality-monitoring-drift-detection-regression-alerts-llm",
+        "https://scorable.ai/post/llm-metrics-how-to-interpret-results",
+        "https://www.ratkonikolic.com/p/evaluation-how-do-you-know-any-of",
+        "https://arxiv.org/html/2604.22891v4"
+      ],
+      "created_at": "2026-12-31T00:05:20Z",
+      "updated_at": "2026-12-31T00:05:20Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/window-horizons-and-a-frozen-baseline-govern-production-drift-gates.md"
     }
   ],
   "edges": [
@@ -76640,6 +76711,41 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-when-a-coding-agent-says-done-how-do-you-accept-it-a-2026-survey-of-the-verification-layer",
+      "target": "coding-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-when-a-coding-agent-says-done-how-do-you-accept-it-a-2026-survey-of-the-verification-layer",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-when-a-coding-agent-says-done-how-do-you-accept-it-a-2026-survey-of-the-verification-layer",
+      "target": "unit-tests",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "evidence-receipts-and-independent-checks-turn-false-done-into-an-observable-event",
+      "target": "agent-performance",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "evidence-receipts-and-independent-checks-turn-false-done-into-an-observable-event",
+      "target": "exit-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -77378,6 +77484,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-building-a-golden-eval-dataset-from-production-traffic",
       "target": "raw-building-a-golden-eval-dataset-from-production-traffic"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
+      "target": "raw-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo"
     },
     {
       "type": "SUMMARIZES",
@@ -92210,6 +92321,21 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "window-horizons-and-a-frozen-baseline-govern-production-drift-gates",
+      "target": "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "window-horizons-and-a-frozen-baseline-govern-production-drift-gates",
+      "target": "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "window-horizons-and-a-frozen-baseline-govern-production-drift-gates",
+      "target": "drift-detection-turns-launch-day-judge-honesty-into-a-continuous-statistical-gate"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "windowed-drift-monitoring-is-the-fence-that-catches-a-frozen-eval-set-lying",
       "target": "notes-on-github-sonal0212-model-governance-gate-model-prompt-registry-with-evaluation-gates-four"
     },
@@ -92306,41 +92432,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-when-a-coding-agent-says-done-how-do-you-accept-it-a-2026-survey-of-the-verification-layer",
-      "target": "coding-agents",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-when-a-coding-agent-says-done-how-do-you-accept-it-a-2026-survey-of-the-verification-layer",
-      "target": "tool-calls",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-when-a-coding-agent-says-done-how-do-you-accept-it-a-2026-survey-of-the-verification-layer",
-      "target": "unit-tests",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "evidence-receipts-and-independent-checks-turn-false-done-into-an-observable-event",
-      "target": "agent-performance",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "evidence-receipts-and-independent-checks-turn-false-done-into-an-observable-event",
-      "target": "exit-code",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }
