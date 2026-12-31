@@ -1,0 +1,38 @@
+{
+ "note": "fail-closed-controls-stop-poison-before-the-model-output-monitoring-catches-it-after",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 985,
+ "completion_tokens": 537,
+ "reasoning_tokens": 395,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 13.3,
+ "completion_tokens_all": 537,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "fail-closed controls",
+   "relation": "contrasts_with",
+   "target": "output monitoring",
+   "verdict": "supported",
+   "reason": "Quote sets pre-model fail-closed controls against production output monitoring as complementary gates."
+  },
+  {
+   "id": 1,
+   "source": "drift detection",
+   "relation": "uses",
+   "target": "Jensen-Shannon divergence",
+   "verdict": "supported",
+   "reason": "Drift detection compares topic distribution using Jensen-Shannon divergence."
+  },
+  {
+   "id": 2,
+   "source": "drift detection",
+   "relation": "uses",
+   "target": "DiscoveR",
+   "verdict": "co_mention",
+   "reason": "Drift detection feeds the red team; DiscoveR is the red-team pass, not clearly used by drift detection."
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "note": "fail-closed-controls-stop-poison-before-the-model-output-monitoring-catches-it-after",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "92d64bea6b868f5a",
+ "extracted_at": "2026-12-31T14:10:33-05:00",
+ "prompt_tokens": 1550,
+ "completion_tokens": 5583,
+ "reasoning_tokens": 4892,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 295.1,
+ "completion_tokens_all": 17583,
+ "entities": [
+  {
+   "name": "fail-closed controls",
+   "type": "Concept",
+   "quote": "Pre-model fail-closed controls and provenance verification stop poisoned content at the gate"
+  },
+  {
+   "name": "output monitoring",
+   "type": "Concept",
+   "quote": "Only output monitoring catches this."
+  },
+  {
+   "name": "retrieval audit logging",
+   "type": "Method",
+   "quote": "Retrieval audit logging writes an append-only, chain-hashed entry per request"
+  },
+  {
+   "name": "drift detection",
+   "type": "Method",
+   "quote": "Drift detection compares the distribution of retrieval results against a known-good baseline"
+  },
+  {
+   "name": "DiscoveR",
+   "type": "Tool",
+   "quote": "an automated red team pass (DiscoveR) covers the six RAG attack categories"
+  },
+  {
+   "name": "Jensen-Shannon divergence",
+   "type": "Metric",
+   "quote": "topic distribution (Jensen-Shannon divergence)"
+  },
+  {
+   "name": "consistency score",
+   "type": "Metric",
+   "quote": "flagging a consistency score below the tuned threshold (~0.45)"
+  },
+  {
+   "name": "mean drift",
+   "type": "Metric",
+   "quote": "alerting when the mean drift exceeds 0.25 over a rolling window"
+  },
+  {
+   "name": "RAG",
+   "type": "Concept",
+   "quote": "a poisoned RAG system passes every access control check"
+  },
+  {
+   "name": "SBOM",
+   "type": "Tool",
+   "quote": "SBOM maintenance keeps the AI bill of materials current with scheduled CVE checks"
+  }
+ ],
+ "relations": [
+  {
+   "source": "fail-closed controls",
+   "relation": "contrasts_with",
+   "target": "output monitoring",
+   "quote": "Pre-model fail-closed controls and provenance verification stop poisoned content at the gate; production output monitoring, audit logging, and drift detection catch what slips through and localize it.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets pre-model fail-closed controls against production output monitoring as complementary gates."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "drift detection",
+   "relation": "uses",
+   "target": "Jensen-Shannon divergence",
+   "quote": "Drift detection compares the distribution of retrieval results against a known-good baseline captured at ship time after at least 48 hours of realistic staging traffic: average similarity, topic distribution (Jensen-Shannon divergence), and instruction-pattern rate",
+   "verifier": "supported",
+   "verifier_reason": "Drift detection compares topic distribution using Jensen-Shannon divergence.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "drift detection",
+   "relation": "uses",
+   "target": "DiscoveR",
+   "quote": "Drift detection also feeds the red team: an automated red team pass (DiscoveR) covers the six RAG attack categories",
+   "verifier": "co_mention",
+   "verifier_reason": "Drift detection feeds the red team; DiscoveR is the red-team pass, not clearly used by drift detection."
+  }
+ ]
+}

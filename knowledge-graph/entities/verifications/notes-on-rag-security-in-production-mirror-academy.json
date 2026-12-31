@@ -1,0 +1,142 @@
+{
+ "note": "notes-on-rag-security-in-production-mirror-academy",
+ "verifier_version": "v2",
+ "candidates": 16,
+ "prompt_tokens": 1477,
+ "completion_tokens": 1695,
+ "reasoning_tokens": 1086,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 25.3,
+ "completion_tokens_all": 1695,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "RAG",
+   "relation": "depends_on",
+   "target": "continuous output monitoring",
+   "verdict": "supported",
+   "reason": "Quote says production RAG system \"needs\" continuous output monitoring."
+  },
+  {
+   "id": 1,
+   "source": "RAG",
+   "relation": "depends_on",
+   "target": "red teaming",
+   "verdict": "supported",
+   "reason": "Quote says RAG system needs structured red teaming as a capability."
+  },
+  {
+   "id": 2,
+   "source": "RAG",
+   "relation": "depends_on",
+   "target": "incident response plan",
+   "verdict": "supported",
+   "reason": "Quote lists incident response plan among needed capabilities."
+  },
+  {
+   "id": 3,
+   "source": "DiscoveR",
+   "relation": "uses",
+   "target": "red teaming",
+   "verdict": "supported",
+   "reason": "DiscoveR automates RAG red teaming; it is used to perform red teaming."
+  },
+  {
+   "id": 4,
+   "source": "output monitoring",
+   "relation": "improves_on",
+   "target": "access control",
+   "verdict": "supported",
+   "reason": "Only output monitoring catches what access control misses; it does better."
+  },
+  {
+   "id": 5,
+   "source": "output monitoring",
+   "relation": "measured_by",
+   "target": "semantic consistency",
+   "verdict": "wrong_type",
+   "reason": "Output monitoring scans for semantic consistency; it is not measured by it."
+  },
+  {
+   "id": 6,
+   "source": "drift detection",
+   "relation": "measured_by",
+   "target": "Jensen-Shannon divergence",
+   "verdict": "wrong_type",
+   "reason": "Drift detection tracks JS divergence as a metric; not measured by it."
+  },
+  {
+   "id": 7,
+   "source": "drift detection",
+   "relation": "depends_on",
+   "target": "known-good baseline",
+   "verdict": "supported",
+   "reason": "Drift detection runs against a known-good baseline."
+  },
+  {
+   "id": 8,
+   "source": "SBOM maintenance",
+   "relation": "uses",
+   "target": "NVD CVE database",
+   "verdict": "supported",
+   "reason": "SBOM maintenance checks components against the NVD CVE database."
+  },
+  {
+   "id": 9,
+   "source": "poisoned RAG system",
+   "relation": "contrasts_with",
+   "target": "access control",
+   "verdict": "supported",
+   "reason": "Access control cannot catch a poisoned RAG system; set against each other."
+  },
+  {
+   "id": 10,
+   "source": "Detection",
+   "relation": "part_of",
+   "target": "Incident response",
+   "verdict": "supported",
+   "reason": "Detection is listed as one of five incident response phases."
+  },
+  {
+   "id": 11,
+   "source": "Scoping",
+   "relation": "part_of",
+   "target": "Incident response",
+   "verdict": "supported",
+   "reason": "Scoping is listed as one of five incident response phases."
+  },
+  {
+   "id": 12,
+   "source": "isolation",
+   "relation": "part_of",
+   "target": "Incident response",
+   "verdict": "supported",
+   "reason": "Isolation is listed as one of five incident response phases."
+  },
+  {
+   "id": 13,
+   "source": "evidence preservation",
+   "relation": "part_of",
+   "target": "Incident response",
+   "verdict": "supported",
+   "reason": "Evidence preservation is listed as one of five phases."
+  },
+  {
+   "id": 14,
+   "source": "recovery",
+   "relation": "part_of",
+   "target": "Incident response",
+   "verdict": "supported",
+   "reason": "Recovery is listed as one of five incident response phases."
+  },
+  {
+   "id": 15,
+   "source": "recovery",
+   "relation": "uses",
+   "target": "DiscoveR",
+   "verdict": "supported",
+   "reason": "Recovery re-runs a DiscoveR assessment."
+  }
+ ]
+}

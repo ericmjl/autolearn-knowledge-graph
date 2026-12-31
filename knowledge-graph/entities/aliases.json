@@ -1322,7 +1322,9 @@
   "red-teaming": {
    "name": "red-teaming",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "red teaming"
+   ],
    "status": "auto"
   },
   "safety-cases": {
@@ -13034,7 +13036,9 @@
   "access-controls": {
    "name": "access controls",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "access control"
+   ],
    "status": "auto"
   },
   "countermeasures": {
@@ -70805,6 +70809,116 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "fail-closed-controls": {
+   "name": "fail-closed controls",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "output-monitoring": {
+   "name": "output monitoring",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "retrieval-audit-logging": {
+   "name": "retrieval audit logging",
+   "type": "Method",
+   "aliases": [
+    "retrieval audit logs"
+   ],
+   "status": "auto"
+  },
+  "discover": {
+   "name": "DiscoveR",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "consistency-score": {
+   "name": "consistency score",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mean-drift": {
+   "name": "mean drift",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mirror-academy": {
+   "name": "Mirror Academy",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "continuous-output-monitoring": {
+   "name": "continuous output monitoring",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "incident-response-plan": {
+   "name": "incident response plan",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sbom-maintenance": {
+   "name": "SBOM maintenance",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "incident-response-playbook": {
+   "name": "incident response playbook",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "poisoned-rag-system": {
+   "name": "poisoned RAG system",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "semantic-consistency": {
+   "name": "semantic consistency",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "nvd-cve-database": {
+   "name": "NVD CVE database",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rag-red-teaming": {
+   "name": "RAG red teaming",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "incident-response": {
+   "name": "Incident response",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "scoping": {
+   "name": "Scoping",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "evidence-preservation": {
+   "name": "evidence preservation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -110680,6 +110794,136 @@
    "string": 0.778,
    "cosine": 0.806,
    "note": "notes-on-conformal-risk-sharing-certified-cost-allocation-with-participation-guarantees",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "fail-closed controls",
+   "b": "fail-closed policy",
+   "b_id": "fail-closed-policy",
+   "string": 0.757,
+   "cosine": 0.886,
+   "note": "fail-closed-controls-stop-poison-before-the-model-output-monitoring-catches-it-after",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "output monitoring",
+   "b": "output-layer monitoring",
+   "b_id": "output-layer-monitoring",
+   "string": 0.85,
+   "cosine": 0.89,
+   "note": "fail-closed-controls-stop-poison-before-the-model-output-monitoring-catches-it-after",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "DiscoveR",
+   "b": "TTT-Discover",
+   "b_id": "ttt-discover",
+   "string": 0.8,
+   "cosine": 0.817,
+   "note": "fail-closed-controls-stop-poison-before-the-model-output-monitoring-catches-it-after",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "consistency score",
+   "b": "consistency rate",
+   "b_id": "consistency-rate",
+   "string": 0.848,
+   "cosine": 0.89,
+   "note": "fail-closed-controls-stop-poison-before-the-model-output-monitoring-catches-it-after",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "continuous output monitoring",
+   "b": "output monitoring",
+   "b_id": "output-monitoring",
+   "string": 0.756,
+   "cosine": 0.873,
+   "note": "notes-on-rag-security-in-production-mirror-academy",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "SBOM maintenance",
+   "b": "eval maintenance",
+   "b_id": "eval-maintenance",
+   "string": 0.75,
+   "cosine": 0.67,
+   "note": "notes-on-rag-security-in-production-mirror-academy",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "incident response playbook",
+   "b": "incident response plan",
+   "b_id": "incident-response-plan",
+   "string": 0.875,
+   "cosine": 0.82,
+   "note": "notes-on-rag-security-in-production-mirror-academy",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "poisoned RAG system",
+   "b": "poisoned passage",
+   "b_id": "poisoned-passage",
+   "string": 0.786,
+   "cosine": 0.674,
+   "note": "notes-on-rag-security-in-production-mirror-academy",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "semantic consistency",
+   "b": "semantic distance",
+   "b_id": "semantic-distance",
+   "string": 0.757,
+   "cosine": 0.816,
+   "note": "notes-on-rag-security-in-production-mirror-academy",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "RAG red teaming",
+   "b": "red-teaming",
+   "b_id": "red-teaming",
+   "string": 0.846,
+   "cosine": 0.884,
+   "note": "notes-on-rag-security-in-production-mirror-academy",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Incident response",
+   "b": "incident response plan",
+   "b_id": "incident-response-plan",
+   "string": 0.872,
+   "cosine": 0.894,
+   "note": "notes-on-rag-security-in-production-mirror-academy",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Scoping",
+   "b": "scoring pipeline",
+   "b_id": "scoring-pipeline",
+   "string": 0.857,
+   "cosine": 0.673,
+   "note": "notes-on-rag-security-in-production-mirror-academy",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "evidence preservation",
+   "b": "evidence perturbations",
+   "b_id": "evidence-perturbations",
+   "string": 0.81,
+   "cosine": 0.69,
+   "note": "notes-on-rag-security-in-production-mirror-academy",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

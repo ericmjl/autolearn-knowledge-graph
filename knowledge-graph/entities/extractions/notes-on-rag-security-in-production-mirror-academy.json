@@ -1,0 +1,286 @@
+{
+ "note": "notes-on-rag-security-in-production-mirror-academy",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "3fbbf21e6475c083",
+ "extracted_at": "2026-12-31T14:15:58-05:00",
+ "seconds": 614.6,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 22237,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Mirror Academy",
+   "type": "Organization",
+   "quote": "Notes on: RAG Security in Production | Mirror Academy"
+  },
+  {
+   "name": "RAG",
+   "type": "Concept",
+   "quote": "Notes on: RAG Security in Production | Mirror Academy"
+  },
+  {
+   "name": "continuous output monitoring",
+   "type": "Concept",
+   "quote": "needs three capabilities beyond build-time design: continuous output monitoring"
+  },
+  {
+   "name": "red teaming",
+   "type": "Concept",
+   "quote": "continuous output monitoring, structured red teaming, and an incident response plan"
+  },
+  {
+   "name": "incident response plan",
+   "type": "Concept",
+   "quote": "structured red teaming, and an incident response plan"
+  },
+  {
+   "name": "retrieval audit logging",
+   "type": "Method",
+   "quote": "retrieval audit logging records each event tamper-evidently"
+  },
+  {
+   "name": "drift detection",
+   "type": "Method",
+   "quote": "drift detection compares the distribution of retrieval results against a known-good baseline"
+  },
+  {
+   "name": "DiscoveR",
+   "type": "Tool",
+   "quote": "DiscoveR automates RAG red teaming"
+  },
+  {
+   "name": "SBOM maintenance",
+   "type": "Method",
+   "quote": "SBOM maintenance keeps the AI bill of materials current against CVEs"
+  },
+  {
+   "name": "incident response playbook",
+   "type": "Concept",
+   "quote": "an incident response playbook walks through detection, scoping, isolation, evidence preservation, and recovery"
+  },
+  {
+   "name": "poisoned RAG system",
+   "type": "Concept",
+   "quote": "Access control cannot catch a poisoned RAG system."
+  },
+  {
+   "name": "access control",
+   "type": "Concept",
+   "quote": "A poisoned RAG system passes every access control check"
+  },
+  {
+   "name": "output monitoring",
+   "type": "Method",
+   "quote": "Output monitoring scans chunks for instruction patterns and semantic consistency."
+  },
+  {
+   "name": "semantic consistency",
+   "type": "Metric",
+   "quote": "Output monitoring scans chunks for instruction patterns and semantic consistency."
+  },
+  {
+   "name": "retrieval audit logs",
+   "type": "Concept",
+   "quote": "Retrieval audit logs must be append-only and chain-hashed."
+  },
+  {
+   "name": "known-good baseline",
+   "type": "Concept",
+   "quote": "Drift detection runs against a known-good baseline, not the raw count."
+  },
+  {
+   "name": "Jensen-Shannon divergence",
+   "type": "Metric",
+   "quote": "Three metrics are tracked: average similarity score, topic distribution (Jensen-Shannon divergence), and instruction-pattern rate."
+  },
+  {
+   "name": "NVD CVE database",
+   "type": "Tool",
+   "quote": "check all components against the NVD CVE database weekly"
+  },
+  {
+   "name": "RAG red teaming",
+   "type": "Concept",
+   "quote": "DiscoveR automates RAG red teaming."
+  },
+  {
+   "name": "Incident response",
+   "type": "Concept",
+   "quote": "**Incident response has five phases.**"
+  },
+  {
+   "name": "Detection",
+   "type": "Concept",
+   "quote": "Detection, scoping, isolation, evidence preservation, and recovery."
+  },
+  {
+   "name": "Scoping",
+   "type": "Concept",
+   "quote": "Scoping identifies affected collections and the first appearance of anomalies in audit logs"
+  },
+  {
+   "name": "isolation",
+   "type": "Concept",
+   "quote": "isolation takes collections offline or read-only without deleting anything"
+  },
+  {
+   "name": "evidence preservation",
+   "type": "Concept",
+   "quote": "Detection, scoping, isolation, evidence preservation, and recovery."
+  },
+  {
+   "name": "recovery",
+   "type": "Concept",
+   "quote": "recovery rolls back to the last known-good snapshot and re-runs a DiscoveR assessment before re-enabling the collection."
+  }
+ ],
+ "relations": [
+  {
+   "source": "RAG",
+   "relation": "depends_on",
+   "target": "continuous output monitoring",
+   "quote": "A production RAG system needs three capabilities beyond build-time design: continuous output monitoring",
+   "verifier": "supported",
+   "verifier_reason": "Quote says production RAG system \"needs\" continuous output monitoring."
+  },
+  {
+   "source": "RAG",
+   "relation": "depends_on",
+   "target": "red teaming",
+   "quote": "A production RAG system needs three capabilities beyond build-time design: continuous output monitoring, structured red teaming",
+   "verifier": "supported",
+   "verifier_reason": "Quote says RAG system needs structured red teaming as a capability."
+  },
+  {
+   "source": "RAG",
+   "relation": "depends_on",
+   "target": "incident response plan",
+   "quote": "A production RAG system needs three capabilities beyond build-time design: continuous output monitoring, structured red teaming, and an incident response plan",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists incident response plan among needed capabilities."
+  },
+  {
+   "source": "DiscoveR",
+   "relation": "uses",
+   "target": "red teaming",
+   "quote": "DiscoveR automates RAG red teaming",
+   "verifier": "supported",
+   "verifier_reason": "DiscoveR automates RAG red teaming; it is used to perform red teaming.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "output monitoring",
+   "relation": "improves_on",
+   "target": "access control",
+   "quote": "A poisoned RAG system passes every access control check: the user is authorized, the collection is correct, the query is valid. Only output monitoring catches this.",
+   "verifier": "supported",
+   "verifier_reason": "Only output monitoring catches what access control misses; it does better."
+  },
+  {
+   "source": "drift detection",
+   "relation": "depends_on",
+   "target": "known-good baseline",
+   "quote": "Drift detection runs against a known-good baseline, not the raw count.",
+   "verifier": "supported",
+   "verifier_reason": "Drift detection runs against a known-good baseline."
+  },
+  {
+   "source": "SBOM maintenance",
+   "relation": "uses",
+   "target": "NVD CVE database",
+   "quote": "SBOM maintenance has three ongoing tasks. Update the SBOM on every component change, check all components against the NVD CVE database weekly, and reconcile the SBOM monthly against what is actually running.",
+   "verifier": "supported",
+   "verifier_reason": "SBOM maintenance checks components against the NVD CVE database.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "poisoned RAG system",
+   "relation": "contrasts_with",
+   "target": "access control",
+   "quote": "Access control cannot catch a poisoned RAG system.",
+   "verifier": "supported",
+   "verifier_reason": "Access control cannot catch a poisoned RAG system; set against each other."
+  },
+  {
+   "source": "Detection",
+   "relation": "part_of",
+   "target": "Incident response",
+   "quote": "**Incident response has five phases.** Detection, scoping, isolation, evidence preservation, and recovery.",
+   "verifier": "supported",
+   "verifier_reason": "Detection is listed as one of five incident response phases."
+  },
+  {
+   "source": "Scoping",
+   "relation": "part_of",
+   "target": "Incident response",
+   "quote": "**Incident response has five phases.** Detection, scoping, isolation, evidence preservation, and recovery.",
+   "verifier": "supported",
+   "verifier_reason": "Scoping is listed as one of five incident response phases."
+  },
+  {
+   "source": "isolation",
+   "relation": "part_of",
+   "target": "Incident response",
+   "quote": "**Incident response has five phases.** Detection, scoping, isolation, evidence preservation, and recovery.",
+   "verifier": "supported",
+   "verifier_reason": "Isolation is listed as one of five incident response phases."
+  },
+  {
+   "source": "evidence preservation",
+   "relation": "part_of",
+   "target": "Incident response",
+   "quote": "**Incident response has five phases.** Detection, scoping, isolation, evidence preservation, and recovery.",
+   "verifier": "supported",
+   "verifier_reason": "Evidence preservation is listed as one of five phases."
+  },
+  {
+   "source": "recovery",
+   "relation": "part_of",
+   "target": "Incident response",
+   "quote": "**Incident response has five phases.** Detection, scoping, isolation, evidence preservation, and recovery.",
+   "verifier": "supported",
+   "verifier_reason": "Recovery is listed as one of five incident response phases."
+  },
+  {
+   "source": "recovery",
+   "relation": "uses",
+   "target": "DiscoveR",
+   "quote": "recovery rolls back to the last known-good snapshot and re-runs a DiscoveR assessment before re-enabling the collection.",
+   "verifier": "supported",
+   "verifier_reason": "Recovery re-runs a DiscoveR assessment.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 30,
+  "relations": 16
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "output monitoring",
+   "relation": "measured_by",
+   "target": "semantic consistency",
+   "quote": "Output monitoring scans chunks for instruction patterns and semantic consistency.",
+   "verifier": "wrong_type",
+   "verifier_reason": "Output monitoring scans for semantic consistency; it is not measured by it."
+  },
+  {
+   "source": "drift detection",
+   "relation": "measured_by",
+   "target": "Jensen-Shannon divergence",
+   "quote": "Drift detection runs against a known-good baseline, not the raw count. Three metrics are tracked: average similarity score, topic distribution (Jensen-Shannon divergence), and instruction-pattern rate.",
+   "verifier": "wrong_type",
+   "verifier_reason": "Drift detection tracks JS divergence as a metric; not measured by it."
+  }
+ ]
+}

@@ -30492,6 +30492,96 @@
   "how": "alias"
  },
  {
+  "note": "fail-closed-controls-stop-poison-before-the-model-output-monitoring-catches-it-after",
+  "kind": "evergreen",
+  "surface": "fail-closed controls",
+  "type": "Concept",
+  "quote": "Pre-model fail-closed controls and provenance verification stop poisoned content at the gate",
+  "id": "fail-closed-controls",
+  "how": "new"
+ },
+ {
+  "note": "fail-closed-controls-stop-poison-before-the-model-output-monitoring-catches-it-after",
+  "kind": "evergreen",
+  "surface": "output monitoring",
+  "type": "Concept",
+  "quote": "Only output monitoring catches this.",
+  "id": "output-monitoring",
+  "how": "new"
+ },
+ {
+  "note": "fail-closed-controls-stop-poison-before-the-model-output-monitoring-catches-it-after",
+  "kind": "evergreen",
+  "surface": "retrieval audit logging",
+  "type": "Method",
+  "quote": "Retrieval audit logging writes an append-only, chain-hashed entry per request",
+  "id": "retrieval-audit-logging",
+  "how": "new"
+ },
+ {
+  "note": "fail-closed-controls-stop-poison-before-the-model-output-monitoring-catches-it-after",
+  "kind": "evergreen",
+  "surface": "drift detection",
+  "type": "Method",
+  "quote": "Drift detection compares the distribution of retrieval results against a known-good baseline",
+  "id": "drift-detection",
+  "how": "alias"
+ },
+ {
+  "note": "fail-closed-controls-stop-poison-before-the-model-output-monitoring-catches-it-after",
+  "kind": "evergreen",
+  "surface": "DiscoveR",
+  "type": "Tool",
+  "quote": "an automated red team pass (DiscoveR) covers the six RAG attack categories",
+  "id": "discover",
+  "how": "new"
+ },
+ {
+  "note": "fail-closed-controls-stop-poison-before-the-model-output-monitoring-catches-it-after",
+  "kind": "evergreen",
+  "surface": "Jensen-Shannon divergence",
+  "type": "Metric",
+  "quote": "topic distribution (Jensen-Shannon divergence)",
+  "id": "jensen-shannon-divergence",
+  "how": "alias"
+ },
+ {
+  "note": "fail-closed-controls-stop-poison-before-the-model-output-monitoring-catches-it-after",
+  "kind": "evergreen",
+  "surface": "consistency score",
+  "type": "Metric",
+  "quote": "flagging a consistency score below the tuned threshold (~0.45)",
+  "id": "consistency-score",
+  "how": "new"
+ },
+ {
+  "note": "fail-closed-controls-stop-poison-before-the-model-output-monitoring-catches-it-after",
+  "kind": "evergreen",
+  "surface": "mean drift",
+  "type": "Metric",
+  "quote": "alerting when the mean drift exceeds 0.25 over a rolling window",
+  "id": "mean-drift",
+  "how": "new"
+ },
+ {
+  "note": "fail-closed-controls-stop-poison-before-the-model-output-monitoring-catches-it-after",
+  "kind": "evergreen",
+  "surface": "RAG",
+  "type": "Concept",
+  "quote": "a poisoned RAG system passes every access control check",
+  "id": "rag",
+  "how": "alias"
+ },
+ {
+  "note": "fail-closed-controls-stop-poison-before-the-model-output-monitoring-catches-it-after",
+  "kind": "evergreen",
+  "surface": "SBOM",
+  "type": "Tool",
+  "quote": "SBOM maintenance keeps the AI bill of materials current with scheduled CVE checks",
+  "id": "sbom",
+  "how": "alias"
+ },
+ {
   "note": "failure-injection-replay-not-health-checks-proves-an-mcp-gateway-survives-faults",
   "kind": "evergreen",
   "surface": "failure-injection replay",
@@ -104676,7 +104766,7 @@
   "type": "Method",
   "quote": "The MCP Trust-Boundary Test Card from ShiftQuality is a six-step procedure",
   "id": "mcp-trust-boundary-test-card",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-mcp-trust-boundary-test-card",
@@ -104712,7 +104802,7 @@
   "type": "Paper",
   "quote": "the Comment and Control disclosure in April 2026 shows the same pattern across Claude Code, Gemini CLI, and GitHub Copilot Agents in GitHub Actions.",
   "id": "comment-and-control-disclosure",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-mcp-trust-boundary-test-card",
@@ -104748,7 +104838,7 @@
   "type": "Organization",
   "quote": "T5 follows Check Point Research's 2026 finding that project files could start MCP servers or redirect an API key before the trust dialog appeared.",
   "id": "check-point-research",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-mcp-trust-boundary-test-card",
@@ -104757,7 +104847,7 @@
   "type": "Method",
   "quote": "T5 follows Check Point Research's 2026 finding that project files could start MCP servers or redirect an API key before the trust dialog appeared.",
   "id": "t5",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-mcp-trust-boundary-test-card",
@@ -104766,7 +104856,7 @@
   "type": "Tool",
   "quote": "The MCP specification's Tools page says clients should log tool usage for audit, and treats tool annotations as untrusted unless the server is trusted",
   "id": "mcp-specification-s-tools-page",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-mcp-trust-boundary-test-card",
@@ -104775,7 +104865,7 @@
   "type": "Method",
   "quote": "Pass type T8 enforces tool-usage logging and treats annotations as untrusted.",
   "id": "t8",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-measuring-ai-agent-roi-12-metrics-that-actually-matter-in-2026",
@@ -117078,6 +117168,231 @@
   "type": "Concept",
   "quote": "Prior work on RAG poisoning studied unstructured textual knowledge bases; this work fills the gap for KGs",
   "id": "unstructured-textual-knowledge-bases",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-rag-security-in-production-mirror-academy",
+  "kind": "source-note",
+  "surface": "Mirror Academy",
+  "type": "Organization",
+  "quote": "Notes on: RAG Security in Production | Mirror Academy",
+  "id": "mirror-academy",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-rag-security-in-production-mirror-academy",
+  "kind": "source-note",
+  "surface": "RAG",
+  "type": "Concept",
+  "quote": "Notes on: RAG Security in Production | Mirror Academy",
+  "id": "rag",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-rag-security-in-production-mirror-academy",
+  "kind": "source-note",
+  "surface": "continuous output monitoring",
+  "type": "Concept",
+  "quote": "needs three capabilities beyond build-time design: continuous output monitoring",
+  "id": "continuous-output-monitoring",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-rag-security-in-production-mirror-academy",
+  "kind": "source-note",
+  "surface": "red teaming",
+  "type": "Concept",
+  "quote": "continuous output monitoring, structured red teaming, and an incident response plan",
+  "id": "red-teaming",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-rag-security-in-production-mirror-academy",
+  "kind": "source-note",
+  "surface": "incident response plan",
+  "type": "Concept",
+  "quote": "structured red teaming, and an incident response plan",
+  "id": "incident-response-plan",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-rag-security-in-production-mirror-academy",
+  "kind": "source-note",
+  "surface": "retrieval audit logging",
+  "type": "Method",
+  "quote": "retrieval audit logging records each event tamper-evidently",
+  "id": "retrieval-audit-logging",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-rag-security-in-production-mirror-academy",
+  "kind": "source-note",
+  "surface": "drift detection",
+  "type": "Method",
+  "quote": "drift detection compares the distribution of retrieval results against a known-good baseline",
+  "id": "drift-detection",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-rag-security-in-production-mirror-academy",
+  "kind": "source-note",
+  "surface": "DiscoveR",
+  "type": "Tool",
+  "quote": "DiscoveR automates RAG red teaming",
+  "id": "discover",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-rag-security-in-production-mirror-academy",
+  "kind": "source-note",
+  "surface": "SBOM maintenance",
+  "type": "Method",
+  "quote": "SBOM maintenance keeps the AI bill of materials current against CVEs",
+  "id": "sbom-maintenance",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-rag-security-in-production-mirror-academy",
+  "kind": "source-note",
+  "surface": "incident response playbook",
+  "type": "Concept",
+  "quote": "an incident response playbook walks through detection, scoping, isolation, evidence preservation, and recovery",
+  "id": "incident-response-playbook",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-rag-security-in-production-mirror-academy",
+  "kind": "source-note",
+  "surface": "poisoned RAG system",
+  "type": "Concept",
+  "quote": "Access control cannot catch a poisoned RAG system.",
+  "id": "poisoned-rag-system",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-rag-security-in-production-mirror-academy",
+  "kind": "source-note",
+  "surface": "access control",
+  "type": "Concept",
+  "quote": "A poisoned RAG system passes every access control check",
+  "id": "access-controls",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-rag-security-in-production-mirror-academy",
+  "kind": "source-note",
+  "surface": "output monitoring",
+  "type": "Method",
+  "quote": "Output monitoring scans chunks for instruction patterns and semantic consistency.",
+  "id": "output-monitoring",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-rag-security-in-production-mirror-academy",
+  "kind": "source-note",
+  "surface": "semantic consistency",
+  "type": "Metric",
+  "quote": "Output monitoring scans chunks for instruction patterns and semantic consistency.",
+  "id": "semantic-consistency",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-rag-security-in-production-mirror-academy",
+  "kind": "source-note",
+  "surface": "retrieval audit logs",
+  "type": "Concept",
+  "quote": "Retrieval audit logs must be append-only and chain-hashed.",
+  "id": "retrieval-audit-logging",
+  "how": "auto-merge string=0.90 cos=0.95"
+ },
+ {
+  "note": "notes-on-rag-security-in-production-mirror-academy",
+  "kind": "source-note",
+  "surface": "known-good baseline",
+  "type": "Concept",
+  "quote": "Drift detection runs against a known-good baseline, not the raw count.",
+  "id": "known-good-baseline",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-rag-security-in-production-mirror-academy",
+  "kind": "source-note",
+  "surface": "Jensen-Shannon divergence",
+  "type": "Metric",
+  "quote": "Three metrics are tracked: average similarity score, topic distribution (Jensen-Shannon divergence), and instruction-pattern rate.",
+  "id": "jensen-shannon-divergence",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-rag-security-in-production-mirror-academy",
+  "kind": "source-note",
+  "surface": "NVD CVE database",
+  "type": "Tool",
+  "quote": "check all components against the NVD CVE database weekly",
+  "id": "nvd-cve-database",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-rag-security-in-production-mirror-academy",
+  "kind": "source-note",
+  "surface": "RAG red teaming",
+  "type": "Concept",
+  "quote": "DiscoveR automates RAG red teaming.",
+  "id": "rag-red-teaming",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-rag-security-in-production-mirror-academy",
+  "kind": "source-note",
+  "surface": "Incident response",
+  "type": "Concept",
+  "quote": "**Incident response has five phases.**",
+  "id": "incident-response",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-rag-security-in-production-mirror-academy",
+  "kind": "source-note",
+  "surface": "Detection",
+  "type": "Concept",
+  "quote": "Detection, scoping, isolation, evidence preservation, and recovery.",
+  "id": "detection",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-rag-security-in-production-mirror-academy",
+  "kind": "source-note",
+  "surface": "Scoping",
+  "type": "Concept",
+  "quote": "Scoping identifies affected collections and the first appearance of anomalies in audit logs",
+  "id": "scoping",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-rag-security-in-production-mirror-academy",
+  "kind": "source-note",
+  "surface": "isolation",
+  "type": "Concept",
+  "quote": "isolation takes collections offline or read-only without deleting anything",
+  "id": "isolation",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-rag-security-in-production-mirror-academy",
+  "kind": "source-note",
+  "surface": "evidence preservation",
+  "type": "Concept",
+  "quote": "Detection, scoping, isolation, evidence preservation, and recovery.",
+  "id": "evidence-preservation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-rag-security-in-production-mirror-academy",
+  "kind": "source-note",
+  "surface": "recovery",
+  "type": "Concept",
+  "quote": "recovery rolls back to the last known-good snapshot and re-runs a DiscoveR assessment before re-enabling the collection.",
+  "id": "recovery",
   "how": "alias"
  },
  {

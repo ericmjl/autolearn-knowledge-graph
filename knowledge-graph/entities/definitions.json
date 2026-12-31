@@ -43401,8 +43401,8 @@
   },
   "detection": {
    "evidence_quote": "TRACE reports 63% detection in a contrastive setting against 45% in isolated classification",
-   "generated_at": "2026-12-30T19:47:42-05:00",
-   "input_hash": "93553cf484695aff",
+   "generated_at": "2026-12-31T14:49:04-05:00",
+   "input_hash": "3111f972b40174a1",
    "model": "inkling-2-mini",
    "name": "detection",
    "prompt_version": "d4",
@@ -43412,12 +43412,12 @@
     "notes-on-benchmarking-reward-hack-detection-in-code-environments-via-contrastive-analysis",
     "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
     "notes-on-don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window-thinkpol",
-    "reward-hack-detection-benchmarks-change-the-number-you-trust"
+    "notes-on-rag-security-in-production-mirror-academy"
    ],
-   "text": "Detection is a measure of how well a system identifies anomalies or failures, reported as a rate, and also names the detection layer or pipeline that carries that signal.",
+   "text": "Detection is a measure used to score whether a system catches a signal, such as reward hacks, drift, or flaky tests.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages report detection as a rate (e.g., 63% detection) and name detection as a pipeline/layer carrying the signal."
+   "verifier_reason": "Passages describe detection as a scored measure (e.g., 63% detection) used for reward hacks, drift, and flaky tests."
   },
   "detection-accuracy": {
    "evidence_quote": "measures detection accuracy against production incidents",
@@ -47030,24 +47030,24 @@
    "verifier_reason": "Passage lists what the dashboard includes and that it rides alongside the pass rate."
   },
   "drift-detection": {
-   "evidence_quote": "Drift detection keeps a calibrated judge honest after launch day by turning quality monitoring into a statistical gate",
-   "generated_at": "2026-12-30T19:47:42-05:00",
-   "input_hash": "f7da31233a5222fe",
+   "evidence_quote": "Drift detection compares the distribution of retrieval results against a known-good baseline",
+   "generated_at": "2026-12-31T14:49:04-05:00",
+   "input_hash": "9ed9c5da481c94d5",
    "model": "inkling-2-mini",
    "name": "drift detection",
    "prompt_version": "d4",
    "source_notes": [
     "drift-detection-turns-launch-day-judge-honesty-into-a-continuous-statistical-gate",
+    "fail-closed-controls-stop-poison-before-the-model-output-monitoring-catches-it-after",
     "latent-reasoning-removes-the-readable-trace-controls-move-to-the-action-boundary",
     "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
     "notes-on-building-trust-in-ai-agents-a-production-ready-evaluation-framework-with-amazon-bedrock",
-    "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
-    "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly"
+    "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy"
    ],
-   "text": "Drift detection is a method for monitoring production systems and models for changes over time, turning quality monitoring into a statistical gate so drift is caught before it causes harm.",
+   "text": "Drift detection is a technique that compares current outputs or behavior against a known-good baseline or calibration to catch quality decay before it causes harm.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages describe drift detection as monitoring production systems/models for changes over time, turning quality monitoring into a statistical gate."
+   "verifier_reason": "Passages describe drift detection comparing current behavior/distributions against a known-good baseline or calibration to catch decay before harm."
   },
   "drift-detector": {
    "evidence_quote": "the drift detector applies PSI, KL, embedding-shift, accuracy-delta, and hallucination-rate thresholds",
@@ -65539,9 +65539,9 @@
    "verifier_reason": "rule: too short to be a definition (only gives a category); verifier: Passage refers to a frozen Gemini 4 model."
   },
   "gemini-cli": {
-   "evidence_quote": "four role-typed harnesses (Codex, Gemini CLI, Qwen Code, Continue)",
-   "generated_at": "2026-12-28T03:45:04-05:00",
-   "input_hash": "abbe9c8dcedb61a7",
+   "evidence_quote": "Gemini CLI fires at 50% of the window",
+   "generated_at": "2026-12-31T14:49:04-05:00",
+   "input_hash": "9be32a3d1e65a7ef",
    "model": "inkling-2-mini",
    "name": "Gemini CLI",
    "prompt_version": "d4",
@@ -65550,12 +65550,13 @@
     "code-level-provenance-checks-catch-laundered-compaction-summaries",
     "notes-on-compaction-laundering-provenance-destruction-in-context-compacting-coding-agents",
     "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+    "notes-on-mcp-trust-boundary-test-card",
     "notes-on-my-llm-coding-workflow-going-into-2026-addy-osmani"
    ],
-   "text": "Gemini CLI is a coding agent/harness that fires compaction at 50% of the window and is role-typed, so it launders 0% of forged user turns.",
+   "text": "Gemini CLI is a command-line coding agent and role-typed harness used in coding workflows; it fires compaction at 50% of the context window.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages identify Gemini CLI as a coding agent/harness firing at 50% of the window and role-typed, laundering 0% of forged user turns."
+   "verifier_reason": "Passages call Gemini CLI a CLI/coding agent and role-typed harness, and state it fires compaction at 50% of the window."
   },
   "gemini-family": {
    "generated_at": "2026-12-04T14:31:09-05:00",
@@ -79223,24 +79224,24 @@
    "verifier_reason": "Passage states weekly Jensen-Shannon embedding checks against a rolling 7-day window of production traces."
   },
   "jensen-shannon-divergence": {
-   "evidence_quote": "Jensen-Shannon divergence between gold intents and 14 days of production intents (under 0.4 healthy)",
-   "generated_at": "2026-12-28T01:40:26-05:00",
-   "input_hash": "067b43bee30eda67",
+   "evidence_quote": "topic distribution (Jensen-Shannon divergence)",
+   "generated_at": "2026-12-31T14:49:04-05:00",
+   "input_hash": "4a86e96ba97455d0",
    "model": "inkling-2-mini",
    "name": "Jensen-Shannon divergence",
    "prompt_version": "d4",
    "source_notes": [
     "a-signed-trust-card-gates-every-model-swap-before-the-bake-off",
+    "fail-closed-controls-stop-poison-before-the-model-output-monitoring-catches-it-after",
     "gold-set-drift-signals-re-baseline-the-eval-itself-not-just-the-model",
     "notes-on-agent-eval-gold-set-drift-three-numbers-that-catch-your-labeled-reference-set-rotting",
     "notes-on-managing-data-quality-for-llm-evals",
-    "notes-on-the-golden-dataset-decay-problem-when-your-eval-set-becomes-a-liability-tianpan-co",
-    "notes-on-your-users-drift-while-your-model-stands-still-tianpan-co"
+    "notes-on-rag-security-in-production-mirror-academy"
    ],
-   "text": "Jensen-Shannon divergence is a metric used to compare distributions, such as gold-set intents against production intents or golden-set embeddings against recent production queries, to detect drift.",
+   "text": "Jensen-Shannon divergence is a metric used to compare distributions, such as topic distribution or gold-set intents against production intents, to detect drift.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages use Jensen-Shannon divergence to compare distributions (gold vs production intents/embeddings) to detect drift."
+   "verifier_reason": "Passages use it as a metric comparing distributions (topic distribution, gold-set vs production intents) to detect drift."
   },
   "jev": {
    "evidence_quote": "fast, inexpensive classification as alternatives to LLM judges for automated evals",
@@ -137797,5 +137798,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-31T12:49:57-05:00"
+ "updated_at": "2026-12-31T14:49:35-05:00"
 }
