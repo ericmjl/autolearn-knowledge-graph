@@ -51085,6 +51085,57 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-routing-audit-trail-records-model-rationale-and-measured-quality-against-a-task.md"
+    },
+    {
+      "id": "raw-evidence-grounded-disagreement-in-agentic-code-review-adversarial-review-agentpatterns-ai",
+      "type": "RawArticle",
+      "label": "Evidence-Grounded Disagreement in Agentic Code Review (Adversarial Review) \u2014 AgentPatterns.ai",
+      "title": "Evidence-Grounded Disagreement in Agentic Code Review (Adversarial Review) \u2014 AgentPatterns.ai",
+      "url": "https://agentpatterns.ai/code-review/evidence-grounded-disagreement/",
+      "hash_sha256": "df77b936377fc892",
+      "fetched_at": "2027-01-01T00:01:15Z",
+      "fetch_status": "ok",
+      "domain": "agentpatterns.ai",
+      "path": "raw/evidence-grounded-disagreement-in-agentic-code-review-adversarial-review-agentpatterns-ai.md",
+      "created_at": "2027-01-01T00:07:30Z"
+    },
+    {
+      "id": "notes-on-evidence-grounded-disagreement-in-agentic-code-review-adversarial-review-agentpatterns-ai",
+      "type": "SourceNote",
+      "label": "Notes on: Evidence-Grounded Disagreement in Agentic Code Review (Adversarial Review) \u2014 AgentPatterns.ai",
+      "title": "Notes on: Evidence-Grounded Disagreement in Agentic Code Review (Adversarial Review) \u2014 AgentPatterns.ai",
+      "raw": "evidence-grounded-disagreement-in-agentic-code-review-adversarial-review-agentpatterns-ai",
+      "url": "https://agentpatterns.ai/code-review/evidence-grounded-disagreement/",
+      "created_at": "2027-01-01T00:01:47Z",
+      "updated_at": "2027-01-01T00:01:47Z",
+      "path": "source-notes/notes-on-evidence-grounded-disagreement-in-agentic-code-review-adversarial-review-agentpatterns-ai.md"
+    },
+    {
+      "id": "evidence-grounded-verdicts-not-reviewer-count-decide-whether-adversarial-review-pays",
+      "type": "EvergreenNote",
+      "label": "Evidence-grounded verdicts, not reviewer count, decide whether adversarial review pays",
+      "title": "Evidence-grounded verdicts, not reviewer count, decide whether adversarial review pays",
+      "slug": "evidence-grounded-verdicts-not-reviewer-count-decide-whether-adversarial-review-pays",
+      "inputs": [
+        "notes-on-evidence-grounded-disagreement-in-agentic-code-review-adversarial-review-agentpatterns-ai",
+        "one-evidence-bearing-objection-beats-majority-voting-for-adversarial-review"
+      ],
+      "provenance_urls": [
+        "https://agentpatterns.ai/code-review/evidence-grounded-disagreement/",
+        "https://latere.ai/blog/adversarial-verification",
+        "https://counterproof.io/adversarial-code-review/",
+        "https://hexisteme.github.io/notes/an-empty-prompt-is-not-a-blind-review.html",
+        "https://arxiv.org/html/2609.31937v1",
+        "https://stackoverflow.blog/2026/10/08/a-green-exit-code-is-not-evidence-that-the-work-happened/",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/"
+      ],
+      "created_at": "2027-01-01T00:06:11Z",
+      "updated_at": "2027-01-01T00:06:11Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/evidence-grounded-verdicts-not-reviewer-count-decide-whether-adversarial-review-pays.md"
     }
   ],
   "edges": [
@@ -78629,6 +78680,48 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-routers-cut-inference-costs-30-governance-challenges-bureau-of-ai-ai-governance-model",
+      "target": "continuous-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-routers-cut-inference-costs-30-governance-challenges-bureau-of-ai-ai-governance-model",
+      "target": "benchmark-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-routers-cut-inference-costs-30-governance-challenges-bureau-of-ai-ai-governance-model",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-routing-audit-trail-records-model-rationale-and-measured-quality-against-a-task",
+      "target": "cost-side",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-routing-audit-trail-records-model-rationale-and-measured-quality-against-a-task",
+      "target": "continuous-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-routing-audit-trail-records-model-rationale-and-measured-quality-against-a-task",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -80102,6 +80195,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-every-tool-behind-one-mcp-gateway-one-breach-reaches-all-of-them-latenteval",
       "target": "raw-every-tool-behind-one-mcp-gateway-one-breach-reaches-all-of-them-latenteval"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-evidence-grounded-disagreement-in-agentic-code-review-adversarial-review-agentpatterns-ai",
+      "target": "raw-evidence-grounded-disagreement-in-agentic-code-review-adversarial-review-agentpatterns-ai"
     },
     {
       "type": "SUMMARIZES",
@@ -87593,6 +87691,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "evidence-grounded-verdicts-not-reviewer-count-decide-whether-adversarial-review-pays",
+      "target": "notes-on-evidence-grounded-disagreement-in-agentic-code-review-adversarial-review-agentpatterns-ai"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "evidence-grounded-verdicts-not-reviewer-count-decide-whether-adversarial-review-pays",
+      "target": "one-evidence-bearing-objection-beats-majority-voting-for-adversarial-review"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "evidence-receipts-and-independent-checks-turn-false-done-into-an-observable-event",
       "target": "notes-on-when-a-coding-agent-says-done-how-do-you-accept-it-a-2026-survey-of-the-verification-layer"
     },
@@ -94678,43 +94786,71 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-llm-routers-cut-inference-costs-30-governance-challenges-bureau-of-ai-ai-governance-model",
-      "target": "continuous-evaluation",
+      "source": "notes-on-evidence-grounded-disagreement-in-agentic-code-review-adversarial-review-agentpatterns-ai",
+      "target": "agent-count",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-llm-routers-cut-inference-costs-30-governance-challenges-bureau-of-ai-ai-governance-model",
-      "target": "benchmark-scores",
+      "source": "notes-on-evidence-grounded-disagreement-in-agentic-code-review-adversarial-review-agentpatterns-ai",
+      "target": "single-agent",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-llm-routers-cut-inference-costs-30-governance-challenges-bureau-of-ai-ai-governance-model",
-      "target": "routing",
+      "source": "notes-on-evidence-grounded-disagreement-in-agentic-code-review-adversarial-review-agentpatterns-ai",
+      "target": "context-window",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "a-routing-audit-trail-records-model-rationale-and-measured-quality-against-a-task",
-      "target": "cost-side",
+      "source": "notes-on-evidence-grounded-disagreement-in-agentic-code-review-adversarial-review-agentpatterns-ai",
+      "target": "main-agent",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "a-routing-audit-trail-records-model-rationale-and-measured-quality-against-a-task",
-      "target": "continuous-evaluation",
+      "source": "notes-on-evidence-grounded-disagreement-in-agentic-code-review-adversarial-review-agentpatterns-ai",
+      "target": "agent-writes",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "a-routing-audit-trail-records-model-rationale-and-measured-quality-against-a-task",
-      "target": "routing",
+      "source": "notes-on-evidence-grounded-disagreement-in-agentic-code-review-adversarial-review-agentpatterns-ai",
+      "target": "code-review",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "evidence-grounded-verdicts-not-reviewer-count-decide-whether-adversarial-review-pays",
+      "target": "token-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "evidence-grounded-verdicts-not-reviewer-count-decide-whether-adversarial-review-pays",
+      "target": "agent-count",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "evidence-grounded-verdicts-not-reviewer-count-decide-whether-adversarial-review-pays",
+      "target": "main-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "evidence-grounded-verdicts-not-reviewer-count-decide-whether-adversarial-review-pays",
+      "target": "agent-writes",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

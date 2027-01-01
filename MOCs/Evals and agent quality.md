@@ -437,6 +437,7 @@
 - [[notes-on-conformal-risk-sharing-certified-cost-allocation-with-participation-guarantees|Conformal Risk Sharing: Certified Cost Allocation with Participation Guarantees]]
 - [[notes-on-github-regulusv-agentic-gtheory|GitHub - regulusv/agentic-gtheory]]
 - [[notes-on-how-we-test-our-agents-by-committing-fraud|How we test our agents: by committing fraud]]
+- [[notes-on-evidence-grounded-disagreement-in-agentic-code-review-adversarial-review-agentpatterns-ai|Evidence-Grounded Disagreement in Agentic Code Review (Adversarial Review) — AgentPatterns.ai]]
 
 ## Notes
 
@@ -905,6 +906,7 @@
 - [[conformal-risk-sharing-needs-selection-calibration-and-participation-audit-kept-apart|Conformal risk sharing needs selection, calibration, and participation audit kept apart]]
 - [[agent-level-d-study-sizing-moves-the-variance-unit-from-a-call-to-a-trajectory|Agent-level D-study sizing moves the variance unit from a call to a trajectory]]
 - [[pr-time-simulation-gates-keep-drift-attributable-to-the-change|PR-time simulation gates keep drift attributable to the change]]
+- [[evidence-grounded-verdicts-not-reviewer-count-decide-whether-adversarial-review-pays|Evidence-grounded verdicts, not reviewer count, decide whether adversarial review pays]]
 
 ## Open questions
 
