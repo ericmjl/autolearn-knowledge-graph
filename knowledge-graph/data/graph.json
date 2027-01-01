@@ -51771,6 +51771,64 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-product-change-triggers-label-re-validation-not-a-silent-refresh.md"
+    },
+    {
+      "id": "raw-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
+      "type": "RawArticle",
+      "label": "What 1,000+ Harness Experiments Taught Me About Self-Improving Agents",
+      "title": "What 1,000+ Harness Experiments Taught Me About Self-Improving Agents",
+      "url": "https://www.henrypan.com/blog/2026-05-25-self-improvement-harness/",
+      "hash_sha256": "9925105d0a9c2919",
+      "fetched_at": "2027-01-01T13:00:50Z",
+      "fetch_status": "ok",
+      "domain": "www.henrypan.com",
+      "path": "raw/what-1-000-harness-experiments-taught-me-about-self-improving-agents.md",
+      "created_at": "2027-01-01T13:05:25Z"
+    },
+    {
+      "id": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
+      "type": "SourceNote",
+      "label": "Notes on: What 1,000+ Harness Experiments Taught Me About Self-Improving Agents",
+      "title": "Notes on: What 1,000+ Harness Experiments Taught Me About Self-Improving Agents",
+      "raw": "what-1-000-harness-experiments-taught-me-about-self-improving-agents",
+      "url": "https://www.henrypan.com/blog/2026-05-25-self-improvement-harness/",
+      "created_at": "2027-01-01T13:01:28Z",
+      "updated_at": "2027-01-01T13:01:28Z",
+      "path": "source-notes/notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents.md"
+    },
+    {
+      "id": "a-supervisor-boundary-and-persistent-working-memory-keep-self-improving-harness-edits",
+      "type": "EvergreenNote",
+      "label": "A supervisor boundary and persistent working memory keep self-improving harness edits compounding",
+      "title": "A supervisor boundary and persistent working memory keep self-improving harness edits compounding",
+      "slug": "a-supervisor-boundary-and-persistent-working-memory-keep-self-improving-harness-edits",
+      "inputs": [
+        "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
+        "clustered-failure-mechanisms-not-one-shot-wins-drive-harness-self-edits"
+      ],
+      "provenance_urls": [
+        "https://www.henrypan.com/blog/2026-05-25-self-improvement-harness/",
+        "https://arxiv.org/html/2606.09498v1",
+        "https://arxiv.org/html/2611.23476v1",
+        "https://arxiv.org/html/2607.12227v4",
+        "https://lilianweng.github.io/posts/2026-07-04-harness/",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://eugeneyan.com/writing/cybersecurity-evals",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent",
+        "https://arxiv.org/html/2607.08124v3"
+      ],
+      "created_at": "2027-01-01T13:04:10Z",
+      "updated_at": "2027-01-01T13:04:10Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-supervisor-boundary-and-persistent-working-memory-keep-self-improving-harness-edits.md"
     }
   ],
   "edges": [
@@ -79630,6 +79688,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-golden-dataset-for-llm-testing-curate-label-version-2026-qaskills-sh",
+      "target": "like-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -83901,6 +83966,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
+      "target": "raw-what-1-000-harness-experiments-taught-me-about-self-improving-agents"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-what-building-an-autonomous-culture-through-boundaries-of-action-taught-me-about-ai-agent",
       "target": "raw-what-building-an-autonomous-culture-through-boundaries-of-action-taught-me-about-ai-agent"
     },
@@ -85313,6 +85383,16 @@
       "type": "SYNTHESIZES",
       "source": "a-static-catalog-least-privilege-gateway-waits-on-the-registry-that-is-coming",
       "target": "a-least-privilege-agent-gateway-enforces-policy-outside-the-execution-path"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-supervisor-boundary-and-persistent-working-memory-keep-self-improving-harness-edits",
+      "target": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-supervisor-boundary-and-persistent-working-memory-keep-self-improving-harness-edits",
+      "target": "clustered-failure-mechanisms-not-one-shot-wins-drive-harness-self-edits"
     },
     {
       "type": "SYNTHESIZES",
@@ -95889,8 +95969,29 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-golden-dataset-for-llm-testing-curate-label-version-2026-qaskills-sh",
-      "target": "like-code",
+      "source": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
+      "target": "harness-around",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
+      "target": "frozen-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-supervisor-boundary-and-persistent-working-memory-keep-self-improving-harness-edits",
+      "target": "agent-never",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

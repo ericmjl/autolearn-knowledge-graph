@@ -239,6 +239,7 @@
 - [[notes-on-frontiers-cognitive-debt-a-deskilling-based-theoretical-framework-for-the-erosion-of|Frontiers | Cognitive debt: a deskilling-based theoretical framework for the erosion of critical thinking under chronic generative AI use]]
 - [[notes-on-why-your-llm-alerting-is-always-two-weeks-late-tianpan-co|Why Your LLM Alerting Is Always Two Weeks Late - TianPan.co]]
 - [[notes-on-conformal-prediction-silently-breaks-under-drift-and-how-to-make-it-hold|Conformal prediction silently breaks under drift - and how to make it hold]]
+- [[notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents|What 1,000+ Harness Experiments Taught Me About Self-Improving Agents]]
 
 ## Notes
 
@@ -501,6 +502,7 @@
 - [[weighted-multi-metric-convergence-catches-silent-llm-degradation-days-before-complaints|Weighted multi-metric convergence catches silent LLM degradation days before complaints]]
 - [[rolling-window-calibration-plus-aci-feedback-restore-coverage-under-drift|Rolling-window calibration plus ACI feedback restore coverage under drift]]
 - [[golden-run-fingerprints-catch-structural-regression-output-tests-miss|Golden-run fingerprints catch structural regression output tests miss]]
+- [[a-supervisor-boundary-and-persistent-working-memory-keep-self-improving-harness-edits|A supervisor boundary and persistent working memory keep self-improving harness edits compounding]]
 
 ## Open questions
 
