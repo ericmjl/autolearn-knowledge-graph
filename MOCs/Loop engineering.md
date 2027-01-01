@@ -238,6 +238,7 @@
 - [[notes-on-llm-routers-cut-inference-costs-30-governance-challenges-bureau-of-ai-ai-governance-model|LLM Routers Cut Inference Costs 30%: Governance Challenges - Bureau of AI – AI Governance & Model Risk Management]]
 - [[notes-on-frontiers-cognitive-debt-a-deskilling-based-theoretical-framework-for-the-erosion-of|Frontiers | Cognitive debt: a deskilling-based theoretical framework for the erosion of critical thinking under chronic generative AI use]]
 - [[notes-on-why-your-llm-alerting-is-always-two-weeks-late-tianpan-co|Why Your LLM Alerting Is Always Two Weeks Late - TianPan.co]]
+- [[notes-on-conformal-prediction-silently-breaks-under-drift-and-how-to-make-it-hold|Conformal prediction silently breaks under drift - and how to make it hold]]
 
 ## Notes
 
@@ -498,6 +499,7 @@
 - [[recalibration-re-establishes-the-abstention-drift-canary|Recalibration re-establishes the abstention-drift canary]]
 - [[chronic-delegation-compounds-cognitive-debt-invisibly-until-unaided-performance-is|Chronic delegation compounds cognitive debt invisibly until unaided performance is measured]]
 - [[weighted-multi-metric-convergence-catches-silent-llm-degradation-days-before-complaints|Weighted multi-metric convergence catches silent LLM degradation days before complaints]]
+- [[rolling-window-calibration-plus-aci-feedback-restore-coverage-under-drift|Rolling-window calibration plus ACI feedback restore coverage under drift]]
 
 ## Open questions
 

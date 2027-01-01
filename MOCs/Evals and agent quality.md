@@ -914,6 +914,7 @@
 - [[recalibration-re-establishes-the-abstention-drift-canary|Recalibration re-establishes the abstention-drift canary]]
 - [[chronic-delegation-compounds-cognitive-debt-invisibly-until-unaided-performance-is|Chronic delegation compounds cognitive debt invisibly until unaided performance is measured]]
 - [[weighted-multi-metric-convergence-catches-silent-llm-degradation-days-before-complaints|Weighted multi-metric convergence catches silent LLM degradation days before complaints]]
+- [[rolling-window-calibration-plus-aci-feedback-restore-coverage-under-drift|Rolling-window calibration plus ACI feedback restore coverage under drift]]
 
 ## Open questions
 
