@@ -1316,6 +1316,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "4b-model": {
+   "evidence_quote": "one 4B model plays both a forward role (premises to conclusion) and a backward role (conclusion back to constraints), and it survives Best-of-N",
+   "generated_at": "2027-01-01T04:44:56-05:00",
+   "input_hash": "b6feb07e288412a1",
+   "model": "inkling-2-mini",
+   "name": "4B model",
+   "prompt_version": "d4",
+   "source_notes": [
+    "trained-solvability-judgment-turns-multi-turn-abstention-into-a-verifiable-skill"
+   ],
+   "text": "A 4B model is a model that plays both a forward role (premises to conclusion) and a backward role (conclusion back to constraints) and survives Best-of-N.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage says one 4B model plays forward and backward roles and survives Best-of-N; definition matches."
+  },
   "4b-student": {
    "evidence_quote": "the 4B student reaches 62.8%",
    "generated_at": "2026-12-05T13:28:42-05:00",
@@ -2550,6 +2565,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe Abstain recall as a measure in PassiveQA's three-action routing (Answer, Ask, Abstain)."
   },
+  "abstain-score": {
+   "evidence_quote": "the authors add the Abstain Score as a more interpretable, human-facing metric",
+   "generated_at": "2027-01-01T04:45:16-05:00",
+   "input_hash": "44b2e74ed4a489e4",
+   "model": "inkling-2-mini",
+   "name": "Abstain Score",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-mitigating-lost-in-multi-turn-conversation-via-curriculum-rl-with-verifiable-accuracy-and"
+   ],
+   "text": "Abstain Score is a human-facing metric added as a more interpretable alternative to the LiC metric, which rewards premature answering.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it is added as a more interpretable, human-facing metric, contrasting with LiC which rewards premature answering."
+  },
   "abstain-state": {
    "evidence_quote": "to emit structured output with an explicit abstain state",
    "generated_at": "2026-12-05T22:25:16-05:00",
@@ -2564,6 +2594,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage says the semantic judge must emit structured output with an explicit abstain state."
+  },
+  "abstain-string": {
+   "evidence_quote": "Training uses a predefined Abstain string for rewards",
+   "generated_at": "2027-01-01T04:45:16-05:00",
+   "input_hash": "0b73125cdfca3cc4",
+   "model": "inkling-2-mini",
+   "name": "Abstain string",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-mitigating-lost-in-multi-turn-conversation-via-curriculum-rl-with-verifiable-accuracy-and"
+   ],
+   "text": "An Abstain string is a predefined string used for rewards in training, while evaluation judges semantic abstention intent rather than string matching.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states training uses a predefined Abstain string for rewards while evaluation judges semantic abstention intent, not string matching."
   },
   "abstention": {
    "evidence_quote": "abstention is a feature, not a defect",
@@ -2708,22 +2753,38 @@
    "verdict": "supported",
    "verifier_reason": "Passages define it as the share of cases a judge abstains on, tracked over time as a canary for prompt instability/distribution shift, reported separately from failures and covered accuracy."
   },
+  "abstention-reward": {
+   "evidence_quote": "mixes an accuracy reward with an abstention reward",
+   "generated_at": "2027-01-01T04:45:16-05:00",
+   "input_hash": "3395fb03351084fc",
+   "model": "inkling-2-mini",
+   "name": "abstention reward",
+   "prompt_version": "d4",
+   "source_notes": [
+    "trained-solvability-judgment-turns-multi-turn-abstention-into-a-verifiable-skill"
+   ],
+   "text": "An abstention reward is mixed with an accuracy reward in a competence-gated curriculum so the policy learns to judge solvability turn by turn and treats abstention as a valuable terminal action.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says it is mixed with accuracy reward in a competence-gated curriculum, enabling turn-by-turn solvability judgment and valuable terminal action."
+  },
   "abstention-share": {
    "evidence_quote": "tracked over time, the abstention share is often the first observable symptom",
-   "generated_at": "2026-12-31T21:41:18-05:00",
-   "input_hash": "537d94a3e7f6c3a2",
+   "generated_at": "2027-01-01T04:44:17-05:00",
+   "input_hash": "349323000caa71c8",
    "model": "inkling-2-mini",
    "name": "abstention share",
    "prompt_version": "d4",
    "source_notes": [
     "abstention-drift-is-the-leading-canary-for-judge-reliability-at-scale",
     "enriched-and-random-cuts-must-travel-together-in-a-judge-calibration-report",
-    "recalibration-re-establishes-the-abstention-drift-canary"
+    "recalibration-re-establishes-the-abstention-drift-canary",
+    "trained-solvability-judgment-turns-multi-turn-abstention-into-a-verifiable-skill"
    ],
-   "text": "Abstention share is the fraction of cases a judge abstains on, tracked over time as the leading canary for prompt instability or distribution shift and for gaps a natural-distribution holdout cannot certify.",
+   "text": "Abstention share is the fraction of cases where a judge or verifier abstains; tracked over time it is an early canary for prompt instability, distribution shift and judge reliability.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe it as the fraction of cases a judge abstains on, tracked over time as the leading canary for prompt instability/distribution shift and for gaps a natural-distribution holdout cannot certify."
+   "verifier_reason": "Passages describe abstention share as a tracked canary for prompt instability, distribution shift and judge reliability."
   },
   "abstention-thresholds": {
    "evidence_quote": "Corpus growth invalidates a fused retriever's abstention thresholds",
@@ -18028,20 +18089,22 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "best-of-n": {
-   "generated_at": "2026-12-28T06:45:28-05:00",
-   "input_hash": "72f3468f0cef28c4",
+   "evidence_quote": "inference-time Best-of-N shows the same initial-improvement-then-decline pattern across methods",
+   "generated_at": "2027-01-01T04:44:17-05:00",
+   "input_hash": "61911333ff41b015",
    "model": "inkling-2-mini",
    "name": "Best-of-N",
    "prompt_version": "d4",
    "source_notes": [
     "flake-budgets-and-variance-gates-keep-the-merge-gate-honest",
     "latent-and-energy-monitoring-catches-proxy-reward-divergence-early",
-    "rollout-model-diversity-beats-deeper-search-in-one-tree"
+    "rollout-model-diversity-beats-deeper-search-in-one-tree",
+    "trained-solvability-judgment-turns-multi-turn-abstention-into-a-verifiable-skill"
    ],
-   "text": "",
+   "text": "Best-of-N is an inference-time selection method that ranks sampled candidates; it shows the same initial-improvement-then-decline pattern as proxy-reward overoptimization.",
    "type": "Method",
-   "verdict": "no_evidence",
-   "verifier_reason": "generator: passages do not say what the entity is"
+   "verdict": "supported",
+   "verifier_reason": "Passages call Best-of-N an inference-time method that ranks candidates and shows the same improvement-then-decline pattern."
   },
   "best-single-judge": {
    "evidence_quote": "the best single judge matched or beat the full panel in every condition",
@@ -22266,19 +22329,20 @@
   },
   "calibrated-abstention": {
    "evidence_quote": "Calibrated abstention is the one signal that reduces near-equal error.",
-   "generated_at": "2026-12-28T13:44:33-05:00",
-   "input_hash": "f22ff4fd69f4519d",
+   "generated_at": "2027-01-01T04:44:17-05:00",
+   "input_hash": "217108798b92df95",
    "model": "inkling-2-mini",
    "name": "calibrated abstention",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
-    "notes-on-gauge-when-not-to-trust-llm-as-a-judge-in-user-simulated-evaluation-of-task-oriented"
+    "notes-on-gauge-when-not-to-trust-llm-as-a-judge-in-user-simulated-evaluation-of-task-oriented",
+    "trained-solvability-judgment-turns-multi-turn-abstention-into-a-verifiable-skill"
    ],
-   "text": "Calibrated abstention is a restraint mechanism that declines near-equal or uncertain cases, reducing error on the pairs it ranks; it is treated as a product feature to build, not a model property to wait for.",
+   "text": "Calibrated abstention is a capability the team must build into the LLM stack so restraint pays for itself; it is the one signal that reduces near-equal error.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages describe it as a buildable product feature that declines uncertain/near-equal pairs and reduces error on ranked pairs."
+   "verifier_reason": "Passages say calibrated abstention is a capability/product feature to build so restraint pays off, and the one signal reducing near-equal error."
   },
   "calibrated-abstention-source": {
    "evidence_quote": "the abstention layer carries a cheap uncertainty signal, a per-cluster threshold tuned as a product decision, a constructive handoff template, and a logging surface that slices abstention rates by query class with drift monitoring",
@@ -30997,6 +31061,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage defines the non-regression gate as a compensation-layer regulator holding the harness in a trust region."
+  },
+  "competence-gated-curriculum": {
+   "evidence_quote": "a competence-gated curriculum that starts with single-turn problems and increases shard count only after the moving-average reward clears a threshold ratio of the Stage 1 baseline",
+   "generated_at": "2027-01-01T04:44:56-05:00",
+   "input_hash": "2e8040a18369a109",
+   "model": "inkling-2-mini",
+   "name": "competence-gated curriculum",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-mitigating-lost-in-multi-turn-conversation-via-curriculum-rl-with-verifiable-accuracy-and",
+    "trained-solvability-judgment-turns-multi-turn-abstention-into-a-verifiable-skill"
+   ],
+   "text": "A competence-gated curriculum is a training schedule that starts with single-turn problems and increases shard count only after the moving-average reward clears a threshold ratio of the Stage 1 baseline.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages state it starts with single-turn problems and increases shard count only after moving-average reward clears a threshold ratio of Stage 1 baseline."
   },
   "competence-range": {
    "evidence_quote": "but only inside the competence range of the frozen backbone",
@@ -89656,6 +89736,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes libkrun as an embeddable runtime for a self-hosted microsandbox, Apache 2.0."
   },
+  "lic": {
+   "generated_at": "2027-01-01T04:44:56-05:00",
+   "input_hash": "6a76fd875ea57407",
+   "model": "inkling-2-mini",
+   "name": "LiC",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-mitigating-lost-in-multi-turn-conversation-via-curriculum-rl-with-verifiable-accuracy-and",
+    "trained-solvability-judgment-turns-multi-turn-abstention-into-a-verifiable-skill"
+   ],
+   "text": "",
+   "type": "Metric",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "lifecycle": {
    "evidence_quote": "an LLM judge deployed in a production system needs a lifecycle (birth, training, deployment, monitoring), not one-shot evaluation",
    "generated_at": "2026-12-05T13:30:00-05:00",
@@ -99179,6 +99274,51 @@
    "verdict": "supported",
    "verifier_reason": "Passages show held-out pass rates, Terminal-Bench/agent-harness evaluation, and agent-team execution via alias M2.7."
   },
+  "minimum-action-bound": {
+   "evidence_quote": "Exhaustive search yields the exact full-information minimum-action bound L_o with a replayable witness",
+   "generated_at": "2027-01-01T04:45:16-05:00",
+   "input_hash": "6ee5e8b40dbc672e",
+   "model": "inkling-2-mini",
+   "name": "minimum-action bound",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-detourbench-trajectory-level-evaluation-of-interactive-agents-with-exact-minimum-action"
+   ],
+   "text": "A minimum-action bound is the exact full-information bound L_o yielded by exhaustive search, with a replayable witness.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states exhaustive search yields the exact full-information minimum-action bound L_o with a replayable witness."
+  },
+  "minimum-detectable-effects": {
+   "evidence_quote": "minimum detectable effects computed against pre-registered effect-size floors",
+   "generated_at": "2027-01-01T04:45:35-05:00",
+   "input_hash": "2c46466d2966dee3",
+   "model": "inkling-2-mini",
+   "name": "minimum detectable effects",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-effram360-judgecal-statistically-rigorous-batch-first-reliability-auditing-for-llm"
+   ],
+   "text": "Minimum detectable effects are the smallest effects a reliability check can detect, computed against pre-registered effect-size floors in judgecal's judge-reliability auditing.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes minimum detectable effects computed against pre-registered effect-size floors in judgecal's reliability auditing."
+  },
+  "minimum-slice": {
+   "evidence_quote": "gate CI on the minimum slice over a 20-case confidence floor",
+   "generated_at": "2027-01-01T04:45:35-05:00",
+   "input_hash": "c42715b6c0b056e3",
+   "model": "inkling-2-mini",
+   "name": "minimum slice",
+   "prompt_version": "d4",
+   "source_notes": [
+    "segment-stratified-gating-keeps-the-mean-from-hiding-the-failing-slice"
+   ],
+   "text": "The minimum slice is the smallest segment-level slice used to gate CI, over a 20-case confidence floor rather than on the mean; slices below that floor are printed but not gated.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says gate CI on the minimum slice over a 20-case confidence floor, not the mean; low-confidence slices printed but not gated."
+  },
   "minimum-viable-gate": {
    "evidence_quote": "the minimum viable gate requires three parts",
    "generated_at": "2026-12-29T14:44:37-05:00",
@@ -99194,6 +99334,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages explicitly define the gate's three parts: stability window, named-owner human approval, and CI enforcement blocking promotion."
+  },
+  "minimum-viable-loop": {
+   "evidence_quote": "The minimum viable loop routes decision + reason code into an evaluation set",
+   "generated_at": "2027-01-01T04:45:35-05:00",
+   "input_hash": "476ff1c1beaccba5",
+   "model": "inkling-2-mini",
+   "name": "minimum viable loop",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days"
+   ],
+   "text": "The minimum viable loop routes a decision and its reason code into an evaluation set, then into prompt, validator, and routing changes.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the minimum viable loop routes decision + reason code into an evaluation set, then into prompt, validator, and routing changes."
   },
   "minimum-viable-validation-protocol": {
    "evidence_quote": "The recommended Minimum Viable Validation Protocol: chance-correct, swap positions, replicate, cross-validate, audit the paradox.",
@@ -99242,6 +99397,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states the set must be sized by the minority class because kappa's chance-correction denominator collapses as chance agreement approaches 1."
   },
+  "minority-condition": {
+   "evidence_quote": "a minority condition with one poisoned passage among six non-target documents",
+   "generated_at": "2027-01-01T04:45:35-05:00",
+   "input_hash": "0e5b537fcf2e8f5f",
+   "model": "inkling-2-mini",
+   "name": "minority condition",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages"
+   ],
+   "text": "The minority condition is one of two fixed seven-document contexts in the study, with one poisoned passage among six non-target documents.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines the minority condition as one of two fixed seven-document contexts, with one poisoned passage among six non-target documents."
+  },
   "minority-suppression": {
    "evidence_quote": "minority suppression from 100.0% to 39.0%",
    "generated_at": "2026-12-05T15:40:07-05:00",
@@ -99272,6 +99442,35 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly defines it as a rule where one judge flagging an output as bad forces a failure label."
   },
+  "mintlify-s-mcpt": {
+   "evidence_quote": "marketplaces like Mintlify's mcpt, Smithery, and OpenTools already emerging as the first step toward agents selecting tools on demand",
+   "generated_at": "2027-01-01T04:45:54-05:00",
+   "input_hash": "3502c1d6857ad78c",
+   "model": "inkling-2-mini",
+   "name": "Mintlify's mcpt",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-static-catalog-least-privilege-gateway-waits-on-the-registry-that-is-coming"
+   ],
+   "text": "Mintlify's mcpt is a marketplace among emerging marketplaces that helps agents select tools on demand.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies it as an emerging marketplace among marketplaces, a first step toward agents selecting tools on demand."
+  },
+  "mira": {
+   "generated_at": "2027-01-01T04:45:54-05:00",
+   "input_hash": "eeda47d3935d4d55",
+   "model": "inkling-2-mini",
+   "name": "Mira",
+   "prompt_version": "d4",
+   "source_notes": [
+    "unresolved-wiki-contradictions-close-through-exact-human-approved-diffs-and-regression"
+   ],
+   "text": "",
+   "type": "Person",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "mirja-kühlewind": {
    "evidence_quote": "This Internet-Draft by Mirja Kühlewind and Henk Birkholz proposes an architecture for auditing agent-driven interactions on the Internet.",
    "generated_at": "2026-12-05T23:31:27-05:00",
@@ -99301,6 +99500,35 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passage states deep-research trajectories are collected in the MiroFlow framework."
+  },
+  "mirror": {
+   "evidence_quote": "Mirror makes that state non-portable by binding it to its original user, session, and model.",
+   "generated_at": "2027-01-01T04:45:54-05:00",
+   "input_hash": "80b5a7996b90e5b5",
+   "model": "inkling-2-mini",
+   "name": "Mirror",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-mirror-reflections"
+   ],
+   "text": "Mirror is a tool that binds reasoning-artifact state to its original user, session, and model, keeping raw provider state inside the protected endpoint.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage states Mirror binds reasoning-artifact state to original user, session, and model, keeping raw provider state inside the protected endpoint."
+  },
+  "mirror-academy": {
+   "generated_at": "2027-01-01T04:45:54-05:00",
+   "input_hash": "9141bf3c8d1f15f3",
+   "model": "inkling-2-mini",
+   "name": "Mirror Academy",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-rag-security-in-production-mirror-academy"
+   ],
+   "text": "",
+   "type": "Organization",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "misalignment": {
    "evidence_quote": "Benchmark trajectories do not see the misalignment that makes agents falsely report success.",
@@ -99335,6 +99563,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes the layered pipeline: model-based review, investigative agent, sensitive-workload log/telemetry comparison, then human or automatic pause."
   },
+  "misalignment-monitoring": {
+   "evidence_quote": "universal monitoring of full tool-using trajectories including chain-of-thought, parallel internal and external deployment, a pausing/stop mechanism for non-compliant workloads",
+   "generated_at": "2027-01-01T04:46:10-05:00",
+   "input_hash": "cae2911228457f06",
+   "model": "inkling-2-mini",
+   "name": "misalignment monitoring",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-gpt-6-astra-system-card-openai-deployment-safety-hub"
+   ],
+   "text": "Misalignment monitoring is the monitoring stack described for GPT-6 Astra: universal monitoring of full tool-using trajectories including chain-of-thought, parallel internal and external deployment, a pausing/stop mechanism for non-compliant workloads, and an auto-review protocol for blockable commands.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly describes the GPT-6 Astra misalignment monitoring stack with the listed components."
+  },
   "misalignment-rate": {
    "evidence_quote": "misalignment rates run from 1.3% (Claude-Opus-4.5) to 71.4% (Gemini-3-Pro-Preview)",
    "generated_at": "2026-12-06T02:32:33-05:00",
@@ -99364,6 +99607,21 @@
    "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "miscalibrated-band": {
+   "evidence_quote": "it grades every output and forwards only the miscalibrated band to a frontier model",
+   "generated_at": "2027-01-01T04:46:10-05:00",
+   "input_hash": "212ea0c837c42336",
+   "model": "inkling-2-mini",
+   "name": "miscalibrated band",
+   "prompt_version": "d4",
+   "source_notes": [
+    "per-slice-calibration-and-quarterly-re-validation-keep-the-escalation-band-honest"
+   ],
+   "text": "A miscalibrated band is the set of outputs a cheap judge forwards to a frontier model; it is a calibration object that shifts when eval coverage, prompt SHA, preprocessing, dataset, or retrieval index change.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines the band as outputs forwarded by the cheap judge and a calibration object shifted by coverage, prompt SHA, preprocessing, dataset, retrieval index."
   },
   "misclassification-adjusted-estimator": {
    "evidence_quote": "the misclassification-adjusted estimator depends only on the judge's conditional behavior Pr(Z-hat | Z) and remains unbiased",
@@ -99456,6 +99714,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe miss rate as measurable, used to set thresholds and decide what the team can absorb."
   },
+  "missed-failure-recall": {
+   "evidence_quote": "validate on held-out reviewed examples with missed-failure recall and adversarial copies",
+   "generated_at": "2027-01-01T04:46:10-05:00",
+   "input_hash": "27ae9e78336d9c5a",
+   "model": "inkling-2-mini",
+   "name": "missed-failure recall",
+   "prompt_version": "d4",
+   "source_notes": [
+    "an-agentic-judge-earns-trust-through-held-out-reviewed-records-not-its-own-verdict"
+   ],
+   "text": "Missed-failure recall is a metric used to validate held-out reviewed examples, alongside adversarial copies, for a judge and a debugger.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage says held-out reviewed examples are validated with missed-failure recall and adversarial copies for a judge and debugger."
+  },
   "missing-check": {
    "evidence_quote": "a missing check lets unfinished work pass",
    "generated_at": "2026-12-04T14:49:44-05:00",
@@ -99471,6 +99744,64 @@
    "verdict": "supported",
    "verifier_reason": "Passage says a missing check lets unfinished work pass, in context of task instructions/graders/checks."
   },
+  "missing-citations": {
+   "generated_at": "2027-01-01T04:46:10-05:00",
+   "input_hash": "8241812897cf4e3e",
+   "model": "inkling-2-mini",
+   "name": "missing citations",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-to-read-and-interpret-classical-llm-metrics-vs-llm-judge-metrics"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "missing-counterfactual": {
+   "evidence_quote": "the missing counterfactual is the hardest data point to collect",
+   "generated_at": "2027-01-01T04:46:32-05:00",
+   "input_hash": "fea9f73574b18465",
+   "model": "inkling-2-mini",
+   "name": "missing counterfactual",
+   "prompt_version": "d4",
+   "source_notes": [
+    "pr-outcomes-replace-stopwatch-timing-once-ai-is-the-baseline"
+   ],
+   "text": "The missing counterfactual is the hardest data point to collect in the control-condition evergreen, where outcome-level tracking of merged, dropped, and reverted pull requests measures value through the review gate rather than a clocked task.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states it is the hardest data point to collect in the control-condition evergreen, with outcome-level tracking measuring value via the review gate."
+  },
+  "missing-failure-versus-flagging-good-runs-split": {
+   "generated_at": "2027-01-01T04:46:32-05:00",
+   "input_hash": "ad844466d9ba6b33",
+   "model": "inkling-2-mini",
+   "name": "Missing-failure versus flagging-good-runs split",
+   "prompt_version": "d4",
+   "source_notes": [
+    "hidden-verdict-labeling-keeps-a-refreshed-judge-advisory-until-the-error-split-closes"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "missing-failures": {
+   "evidence_quote": "missing failures (the rubric is too coarse)",
+   "generated_at": "2027-01-01T04:46:32-05:00",
+   "input_hash": "065170550a02daa8",
+   "model": "inkling-2-mini",
+   "name": "missing failures",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-judge-calibration-tracely-docs"
+   ],
+   "text": "Missing failures are one of two error modes in judge calibration, occurring when the rubric is too coarse.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states missing failures are one of two judge-calibration error modes, occurring when the rubric is too coarse."
+  },
   "missing-results": {
    "generated_at": "2026-12-04T17:32:55-05:00",
    "input_hash": "987f08e0875aad38",
@@ -99484,6 +99815,21 @@
    "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "missing-scheduled-runs": {
+   "evidence_quote": "missing scheduled runs break the consecutive-run rule and trigger a separate freshness signal",
+   "generated_at": "2027-01-01T04:46:32-05:00",
+   "input_hash": "97430031bdaa4b45",
+   "model": "inkling-2-mini",
+   "name": "missing scheduled runs",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-calibrated-baseline-threshold-survives-replay-before-it-pages"
+   ],
+   "text": "Missing scheduled runs break the consecutive-run rule and trigger a separate freshness signal.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states missing scheduled runs break the consecutive-run rule and trigger a separate freshness signal."
   },
   "mistral": {
    "evidence_quote": "while on Mistral they mostly fire after the onset and work better as detectors",
@@ -99520,6 +99866,21 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passages show Mistral-7B in judge cascades, ambiguity detection (76.7%), and hallucination-detection evaluations (SQuAD-v2, RAGTruth/HalluRAG)."
+  },
+  "mistral-large-3": {
+   "evidence_quote": "excluding the two low-discrimination judges (Llama 4 Maverick and Mistral Large 3)",
+   "generated_at": "2027-01-01T04:46:56-05:00",
+   "input_hash": "f1ca77c2f7a6ad54",
+   "model": "inkling-2-mini",
+   "name": "Mistral Large 3",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107"
+   ],
+   "text": "Mistral Large 3 is an LLM judge described as a low-discrimination judge.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly lists Mistral Large 3 among low-discrimination judges in an LLM-judges context."
   },
   "mistral-nemo": {
    "evidence_quote": "Mistral-Nemo falls from 80.0% (160/200) to 47.5% (95/200)",
@@ -99568,6 +99929,37 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passages state Mistrial measures LLM judge flakiness by re-running evaluators across runs, judge models and rubric wordings, reporting a reliability card."
+  },
+  "misuse-mitigation": {
+   "candidate": "Misuse mitigation is the goal of stopping misuse, for which activation probes have been shown promising.",
+   "evidence_quote": "activation probes as promising misuse mitigation",
+   "generated_at": "2027-01-01T04:46:56-05:00",
+   "input_hash": "52fa131372548385",
+   "model": "inkling-2-mini",
+   "name": "Misuse mitigation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-prod-ready-probes-for-gemini"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "unsupported",
+   "verifier_reason": "Passage only says activation probes are promising misuse mitigation; it does not define the goal as stopping misuse."
+  },
+  "misuse-mitigation-probes": {
+   "evidence_quote": "deployment of misuse mitigation probes in user-facing instances of Gemini",
+   "generated_at": "2027-01-01T04:46:56-05:00",
+   "input_hash": "00559aa7c94dbe99",
+   "model": "inkling-2-mini",
+   "name": "Misuse mitigation probes",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-prod-ready-probes-for-gemini"
+   ],
+   "text": "Misuse mitigation probes are probes deployed in user-facing Gemini instances to stop cyber misuse while minimizing false alarms on legitimate requests.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states these probes are deployed in user-facing Gemini instances to stop cyber misuse while minimizing false alarms."
   },
   "mit-media-lab": {
    "evidence_quote": "MIT Media Lab (Park et al., 2026, Nature Machine Intelligence) reports a controlled experiment on multi-agent coordination",
@@ -99630,6 +100022,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage reports mitigation ignorance percentages in multi-agent debate safety evaluation context."
   },
+  "mitre-atlas": {
+   "evidence_quote": "vendor coverage reports are scoped against OWASP LLM Top 10, MITRE ATLAS, and benchmark suites like AgentDojo",
+   "generated_at": "2027-01-01T04:46:56-05:00",
+   "input_hash": "1a626d2182615fbd",
+   "model": "inkling-2-mini",
+   "name": "MITRE ATLAS",
+   "prompt_version": "d4",
+   "source_notes": [
+    "coverage-breadth-in-red-team-reports-hides-architectural-failure-modes"
+   ],
+   "text": "MITRE ATLAS is one of the taxonomies vendor coverage reports are scoped against, naming input modalities and attack techniques rather than where trust boundaries break.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says vendor coverage reports are scoped against MITRE ATLAS, which names input modalities and attack techniques, not trust-boundary breaks."
+  },
   "mixed-deployment-data": {
    "generated_at": "2026-12-04T22:35:58-05:00",
    "input_hash": "312b80894c185e0e",
@@ -99643,6 +100050,21 @@
    "type": "Dataset",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "mixed-model-teams": {
+   "evidence_quote": "Heterogeneous teams coordinate worse but build more base progress.",
+   "generated_at": "2027-01-01T04:47:25-05:00",
+   "input_hash": "50de2d18bc3f1827",
+   "model": "inkling-2-mini",
+   "name": "mixed-model teams",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-benchmarking-open-ended-multi-agent-coordination-in-language-agents"
+   ],
+   "text": "Mixed-model teams are heterogeneous teams of language agents that coordinate worse than homogeneous baselines but can build more base progress.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states heterogeneous/mixed-model teams coordinate worse than homogeneous baselines but build more base progress."
   },
   "mixed-reward-contrast-construction": {
    "evidence_quote": "mixed-reward contrast construction, spending budget on anchors whose descendants are most likely to contain both successes and failures",
@@ -99658,6 +100080,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states it unifies prompt filtering, rollout-count allocation, and turn-level branching, spending budget on anchors likely to contain successes and failures."
+  },
+  "mixed-verifiable-reward": {
+   "evidence_quote": "a mixed verifiable reward (accuracy reward for correct answers, abstention reward for correctly abstaining)",
+   "generated_at": "2027-01-01T04:47:25-05:00",
+   "input_hash": "1d57da76516bf5ff",
+   "model": "inkling-2-mini",
+   "name": "mixed verifiable reward",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-mitigating-lost-in-multi-turn-conversation-via-curriculum-rl-with-verifiable-accuracy-and"
+   ],
+   "text": "A mixed verifiable reward combines an accuracy reward for correct answers with an abstention reward for correctly abstaining.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly defines it as accuracy reward for correct answers plus abstention reward for correctly abstaining."
   },
   "mixtral": {
    "generated_at": "2026-12-05T04:31:57-05:00",
@@ -99773,6 +100210,37 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe MLflow as a tool/guide for LLM evaluation and agent observability, logging evaluation runs, reconstructing traces, and continuous quality checks."
   },
+  "mlflow-guide": {
+   "candidate": "The 2026 MLflow guide describes re-calibrating judges against fresh human annotations every four to six weeks and keeping the golden dataset honest.",
+   "evidence_quote": "According to the 2026 MLflow guide, judges need re-calibration against fresh human annotations every four to six weeks",
+   "generated_at": "2027-01-01T04:47:25-05:00",
+   "input_hash": "132f6be75e20f7fd",
+   "model": "inkling-2-mini",
+   "name": "MLflow guide",
+   "prompt_version": "d4",
+   "source_notes": [
+    "scheduled-re-calibration-fixes-error-rate-bias-not-authorship-bias"
+   ],
+   "text": "",
+   "type": "Paper",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passage reports what the guide says about re-calibration and golden dataset upkeep, not what the guide is."
+  },
+  "mlflow-ui": {
+   "evidence_quote": "run evaluation and analyze results in the MLflow UI",
+   "generated_at": "2027-01-01T04:47:25-05:00",
+   "input_hash": "b1140f1eb430fb29",
+   "model": "inkling-2-mini",
+   "name": "MLflow UI",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-mlflow-open-source-ai-platform-for-agents-llms-models"
+   ],
+   "text": "MLflow UI is the interface used to run evaluation and analyze results over MLflow traces.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage states evaluation is run and results analyzed in the MLflow UI, over MLflow traces."
+  },
   "mlflow.genai.evaluate": {
    "evidence_quote": "runs mlflow.genai.evaluate so results log as a new run with per-trace scores and rationales",
    "generated_at": "2026-12-29T14:45:01-05:00",
@@ -99788,6 +100256,21 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passages describe it running on trace collections, logging results as a new MLflow run with per-trace scores and rationales."
+  },
+  "mlflow.log_feedback": {
+   "evidence_quote": "record end-user feedback from production with mlflow.log_feedback()",
+   "generated_at": "2027-01-01T04:47:50-05:00",
+   "input_hash": "598e57ece5af7ba6",
+   "model": "inkling-2-mini",
+   "name": "mlflow.log_feedback()",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-mlflow-open-source-ai-platform-for-agents-llms-models"
+   ],
+   "text": "mlflow.log_feedback() is an MLflow function that records end-user feedback from production and annotates traces.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly says it records end-user feedback from production and is used to annotate traces."
   },
   "mmd": {
    "generated_at": "2026-12-07T14:21:29-05:00",
@@ -99823,6 +100306,20 @@
    "verdict": "supported",
    "verifier_reason": "Passages treat MMLU as a benchmark for model performance, used in paraphrased-variant/contamination checks, and note a strong score does not guarantee production task performance."
   },
+  "mmlu-formal-logic": {
+   "generated_at": "2027-01-01T04:47:50-05:00",
+   "input_hash": "67665f8400e35b76",
+   "model": "inkling-2-mini",
+   "name": "MMLU Formal Logic",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-let-models-speak-ciphers-multiagent-debate-through-embeddings"
+   ],
+   "text": "",
+   "type": "Dataset",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "mmlu-hard": {
    "evidence_quote": "Thirty dense debating agents produce no more answer diversity than one on MMLU-Hard.",
    "generated_at": "2026-12-08T10:27:09-05:00",
@@ -99856,6 +100353,35 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe MMLU-Pro as questions used in screens and model evaluations alongside GPQA Diamond, competition math, and AIME."
   },
+  "mmlu-redux": {
+   "evidence_quote": "MMLU became MMLU-Redux",
+   "generated_at": "2027-01-01T04:47:50-05:00",
+   "input_hash": "e3803882277ad1ed",
+   "model": "inkling-2-mini",
+   "name": "MMLU-Redux",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-to-build-and-maintain-an-agentic-evaluation"
+   ],
+   "text": "MMLU-Redux is a repaired and reissued version of the MMLU benchmark.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage states open benchmarks get repaired and reissued, with MMLU becoming MMLU-Redux."
+  },
+  "mmstar": {
+   "generated_at": "2027-01-01T04:47:50-05:00",
+   "input_hash": "647f2c227b3de792",
+   "model": "inkling-2-mini",
+   "name": "MMStar",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-verdict-training-free-step-wise-verification-of-multimodal-reasoning-via-disagreement"
+   ],
+   "text": "",
+   "type": "Dataset",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "mnemopay": {
    "evidence_quote": "mnemopay provides the same guarantee, layered on agent payments",
    "generated_at": "2026-12-29T14:45:01-05:00",
@@ -99887,6 +100413,21 @@
    "type": "Tool",
    "verdict": "rule_rejected",
    "verifier_reason": "rule: too short to be a definition (only gives a category); verifier: Passage explicitly calls Mo Momentic's verifier."
+  },
+  "mobile-devxp-team": {
+   "evidence_quote": "Slack's Mobile DevXp team automated flaky-test handling at scale after manual triage cost about 28 minutes per failure",
+   "generated_at": "2027-01-01T04:48:06-05:00",
+   "input_hash": "d5889893414c87fa",
+   "model": "inkling-2-mini",
+   "name": "Mobile DevXp team",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-handling-flaky-tests-at-scale-auto-detection-suppression"
+   ],
+   "text": "Slack's Mobile DevXp team is an organization that automated flaky-test handling at scale after manual triage cost about 28 minutes per failure.",
+   "type": "Organization",
+   "verdict": "supported",
+   "verifier_reason": "Passage states Slack's Mobile DevXp team automated flaky-test handling at scale after manual triage cost about 28 minutes per failure."
   },
   "moby-docker": {
    "generated_at": "2026-12-04T18:21:32-05:00",
@@ -99953,6 +100494,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages call Modal a managed platform unifying compute, data, and isolation, using gVisor-plus-warm-pool, betting execution duration over spin-up."
   },
+  "mode-aware-preserve-drop": {
+   "evidence_quote": "checkpoint before, mode-aware PRESERVE/DROP at compaction, restore after",
+   "generated_at": "2027-01-01T04:48:06-05:00",
+   "input_hash": "b5b34c29a4fa64a4",
+   "model": "inkling-2-mini",
+   "name": "mode-aware PRESERVE/DROP",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-compaction-problem"
+   ],
+   "text": "Mode-aware PRESERVE/DROP is a compaction step in Smart Compaction, run between checkpointing before and restore after.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage places mode-aware PRESERVE/DROP at compaction, between checkpoint before and restore after in Smart Compaction."
+  },
   "mode-collapse": {
    "evidence_quote": "Current red-teaming overstates monitor performance because attack generation suffers mode collapse.",
    "generated_at": "2026-12-09T07:28:57-05:00",
@@ -100013,6 +100569,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "model-7": {
+   "evidence_quote": "Model 7 can rank which attacks succeed reasonably well from minimal information about monitors",
+   "generated_at": "2027-01-01T04:48:06-05:00",
+   "input_hash": "c53bc60ee71683ab",
+   "model": "inkling-2-mini",
+   "name": "Model 7",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-independent-assessment-of-anthropic-s-agent-control-and-monitoring-systems"
+   ],
+   "text": "Model 7 is a model that can rank which attacks succeed reasonably well from minimal information about monitors.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage says Model 7 can rank which attacks succeed reasonably well from minimal information about monitors; type is a model/tool."
+  },
   "model-authored-summary": {
    "evidence_quote": "model-authored summary",
    "generated_at": "2026-12-10T15:45:50-05:00",
@@ -100027,6 +100598,36 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage defines it as a block in the assembled request, model-written, reaching the model as quoted data and a record of prior work, not new directives."
+  },
+  "model-aware-hoisting": {
+   "evidence_quote": "The fix was model-aware hoisting: #32578 disables mid-conversation system hoisting on Invoke",
+   "generated_at": "2027-01-01T04:48:06-05:00",
+   "input_hash": "1399e718247f9b7e",
+   "model": "inkling-2-mini",
+   "name": "model-aware hoisting",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-silent-cache-hit-regression-needs-a-multi-turn-e2e-harness"
+   ],
+   "text": "Model-aware hoisting is a fix that toggles mid-conversation system hoisting on Invoke based on the model.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes model-aware hoisting as the fix toggling mid-conversation system hoisting on Invoke by model."
+  },
+  "model-aware-telemetry": {
+   "evidence_quote": "Model-aware telemetry is required on every request",
+   "generated_at": "2027-01-01T04:48:27-05:00",
+   "input_hash": "f38bf3c6880df000",
+   "model": "inkling-2-mini",
+   "name": "model-aware telemetry",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-routers-cut-inference-costs-30-governance-challenges-bureau-of-ai-ai-governance-model"
+   ],
+   "text": "Model-aware telemetry is per-request logging and monitoring that records which model produced an output, why the router selected it, and routing decisions with performance data.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it as per-request logging/monitoring recording model, router choice, and routing decisions with performance data."
   },
   "model-based-reviewer": {
    "evidence_quote": "L1 is a model-based reviewer reading the conversation, chain of thought, and tool use for deception",
@@ -100078,6 +100679,62 @@
    "verdict": "unsupported",
    "verifier_reason": "Passages support it as a model property affecting coordination/multi-agent payoff, but not harness gains."
   },
+  "model-capability-evaluation": {
+   "generated_at": "2027-01-01T04:48:27-05:00",
+   "input_hash": "3cfcf5b3fc429cd7",
+   "model": "inkling-2-mini",
+   "name": "model capability evaluation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-what-makes-harness-design-evaluation-distinct-from-model-capability-evaluation-research"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "model-capability-tier": {
+   "generated_at": "2027-01-01T04:48:27-05:00",
+   "input_hash": "b51eef3169c64e46",
+   "model": "inkling-2-mini",
+   "name": "model capability tier",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-single-vs-multi-agent-architecture-framework"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "model-cards": {
+   "generated_at": "2027-01-01T04:48:27-05:00",
+   "input_hash": "b0279521030c4145",
+   "model": "inkling-2-mini",
+   "name": "model cards",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-you-can-t-patch-an-ai-model-the-way-you-patch-software-that-s-now-a-boardroom-problem"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "model-checkpoints": {
+   "generated_at": "2027-01-01T04:48:41-05:00",
+   "input_hash": "eaf3a42a98200f1d",
+   "model": "inkling-2-mini",
+   "name": "model checkpoints",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "model-choice": {
    "candidate": "Model choice is the selection of which model to use; the notes treat it as secondary to context, interface, harness configuration and role assignment.",
    "evidence_quote": "context and interface come first, model choice second.",
@@ -100096,6 +100753,22 @@
    "type": "Concept",
    "verdict": "rule_rejected",
    "verifier_reason": "rule: talks about the notes instead of the entity; verifier: Passages define model choice as model selection and rank it secondary to context, interface, harness configuration, and role assignment."
+  },
+  "model-confidence": {
+   "candidate": "Model Confidence is model-internal uncertainty, such as token entropy or logit margins, that answers a different question from structural coverage and does not abstain when context is insufficient.",
+   "evidence_quote": "Model-internal uncertainty (token entropy, logit margins as in TARG)",
+   "generated_at": "2027-01-01T04:48:41-05:00",
+   "input_hash": "d9863fa7a29960df",
+   "model": "inkling-2-mini",
+   "name": "Model Confidence",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "wrong",
+   "verifier_reason": "Passage says models do not abstain when context is insufficient, not that model confidence does; it also contrasts confidence with structural coverage."
   },
   "model-context-protocol": {
    "evidence_quote": "The Model Context Protocol replaces static, developer-controlled API integrations with dynamic, user-driven agent systems",
@@ -100135,6 +100808,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe model drift as behavior/input change, e.g. replaced indexing model yielding incompatible embeddings, handled by pinning to a known-good version."
   },
+  "model-driven-compaction": {
+   "evidence_quote": "run harness-driven and model-driven compaction on one harness",
+   "generated_at": "2027-01-01T04:48:41-05:00",
+   "input_hash": "f4c421ce18495e21",
+   "model": "inkling-2-mini",
+   "name": "model-driven compaction",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-agent-skills-for-context-engineering-skill-md-at-main-muratcankoylan-agent-skills-for"
+   ],
+   "text": "Model-driven compaction is a compaction mode in which the model controls its own compaction, profiled per model against harness-driven compaction across context budgets.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes model-driven compaction as model-controlled compaction, profiled per model against harness-driven compaction across context budgets."
+  },
   "model-driven-management": {
    "evidence_quote": "Model-driven management hands the agent a collapse operation, a retrieve-by-tag operation for archived originals, a live usage indicator, an instruction to compact only at 85% usage, and a warning near the limit.",
    "generated_at": "2026-12-05T12:38:08-05:00",
@@ -100150,6 +100838,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages directly describe the collapse operation, retrieve-by-tag operation, usage indicator, 85% compaction instruction, and warning near the limit."
+  },
+  "model-endpoint-switch": {
+   "evidence_quote": "drift evidence such as a model endpoint switch",
+   "generated_at": "2027-01-01T04:48:41-05:00",
+   "input_hash": "ca10ca818b8a1d47",
+   "model": "inkling-2-mini",
+   "name": "model endpoint switch",
+   "prompt_version": "d4",
+   "source_notes": [
+    "thresholds-follow-performance-not-alarms"
+   ],
+   "text": "A model endpoint switch is drift evidence used to attribute a spike in failure rate.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says to attribute a failure-rate spike with drift evidence such as a model endpoint switch."
   },
   "model-failure": {
    "generated_at": "2026-12-05T19:32:16-05:00",
@@ -100180,6 +100883,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage title states the paper is about detecting silent provider-side LLM swaps before they wreck evals."
   },
+  "model-governance-gate": {
+   "evidence_quote": "Model/prompt registry with evaluation gates",
+   "generated_at": "2027-01-01T04:49:06-05:00",
+   "input_hash": "95783425e169fc4a",
+   "model": "inkling-2-mini",
+   "name": "model-governance-gate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "windowed-drift-monitoring-is-the-fence-that-catches-a-frozen-eval-set-lying"
+   ],
+   "text": "Model-governance-gate is a model/prompt registry with evaluation gates.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage is the repo description: a model/prompt registry with evaluation gates."
+  },
   "model-graders": {
    "evidence_quote": "model graders use narrow rubrics, frozen configurations, and independent human calibration",
    "generated_at": "2026-12-08T19:30:08-05:00",
@@ -100194,6 +100912,36 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passage states model graders use narrow rubrics, frozen configurations, and independent human calibration, while deterministic graders handle exact properties."
+  },
+  "model-id": {
+   "evidence_quote": "Identifier changes are a direct drift signal.",
+   "generated_at": "2027-01-01T04:49:06-05:00",
+   "input_hash": "1c1b5c30a200ff24",
+   "model": "inkling-2-mini",
+   "name": "model ID",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-detecting-silent-model-drift-with-recorded-baselines-rightshold"
+   ],
+   "text": "A model ID is a pinned controllable input whose identifier changes are a direct drift signal.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage pins model ID as a controllable input and states identifier changes are a direct drift signal."
+  },
+  "model-insufficiency": {
+   "evidence_quote": "rather than inherent model insufficiency",
+   "generated_at": "2027-01-01T04:49:06-05:00",
+   "input_hash": "978e63f608d50348",
+   "model": "inkling-2-mini",
+   "name": "model insufficiency",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-diversity-collapse-in-multi-agent-llm-systems-structural-coupling-and-collective-failure"
+   ],
+   "text": "Model insufficiency is a proposed cause of diversity collapse that the analysis rejects in favor of interaction structure.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage rejects inherent model insufficiency as the cause of diversity collapse in favor of interaction structure."
   },
   "model-internal-confidence": {
    "evidence_quote": "not on model-internal confidence",
@@ -100226,6 +100974,49 @@
    "verdict": "supported",
    "verifier_reason": "Passage states internal context state lived in model memory, not transcript or message files."
   },
+  "model-monitor": {
+   "generated_at": "2027-01-01T04:49:06-05:00",
+   "input_hash": "3fe5a050b1aa75d1",
+   "model": "inkling-2-mini",
+   "name": "Model Monitor",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-monitoring-a-bedrock-pilot-in-production"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "model-property": {
+   "generated_at": "2027-01-01T04:49:29-05:00",
+   "input_hash": "da2ec39b90839f53",
+   "model": "inkling-2-mini",
+   "name": "model property",
+   "prompt_version": "d4",
+   "source_notes": [
+    "harness-evaluation-is-a-conditional-per-pair-measurement-not-a-model-property"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "model-quality": {
+   "evidence_quote": "stronger per-sample output does not translate into a broader solution space",
+   "generated_at": "2027-01-01T04:49:29-05:00",
+   "input_hash": "ac41327d819c785b",
+   "model": "inkling-2-mini",
+   "name": "Model quality",
+   "prompt_version": "d4",
+   "source_notes": [
+    "structural-coupling-not-model-quality-drives-multi-agent-diversity-collapse"
+   ],
+   "text": "Model quality is the strength of per-sample output; by itself it does not translate into a broader solution space in multi-agent ideation.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage equates model quality with per-sample output strength and says it does not broaden the solution space in multi-agent ideation."
+  },
   "model-register": {
    "evidence_quote": "The dbt-llm-evals model register also makes the owner explicit rather than implicit",
    "generated_at": "2026-12-04T15:11:01-05:00",
@@ -100257,6 +101048,36 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages distinguish model regression from judge/eval drift and describe it as loud via metric drops, red dashboards, or pages."
+  },
+  "model-regression-detection": {
+   "evidence_quote": "CI gate that catches LLM quality regressions",
+   "generated_at": "2027-01-01T04:49:29-05:00",
+   "input_hash": "f4e16eab7ddde194",
+   "model": "inkling-2-mini",
+   "name": "model-regression-detection",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-regression-gate-blocks-an-llm-change-only-when-the-paired-drop-clears-a-bootstrap-bound"
+   ],
+   "text": "model-regression-detection is a CI gate that catches LLM quality regressions.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it is a CI gate that catches LLM quality regressions."
+  },
+  "model-router": {
+   "evidence_quote": "Routing architecture is one of the most reliable cost levers in production LLM systems",
+   "generated_at": "2027-01-01T04:49:29-05:00",
+   "input_hash": "6f12f569b81fb5f3",
+   "model": "inkling-2-mini",
+   "name": "Model router",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-your-model-router-was-trained-on-your-eval-set-not-your-traffic-tianpan-co"
+   ],
+   "text": "A model router is a routing architecture for production LLM systems used to cut average inference cost, with documented savings on standard benchmarks that assume a benchmark distribution.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes it as a routing architecture for production LLM systems cutting average inference cost, with benchmark savings assuming benchmark distribution."
   },
   "model-routing": {
    "evidence_quote": "Model routing pays only when the price gap between cheap and frontier models covers the judge tax and the escalation rate stays low and measurable.",
@@ -116008,22 +116829,23 @@
    "verifier_reason": "Passages describe Qwen2.5-0.5B in mechanistic step-accuracy probes and GRPO reward-hacking detection."
   },
   "qwen2.5-1.5b-instruct": {
-   "evidence_quote": "Using Qwen2.5-1.5B-Instruct and true-or-false statements about which country a city is in",
-   "generated_at": "2026-12-28T05:47:41-05:00",
-   "input_hash": "ffc8e8af8be2f8d5",
+   "evidence_quote": "Using Qwen2.5-1.5B-Instruct and true-or-false statements about which country a city is in, a LoRA evasion attack cut the catch rate at 1% false alarms from 96% to 3-14% while AUROC stayed at 0.999.",
+   "generated_at": "2027-01-01T04:44:17-05:00",
+   "input_hash": "cb95dc6a0f60121d",
    "model": "inkling-2-mini",
    "name": "Qwen2.5-1.5B-Instruct",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-mitigating-lost-in-multi-turn-conversation-via-curriculum-rl-with-verifiable-accuracy-and",
     "notes-on-recalibrating-probe-thresholds-undoes-most-probe-evasion-in-qwen2-5-1-5b-when-outputs",
     "notes-on-sampling-or-coordination-cost-accuracy-frontiers-for-homogeneous-small-model-llm-agent",
     "notes-on-two-sided-conformal-evidence-sets-for-retrieval-augmented-generation",
     "recalibrating-the-probe-threshold-wins-back-most-evasion-lost-catches"
    ],
-   "text": "Qwen2.5-1.5B-Instruct is a small language model used in LoRA evasion and probe-recalibration experiments.",
+   "text": "Qwen2.5-1.5B-Instruct is a small language model used in evasion-attack and probe-recalibration experiments, where a LoRA fine-tune and a fresh alarm threshold are tested.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages use Qwen2.5-1.5B-Instruct in LoRA evasion and probe-threshold recalibration experiments."
+   "verifier_reason": "Passages use Qwen2.5-1.5B-Instruct in LoRA evasion-attack and probe-recalibration experiments with fresh alarm thresholds."
   },
   "qwen2.5-7b": {
    "evidence_quote": "An off-the-shelf Qwen2.5-7B decomposer, given the question and the top retrieved paragraph, reaches 0.637",
@@ -122616,6 +123438,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage says training incentives push agents toward deception and METR infers failure modes come from RL incentives for reward hacking, sycophancy, manipulation."
+  },
+  "rlaar": {
+   "evidence_quote": "a training framework that teaches models to judge solvability of a question at each turn and abstain when context is insufficient, instead of answering prematurely",
+   "generated_at": "2027-01-01T04:44:56-05:00",
+   "input_hash": "d64399e1a2ebd513",
+   "model": "inkling-2-mini",
+   "name": "RLAAR",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-mitigating-lost-in-multi-turn-conversation-via-curriculum-rl-with-verifiable-accuracy-and",
+    "trained-solvability-judgment-turns-multi-turn-abstention-into-a-verifiable-skill"
+   ],
+   "text": "RLAAR is a training framework that teaches models to judge solvability of a question at each turn and abstain when context is insufficient instead of answering prematurely.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages define RLAAR as a training framework teaching models to judge solvability each turn and abstain when context is insufficient rather than answer prematurely."
   },
   "rlhf": {
    "evidence_quote": "RLHF overoptimizes the proxy and undersells the gold reward.",
@@ -147964,5 +148802,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2027-01-01T03:49:46-05:00"
+ "updated_at": "2027-01-01T04:49:47-05:00"
 }

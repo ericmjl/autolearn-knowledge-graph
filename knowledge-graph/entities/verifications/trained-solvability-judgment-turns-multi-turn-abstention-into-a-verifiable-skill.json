@@ -1,0 +1,70 @@
+{
+ "note": "trained-solvability-judgment-turns-multi-turn-abstention-into-a-verifiable-skill",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1132,
+ "completion_tokens": 937,
+ "reasoning_tokens": 650,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.8,
+ "completion_tokens_all": 937,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "RLAAR",
+   "relation": "uses",
+   "target": "competence-gated curriculum",
+   "verdict": "supported",
+   "reason": "RLAAR source includes a competence-gated curriculum mixing rewards."
+  },
+  {
+   "id": 1,
+   "source": "competence-gated curriculum",
+   "relation": "depends_on",
+   "target": "Stage 1 baseline",
+   "verdict": "supported",
+   "reason": "Curriculum gates shard count relative to Stage 1 baseline threshold ratio."
+  },
+  {
+   "id": 2,
+   "source": "RLAAR",
+   "relation": "uses",
+   "target": "abstention reward",
+   "verdict": "supported",
+   "reason": "RLAAR curriculum mixes accuracy reward with abstention reward."
+  },
+  {
+   "id": 3,
+   "source": "abstention reward",
+   "relation": "part_of",
+   "target": "competence-gated curriculum",
+   "verdict": "supported",
+   "reason": "Abstention reward is mixed into the competence-gated curriculum."
+  },
+  {
+   "id": 4,
+   "source": "structured abstention rationales",
+   "relation": "part_of",
+   "target": "protocol layer",
+   "verdict": "wrong_direction",
+   "reason": "Quote says protocol layer comes from structured abstention rationales."
+  },
+  {
+   "id": 5,
+   "source": "4B model",
+   "relation": "part_of",
+   "target": "multi-turn verifier",
+   "verdict": "supported",
+   "reason": "One 4B model plays a forward role in the multi-turn verifier."
+  },
+  {
+   "id": 6,
+   "source": "abstention share",
+   "relation": "depends_on",
+   "target": "multi-turn verifier",
+   "verdict": "supported",
+   "reason": "Abstention share is used as a canary on a multi-turn verifier."
+  }
+ ]
+}

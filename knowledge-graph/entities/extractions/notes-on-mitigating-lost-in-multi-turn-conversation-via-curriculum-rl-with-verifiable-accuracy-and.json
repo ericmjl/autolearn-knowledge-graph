@@ -1,0 +1,140 @@
+{
+ "note": "notes-on-mitigating-lost-in-multi-turn-conversation-via-curriculum-rl-with-verifiable-accuracy-and",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "eefbbbb2208993df",
+ "extracted_at": "2027-01-01T04:10:05-05:00",
+ "prompt_tokens": 1984,
+ "completion_tokens": 5316,
+ "reasoning_tokens": 4102,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 86.6,
+ "completion_tokens_all": 5316,
+ "entities": [
+  {
+   "name": "RLAAR",
+   "type": "Method",
+   "quote": "The authors propose Curriculum RL with Verifiable Accuracy and Abstention Rewards (RLAAR), a training framework that teaches models to judge solvability of a question at each turn"
+  },
+  {
+   "name": "on-policy multi-turn rollouts",
+   "type": "Method",
+   "quote": "RLAAR uses on-policy multi-turn rollouts, not static trajectories."
+  },
+  {
+   "name": "mixed verifiable reward",
+   "type": "Method",
+   "quote": "a mixed verifiable reward (accuracy reward for correct answers, abstention reward for correctly abstaining)"
+  },
+  {
+   "name": "competence-gated curriculum",
+   "type": "Method",
+   "quote": "a competence-gated curriculum that starts with single-turn problems and increases shard count only after the moving-average reward clears a threshold ratio of the Stage 1 baseline"
+  },
+  {
+   "name": "LiC",
+   "type": "Metric",
+   "quote": "On math and code benchmarks, RLAAR lifts the LiC score from 62.6% to 75.1%"
+  },
+  {
+   "name": "Abstain Score",
+   "type": "Metric",
+   "quote": "the authors add the Abstain Score as a more interpretable, human-facing metric"
+  },
+  {
+   "name": "GPT-4o",
+   "type": "Tool",
+   "quote": "evaluation uses GPT-4o to judge semantic abstention intent"
+  },
+  {
+   "name": "Abstain string",
+   "type": "Concept",
+   "quote": "Training uses a predefined Abstain string for rewards"
+  },
+  {
+   "name": "Qwen3-8B",
+   "type": "Tool",
+   "quote": "Baseline Qwen3-8B, Qwen3-1.7B and Qwen2.5-7B-Instruct move from LiC 62.6% to 75.1%"
+  },
+  {
+   "name": "Qwen2.5-7B-Instruct",
+   "type": "Tool",
+   "quote": "Baseline Qwen3-8B, Qwen3-1.7B and Qwen2.5-7B-Instruct move from LiC 62.6% to 75.1%"
+  }
+ ],
+ "relations": [
+  {
+   "source": "RLAAR",
+   "relation": "uses",
+   "target": "on-policy multi-turn rollouts",
+   "quote": "RLAAR uses on-policy multi-turn rollouts, not static trajectories.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says RLAAR uses on-policy multi-turn rollouts.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "RLAAR",
+   "relation": "uses",
+   "target": "mixed verifiable reward",
+   "quote": "RLAAR uses on-policy multi-turn rollouts with three modes (Solvable-Single, Solvable-Multi, Unsolvable-Multi), a mixed verifiable reward (accuracy reward for correct answers, abstention reward for correctly abstaining)",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says RLAAR uses a mixed verifiable reward.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "RLAAR",
+   "relation": "uses",
+   "target": "competence-gated curriculum",
+   "quote": "RLAAR uses on-policy multi-turn rollouts with three modes (Solvable-Single, Solvable-Multi, Unsolvable-Multi), a mixed verifiable reward (accuracy reward for correct answers, abstention reward for correctly abstaining), and a competence-gated curriculum",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly lists a competence-gated curriculum as used by RLAAR.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Qwen3-8B",
+   "relation": "measured_by",
+   "target": "LiC",
+   "quote": "Baseline Qwen3-8B, Qwen3-1.7B and Qwen2.5-7B-Instruct move from LiC 62.6% to 75.1%",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives Qwen3-8B LiC scores, indicating LiC measurement."
+  },
+  {
+   "source": "Qwen2.5-7B-Instruct",
+   "relation": "measured_by",
+   "target": "LiC",
+   "quote": "Baseline Qwen3-8B, Qwen3-1.7B and Qwen2.5-7B-Instruct move from LiC 62.6% to 75.1%",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives Qwen2.5-7B-Instruct LiC scores, indicating LiC measurement."
+  },
+  {
+   "source": "LiC",
+   "relation": "contrasts_with",
+   "target": "Abstain Score",
+   "quote": "The LiC metric itself rewards premature answering. LiC score is Accuracy(Sharded)/Accuracy(Concatenated), which encourages the model to answer every turn; the authors add the Abstain Score as a more interpretable, human-facing metric.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts LiC's premature-answer reward with Abstain Score."
+  },
+  {
+   "source": "GPT-4o",
+   "relation": "contrasts_with",
+   "target": "Abstain string",
+   "quote": "Training uses a predefined Abstain string for rewards, but evaluation uses GPT-4o to judge semantic abstention intent",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts training Abstain string with GPT-4o evaluation."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

@@ -1,0 +1,160 @@
+{
+ "note": "trained-solvability-judgment-turns-multi-turn-abstention-into-a-verifiable-skill",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "0906e757ed88eca7",
+ "extracted_at": "2027-01-01T04:10:50-05:00",
+ "prompt_tokens": 1467,
+ "completion_tokens": 8025,
+ "reasoning_tokens": 6930,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 132.0,
+ "completion_tokens_all": 8025,
+ "entities": [
+  {
+   "name": "RLAAR",
+   "type": "Method",
+   "quote": "In the RLAAR source, a competence-gated curriculum mixes an accuracy reward with an abstention reward"
+  },
+  {
+   "name": "competence-gated curriculum",
+   "type": "Method",
+   "quote": "a competence-gated curriculum mixes an accuracy reward with an abstention reward"
+  },
+  {
+   "name": "abstention reward",
+   "type": "Concept",
+   "quote": "mixes an accuracy reward with an abstention reward"
+  },
+  {
+   "name": "Stage 1 baseline",
+   "type": "Concept",
+   "quote": "threshold ratio of the Stage 1 baseline"
+  },
+  {
+   "name": "LiC",
+   "type": "Metric",
+   "quote": "LiC moves from 62.6% to 75.1%"
+  },
+  {
+   "name": "calibrated abstention",
+   "type": "Metric",
+   "quote": "calibrated abstention from 33.5% to 73.4%"
+  },
+  {
+   "name": "structured abstention rationales",
+   "type": "Method",
+   "quote": "The protocol layer comes from structured abstention rationales"
+  },
+  {
+   "name": "protocol layer",
+   "type": "Concept",
+   "quote": "The protocol layer comes from structured abstention rationales"
+  },
+  {
+   "name": "Best-of-N",
+   "type": "Method",
+   "quote": "it survives Best-of-N"
+  },
+  {
+   "name": "4B model",
+   "type": "Tool",
+   "quote": "one 4B model plays both a forward role"
+  },
+  {
+   "name": "multi-turn verifier",
+   "type": "Concept",
+   "quote": "The multi-turn verifier note adds the inference-time side"
+  },
+  {
+   "name": "abstention share",
+   "type": "Metric",
+   "quote": "Start with the abstention share as a canary"
+  }
+ ],
+ "relations": [
+  {
+   "source": "RLAAR",
+   "relation": "uses",
+   "target": "competence-gated curriculum",
+   "quote": "In the RLAAR source, a competence-gated curriculum mixes an accuracy reward with an abstention reward",
+   "verifier": "supported",
+   "verifier_reason": "RLAAR source includes a competence-gated curriculum mixing rewards.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "competence-gated curriculum",
+   "relation": "depends_on",
+   "target": "Stage 1 baseline",
+   "quote": "In the RLAAR source, a competence-gated curriculum mixes an accuracy reward with an abstention reward, gating the shard count on a moving-average reward above a threshold ratio of the Stage 1 baseline",
+   "verifier": "supported",
+   "verifier_reason": "Curriculum gates shard count relative to Stage 1 baseline threshold ratio."
+  },
+  {
+   "source": "RLAAR",
+   "relation": "uses",
+   "target": "abstention reward",
+   "quote": "In the RLAAR source, a competence-gated curriculum mixes an accuracy reward with an abstention reward",
+   "verifier": "supported",
+   "verifier_reason": "RLAAR curriculum mixes accuracy reward with abstention reward.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "abstention reward",
+   "relation": "part_of",
+   "target": "competence-gated curriculum",
+   "quote": "a competence-gated curriculum mixes an accuracy reward with an abstention reward",
+   "verifier": "supported",
+   "verifier_reason": "Abstention reward is mixed into the competence-gated curriculum."
+  },
+  {
+   "source": "4B model",
+   "relation": "part_of",
+   "target": "multi-turn verifier",
+   "quote": "The multi-turn verifier note adds the inference-time side: one 4B model plays both a forward role",
+   "verifier": "supported",
+   "verifier_reason": "One 4B model plays a forward role in the multi-turn verifier."
+  },
+  {
+   "source": "abstention share",
+   "relation": "depends_on",
+   "target": "multi-turn verifier",
+   "quote": "Start with the abstention share as a canary on any multi-turn verifier before trusting a threshold",
+   "verifier": "supported",
+   "verifier_reason": "Abstention share is used as a canary on a multi-turn verifier."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Best-of-N",
+    "relation": "part_of",
+    "target": "multi-turn verifier",
+    "quote": "one 4B model plays both a forward role (premises to conclusion) and a backward role (conclusion back to constraints), and it survives Best-of-N"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "structured abstention rationales",
+   "relation": "part_of",
+   "target": "protocol layer",
+   "quote": "The protocol layer comes from structured abstention rationales",
+   "verifier": "wrong_direction",
+   "verifier_reason": "Quote says protocol layer comes from structured abstention rationales."
+  }
+ ]
+}

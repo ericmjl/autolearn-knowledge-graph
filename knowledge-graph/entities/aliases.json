@@ -71896,6 +71896,84 @@
    "type": "Tool",
    "aliases": [],
    "status": "auto"
+  },
+  "rlaar": {
+   "name": "RLAAR",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "on-policy-multi-turn-rollouts": {
+   "name": "on-policy multi-turn rollouts",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mixed-verifiable-reward": {
+   "name": "mixed verifiable reward",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "competence-gated-curriculum": {
+   "name": "competence-gated curriculum",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "lic": {
+   "name": "LiC",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "abstain-score": {
+   "name": "Abstain Score",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "abstain-string": {
+   "name": "Abstain string",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "abstention-reward": {
+   "name": "abstention reward",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stage-1-baseline": {
+   "name": "Stage 1 baseline",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "structured-abstention-rationales": {
+   "name": "structured abstention rationales",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "protocol-layer": {
+   "name": "protocol layer",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "4b-model": {
+   "name": "4B model",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "multi-turn-verifier": {
+   "name": "multi-turn verifier",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -112571,6 +112649,86 @@
    "string": 0.727,
    "cosine": 0.907,
    "note": "notes-on-regression-testing-for-ai-agents-a-practical-guide",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "RLAAR",
+   "b": "RADAR",
+   "b_id": "radar",
+   "string": 0.8,
+   "cosine": 0.652,
+   "note": "notes-on-mitigating-lost-in-multi-turn-conversation-via-curriculum-rl-with-verifiable-accuracy-and",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "mixed verifiable reward",
+   "b": "verifiable rewards",
+   "b_id": "verifiable-rewards",
+   "string": 0.85,
+   "cosine": 0.865,
+   "note": "notes-on-mitigating-lost-in-multi-turn-conversation-via-curriculum-rl-with-verifiable-accuracy-and",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Abstain Score",
+   "b": "train score",
+   "b_id": "train-score",
+   "string": 0.833,
+   "cosine": 0.688,
+   "note": "notes-on-mitigating-lost-in-multi-turn-conversation-via-curriculum-rl-with-verifiable-accuracy-and",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "abstention reward",
+   "b": "Abstention rate",
+   "b_id": "abstention-rate",
+   "string": 0.812,
+   "cosine": 0.837,
+   "note": "trained-solvability-judgment-turns-multi-turn-abstention-into-a-verifiable-skill",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Stage 1 baseline",
+   "b": "stale frozen baseline",
+   "b_id": "stale-frozen-baseline",
+   "string": 0.757,
+   "cosine": 0.681,
+   "note": "trained-solvability-judgment-turns-multi-turn-abstention-into-a-verifiable-skill",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "protocol layer",
+   "b": "protocol change",
+   "b_id": "protocol-change",
+   "string": 0.759,
+   "cosine": 0.834,
+   "note": "trained-solvability-judgment-turns-multi-turn-abstention-into-a-verifiable-skill",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "4B model",
+   "b": "4.6 models",
+   "b_id": "4.6-models",
+   "string": 0.824,
+   "cosine": 0.839,
+   "note": "trained-solvability-judgment-turns-multi-turn-abstention-into-a-verifiable-skill",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "multi-turn verifier",
+   "b": "multi-turn drift",
+   "b_id": "multi-turn-drift",
+   "string": 0.8,
+   "cosine": 0.787,
+   "note": "trained-solvability-judgment-turns-multi-turn-abstention-into-a-verifiable-skill",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
