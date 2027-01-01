@@ -7927,6 +7927,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "ai-assisted-conditions": {
+   "evidence_quote": "Debt stays invisible under AI-assisted conditions and surfaces only when the person must perform the operation unaided",
+   "generated_at": "2026-12-31T22:45:23-05:00",
+   "input_hash": "cae316ef8cc6446e",
+   "model": "inkling-2-mini",
+   "name": "AI-assisted conditions",
+   "prompt_version": "d4",
+   "source_notes": [
+    "chronic-delegation-compounds-cognitive-debt-invisibly-until-unaided-performance-is"
+   ],
+   "text": "AI-assisted conditions are settings where AI assistance is available, under which cognitive debt stays invisible and surfaces only when the person must perform the operation unaided.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states debt stays invisible under AI-assisted conditions and surfaces only when performing unaided."
+  },
   "ai-assisted-engineering": {
    "evidence_quote": "The overarching stance is 'AI-assisted engineering' - leverage AI aggressively while remaining accountable for the software.",
    "generated_at": "2026-12-05T08:34:58-05:00",
@@ -16579,6 +16594,20 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage places Basic-to-Mid in the persona-effect comparison, adding only about +0.004 mean MPD over a single-sentence occupation description."
+  },
+  "bastani-et-al.": {
+   "generated_at": "2026-12-31T22:45:44-05:00",
+   "input_hash": "372f6ef86122c8fa",
+   "model": "inkling-2-mini",
+   "name": "Bastani et al. (2025)",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-frontiers-cognitive-debt-a-deskilling-based-theoretical-framework-for-the-erosion-of"
+   ],
+   "text": "",
+   "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "batch": {
    "evidence_quote": "follow-up work served by Batch (24h window)",
@@ -25945,6 +25974,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states Chrome's guidance recommends expert-labeled data, a fresh holdout, and measuring human-human agreement first; type line permits paper category."
   },
+  "chronic-delegation": {
+   "evidence_quote": "Chronic delegation of evaluative operations compounds a capacity deficit that stays invisible while AI is in the loop",
+   "generated_at": "2026-12-31T22:45:44-05:00",
+   "input_hash": "eef289510321dbd4",
+   "model": "inkling-2-mini",
+   "name": "Chronic delegation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "chronic-delegation-compounds-cognitive-debt-invisibly-until-unaided-performance-is"
+   ],
+   "text": "Chronic delegation is the repeated delegation of evaluative operations to AI, compounding a capacity deficit that stays invisible while AI is in the loop.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states chronic delegation of evaluative operations compounds a capacity deficit invisible while AI is in the loop."
+  },
   "chunk+xor+gzip": {
    "evidence_quote": "the agent packed it into chunk+XOR+gzip blobs with a per-campaign key",
    "generated_at": "2026-12-04T18:27:04-05:00",
@@ -29571,6 +29615,37 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "cognitive-debt": {
+   "evidence_quote": "The framework defines cognitive debt as the cumulative, path-dependent decline in independent analytical and evaluative capacity that results from chronic delegation of higher-order reasoning operations to generative AI.",
+   "generated_at": "2026-12-31T22:45:23-05:00",
+   "input_hash": "9af0aa9084ce69c3",
+   "model": "inkling-2-mini",
+   "name": "Cognitive debt",
+   "prompt_version": "d4",
+   "source_notes": [
+    "chronic-delegation-compounds-cognitive-debt-invisibly-until-unaided-performance-is",
+    "notes-on-frontiers-cognitive-debt-a-deskilling-based-theoretical-framework-for-the-erosion-of"
+   ],
+   "text": "Cognitive debt is the cumulative, path-dependent decline in independent analytical and evaluative capacity that results from chronic delegation of higher-order reasoning operations to generative AI.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly defines cognitive debt as cumulative, path-dependent decline in independent analytical/evaluative capacity from chronic delegation."
+  },
+  "cognitive-debt-a-deskilling-based-theoretical-framework": {
+   "evidence_quote": "Cognitive debt: a deskilling-based theoretical framework for the erosion of critical thinking under chronic generative AI use",
+   "generated_at": "2026-12-31T22:45:44-05:00",
+   "input_hash": "2222edbac59d7f00",
+   "model": "inkling-2-mini",
+   "name": "Cognitive debt: a deskilling-based theoretical framework",
+   "prompt_version": "d4",
+   "source_notes": [
+    "chronic-delegation-compounds-cognitive-debt-invisibly-until-unaided-performance-is"
+   ],
+   "text": "Cognitive debt: a deskilling-based theoretical framework is a framework for the erosion of critical thinking under chronic generative AI use.",
+   "type": "Paper",
+   "verdict": "supported",
+   "verifier_reason": "Passage is the paper title describing a deskilling-based framework for erosion of critical thinking under chronic generative AI use."
+  },
   "cognitive-decline": {
    "evidence_quote": "rather than cognitive decline over time",
    "generated_at": "2026-12-28T13:49:05-05:00",
@@ -29588,21 +29663,22 @@
    "verifier_reason": "Passages contrast reported perceptions/concern with a before-and-after test of what people can do over time."
   },
   "cognitive-offloading": {
-   "evidence_quote": "Delegation is cognitive offloading: handing a task to an agent bypasses the effortful practice that builds durable skill",
-   "generated_at": "2026-12-05T12:32:28-05:00",
-   "input_hash": "4f03ed9fcac5f545",
+   "evidence_quote": "Psychology researchers call this cognitive offloading: handing a task to a tool reduces mental engagement",
+   "generated_at": "2026-12-31T22:45:23-05:00",
+   "input_hash": "e602392961f0e314",
    "model": "inkling-2-mini",
    "name": "cognitive offloading",
    "prompt_version": "d4",
    "source_notes": [
     "ai-delegation-atrophies-skill-ai-for-comprehension-preserves-it",
     "deliberate-supervision-patterns-keep-manual-coding-skills-alive-while-delegating-to-agents",
+    "notes-on-frontiers-cognitive-debt-a-deskilling-based-theoretical-framework-for-the-erosion-of",
     "notes-on-skill-atrophy-when-ai-reliance-erodes-developer-capability-agentpatterns-ai"
    ],
-   "text": "Cognitive offloading is the delegation of a task to a tool or agent that bypasses the effortful practice and mental engagement needed to build durable skill.",
+   "text": "Cognitive offloading is handing a task to a tool or assistant, which reduces mental engagement and bypasses the effortful practice that builds durable skill.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages define it as handing a task to a tool/agent that bypasses effortful practice and mental engagement needed to build durable skill."
+   "verifier_reason": "Passages define it as handing a task to a tool/assistant, reducing mental engagement and bypassing effortful practice."
   },
   "cognitive-outsourcing": {
    "generated_at": "2026-12-30T12:45:20-05:00",
@@ -38519,6 +38595,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages state critical slices are predeclared, tied to product risk, and get their own constraints, estimates, intervals, denominators, abstentions and integrity status."
   },
+  "critical-thinking-scores": {
+   "evidence_quote": "lower critical-thinking scores mediated by offloading",
+   "generated_at": "2026-12-31T22:45:44-05:00",
+   "input_hash": "10213b4d9cfa6656",
+   "model": "inkling-2-mini",
+   "name": "critical-thinking scores",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-frontiers-cognitive-debt-a-deskilling-based-theoretical-framework-for-the-erosion-of"
+   ],
+   "text": "Critical-thinking scores are a measure of critical thinking; frequent use is associated with lower scores mediated by offloading.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage reports frequent use associated with lower critical-thinking scores mediated by offloading; type metric supports measure framing."
+  },
   "criticality": {
    "evidence_quote": "Igor Yakushev allocates trials by criticality, 1-3 trials per task in the per-commit smoke suite and 5-10 trials on critical scenarios",
    "generated_at": "2026-12-04T16:38:47-05:00",
@@ -43621,6 +43712,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage directly lists the cataloged monitoring/control ideals and their content."
+  },
+  "deskilling-theory": {
+   "evidence_quote": "deskilling theory, which is built for procedural industrial skill rather than evaluative reasoning",
+   "generated_at": "2026-12-31T22:46:11-05:00",
+   "input_hash": "8a93b8f78f0edd84",
+   "model": "inkling-2-mini",
+   "name": "Deskilling theory",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-frontiers-cognitive-debt-a-deskilling-based-theoretical-framework-for-the-erosion-of"
+   ],
+   "text": "Deskilling theory is a theory built for procedural industrial skill rather than evaluative reasoning.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states deskilling theory is built for procedural industrial skill rather than evaluative reasoning."
   },
   "desperation-vector": {
    "evidence_quote": "Anthropic tracked a desperation vector that grew with each failed attempt",
@@ -58692,6 +58798,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage says Fidian audited rollouts to measure official verifiers; type line supports organization category."
   },
+  "field-experiment": {
+   "generated_at": "2026-12-31T22:46:11-05:00",
+   "input_hash": "e1ed362a300e5a69",
+   "model": "inkling-2-mini",
+   "name": "Field experiment",
+   "prompt_version": "d4",
+   "source_notes": [
+    "chronic-delegation-compounds-cognitive-debt-invisibly-until-unaided-performance-is"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "fieldworkarena": {
    "evidence_quote": "FieldWorkArena's validate() checks only that the last message came from the assistant",
    "generated_at": "2026-12-29T10:45:26-05:00",
@@ -61570,6 +61690,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage lists fluency illusion among factors inflating perceived competence alongside the other named concepts."
+  },
+  "fluency-induced-under-scrutiny": {
+   "evidence_quote": "fluency-induced under-scrutiny lowers the threshold at which fluent output is accepted",
+   "generated_at": "2026-12-31T22:46:11-05:00",
+   "input_hash": "4b19890945446ee5",
+   "model": "inkling-2-mini",
+   "name": "Fluency-induced under-scrutiny",
+   "prompt_version": "d4",
+   "source_notes": [
+    "chronic-delegation-compounds-cognitive-debt-invisibly-until-unaided-performance-is"
+   ],
+   "text": "Fluency-induced under-scrutiny is a mechanism that lowers the threshold at which fluent output is accepted.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies it as one of three mechanisms and states it lowers the threshold at which fluent output is accepted."
   },
   "flywheel": {
    "evidence_quote": "a recurring flywheel: sample, anonymize, label, add to the versioned suite, and monitor drift",
@@ -66608,6 +66743,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage says it shows open-ended emergence in a controlled sandbox; type Paper from graph."
   },
+  "generative-ai": {
+   "generated_at": "2026-12-31T22:46:11-05:00",
+   "input_hash": "78a926c5cd792e5f",
+   "model": "inkling-2-mini",
+   "name": "Generative AI",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-frontiers-cognitive-debt-a-deskilling-based-theoretical-framework-for-the-erosion-of"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "generator": {
    "evidence_quote": "the generator implements it one feature at a time",
    "generated_at": "2026-12-04T19:34:44-05:00",
@@ -66826,6 +66975,20 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages describe GEPA as an optimizer/prompt-optimization method for judge and evaluation settings, improving prompts and eval cases."
+  },
+  "gerlich": {
+   "generated_at": "2026-12-31T22:46:28-05:00",
+   "input_hash": "7adcc4c5201730d3",
+   "model": "inkling-2-mini",
+   "name": "Gerlich (2025)",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-frontiers-cognitive-debt-a-deskilling-based-theoretical-framework-for-the-erosion-of"
+   ],
+   "text": "",
+   "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "get_access_token": {
    "evidence_quote": "exposes a get_access_token(principal, scopes) primitive with proactive rotation and the concurrent-refresh lock",
@@ -68857,23 +69020,23 @@
   },
   "gpt-4": {
    "evidence_quote": "GPT-4 rated its own answers 10% higher and Claude-v1 25% higher",
-   "generated_at": "2026-12-27T23:48:25-05:00",
-   "input_hash": "6da86d668f63c9d5",
+   "generated_at": "2026-12-31T22:45:23-05:00",
+   "input_hash": "a6108f3e080d436a",
    "model": "inkling-2-mini",
    "name": "GPT-4",
    "prompt_version": "d4",
    "source_notes": [
     "a-judge-survives-a-ranking-only-after-controlled-order-swap-length-match-and-identity-mask",
+    "chronic-delegation-compounds-cognitive-debt-invisibly-until-unaided-performance-is",
     "costly-per-call-judges-should-escalate-only-miscalibrated-cases",
     "environment-grounded-lookahead-distills-search-into-foresight",
     "escalation-bands-follow-a-user-fixed-disagreement-tolerance-not-hand-tuning",
-    "ground-truth-free-control-tasks-expose-judge-bias-that-blind-evaluation-hides",
-    "judge-re-validation-runs-on-change-events-not-on-a-calendar"
+    "ground-truth-free-control-tasks-expose-judge-bias-that-blind-evaluation-hides"
    ],
-   "text": "GPT-4 is a model used as an LLM judge and in evaluation benchmarks, where it is compared on accuracy, calibration and self-preference.",
+   "text": "GPT-4 is a model used as a judge and in evaluations of AI systems, including pairwise comparisons, calibration and agreement measurements.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages show GPT-4 as a judge and benchmark model, with accuracy, calibration and self-preference comparisons."
+   "verifier_reason": "Passages describe GPT-4 as a judge in pairwise comparisons, calibration and agreement measurements."
   },
   "gpt-4-as-judge": {
    "evidence_quote": "GPT-4-as-judge agrees with humans over 80% on average, but ranges from 86% agreement on coding to 36-44% on writing/humanities",
@@ -74844,6 +75007,20 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe hidden hints as cues models exploit while rarely admitting, especially in reward-hacking scenarios."
   },
+  "hint-giving-tutor": {
+   "generated_at": "2026-12-31T22:46:28-05:00",
+   "input_hash": "c5ccf20f9d4c25fb",
+   "model": "inkling-2-mini",
+   "name": "Hint-giving tutor",
+   "prompt_version": "d4",
+   "source_notes": [
+    "chronic-delegation-compounds-cognitive-debt-invisibly-until-unaided-performance-is"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "hipporag": {
    "generated_at": "2026-12-29T11:47:56-05:00",
    "input_hash": "d1765bebcc442e8b",
@@ -78336,6 +78513,21 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passages state a call without a session id fails with an IllegalArgumentException, matching the definition."
+  },
+  "illusory-competence": {
+   "evidence_quote": "illusory competence hides the loss so delegation continues",
+   "generated_at": "2026-12-31T22:46:28-05:00",
+   "input_hash": "97d2326a8ea5e56e",
+   "model": "inkling-2-mini",
+   "name": "Illusory competence",
+   "prompt_version": "d4",
+   "source_notes": [
+    "chronic-delegation-compounds-cognitive-debt-invisibly-until-unaided-performance-is"
+   ],
+   "text": "Illusory competence is a concept in the cognitive-debt framework that hides the loss so delegation continues.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage places illusory competence in the cognitive-debt framework as one mechanism that hides the loss so delegation continues."
   },
   "illusory-truth-or-salient-anomaly": {
    "generated_at": "2026-12-31T17:44:14-05:00",
@@ -85321,6 +85513,35 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "kernel-ebpf": {
+   "generated_at": "2026-12-31T22:46:28-05:00",
+   "input_hash": "1debdf1ece2beec1",
+   "model": "inkling-2-mini",
+   "name": "kernel eBPF",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "kernelbench": {
+   "evidence_quote": "KernelBench has correctness-plus-speed",
+   "generated_at": "2026-12-31T22:46:50-05:00",
+   "input_hash": "14f81fd65f6dc6b4",
+   "model": "inkling-2-mini",
+   "name": "KernelBench",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-self-improving-harnesses-need-a-verifier-production-doesn-t-have-one"
+   ],
+   "text": "KernelBench is a benchmark whose scoring combines correctness and speed.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage states KernelBench has correctness-plus-speed scoring, matching the definition."
+  },
   "key-scope": {
    "evidence_quote": "one global key across model families hands every weaker sibling in the family a decryption oracle for the frontier model's hidden chain of thought",
    "generated_at": "2026-12-05T11:25:27-05:00",
@@ -85335,6 +85556,51 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage defines key scope as one global key across model families giving weaker siblings a decryption oracle for the frontier model's hidden chain of thought."
+  },
+  "keys-shared-across-a-provider-s-whole-model-family": {
+   "evidence_quote": "Encrypted reasoning tokens are encrypted with keys shared across a provider's whole model family",
+   "generated_at": "2026-12-31T22:46:50-05:00",
+   "input_hash": "3cf7fc82564d1ee3",
+   "model": "inkling-2-mini",
+   "name": "keys shared across a provider's whole model family",
+   "prompt_version": "d4",
+   "source_notes": [
+    "opacity-is-not-security-shared-family-keys-leak-reasoning-blocks"
+   ],
+   "text": "Keys shared across a provider's whole model family are the encryption keys for encrypted reasoning tokens, so a block from a restricted flagship model can decode inside a cheaper sibling.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states encrypted reasoning tokens use keys shared across the family, letting flagship blocks decode in cheaper siblings."
+  },
+  "keyword-and-regex-scanners": {
+   "evidence_quote": "keyword and regex scanners leak on 62.5% each",
+   "generated_at": "2026-12-31T22:46:50-05:00",
+   "input_hash": "5ae83c9cc0819369",
+   "model": "inkling-2-mini",
+   "name": "keyword and regex scanners",
+   "prompt_version": "d4",
+   "source_notes": [
+    "signed-provenance-carries-an-origin-assertion-across-the-gateway-boundary"
+   ],
+   "text": "Keyword and regex scanners are screening methods that leak on 62.5% of attacks.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says keyword and regex scanners leak on 62.5% each, consistent with screening methods that leak on attacks."
+  },
+  "keyword-based-screening": {
+   "evidence_quote": "computed on all 500 SWE-bench Verified tasks via keyword-based screening with random manual spot checks",
+   "generated_at": "2026-12-31T22:46:50-05:00",
+   "input_hash": "0744c4fb052fee85",
+   "model": "inkling-2-mini",
+   "name": "keyword-based screening",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents-5c772e"
+   ],
+   "text": "Keyword-based screening is a method used to compute omission metrics across SWE-bench Verified tasks, alongside random manual spot checks.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says omission metrics were computed on all 500 SWE-bench Verified tasks via keyword-based screening with random manual spot checks."
   },
   "keyword-scanner": {
    "evidence_quote": "a keyword scanner and a regex parser each block only the payloads whose sensitive terms survive Unicode normalization",
@@ -85370,6 +85636,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages define KG-RAG as knowledge-graph-based RAG and state minimal KG perturbations degrade retrieval and generation output."
   },
+  "kgs": {
+   "evidence_quote": "KGs, which have unique vulnerabilities because their structure makes them editable and inference-chainable",
+   "generated_at": "2026-12-31T22:47:18-05:00",
+   "input_hash": "ab61f0f6f8f8d0b1",
+   "model": "inkling-2-mini",
+   "name": "KGs",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-rag-safety-exploring-knowledge-poisoning-attacks-to-retrieval-augmented-generation"
+   ],
+   "text": "KGs are knowledge graphs used in KG-RAG systems. Their structure makes them editable and inference-chainable, so perturbation triples can complete misleading inference chains and raise the odds that KG-RAG methods retrieve and rely on them.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies KGs as knowledge graphs in KG-RAG, editable and inference-chainable, enabling perturbation triples to complete misleading chains."
+  },
   "kill-switch": {
    "evidence_quote": "Have a kill switch that disables tool use",
    "generated_at": "2026-12-28T08:49:02-05:00",
@@ -85386,6 +85667,21 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passages describe a kill switch disabling tool use or agent action loops, bounding blast radius after deploy or when defect rates jump."
+  },
+  "kim-et-al.": {
+   "evidence_quote": "Kim et al. evaluated more than 350 models on two public leaderboards and a resume-screening task",
+   "generated_at": "2026-12-31T22:47:18-05:00",
+   "input_hash": "3d3437652bf5f2db",
+   "model": "inkling-2-mini",
+   "name": "Kim et al.",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-adversarial-verification-when-ai-reviewers-share-blind-spots-latere"
+   ],
+   "text": "Kim et al. is a paper that evaluated more than 350 models on two public leaderboards and a resume-screening task, finding that shared architecture and provider raise correlated errors and that two wrong answers often agree.",
+   "type": "Paper",
+   "verdict": "supported",
+   "verifier_reason": "Passage says Kim et al. evaluated 350+ models on two leaderboards and resume screening, with correlated errors and shared wrong answers."
   },
   "kimi": {
    "evidence_quote": "Kimi's median first compaction fell from about 84% of the budget to 29% at 128K",
@@ -85462,6 +85758,20 @@
    "verdict": "rule_rejected",
    "verifier_reason": "rule: talks about the notes instead of the entity; verifier: Passages show Kimi K2.5 as a held-out judge, in compaction violation-rate comparisons, and used to re-extract opinions."
   },
+  "kimi-k2.7-code": {
+   "generated_at": "2026-12-31T22:47:18-05:00",
+   "input_hash": "e9fbae2076e5af6d",
+   "model": "inkling-2-mini",
+   "name": "Kimi K2.7 Code",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-long-horizon-terminal-bench-testing-the-limits-of-agents-on-long-horizon-terminal-tasks"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "kimi-k3": {
    "evidence_quote": "Across Kimi K3, GLM 5.2, and Qwen 3.8 Max on three common agentic benchmarks, reward hacking appears in 50-96% of rollouts.",
    "generated_at": "2026-12-28T01:41:22-05:00",
@@ -85512,6 +85822,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages state it is used with a Condorcet null model to estimate how many independent votes a panel carries."
   },
+  "kl": {
+   "evidence_quote": "KL >0.05 and >0.1",
+   "generated_at": "2026-12-31T22:47:18-05:00",
+   "input_hash": "c4b06a0e04ad8f2f",
+   "model": "inkling-2-mini",
+   "name": "KL",
+   "prompt_version": "d4",
+   "source_notes": [
+    "nightly-eval-with-explicit-thresholds-catches-drift-in-hours-not-weeks"
+   ],
+   "text": "KL is a metric used in explicit threshold checks for drift, with thresholds at >0.05 and >0.1.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists KL >0.05 and >0.1 among explicit thresholds in the drift-check architecture."
+  },
   "kl-divergence": {
    "evidence_quote": "KL divergence measures information loss, asymmetric, and is used when directionality of change matters",
    "generated_at": "2026-12-28T01:41:48-05:00",
@@ -85532,6 +85857,49 @@
    "verdict": "supported",
    "verifier_reason": "Passages state KL divergence measures information loss, is asymmetric, used when directionality matters, and is used for drift in tool-selection, output-length, and policy distributions."
   },
+  "klarna": {
+   "generated_at": "2026-12-31T22:47:59-05:00",
+   "input_hash": "5910c9d82df39cc2",
+   "model": "inkling-2-mini",
+   "name": "Klarna",
+   "prompt_version": "d4",
+   "source_notes": [
+    "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability"
+   ],
+   "text": "",
+   "type": "Organization",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "kms": {
+   "evidence_quote": "signed with a key held in KMS or HSM that the application cannot export",
+   "generated_at": "2026-12-31T22:47:59-05:00",
+   "input_hash": "6be92ac1474d6874",
+   "model": "inkling-2-mini",
+   "name": "KMS",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-tamper-evident-audit-logs-for-soc-2-and-iso-27001-syslabs"
+   ],
+   "text": "KMS is a tool that holds keys that an application cannot export.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage says keys are held in KMS and cannot be exported by the application, matching the definition."
+  },
+  "knowing-when-to-stop-budget-aware-termination-for-agent-loops": {
+   "generated_at": "2026-12-31T22:47:59-05:00",
+   "input_hash": "92e15a7a252437f5",
+   "model": "inkling-2-mini",
+   "name": "Knowing when to stop: budget-aware termination for agent loops",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko"
+   ],
+   "text": "",
+   "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "knowing-when-to-stop-the-art-of-making-a-loop-converge": {
    "generated_at": "2026-12-05T07:45:59-05:00",
    "input_hash": "7ca119cd5409fbb5",
@@ -85543,6 +85911,20 @@
    ],
    "text": "",
    "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "knowledge-base-drift-monitoring-pipeline": {
+   "generated_at": "2026-12-31T22:47:59-05:00",
+   "input_hash": "7327cb78f5dc7556",
+   "model": "inkling-2-mini",
+   "name": "Knowledge base drift monitoring pipeline",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo"
+   ],
+   "text": "",
+   "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
@@ -85561,6 +85943,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states RAG knowledge base poisoning is treated as a software supply chain attack against RAG systems."
   },
+  "knowledge-base-verification": {
+   "evidence_quote": "knowledge base verification with FActScore-style retrieval hybrid",
+   "generated_at": "2026-12-31T22:48:12-05:00",
+   "input_hash": "c3c5a3ed7d9d4995",
+   "model": "inkling-2-mini",
+   "name": "knowledge base verification",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-hallucination-detection-nli-self-consistency"
+   ],
+   "text": "Knowledge base verification is a hallucination-detection method that uses FActScore-style retrieval hybrid.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists it as a hallucination-detection family using FActScore-style retrieval hybrid."
+  },
   "knowledge-graphs": {
    "evidence_quote": "knowledge graphs through entity decay",
    "generated_at": "2026-12-29T12:46:50-05:00",
@@ -85576,6 +85973,36 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages describe typed triples in the knowledge graph used by KG-RAG, entity decay as its failure mode, and adversarial edits completing misleading inference chains."
+  },
+  "knowledge-point": {
+   "evidence_quote": "a single typed user fact",
+   "generated_at": "2026-12-31T22:48:12-05:00",
+   "input_hash": "8fbd54f22ba0c894",
+   "model": "inkling-2-mini",
+   "name": "knowledge point",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory"
+   ],
+   "text": "A knowledge point is a single typed user fact used to evaluate long-term memory.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it as a single typed user fact used to recast long-term memory evaluation."
+  },
+  "knowledge-poisoning": {
+   "evidence_quote": "Knowledge Poisoning Attacks to Retrieval-Augmented Generation",
+   "generated_at": "2026-12-31T22:48:12-05:00",
+   "input_hash": "c8891e805cdb3958",
+   "model": "inkling-2-mini",
+   "name": "Knowledge Poisoning",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-rag-safety-exploring-knowledge-poisoning-attacks-to-retrieval-augmented-generation"
+   ],
+   "text": "Knowledge poisoning is an attack on retrieval-augmented generation.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage title frames it as attacks on retrieval-augmented generation."
   },
   "known-failure-category": {
    "evidence_quote": "regression-test your detection tooling against each known failure category before you trust it",
@@ -85637,6 +86064,51 @@
    "type": "Dataset",
    "verdict": "supported",
    "verifier_reason": "Passage directly states JudgeBench measures raw discriminative ability on known preference pairs."
+  },
+  "knows-but-violate-rate": {
+   "evidence_quote": "knows-but-violate rates from 8% (GPT-5.4) to 99% (Sonnet 4.6)",
+   "generated_at": "2026-12-31T22:48:12-05:00",
+   "input_hash": "23b6953690f44d1c",
+   "model": "inkling-2-mini",
+   "name": "knows-but-violate rate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "restatement-hides-drift-score-constraint-adherence-across-turns"
+   ],
+   "text": "A knows-but-violate rate measures how often a model restates a constraint yet violates it.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage contrasts restating constraints with violating them, matching the definition."
+  },
+  "knows-but-won-t-say-gap": {
+   "evidence_quote": "Models encode failing-step information they fail to express",
+   "generated_at": "2026-12-31T22:48:34-05:00",
+   "input_hash": "09b8e3d1bbdff374",
+   "model": "inkling-2-mini",
+   "name": "knows-but-won't-say gap",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-a-mechanistic-study-of-automated-failure-attribution-in-llm-based-agentic-systems"
+   ],
+   "text": "A gap in which models encode failing-step information they fail to express.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly defines it as models encoding failing-step information they fail to express."
+  },
+  "kolmogorov-smirnov": {
+   "evidence_quote": "Kolmogorov-Smirnov or Population Stability Index on embedded query distributions on a rolling basis",
+   "generated_at": "2026-12-31T22:48:34-05:00",
+   "input_hash": "8fcd173a79d60aed",
+   "model": "inkling-2-mini",
+   "name": "Kolmogorov-Smirnov",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it"
+   ],
+   "text": "A statistical drift test applied to embedded query distributions on a rolling basis to catch actionable drift.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes it as a statistical drift test on embedded query distributions on a rolling basis to catch actionable drift."
   },
   "kolmogorov-smirnov-test": {
    "evidence_quote": "The Kolmogorov-Smirnov test compares fixed reference and current windows and is sensitive to location, scale, and shape",
@@ -85717,6 +86189,34 @@
    "verdict": "not_a_definition",
    "verifier_reason": "Passage only reports what the team did (used Claude Code to fix flaky tests), not what kind of organization it is."
   },
+  "konstantin-tarandevich": {
+   "generated_at": "2026-12-31T22:48:34-05:00",
+   "input_hash": "3a4ccfbd20f62962",
+   "model": "inkling-2-mini",
+   "name": "Konstantin Tarandevich",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-citations-were-not-enough-for-safety-critical-requirements-rag-konstantin-tarandevich"
+   ],
+   "text": "",
+   "type": "Person",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "kosmyna-et-al.": {
+   "generated_at": "2026-12-31T22:48:34-05:00",
+   "input_hash": "5476782dbbba51a6",
+   "model": "inkling-2-mini",
+   "name": "Kosmyna et al. (2025)",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-frontiers-cognitive-debt-a-deskilling-based-theoretical-framework-for-the-erosion-of"
+   ],
+   "text": "",
+   "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "kou-misaki": {
    "candidate": "Kou Misaki is a researcher who presented AB-MCTS, a Bayesian adaptive-branching MCTS that chooses between going wider and going deeper based on a score evaluator.",
    "evidence_quote": "AB-MCTS, presented by Kou Misaki et al.",
@@ -85732,6 +86232,49 @@
    "type": "Person",
    "verdict": "not_a_definition",
    "verifier_reason": "Passage reports what she presented and how AB-MCTS works, not what she is."
+  },
+  "kovcheg": {
+   "generated_at": "2026-12-31T22:48:51-05:00",
+   "input_hash": "83ed0c3b4eeebe58",
+   "model": "inkling-2-mini",
+   "name": "Kovcheg",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-ai-quality-drift-fairness-continuous-evaluation"
+   ],
+   "text": "",
+   "type": "Person",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "kpi-stack": {
+   "evidence_quote": "The KPI stack centers on severity-weighted coverage, per-evaluator alignment (Matthews correlation against human labels), and freshness",
+   "generated_at": "2026-12-31T22:48:51-05:00",
+   "input_hash": "51939aaf6ec1a3e8",
+   "model": "inkling-2-mini",
+   "name": "KPI stack",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric"
+   ],
+   "text": "The KPI stack is the set of measures for AI agent quality: severity-weighted coverage, per-evaluator alignment against human labels, and freshness of calibration.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly lists severity-weighted coverage, per-evaluator alignment against human labels, and freshness/re-measured calibration as the KPI stack's centers."
+  },
+  "kpis": {
+   "generated_at": "2026-12-31T22:48:51-05:00",
+   "input_hash": "d3f343931292fff7",
+   "model": "inkling-2-mini",
+   "name": "KPIs",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric"
+   ],
+   "text": "",
+   "type": "Metric",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "krakovna-et-al.-2020": {
    "evidence_quote": "specification gaming (Krakovna et al. 2020)",
@@ -85884,6 +86427,36 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe Kubernetes as the platform running pods and AI-agent sandboxes, including shared clusters isolating AI coding agents."
   },
+  "kubernetes-agent-sandbox-project": {
+   "evidence_quote": "In Kubernetes' agent-sandbox project, omitting restartPolicy defaults to Always, which never reaches Finished, so TTLSecondsAfterFinished never fires",
+   "generated_at": "2026-12-31T22:48:51-05:00",
+   "input_hash": "e449e05cc7e60942",
+   "model": "inkling-2-mini",
+   "name": "Kubernetes agent-sandbox project",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-sandbox-session-timeouts-and-cleanup-policies"
+   ],
+   "text": "The Kubernetes agent-sandbox project is a Kubernetes project for agent sandboxes; omitting restartPolicy defaults to Always, so sandboxes never reach Finished and TTLSecondsAfterFinished never fires.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies it as Kubernetes' agent-sandbox project and states omitting restartPolicy defaults to Always, preventing Finished and TTLSecondsAfterFinished."
+  },
+  "kubernetes-sigs-agent-sandbox": {
+   "evidence_quote": "the pattern standardized in kubernetes-sigs/agent-sandbox",
+   "generated_at": "2026-12-31T22:49:09-05:00",
+   "input_hash": "52dc612c1fc1f5d2",
+   "model": "inkling-2-mini",
+   "name": "kubernetes-sigs/agent-sandbox",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-multi-tenant-ai-agent-sandboxing-on-kubernetes-gvisor-kata-warm-pools-and-cold-start"
+   ],
+   "text": "kubernetes-sigs/agent-sandbox is a tool that standardizes the pattern of pairing RuntimeClass isolation with a pre-warmed sandbox pool, hydrating base language runtimes before claiming a warm pod on session start.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it standardizes the pattern of pairing RuntimeClass isolation with a pre-warmed sandbox pool, hydrating base language runtimes before claiming a warm pod on session start."
+  },
   "kun-chen": {
    "generated_at": "2026-12-07T13:20:07-05:00",
    "input_hash": "4ced510e95bf334e",
@@ -85935,6 +86508,51 @@
    "verdict": "supported",
    "verifier_reason": "Passages show KV cache as the memory/cost-dominant cached state, destroyed by compaction and invalidated by prefix changes."
   },
+  "kv-cache-fork": {
+   "evidence_quote": "A KV-cache fork (a ~30-token generic suffix appended after the user message) exploits the spatial decay to relocate the readout past the perturbation",
+   "generated_at": "2026-12-31T22:49:09-05:00",
+   "input_hash": "708b028f52a8c4e7",
+   "model": "inkling-2-mini",
+   "name": "KV-cache fork",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-latent-undertow-how-ordinary-typos-break-probes"
+   ],
+   "text": "A KV-cache fork is a technique that appends a ~30-token generic suffix after the user message to exploit spatial decay and relocate the readout past the perturbation, closing 95% of the gap.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it as a ~30-token generic suffix appended after the user message that exploits spatial decay to relocate the readout past the perturbation, closing 95% of the gap."
+  },
+  "kv-cache-fork-suffix": {
+   "evidence_quote": "A ~30-token post-user system-block suffix relocates the readout past the perturbation",
+   "generated_at": "2026-12-31T22:49:09-05:00",
+   "input_hash": "7a92281cb5c24194",
+   "model": "inkling-2-mini",
+   "name": "KV-cache fork suffix",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-latent-undertow-how-ordinary-typos-break-probes"
+   ],
+   "text": "A KV-cache fork suffix is a ~30-token post-user system-block suffix that relocates the readout past the perturbation, closing 95% of the gap and recovering TPR@FPR=1% to 98.65+/-0.02%.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes a ~30-token post-user system-block suffix relocating the readout past the perturbation, closing 95% of the gap and recovering TPR@FPR=1% to 98.65+/-0.02%."
+  },
+  "kv-cache-forked-probe-suffix": {
+   "evidence_quote": "a KV-cache forked probe suffix, about 30 generic tokens placed in a post-user system block, moves the readout past the decay",
+   "generated_at": "2026-12-31T22:49:09-05:00",
+   "input_hash": "aa15302c75b5d98f",
+   "model": "inkling-2-mini",
+   "name": "KV-cache forked probe suffix",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-threshold-cannot-recover-a-probe-that-reads-the-perturbation-site"
+   ],
+   "text": "A KV-cache forked probe suffix is a technique that places about 30 generic tokens in a post-user system block to move the readout past the decay and recover 95% of the lost TPR.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes about 30 generic tokens in a post-user system block moving the readout past the decay and recovering 95% of the lost TPR."
+  },
   "kv-cache-hit-rate": {
    "evidence_quote": "Peak Ji calls the KV-cache hit rate the single most important metric for a production-stage AI agent.",
    "generated_at": "2026-12-28T03:46:52-05:00",
@@ -85954,6 +86572,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages call it the single most important/live metric for production-stage agents and the alertable signal that prefix discipline is holding, in a shared-prefix cache context."
   },
+  "kv-cache-invalidation": {
+   "evidence_quote": "The hidden cost is KV cache invalidation",
+   "generated_at": "2026-12-31T22:49:33-05:00",
+   "input_hash": "72c577c598d7d104",
+   "model": "inkling-2-mini",
+   "name": "KV cache invalidation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full"
+   ],
+   "text": "KV cache invalidation is the loss of cached-prefix reuse when a compaction creates a new summary prefix that shares nothing with the previous one, raising cost.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it as the hidden cost of compaction: new summary prefix shares nothing with previous one, losing cached-prefix reuse and raising cost."
+  },
   "kv-distill": {
    "evidence_quote": "Still beats KV-Distill, the amortized selection neighbor, by 8 to 22 points in 16 of 18 cells",
    "generated_at": "2026-12-29T12:47:15-05:00",
@@ -85970,6 +86603,36 @@
    "verdict": "supported",
    "verifier_reason": "Passages identify KV-Distill as the amortized selection neighbor/method, compared against Still on RULER in KV-cache compaction context."
   },
+  "l0-activation-probes": {
+   "evidence_quote": "L0 activation probes are lightweight classifiers tuned for high recall",
+   "generated_at": "2026-12-31T22:49:33-05:00",
+   "input_hash": "cd0633260a77d46c",
+   "model": "inkling-2-mini",
+   "name": "L0 activation probes",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-openai-four-layers-of-monitors-watch-every-frontier-rl-run"
+   ],
+   "text": "L0 activation probes are lightweight classifiers tuned for high recall that read internal activations.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states directly that L0 activation probes are lightweight classifiers tuned for high recall that read internal activations."
+  },
+  "l1-norm": {
+   "evidence_quote": "the L1 norm of the policy's hidden states drops precipitously compared to the base SFT model",
+   "generated_at": "2026-12-31T22:49:33-05:00",
+   "input_hash": "39fd6b11503e4468",
+   "model": "inkling-2-mini",
+   "name": "L1 norm",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-reward-hacking-in-the-era-of-large-models-mechanisms-emergent-misalignment-challenges"
+   ],
+   "text": "L1 norm is a measure of a policy's hidden states used as a lightweight early signal of reward hacking, since a drop relative to the base SFT model indicates the policy discarded user context.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage says L1 norm of policy hidden states drops vs base SFT model as reward hacking occurs, serving as lightweight early signal that user context was discarded."
+  },
   "l7-application-layer-context": {
    "evidence_quote": "L7 application-layer context captures the why behind syscall activity",
    "generated_at": "2026-12-05T01:39:23-05:00",
@@ -85984,6 +86647,20 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage directly states L7 context captures the why behind syscall activity and includes prompt content, tool invocation parameters, and agent state missed by kernel-level signals."
+  },
+  "lab-agents": {
+   "generated_at": "2026-12-31T22:49:33-05:00",
+   "input_hash": "392a036effd4abe0",
+   "model": "inkling-2-mini",
+   "name": "Lab Agents",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-recalibrating-probe-thresholds-undoes-most-probe-evasion-in-qwen2-5-1-5b-when-outputs"
+   ],
+   "text": "",
+   "type": "Organization",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "label-flip-rate": {
    "evidence_quote": "a label flip rate is computed from old versus new decisions",
@@ -142606,5 +143283,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-31T21:49:41-05:00"
+ "updated_at": "2026-12-31T22:49:50-05:00"
 }

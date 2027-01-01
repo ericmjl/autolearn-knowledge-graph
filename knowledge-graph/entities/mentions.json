@@ -18018,6 +18018,105 @@
   "how": "alias"
  },
  {
+  "note": "chronic-delegation-compounds-cognitive-debt-invisibly-until-unaided-performance-is",
+  "kind": "evergreen",
+  "surface": "Chronic delegation",
+  "type": "Concept",
+  "quote": "Chronic delegation of evaluative operations compounds a capacity deficit",
+  "id": "chronic-delegation",
+  "how": "new"
+ },
+ {
+  "note": "chronic-delegation-compounds-cognitive-debt-invisibly-until-unaided-performance-is",
+  "kind": "evergreen",
+  "surface": "Cognitive debt",
+  "type": "Concept",
+  "quote": "Chronic delegation compounds cognitive debt invisibly until unaided performance is measured",
+  "id": "cognitive-debt",
+  "how": "new"
+ },
+ {
+  "note": "chronic-delegation-compounds-cognitive-debt-invisibly-until-unaided-performance-is",
+  "kind": "evergreen",
+  "surface": "Unaided performance",
+  "type": "Concept",
+  "quote": "unaided performance is the only meter that catches it",
+  "id": "unaided-performance",
+  "how": "new"
+ },
+ {
+  "note": "chronic-delegation-compounds-cognitive-debt-invisibly-until-unaided-performance-is",
+  "kind": "evergreen",
+  "surface": "AI-assisted conditions",
+  "type": "Concept",
+  "quote": "Debt stays invisible under AI-assisted conditions",
+  "id": "ai-assisted-conditions",
+  "how": "new"
+ },
+ {
+  "note": "chronic-delegation-compounds-cognitive-debt-invisibly-until-unaided-performance-is",
+  "kind": "evergreen",
+  "surface": "Reduced retrieval practice",
+  "type": "Concept",
+  "quote": "reduced retrieval practice weakens the pathways used to exercise the operation",
+  "id": "reduced-retrieval-practice",
+  "how": "new"
+ },
+ {
+  "note": "chronic-delegation-compounds-cognitive-debt-invisibly-until-unaided-performance-is",
+  "kind": "evergreen",
+  "surface": "Fluency-induced under-scrutiny",
+  "type": "Concept",
+  "quote": "fluency-induced under-scrutiny lowers the threshold at which fluent output is accepted",
+  "id": "fluency-induced-under-scrutiny",
+  "how": "new"
+ },
+ {
+  "note": "chronic-delegation-compounds-cognitive-debt-invisibly-until-unaided-performance-is",
+  "kind": "evergreen",
+  "surface": "Illusory competence",
+  "type": "Concept",
+  "quote": "illusory competence hides the loss so delegation continues",
+  "id": "illusory-competence",
+  "how": "new"
+ },
+ {
+  "note": "chronic-delegation-compounds-cognitive-debt-invisibly-until-unaided-performance-is",
+  "kind": "evergreen",
+  "surface": "GPT-4",
+  "type": "Tool",
+  "quote": "after unrestricted GPT-4 access",
+  "id": "gpt-4",
+  "how": "alias"
+ },
+ {
+  "note": "chronic-delegation-compounds-cognitive-debt-invisibly-until-unaided-performance-is",
+  "kind": "evergreen",
+  "surface": "Hint-giving tutor",
+  "type": "Method",
+  "quote": "while the hint-giving tutor largely removed the deficit",
+  "id": "hint-giving-tutor",
+  "how": "new"
+ },
+ {
+  "note": "chronic-delegation-compounds-cognitive-debt-invisibly-until-unaided-performance-is",
+  "kind": "evergreen",
+  "surface": "Field experiment",
+  "type": "Method",
+  "quote": "The hardest closest evidence is the field experiment",
+  "id": "field-experiment",
+  "how": "new"
+ },
+ {
+  "note": "chronic-delegation-compounds-cognitive-debt-invisibly-until-unaided-performance-is",
+  "kind": "evergreen",
+  "surface": "Cognitive debt: a deskilling-based theoretical framework",
+  "type": "Paper",
+  "quote": "Frontiers | Cognitive debt: a deskilling-based theoretical framework for the erosion of critical thinking under chronic generative AI use",
+  "id": "cognitive-debt-a-deskilling-based-theoretical-framework",
+  "how": "new"
+ },
+ {
   "note": "ci-retry-settings-gate-on-pass-k-not-on-reliability",
   "kind": "evergreen",
   "surface": "CI retry settings",
@@ -81999,6 +82098,96 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-frontiers-cognitive-debt-a-deskilling-based-theoretical-framework-for-the-erosion-of",
+  "kind": "source-note",
+  "surface": "Cognitive debt",
+  "type": "Concept",
+  "quote": "The framework defines cognitive debt as the cumulative, path-dependent decline in independent analytical and evaluative capacity that results from chronic delegation of higher-order reasoning operations to generative AI.",
+  "id": "cognitive-debt",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-frontiers-cognitive-debt-a-deskilling-based-theoretical-framework-for-the-erosion-of",
+  "kind": "source-note",
+  "surface": "Cognitive offloading",
+  "type": "Concept",
+  "quote": "unlike cognitive offloading which is task-bound and in principle reversible",
+  "id": "cognitive-offloading",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-frontiers-cognitive-debt-a-deskilling-based-theoretical-framework-for-the-erosion-of",
+  "kind": "source-note",
+  "surface": "Generative AI",
+  "type": "Concept",
+  "quote": "chronic delegation of higher-order reasoning operations to generative AI",
+  "id": "generative-ai",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-frontiers-cognitive-debt-a-deskilling-based-theoretical-framework-for-the-erosion-of",
+  "kind": "source-note",
+  "surface": "Kosmyna et al. (2025)",
+  "type": "Paper",
+  "quote": "Kosmyna et al. (2025) found weakest neural connectivity in LLM-assisted writing",
+  "id": "kosmyna-et-al.",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-frontiers-cognitive-debt-a-deskilling-based-theoretical-framework-for-the-erosion-of",
+  "kind": "source-note",
+  "surface": "Gerlich (2025)",
+  "type": "Paper",
+  "quote": "Gerlich (2025) found frequent use associated with lower critical-thinking scores mediated by offloading",
+  "id": "gerlich",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-frontiers-cognitive-debt-a-deskilling-based-theoretical-framework-for-the-erosion-of",
+  "kind": "source-note",
+  "surface": "Bastani et al. (2025)",
+  "type": "Paper",
+  "quote": "Bastani et al. (2025) found unrestricted GPT-4 tutor users scored 17% lower on an unaided exam",
+  "id": "bastani-et-al.",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-frontiers-cognitive-debt-a-deskilling-based-theoretical-framework-for-the-erosion-of",
+  "kind": "source-note",
+  "surface": "neural connectivity",
+  "type": "Metric",
+  "quote": "weakest neural connectivity in LLM-assisted writing",
+  "id": "neural-connectivity",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-frontiers-cognitive-debt-a-deskilling-based-theoretical-framework-for-the-erosion-of",
+  "kind": "source-note",
+  "surface": "critical-thinking scores",
+  "type": "Metric",
+  "quote": "lower critical-thinking scores mediated by offloading",
+  "id": "critical-thinking-scores",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-frontiers-cognitive-debt-a-deskilling-based-theoretical-framework-for-the-erosion-of",
+  "kind": "source-note",
+  "surface": "GPT-4",
+  "type": "Tool",
+  "quote": "unrestricted GPT-4 tutor users scored 17% lower on an unaided exam",
+  "id": "gpt-4",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-frontiers-cognitive-debt-a-deskilling-based-theoretical-framework-for-the-erosion-of",
+  "kind": "source-note",
+  "surface": "Deskilling theory",
+  "type": "Concept",
+  "quote": "from deskilling theory, which is built for procedural industrial skill rather than evaluative reasoning",
+  "id": "deskilling-theory",
+  "how": "new"
+ },
+ {
   "note": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
   "kind": "source-note",
   "surface": "Retrieval Sufficiency",
@@ -99123,7 +99312,7 @@
   "type": "Concept",
   "quote": "The operational spine is a set of recalibration triggers and a drift-detection loop",
   "id": "drift-detection-loop",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-a-judge-calibration-interview-questions-and-scenario-answers",
@@ -99132,7 +99321,7 @@
   "type": "Concept",
   "quote": "The operational spine is a set of recalibration triggers and a drift-detection loop",
   "id": "recalibration-triggers",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-a-judge-calibration-interview-questions-and-scenario-answers",
@@ -99168,7 +99357,7 @@
   "type": "Concept",
   "quote": "retains a stable bridge subset for comparison across judge changes",
   "id": "stable-bridge-subset",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-a-judge-calibration-interview-questions-and-scenario-answers",
@@ -99204,7 +99393,7 @@
   "type": "Paper",
   "quote": "# Notes on: LLM-as-a-Judge Calibration Interview Questions and Scenario Answers",
   "id": "llm-as-a-judge-calibration-interview-questions-and-scenario-answers",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-a-judge-calibration-stopping-self-bias-verdict-flips-silent-truncations-josh-durey",
@@ -158091,7 +158280,7 @@
   "type": "Method",
   "quote": "it requires drift diagnosis to compare four lineages (judge, rubric, application distribution, reference context) before recalibration",
   "id": "drift-diagnosis",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "recalibration-re-establishes-the-abstention-drift-canary",
@@ -158100,7 +158289,7 @@
   "type": "Concept",
   "quote": "The mechanism is in the change-control loop.",
   "id": "change-control-loop",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "recalibration-re-establishes-the-abstention-drift-canary",
@@ -158127,7 +158316,7 @@
   "type": "Method",
   "quote": "the monitoring side leans on a sentinel set plus blinded human review",
   "id": "blinded-human-review",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "recalibration-re-establishes-the-abstention-drift-canary",
@@ -158136,7 +158325,7 @@
   "type": "Concept",
   "quote": "The interview-questions source keeps the rare-failure pool stable across judge changes",
   "id": "rare-failure-pool",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "recalibration-re-establishes-the-abstention-drift-canary",
@@ -158145,7 +158334,7 @@
   "type": "Concept",
   "quote": "the monitoring side leans on a sentinel set plus blinded human review",
   "id": "monitoring-side",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "recency-sliced-scores-expose-the-drift-the-aggregate-hides",

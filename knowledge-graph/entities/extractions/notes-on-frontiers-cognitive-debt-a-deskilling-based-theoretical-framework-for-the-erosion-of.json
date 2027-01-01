@@ -1,0 +1,111 @@
+{
+ "note": "notes-on-frontiers-cognitive-debt-a-deskilling-based-theoretical-framework-for-the-erosion-of",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "dd036c3dafcc56bb",
+ "extracted_at": "2026-12-31T22:09:11-05:00",
+ "prompt_tokens": 1732,
+ "completion_tokens": 3600,
+ "reasoning_tokens": 2784,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 68.6,
+ "completion_tokens_all": 3600,
+ "entities": [
+  {
+   "name": "Cognitive debt",
+   "type": "Concept",
+   "quote": "The framework defines cognitive debt as the cumulative, path-dependent decline in independent analytical and evaluative capacity that results from chronic delegation of higher-order reasoning operations to generative AI."
+  },
+  {
+   "name": "Cognitive offloading",
+   "type": "Concept",
+   "quote": "unlike cognitive offloading which is task-bound and in principle reversible"
+  },
+  {
+   "name": "Generative AI",
+   "type": "Concept",
+   "quote": "chronic delegation of higher-order reasoning operations to generative AI"
+  },
+  {
+   "name": "Kosmyna et al. (2025)",
+   "type": "Paper",
+   "quote": "Kosmyna et al. (2025) found weakest neural connectivity in LLM-assisted writing"
+  },
+  {
+   "name": "Gerlich (2025)",
+   "type": "Paper",
+   "quote": "Gerlich (2025) found frequent use associated with lower critical-thinking scores mediated by offloading"
+  },
+  {
+   "name": "Bastani et al. (2025)",
+   "type": "Paper",
+   "quote": "Bastani et al. (2025) found unrestricted GPT-4 tutor users scored 17% lower on an unaided exam"
+  },
+  {
+   "name": "neural connectivity",
+   "type": "Metric",
+   "quote": "weakest neural connectivity in LLM-assisted writing"
+  },
+  {
+   "name": "critical-thinking scores",
+   "type": "Metric",
+   "quote": "lower critical-thinking scores mediated by offloading"
+  },
+  {
+   "name": "GPT-4",
+   "type": "Tool",
+   "quote": "unrestricted GPT-4 tutor users scored 17% lower on an unaided exam"
+  },
+  {
+   "name": "Deskilling theory",
+   "type": "Concept",
+   "quote": "from deskilling theory, which is built for procedural industrial skill rather than evaluative reasoning"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Cognitive debt",
+   "relation": "contrasts_with",
+   "target": "Cognitive offloading",
+   "quote": "Cognitive debt is defined as cumulative, path-dependent decline in independent analytical and evaluative capacity from chronic offloading, not confined to a single task, unlike cognitive offloading which is task-bound and in principle reversible.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts cognitive debt with task-bound, reversible cognitive offloading."
+  },
+  {
+   "source": "Cognitive debt",
+   "relation": "depends_on",
+   "target": "Generative AI",
+   "quote": "cognitive debt as the cumulative, path-dependent decline in independent analytical and evaluative capacity that results from chronic delegation of higher-order reasoning operations to generative AI",
+   "verifier": "supported",
+   "verifier_reason": "Quote defines cognitive debt as resulting from chronic delegation to generative AI."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Kosmyna et al. (2025)",
+   "relation": "measured_by",
+   "target": "neural connectivity",
+   "quote": "Kosmyna et al. (2025) found weakest neural connectivity in LLM-assisted writing",
+   "verifier": "co_mention",
+   "verifier_reason": "Neural connectivity is a finding/metric, not a benchmark; quote does not assert measured_by."
+  },
+  {
+   "source": "Gerlich (2025)",
+   "relation": "measured_by",
+   "target": "critical-thinking scores",
+   "quote": "Gerlich (2025) found frequent use associated with lower critical-thinking scores mediated by offloading",
+   "verifier": "co_mention",
+   "verifier_reason": "Critical-thinking scores are a reported metric, not a dataset/benchmark; no measured_by assertion."
+  }
+ ]
+}

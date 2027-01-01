@@ -1,0 +1,38 @@
+{
+ "note": "chronic-delegation-compounds-cognitive-debt-invisibly-until-unaided-performance-is",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 946,
+ "completion_tokens": 733,
+ "reasoning_tokens": 602,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.9,
+ "completion_tokens_all": 733,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Cognitive debt",
+   "relation": "depends_on",
+   "target": "Chronic delegation",
+   "verdict": "supported",
+   "reason": "Quote says chronic delegation compounds cognitive debt, linking the two causally."
+  },
+  {
+   "id": 1,
+   "source": "Field experiment",
+   "relation": "uses",
+   "target": "GPT-4",
+   "verdict": "supported",
+   "reason": "Field experiment involved unrestricted GPT-4 access for students."
+  },
+  {
+   "id": 2,
+   "source": "Hint-giving tutor",
+   "relation": "contrasts_with",
+   "target": "GPT-4",
+   "verdict": "supported",
+   "reason": "GPT-4 access and hint-giving tutor are set against each other as alternatives."
+  }
+ ]
+}

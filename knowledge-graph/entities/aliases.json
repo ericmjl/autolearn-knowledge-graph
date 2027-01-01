@@ -71425,6 +71425,108 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "chronic-delegation": {
+   "name": "Chronic delegation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cognitive-debt": {
+   "name": "Cognitive debt",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "unaided-performance": {
+   "name": "Unaided performance",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ai-assisted-conditions": {
+   "name": "AI-assisted conditions",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reduced-retrieval-practice": {
+   "name": "Reduced retrieval practice",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fluency-induced-under-scrutiny": {
+   "name": "Fluency-induced under-scrutiny",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "illusory-competence": {
+   "name": "Illusory competence",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hint-giving-tutor": {
+   "name": "Hint-giving tutor",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "field-experiment": {
+   "name": "Field experiment",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cognitive-debt-a-deskilling-based-theoretical-framework": {
+   "name": "Cognitive debt: a deskilling-based theoretical framework",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "generative-ai": {
+   "name": "Generative AI",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "kosmyna-et-al.": {
+   "name": "Kosmyna et al. (2025)",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gerlich": {
+   "name": "Gerlich (2025)",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bastani-et-al.": {
+   "name": "Bastani et al. (2025)",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "neural-connectivity": {
+   "name": "neural connectivity",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "critical-thinking-scores": {
+   "name": "critical-thinking scores",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "deskilling-theory": {
+   "name": "Deskilling theory",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -111780,6 +111882,76 @@
    "string": 0.848,
    "cosine": 0.76,
    "note": "recalibration-re-establishes-the-abstention-drift-canary",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Chronic delegation",
+   "b": "dynamic delegation",
+   "b_id": "dynamic-delegation",
+   "string": 0.778,
+   "cosine": 0.825,
+   "note": "chronic-delegation-compounds-cognitive-debt-invisibly-until-unaided-performance-is",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Cognitive debt",
+   "b": "Cognitive decline",
+   "b_id": "cognitive-decline",
+   "string": 0.774,
+   "cosine": 0.775,
+   "note": "chronic-delegation-compounds-cognitive-debt-invisibly-until-unaided-performance-is",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Unaided performance",
+   "b": "AI performance",
+   "b_id": "ai-performance",
+   "string": 0.848,
+   "cosine": 0.729,
+   "note": "chronic-delegation-compounds-cognitive-debt-invisibly-until-unaided-performance-is",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "AI-assisted conditions",
+   "b": "AI-assisted reconstruction",
+   "b_id": "ai-assisted-reconstruction",
+   "string": 0.809,
+   "cosine": 0.852,
+   "note": "chronic-delegation-compounds-cognitive-debt-invisibly-until-unaided-performance-is",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Field experiment",
+   "b": "fixed-task experiments",
+   "b_id": "fixed-task-experiments",
+   "string": 0.811,
+   "cosine": 0.756,
+   "note": "chronic-delegation-compounds-cognitive-debt-invisibly-until-unaided-performance-is",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Kosmyna et al. (2025)",
+   "b": "Kim et al.",
+   "b_id": "kim-et-al.",
+   "string": 0.75,
+   "cosine": 0.742,
+   "note": "notes-on-frontiers-cognitive-debt-a-deskilling-based-theoretical-framework-for-the-erosion-of",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Bastani et al. (2025)",
+   "b": "Pan et al. (2022)",
+   "b_id": "pan-et-al.",
+   "string": 0.75,
+   "cosine": 0.785,
+   "note": "notes-on-frontiers-cognitive-debt-a-deskilling-based-theoretical-framework-for-the-erosion-of",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

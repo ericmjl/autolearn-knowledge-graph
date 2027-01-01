@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-frontiers-cognitive-debt-a-deskilling-based-theoretical-framework-for-the-erosion-of",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1026,
+ "completion_tokens": 1539,
+ "reasoning_tokens": 1354,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 34.6,
+ "completion_tokens_all": 1539,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Cognitive debt",
+   "relation": "contrasts_with",
+   "target": "Cognitive offloading",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts cognitive debt with task-bound, reversible cognitive offloading."
+  },
+  {
+   "id": 1,
+   "source": "Cognitive debt",
+   "relation": "depends_on",
+   "target": "Generative AI",
+   "verdict": "supported",
+   "reason": "Quote defines cognitive debt as resulting from chronic delegation to generative AI."
+  },
+  {
+   "id": 2,
+   "source": "Kosmyna et al. (2025)",
+   "relation": "measured_by",
+   "target": "neural connectivity",
+   "verdict": "co_mention",
+   "reason": "Neural connectivity is a finding/metric, not a benchmark; quote does not assert measured_by."
+  },
+  {
+   "id": 3,
+   "source": "Gerlich (2025)",
+   "relation": "measured_by",
+   "target": "critical-thinking scores",
+   "verdict": "co_mention",
+   "reason": "Critical-thinking scores are a reported metric, not a dataset/benchmark; no measured_by assertion."
+  }
+ ]
+}
