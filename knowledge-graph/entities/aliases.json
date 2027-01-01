@@ -15886,7 +15886,9 @@
   "single-agent-baseline": {
    "name": "single-agent baseline",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "single-agent baselines"
+   ],
    "status": "auto"
   },
   "two-stage-test": {
@@ -71175,6 +71177,84 @@
    "type": "Tool",
    "aliases": [],
    "status": "auto"
+  },
+  "evidence-grounded-verdicts": {
+   "name": "Evidence-grounded verdicts",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "verdict-grammar": {
+   "name": "Verdict grammar",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "inter-agent-sycophancy": {
+   "name": "Inter-agent sycophancy",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "unconstrained-pair": {
+   "name": "unconstrained pair",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "github-pull-request-diffs": {
+   "name": "GitHub pull-request diffs",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mars-panel": {
+   "name": "MARS panel",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "evidence-grounded-disagreement-in-agentic-code-review": {
+   "name": "Evidence-Grounded Disagreement in Agentic Code Review",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "evidence-grounded-disagreement-protocol": {
+   "name": "Evidence-Grounded Disagreement protocol",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reviewer": {
+   "name": "reviewer",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "two-review-agents": {
+   "name": "two review agents",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "qiu-and-gill": {
+   "name": "Qiu and Gill",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reviewer-critic-pair": {
+   "name": "reviewer-critic pair",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "zero-shot-agent": {
+   "name": "zero-shot agent",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -111350,6 +111430,36 @@
    "string": 0.867,
    "cosine": 0.745,
    "note": "notes-on-llm-routers-cut-inference-costs-30-governance-challenges-bureau-of-ai-ai-governance-model",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "MARS panel",
+   "b": "human panel",
+   "b_id": "human-panel",
+   "string": 0.762,
+   "cosine": 0.793,
+   "note": "evidence-grounded-verdicts-not-reviewer-count-decide-whether-adversarial-review-pays",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "reviewer",
+   "b": "review",
+   "b_id": "review",
+   "string": 0.857,
+   "cosine": 0.884,
+   "note": "notes-on-evidence-grounded-disagreement-in-agentic-code-review-adversarial-review-agentpatterns-ai",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "two review agents",
+   "b": "Auto-review",
+   "b_id": "auto-review",
+   "string": 0.857,
+   "cosine": 0.727,
+   "note": "notes-on-evidence-grounded-disagreement-in-agentic-code-review-adversarial-review-agentpatterns-ai",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

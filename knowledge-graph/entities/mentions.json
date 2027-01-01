@@ -5568,7 +5568,7 @@
   "type": "Concept",
   "quote": "the quality score against the task-specific threshold",
   "id": "task-specific-threshold",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-routing-audit-trail-records-model-rationale-and-measured-quality-against-a-task",
@@ -5586,7 +5586,7 @@
   "type": "Organization",
   "quote": "The Bureau of AI source turns those gaps into five priorities.",
   "id": "bureau-of-ai",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-routing-audit-trail-records-model-rationale-and-measured-quality-against-a-task",
@@ -5631,7 +5631,7 @@
   "type": "Concept",
   "quote": "the trail is both the compliance ledger and the re-verification target",
   "id": "compliance-ledger",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-routing-audit-trail-records-model-rationale-and-measured-quality-against-a-task",
@@ -5640,7 +5640,7 @@
   "type": "Concept",
   "quote": "the trail itself re-verified as a black-box claim",
   "id": "black-box-claim",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-same-model-verifier-must-test-disagreement-and-consensus",
@@ -29778,6 +29778,114 @@
   "type": "Dataset",
   "quote": "On the drift arm, the lifecycle re-audit revoked 54 to 99% of committed artifacts",
   "id": "drift-arm",
+  "how": "alias"
+ },
+ {
+  "note": "evidence-grounded-verdicts-not-reviewer-count-decide-whether-adversarial-review-pays",
+  "kind": "evergreen",
+  "surface": "Evidence-grounded verdicts",
+  "type": "Concept",
+  "quote": "Evidence-grounded verdicts, not reviewer count, decide whether adversarial review pays",
+  "id": "evidence-grounded-verdicts",
+  "how": "new"
+ },
+ {
+  "note": "evidence-grounded-verdicts-not-reviewer-count-decide-whether-adversarial-review-pays",
+  "kind": "evergreen",
+  "surface": "Adversarial review",
+  "type": "Method",
+  "quote": "Evidence-grounded verdicts, not reviewer count, decide whether adversarial review pays",
+  "id": "adversarial-review",
+  "how": "alias"
+ },
+ {
+  "note": "evidence-grounded-verdicts-not-reviewer-count-decide-whether-adversarial-review-pays",
+  "kind": "evergreen",
+  "surface": "Verdict grammar",
+  "type": "Concept",
+  "quote": "the verdict grammar is what blocks the collapse",
+  "id": "verdict-grammar",
+  "how": "new"
+ },
+ {
+  "note": "evidence-grounded-verdicts-not-reviewer-count-decide-whether-adversarial-review-pays",
+  "kind": "evergreen",
+  "surface": "Inter-agent sycophancy",
+  "type": "Concept",
+  "quote": "Inter-agent sycophancy amplifies disagreement collapse",
+  "id": "inter-agent-sycophancy",
+  "how": "new"
+ },
+ {
+  "note": "evidence-grounded-verdicts-not-reviewer-count-decide-whether-adversarial-review-pays",
+  "kind": "evergreen",
+  "surface": "unconstrained pair",
+  "type": "Method",
+  "quote": "the unconstrained pair scored F1 0.457",
+  "id": "unconstrained-pair",
+  "how": "new"
+ },
+ {
+  "note": "evidence-grounded-verdicts-not-reviewer-count-decide-whether-adversarial-review-pays",
+  "kind": "evergreen",
+  "surface": "GitHub pull-request diffs",
+  "type": "Dataset",
+  "quote": "On 100 real GitHub pull-request diffs",
+  "id": "github-pull-request-diffs",
+  "how": "new"
+ },
+ {
+  "note": "evidence-grounded-verdicts-not-reviewer-count-decide-whether-adversarial-review-pays",
+  "kind": "evergreen",
+  "surface": "F1",
+  "type": "Metric",
+  "quote": "scored F1 0.457",
+  "id": "f1",
+  "how": "alias"
+ },
+ {
+  "note": "evidence-grounded-verdicts-not-reviewer-count-decide-whether-adversarial-review-pays",
+  "kind": "evergreen",
+  "surface": "MARS panel",
+  "type": "Method",
+  "quote": "the MARS panel at 0.501",
+  "id": "mars-panel",
+  "how": "new"
+ },
+ {
+  "note": "evidence-grounded-verdicts-not-reviewer-count-decide-whether-adversarial-review-pays",
+  "kind": "evergreen",
+  "surface": "SWE-bench Verified",
+  "type": "Dataset",
+  "quote": "pass rate on SWE-bench Verified",
+  "id": "swe-bench-verified",
+  "how": "alias"
+ },
+ {
+  "note": "evidence-grounded-verdicts-not-reviewer-count-decide-whether-adversarial-review-pays",
+  "kind": "evergreen",
+  "surface": "pass rate",
+  "type": "Metric",
+  "quote": "75.2% pass rate",
+  "id": "pass-rate",
+  "how": "alias"
+ },
+ {
+  "note": "evidence-grounded-verdicts-not-reviewer-count-decide-whether-adversarial-review-pays",
+  "kind": "evergreen",
+  "surface": "Evidence-Grounded Disagreement in Agentic Code Review",
+  "type": "Paper",
+  "quote": "Evidence-Grounded Disagreement in Agentic Code Review (Adversarial Review)",
+  "id": "evidence-grounded-disagreement-in-agentic-code-review",
+  "how": "new"
+ },
+ {
+  "note": "evidence-grounded-verdicts-not-reviewer-count-decide-whether-adversarial-review-pays",
+  "kind": "evergreen",
+  "surface": "AgentPatterns.ai",
+  "type": "Organization",
+  "quote": "AgentPatterns.ai",
+  "id": "agentpatterns.ai",
   "how": "alias"
  },
  {
@@ -79740,6 +79848,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-evidence-grounded-disagreement-in-agentic-code-review-adversarial-review-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "Evidence-Grounded Disagreement protocol",
+  "type": "Method",
+  "quote": "The source describes the Evidence-Grounded Disagreement protocol for agentic code review: a main agent writes the artifact, a reviewer inspects it, and a critic audits the reviewer rather than the code.",
+  "id": "evidence-grounded-disagreement-protocol",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-evidence-grounded-disagreement-in-agentic-code-review-adversarial-review-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "reviewer",
+  "type": "Concept",
+  "quote": "The source describes the Evidence-Grounded Disagreement protocol for agentic code review: a main agent writes the artifact, a reviewer inspects it, and a critic audits the reviewer rather than the code.",
+  "id": "reviewer",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-evidence-grounded-disagreement-in-agentic-code-review-adversarial-review-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "two review agents",
+  "type": "Concept",
+  "quote": "Asked to agree on a joint output, two review agents tended to agree with each other and did not always find the truth; on 100 real GitHub pull-request diffs the pair scored F1 0.457, below a single reviewer at 0.495, two independent reviewers at 0.503 and the MARS panel at 0.501 (Qiu and Gill, 2026).",
+  "id": "two-review-agents",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-evidence-grounded-disagreement-in-agentic-code-review-adversarial-review-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "F1",
+  "type": "Metric",
+  "quote": "Asked to agree on a joint output, two review agents tended to agree with each other and did not always find the truth; on 100 real GitHub pull-request diffs the pair scored F1 0.457, below a single reviewer at 0.495, two independent reviewers at 0.503 and the MARS panel at 0.501 (Qiu and Gill, 2026).",
+  "id": "f1",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-evidence-grounded-disagreement-in-agentic-code-review-adversarial-review-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "pass rate",
+  "type": "Metric",
+  "quote": "Against that sits a real bill: roughly 4.5 times the tokens of a zero-shot run, buying a 75.2% pass rate against 71.6% on SWE-bench Verified (Qiu and Gill, 2026).",
+  "id": "pass-rate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-evidence-grounded-disagreement-in-agentic-code-review-adversarial-review-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "SWE-bench Verified",
+  "type": "Dataset",
+  "quote": "Against that sits a real bill: roughly 4.5 times the tokens of a zero-shot run, buying a 75.2% pass rate against 71.6% on SWE-bench Verified (Qiu and Gill, 2026).",
+  "id": "swe-bench-verified",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-evidence-grounded-disagreement-in-agentic-code-review-adversarial-review-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "false consensus",
+  "type": "Concept",
+  "quote": "In one recorded case the critic raised a real bug, the reviewer rebutted with an argument citing no code, the critic yielded, and the verdict flipped to agreement with the bug dropped; the authors call this false consensus (Qiu and Gill, 2026).",
+  "id": "false-consensus",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-evidence-grounded-disagreement-in-agentic-code-review-adversarial-review-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "Qiu and Gill",
+  "type": "Person",
+  "quote": "In one recorded case the critic raised a real bug, the reviewer rebutted with an argument citing no code, the critic yielded, and the verdict flipped to agreement with the bug dropped; the authors call this false consensus (Qiu and Gill, 2026).",
+  "id": "qiu-and-gill",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-evidence-grounded-disagreement-in-agentic-code-review-adversarial-review-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "sycophancy",
+  "type": "Concept",
+  "quote": "An operational study found sycophancy amplifies disagreement collapse before reaching a correct conclusion in multi-agent debates and yields lower accuracy than single-agent baselines (Peacemaker or Troublemaker, 2025).",
+  "id": "sycophancy",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-evidence-grounded-disagreement-in-agentic-code-review-adversarial-review-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "single-agent baselines",
+  "type": "Concept",
+  "quote": "An operational study found sycophancy amplifies disagreement collapse before reaching a correct conclusion in multi-agent debates and yields lower accuracy than single-agent baselines (Peacemaker or Troublemaker, 2025).",
+  "id": "single-agent-baseline",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-evidence-grounded-disagreement-in-agentic-code-review-adversarial-review-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "reviewer-critic pair",
+  "type": "Method",
+  "quote": "On an astropy repair task a zero-shot agent's 24-line patch passed hidden tests, while the reviewer-critic pair shipped a 32-line patch that added an unrequested method and removed a stable class variable and failed; a separate case had the judge mark 3 of 5 resulting comments as fabricated (Qiu and Gill, 2026).",
+  "id": "reviewer-critic-pair",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-evidence-grounded-disagreement-in-agentic-code-review-adversarial-review-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "zero-shot agent",
+  "type": "Method",
+  "quote": "On an astropy repair task a zero-shot agent's 24-line patch passed hidden tests, while the reviewer-critic pair shipped a 32-line patch that added an unrequested method and removed a stable class variable and failed; a separate case had the judge mark 3 of 5 resulting comments as fabricated (Qiu and Gill, 2026).",
+  "id": "zero-shot-agent",
+  "how": "new"
+ },
+ {
   "note": "notes-on-evidentialrag-quantifying-and-mitigating-information-conflict-in-multi-source-retrieval",
   "kind": "source-note",
   "surface": "EvidentialRAG",
@@ -103380,7 +103596,7 @@
   "type": "Concept",
   "quote": "a one-application-one-model governance assumption breaks",
   "id": "one-application-one-model-assumption",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-routers-cut-inference-costs-30-governance-challenges-bureau-of-ai-ai-governance-model",
@@ -103398,7 +103614,7 @@
   "type": "Concept",
   "quote": "directing each request to the least expensive model that meets a quality threshold",
   "id": "quality-threshold",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-routers-cut-inference-costs-30-governance-challenges-bureau-of-ai-ai-governance-model",
@@ -103416,7 +103632,7 @@
   "type": "Method",
   "quote": "purpose-built evaluators that run with low latency and no external API calls keep verification manageable",
   "id": "purpose-built-evaluators",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-routers-cut-inference-costs-30-governance-challenges-bureau-of-ai-ai-governance-model",
@@ -103425,7 +103641,7 @@
   "type": "Concept",
   "quote": "Task-specific quality thresholds are policy controls",
   "id": "task-specific-quality-thresholds",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-routers-cut-inference-costs-30-governance-challenges-bureau-of-ai-ai-governance-model",
@@ -103443,7 +103659,7 @@
   "type": "Concept",
   "quote": "documented in the AI Management System with governance approval and version control",
   "id": "ai-management-system",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-routers-cut-inference-costs-30-governance-challenges-bureau-of-ai-ai-governance-model",
@@ -103461,7 +103677,7 @@
   "type": "Concept",
   "quote": "Model-aware telemetry is required on every request",
   "id": "model-aware-telemetry",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-routers-cut-inference-costs-30-governance-challenges-bureau-of-ai-ai-governance-model",
@@ -103470,7 +103686,7 @@
   "type": "Tool",
   "quote": "FinOps tools attribute tokens by team and product",
   "id": "finops-tools",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-wiki-is-not-a-rag-replacement-it-s-a-synthesis-time-decision",

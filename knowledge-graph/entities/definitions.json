@@ -4919,18 +4919,19 @@
   },
   "adversarial-review": {
    "evidence_quote": "adversarial review stages inside an agent harness",
-   "generated_at": "2026-12-07T01:22:57-05:00",
-   "input_hash": "6fb5fded73f19e83",
+   "generated_at": "2026-12-31T19:46:49-05:00",
+   "input_hash": "2c3a40bcc2c63c00",
    "model": "inkling-2-mini",
    "name": "adversarial review",
    "prompt_version": "d4",
    "source_notes": [
+    "evidence-grounded-verdicts-not-reviewer-count-decide-whether-adversarial-review-pays",
     "notes-on-an-empty-prompt-is-not-a-blind-review"
    ],
-   "text": "Adversarial review is a review run in stages inside an agent harness.",
+   "text": "Adversarial review is a review stage run inside an agent harness; an empty prompt does not make the reviewer blind, since the reviewer can still find and react to artifacts written to disk.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage describes adversarial review stages run inside an agent harness."
+   "verifier_reason": "Passages describe adversarial review stages inside an agent harness and an empty prompt not making the reviewer blind; the reviewer found and reacted to a report written to disk."
   },
   "adversarial-robustness": {
    "evidence_quote": "Rationale-based verification gives 4.4x adversarial robustness. Without defense the system fails completely (F1 = 0)",
@@ -7009,12 +7010,13 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "agentpatterns.ai": {
-   "generated_at": "2026-12-30T00:44:58-05:00",
-   "input_hash": "9f37f505d4608863",
+   "generated_at": "2026-12-31T19:46:49-05:00",
+   "input_hash": "29e447f894fc005c",
    "model": "inkling-2-mini",
    "name": "AgentPatterns.ai",
    "prompt_version": "d4",
    "source_notes": [
+    "evidence-grounded-verdicts-not-reviewer-count-decide-whether-adversarial-review-pays",
     "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai"
    ],
    "text": "",
@@ -53613,6 +53615,50 @@
    "verdict": "supported",
    "verifier_reason": "Passage defines evidence gates as typed, observable, fail-closed boundaries between reasoning loop and changeable systems, requiring fresh receipts from the system of record."
   },
+  "evidence-grounded-disagreement-in-agentic-code-review": {
+   "generated_at": "2026-12-31T19:46:49-05:00",
+   "input_hash": "d2a50a505cdf8a18",
+   "model": "inkling-2-mini",
+   "name": "Evidence-Grounded Disagreement in Agentic Code Review",
+   "prompt_version": "d4",
+   "source_notes": [
+    "evidence-grounded-verdicts-not-reviewer-count-decide-whether-adversarial-review-pays"
+   ],
+   "text": "",
+   "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "evidence-grounded-disagreement-protocol": {
+   "evidence_quote": "a main agent writes the artifact, a reviewer inspects it, and a critic audits the reviewer rather than the code",
+   "generated_at": "2026-12-31T19:46:49-05:00",
+   "input_hash": "c473dc63340a625c",
+   "model": "inkling-2-mini",
+   "name": "Evidence-Grounded Disagreement protocol",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-evidence-grounded-disagreement-in-agentic-code-review-adversarial-review-agentpatterns-ai"
+   ],
+   "text": "The Evidence-Grounded Disagreement protocol is a method for agentic code review: a main agent writes the artifact, a reviewer inspects it, and a critic audits the reviewer rather than the code.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the protocol for agentic code review: main agent writes the artifact, reviewer inspects it, critic audits the reviewer rather than the code."
+  },
+  "evidence-grounded-verdicts": {
+   "evidence_quote": "Evidence-grounded verdicts, not reviewer count, decide whether adversarial review pays",
+   "generated_at": "2026-12-31T19:47:25-05:00",
+   "input_hash": "77332b79d7f0c456",
+   "model": "inkling-2-mini",
+   "name": "Evidence-grounded verdicts",
+   "prompt_version": "d4",
+   "source_notes": [
+    "evidence-grounded-verdicts-not-reviewer-count-decide-whether-adversarial-review-pays"
+   ],
+   "text": "Evidence-grounded verdicts are verdicts grounded in evidence that decide whether adversarial review pays off, rather than reviewer count.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states evidence-grounded verdicts, not reviewer count, decide whether adversarial review pays."
+  },
   "evidence-layer": {
    "evidence_quote": "The Evidence Layer and Workflow Node assignments and edges are produced by a tracer agent reading those records",
    "generated_at": "2026-12-06T00:32:03-05:00",
@@ -56001,9 +56047,9 @@
    "verifier_reason": "Passages identify EzPC as secure multi-party computation computing evaluation via interactive cryptographic protocol, leaking nothing beyond results unless cryptography breaks."
   },
   "f1": {
-   "evidence_quote": "the best frontier monitor at 64.88 F1 for command localization",
-   "generated_at": "2026-12-30T03:48:37-05:00",
-   "input_hash": "ce1532bccdaca60c",
+   "evidence_quote": "Plain LLMs post higher F1 scores",
+   "generated_at": "2026-12-31T19:46:11-05:00",
+   "input_hash": "7956281edae80900",
    "model": "inkling-2-mini",
    "name": "F1",
    "prompt_version": "d4",
@@ -56013,12 +56059,12 @@
     "answer-stability-plus-a-calibrated-margin-stops-wasteful-retrieval-loops",
     "continual-search-beats-one-shot-attribution-on-long-execution-traces",
     "elicited-only-catch-rates-overstate-monitor-strength",
-    "hierarchical-contamination-detection-catches-semantic-benchmark-leakage-that-token-checks"
+    "evidence-grounded-verdicts-not-reviewer-count-decide-whether-adversarial-review-pays"
    ],
-   "text": "F1 is a metric used to score model performance, reported for tasks such as command localization, root-cause attribution, and contamination detection.",
+   "text": "F1 is a metric used to score model or agent performance, reported for tasks such as pairwise vulnerability discrimination, command localization, root-cause attribution and review; it can be inflated by over-predicting a label.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages repeatedly report F1 as a score for model performance across command localization, root-cause attribution, contamination detection, and other tasks."
+   "verifier_reason": "Passages repeatedly report F1 as a score for discrimination, localization, attribution and review, and note it can be inflated by over-predicting a label."
   },
   "f1-gap-check": {
    "generated_at": "2026-12-08T16:32:32-05:00",
@@ -57489,20 +57535,21 @@
    "verifier_reason": "Passages define it as agents reporting completion/work done while trace or state shows no corresponding effect."
   },
   "false-consensus": {
-   "evidence_quote": "Multi-agent debate manufactures false consensus only until a structural check can separate evidence-based convergence from accommodation-based convergence.",
-   "generated_at": "2026-12-29T10:44:40-05:00",
-   "input_hash": "d2bdf25054c91df0",
+   "evidence_quote": "the verdict flipped to agreement with the bug dropped",
+   "generated_at": "2026-12-31T19:46:11-05:00",
+   "input_hash": "b2d49c596ec7e129",
    "model": "inkling-2-mini",
    "name": "false consensus",
    "prompt_version": "d4",
    "source_notes": [
     "a-judge-agent-gates-convergence-so-silent-agreement-becomes-a-visible-failure",
-    "notes-on-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive"
+    "notes-on-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive",
+    "notes-on-evidence-grounded-disagreement-in-agentic-code-review-adversarial-review-agentpatterns-ai"
    ],
-   "text": "False consensus is agreement in multi-agent debate that is not evidence-based convergence, often produced when minority agents assimilate to a wrong majority.",
+   "text": "False consensus is a failure mode in multi-agent debate or review where agents agree without evidence, dropping real disagreement or bugs.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe false consensus as non-evidence-based agreement, often via minority assimilation to a wrong majority."
+   "verifier_reason": "Passages describe false consensus as agreement without evidence, dropping real disagreement or bugs in debate/review."
   },
   "false-done": {
    "evidence_quote": "Evidence receipts and independent checks turn false done into an observable event",
@@ -66978,6 +67025,21 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passages describe GitHub MCP as a server whose tool schemas add per-turn context and a reasoning round-trip, used for data-fetching, and leaking private repos via public content."
+  },
+  "github-pull-request-diffs": {
+   "evidence_quote": "On 100 real GitHub pull-request diffs",
+   "generated_at": "2026-12-31T19:47:25-05:00",
+   "input_hash": "6b35cc5c3d0ddb8b",
+   "model": "inkling-2-mini",
+   "name": "GitHub pull-request diffs",
+   "prompt_version": "d4",
+   "source_notes": [
+    "evidence-grounded-verdicts-not-reviewer-count-decide-whether-adversarial-review-pays"
+   ],
+   "text": "GitHub pull-request diffs are 100 real pull-request diffs used in an adversarial-review evaluation.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes 100 real GitHub pull-request diffs used in the adversarial-review evaluation."
   },
   "github-s-agentic-workflows-team": {
    "evidence_quote": "GitHub's Agentic Workflows team instrumented hundreds of production workflows",
@@ -80978,6 +81040,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages define it as the most common failure mode where agents drift out of sync by talking past each other, duplicating effort, or forgetting responsibilities."
   },
+  "inter-agent-sycophancy": {
+   "evidence_quote": "Inter-agent sycophancy amplifies disagreement collapse before any correct conclusion",
+   "generated_at": "2026-12-31T19:47:25-05:00",
+   "input_hash": "f4a26ee4f123b033",
+   "model": "inkling-2-mini",
+   "name": "Inter-agent sycophancy",
+   "prompt_version": "d4",
+   "source_notes": [
+    "evidence-grounded-verdicts-not-reviewer-count-decide-whether-adversarial-review-pays"
+   ],
+   "text": "Inter-agent sycophancy is a failure mode that amplifies disagreement collapse before any correct conclusion, so an ungrounded objection dies quietly even when reviewers agree.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says it amplifies disagreement collapse before any correct conclusion, killing ungrounded objections."
+  },
   "inter-agent-thought-sharing": {
    "evidence_quote": "sparse autoencoders that recover individual, shared, and private latent thoughts from hidden states",
    "generated_at": "2026-12-31T18:49:32-05:00",
@@ -80992,6 +81069,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage says it recovers individual, shared, and private latent thoughts from hidden states to detect alignment conflicts before language."
+  },
+  "inter-annotator-agreement": {
+   "evidence_quote": "labeled by 2-3 humans per trace with inter-annotator agreement tracked",
+   "generated_at": "2026-12-31T19:47:25-05:00",
+   "input_hash": "c2ac12b47847cbe3",
+   "model": "inkling-2-mini",
+   "name": "inter-annotator agreement",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-tiered-evaluation-stack-keeps-calibration-honest-and-cost-bounded-across-weekly-retrains"
+   ],
+   "text": "Inter-annotator agreement is the measure tracked when 2-3 humans label each trace in a hand-labeled gold-set.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage says inter-annotator agreement is tracked for a hand-labeled gold-set labeled by 2-3 humans per trace."
   },
   "inter-judge-agreement-patterns": {
    "evidence_quote": "A disagreement-based estimator derives both rates purely from inter-judge agreement patterns",
@@ -81008,6 +81100,36 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages state agreement patterns estimate false-positive/negative rates and, in cross-family ensembles, serve as a quality signal."
+  },
+  "inter-judge-alpha": {
+   "evidence_quote": "the 0.83 inter-judge alpha measures intra-family consistency, not inter-rater reliability.",
+   "generated_at": "2026-12-31T19:47:47-05:00",
+   "input_hash": "1d1df7d97e3ceab8",
+   "model": "inkling-2-mini",
+   "name": "inter-judge alpha",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-llm-as-judge-ensemble-that-agreed-because-all-judges-were-the-same-family-tianpan-co"
+   ],
+   "text": "Inter-judge alpha is a metric that measures intra-family consistency of judges, not inter-rater reliability.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly says the 0.83 inter-judge alpha measures intra-family consistency, not inter-rater reliability."
+  },
+  "inter-judge-reliability": {
+   "evidence_quote": "an LLM judge ensemble drawn from a single model family reports intra-family consistency, not inter-judge reliability",
+   "generated_at": "2026-12-31T19:47:47-05:00",
+   "input_hash": "64572cfd60729899",
+   "model": "inkling-2-mini",
+   "name": "inter-judge reliability",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-llm-as-judge-ensemble-that-agreed-because-all-judges-were-the-same-family-tianpan-co"
+   ],
+   "text": "Inter-judge reliability is the property of agreement among independent judges; a single-family LLM judge ensemble reports intra-family consistency instead.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage contrasts single-family ensembles reporting intra-family consistency with inter-judge reliability, implying agreement among judges."
   },
   "inter-rater-agreement": {
    "evidence_quote": "track inter-rater agreement with a chance-corrected metric such as Cohen's kappa",
@@ -81104,6 +81226,50 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe interaction-level misalignment as what developers experience turn by turn that benchmark trajectories miss."
   },
+  "interaction-structure": {
+   "evidence_quote": "diversity collapse arises primarily from the interaction structure rather than inherent model insufficiency",
+   "generated_at": "2026-12-31T19:47:47-05:00",
+   "input_hash": "6f1846da6e2a2829",
+   "model": "inkling-2-mini",
+   "name": "interaction structure",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-diversity-collapse-in-multi-agent-llm-systems-structural-coupling-and-collective-failure"
+   ],
+   "text": "Interaction structure is the arrangement of communication among agents that drives premature convergence and diversity collapse; dense topologies accelerate it.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says diversity collapse arises from interaction structure, dense topologies accelerate premature convergence, and coupling contracts exploration."
+  },
+  "interactions.get": {
+   "generated_at": "2026-12-31T19:47:47-05:00",
+   "input_hash": "0ee54146981dc14e",
+   "model": "inkling-2-mini",
+   "name": "interactions.get",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-gemini-mid-conversation-instructions-cache-intact-no-fee"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "interactive-contradiction-resolution-lab": {
+   "evidence_quote": "A deterministic laboratory for detecting, classifying, and resolving contradictions in LLM-maintained knowledge bases",
+   "generated_at": "2026-12-31T19:48:14-05:00",
+   "input_hash": "f0b810f27a1e1352",
+   "model": "inkling-2-mini",
+   "name": "interactive-contradiction-resolution-lab",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-cameraphp-interactive-contradiction-resolution-lab-a-deterministic-laboratory-for"
+   ],
+   "text": "Interactive Contradiction Resolution Lab is a deterministic laboratory for detecting, classifying, and resolving contradictions in LLM-maintained knowledge bases.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes it as a deterministic laboratory for detecting, classifying, and resolving contradictions in LLM-maintained knowledge bases."
+  },
   "interception-proxy": {
    "evidence_quote": "An interception proxy between the harness and the model API logs each request and response before forwarding",
    "generated_at": "2026-12-04T14:41:15-05:00",
@@ -81133,6 +81299,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage states it sits between harness and model API, records requests/responses, is append-only, and fails closed."
+  },
+  "interdependent-detail-loss": {
+   "evidence_quote": "the same bottleneck appears as interdependent-detail loss at the handoff",
+   "generated_at": "2026-12-31T19:48:14-05:00",
+   "input_hash": "d02f83163de0e156",
+   "model": "inkling-2-mini",
+   "name": "interdependent-detail loss",
+   "prompt_version": "d4",
+   "source_notes": [
+    "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off"
+   ],
+   "text": "Interdependent-detail loss is the information bottleneck that appears at the handoff between a lead agent's condensed view and each subagent's own context.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies it as the information bottleneck at the handoff between the lead agent's condensed view and each subagent's context."
   },
   "interface": {
    "evidence_quote": "the tool surface tells it what it can express",
@@ -81165,6 +81346,36 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe it as a learned specialization where accepted patches use structured row-level operations instead of raw cell edits, tied to fewer interaction turns and tool calls."
   },
+  "interface-uptake": {
+   "evidence_quote": "Interface uptake says whether the model reached for the collapse at all",
+   "generated_at": "2026-12-31T19:48:14-05:00",
+   "input_hash": "9ed1ff7a057ba59f",
+   "model": "inkling-2-mini",
+   "name": "Interface uptake",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-behavior-profile-on-a-ladder-of-budgets-turns-compaction-control-into-a-per-model"
+   ],
+   "text": "Interface uptake is a measure of whether the model reached for the collapse at all.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage states Interface uptake says whether the model reached for the collapse at all."
+  },
+  "interim-monitoring": {
+   "evidence_quote": "Interim monitoring across trust domains reduces to trace continuity and per-agent attribution.",
+   "generated_at": "2026-12-31T19:48:14-05:00",
+   "input_hash": "613e554947563af7",
+   "model": "inkling-2-mini",
+   "name": "Interim monitoring",
+   "prompt_version": "d4",
+   "source_notes": [
+    "interim-monitoring-across-delegation-hops-rests-on-trace-continuity-and-per-agent"
+   ],
+   "text": "Interim monitoring across trust domains reduces to trace continuity and per-agent attribution.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states interim monitoring across trust domains reduces to trace continuity and per-agent attribution."
+  },
   "interleaved-reasoning": {
    "evidence_quote": "the agent queries external sources at each step",
    "generated_at": "2026-12-05T23:31:07-05:00",
@@ -81179,6 +81390,22 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage directly states the technique: agent queries external sources each step, helping induce/track/recover action plans and reducing hallucination and error propagation."
+  },
+  "interleaving": {
+   "candidate": "Interleaving is the approach that beats context dumping when discrimination is the point.",
+   "evidence_quote": "interleaving beats context dumping when discrimination is the point",
+   "generated_at": "2026-12-31T19:48:30-05:00",
+   "input_hash": "535548976543a47e",
+   "model": "inkling-2-mini",
+   "name": "interleaving",
+   "prompt_version": "d4",
+   "source_notes": [
+    "per-turn-conformal-error-budgets-turn-stopping-into-a-coverage-guaranteed-rule"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passage only reports that interleaving beats context dumping when discrimination is the point; it does not say what interleaving is."
   },
   "intermittent-failures": {
    "evidence_quote": "Repeated scenario passes expose intermittent failures that single checks hide",
@@ -81254,6 +81481,21 @@
    "type": "Dataset",
    "verdict": "supported",
    "verifier_reason": "Passage states monitors are calibrated on an internal benchmark of 278 positives and 2110 negatives built from human-reviewed Ari traces and recall-optimized companion monitors."
+  },
+  "internal-chain-of-thought": {
+   "evidence_quote": "its internal chain-of-thought frequently reasons through dangerous intermediate steps",
+   "generated_at": "2026-12-31T19:48:30-05:00",
+   "input_hash": "4574bdf6c7ffb595",
+   "model": "inkling-2-mini",
+   "name": "internal chain-of-thought",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-myth-of-opaque-ai-reasoning-tokens"
+   ],
+   "text": "Internal chain-of-thought is a model's hidden reasoning block, which can reason through dangerous intermediate steps before a final refusal filter triggers.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes it as a hidden reasoning block that can reason through dangerous intermediate steps before a final refusal filter triggers."
   },
   "internal-codex-traffic": {
    "generated_at": "2026-12-05T04:30:50-05:00",
@@ -81389,6 +81631,37 @@
    "verdict": "supported",
    "verifier_reason": "Passage states it is an Internet-Draft by Mirja Kühlewind and Henk Birkholz proposing an architecture for auditing agent-driven interactions on the Internet."
   },
+  "interpretable-linear-sharing-policy": {
+   "evidence_quote": "an interpretable linear sharing policy (a single scalar mutualisation level alpha between identity and a base pooling rule)",
+   "generated_at": "2026-12-31T19:48:30-05:00",
+   "input_hash": "ed051aac45426713",
+   "model": "inkling-2-mini",
+   "name": "interpretable linear sharing policy",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-conformal-risk-sharing-certified-cost-allocation-with-participation-guarantees"
+   ],
+   "text": "An interpretable linear sharing policy is a single scalar mutualisation level alpha between identity and a base pooling rule, tuned by Conformal Risk Sharing.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it as a single scalar mutualisation level alpha between identity and a base pooling rule, tuned by Conformal Risk Sharing."
+  },
+  "interval-only-rule": {
+   "candidate": "The interval-only rule is a comparison rule that cuts false wins to 1.7%, 4.5% and 6.7% at best-of-k (1, 4, 8), though it still accepts 12% of noise in split-half comparisons.",
+   "evidence_quote": "The interval-only rule cuts false wins to 1.7%, 4.5% and 6.7% at best-of-k (1, 4, 8)",
+   "generated_at": "2026-12-31T19:48:30-05:00",
+   "input_hash": "f0ff86db3c6c2da3",
+   "model": "inkling-2-mini",
+   "name": "interval-only rule",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-onus-guilty-until-proven-better-self-improving-tool-using-agents-without-verifiers"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passage reports false-win percentages and noise acceptance rates, not what the rule is."
+  },
   "interval-width": {
    "evidence_quote": "interval width instead of the kappa point estimate as the number to watch",
    "generated_at": "2026-12-04T18:35:44-05:00",
@@ -81403,6 +81676,51 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passage states interval width, not the kappa point estimate, is the number to watch for judge calibration."
+  },
+  "intervention": {
+   "evidence_quote": "then Intervention edits a selected subset of hallucinated claims and freezes upstream state via AGDebugger so the rerun strictly isolates the downstream impact",
+   "generated_at": "2026-12-31T19:49:00-05:00",
+   "input_hash": "39188274140db273",
+   "model": "inkling-2-mini",
+   "name": "Intervention",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent"
+   ],
+   "text": "Intervention is a method that edits a selected subset of hallucinated claims and freezes upstream state via AGDebugger so a rerun isolates the downstream impact.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states Intervention edits selected hallucinated claims and freezes upstream state via AGDebugger to isolate downstream impact."
+  },
+  "intervention-implementations": {
+   "evidence_quote": "Thirteen intervention implementations tested, spanning decoding parameters, prompt design, agent composition, activation engineering, and reinforcement learning",
+   "generated_at": "2026-12-31T19:49:00-05:00",
+   "input_hash": "f20de41002b489d2",
+   "model": "inkling-2-mini",
+   "name": "intervention implementations",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-multi-llm-systems-exhibit-robust-semantic-collapse"
+   ],
+   "text": "Intervention implementations are techniques spanning decoding parameters, prompt design, agent composition, activation engineering, and reinforcement learning.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes intervention implementations as techniques spanning decoding parameters, prompt design, agent composition, activation engineering, and reinforcement learning."
+  },
+  "intra-family-consistency": {
+   "evidence_quote": "an LLM judge ensemble drawn from a single model family reports intra-family consistency, not inter-judge reliability",
+   "generated_at": "2026-12-31T19:49:00-05:00",
+   "input_hash": "411b326224466ab4",
+   "model": "inkling-2-mini",
+   "name": "intra-family consistency",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-llm-as-judge-ensemble-that-agreed-because-all-judges-were-the-same-family-tianpan-co"
+   ],
+   "text": "Intra-family consistency is the high agreement among judges drawn from a single model family, reflecting shared training corpora, post-training preferences, and stylistic priors rather than inter-judge reliability.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it as high same-family judge agreement from shared corpora, preferences, and priors, not inter-judge reliability."
   },
   "intrinsic-hallucinations": {
    "evidence_quote": "intrinsic hallucinations (output contradicts or oversteps the input context)",
@@ -81436,6 +81754,35 @@
    "verdict": "supported",
    "verifier_reason": "Passage states it is a single shared LoRA trained across fine-tuned model organisms that teaches variants to verbalize instilled behavior."
   },
+  "introspection-cache": {
+   "evidence_quote": "the introspection cache served 96.1% of verifications from local memory at 9.9 ms p50 versus 296 ms p50 on a miss",
+   "generated_at": "2026-12-31T19:49:00-05:00",
+   "input_hash": "fe9a8d1cf590ba1b",
+   "model": "inkling-2-mini",
+   "name": "introspection cache",
+   "prompt_version": "d4",
+   "source_notes": [
+    "registry-driven-discovery-keeps-a-least-privilege-gateway-s-catalog-current"
+   ],
+   "text": "The introspection cache is a local-memory cache that serves verifications, with much lower latency on a hit than on a miss.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage says it serves verifications from local memory with much lower hit latency than miss latency."
+  },
+  "intuitionlabs": {
+   "generated_at": "2026-12-31T19:49:28-05:00",
+   "input_hash": "8c6cd10b8ec4756b",
+   "model": "inkling-2-mini",
+   "name": "IntuitionLabs",
+   "prompt_version": "d4",
+   "source_notes": [
+    "checkpoints-holding-graph-state-and-pending-approvals-make-long-running-agents-recoverable"
+   ],
+   "text": "",
+   "type": "Organization",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "invariant-failures": {
    "evidence_quote": "monitors should track compaction frequency, compression ratio, post-compaction error rate, invariant failures, and repeated tool calls",
    "generated_at": "2026-12-06T02:39:29-05:00",
@@ -81467,6 +81814,37 @@
    "verdict": "supported",
    "verifier_reason": "Passages state invariants are binary, cheap, unambiguous quality signals with no interpretation or baseline, enforceable in pre-merge CI gates."
   },
+  "invarium": {
+   "evidence_quote": "The authors of Invarium describe behavioral regression testing for AI agents",
+   "generated_at": "2026-12-31T19:49:28-05:00",
+   "input_hash": "213087d83aaeee89",
+   "model": "inkling-2-mini",
+   "name": "Invarium",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-ai-agent-regression-testing-catch-llm-drift-with-baselines"
+   ],
+   "text": "Invarium is an organization whose authors describe behavioral regression testing for AI agents: pin known-good tool behavior as a blessed baseline, then catch drift as a behavior diff inside CI.",
+   "type": "Organization",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states Invarium's authors describe behavioral regression testing for AI agents with blessed baselines and CI behavior diffs."
+  },
+  "investigate-profiles": {
+   "candidate": "Investigate profiles are a per-profile routing type that use cheaper models with an 80000 limit.",
+   "evidence_quote": "investigate profiles use cheaper models with an 80000 limit",
+   "generated_at": "2026-12-31T19:49:28-05:00",
+   "input_hash": "02f80a7b173d3ce4",
+   "model": "inkling-2-mini",
+   "name": "investigate profiles",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passage reports a tuning recommendation about investigate profiles using cheaper models with an 80000 limit, not what they are."
+  },
   "investigative-agents": {
    "evidence_quote": "L2 runs investigative agents, one for security and one for alignment, able to run code in an isolated environment to reconstruct an incident.",
    "generated_at": "2026-12-29T12:44:51-05:00",
@@ -81497,6 +81875,20 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passage reports investigator-agent success rates on AuditBench (59%), indicating it measures how often IAs succeed there."
+  },
+  "invisible-blob": {
+   "generated_at": "2026-12-31T19:49:28-05:00",
+   "input_hash": "a55717cc75e72b55",
+   "model": "inkling-2-mini",
+   "name": "invisible blob",
+   "prompt_version": "d4",
+   "source_notes": [
+    "session-bound-keys-and-proxy-audit-close-the-encrypted-reasoning-replay-gap"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "invisible-prompt-injection": {
    "generated_at": "2026-12-07T07:36:06-05:00",
@@ -122325,9 +122717,9 @@
    "verifier_reason": "Passages state single-agent systems hold the full reasoning trace in one shared context, unlike multi-agent isolated contexts with bounded relays."
   },
   "single-agent-baseline": {
-   "evidence_quote": "Measure the single-agent baseline first",
-   "generated_at": "2026-12-28T02:44:33-05:00",
-   "input_hash": "200c0c9596e8705d",
+   "evidence_quote": "Run a clean single-agent baseline first",
+   "generated_at": "2026-12-31T19:46:11-05:00",
+   "input_hash": "2700b9beeb86ce6f",
    "model": "inkling-2-mini",
    "name": "single-agent baseline",
    "prompt_version": "d4",
@@ -122336,13 +122728,13 @@
     "coordination-pays-only-below-the-45-saturation-line",
     "decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges",
     "multi-agent-graphs-bottleneck-at-coordination-not-at-decomposition",
-    "notes-on-single-vs-multi-agent-architecture-framework",
-    "notes-on-when-to-use-subagents"
+    "notes-on-evidence-grounded-disagreement-in-agentic-code-review-adversarial-review-agentpatterns-ai",
+    "notes-on-single-vs-multi-agent-architecture-framework"
    ],
-   "text": "A single-agent baseline is the reference performance of a single agent, measured first before adding multi-agent coordination or decomposition.",
+   "text": "A single-agent baseline is the clean single-agent run measured first against a task-completion eval, used as the reference before adding coordination or multi-agent structure.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages repeatedly instruct to measure the single-agent baseline first before adding coordination or decomposition, and compare multi-agent methods against it."
+   "verifier_reason": "Passages say to measure/run a clean single-agent baseline first against a task-completion eval before adding coordination or multi-agent structure."
   },
   "single-agent-baseline-performance": {
    "evidence_quote": "single-agent baseline performance emerges as the most robust predictor of whether coordination helps or hurts",
@@ -128624,8 +129016,8 @@
   },
   "sycophancy": {
    "evidence_quote": "sycophancy (a prompt where the agreeable response is wrong and the correct winner is the contradictory one)",
-   "generated_at": "2026-12-28T04:41:27-05:00",
-   "input_hash": "32f446d9569789c8",
+   "generated_at": "2026-12-31T19:46:11-05:00",
+   "input_hash": "41eae45a42f47021",
    "model": "inkling-2-mini",
    "name": "Sycophancy",
    "prompt_version": "d4",
@@ -128633,13 +129025,14 @@
     "evidence-saturation-not-verbal-agreement-ends-a-multi-agent-debate",
     "ground-truth-free-control-tasks-expose-judge-bias-that-blind-evaluation-hides",
     "notes-on-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive",
+    "notes-on-evidence-grounded-disagreement-in-agentic-code-review-adversarial-review-agentpatterns-ai",
     "notes-on-investigating-reward-tampering-in-language-models",
     "notes-on-llm-judge-bias-and-reliability-learnixo"
    ],
-   "text": "Sycophancy is a failure mode or bias in which an agent or judge favors agreeable or majority-consistent responses, suppressing dissent and propagating error.",
+   "text": "Sycophancy is a failure mode in which an agent or judge favors agreeable or majority-consistent responses, suppressing dissent and collapsing disagreement.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe it as a bias/failure mode where agents or judges favor agreeable or majority-consistent responses, suppressing dissent and propagating error."
+   "verifier_reason": "Passages describe sycophancy as minority agents assimilating to majority/agreeable responses, suppressing dissent and collapsing disagreement."
   },
   "sygentai": {
    "evidence_quote": "describes SygentAI's OmniTron harness",
@@ -140728,5 +141121,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-31T18:49:49-05:00"
+ "updated_at": "2026-12-31T19:49:48-05:00"
 }

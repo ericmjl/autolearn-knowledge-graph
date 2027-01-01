@@ -1,0 +1,70 @@
+{
+ "note": "evidence-grounded-verdicts-not-reviewer-count-decide-whether-adversarial-review-pays",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1161,
+ "completion_tokens": 1093,
+ "reasoning_tokens": 808,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.9,
+ "completion_tokens_all": 1093,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Adversarial review",
+   "relation": "uses",
+   "target": "Evidence-grounded verdicts",
+   "verdict": "supported",
+   "reason": "Quote says evidence-grounded verdicts decide whether adversarial review pays."
+  },
+  {
+   "id": 1,
+   "source": "Verdict grammar",
+   "relation": "contrasts_with",
+   "target": "Inter-agent sycophancy",
+   "verdict": "supported",
+   "reason": "Verdict grammar is set against inter-agent sycophancy/disagreement collapse."
+  },
+  {
+   "id": 2,
+   "source": "unconstrained pair",
+   "relation": "evaluated_on",
+   "target": "GitHub pull-request diffs",
+   "verdict": "supported",
+   "reason": "Unconstrained pair scored on 100 real GitHub pull-request diffs."
+  },
+  {
+   "id": 3,
+   "source": "unconstrained pair",
+   "relation": "measured_by",
+   "target": "F1",
+   "verdict": "supported",
+   "reason": "Unconstrained pair scored F1 0.457."
+  },
+  {
+   "id": 4,
+   "source": "MARS panel",
+   "relation": "improves_on",
+   "target": "unconstrained pair",
+   "verdict": "supported",
+   "reason": "MARS panel 0.501 is above unconstrained pair 0.457."
+  },
+  {
+   "id": 5,
+   "source": "SWE-bench Verified",
+   "relation": "measured_by",
+   "target": "pass rate",
+   "verdict": "supported",
+   "reason": "Quote reports a pass rate on SWE-bench Verified."
+  },
+  {
+   "id": 6,
+   "source": "Evidence-Grounded Disagreement in Agentic Code Review",
+   "relation": "proposed_by",
+   "target": "AgentPatterns.ai",
+   "verdict": "supported",
+   "reason": "Title line attributes the work to AgentPatterns.ai."
+  }
+ ]
+}

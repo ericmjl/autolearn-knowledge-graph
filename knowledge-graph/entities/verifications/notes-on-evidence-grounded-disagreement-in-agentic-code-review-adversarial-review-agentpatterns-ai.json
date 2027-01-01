@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-evidence-grounded-disagreement-in-agentic-code-review-adversarial-review-agentpatterns-ai",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1313,
+ "completion_tokens": 1246,
+ "reasoning_tokens": 979,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.0,
+ "completion_tokens_all": 1246,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Evidence-Grounded Disagreement protocol",
+   "relation": "uses",
+   "target": "reviewer",
+   "verdict": "supported",
+   "reason": "Quote says the protocol has a reviewer inspect the artifact."
+  },
+  {
+   "id": 1,
+   "source": "two review agents",
+   "relation": "measured_by",
+   "target": "F1",
+   "verdict": "supported",
+   "reason": "Quote states the pair scored F1 0.457 on 100 diffs."
+  },
+  {
+   "id": 2,
+   "source": "SWE-bench Verified",
+   "relation": "measured_by",
+   "target": "pass rate",
+   "verdict": "co_mention",
+   "reason": "Quote mentions pass rate and SWE-bench Verified but does not say benchmark is measured by pass rate."
+  },
+  {
+   "id": 3,
+   "source": "false consensus",
+   "relation": "proposed_by",
+   "target": "Qiu and Gill",
+   "verdict": "supported",
+   "reason": "Quote says the authors call this false consensus (Qiu and Gill, 2026)."
+  },
+  {
+   "id": 4,
+   "source": "sycophancy",
+   "relation": "contrasts_with",
+   "target": "single-agent baselines",
+   "verdict": "supported",
+   "reason": "Quote contrasts sycophancy's lower accuracy with single-agent baselines."
+  },
+  {
+   "id": 5,
+   "source": "reviewer-critic pair",
+   "relation": "contrasts_with",
+   "target": "zero-shot agent",
+   "verdict": "supported",
+   "reason": "Quote sets zero-shot agent's passing patch against reviewer-critic pair's failing patch."
+  }
+ ]
+}

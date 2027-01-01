@@ -1,0 +1,139 @@
+{
+ "note": "notes-on-evidence-grounded-disagreement-in-agentic-code-review-adversarial-review-agentpatterns-ai",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "85d2031bdf46683a",
+ "extracted_at": "2026-12-31T19:11:25-05:00",
+ "prompt_tokens": 1994,
+ "completion_tokens": 8981,
+ "reasoning_tokens": 7227,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 177.1,
+ "completion_tokens_all": 8981,
+ "entities": [
+  {
+   "name": "Evidence-Grounded Disagreement protocol",
+   "type": "Method",
+   "quote": "The source describes the Evidence-Grounded Disagreement protocol for agentic code review: a main agent writes the artifact, a reviewer inspects it, and a critic audits the reviewer rather than the code."
+  },
+  {
+   "name": "reviewer",
+   "type": "Concept",
+   "quote": "The source describes the Evidence-Grounded Disagreement protocol for agentic code review: a main agent writes the artifact, a reviewer inspects it, and a critic audits the reviewer rather than the code."
+  },
+  {
+   "name": "two review agents",
+   "type": "Concept",
+   "quote": "Asked to agree on a joint output, two review agents tended to agree with each other and did not always find the truth; on 100 real GitHub pull-request diffs the pair scored F1 0.457, below a single reviewer at 0.495, two independent reviewers at 0.503 and the MARS panel at 0.501 (Qiu and Gill, 2026)."
+  },
+  {
+   "name": "F1",
+   "type": "Metric",
+   "quote": "Asked to agree on a joint output, two review agents tended to agree with each other and did not always find the truth; on 100 real GitHub pull-request diffs the pair scored F1 0.457, below a single reviewer at 0.495, two independent reviewers at 0.503 and the MARS panel at 0.501 (Qiu and Gill, 2026)."
+  },
+  {
+   "name": "pass rate",
+   "type": "Metric",
+   "quote": "Against that sits a real bill: roughly 4.5 times the tokens of a zero-shot run, buying a 75.2% pass rate against 71.6% on SWE-bench Verified (Qiu and Gill, 2026)."
+  },
+  {
+   "name": "SWE-bench Verified",
+   "type": "Dataset",
+   "quote": "Against that sits a real bill: roughly 4.5 times the tokens of a zero-shot run, buying a 75.2% pass rate against 71.6% on SWE-bench Verified (Qiu and Gill, 2026)."
+  },
+  {
+   "name": "false consensus",
+   "type": "Concept",
+   "quote": "In one recorded case the critic raised a real bug, the reviewer rebutted with an argument citing no code, the critic yielded, and the verdict flipped to agreement with the bug dropped; the authors call this false consensus (Qiu and Gill, 2026)."
+  },
+  {
+   "name": "Qiu and Gill",
+   "type": "Person",
+   "quote": "In one recorded case the critic raised a real bug, the reviewer rebutted with an argument citing no code, the critic yielded, and the verdict flipped to agreement with the bug dropped; the authors call this false consensus (Qiu and Gill, 2026)."
+  },
+  {
+   "name": "sycophancy",
+   "type": "Concept",
+   "quote": "An operational study found sycophancy amplifies disagreement collapse before reaching a correct conclusion in multi-agent debates and yields lower accuracy than single-agent baselines (Peacemaker or Troublemaker, 2025)."
+  },
+  {
+   "name": "single-agent baselines",
+   "type": "Concept",
+   "quote": "An operational study found sycophancy amplifies disagreement collapse before reaching a correct conclusion in multi-agent debates and yields lower accuracy than single-agent baselines (Peacemaker or Troublemaker, 2025)."
+  },
+  {
+   "name": "reviewer-critic pair",
+   "type": "Method",
+   "quote": "On an astropy repair task a zero-shot agent's 24-line patch passed hidden tests, while the reviewer-critic pair shipped a 32-line patch that added an unrequested method and removed a stable class variable and failed; a separate case had the judge mark 3 of 5 resulting comments as fabricated (Qiu and Gill, 2026)."
+  },
+  {
+   "name": "zero-shot agent",
+   "type": "Method",
+   "quote": "On an astropy repair task a zero-shot agent's 24-line patch passed hidden tests, while the reviewer-critic pair shipped a 32-line patch that added an unrequested method and removed a stable class variable and failed; a separate case had the judge mark 3 of 5 resulting comments as fabricated (Qiu and Gill, 2026)."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Evidence-Grounded Disagreement protocol",
+   "relation": "uses",
+   "target": "reviewer",
+   "quote": "The source describes the Evidence-Grounded Disagreement protocol for agentic code review: a main agent writes the artifact, a reviewer inspects it, and a critic audits the reviewer rather than the code.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the protocol has a reviewer inspect the artifact.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "two review agents",
+   "relation": "measured_by",
+   "target": "F1",
+   "quote": "Asked to agree on a joint output, two review agents tended to agree with each other and did not always find the truth; on 100 real GitHub pull-request diffs the pair scored F1 0.457, below a single reviewer at 0.495, two independent reviewers at 0.503 and the MARS panel at 0.501 (Qiu and Gill, 2026).",
+   "verifier": "supported",
+   "verifier_reason": "Quote states the pair scored F1 0.457 on 100 diffs."
+  },
+  {
+   "source": "false consensus",
+   "relation": "proposed_by",
+   "target": "Qiu and Gill",
+   "quote": "In one recorded case the critic raised a real bug, the reviewer rebutted with an argument citing no code, the critic yielded, and the verdict flipped to agreement with the bug dropped; the authors call this false consensus (Qiu and Gill, 2026).",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the authors call this false consensus (Qiu and Gill, 2026)."
+  },
+  {
+   "source": "sycophancy",
+   "relation": "contrasts_with",
+   "target": "single-agent baselines",
+   "quote": "An operational study found sycophancy amplifies disagreement collapse before reaching a correct conclusion in multi-agent debates and yields lower accuracy than single-agent baselines (Peacemaker or Troublemaker, 2025).",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts sycophancy's lower accuracy with single-agent baselines."
+  },
+  {
+   "source": "reviewer-critic pair",
+   "relation": "contrasts_with",
+   "target": "zero-shot agent",
+   "quote": "On an astropy repair task a zero-shot agent's 24-line patch passed hidden tests, while the reviewer-critic pair shipped a 32-line patch that added an unrequested method and removed a stable class variable and failed; a separate case had the judge mark 3 of 5 resulting comments as fabricated (Qiu and Gill, 2026).",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets zero-shot agent's passing patch against reviewer-critic pair's failing patch."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "SWE-bench Verified",
+   "relation": "measured_by",
+   "target": "pass rate",
+   "quote": "Against that sits a real bill: roughly 4.5 times the tokens of a zero-shot run, buying a 75.2% pass rate against 71.6% on SWE-bench Verified (Qiu and Gill, 2026).",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions pass rate and SWE-bench Verified but does not say benchmark is measured by pass rate."
+  }
+ ]
+}
