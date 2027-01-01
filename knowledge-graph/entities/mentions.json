@@ -7125,7 +7125,7 @@
   "type": "Concept",
   "quote": "A supervisor boundary and persistent working memory turn harness self-improvement into a compounding experiment system.",
   "id": "supervisor-boundary",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-supervisor-boundary-and-persistent-working-memory-keep-self-improving-harness-edits",
@@ -7134,7 +7134,7 @@
   "type": "Tool",
   "quote": "The Improvement Agent never edits the harness directly: a deterministic supervisor syncs the change, validates the patch, freezes the experiment contract, and only then launches the run",
   "id": "improvement-agent",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-supervisor-boundary-and-persistent-working-memory-keep-self-improving-harness-edits",
@@ -7143,7 +7143,7 @@
   "type": "Method",
   "quote": "The Improvement Agent never edits the harness directly: a deterministic supervisor syncs the change, validates the patch, freezes the experiment contract, and only then launches the run",
   "id": "deterministic-supervisor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-supervisor-boundary-and-persistent-working-memory-keep-self-improving-harness-edits",
@@ -7161,7 +7161,7 @@
   "type": "Metric",
   "quote": "the promotion gate compares each task against a baseline solve rate pooled from the active baseline and the 20 most recent eligible candidates",
   "id": "baseline-solve-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-supervisor-boundary-and-persistent-working-memory-keep-self-improving-harness-edits",
@@ -7179,7 +7179,7 @@
   "type": "Tool",
   "quote": "Persistence carries evidence across runs. The file experiments/learning.md records the current bottleneck, exhausted mechanisms, and research leads",
   "id": "experiments-learning.md",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-supervisor-boundary-and-persistent-working-memory-keep-self-improving-harness-edits",
@@ -7188,7 +7188,7 @@
   "type": "Method",
   "quote": "with a launch gate that rejects any candidate touching other files or mutating fields outside focus_name",
   "id": "launch-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-supervisor-boundary-and-persistent-working-memory-keep-self-improving-harness-edits",
@@ -7197,7 +7197,7 @@
   "type": "Concept",
   "quote": "with a launch gate that rejects any candidate touching other files or mutating fields outside focus_name",
   "id": "focus_name",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-supervisor-boundary-and-persistent-working-memory-keep-self-improving-harness-edits",
@@ -7206,7 +7206,7 @@
   "type": "Tool",
   "quote": "A single core.py still grew to 104 top-level definitions and 2,783 LOC",
   "id": "core.py",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-supervisor-boundary-and-persistent-working-memory-keep-self-improving-harness-edits",
@@ -7215,7 +7215,7 @@
   "type": "Metric",
   "quote": "A single core.py still grew to 104 top-level definitions and 2,783 LOC",
   "id": "loc",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-supervisor-boundary-and-persistent-working-memory-keep-self-improving-harness-edits",
@@ -7224,7 +7224,7 @@
   "type": "Dataset",
   "quote": "an exp-020 late-budget trigger plus a verify-count gate plus an output-side reasoning downgrade moved large-scale-text-editing from 1/6 to 3/3",
   "id": "large-scale-text-editing",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-task-s-monotonicity-decides-whether-coordination-is-needed",
@@ -117198,6 +117198,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-private-benchmark-contamination-rotation-and-holdout-hygiene-for-ai-labs",
+  "kind": "source-note",
+  "surface": "two-tier rotation",
+  "type": "Concept",
+  "quote": "Two-tier rotation: confidential anchor slice plus rotating fresh slice.",
+  "id": "two-tier-rotation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-private-benchmark-contamination-rotation-and-holdout-hygiene-for-ai-labs",
+  "kind": "source-note",
+  "surface": "confidential anchor slice",
+  "type": "Concept",
+  "quote": "Two-tier rotation: confidential anchor slice plus rotating fresh slice.",
+  "id": "confidential-anchor-slice",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-private-benchmark-contamination-rotation-and-holdout-hygiene-for-ai-labs",
+  "kind": "source-note",
+  "surface": "rotating fresh slice",
+  "type": "Concept",
+  "quote": "Two-tier rotation: confidential anchor slice plus rotating fresh slice.",
+  "id": "rotating-fresh-slice",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-private-benchmark-contamination-rotation-and-holdout-hygiene-for-ai-labs",
+  "kind": "source-note",
+  "surface": "contamination-audit",
+  "type": "Tool",
+  "quote": "Run contamination-audit against candidate evaluation JSONL files and reference corpora to surface item-level n-gram overlap, canary hits, and structural answer matches; a finding signals contamination risk requiring review, not formal proof of training-data exposure.",
+  "id": "contamination-audit",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-private-benchmark-contamination-rotation-and-holdout-hygiene-for-ai-labs",
+  "kind": "source-note",
+  "surface": "n-gram overlap",
+  "type": "Method",
+  "quote": "Run contamination-audit against candidate evaluation JSONL files and reference corpora to surface item-level n-gram overlap, canary hits, and structural answer matches; a finding signals contamination risk requiring review, not formal proof of training-data exposure.",
+  "id": "n-gram-overlap",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-private-benchmark-contamination-rotation-and-holdout-hygiene-for-ai-labs",
+  "kind": "source-note",
+  "surface": "canary strings",
+  "type": "Method",
+  "quote": "Canary strings and SHA-256 item hashes catch accidental leakage.",
+  "id": "canary-strings",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-private-benchmark-contamination-rotation-and-holdout-hygiene-for-ai-labs",
+  "kind": "source-note",
+  "surface": "SHA-256 item hashes",
+  "type": "Method",
+  "quote": "Canary strings and SHA-256 item hashes catch accidental leakage.",
+  "id": "sha-256-item-hashes",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-private-benchmark-contamination-rotation-and-holdout-hygiene-for-ai-labs",
+  "kind": "source-note",
+  "surface": "Regression Bank",
+  "type": "Tool",
+  "quote": "A Regression Bank ensures previously fixed production failures never return, while a blind held-out suite tests unseen generalization; both belong in pre-release verification and neither should leak into training splits.",
+  "id": "regression-bank",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-private-benchmark-contamination-rotation-and-holdout-hygiene-for-ai-labs",
+  "kind": "source-note",
+  "surface": "blind held-out suite",
+  "type": "Concept",
+  "quote": "A Regression Bank ensures previously fixed production failures never return, while a blind held-out suite tests unseen generalization; both belong in pre-release verification and neither should leak into training splits.",
+  "id": "blind-held-out-suite",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-private-benchmark-contamination-rotation-and-holdout-hygiene-for-ai-labs",
+  "kind": "source-note",
+  "surface": "pre-release verification",
+  "type": "Concept",
+  "quote": "A Regression Bank ensures previously fixed production failures never return, while a blind held-out suite tests unseen generalization; both belong in pre-release verification and neither should leak into training splits.",
+  "id": "pre-release-verification",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-private-benchmark-contamination-rotation-and-holdout-hygiene-for-ai-labs",
+  "kind": "source-note",
+  "surface": "held_out_eval",
+  "type": "Concept",
+  "quote": "Tag every item train, calibration, or held_out_eval before delivery, and block any pipeline from exporting held_out_eval items into training bundles (SFT, RLHF, RL).",
+  "id": "held_out_eval",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-private-benchmark-contamination-rotation-and-holdout-hygiene-for-ai-labs",
+  "kind": "source-note",
+  "surface": "silent overfitting",
+  "type": "Concept",
+  "quote": "Two-tier rotation catches silent overfitting.",
+  "id": "silent-overfitting",
+  "how": "new"
+ },
+ {
   "note": "notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms",
   "kind": "source-note",
   "surface": "Private Benchmarking to Prevent Contamination and Improve Comparative Evaluation of LLMs",
@@ -141513,7 +141621,7 @@
   "type": "Concept",
   "quote": "What 1,000+ Harness Experiments Taught Me About Self-Improving Agents",
   "id": "harness-experiments",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
@@ -141522,7 +141630,7 @@
   "type": "Person",
   "quote": "Henry Pan's account of 1,000+ harness experiments",
   "id": "henry-pan",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
@@ -141540,7 +141648,7 @@
   "type": "Tool",
   "quote": "a frozen harness around a Task LLM",
   "id": "task-llm",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
@@ -141558,7 +141666,7 @@
   "type": "Method",
   "quote": "Progress is judged by a three-revision promotion gate",
   "id": "three-revision-promotion-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
@@ -141567,7 +141675,7 @@
   "type": "Metric",
   "quote": "binomial significance against a pooled baseline",
   "id": "binomial-significance",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
@@ -141585,7 +141693,7 @@
   "type": "Tool",
   "quote": "learning.md working memory carries exhausted mechanisms and partial wins across experiments",
   "id": "learning.md",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
@@ -141603,7 +141711,7 @@
   "type": "Method",
   "quote": "Prefix caching and provider routing cut cost and latency",
   "id": "provider-routing",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
@@ -141621,7 +141729,7 @@
   "type": "Concept",
   "quote": "an outer self-improvement loop",
   "id": "outer-self-improvement-loop",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
@@ -141630,7 +141738,7 @@
   "type": "Concept",
   "quote": "Naive aggregate promotion is too crude.",
   "id": "naive-aggregate-promotion",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
@@ -141657,7 +141765,7 @@
   "type": "Concept",
   "quote": "Prompt instructions are not enough; enforcement is needed.",
   "id": "prompt-instructions",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
@@ -141684,7 +141792,7 @@
   "type": "Method",
   "quote": "The single core.py grew to 104 top-level definitions and 2,783 LOC with a rule engine where every commit named an observed failure mode.",
   "id": "rule-engine",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
@@ -141693,7 +141801,7 @@
   "type": "Concept",
   "quote": "the Task LLM navigated a policy maze instead of the task",
   "id": "policy-maze",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
@@ -141702,7 +141810,7 @@
   "type": "Method",
   "quote": "with single-trial-per-task evaluation masking the noise",
   "id": "single-trial-per-task-evaluation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
@@ -141711,7 +141819,7 @@
   "type": "Method",
   "quote": "It vetoes on any significant regression (exact two-sided binomial test, alpha 0.05)",
   "id": "exact-two-sided-binomial-test",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
@@ -141747,7 +141855,7 @@
   "type": "Concept",
   "quote": "cut average steps from 78 to 44",
   "id": "average-steps",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
@@ -141756,7 +141864,7 @@
   "type": "Concept",
   "quote": "Soft controls had reach without lift: budget_pressure_nudge fired 106 times",
   "id": "soft-controls",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
@@ -141765,7 +141873,7 @@
   "type": "Concept",
   "quote": "budget_pressure_nudge fired 106 times",
   "id": "budget_pressure_nudge",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
@@ -141774,7 +141882,7 @@
   "type": "Concept",
   "quote": "command_heavy_progress_checkpoint fired 603 times",
   "id": "command_heavy_progress_checkpoint",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
@@ -141783,7 +141891,7 @@
   "type": "Concept",
   "quote": "prefer_verify_after_successful_changes fired 925 times",
   "id": "prefer_verify_after_successful_changes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
@@ -177865,6 +177973,105 @@
   "quote": "A frozen eval rots on two axes, so a two-sided fingerprint trips the re-baseline instead of a calendar date.",
   "id": "calendar-date",
   "how": "alias"
+ },
+ {
+  "note": "two-tier-rotation-not-the-detection-layer-keeps-a-private-benchmark-s-scores-honest",
+  "kind": "evergreen",
+  "surface": "Two-tier rotation",
+  "type": "Concept",
+  "quote": "Two-tier rotation, not the detection layer, keeps a private benchmark's scores honest",
+  "id": "two-tier-rotation",
+  "how": "alias"
+ },
+ {
+  "note": "two-tier-rotation-not-the-detection-layer-keeps-a-private-benchmark-s-scores-honest",
+  "kind": "evergreen",
+  "surface": "detection layer",
+  "type": "Concept",
+  "quote": "Two-tier rotation, not the detection layer, keeps a private benchmark's scores honest",
+  "id": "detection-layer",
+  "how": "alias"
+ },
+ {
+  "note": "two-tier-rotation-not-the-detection-layer-keeps-a-private-benchmark-s-scores-honest",
+  "kind": "evergreen",
+  "surface": "anchor-versus-fresh split",
+  "type": "Concept",
+  "quote": "The anchor-versus-fresh split, not the detection score, is the instrument that tells a leaking checkpoint from a generalizing one.",
+  "id": "anchor-versus-fresh-split",
+  "how": "new"
+ },
+ {
+  "note": "two-tier-rotation-not-the-detection-layer-keeps-a-private-benchmark-s-scores-honest",
+  "kind": "evergreen",
+  "surface": "detection score",
+  "type": "Concept",
+  "quote": "The anchor-versus-fresh split, not the detection score, is the instrument that tells a leaking checkpoint from a generalizing one.",
+  "id": "detection-score",
+  "how": "new"
+ },
+ {
+  "note": "two-tier-rotation-not-the-detection-layer-keeps-a-private-benchmark-s-scores-honest",
+  "kind": "evergreen",
+  "surface": "contamination-audit",
+  "type": "Tool",
+  "quote": "contamination-audit scans evaluation JSONL items for n-gram overlap, canary hits, exact hashes, and answer-pattern matches",
+  "id": "contamination-audit",
+  "how": "alias"
+ },
+ {
+  "note": "two-tier-rotation-not-the-detection-layer-keeps-a-private-benchmark-s-scores-honest",
+  "kind": "evergreen",
+  "surface": "n-gram overlap",
+  "type": "Method",
+  "quote": "contamination-audit scans evaluation JSONL items for n-gram overlap, canary hits, exact hashes, and answer-pattern matches",
+  "id": "n-gram-overlap",
+  "how": "alias"
+ },
+ {
+  "note": "two-tier-rotation-not-the-detection-layer-keeps-a-private-benchmark-s-scores-honest",
+  "kind": "evergreen",
+  "surface": "embedding similarity",
+  "type": "Method",
+  "quote": "contamination-audit scans evaluation JSONL items for n-gram overlap, canary hits, exact hashes, and answer-pattern matches, with optional embedding similarity when a configured endpoint is available",
+  "id": "embedding-similarity",
+  "how": "alias"
+ },
+ {
+  "note": "two-tier-rotation-not-the-detection-layer-keeps-a-private-benchmark-s-scores-honest",
+  "kind": "evergreen",
+  "surface": "AuraOne",
+  "type": "Organization",
+  "quote": "According to the AuraOne rotation source, every item gets tagged train, calibration, or held_out_eval before delivery",
+  "id": "auraone",
+  "how": "new"
+ },
+ {
+  "note": "two-tier-rotation-not-the-detection-layer-keeps-a-private-benchmark-s-scores-honest",
+  "kind": "evergreen",
+  "surface": "held_out_eval",
+  "type": "Concept",
+  "quote": "According to the AuraOne rotation source, every item gets tagged train, calibration, or held_out_eval before delivery",
+  "id": "held_out_eval",
+  "how": "alias"
+ },
+ {
+  "note": "two-tier-rotation-not-the-detection-layer-keeps-a-private-benchmark-s-scores-honest",
+  "kind": "evergreen",
+  "surface": "Regression Bank",
+  "type": "Concept",
+  "quote": "A Regression Bank complements the suite: previously fixed production failures must not return",
+  "id": "regression-bank",
+  "how": "alias"
+ },
+ {
+  "note": "two-tier-rotation-not-the-detection-layer-keeps-a-private-benchmark-s-scores-honest",
+  "kind": "evergreen",
+  "surface": "split-gap check",
+  "type": "Method",
+  "quote": "That segregation replaces the split-gap check when private-split data stays private",
+  "id": "split-gap-check",
+  "how": "new"
  },
  {
   "note": "two-versioned-baselines-refreshed-monthly-keep-the-nightly-replay-honest",

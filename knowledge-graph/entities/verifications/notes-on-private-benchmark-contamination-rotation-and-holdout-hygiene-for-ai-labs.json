@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-private-benchmark-contamination-rotation-and-holdout-hygiene-for-ai-labs",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1072,
+ "completion_tokens": 769,
+ "reasoning_tokens": 547,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.3,
+ "completion_tokens_all": 769,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "confidential anchor slice",
+   "relation": "part_of",
+   "target": "two-tier rotation",
+   "verdict": "supported",
+   "reason": "Quote defines two-tier rotation as confidential anchor slice plus rotating fresh slice."
+  },
+  {
+   "id": 1,
+   "source": "rotating fresh slice",
+   "relation": "part_of",
+   "target": "two-tier rotation",
+   "verdict": "supported",
+   "reason": "Quote defines two-tier rotation as confidential anchor slice plus rotating fresh slice."
+  },
+  {
+   "id": 2,
+   "source": "contamination-audit",
+   "relation": "uses",
+   "target": "n-gram overlap",
+   "verdict": "co_mention",
+   "reason": "Contamination-audit surfaces n-gram overlap as a finding/metric, not clearly built on it."
+  },
+  {
+   "id": 3,
+   "source": "Regression Bank",
+   "relation": "part_of",
+   "target": "pre-release verification",
+   "verdict": "supported",
+   "reason": "Quote says both Regression Bank and blind held-out suite belong in pre-release verification."
+  },
+  {
+   "id": 4,
+   "source": "blind held-out suite",
+   "relation": "part_of",
+   "target": "pre-release verification",
+   "verdict": "supported",
+   "reason": "Quote says both Regression Bank and blind held-out suite belong in pre-release verification."
+  }
+ ]
+}

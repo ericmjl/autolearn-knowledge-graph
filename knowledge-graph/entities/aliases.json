@@ -38304,7 +38304,9 @@
   "contamination-audit": {
    "name": "contamination audit",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "contamination-audit"
+   ],
    "status": "auto"
   },
   "indirect-probes": {
@@ -72299,6 +72301,84 @@
   "prefer_verify_after_successful_changes": {
    "name": "prefer_verify_after_successful_changes",
    "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "two-tier-rotation": {
+   "name": "two-tier rotation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "confidential-anchor-slice": {
+   "name": "confidential anchor slice",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rotating-fresh-slice": {
+   "name": "rotating fresh slice",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sha-256-item-hashes": {
+   "name": "SHA-256 item hashes",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "regression-bank": {
+   "name": "Regression Bank",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "blind-held-out-suite": {
+   "name": "blind held-out suite",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pre-release-verification": {
+   "name": "pre-release verification",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "held_out_eval": {
+   "name": "held_out_eval",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "silent-overfitting": {
+   "name": "silent overfitting",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "anchor-versus-fresh-split": {
+   "name": "anchor-versus-fresh split",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "detection-score": {
+   "name": "detection score",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "auraone": {
+   "name": "AuraOne",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "split-gap-check": {
+   "name": "split-gap check",
+   "type": "Method",
    "aliases": [],
    "status": "auto"
   }
@@ -113206,6 +113286,86 @@
    "string": 0.8,
    "cosine": 0.761,
    "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "two-tier rotation",
+   "b": "two-tier escalation",
+   "b_id": "two-tier-escalation",
+   "string": 0.778,
+   "cosine": 0.798,
+   "note": "notes-on-private-benchmark-contamination-rotation-and-holdout-hygiene-for-ai-labs",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "rotating fresh slice",
+   "b": "rolling fresh slice",
+   "b_id": "rolling-fresh-slice",
+   "string": 0.872,
+   "cosine": 0.894,
+   "note": "notes-on-private-benchmark-contamination-rotation-and-holdout-hygiene-for-ai-labs",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "SHA-256 item hashes",
+   "b": "SHA-256",
+   "b_id": "sha-256",
+   "string": 0.56,
+   "cosine": 0.877,
+   "note": "notes-on-private-benchmark-contamination-rotation-and-holdout-hygiene-for-ai-labs",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Regression Bank",
+   "b": "regression lint",
+   "b_id": "regression-lint",
+   "string": 0.8,
+   "cosine": 0.788,
+   "note": "notes-on-private-benchmark-contamination-rotation-and-holdout-hygiene-for-ai-labs",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "pre-release verification",
+   "b": "pairwise self-verification",
+   "b_id": "pairwise-self-verification",
+   "string": 0.76,
+   "cosine": 0.706,
+   "note": "notes-on-private-benchmark-contamination-rotation-and-holdout-hygiene-for-ai-labs",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "held_out_eval",
+   "b": "held-out evaluation",
+   "b_id": "held-out-evaluation",
+   "string": 0.688,
+   "cosine": 0.901,
+   "note": "notes-on-private-benchmark-contamination-rotation-and-holdout-hygiene-for-ai-labs",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "silent overfitting",
+   "b": "agent overfitting",
+   "b_id": "agent-overfitting",
+   "string": 0.857,
+   "cosine": 0.807,
+   "note": "notes-on-private-benchmark-contamination-rotation-and-holdout-hygiene-for-ai-labs",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "detection score",
+   "b": "detection rules",
+   "b_id": "detection-rules",
+   "string": 0.828,
+   "cosine": 0.785,
+   "note": "two-tier-rotation-not-the-detection-layer-keeps-a-private-benchmark-s-scores-honest",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

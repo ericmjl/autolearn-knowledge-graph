@@ -1,0 +1,129 @@
+{
+ "note": "two-tier-rotation-not-the-detection-layer-keeps-a-private-benchmark-s-scores-honest",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "56ee4284aa4b86d9",
+ "extracted_at": "2027-01-01T09:07:56-05:00",
+ "prompt_tokens": 1457,
+ "completion_tokens": 3946,
+ "reasoning_tokens": 2975,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 121.7,
+ "completion_tokens_all": 3946,
+ "entities": [
+  {
+   "name": "Two-tier rotation",
+   "type": "Concept",
+   "quote": "Two-tier rotation, not the detection layer, keeps a private benchmark's scores honest"
+  },
+  {
+   "name": "detection layer",
+   "type": "Concept",
+   "quote": "Two-tier rotation, not the detection layer, keeps a private benchmark's scores honest"
+  },
+  {
+   "name": "anchor-versus-fresh split",
+   "type": "Concept",
+   "quote": "The anchor-versus-fresh split, not the detection score, is the instrument that tells a leaking checkpoint from a generalizing one."
+  },
+  {
+   "name": "detection score",
+   "type": "Concept",
+   "quote": "The anchor-versus-fresh split, not the detection score, is the instrument that tells a leaking checkpoint from a generalizing one."
+  },
+  {
+   "name": "contamination-audit",
+   "type": "Tool",
+   "quote": "contamination-audit scans evaluation JSONL items for n-gram overlap, canary hits, exact hashes, and answer-pattern matches"
+  },
+  {
+   "name": "n-gram overlap",
+   "type": "Method",
+   "quote": "contamination-audit scans evaluation JSONL items for n-gram overlap, canary hits, exact hashes, and answer-pattern matches"
+  },
+  {
+   "name": "embedding similarity",
+   "type": "Method",
+   "quote": "contamination-audit scans evaluation JSONL items for n-gram overlap, canary hits, exact hashes, and answer-pattern matches, with optional embedding similarity when a configured endpoint is available"
+  },
+  {
+   "name": "AuraOne",
+   "type": "Organization",
+   "quote": "According to the AuraOne rotation source, every item gets tagged train, calibration, or held_out_eval before delivery"
+  },
+  {
+   "name": "held_out_eval",
+   "type": "Concept",
+   "quote": "According to the AuraOne rotation source, every item gets tagged train, calibration, or held_out_eval before delivery"
+  },
+  {
+   "name": "Regression Bank",
+   "type": "Concept",
+   "quote": "A Regression Bank complements the suite: previously fixed production failures must not return"
+  },
+  {
+   "name": "split-gap check",
+   "type": "Method",
+   "quote": "That segregation replaces the split-gap check when private-split data stays private"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Two-tier rotation",
+   "relation": "contrasts_with",
+   "target": "detection layer",
+   "quote": "Two-tier rotation, not the detection layer, keeps a private benchmark's scores honest",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly sets two-tier rotation against the detection layer."
+  },
+  {
+   "source": "anchor-versus-fresh split",
+   "relation": "contrasts_with",
+   "target": "detection score",
+   "quote": "The anchor-versus-fresh split, not the detection score, is the instrument that tells a leaking checkpoint from a generalizing one.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts the split with the detection score."
+  },
+  {
+   "source": "contamination-audit",
+   "relation": "uses",
+   "target": "n-gram overlap",
+   "quote": "contamination-audit scans evaluation JSONL items for n-gram overlap, canary hits, exact hashes, and answer-pattern matches",
+   "verifier": "supported",
+   "verifier_reason": "Quote says contamination-audit scans items for n-gram overlap.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "contamination-audit",
+   "relation": "uses",
+   "target": "embedding similarity",
+   "quote": "contamination-audit scans evaluation JSONL items for n-gram overlap, canary hits, exact hashes, and answer-pattern matches, with optional embedding similarity when a configured endpoint is available",
+   "verifier": "supported",
+   "verifier_reason": "Quote says contamination-audit uses optional embedding similarity.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "AuraOne",
+   "relation": "uses",
+   "target": "held_out_eval",
+   "quote": "According to the AuraOne rotation source, every item gets tagged train, calibration, or held_out_eval before delivery",
+   "verifier": "supported",
+   "verifier_reason": "Quote says items are tagged held_out_eval before delivery.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

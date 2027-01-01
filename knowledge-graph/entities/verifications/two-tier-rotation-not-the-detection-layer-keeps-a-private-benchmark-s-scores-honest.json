@@ -1,0 +1,54 @@
+{
+ "note": "two-tier-rotation-not-the-detection-layer-keeps-a-private-benchmark-s-scores-honest",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1053,
+ "completion_tokens": 831,
+ "reasoning_tokens": 638,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.2,
+ "completion_tokens_all": 831,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Two-tier rotation",
+   "relation": "contrasts_with",
+   "target": "detection layer",
+   "verdict": "supported",
+   "reason": "Quote explicitly sets two-tier rotation against the detection layer."
+  },
+  {
+   "id": 1,
+   "source": "anchor-versus-fresh split",
+   "relation": "contrasts_with",
+   "target": "detection score",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts the split with the detection score."
+  },
+  {
+   "id": 2,
+   "source": "contamination-audit",
+   "relation": "uses",
+   "target": "n-gram overlap",
+   "verdict": "supported",
+   "reason": "Quote says contamination-audit scans items for n-gram overlap."
+  },
+  {
+   "id": 3,
+   "source": "contamination-audit",
+   "relation": "uses",
+   "target": "embedding similarity",
+   "verdict": "supported",
+   "reason": "Quote says contamination-audit uses optional embedding similarity."
+  },
+  {
+   "id": 4,
+   "source": "AuraOne",
+   "relation": "uses",
+   "target": "held_out_eval",
+   "verdict": "supported",
+   "reason": "Quote says items are tagged held_out_eval before delivery."
+  }
+ ]
+}
