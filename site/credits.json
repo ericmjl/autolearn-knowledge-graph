@@ -4066,6 +4066,13 @@
   "publication": "Groundy",
   "date": "2026-08-20"
  },
+ "multi-agent-observability-a-guide-to-interaction-level-visibility": {
+  "title": "Multi-Agent Observability: A Guide to Interaction-Level Visibility",
+  "url": "https://www.band.ai/guides/multi-agent-observability",
+  "authors": "BAND Team",
+  "publication": "BAND",
+  "date": "2026-08-03"
+ },
  "multi-agent-simulation-how-to-test-complex-agentic-workflows-in-a-sandbox-before-they": {
   "title": "Multi-Agent Simulation: How to Test Complex Agentic Workflows in a Sandbox Before They Touch Production",
   "url": "https://agentswarms.fyi/blog/multi-agent-simulation-testing-agentic-workflows-sandbox",
