@@ -3345,6 +3345,13 @@
   "publication": "arXiv.org",
   "date": "2026-09-02"
  },
+ "llm-as-a-judge-still-drifts-calibrating-automated-rag-evaluation": {
+  "title": "LLM-as-a-Judge Still Drifts: Calibrating Automated RAG Evaluation",
+  "url": "https://algorithmine.com/learn/llm-judge-calibration-rag-eval",
+  "authors": "Algorithmine Team",
+  "publication": "Algorithmine",
+  "date": "2026-12-03"
+ },
  "llm-as-a-judge-why-frontier-models-fail-50-bias-tests": {
   "title": "LLM-as-a-Judge: Why Frontier Models Fail 50%+ Bias Tests",
   "url": "https://www.adaline.ai/blog/llm-as-a-judge-reliability-bias",
