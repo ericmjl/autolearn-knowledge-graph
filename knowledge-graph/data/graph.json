@@ -51442,6 +51442,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/absence-proofs-need-a-verified-hash-chain-and-measured-witness-coverage.md"
+    },
+    {
+      "id": "raw-llm-as-a-judge-still-drifts-calibrating-automated-rag-evaluation",
+      "type": "RawArticle",
+      "label": "LLM-as-a-Judge Still Drifts: Calibrating Automated RAG Evaluation",
+      "title": "LLM-as-a-Judge Still Drifts: Calibrating Automated RAG Evaluation",
+      "url": "https://algorithmine.com/learn/llm-judge-calibration-rag-eval",
+      "hash_sha256": "4d62765dd9cbf699",
+      "fetched_at": "2027-01-01T07:01:13Z",
+      "fetch_status": "ok",
+      "domain": "algorithmine.com",
+      "path": "raw/llm-as-a-judge-still-drifts-calibrating-automated-rag-evaluation.md",
+      "created_at": "2027-01-01T07:06:20Z"
+    },
+    {
+      "id": "notes-on-llm-as-a-judge-still-drifts-calibrating-automated-rag-evaluation",
+      "type": "SourceNote",
+      "label": "Notes on: LLM-as-a-Judge Still Drifts: Calibrating Automated RAG Evaluation",
+      "title": "Notes on: LLM-as-a-Judge Still Drifts: Calibrating Automated RAG Evaluation",
+      "raw": "llm-as-a-judge-still-drifts-calibrating-automated-rag-evaluation",
+      "url": "https://algorithmine.com/learn/llm-judge-calibration-rag-eval",
+      "created_at": "2027-01-01T07:01:34Z",
+      "updated_at": "2027-01-01T07:01:34Z",
+      "path": "source-notes/notes-on-llm-as-a-judge-still-drifts-calibrating-automated-rag-evaluation.md"
+    },
+    {
+      "id": "sentence-level-grounding-judges-recalibrate-on-evidence-with-a-stratified-golden-set",
+      "type": "EvergreenNote",
+      "label": "Sentence-level grounding judges recalibrate on evidence with a stratified golden set",
+      "title": "Sentence-level grounding judges recalibrate on evidence with a stratified golden set",
+      "slug": "sentence-level-grounding-judges-recalibrate-on-evidence-with-a-stratified-golden-set",
+      "inputs": [
+        "notes-on-llm-as-a-judge-still-drifts-calibrating-automated-rag-evaluation",
+        "local-calibration-not-headline-accuracy-gates-sentence-level-grounding-judges"
+      ],
+      "provenance_urls": [
+        "https://algorithmine.com/learn/llm-judge-calibration-rag-eval",
+        "https://reliablecontext.com/articles/llm-judge-groundedness-calibration-protocol",
+        "https://aws.amazon.com/blogs/machine-learning/detect-hallucinations-for-rag-based-systems/",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2027-01-01T07:05:08Z",
+      "updated_at": "2027-01-01T07:05:08Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/sentence-level-grounding-judges-recalibrate-on-evidence-with-a-stratified-golden-set.md"
     }
   ],
   "edges": [
@@ -79189,6 +79237,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-prove-an-ai-agent-did-not-do-something",
+      "target": "agent-never",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-prove-an-ai-agent-did-not-do-something",
+      "target": "agent-action",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "absence-proofs-need-a-verified-hash-chain-and-measured-witness-coverage",
+      "target": "agent-never",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -81577,6 +81646,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-llm-as-a-judge-is-not-an-oracle-why-self-improving-agents-need-deterministic-guardrails",
       "target": "raw-llm-as-a-judge-is-not-an-oracle-why-self-improving-agents-need-deterministic-guardrails"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-llm-as-a-judge-still-drifts-calibrating-automated-rag-evaluation",
+      "target": "raw-llm-as-a-judge-still-drifts-calibrating-automated-rag-evaluation"
     },
     {
       "type": "SUMMARIZES",
@@ -93210,6 +93284,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "sentence-level-grounding-judges-recalibrate-on-evidence-with-a-stratified-golden-set",
+      "target": "notes-on-llm-as-a-judge-still-drifts-calibrating-automated-rag-evaluation"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "sentence-level-grounding-judges-recalibrate-on-evidence-with-a-stratified-golden-set",
+      "target": "local-calibration-not-headline-accuracy-gates-sentence-level-grounding-judges"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "sentence-level-judgments-detect-when-grounded-agents-misread-context",
       "target": "notes-on-detect-hallucinations-for-rag-based-systems-amazon-web-services"
     },
@@ -95343,22 +95427,15 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-how-to-prove-an-ai-agent-did-not-do-something",
-      "target": "agent-never",
+      "source": "notes-on-llm-as-a-judge-still-drifts-calibrating-automated-rag-evaluation",
+      "target": "context-length",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-how-to-prove-an-ai-agent-did-not-do-something",
-      "target": "agent-action",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "absence-proofs-need-a-verified-hash-chain-and-measured-witness-coverage",
-      "target": "agent-never",
+      "source": "sentence-level-grounding-judges-recalibrate-on-evidence-with-a-stratified-golden-set",
+      "target": "context-length",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
