@@ -6516,6 +6516,13 @@
   "publication": "Codexical",
   "date": "2026-06-18"
  },
+ "your-trace-sample-is-probably-hiding-the-incident-you-need": {
+  "title": "Your trace sample is probably hiding the incident you need",
+  "url": "https://qabattle.com/blog/production-agent-trace-evaluation-sampling",
+  "authors": "The Testing Academy",
+  "publication": "The Testing Academy",
+  "date": "2026-07-25"
+ },
  "your-users-drift-while-your-model-stands-still-tianpan-co": {
   "title": "Your Users Drift While Your Model Stands Still - TianPan.co",
   "url": "https://tianpan.co/blog/2026-07-02-your-users-drift-while-your-model-stands-still",
