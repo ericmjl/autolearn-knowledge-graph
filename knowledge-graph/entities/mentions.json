@@ -8298,6 +8298,105 @@
   "how": "alias"
  },
  {
+  "note": "absence-proofs-need-a-verified-hash-chain-and-measured-witness-coverage",
+  "kind": "evergreen",
+  "surface": "Absence proofs",
+  "type": "Concept",
+  "quote": "Absence proofs need a verified hash chain and measured witness coverage",
+  "id": "absence-proofs",
+  "how": "new"
+ },
+ {
+  "note": "absence-proofs-need-a-verified-hash-chain-and-measured-witness-coverage",
+  "kind": "evergreen",
+  "surface": "hash chain",
+  "type": "Concept",
+  "quote": "integrity is the hash chain: a record deleted between two known records breaks the sequence",
+  "id": "hash-chains",
+  "how": "alias"
+ },
+ {
+  "note": "absence-proofs-need-a-verified-hash-chain-and-measured-witness-coverage",
+  "kind": "evergreen",
+  "surface": "measured coverage rate",
+  "type": "Concept",
+  "quote": "Completeness is the measured coverage rate against independent downstream witnesses",
+  "id": "measured-coverage-rate",
+  "how": "new"
+ },
+ {
+  "note": "absence-proofs-need-a-verified-hash-chain-and-measured-witness-coverage",
+  "kind": "evergreen",
+  "surface": "mail platform's sent log",
+  "type": "Tool",
+  "quote": "the mail platform's sent log, the processor's settlements, and the CRM's change history",
+  "id": "mail-platform-s-sent-log",
+  "how": "new"
+ },
+ {
+  "note": "absence-proofs-need-a-verified-hash-chain-and-measured-witness-coverage",
+  "kind": "evergreen",
+  "surface": "processor's settlements",
+  "type": "Tool",
+  "quote": "the mail platform's sent log, the processor's settlements, and the CRM's change history",
+  "id": "processor-s-settlements",
+  "how": "new"
+ },
+ {
+  "note": "absence-proofs-need-a-verified-hash-chain-and-measured-witness-coverage",
+  "kind": "evergreen",
+  "surface": "CRM's change history",
+  "type": "Tool",
+  "quote": "the mail platform's sent log, the processor's settlements, and the CRM's change history",
+  "id": "crm-s-change-history",
+  "how": "new"
+ },
+ {
+  "note": "absence-proofs-need-a-verified-hash-chain-and-measured-witness-coverage",
+  "kind": "evergreen",
+  "surface": "certificate",
+  "type": "Tool",
+  "quote": "sealed by a certificate minted before the dispute",
+  "id": "certificate",
+  "how": "new"
+ },
+ {
+  "note": "absence-proofs-need-a-verified-hash-chain-and-measured-witness-coverage",
+  "kind": "evergreen",
+  "surface": "claim template",
+  "type": "Method",
+  "quote": "write the claim template (scope, window, record count, verification result, coverage, witnesses)",
+  "id": "claim-template",
+  "how": "new"
+ },
+ {
+  "note": "absence-proofs-need-a-verified-hash-chain-and-measured-witness-coverage",
+  "kind": "evergreen",
+  "surface": "negative proof",
+  "type": "Concept",
+  "quote": "negative proof aims that same fact check at what did not happen",
+  "id": "negative-proof",
+  "how": "new"
+ },
+ {
+  "note": "absence-proofs-need-a-verified-hash-chain-and-measured-witness-coverage",
+  "kind": "evergreen",
+  "surface": "ledger",
+  "type": "Tool",
+  "quote": "reconciled against the ledger",
+  "id": "ledger",
+  "how": "alias"
+ },
+ {
+  "note": "absence-proofs-need-a-verified-hash-chain-and-measured-witness-coverage",
+  "kind": "evergreen",
+  "surface": "mail witness",
+  "type": "Tool",
+  "quote": "provable from the ledger plus the mail witness",
+  "id": "mail-witness",
+  "how": "new"
+ },
+ {
   "note": "abstention-drift-is-the-leading-canary-for-judge-reliability-at-scale",
   "kind": "evergreen",
   "surface": "Abstention drift",
@@ -69576,7 +69675,7 @@
   "type": "Concept",
   "quote": "split-conformal gives a marginal coverage guarantee only under exchangeability",
   "id": "split-conformal",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-conformal-prediction-silently-breaks-under-drift-and-how-to-make-it-hold",
@@ -69594,7 +69693,7 @@
   "type": "Method",
   "quote": "Adaptive Conformal Inference (Gibbs and Candes 2021) (to keep realized coverage at target without any exchangeability assumption)",
   "id": "adaptive-conformal-inference",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-conformal-prediction-silently-breaks-under-drift-and-how-to-make-it-hold",
@@ -69603,7 +69702,7 @@
   "type": "Method",
   "quote": "combines a rolling calibration window (to track the current score scale) with Adaptive Conformal Inference",
   "id": "rolling-calibration-window",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-conformal-prediction-silently-breaks-under-drift-and-how-to-make-it-hold",
@@ -69621,7 +69720,7 @@
   "type": "Paper",
   "quote": "Adaptive Conformal Inference (Gibbs and Candes 2021)",
   "id": "gibbs-and-candes-2021",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-conformal-prediction-silently-breaks-under-drift-and-how-to-make-it-hold",
@@ -69630,7 +69729,7 @@
   "type": "Method",
   "quote": "heteroscedastic noise benefits from a normalized score |y - yhat| / sigma_hat(x) or Conformalized Quantile Regression",
   "id": "conformalized-quantile-regression",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-conformal-prediction-silently-breaks-under-drift-and-how-to-make-it-hold",
@@ -69639,7 +69738,7 @@
   "type": "Metric",
   "quote": "Realized coverage is a cheap but noisy drift signal.",
   "id": "realized-coverage",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-conformal-prediction-silently-breaks-under-drift-and-how-to-make-it-hold",
@@ -69657,7 +69756,7 @@
   "type": "Concept",
   "quote": "Score choice controls marginal vs conditional coverage.",
   "id": "conditional-coverage",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-conformal-risk-sharing-certified-cost-allocation-with-participation-guarantees",
@@ -91987,6 +92086,78 @@
   "quote": "Comparing engineers against their own pre-AI baseline eliminates confounders",
   "id": "pre-ai-baseline",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-prove-an-ai-agent-did-not-do-something",
+  "kind": "source-note",
+  "surface": "negative proof",
+  "type": "Concept",
+  "quote": "Negative proof is a demonstration that an event did not occur constructed from a record system whose integrity and completeness are independently verified",
+  "id": "negative-proof",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-prove-an-ai-agent-did-not-do-something",
+  "kind": "source-note",
+  "surface": "integrity",
+  "type": "Concept",
+  "quote": "integrity (a hash-chained ledger verifies end-to-end over the disputed window, so no record was removed or inserted)",
+  "id": "integrity",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-prove-an-ai-agent-did-not-do-something",
+  "kind": "source-note",
+  "surface": "completeness",
+  "type": "Concept",
+  "quote": "Completeness is measured against downstream witnesses. Reconciliation compares independent downstream evidence (mail platform sent log, processor settlements, CRM change history) against the ledger and reports a measured coverage rate.",
+  "id": "completeness",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-prove-an-ai-agent-did-not-do-something",
+  "kind": "source-note",
+  "surface": "hash-chained ledger",
+  "type": "Tool",
+  "quote": "integrity (a hash-chained ledger verifies end-to-end over the disputed window, so no record was removed or inserted)",
+  "id": "hash-chained-ledger",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-prove-an-ai-agent-did-not-do-something",
+  "kind": "source-note",
+  "surface": "downstream witnesses",
+  "type": "Concept",
+  "quote": "Completeness is measured against downstream witnesses. Reconciliation compares independent downstream evidence (mail platform sent log, processor settlements, CRM change history) against the ledger and reports a measured coverage rate.",
+  "id": "downstream-witnesses",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-prove-an-ai-agent-did-not-do-something",
+  "kind": "source-note",
+  "surface": "coverage rate",
+  "type": "Metric",
+  "quote": "Completeness is measured against downstream witnesses. Reconciliation compares independent downstream evidence (mail platform sent log, processor settlements, CRM change history) against the ledger and reports a measured coverage rate.",
+  "id": "coverage-rate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-prove-an-ai-agent-did-not-do-something",
+  "kind": "source-note",
+  "surface": "record system",
+  "type": "Tool",
+  "quote": "Negative proof is a demonstration that an event did not occur constructed from a record system whose integrity and completeness are independently verified",
+  "id": "record-system",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-prove-an-ai-agent-did-not-do-something",
+  "kind": "source-note",
+  "surface": "reads",
+  "type": "Concept",
+  "quote": "Negative proof covers reads only within recorded scope.",
+  "id": "reads",
+  "how": "new"
  },
  {
   "note": "notes-on-how-to-read-and-interpret-classical-llm-metrics-vs-llm-judge-metrics",
@@ -162195,7 +162366,7 @@
   "type": "Method",
   "quote": "the ACI feedback loop nudges alpha up when coverage runs too high and down when it runs too low, holding realized coverage at the target",
   "id": "aci",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "rolling-window-calibration-plus-aci-feedback-restore-coverage-under-drift",
@@ -162213,7 +162384,7 @@
   "type": "Metric",
   "quote": "tune it against the realized coverage trace",
   "id": "realized-coverage-trace",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "rolling-window-calibration-plus-aci-feedback-restore-coverage-under-drift",
@@ -162222,7 +162393,7 @@
   "type": "Concept",
   "quote": "Pick gamma in the 0.01-0.05 range",
   "id": "gamma",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "rolling-window-calibration-plus-aci-feedback-restore-coverage-under-drift",

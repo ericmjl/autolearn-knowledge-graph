@@ -71679,6 +71679,96 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "absence-proofs": {
+   "name": "Absence proofs",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "measured-coverage-rate": {
+   "name": "measured coverage rate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mail-platform-s-sent-log": {
+   "name": "mail platform's sent log",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "processor-s-settlements": {
+   "name": "processor's settlements",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "crm-s-change-history": {
+   "name": "CRM's change history",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "certificate": {
+   "name": "certificate",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "claim-template": {
+   "name": "claim template",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "negative-proof": {
+   "name": "negative proof",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mail-witness": {
+   "name": "mail witness",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "integrity": {
+   "name": "integrity",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hash-chained-ledger": {
+   "name": "hash-chained ledger",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "downstream-witnesses": {
+   "name": "downstream witnesses",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "coverage-rate": {
+   "name": "coverage rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "record-system": {
+   "name": "record system",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reads": {
+   "name": "reads",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -112204,6 +112294,46 @@
    "string": 0.85,
    "cosine": 0.896,
    "note": "rolling-window-calibration-plus-aci-feedback-restore-coverage-under-drift",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "claim template",
+   "b": "native templates",
+   "b_id": "native-templates",
+   "string": 0.759,
+   "cosine": 0.753,
+   "note": "absence-proofs-need-a-verified-hash-chain-and-measured-witness-coverage",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "coverage rate",
+   "b": "Coverage drift",
+   "b_id": "coverage-drift",
+   "string": 0.815,
+   "cosine": 0.767,
+   "note": "notes-on-how-to-prove-an-ai-agent-did-not-do-something",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "record system",
+   "b": "CORD",
+   "b_id": "cord",
+   "string": 0.8,
+   "cosine": 0.676,
+   "note": "notes-on-how-to-prove-an-ai-agent-did-not-do-something",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "reads",
+   "b": "AEAD",
+   "b_id": "aead",
+   "string": 0.75,
+   "cosine": 0.624,
+   "note": "notes-on-how-to-prove-an-ai-agent-did-not-do-something",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

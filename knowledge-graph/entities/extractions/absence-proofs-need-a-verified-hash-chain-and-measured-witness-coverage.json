@@ -1,0 +1,126 @@
+{
+ "note": "absence-proofs-need-a-verified-hash-chain-and-measured-witness-coverage",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "b4e5d30a60810ea7",
+ "extracted_at": "2027-01-01T01:08:16-05:00",
+ "prompt_tokens": 1411,
+ "completion_tokens": 5520,
+ "reasoning_tokens": 4685,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 107.8,
+ "completion_tokens_all": 5520,
+ "entities": [
+  {
+   "name": "Absence proofs",
+   "type": "Concept",
+   "quote": "Absence proofs need a verified hash chain and measured witness coverage"
+  },
+  {
+   "name": "hash chain",
+   "type": "Concept",
+   "quote": "integrity is the hash chain: a record deleted between two known records breaks the sequence"
+  },
+  {
+   "name": "measured coverage rate",
+   "type": "Concept",
+   "quote": "Completeness is the measured coverage rate against independent downstream witnesses"
+  },
+  {
+   "name": "mail platform's sent log",
+   "type": "Tool",
+   "quote": "the mail platform's sent log, the processor's settlements, and the CRM's change history"
+  },
+  {
+   "name": "processor's settlements",
+   "type": "Tool",
+   "quote": "the mail platform's sent log, the processor's settlements, and the CRM's change history"
+  },
+  {
+   "name": "CRM's change history",
+   "type": "Tool",
+   "quote": "the mail platform's sent log, the processor's settlements, and the CRM's change history"
+  },
+  {
+   "name": "certificate",
+   "type": "Tool",
+   "quote": "sealed by a certificate minted before the dispute"
+  },
+  {
+   "name": "claim template",
+   "type": "Method",
+   "quote": "write the claim template (scope, window, record count, verification result, coverage, witnesses)"
+  },
+  {
+   "name": "negative proof",
+   "type": "Concept",
+   "quote": "negative proof aims that same fact check at what did not happen"
+  },
+  {
+   "name": "ledger",
+   "type": "Tool",
+   "quote": "reconciled against the ledger"
+  },
+  {
+   "name": "mail witness",
+   "type": "Tool",
+   "quote": "provable from the ledger plus the mail witness"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Absence proofs",
+   "relation": "depends_on",
+   "target": "hash chain",
+   "quote": "Absence proofs need a verified hash chain and measured witness coverage",
+   "verifier": "supported",
+   "verifier_reason": "Quote says absence proofs \"need a verified hash chain\"; need = depends_on."
+  },
+  {
+   "source": "ledger",
+   "relation": "uses",
+   "target": "mail witness",
+   "quote": "provable from the ledger plus the mail witness",
+   "verifier": "supported",
+   "verifier_reason": "Quote says provable from the ledger plus the mail witness; ledger used with mail witness.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "measured coverage rate",
+   "relation": "uses",
+   "target": "mail platform's sent log",
+   "quote": "Completeness is the measured coverage rate against independent downstream witnesses, the mail platform's sent log, the processor's settlements, and the CRM's change history",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says coverage rate is measured against the sent log, not that it uses it."
+  },
+  {
+   "source": "measured coverage rate",
+   "relation": "uses",
+   "target": "processor's settlements",
+   "quote": "Completeness is the measured coverage rate against independent downstream witnesses, the mail platform's sent log, the processor's settlements, and the CRM's change history",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says coverage rate is measured against settlements, not that it uses them."
+  },
+  {
+   "source": "measured coverage rate",
+   "relation": "uses",
+   "target": "CRM's change history",
+   "quote": "Completeness is the measured coverage rate against independent downstream witnesses, the mail platform's sent log, the processor's settlements, and the CRM's change history",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says coverage rate is measured against change history, not that it uses it."
+  }
+ ]
+}

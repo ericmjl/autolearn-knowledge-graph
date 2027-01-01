@@ -1,0 +1,135 @@
+{
+ "note": "notes-on-how-to-prove-an-ai-agent-did-not-do-something",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f2fff7947f26d9ef",
+ "extracted_at": "2027-01-01T01:10:23-05:00",
+ "prompt_tokens": 1726,
+ "completion_tokens": 4104,
+ "reasoning_tokens": 3065,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 231.9,
+ "completion_tokens_all": 16104,
+ "entities": [
+  {
+   "name": "negative proof",
+   "type": "Concept",
+   "quote": "Negative proof is a demonstration that an event did not occur constructed from a record system whose integrity and completeness are independently verified"
+  },
+  {
+   "name": "integrity",
+   "type": "Concept",
+   "quote": "integrity (a hash-chained ledger verifies end-to-end over the disputed window, so no record was removed or inserted)"
+  },
+  {
+   "name": "completeness",
+   "type": "Concept",
+   "quote": "Completeness is measured against downstream witnesses. Reconciliation compares independent downstream evidence (mail platform sent log, processor settlements, CRM change history) against the ledger and reports a measured coverage rate."
+  },
+  {
+   "name": "hash-chained ledger",
+   "type": "Tool",
+   "quote": "integrity (a hash-chained ledger verifies end-to-end over the disputed window, so no record was removed or inserted)"
+  },
+  {
+   "name": "downstream witnesses",
+   "type": "Concept",
+   "quote": "Completeness is measured against downstream witnesses. Reconciliation compares independent downstream evidence (mail platform sent log, processor settlements, CRM change history) against the ledger and reports a measured coverage rate."
+  },
+  {
+   "name": "coverage rate",
+   "type": "Metric",
+   "quote": "Completeness is measured against downstream witnesses. Reconciliation compares independent downstream evidence (mail platform sent log, processor settlements, CRM change history) against the ledger and reports a measured coverage rate."
+  },
+  {
+   "name": "record system",
+   "type": "Tool",
+   "quote": "Negative proof is a demonstration that an event did not occur constructed from a record system whose integrity and completeness are independently verified"
+  },
+  {
+   "name": "reads",
+   "type": "Concept",
+   "quote": "Negative proof covers reads only within recorded scope."
+  }
+ ],
+ "relations": [
+  {
+   "source": "completeness",
+   "relation": "depends_on",
+   "target": "downstream witnesses",
+   "quote": "Completeness is measured against downstream witnesses. Reconciliation compares independent downstream evidence (mail platform sent log, processor settlements, CRM change history) against the ledger and reports a measured coverage rate.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states completeness is measured against downstream witnesses."
+  },
+  {
+   "source": "negative proof",
+   "relation": "uses",
+   "target": "record system",
+   "quote": "Negative proof is a demonstration that an event did not occur constructed from a record system whose integrity and completeness are independently verified",
+   "verifier": "supported",
+   "verifier_reason": "Quote says negative proof is constructed from a record system.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "negative proof",
+   "relation": "depends_on",
+   "target": "integrity",
+   "quote": "Negative proof is a demonstration that an event did not occur constructed from a record system whose integrity and completeness are independently verified",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions integrity as a property of the record system, not a dependency of negative proof."
+  },
+  {
+   "source": "negative proof",
+   "relation": "depends_on",
+   "target": "completeness",
+   "quote": "Negative proof is a demonstration that an event did not occur constructed from a record system whose integrity and completeness are independently verified",
+   "verifier": "co_mention",
+   "verifier_reason": "Completeness is mentioned as a verified property of the record system, not a dependency."
+  },
+  {
+   "source": "integrity",
+   "relation": "uses",
+   "target": "hash-chained ledger",
+   "quote": "integrity (a hash-chained ledger verifies end-to-end over the disputed window, so no record was removed or inserted)",
+   "verifier": "wrong_direction",
+   "verifier_reason": "Quote says the hash-chained ledger verifies integrity, not that integrity uses the ledger."
+  },
+  {
+   "source": "completeness",
+   "relation": "measured_by",
+   "target": "coverage rate",
+   "quote": "Completeness is measured against downstream witnesses. Reconciliation compares independent downstream evidence (mail platform sent log, processor settlements, CRM change history) against the ledger and reports a measured coverage rate.",
+   "verifier": "co_mention",
+   "verifier_reason": "Coverage rate is reported by reconciliation; completeness is measured against downstream witnesses."
+  },
+  {
+   "source": "negative proof",
+   "relation": "part_of",
+   "target": "reads",
+   "quote": "Negative proof covers reads only within recorded scope.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says negative proof covers reads within scope, not that it is part of reads."
+  },
+  {
+   "source": "coverage rate",
+   "relation": "part_of",
+   "target": "completeness",
+   "quote": "Completeness is measured against downstream witnesses. Reconciliation compares independent downstream evidence (mail platform sent log, processor settlements, CRM change history) against the ledger and reports a measured coverage rate.",
+   "verifier": "co_mention",
+   "verifier_reason": "Coverage rate is reported by reconciliation; not stated as a component of completeness."
+  }
+ ]
+}

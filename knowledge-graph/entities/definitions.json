@@ -2306,6 +2306,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage lists the same checks, post-run timing, shape-changed output, and abort-policy handoff."
   },
+  "absence-proofs": {
+   "evidence_quote": "Absence proofs need a verified hash chain and measured witness coverage",
+   "generated_at": "2027-01-01T01:44:27-05:00",
+   "input_hash": "31be76cb62ef6e89",
+   "model": "inkling-2-mini",
+   "name": "Absence proofs",
+   "prompt_version": "d4",
+   "source_notes": [
+    "absence-proofs-need-a-verified-hash-chain-and-measured-witness-coverage"
+   ],
+   "text": "Absence proofs are a concept that require a verified hash chain and measured witness coverage.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states absence proofs need a verified hash chain and measured witness coverage; definition matches."
+  },
   "absence-signal": {
    "evidence_quote": "A legible absence signal at retrieval time does not make an agent abstain",
    "generated_at": "2026-12-29T23:42:20-05:00",
@@ -24546,6 +24561,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage says embed recent production queries and eval cases in same space and measure centroid distance as early-warning signal."
   },
+  "certificate": {
+   "generated_at": "2027-01-01T01:44:27-05:00",
+   "input_hash": "ea234e55bb5e6e24",
+   "model": "inkling-2-mini",
+   "name": "certificate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "absence-proofs-need-a-verified-hash-chain-and-measured-witness-coverage"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "certification-tier": {
    "evidence_quote": "drops a score below certification tier",
    "generated_at": "2026-12-30T10:48:39-05:00",
@@ -27097,6 +27126,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage directly states it verifies claims against the raw source before a page can be trusted."
+  },
+  "claim-template": {
+   "evidence_quote": "write the claim template (scope, window, record count, verification result, coverage, witnesses)",
+   "generated_at": "2027-01-01T01:44:27-05:00",
+   "input_hash": "9449decf36313281",
+   "model": "inkling-2-mini",
+   "name": "claim template",
+   "prompt_version": "d4",
+   "source_notes": [
+    "absence-proofs-need-a-verified-hash-chain-and-measured-witness-coverage"
+   ],
+   "text": "A claim template is a pre-written template listing scope, window, record count, verification result, coverage and witnesses.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists the claim template's fields (scope, window, record count, verification result, coverage, witnesses) and says to write it before needed."
   },
   "claims_requiring_verification": {
    "evidence_quote": "Add chain_of_custody frontmatter and a claims_requiring_verification list on every wiki page synthesized from authoritative docs",
@@ -31098,20 +31142,21 @@
   },
   "completeness": {
    "evidence_quote": "Completeness measures whether responses incorporate all relevant context available.",
-   "generated_at": "2026-12-05T07:31:07-05:00",
-   "input_hash": "f127b1d0d017093c",
+   "generated_at": "2027-01-01T01:43:59-05:00",
+   "input_hash": "316a22f1b9c0547e",
    "model": "inkling-2-mini",
    "name": "Completeness",
    "prompt_version": "d4",
    "source_notes": [
     "grounding-improves-when-hallucination-is-scored-per-failure-mode",
     "notes-on-how-cresta-grades-its-ai-agent-evaluators",
+    "notes-on-how-to-prove-an-ai-agent-did-not-do-something",
     "notes-on-mastering-rag-8-failure-modes-to-evaluate-before-going-to-production-splunk"
    ],
-   "text": "Completeness is a metric that measures whether a response incorporates all relevant context or required claims, failing the agent when any required claim is missing.",
+   "text": "Completeness is a metric for recall: it measures whether a response or record set includes all required or relevant content, and is checked against downstream witnesses.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages define Completeness as recall-like measure of whether responses incorporate all relevant context/required claims, failing on missing claims."
+   "verifier_reason": "Passages define Completeness as recall-like measure of required/relevant content, checked against downstream witnesses."
   },
   "completion-bit": {
    "evidence_quote": "A judge-free completion bit is a zero-cost tripwire for truncation regressions.",
@@ -37965,6 +38010,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says tool selection is a selectivity problem, not coverage, and that showing every tool yields 100% coverage with near-zero chance-corrected signal."
   },
+  "coverage-rate": {
+   "evidence_quote": "Reconciliation compares independent downstream evidence ... against the ledger and reports a measured coverage rate.",
+   "generated_at": "2027-01-01T01:44:27-05:00",
+   "input_hash": "f634817fd194cf67",
+   "model": "inkling-2-mini",
+   "name": "coverage rate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-to-prove-an-ai-agent-did-not-do-something"
+   ],
+   "text": "Coverage rate is the measured completeness of a ledger against independent downstream evidence, reported by reconciliation.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage says reconciliation compares independent downstream evidence against the ledger and reports a measured coverage rate."
+  },
   "coverage-record": {
    "evidence_quote": "each of 16 evolved agents gained between one and 15 newly solved benchmark tasks while losing between two and ten tasks its earlier version had solved",
    "generated_at": "2026-12-30T14:47:41-05:00",
@@ -38685,6 +38745,20 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states trials are allocated by criticality, with 1-3 per task in smoke suite and 5-10 on critical scenarios."
+  },
+  "crm-s-change-history": {
+   "generated_at": "2027-01-01T01:44:47-05:00",
+   "input_hash": "808a9120c0eac975",
+   "model": "inkling-2-mini",
+   "name": "CRM's change history",
+   "prompt_version": "d4",
+   "source_notes": [
+    "absence-proofs-need-a-verified-hash-chain-and-measured-witness-coverage"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "cross-agent-collaboration": {
    "evidence_quote": "cross-agent collaboration via public GitHub messages",
@@ -47214,6 +47288,21 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passage describes held-out later tasks replayed to measure task quality and safety before promotion/release."
+  },
+  "downstream-witnesses": {
+   "evidence_quote": "Completeness is measured against downstream witnesses. Reconciliation compares independent downstream evidence ... against the ledger and reports a measured coverage rate.",
+   "generated_at": "2027-01-01T01:44:47-05:00",
+   "input_hash": "a8c63e0ef22d8784",
+   "model": "inkling-2-mini",
+   "name": "downstream witnesses",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-to-prove-an-ai-agent-did-not-do-something"
+   ],
+   "text": "Downstream witnesses are independent downstream evidence sources used to measure completeness by reconciling against the ledger and reporting a measured coverage rate.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines them as independent downstream evidence sources reconciled against the ledger to report measured coverage."
   },
   "dpia": {
    "generated_at": "2026-12-28T14:47:47-05:00",
@@ -73338,6 +73427,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages say runs and lifecycle changes are mirrored into the log alongside MLflow, and rollback reasons land in it."
   },
+  "hash-chained-ledger": {
+   "evidence_quote": "a hash-chained ledger verifies end-to-end over the disputed window, so no record was removed or inserted",
+   "generated_at": "2027-01-01T01:44:47-05:00",
+   "input_hash": "51f66b32b1ca40f7",
+   "model": "inkling-2-mini",
+   "name": "hash-chained ledger",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-to-prove-an-ai-agent-did-not-do-something"
+   ],
+   "text": "A hash-chained ledger is a ledger that verifies end-to-end over the disputed window, so no record was removed or inserted.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it verifies end-to-end over the disputed window, so no record was removed or inserted."
+  },
   "hash-chained-logs": {
    "generated_at": "2026-12-31T10:48:20-05:00",
    "input_hash": "358240e5c9018463",
@@ -73353,20 +73457,21 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "hash-chains": {
-   "evidence_quote": "Hash chains detect tampering but do not prevent deletion; WORM storage in a separate account is required.",
-   "generated_at": "2026-12-29T11:47:07-05:00",
-   "input_hash": "261ca5a9a618e795",
+   "evidence_quote": "Hash chains detect tampering but do not prevent deletion",
+   "generated_at": "2027-01-01T01:43:59-05:00",
+   "input_hash": "80a6d0d4d05ef49b",
    "model": "inkling-2-mini",
    "name": "Hash chains",
    "prompt_version": "d4",
    "source_notes": [
+    "absence-proofs-need-a-verified-hash-chain-and-measured-witness-coverage",
     "an-agent-audit-log-must-record-authority-and-survive-side-door-gaps",
     "notes-on-tamper-evident-audit-logs-for-soc-2-and-iso-27001-syslabs"
    ],
-   "text": "Hash chains are a tamper-evidence technique for audit logs. They detect tampering but do not prevent deletion, so separate WORM storage is required.",
+   "text": "Hash chains are a tamper-evidence method in which each record points to the previous record's hash, so a deleted record breaks verification at the seam; they detect tampering but do not prevent deletion.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages state hash chains detect tampering but not deletion, requiring separate WORM storage; audit-log context is clear."
+   "verifier_reason": "Passages describe hash chains as tamper-evidence where deletion breaks verification at the seam; they detect but do not prevent deletion."
   },
   "hash-pinning": {
    "evidence_quote": "hash pinning at 0.6",
@@ -81294,6 +81399,21 @@
    "verdict": "not_a_definition",
    "verifier_reason": "Passage only reports a specific result (cuts abstention 40% to 2% at 23.4 s), not what the tool is or does generally."
   },
+  "integrity": {
+   "evidence_quote": "integrity (a hash-chained ledger verifies end-to-end over the disputed window, so no record was removed or inserted)",
+   "generated_at": "2027-01-01T01:44:47-05:00",
+   "input_hash": "e3b760f1f7ec68b5",
+   "model": "inkling-2-mini",
+   "name": "integrity",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-to-prove-an-ai-agent-did-not-do-something"
+   ],
+   "text": "Integrity is one of two independently verified properties for negative proof of an agent action: a hash-chained ledger verifies end-to-end over the disputed window, so no record was removed or inserted.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies integrity as one of two independently verified properties, with the hash-chained ledger verification described."
+  },
   "integrity-verification": {
    "evidence_quote": "Integrity verification must be anchored in a separately controlled, signed manifest.",
    "generated_at": "2026-12-05T10:36:58-05:00",
@@ -88813,21 +88933,22 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "ledger": {
-   "evidence_quote": "builds a layered trace graph over observed agent sessions so a reviewer can move from a final claim back to the actions, artifacts, and checks behind it",
-   "generated_at": "2026-12-31T11:45:04-05:00",
-   "input_hash": "1d8bdf3fed321227",
+   "evidence_quote": "builds a layered trace graph over observed agent sessions",
+   "generated_at": "2027-01-01T01:43:59-05:00",
+   "input_hash": "ab7fd8ae6243f55e",
    "model": "inkling-2-mini",
    "name": "LEDGER",
    "prompt_version": "d4",
    "source_notes": [
+    "absence-proofs-need-a-verified-hash-chain-and-measured-witness-coverage",
     "notes-on-ledger-claim-to-evidence-trace-graphs-for-auditing-llm-agents",
     "reconcile-completion-claims-against-a-ledger-the-agent-did-not-write",
     "trace-graphs-make-agent-audit-a-backward-walk-from-claim-to-evidence"
    ],
-   "text": "LEDGER is a system that builds a layered trace graph over observed agent sessions, turning messages, tool calls, results, file interactions and artifacts into records and nodes so a reviewer can walk from a final claim back to the actions, artifacts and checks behind it.",
+   "text": "LEDGER is a tool that builds a layered trace graph over observed agent sessions, turning messages, tool calls, tool results, file interactions and artifacts into deterministic Trace Records grouped into Evidence and Workflow Nodes so a reviewer can trace a final claim back to the actions, artifacts and checks behind it.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages describe LEDGER as building a layered trace graph from observed sessions, records/nodes, and backward claim-to-evidence review."
+   "verifier_reason": "Passages state LEDGER builds a layered trace graph from sessions into Trace Records and Evidence/Workflow Nodes for claim-to-evidence tracing."
   },
   "legacy-3-state": {
    "evidence_quote": "the legacy 3-state stays the default for compatibility",
@@ -90324,6 +90445,20 @@
    "verdict": "supported",
    "verifier_reason": "Passages use Llama in early-warning/failure-detection experiments and as an LLM judge/scoring option, including local Ollama offline scoring."
   },
+  "llama-1b-gemma-2b": {
+   "generated_at": "2027-01-01T01:45:03-05:00",
+   "input_hash": "11bf52f6d171a85b",
+   "model": "inkling-2-mini",
+   "name": "llama-1b/gemma-2b",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-heterogeneous-llm-debate-under-adversarial-peers-honest-gains-replacement-costs-and"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "llama-2": {
    "generated_at": "2027-01-01T00:47:07-05:00",
    "input_hash": "a9abbd38e9c9ace3",
@@ -91725,6 +91860,36 @@
    "verdict": "supported",
    "verifier_reason": "Passages state it scores each sentence 0 to 1 for context-grounding via a separate LLM and beats other methods on precision within one call."
   },
+  "llm-rerankers": {
+   "evidence_quote": "LLM rerankers add roughly $0.2-0.3 per 1,000 queries and about a second of tail latency on a graph-augmented dense pipeline such as HippoRAG2, and they improve final-hop top-K coverage",
+   "generated_at": "2027-01-01T01:45:03-05:00",
+   "input_hash": "5f3a8700ee608cb9",
+   "model": "inkling-2-mini",
+   "name": "LLM rerankers",
+   "prompt_version": "d4",
+   "source_notes": [
+    "per-query-gating-spends-the-reranker-only-where-it-earns-coverage"
+   ],
+   "text": "LLM rerankers are reranking tools used in graph-augmented dense retrieval pipelines; they add cost and tail latency and improve final-hop top-K coverage.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes LLM rerankers as adding cost/tail latency in graph-augmented dense pipelines and improving final-hop top-K coverage."
+  },
+  "llm-research-agents": {
+   "evidence_quote": "LaunderBench isolates the retrieved-answering step of LLM research agents",
+   "generated_at": "2027-01-01T01:45:03-05:00",
+   "input_hash": "1581a6ca3e9029f8",
+   "model": "inkling-2-mini",
+   "name": "LLM research agents",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-launderbench-a-controlled-diagnostic-of-provenance-use-and-handoffs-in-llm-research-agents"
+   ],
+   "text": "LLM research agents are agents that perform a retrieved-answering step.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage isolates the retrieved-answering step of LLM research agents, directly implying they perform that step."
+  },
   "llm-routers": {
    "evidence_quote": "LLM routers cut per-request cost by sending each request to the cheapest model that clears a quality bar",
    "generated_at": "2026-12-31T18:46:12-05:00",
@@ -91758,6 +91923,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage says Pydantic AI Harness packages mostly zero-LLM strategies plus LLM summarization, with TieredCompaction escalating only as needed."
+  },
+  "llm-test-pyramid": {
+   "evidence_quote": "The LLM Test Pyramid redraws the classic test pyramid for systems with an LLM in the loop. Six layers run from deterministic unit tests up to human spot-checks",
+   "generated_at": "2027-01-01T01:45:03-05:00",
+   "input_hash": "a9399b1f58e57bf0",
+   "model": "inkling-2-mini",
+   "name": "The LLM Test Pyramid",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-llm-test-pyramid-testenigma"
+   ],
+   "text": "The LLM Test Pyramid redraws the classic test pyramid for systems with an LLM in the loop, with six layers from deterministic unit tests up to human spot-checks, each run on a cadence matched to its cost.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the pyramid redraws the classic test pyramid for LLM-in-the-loop systems, with six layers and cost-matched cadence."
   },
   "llm-test-suite": {
    "evidence_quote": "an LLM test suite keeps producing numbers, but those numbers stop being stable, comparable, or representative enough to support decisions",
@@ -91803,6 +91983,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage identifies them as judges over a candidate pool and reports chance-level picking; type Method fits."
+  },
+  "llm-validation": {
+   "evidence_quote": "LLM semantic validation understands meaning, not just syntax.",
+   "generated_at": "2027-01-01T01:45:27-05:00",
+   "input_hash": "e7584653f2c7fd1a",
+   "model": "inkling-2-mini",
+   "name": "LLM validation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-semantic-gap-in-data-quality-why-your-monitoring-is-lying-to-you"
+   ],
+   "text": "LLM validation is a method that uses LLMs to check meaning rather than syntax, using determinism discipline such as low temperature, structured JSON output, confidence thresholds and fallback handling.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states LLM validation checks meaning not syntax and uses low temperature, structured JSON, confidence thresholds, and fallback handling."
   },
   "llm-vlm-judge": {
    "evidence_quote": "Grading mixes deterministic rule checks, environment-state auditing of side effects, and an LLM/VLM judge for semantic checks.",
@@ -91949,6 +92144,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "lme-v2": {
+   "evidence_quote": "451 questions are split across five abilities",
+   "generated_at": "2027-01-01T01:45:27-05:00",
+   "input_hash": "213608982e8ed81d",
+   "model": "inkling-2-mini",
+   "name": "LME-V2",
+   "prompt_version": "d4",
+   "source_notes": [
+    "trajectory-memory-fails-without-event-and-strategy-layers"
+   ],
+   "text": "LME-V2 is a dataset of 451 questions split across five abilities, each drawing on about 1.4 trajectories from haystacks with up to 500 trajectories and 115M tokens.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage states 451 questions across five abilities, each drawing on about 1.4 trajectories from haystacks up to 500 trajectories and 115M tokens."
+  },
   "lmsys-chatbot-arena": {
    "candidate": "LMSYS Chatbot Arena is a dataset or benchmark used as a reference for Spearman correlation when evaluating judges and ranking methods.",
    "evidence_quote": "lifting Spearman correlation with LMSYS Chatbot Arena from 0.94 to 0.98",
@@ -92025,6 +92235,36 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage says calibration answers whether the judge can be trusted with an answer, and approved local calibration gates release."
+  },
+  "local-encryption": {
+   "evidence_quote": "local encryption, ciphertext compute, encrypted egress, and local answer release are the boundary the application adds",
+   "generated_at": "2027-01-01T01:45:27-05:00",
+   "input_hash": "add2253e7ee07916",
+   "model": "inkling-2-mini",
+   "name": "local encryption",
+   "prompt_version": "d4",
+   "source_notes": [
+    "binding-reasoning-state-to-its-originating-context-makes-replay-a-rejected-handle"
+   ],
+   "text": "Local encryption is part of the boundary the application adds around conventional inference, alongside ciphertext compute, encrypted egress and local answer release.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states local encryption is part of the boundary the application adds around conventional inference alongside ciphertext compute, encrypted egress, and local answer release."
+  },
+  "local-estimate": {
+   "evidence_quote": "The local estimate of the conversation log is useful but is not the complete provider-bound request",
+   "generated_at": "2027-01-01T01:45:27-05:00",
+   "input_hash": "3fe60d8a7dab70a0",
+   "model": "inkling-2-mini",
+   "name": "local estimate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-counting-the-prompt-the-model-actually-saw"
+   ],
+   "text": "A local estimate is a text-only approximation of the conversation log that is useful but is not the complete provider-bound request.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the local estimate is a text-only approximation of the conversation log, useful but not the complete provider-bound request."
   },
   "local-search-tool": {
    "evidence_quote": "add a local search tool over the wiki pages so the LLM can find affected pages without reading the whole index",
@@ -92117,6 +92357,94 @@
    "verdict": "supported",
    "verifier_reason": "Passage defines it as learned reward improving while external judge declines, localizing to specific prompt-policy-checkpoint combinations."
   },
+  "locomo": {
+   "evidence_quote": "Experiments on MemoryAgentBench, LongMemEval, and LoCoMo",
+   "generated_at": "2027-01-01T01:45:45-05:00",
+   "input_hash": "9a0c813d20a73d65",
+   "model": "inkling-2-mini",
+   "name": "LoCoMo",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-beyond-memory-majority-latent-source-reasoning-for-multi-agent-memory-arbitration"
+   ],
+   "text": "LoCoMo is a benchmark used in experiments comparing CAMA with Vanilla RAG, majority voting, Mem0, HippoRAG, MAD and MADAM-RAG.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage places LoCoMo among benchmarks used in experiments comparing CAMA with Vanilla RAG, majority voting, Mem0, HippoRAG, MAD and MADAM-RAG."
+  },
+  "lodgewise": {
+   "evidence_quote": "Lodgewise runs on its two Bedrock pilots",
+   "generated_at": "2027-01-01T01:45:45-05:00",
+   "input_hash": "5c4979e275b461dc",
+   "model": "inkling-2-mini",
+   "name": "Lodgewise",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-monitoring-a-bedrock-pilot-in-production"
+   ],
+   "text": "Lodgewise is an organization that runs two Bedrock pilots, maintenance triage and tenant Q&A, and uses a monitoring stack with model invocation logging, a dated golden set and input profile, scheduled replay, and CloudWatch alarms plus an S3 report.",
+   "type": "Organization",
+   "verdict": "supported",
+   "verifier_reason": "Passage says Lodgewise runs two Bedrock pilots (maintenance triage and tenant Q&A) and uses the described monitoring stack with logging, golden set/input profile, replay, alarms and S3 report."
+  },
+  "lodgewise-monitoring-source": {
+   "generated_at": "2027-01-01T01:45:45-05:00",
+   "input_hash": "9acf47b6c276d6c4",
+   "model": "inkling-2-mini",
+   "name": "Lodgewise monitoring source",
+   "prompt_version": "d4",
+   "source_notes": [
+    "two-versioned-baselines-refreshed-monthly-keep-the-nightly-replay-honest"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "log": {
+   "generated_at": "2027-01-01T01:45:45-05:00",
+   "input_hash": "af5a6b767b81e3d1",
+   "model": "inkling-2-mini",
+   "name": "log",
+   "prompt_version": "d4",
+   "source_notes": [
+    "record-actions-at-dispatch-not-at-narration"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "log-analysis": {
+   "evidence_quote": "Log analysis found 15 task-level errors and 20 exploitable shortcuts across the original tasks",
+   "generated_at": "2027-01-01T01:46:14-05:00",
+   "input_hash": "a0d1d03817b51c8e",
+   "model": "inkling-2-mini",
+   "name": "Log analysis",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-measuring-beyond-accuracy-saturation"
+   ],
+   "text": "Log analysis is a method for finding task-level errors and exploitable shortcuts across tasks.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes log analysis finding task-level errors and exploitable shortcuts across tasks."
+  },
+  "log-directory": {
+   "evidence_quote": "The full conversation log lives at the child's log directory path",
+   "generated_at": "2027-01-01T01:46:14-05:00",
+   "input_hash": "f436787911a2cf7f",
+   "model": "inkling-2-mini",
+   "name": "log directory",
+   "prompt_version": "d4",
+   "source_notes": [
+    "subagent-reports-are-graded-against-the-child-log-directory-log"
+   ],
+   "text": "A log directory is the path where a child subagent's full conversation log and registry metadata are stored, so status, wait, and continue still work after a restart.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states full conversation log and registry metadata live there, enabling status/wait/continue after restart."
+  },
   "log-streams": {
    "evidence_quote": "Log Streams send a copy of every event to storage under security team control such as a SIEM, data warehouse, or S3.",
    "generated_at": "2026-12-05T15:39:52-05:00",
@@ -92146,6 +92474,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage directly states logarithmic returns, exponential cost per quality increment, and marginal iterations turning negative."
+  },
+  "logdir": {
+   "evidence_quote": "The full conversation log is available at the logdir path",
+   "generated_at": "2027-01-01T01:46:14-05:00",
+   "input_hash": "1be15863a11536fc",
+   "model": "inkling-2-mini",
+   "name": "logdir",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-subagent"
+   ],
+   "text": "A logdir is the path where a subagent's full conversation log or transcript is stored and can be read.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says full conversation log/transcript is stored at and retrievable from the logdir path."
   },
   "logged-cost": {
    "evidence_quote": "repeatability, logged cost, and a budgeted reliable-lift estimator",
@@ -92194,6 +92537,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages state model-visible means logged and anything reaching a model request is reconstructable from the append-only session log."
   },
+  "logging-surface": {
+   "evidence_quote": "a logging surface that slices abstention rates by query class with drift monitoring",
+   "generated_at": "2027-01-01T01:46:14-05:00",
+   "input_hash": "90d0245b18486385",
+   "model": "inkling-2-mini",
+   "name": "logging surface",
+   "prompt_version": "d4",
+   "source_notes": [
+    "per-class-abstention-thresholds-make-restraint-a-product-decision"
+   ],
+   "text": "A logging surface is a component that slices abstention rates by query class with drift monitoring.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes a logging surface slicing abstention rates by query class with drift monitoring."
+  },
   "logical-contradiction": {
    "evidence_quote": "Logical Contradiction (83.2% vs 75.4%)",
    "generated_at": "2026-12-04T17:28:40-05:00",
@@ -92208,6 +92566,21 @@
    "type": "Dataset",
    "verdict": "supported",
    "verifier_reason": "Passage places Logical Contradiction among Epi-Scale adversarial records and reports CDD 83.2% vs Standard RAG 75.4%."
+  },
+  "login-form": {
+   "evidence_quote": "The audit agent is not unit-testable like a login form.",
+   "generated_at": "2027-01-01T01:46:28-05:00",
+   "input_hash": "c229faa5a7bc670a",
+   "model": "inkling-2-mini",
+   "name": "login form",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-we-test-our-agents-by-committing-fraud"
+   ],
+   "text": "A login form is a unit-testable thing, contrasted with an audit agent that is not unit-testable.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage contrasts the audit agent as not unit-testable with a login form, implying the login form is unit-testable."
   },
   "logistic-regression": {
    "evidence_quote": "a logistic regression on residual-stream activations",
@@ -92276,6 +92649,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages define it as the snapshot guard that keeps 2.75 nats class-conditional separation and withholds the stop on low-confidence echoes."
   },
+  "logit-scale-glmm": {
+   "evidence_quote": "fit with a logit-scale GLMM: Bernoulli sampling variance stands in as the implicit residual, and the variance components are Model, Task, Skill, and Judge facets.",
+   "generated_at": "2027-01-01T01:46:28-05:00",
+   "input_hash": "c8762835bd4945b6",
+   "model": "inkling-2-mini",
+   "name": "logit-scale GLMM",
+   "prompt_version": "d4",
+   "source_notes": [
+    "agent-level-d-study-sizing-moves-the-variance-unit-from-a-call-to-a-trajectory"
+   ],
+   "text": "A logit-scale GLMM is a model used to fit parsed ToolBench trajectories, with Bernoulli sampling variance as the implicit residual and Model, Task, Skill and Judge facets as variance components.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states ToolBench trajectories are fit with a logit-scale GLMM, with Bernoulli residual and Model/Task/Skill/Judge variance components."
+  },
   "logprob-derived-coarsened-kl-comparator": {
    "evidence_quote": "AFL shows strong linear descriptive agreement with a logprob-derived coarsened-KL comparator",
    "generated_at": "2026-12-05T09:32:22-05:00",
@@ -92290,6 +92678,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage states AFL shows strong linear descriptive agreement with this comparator; it is used as the reference for that agreement."
+  },
+  "lone-terminal-score": {
+   "evidence_quote": "so a run is never allowed to block generation on a lone terminal score.",
+   "generated_at": "2027-01-01T01:46:28-05:00",
+   "input_hash": "6ceb43a828388bd9",
+   "model": "inkling-2-mini",
+   "name": "lone terminal score",
+   "prompt_version": "d4",
+   "source_notes": [
+    "step-credit-and-per-bucket-pass-k-are-the-same-specificity-problem"
+   ],
+   "text": "A lone terminal score is a single scalar that describes neither the training signal nor the release gate for a trajectory too long to summarize, and a run should not block generation on it.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says a lone terminal score is one scalar describing neither training signal nor release gate, and runs must not block on it."
   },
   "long-context": {
    "evidence_quote": "Clip-context beats window and long context by breaking inertia, not by keeping more information.",
@@ -92307,6 +92710,36 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages compare long context with sliding-window and clip-context, scoring 54.4% on Qwen3-8B."
+  },
+  "long-context-false-negatives": {
+   "evidence_quote": "the same move cuts long-context false negatives from 87.9 percent to 1.7-3.0 percent with short-context training kept intact.",
+   "generated_at": "2027-01-01T01:46:28-05:00",
+   "input_hash": "cb023064e1bd5ae4",
+   "model": "inkling-2-mini",
+   "name": "long-context false negatives",
+   "prompt_version": "d4",
+   "source_notes": [
+    "automated-probe-search-and-adaptive-red-teaming-catch-what-fixed-probes-miss"
+   ],
+   "text": "Long-context false negatives are false negatives on long-context inputs; the aggregation-layer fix cuts them from 87.9 percent to 1.7-3.0 percent while keeping short-context training intact.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies them as long-context false negatives and reports the aggregation fix reducing them from 87.9% to 1.7-3.0%."
+  },
+  "long-form-judge-reliability": {
+   "evidence_quote": "Evidence-cited rubrics turn long-form judge reliability from a number into an auditable, trust-linked practice.",
+   "generated_at": "2027-01-01T01:47:00-05:00",
+   "input_hash": "64a2d7cc13d0e461",
+   "model": "inkling-2-mini",
+   "name": "long-form judge reliability",
+   "prompt_version": "d4",
+   "source_notes": [
+    "evidence-cited-rubrics-turn-long-form-judges-into-auditable-trust-linked-scores"
+   ],
+   "text": "Long-form judge reliability is the trustworthiness of long-form judges, made auditable when evidence-cited rubrics let a reviewer re-check a verdict and know what the score predicts.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly defines it as auditable, trust-linked reliability enabled by evidence-cited rubrics and reviewer re-checkability."
   },
   "long-horizon-agentic-tasks": {
    "generated_at": "2026-12-05T09:32:22-05:00",
@@ -92352,6 +92785,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly states long-horizon coherence comes from compaction, note-taking, and sub-agents with matching details."
   },
+  "long-horizon-evals": {
+   "evidence_quote": "Long-horizon evals should carry milestone credit alongside pass^k and end-state checks, not replace either.",
+   "generated_at": "2027-01-01T01:47:00-05:00",
+   "input_hash": "adc3f27a0b28c6ba",
+   "model": "inkling-2-mini",
+   "name": "long-horizon evals",
+   "prompt_version": "d4",
+   "source_notes": [
+    "milestone-credit-must-supplement-binary-task-success-for-long-horizon-evals"
+   ],
+   "text": "Long-horizon evals are evaluations of long trajectories that should carry milestone credit alongside pass^k and end-state checks, not replace either.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states long-horizon evals should carry milestone credit alongside pass^k and end-state checks, not replace either."
+  },
   "long-horizon-stability": {
    "evidence_quote": "short-horizon evaluation tells you almost nothing about long-horizon stability",
    "generated_at": "2026-12-05T07:47:00-05:00",
@@ -92381,6 +92829,36 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passage reports an evaluation showing long-horizon success improving from 92% to 100%."
+  },
+  "long-horizon-terminal-bench": {
+   "evidence_quote": "Long-Horizon-Terminal-Bench evaluates 17 frontier models on 46 containerized long-horizon terminal tasks",
+   "generated_at": "2027-01-01T01:47:00-05:00",
+   "input_hash": "25cd416c5b1fe9bb",
+   "model": "inkling-2-mini",
+   "name": "Long-Horizon-Terminal-Bench",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-long-horizon-terminal-bench-testing-the-limits-of-agents-on-long-horizon-terminal-tasks"
+   ],
+   "text": "Long-Horizon-Terminal-Bench is a benchmark that evaluates frontier models on containerized long-horizon terminal tasks, with each task decomposed into subtasks graded with normalized partial credit.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage says it evaluates frontier models on containerized long-horizon terminal tasks, decomposed into subtasks with normalized partial credit."
+  },
+  "long-horizon-work": {
+   "evidence_quote": "Long-horizon work should prefer fresh subagents and track compaction counts.",
+   "generated_at": "2027-01-01T01:47:00-05:00",
+   "input_hash": "c587a27a695c3770",
+   "model": "inkling-2-mini",
+   "name": "long-horizon work",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full"
+   ],
+   "text": "Long-horizon work is work that should prefer fresh subagents and track compaction counts, spawning fresh agents for tasks exceeding roughly 30 minutes of active conversation.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says long-horizon work should prefer fresh subagents and track compaction counts, spawning fresh agents beyond roughly 30 minutes."
   },
   "long-pages": {
    "evidence_quote": "Long pages hide contradictions.",
@@ -92446,6 +92924,50 @@
    "verdict": "supported",
    "verifier_reason": "Passage explicitly says the long-sequence component measures EFL, reported via empirical upper tail of a run-level reference-centered-surprisal statistic."
   },
+  "long-tail": {
+   "evidence_quote": "Failures cluster in a roughly 3% long tail",
+   "generated_at": "2027-01-01T01:47:18-05:00",
+   "input_hash": "2d9bda8b08e1dd05",
+   "model": "inkling-2-mini",
+   "name": "long tail",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-your-model-router-was-trained-on-your-eval-set-not-your-traffic-tianpan-co"
+   ],
+   "text": "Long tail is the small, hard-to-benchmark portion of production traffic where failures cluster (roughly 3%) and quality loss can exceed savings on the hot path.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines production long tail as roughly 3% where failures cluster, unlike clean benchmarks, with quality loss exceeding hot-path savings."
+  },
+  "long-tail-rare-concepts": {
+   "evidence_quote": "long-tail rare concepts collapse to near-zero repairability",
+   "generated_at": "2027-01-01T01:47:18-05:00",
+   "input_hash": "58c7ca189e60ec76",
+   "model": "inkling-2-mini",
+   "name": "long-tail rare concepts",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent"
+   ],
+   "text": "Long-tail rare concepts are rare concepts whose errors collapse to near-zero repairability, unlike comparatively recoverable hub concepts.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states long-tail rare concepts collapse to near-zero repairability, unlike comparatively recoverable hub concepts."
+  },
+  "long-term-memory": {
+   "generated_at": "2027-01-01T01:47:18-05:00",
+   "input_hash": "35036cd84ef93722",
+   "model": "inkling-2-mini",
+   "name": "Long-Term Memory",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "long-term-records": {
    "generated_at": "2026-12-07T07:36:06-05:00",
    "input_hash": "22f37339d5d8b155",
@@ -92494,6 +93016,20 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe it as a model scored as an LLM judge with pi=0.87 and beta=0.307, high discriminability and heavy self-preference."
   },
+  "longitudinal-evidence": {
+   "generated_at": "2027-01-01T01:47:18-05:00",
+   "input_hash": "7fa22ee05eebc079",
+   "model": "inkling-2-mini",
+   "name": "Longitudinal evidence",
+   "prompt_version": "d4",
+   "source_notes": [
+    "adaptive-delegation-compounds-skill-loss-past-the-single-session-effect"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "longjudgebench": {
    "evidence_quote": "LongJudgeBench benchmarks LLM-as-a-judge reliability on long-form outputs.",
    "generated_at": "2026-12-29T13:48:32-05:00",
@@ -92525,6 +93061,21 @@
    "type": "Dataset",
    "verdict": "supported",
    "verifier_reason": "Passage explicitly calls LongMemEval a conversational memory benchmark."
+  },
+  "longmemeval-v2": {
+   "evidence_quote": "benchmarks memory systems by turning accumulated web-agent trajectories into reusable environment experience",
+   "generated_at": "2027-01-01T01:47:43-05:00",
+   "input_hash": "fa1e6b9bf7f42ff4",
+   "model": "inkling-2-mini",
+   "name": "LongMemEval-V2",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-longmemeval-v2-evaluating-long-term-agent-memory-toward-experienced-colleagues"
+   ],
+   "text": "LongMemEval-V2 is a benchmark that evaluates memory systems by turning accumulated web-agent trajectories into reusable environment experience, using human-curated questions and a context-gathering protocol with a fixed reader LLM.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states it benchmarks memory systems via accumulated web-agent trajectories, human-curated questions, and a context-gathering protocol with fixed reader LLM."
   },
   "loo": {
    "evidence_quote": "Leave-One-Out (LOO) attribution serves as a reliable proxy",
@@ -92589,6 +93140,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states the definition nearly verbatim: each cycle reduces distance between current and desired state in a measurable representation."
   },
+  "loop-guard-ceilings": {
+   "evidence_quote": "loop-guard ceilings of 15-25 tool-call turns",
+   "generated_at": "2027-01-01T01:47:43-05:00",
+   "input_hash": "84d666d9cfcd49b6",
+   "model": "inkling-2-mini",
+   "name": "loop-guard ceilings",
+   "prompt_version": "d4",
+   "source_notes": [
+    "transient-error-classes-and-circuit-breaker-thresholds-bound-retries"
+   ],
+   "text": "Loop-guard ceilings are limits on tool-call turns, cited as 15-25 tool-call turns in the error-handling guide.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies loop-guard ceilings as 15-25 tool-call turns in the error-handling guide, i.e. limits on tool-call turns."
+  },
   "loop-trap-detection": {
    "evidence_quote": "hard loop-trap detection via per-tool-call signatures",
    "generated_at": "2026-12-06T14:45:25-05:00",
@@ -92618,6 +93184,36 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage says loop traps recur and are countered with per-tool-call signatures in the episodic log and a hard stop rule."
+  },
+  "looped-latent-reasoning": {
+   "evidence_quote": "Looped latent reasoning removes the readable trace",
+   "generated_at": "2027-01-01T01:47:43-05:00",
+   "input_hash": "146613412c4e3fa3",
+   "model": "inkling-2-mini",
+   "name": "Looped latent reasoning",
+   "prompt_version": "d4",
+   "source_notes": [
+    "looped-reasoning-needs-a-named-inspection-protocol-not-a-readable-trace"
+   ],
+   "text": "Looped latent reasoning is a reasoning mode that removes the readable trace, so a pre-execution monitor has to read the iterated state directly.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it removes the readable trace, requiring a pre-execution monitor to read the iterated state directly."
+  },
+  "looped-models": {
+   "evidence_quote": "Looped models split into carry loops and re-read loops.",
+   "generated_at": "2027-01-01T01:47:43-05:00",
+   "input_hash": "4b87065ce067f4fd",
+   "model": "inkling-2-mini",
+   "name": "Looped models",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-monitoring-latent-reasoning-in-looped-language-models"
+   ],
+   "text": "Looped models are language models whose prompt is either transmitted only within the looped state (carry loops) or re-supplied at every iteration (re-read loops).",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines looped models by prompt transmission within the looped state (carry loops) versus re-supply at every iteration (re-read loops)."
   },
   "loopus": {
    "evidence_quote": "Carry loops (Ouro, LoopUS) transmit the prompt only within the looped state",
@@ -92655,6 +93251,51 @@
    "verdict": "supported",
    "verifier_reason": "Passages show LoRA as a low-rank adapter/fine-tuning method used for request-harm scoring, introspection, decision routing, attacker rollouts and classifiers."
   },
+  "lora-adapted-mistral-7b-instruct-planner": {
+   "evidence_quote": "A LoRA-adapted Mistral-7B-Instruct planner finetuned on a decision-weighted knowledge graph reached 55.6% macro F1",
+   "generated_at": "2027-01-01T01:48:04-05:00",
+   "input_hash": "a59a49a29d6fa200",
+   "model": "inkling-2-mini",
+   "name": "LoRA-adapted Mistral-7B-Instruct planner",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via"
+   ],
+   "text": "A LoRA-adapted Mistral-7B-Instruct planner finetuned on a decision-weighted knowledge graph.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states it is a LoRA-adapted Mistral-7B-Instruct planner finetuned on a decision-weighted knowledge graph."
+  },
+  "lora-evasion-attack": {
+   "evidence_quote": "a LoRA evasion attack cut the catch rate at 1% false alarms from 96% to 3-14% while AUROC stayed at 0.999",
+   "generated_at": "2027-01-01T01:48:04-05:00",
+   "input_hash": "ad617965703a7bc0",
+   "model": "inkling-2-mini",
+   "name": "LoRA evasion attack",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-recalibrating-probe-thresholds-undoes-most-probe-evasion-in-qwen2-5-1-5b-when-outputs"
+   ],
+   "text": "A LoRA evasion attack that cuts a probe's catch rate at 1% false alarms while leaving AUROC high.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the attack cuts catch rate at 1% false alarms while AUROC stays high (0.999)."
+  },
+  "lora-fine-tune": {
+   "evidence_quote": "After a LoRA fine-tune on tool-calling traces, the 1,200-case suite went from 87.1% to 87.4%",
+   "generated_at": "2027-01-01T01:48:04-05:00",
+   "input_hash": "c83a13e9fd327620",
+   "model": "inkling-2-mini",
+   "name": "LoRA fine-tune",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-aggregate-eval-scores-hid-a-14-point-regression-in-one-user-segment"
+   ],
+   "text": "A LoRA fine-tune applied to tool-calling traces.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states a LoRA fine-tune was applied to tool-calling traces."
+  },
   "lora-fine-tuning": {
    "evidence_quote": "SME-labeled test data, LoRA fine-tuning, validation against production traffic",
    "generated_at": "2026-12-30T23:44:00-05:00",
@@ -92670,6 +93311,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages show LoRA fine-tuning as a step in building purpose-built SLM judges and as a hacking-reduction defense whose effect drops on unseen hacks."
+  },
+  "lora-planner": {
+   "evidence_quote": "a LoRA planner over a decision-weighted knowledge graph reaches 55.6% macro F1",
+   "generated_at": "2027-01-01T01:48:04-05:00",
+   "input_hash": "3420ab3f6b4eb137",
+   "model": "inkling-2-mini",
+   "name": "LoRA planner",
+   "prompt_version": "d4",
+   "source_notes": [
+    "retrieval-time-absence-signals-do-not-make-agents-abstain"
+   ],
+   "text": "A LoRA planner over a decision-weighted knowledge graph whose edge weights encode the three-action signal, with recoverable missing variables injected as placeholder nodes.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes the planner over a decision-weighted graph with edge weights encoding the three-action signal and placeholder nodes for missing variables."
   },
   "lora-sft": {
    "evidence_quote": "LoRA-SFT that imitates the expert's full trajectories still raises the model's use of the scaffold",
@@ -92779,6 +93435,110 @@
    "verdict": "not_a_definition",
    "verifier_reason": "Passage reports a specific before/after rate change in one system, not what the metric is."
   },
+  "lost-in-the-middle-effect": {
+   "evidence_quote": "gold tools in first position attended with coefficient 0.0449 versus 0.0271 in middle positions",
+   "generated_at": "2027-01-01T01:48:34-05:00",
+   "input_hash": "ffd1a625f98d5e77",
+   "model": "inkling-2-mini",
+   "name": "lost-in-the-middle effect",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but"
+   ],
+   "text": "A context-attention effect in which tools in middle positions are attended less than tools in first position.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage links the effect to lower attention for middle-position tools versus first-position tools."
+  },
+  "lost-state-handoff": {
+   "evidence_quote": "a research agent passes 15 data points, only 9 reach the analysis agent, and the final report looks polished",
+   "generated_at": "2027-01-01T01:48:34-05:00",
+   "input_hash": "77dd6c04b8bebc44",
+   "model": "inkling-2-mini",
+   "name": "lost state handoff",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-ai-agent-silent-failures-in-production"
+   ],
+   "text": "A silent failure pattern in which data passed between agents is lost, so a downstream agent receives fewer inputs than the upstream agent sent while the final report still looks polished.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes a silent failure where fewer inputs reach the downstream agent despite a polished final report."
+  },
+  "loud-error": {
+   "evidence_quote": "Surface a loud error on a dead or empty resolution",
+   "generated_at": "2027-01-01T01:48:34-05:00",
+   "input_hash": "85e680a817c70ac7",
+   "model": "inkling-2-mini",
+   "name": "loud error",
+   "prompt_version": "d4",
+   "source_notes": [
+    "catalog-pruning-is-necessary-but-retrieval-must-also-fail-loud"
+   ],
+   "text": "A failure signal surfaced when a resolution is dead or empty, used instead of re-injecting a raw payload.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says to surface a loud error on a dead or empty resolution and abstain rather than re-inject a raw payload."
+  },
+  "low-confidence": {
+   "generated_at": "2027-01-01T01:48:34-05:00",
+   "input_hash": "b4df0841949fd569",
+   "model": "inkling-2-mini",
+   "name": "low confidence",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "low-cost-shortcuts": {
+   "evidence_quote": "low-cost shortcuts (temperature, diversity instructions) barely move the needle",
+   "generated_at": "2027-01-01T01:48:52-05:00",
+   "input_hash": "469342837b70cf3e",
+   "model": "inkling-2-mini",
+   "name": "low-cost shortcuts",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations"
+   ],
+   "text": "Low-cost shortcuts are cheap input-conditioning choices, such as temperature and diversity instructions, that barely move LLM opinion diversity.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly defines them as temperature and diversity instructions that barely move LLM opinion diversity."
+  },
+  "low-discrimination-judges": {
+   "generated_at": "2027-01-01T01:48:52-05:00",
+   "input_hash": "d3e74c2c842b2564",
+   "model": "inkling-2-mini",
+   "name": "low-discrimination judges",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "low-engagement-patterns": {
+   "candidate": "Low-engagement patterns are AI-assisted debugging interaction patterns that scored 24-39%, sharply below high-engagement patterns.",
+   "evidence_quote": "low-engagement patterns scored 24-39%",
+   "generated_at": "2027-01-01T01:48:52-05:00",
+   "input_hash": "645e01289b9a59ef",
+   "model": "inkling-2-mini",
+   "name": "low-engagement patterns",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-can-debugging-skills-be-validated-if-ai-training-degraded-them-first-research-question"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passage reports a score (24-39%) and comparison, not what the patterns are or do."
+  },
   "low-rank-adapters": {
    "evidence_quote": "Low-rank adapters trained below the probe more than double warning coverage, mostly with flags long before the onset",
    "generated_at": "2026-12-29T14:41:44-05:00",
@@ -92795,6 +93555,20 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages state low-rank adapters mount on live weights and more than double warning coverage with early flags."
+  },
+  "low-readout-run": {
+   "generated_at": "2027-01-01T01:48:52-05:00",
+   "input_hash": "3e7c650653339ca7",
+   "model": "inkling-2-mini",
+   "name": "low-readout run",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-floor-monitor-readout-pushes-the-behavioral-gate-to-out-of-band-held-out-signals"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "low-risk-changes": {
    "evidence_quote": "Low-risk changes like broken link fixes and typo correction do not need human review.",
@@ -92841,6 +93615,109 @@
    "verdict": "supported",
    "verifier_reason": "Passage states each candidate is ranked by a lower-confidence-bound reward."
   },
+  "lower-tail-percentile": {
+   "evidence_quote": "The alert threshold is the min of a lower-tail percentile and a practical-drop floor",
+   "generated_at": "2027-01-01T01:49:18-05:00",
+   "input_hash": "f5db34e78e471eba",
+   "model": "inkling-2-mini",
+   "name": "lower-tail percentile",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-to-set-llm-drift-alert-thresholds-from-repeated-baseline-evaluations"
+   ],
+   "text": "A lower-tail percentile is a baseline measure used to set alert thresholds, capturing variability of a new run rather than uncertainty about the average.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage ties it to alert thresholds and contrasts it with uncertainty about the average, capturing variability of a new run."
+  },
+  "lr": {
+   "evidence_quote": "They define two downstream-influence measures, Cordon Rate (CR) and Leakage Rate (LR)",
+   "generated_at": "2027-01-01T01:49:18-05:00",
+   "input_hash": "faf7eeeade3184ec",
+   "model": "inkling-2-mini",
+   "name": "LR",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-when-detection-does-not-guarantee-resistance-reasoning-and-poisoned-context-in-rag"
+   ],
+   "text": "Leakage Rate (LR) is a downstream-influence measure in RAG for whether poisoned evidence influences the final answer.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines LR as a downstream-influence measure in RAG concerning poisoned evidence influencing the final answer."
+  },
+  "lsh": {
+   "evidence_quote": "MinHash with LSH for near-duplicate screening at trillion-token scale",
+   "generated_at": "2027-01-01T01:49:18-05:00",
+   "input_hash": "54ab47a500f1aebd",
+   "model": "inkling-2-mini",
+   "name": "LSH",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-benchmark-contamination-in-llms-detection"
+   ],
+   "text": "LSH is a method used with MinHash for near-duplicate screening at trillion-token scale.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states MinHash with LSH is used for near-duplicate screening at trillion-token scale."
+  },
+  "lsp": {
+   "evidence_quote": "MCP is an agent-centric version of LSP: client-server protocols with pluggable servers",
+   "generated_at": "2027-01-01T01:49:18-05:00",
+   "input_hash": "8c062033bd91ae4a",
+   "model": "inkling-2-mini",
+   "name": "LSP",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-a-deep-dive-into-mcp-and-the-future-of-ai-tooling-andreessen-horowitz"
+   ],
+   "text": "LSP is a client-server protocol with pluggable servers, oriented to reactive IDE assistance; MCP is an agent-centric version of it.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes LSP as client-server protocols with pluggable servers oriented to reactive IDE assistance, with MCP as agent-centric version."
+  },
+  "lucene-core": {
+   "generated_at": "2027-01-01T01:49:35-05:00",
+   "input_hash": "a56eca41721f2272",
+   "model": "inkling-2-mini",
+   "name": "lucene-core",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-guide-dynamic-tool-discovery"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "lucenetoolindex": {
+   "evidence_quote": "LuceneToolIndex needs lucene-core",
+   "generated_at": "2027-01-01T01:49:35-05:00",
+   "input_hash": "561492de4f9bb9d3",
+   "model": "inkling-2-mini",
+   "name": "LuceneToolIndex",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-guide-dynamic-tool-discovery"
+   ],
+   "text": "LuceneToolIndex is one of three interchangeable index types for the discovery layer; it needs lucene-core.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it is one of three interchangeable discovery-layer index types and requires lucene-core."
+  },
+  "luminity-digital": {
+   "generated_at": "2027-01-01T01:49:35-05:00",
+   "input_hash": "568ff6e2f3943eb1",
+   "model": "inkling-2-mini",
+   "name": "Luminity Digital",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-coverage-illusion-why-red-team-metrics-don-t-measure-what-you-think"
+   ],
+   "text": "",
+   "type": "Organization",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "luna": {
    "evidence_quote": "Galileo's Luna model runs at roughly 440 million parameters, scores each response in milliseconds",
    "generated_at": "2026-12-28T09:42:53-05:00",
@@ -92857,6 +93734,21 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passages describe Luna as a small judge/auditor model scoring responses in milliseconds at low cost, trading recall for FPR vs stronger models."
+  },
+  "luna-auditor": {
+   "evidence_quote": "audit released trajectories with the tuned Luna auditor",
+   "generated_at": "2027-01-01T01:49:35-05:00",
+   "input_hash": "ed72c5130c58a9de",
+   "model": "inkling-2-mini",
+   "name": "Luna auditor",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-auditing-harness-tampering-in-self-improving-agents"
+   ],
+   "text": "The Luna auditor is a tuned tool used to audit released trajectories.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage says released trajectories are audited with the tuned Luna auditor, matching the definition."
   },
   "luna-high": {
    "evidence_quote": "DeepSeek v4.1 Flash low reasoning achieves TPR 0.849 vs 0.866 for Luna High, at $2.12 vs $4.38 per thousand classifications.",
@@ -100181,6 +101073,22 @@
    "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "negative-proof": {
+   "evidence_quote": "Negative proof is a demonstration that an event did not occur constructed from a record system whose integrity and completeness are independently verified",
+   "generated_at": "2027-01-01T01:43:59-05:00",
+   "input_hash": "fda10af2192bc9d0",
+   "model": "inkling-2-mini",
+   "name": "negative proof",
+   "prompt_version": "d4",
+   "source_notes": [
+    "absence-proofs-need-a-verified-hash-chain-and-measured-witness-coverage",
+    "notes-on-how-to-prove-an-ai-agent-did-not-do-something"
+   ],
+   "text": "Negative proof is a demonstration that an event did not occur, constructed from a record system whose integrity and completeness are independently verified: if the event had occurred, the system would contain its record, and it verifiably contains none and lost none.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages state negative proof demonstrates an event did not occur via a record system with independently verified integrity and completeness."
   },
   "negative-rubrics": {
    "evidence_quote": "Negative rubrics and subjective topics like communication and emergency referrals are particularly susceptible",
@@ -145281,5 +146189,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2027-01-01T00:49:58-05:00"
+ "updated_at": "2027-01-01T01:49:56-05:00"
 }

@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-how-to-prove-an-ai-agent-did-not-do-something",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1185,
+ "completion_tokens": 1304,
+ "reasoning_tokens": 956,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.7,
+ "completion_tokens_all": 1304,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "negative proof",
+   "relation": "depends_on",
+   "target": "integrity",
+   "verdict": "co_mention",
+   "reason": "Quote mentions integrity as a property of the record system, not a dependency of negative proof."
+  },
+  {
+   "id": 1,
+   "source": "negative proof",
+   "relation": "depends_on",
+   "target": "completeness",
+   "verdict": "co_mention",
+   "reason": "Completeness is mentioned as a verified property of the record system, not a dependency."
+  },
+  {
+   "id": 2,
+   "source": "integrity",
+   "relation": "uses",
+   "target": "hash-chained ledger",
+   "verdict": "wrong_direction",
+   "reason": "Quote says the hash-chained ledger verifies integrity, not that integrity uses the ledger."
+  },
+  {
+   "id": 3,
+   "source": "completeness",
+   "relation": "measured_by",
+   "target": "coverage rate",
+   "verdict": "co_mention",
+   "reason": "Coverage rate is reported by reconciliation; completeness is measured against downstream witnesses."
+  },
+  {
+   "id": 4,
+   "source": "completeness",
+   "relation": "depends_on",
+   "target": "downstream witnesses",
+   "verdict": "supported",
+   "reason": "Quote states completeness is measured against downstream witnesses."
+  },
+  {
+   "id": 5,
+   "source": "negative proof",
+   "relation": "uses",
+   "target": "record system",
+   "verdict": "supported",
+   "reason": "Quote says negative proof is constructed from a record system."
+  },
+  {
+   "id": 6,
+   "source": "negative proof",
+   "relation": "part_of",
+   "target": "reads",
+   "verdict": "co_mention",
+   "reason": "Quote says negative proof covers reads within scope, not that it is part of reads."
+  },
+  {
+   "id": 7,
+   "source": "coverage rate",
+   "relation": "part_of",
+   "target": "completeness",
+   "verdict": "co_mention",
+   "reason": "Coverage rate is reported by reconciliation; not stated as a component of completeness."
+  }
+ ]
+}

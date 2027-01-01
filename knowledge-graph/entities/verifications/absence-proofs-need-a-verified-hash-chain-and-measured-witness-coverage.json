@@ -1,0 +1,54 @@
+{
+ "note": "absence-proofs-need-a-verified-hash-chain-and-measured-witness-coverage",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1035,
+ "completion_tokens": 1032,
+ "reasoning_tokens": 805,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 25.0,
+ "completion_tokens_all": 1032,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Absence proofs",
+   "relation": "depends_on",
+   "target": "hash chain",
+   "verdict": "supported",
+   "reason": "Quote says absence proofs \"need a verified hash chain\"; need = depends_on."
+  },
+  {
+   "id": 1,
+   "source": "measured coverage rate",
+   "relation": "uses",
+   "target": "mail platform's sent log",
+   "verdict": "wrong_type",
+   "reason": "Quote says coverage rate is measured against the sent log, not that it uses it."
+  },
+  {
+   "id": 2,
+   "source": "measured coverage rate",
+   "relation": "uses",
+   "target": "processor's settlements",
+   "verdict": "wrong_type",
+   "reason": "Quote says coverage rate is measured against settlements, not that it uses them."
+  },
+  {
+   "id": 3,
+   "source": "measured coverage rate",
+   "relation": "uses",
+   "target": "CRM's change history",
+   "verdict": "wrong_type",
+   "reason": "Quote says coverage rate is measured against change history, not that it uses it."
+  },
+  {
+   "id": 4,
+   "source": "ledger",
+   "relation": "uses",
+   "target": "mail witness",
+   "verdict": "supported",
+   "reason": "Quote says provable from the ledger plus the mail witness; ledger used with mail witness."
+  }
+ ]
+}
