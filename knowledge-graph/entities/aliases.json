@@ -19966,7 +19966,9 @@
   "static-methods": {
    "name": "static methods",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "static method"
+   ],
    "status": "auto"
   },
   "security-stack-exchange": {
@@ -71617,6 +71619,66 @@
    "type": "Tool",
    "aliases": [],
    "status": "auto"
+  },
+  "split-conformal": {
+   "name": "split-conformal",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "adaptive-conformal-inference": {
+   "name": "Adaptive Conformal Inference",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rolling-calibration-window": {
+   "name": "rolling calibration window",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gibbs-and-candes-2021": {
+   "name": "Gibbs and Candes 2021",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "conformalized-quantile-regression": {
+   "name": "Conformalized Quantile Regression",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "realized-coverage": {
+   "name": "realized coverage",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "conditional-coverage": {
+   "name": "conditional coverage",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "aci": {
+   "name": "ACI",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "realized-coverage-trace": {
+   "name": "realized coverage trace",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gamma": {
+   "name": "gamma",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -112102,6 +112164,46 @@
    "string": 0.774,
    "cosine": 0.906,
    "note": "weighted-multi-metric-convergence-catches-silent-llm-degradation-days-before-complaints",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "split-conformal",
+   "b": "Split-conformal thresholds",
+   "b_id": "split-conformal-thresholds",
+   "string": 0.75,
+   "cosine": 0.868,
+   "note": "notes-on-conformal-prediction-silently-breaks-under-drift-and-how-to-make-it-hold",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "conditional coverage",
+   "b": "Conformal coverage",
+   "b_id": "conformal-coverage",
+   "string": 0.789,
+   "cosine": 0.824,
+   "note": "notes-on-conformal-prediction-silently-breaks-under-drift-and-how-to-make-it-hold",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "ACI",
+   "b": "CI",
+   "b_id": "ci",
+   "string": 0.8,
+   "cosine": 0.72,
+   "note": "rolling-window-calibration-plus-aci-feedback-restore-coverage-under-drift",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "realized coverage trace",
+   "b": "realized coverage",
+   "b_id": "realized-coverage",
+   "string": 0.85,
+   "cosine": 0.896,
+   "note": "rolling-window-calibration-plus-aci-feedback-restore-coverage-under-drift",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

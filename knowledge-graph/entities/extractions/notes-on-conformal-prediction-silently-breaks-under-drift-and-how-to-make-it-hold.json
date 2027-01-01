@@ -1,0 +1,111 @@
+{
+ "note": "notes-on-conformal-prediction-silently-breaks-under-drift-and-how-to-make-it-hold",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "05000f16a08a8d78",
+ "extracted_at": "2027-01-01T00:07:47-05:00",
+ "prompt_tokens": 1635,
+ "completion_tokens": 3601,
+ "reasoning_tokens": 2863,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 76.8,
+ "completion_tokens_all": 3601,
+ "entities": [
+  {
+   "name": "split-conformal",
+   "type": "Concept",
+   "quote": "split-conformal gives a marginal coverage guarantee only under exchangeability"
+  },
+  {
+   "name": "exchangeability",
+   "type": "Concept",
+   "quote": "split-conformal gives a marginal coverage guarantee only under exchangeability"
+  },
+  {
+   "name": "Adaptive Conformal Inference",
+   "type": "Method",
+   "quote": "Adaptive Conformal Inference (Gibbs and Candes 2021) (to keep realized coverage at target without any exchangeability assumption)"
+  },
+  {
+   "name": "rolling calibration window",
+   "type": "Method",
+   "quote": "combines a rolling calibration window (to track the current score scale) with Adaptive Conformal Inference"
+  },
+  {
+   "name": "coverage",
+   "type": "Metric",
+   "quote": "together they hold coverage at the 90% target even deep into drift"
+  },
+  {
+   "name": "Gibbs and Candes 2021",
+   "type": "Paper",
+   "quote": "Adaptive Conformal Inference (Gibbs and Candes 2021)"
+  },
+  {
+   "name": "Conformalized Quantile Regression",
+   "type": "Method",
+   "quote": "heteroscedastic noise benefits from a normalized score |y - yhat| / sigma_hat(x) or Conformalized Quantile Regression"
+  },
+  {
+   "name": "realized coverage",
+   "type": "Metric",
+   "quote": "Realized coverage is a cheap but noisy drift signal."
+  },
+  {
+   "name": "marginal coverage",
+   "type": "Concept",
+   "quote": "Using |y - yhat| gives marginal coverage with constant-width bands"
+  },
+  {
+   "name": "conditional coverage",
+   "type": "Concept",
+   "quote": "Score choice controls marginal vs conditional coverage."
+  }
+ ],
+ "relations": [
+  {
+   "source": "split-conformal",
+   "relation": "depends_on",
+   "target": "exchangeability",
+   "quote": "split-conformal gives a marginal coverage guarantee only under exchangeability",
+   "verifier": "supported",
+   "verifier_reason": "Quote states the guarantee holds only under exchangeability."
+  },
+  {
+   "source": "split-conformal",
+   "relation": "measured_by",
+   "target": "coverage",
+   "quote": "Frozen split-conformal silently degrades under drift. Target 90% intervals on residuals whose spread grows over time, calibrated on a 500-wide initial window, reach 58% coverage overall",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports split-conformal intervals by coverage."
+  },
+  {
+   "source": "marginal coverage",
+   "relation": "contrasts_with",
+   "target": "conditional coverage",
+   "quote": "Score choice controls marginal vs conditional coverage.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets marginal vs conditional coverage against each other."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Adaptive Conformal Inference",
+   "relation": "uses",
+   "target": "rolling calibration window",
+   "quote": "combines a rolling calibration window (to track the current score scale) with Adaptive Conformal Inference",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions both but does not assert ACI uses the window."
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "note": "rolling-window-calibration-plus-aci-feedback-restore-coverage-under-drift",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 935,
+ "completion_tokens": 611,
+ "reasoning_tokens": 476,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.8,
+ "completion_tokens_all": 611,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "rolling window",
+   "relation": "uses",
+   "target": "ACI",
+   "verdict": "supported",
+   "reason": "Quote says run a rolling window plus ACI feedback, actively employing ACI."
+  },
+  {
+   "id": 1,
+   "source": "ACI",
+   "relation": "measured_by",
+   "target": "coverage",
+   "verdict": "wrong_type",
+   "reason": "Quote uses coverage as feedback signal for ACI, not as a measurement of ACI."
+  },
+  {
+   "id": 2,
+   "source": "gamma",
+   "relation": "depends_on",
+   "target": "realized coverage trace",
+   "verdict": "supported",
+   "reason": "Quote says tune gamma against the realized coverage trace, implying dependence."
+  }
+ ]
+}

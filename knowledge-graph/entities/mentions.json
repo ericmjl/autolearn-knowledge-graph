@@ -69570,6 +69570,96 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-conformal-prediction-silently-breaks-under-drift-and-how-to-make-it-hold",
+  "kind": "source-note",
+  "surface": "split-conformal",
+  "type": "Concept",
+  "quote": "split-conformal gives a marginal coverage guarantee only under exchangeability",
+  "id": "split-conformal",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-conformal-prediction-silently-breaks-under-drift-and-how-to-make-it-hold",
+  "kind": "source-note",
+  "surface": "exchangeability",
+  "type": "Concept",
+  "quote": "split-conformal gives a marginal coverage guarantee only under exchangeability",
+  "id": "exchangeability",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-conformal-prediction-silently-breaks-under-drift-and-how-to-make-it-hold",
+  "kind": "source-note",
+  "surface": "Adaptive Conformal Inference",
+  "type": "Method",
+  "quote": "Adaptive Conformal Inference (Gibbs and Candes 2021) (to keep realized coverage at target without any exchangeability assumption)",
+  "id": "adaptive-conformal-inference",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-conformal-prediction-silently-breaks-under-drift-and-how-to-make-it-hold",
+  "kind": "source-note",
+  "surface": "rolling calibration window",
+  "type": "Method",
+  "quote": "combines a rolling calibration window (to track the current score scale) with Adaptive Conformal Inference",
+  "id": "rolling-calibration-window",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-conformal-prediction-silently-breaks-under-drift-and-how-to-make-it-hold",
+  "kind": "source-note",
+  "surface": "coverage",
+  "type": "Metric",
+  "quote": "together they hold coverage at the 90% target even deep into drift",
+  "id": "coverage",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-conformal-prediction-silently-breaks-under-drift-and-how-to-make-it-hold",
+  "kind": "source-note",
+  "surface": "Gibbs and Candes 2021",
+  "type": "Paper",
+  "quote": "Adaptive Conformal Inference (Gibbs and Candes 2021)",
+  "id": "gibbs-and-candes-2021",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-conformal-prediction-silently-breaks-under-drift-and-how-to-make-it-hold",
+  "kind": "source-note",
+  "surface": "Conformalized Quantile Regression",
+  "type": "Method",
+  "quote": "heteroscedastic noise benefits from a normalized score |y - yhat| / sigma_hat(x) or Conformalized Quantile Regression",
+  "id": "conformalized-quantile-regression",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-conformal-prediction-silently-breaks-under-drift-and-how-to-make-it-hold",
+  "kind": "source-note",
+  "surface": "realized coverage",
+  "type": "Metric",
+  "quote": "Realized coverage is a cheap but noisy drift signal.",
+  "id": "realized-coverage",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-conformal-prediction-silently-breaks-under-drift-and-how-to-make-it-hold",
+  "kind": "source-note",
+  "surface": "marginal coverage",
+  "type": "Concept",
+  "quote": "Using |y - yhat| gives marginal coverage with constant-width bands",
+  "id": "marginal-coverage",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-conformal-prediction-silently-breaks-under-drift-and-how-to-make-it-hold",
+  "kind": "source-note",
+  "surface": "conditional coverage",
+  "type": "Concept",
+  "quote": "Score choice controls marginal vs conditional coverage.",
+  "id": "conditional-coverage",
+  "how": "new"
+ },
+ {
   "note": "notes-on-conformal-risk-sharing-certified-cost-allocation-with-participation-guarantees",
   "kind": "source-note",
   "surface": "Conformal Risk Sharing",
@@ -143988,7 +144078,7 @@
   "type": "Concept",
   "quote": "The article argues that the 14-to-18-day detection lag for LLM degradation is an architectural choice, not a constant.",
   "id": "llm-degradation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-why-your-llm-alerting-is-always-two-weeks-late-tianpan-co",
@@ -143997,7 +144087,7 @@
   "type": "Concept",
   "quote": "The fix is a semantic monitoring stack: token-length KL divergence, embedding-based semantic drift, schema conformance, user-repair rate, refusal-rate clustering, entity extraction accuracy per document type, and LLM-as-judge on sampled traffic",
   "id": "semantic-monitoring-stack",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-why-your-llm-alerting-is-always-two-weeks-late-tianpan-co",
@@ -144006,7 +144096,7 @@
   "type": "Metric",
   "quote": "The fix is a semantic monitoring stack: token-length KL divergence, embedding-based semantic drift, schema conformance, user-repair rate, refusal-rate clustering, entity extraction accuracy per document type, and LLM-as-judge on sampled traffic",
   "id": "token-length-kl-divergence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-why-your-llm-alerting-is-always-two-weeks-late-tianpan-co",
@@ -144015,7 +144105,7 @@
   "type": "Concept",
   "quote": "**Embedding-based semantic drift catches same-words-different-meaning failures.**",
   "id": "embedding-based-semantic-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-why-your-llm-alerting-is-always-two-weeks-late-tianpan-co",
@@ -144024,7 +144114,7 @@
   "type": "Metric",
   "quote": "**User-repair rate is the most honest signal.**",
   "id": "user-repair-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-why-your-llm-alerting-is-always-two-weeks-late-tianpan-co",
@@ -144033,7 +144123,7 @@
   "type": "Method",
   "quote": "The fix is a semantic monitoring stack: token-length KL divergence, embedding-based semantic drift, schema conformance, user-repair rate, refusal-rate clustering, entity extraction accuracy per document type, and LLM-as-judge on sampled traffic",
   "id": "refusal-rate-clustering",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-why-your-llm-alerting-is-always-two-weeks-late-tianpan-co",
@@ -144051,7 +144141,7 @@
   "type": "Method",
   "quote": "**Weighted multi-metric fusion beats single-metric alerting.**",
   "id": "weighted-multi-metric-fusion",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-why-your-llm-alerting-is-always-two-weeks-late-tianpan-co",
@@ -144060,7 +144150,7 @@
   "type": "Concept",
   "quote": "**Weighted multi-metric fusion beats single-metric alerting.**",
   "id": "single-metric-alerting",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-why-your-llm-alerting-is-always-two-weeks-late-tianpan-co",
@@ -144078,7 +144168,7 @@
   "type": "Concept",
   "quote": "these implicit behavioral signals beat explicit thumbs-up/down feedback",
   "id": "explicit-thumbs-up-down-feedback",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-why-your-llm-alerting-is-always-two-weeks-late-tianpan-co",
@@ -144087,7 +144177,7 @@
   "type": "Method",
   "quote": "apply PCA to 64 dimensions",
   "id": "pca",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-why-your-llm-evaluators-are-miscalibrated-and-the-data-first-fix-tianpan-co",
@@ -162090,6 +162180,69 @@
   "how": "alias"
  },
  {
+  "note": "rolling-window-calibration-plus-aci-feedback-restore-coverage-under-drift",
+  "kind": "evergreen",
+  "surface": "rolling window",
+  "type": "Method",
+  "quote": "run a rolling window plus ACI feedback and watch the realized coverage trace as the drift alarm.",
+  "id": "rolling-window",
+  "how": "alias"
+ },
+ {
+  "note": "rolling-window-calibration-plus-aci-feedback-restore-coverage-under-drift",
+  "kind": "evergreen",
+  "surface": "ACI",
+  "type": "Method",
+  "quote": "the ACI feedback loop nudges alpha up when coverage runs too high and down when it runs too low, holding realized coverage at the target",
+  "id": "aci",
+  "how": "new"
+ },
+ {
+  "note": "rolling-window-calibration-plus-aci-feedback-restore-coverage-under-drift",
+  "kind": "evergreen",
+  "surface": "coverage",
+  "type": "Metric",
+  "quote": "holding realized coverage at the target",
+  "id": "coverage",
+  "how": "alias"
+ },
+ {
+  "note": "rolling-window-calibration-plus-aci-feedback-restore-coverage-under-drift",
+  "kind": "evergreen",
+  "surface": "realized coverage trace",
+  "type": "Metric",
+  "quote": "tune it against the realized coverage trace",
+  "id": "realized-coverage-trace",
+  "how": "new"
+ },
+ {
+  "note": "rolling-window-calibration-plus-aci-feedback-restore-coverage-under-drift",
+  "kind": "evergreen",
+  "surface": "gamma",
+  "type": "Concept",
+  "quote": "Pick gamma in the 0.01-0.05 range",
+  "id": "gamma",
+  "how": "new"
+ },
+ {
+  "note": "rolling-window-calibration-plus-aci-feedback-restore-coverage-under-drift",
+  "kind": "evergreen",
+  "surface": "static method",
+  "type": "Concept",
+  "quote": "where the static method collapses to 0.35",
+  "id": "static-methods",
+  "how": "alias"
+ },
+ {
+  "note": "rolling-window-calibration-plus-aci-feedback-restore-coverage-under-drift",
+  "kind": "evergreen",
+  "surface": "Conformalized Quantile Regression",
+  "type": "Method",
+  "quote": "use Conformalized Quantile Regression when noise is heteroscedastic",
+  "id": "conformalized-quantile-regression",
+  "how": "alias"
+ },
+ {
   "note": "rollout-model-diversity-beats-deeper-search-in-one-tree",
   "kind": "evergreen",
   "surface": "diversity",
@@ -178224,7 +178377,7 @@
   "type": "Concept",
   "quote": "Silent LLM degradation hides behind green dashboards: HTTP 200s, 180ms p50, $0.04 per request, while a model loses 23 points of task accuracy over 30 days",
   "id": "silent-llm-degradation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "weighted-multi-metric-convergence-catches-silent-llm-degradation-days-before-complaints",
@@ -178233,7 +178386,7 @@
   "type": "Method",
   "quote": "a weighted fusion of four signals (token KL 0.3, embedding 0.4, LLM-as-judge 0.2, refusal-rate change 0.1) reaches about 0.93 AUC",
   "id": "weighted-fusion",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "weighted-multi-metric-convergence-catches-silent-llm-degradation-days-before-complaints",
@@ -178251,7 +178404,7 @@
   "type": "Metric",
   "quote": "In the TianPan alerting source, token length distribution drift (rolling 7-day baseline, 25-token bins, KL divergence over 0.15) fires about 11 days before complaints",
   "id": "token-length-distribution-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "weighted-multi-metric-convergence-catches-silent-llm-degradation-days-before-complaints",
@@ -178287,7 +178440,7 @@
   "type": "Metric",
   "quote": "a weighted fusion of four signals (token KL 0.3, embedding 0.4, LLM-as-judge 0.2, refusal-rate change 0.1) reaches about 0.93 AUC",
   "id": "refusal-rate-change",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "weighted-multi-metric-convergence-catches-silent-llm-degradation-days-before-complaints",
@@ -178296,7 +178449,7 @@
   "type": "Tool",
   "quote": "In the TianPan alerting source, token length distribution drift (rolling 7-day baseline, 25-token bins, KL divergence over 0.15) fires about 11 days before complaints",
   "id": "tianpan-alerting-source",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "well-crafted-tool-interfaces-rival-model-choice",

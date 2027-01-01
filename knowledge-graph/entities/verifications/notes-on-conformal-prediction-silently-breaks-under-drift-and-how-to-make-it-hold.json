@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-conformal-prediction-silently-breaks-under-drift-and-how-to-make-it-hold",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 977,
+ "completion_tokens": 615,
+ "reasoning_tokens": 461,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.5,
+ "completion_tokens_all": 615,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "split-conformal",
+   "relation": "depends_on",
+   "target": "exchangeability",
+   "verdict": "supported",
+   "reason": "Quote states the guarantee holds only under exchangeability."
+  },
+  {
+   "id": 1,
+   "source": "Adaptive Conformal Inference",
+   "relation": "uses",
+   "target": "rolling calibration window",
+   "verdict": "co_mention",
+   "reason": "Quote mentions both but does not assert ACI uses the window."
+  },
+  {
+   "id": 2,
+   "source": "split-conformal",
+   "relation": "measured_by",
+   "target": "coverage",
+   "verdict": "supported",
+   "reason": "Quote reports split-conformal intervals by coverage."
+  },
+  {
+   "id": 3,
+   "source": "marginal coverage",
+   "relation": "contrasts_with",
+   "target": "conditional coverage",
+   "verdict": "supported",
+   "reason": "Quote sets marginal vs conditional coverage against each other."
+  }
+ ]
+}

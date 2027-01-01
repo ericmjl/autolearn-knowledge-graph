@@ -1,0 +1,90 @@
+{
+ "note": "rolling-window-calibration-plus-aci-feedback-restore-coverage-under-drift",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "cd533a0ccd0e6b45",
+ "extracted_at": "2027-01-01T00:10:47-05:00",
+ "prompt_tokens": 1435,
+ "completion_tokens": 5388,
+ "reasoning_tokens": 4883,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 254.2,
+ "completion_tokens_all": 17388,
+ "entities": [
+  {
+   "name": "rolling window",
+   "type": "Method",
+   "quote": "run a rolling window plus ACI feedback and watch the realized coverage trace as the drift alarm."
+  },
+  {
+   "name": "ACI",
+   "type": "Method",
+   "quote": "the ACI feedback loop nudges alpha up when coverage runs too high and down when it runs too low, holding realized coverage at the target"
+  },
+  {
+   "name": "coverage",
+   "type": "Metric",
+   "quote": "holding realized coverage at the target"
+  },
+  {
+   "name": "realized coverage trace",
+   "type": "Metric",
+   "quote": "tune it against the realized coverage trace"
+  },
+  {
+   "name": "gamma",
+   "type": "Concept",
+   "quote": "Pick gamma in the 0.01-0.05 range"
+  },
+  {
+   "name": "static method",
+   "type": "Concept",
+   "quote": "where the static method collapses to 0.35"
+  },
+  {
+   "name": "Conformalized Quantile Regression",
+   "type": "Method",
+   "quote": "use Conformalized Quantile Regression when noise is heteroscedastic"
+  }
+ ],
+ "relations": [
+  {
+   "source": "rolling window",
+   "relation": "uses",
+   "target": "ACI",
+   "quote": "run a rolling window plus ACI feedback and watch the realized coverage trace as the drift alarm.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says run a rolling window plus ACI feedback, actively employing ACI.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "gamma",
+   "relation": "depends_on",
+   "target": "realized coverage trace",
+   "quote": "Pick gamma in the 0.01-0.05 range and tune it against the realized coverage trace",
+   "verifier": "supported",
+   "verifier_reason": "Quote says tune gamma against the realized coverage trace, implying dependence."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 7,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "ACI",
+   "relation": "measured_by",
+   "target": "coverage",
+   "quote": "the ACI feedback loop nudges alpha up when coverage runs too high and down when it runs too low, holding realized coverage at the target",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote uses coverage as feedback signal for ACI, not as a measurement of ACI."
+  }
+ ]
+}

@@ -3398,6 +3398,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes it as labeled examples one at a time, memory updates, two candidates per iteration across 20 iterations."
   },
+  "aci": {
+   "evidence_quote": "the ACI feedback loop nudges alpha up when coverage runs too high and down when it runs too low, holding realized coverage at the target",
+   "generated_at": "2027-01-01T00:44:26-05:00",
+   "input_hash": "1846162038c2c920",
+   "model": "inkling-2-mini",
+   "name": "ACI",
+   "prompt_version": "d4",
+   "source_notes": [
+    "rolling-window-calibration-plus-aci-feedback-restore-coverage-under-drift"
+   ],
+   "text": "ACI is a feedback loop that nudges alpha up when coverage runs too high and down when it runs too low, holding realized coverage at the target with no exchangeability assumption.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states ACI nudges alpha up/down to hold realized coverage at target with no exchangeability assumption."
+  },
   "acm": {
    "evidence_quote": "manage_context, which compresses prior turns into a summary while preserving the raw messages in an external file, and query_memory, which retrieves those archived messages on demand",
    "generated_at": "2026-12-04T20:14:27-05:00",
@@ -4205,6 +4220,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage uses adaptive black-box evaluation against a model to report average attack success rates, implying it measures attack success."
+  },
+  "adaptive-conformal-inference": {
+   "evidence_quote": "Adaptive Conformal Inference (Gibbs and Candes 2021) (to keep realized coverage at target without any exchangeability assumption)",
+   "generated_at": "2027-01-01T00:44:26-05:00",
+   "input_hash": "a967ebfddb5d960f",
+   "model": "inkling-2-mini",
+   "name": "Adaptive Conformal Inference",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-conformal-prediction-silently-breaks-under-drift-and-how-to-make-it-hold"
+   ],
+   "text": "Adaptive Conformal Inference is a method from Gibbs and Candes 2021 that keeps realized coverage at target without any exchangeability assumption.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies it as Gibbs and Candes 2021 method keeping realized coverage at target without exchangeability."
   },
   "adaptive-delegation": {
    "evidence_quote": "each AI-assisted task that looks successful raises the learner's tendency to delegate further",
@@ -32102,6 +32132,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states CCR confirms resistance after detection and is measured among detected cases."
   },
+  "conditional-coverage": {
+   "evidence_quote": "Score choice controls marginal vs conditional coverage.",
+   "generated_at": "2027-01-01T00:44:26-05:00",
+   "input_hash": "7fa94a94328da429",
+   "model": "inkling-2-mini",
+   "name": "conditional coverage",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-conformal-prediction-silently-breaks-under-drift-and-how-to-make-it-hold"
+   ],
+   "text": "Conditional coverage is a coverage notion that score choice controls, as opposed to marginal coverage.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says score choice controls marginal vs conditional coverage."
+  },
   "conditional-false-approvals": {
    "evidence_quote": "qualification measures conditional false approvals, the unacceptable share of passes",
    "generated_at": "2026-12-30T13:44:42-05:00",
@@ -32864,6 +32909,22 @@
    "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "conformalized-quantile-regression": {
+   "evidence_quote": "use Conformalized Quantile Regression when noise is heteroscedastic",
+   "generated_at": "2027-01-01T00:44:05-05:00",
+   "input_hash": "e46d2051bab808da",
+   "model": "inkling-2-mini",
+   "name": "Conformalized Quantile Regression",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-conformal-prediction-silently-breaks-under-drift-and-how-to-make-it-hold",
+    "rolling-window-calibration-plus-aci-feedback-restore-coverage-under-drift"
+   ],
+   "text": "Conformalized Quantile Regression is a method used when noise is heteroscedastic, so bands widen where the data is actually noisy.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages say use Conformalized Quantile Regression when noise is heteroscedastic, so bands widen where data is noisy."
   },
   "conformity": {
    "evidence_quote": "All agents drift toward agreement",
@@ -54880,20 +54941,21 @@
    "verifier_reason": "Passage identifies it as the mechanism for judge changes, with uneven grading shifts making trend lines two trends."
   },
   "exchangeability": {
-   "evidence_quote": "the exchangeability that makes those guarantees valid stops holding",
-   "generated_at": "2026-12-29T09:49:06-05:00",
-   "input_hash": "cc3d0b0ae50d9e15",
+   "evidence_quote": "split-conformal gives a marginal coverage guarantee only under exchangeability",
+   "generated_at": "2027-01-01T00:44:05-05:00",
+   "input_hash": "918e69c87d2eeb87",
    "model": "inkling-2-mini",
    "name": "exchangeability",
    "prompt_version": "d4",
    "source_notes": [
     "distribution-shift-forces-recalibration-of-the-evidence-gates-not-re-labeling",
-    "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy"
+    "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
+    "notes-on-conformal-prediction-silently-breaks-under-drift-and-how-to-make-it-hold"
    ],
-   "text": "Exchangeability is the property that makes coverage guarantees valid; when it stops holding, those guarantees are void.",
+   "text": "Exchangeability is the assumption that makes conformal coverage guarantees valid; when it stops holding, the guarantee is void.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages state exchangeability is prerequisite/makes coverage guarantees valid; when it stops holding, guarantees are void."
+   "verifier_reason": "Passages state exchangeability is the prerequisite/assumption for conformal coverage guarantees; when it stops holding, the guarantee is void."
   },
   "executable-artifacts": {
    "evidence_quote": "Executable artifacts need cumulative executable checks, not byte comparison",
@@ -65571,6 +65633,20 @@
    "verdict": "supported",
    "verifier_reason": "Passages present Game of 24 as a symbolic reasoning benchmark with CoT/ToT/FoT results, used to test reasoning approaches."
   },
+  "gamma": {
+   "generated_at": "2027-01-01T00:44:45-05:00",
+   "input_hash": "3a89c9bc3600637e",
+   "model": "inkling-2-mini",
+   "name": "gamma",
+   "prompt_version": "d4",
+   "source_notes": [
+    "rolling-window-calibration-plus-aci-feedback-restore-coverage-under-drift"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "gao-et-al.": {
    "evidence_quote": "Gao et al. (2022) showed overoptimization in RLHF, with gold reward falling as KL divergence from the initial policy grows",
    "generated_at": "2026-12-04T16:45:35-05:00",
@@ -67111,6 +67187,21 @@
    "type": "Dataset",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "gibbs-and-candes-2021": {
+   "evidence_quote": "Adaptive Conformal Inference (Gibbs and Candes 2021) (to keep realized coverage at target without any exchangeability assumption)",
+   "generated_at": "2027-01-01T00:44:45-05:00",
+   "input_hash": "dfa310dc751a7a1e",
+   "model": "inkling-2-mini",
+   "name": "Gibbs and Candes 2021",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-conformal-prediction-silently-breaks-under-drift-and-how-to-make-it-hold"
+   ],
+   "text": "Gibbs and Candes 2021 is a paper introducing Adaptive Conformal Inference, a method that keeps realized coverage at target without any exchangeability assumption.",
+   "type": "Paper",
+   "verdict": "supported",
+   "verifier_reason": "Passage ties Gibbs and Candes 2021 to Adaptive Conformal Inference, which keeps realized coverage at target without exchangeability."
   },
   "gigpo": {
    "evidence_quote": "GiGPO groups actions from repeated anchor states into step-level comparisons.",
@@ -89337,6 +89428,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages define lifecycle as birth, training, deployment, monitoring rather than one-shot evaluation, and say a compiled wiki needs one."
   },
+  "lifecycle-checks": {
+   "evidence_quote": "keeps committed artifacts under lifecycle checks that can revoke them",
+   "generated_at": "2027-01-01T00:44:45-05:00",
+   "input_hash": "78ba9844430f85d9",
+   "model": "inkling-2-mini",
+   "name": "lifecycle checks",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-gateadapt-measurement-gated-admission-for-self-modifying-agent-harnesses"
+   ],
+   "text": "Lifecycle checks are checks that can revoke committed artifacts.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says committed artifacts are kept under lifecycle checks that can revoke them."
+  },
   "lifecycle-cost": {
    "evidence_quote": "Lifecycle Cost is roughly the cost to develop a containerized environment for the task and run and score it 100 times",
    "generated_at": "2026-12-29T12:48:32-05:00",
@@ -89367,6 +89473,36 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "lifecycle-re-audit": {
+   "evidence_quote": "the lifecycle re-audit revoked 54 to 99% of committed artifacts whose true effect inverted, retaining the stable portion",
+   "generated_at": "2027-01-01T00:44:45-05:00",
+   "input_hash": "f93c613488237bb3",
+   "model": "inkling-2-mini",
+   "name": "lifecycle re-audit",
+   "prompt_version": "d4",
+   "source_notes": [
+    "evidence-gated-admission-abstains-instead-of-committing-on-a-noise-floor-diff"
+   ],
+   "text": "Lifecycle re-audit is a method that re-measures committed artifacts and revokes those whose true effect has inverted, retaining the stable portion.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes re-measurement that revokes inverted committed artifacts while retaining the stable portion."
+  },
+  "lifecycle-state": {
+   "evidence_quote": "MCP discovery couples discoverability to lifecycle state",
+   "generated_at": "2027-01-01T00:45:05-05:00",
+   "input_hash": "47ae19feea6c1235",
+   "model": "inkling-2-mini",
+   "name": "lifecycle state",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-registry-governed-agent-lifecycle-completing-eddops-with-evaluation-driven-registration"
+   ],
+   "text": "Lifecycle state is a stage in the agent lifecycle, from DRAFT to APPROVED to PUBLISHED to DEPRECATED to RETIRED, that MCP discovery couples discoverability to.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines lifecycle state as part of the agent lifecycle stages and states MCP discovery couples discoverability to it."
+  },
   "lightrag": {
    "generated_at": "2026-12-06T04:28:20-05:00",
    "input_hash": "67c0078f6cc2f7e7",
@@ -89396,6 +89532,36 @@
    "verdict": "supported",
    "verifier_reason": "Passage states layer-0 probes pass flagged cases to a layer-1 model-based reviewer."
   },
+  "lightweight-detection": {
+   "evidence_quote": "lightweight detection (n-gram consistency or a small NLI model)",
+   "generated_at": "2027-01-01T00:45:05-05:00",
+   "input_hash": "38f4bcef8254f5b3",
+   "model": "inkling-2-mini",
+   "name": "lightweight detection",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-hallucination-detection-nli-self-consistency"
+   ],
+   "text": "Lightweight detection is a cheap check run at inference time for every response, such as n-gram consistency or a small NLI model, paired with expensive audits.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says lightweight detection runs at inference time for every response and is paired with expensive audits."
+  },
+  "lightweight-domain-calibrated-detectors": {
+   "evidence_quote": "The authors recommend lightweight, domain-calibrated detectors as triage signals rather than LLM judges as the primary monitor.",
+   "generated_at": "2027-01-01T00:45:05-05:00",
+   "input_hash": "2f232c58041c0085",
+   "model": "inkling-2-mini",
+   "name": "lightweight, domain-calibrated detectors",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-from-confident-closing-to-silent-failure-characterizing-false-success-in-llm-agents"
+   ],
+   "text": "Lightweight, domain-calibrated detectors are triage signals recommended rather than LLM judges as the primary monitor.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states authors recommend them as triage signals rather than LLM judges as primary monitor."
+  },
   "lightweight-references": {
    "evidence_quote": "send the lead lightweight references rather than full outputs",
    "generated_at": "2026-12-11T02:48:10-05:00",
@@ -89410,6 +89576,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage says to send the lead lightweight references rather than full outputs."
+  },
+  "line-by-line-conformity": {
+   "evidence_quote": "email qualification and line-by-line conformity",
+   "generated_at": "2027-01-01T00:45:05-05:00",
+   "input_hash": "ef9ae790280a36f2",
+   "model": "inkling-2-mini",
+   "name": "line-by-line conformity",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide"
+   ],
+   "text": "Line-by-line conformity is one of the two decisions in a supplier-email conformity check flow, handled by a closed-set decision model alongside email qualification.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies it as one of two flow decisions handled by the closed-set decision model alongside email qualification."
   },
   "lineage": {
    "evidence_quote": "a check that shares the agent's lineage is not an independent verdict",
@@ -89457,6 +89638,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes stable identifiers, paraphrase/turn linkage, append-only exposure records, and auditor reconstruction of independence claims."
   },
+  "lineage-store": {
+   "evidence_quote": "a lineage store recomputed at every critical tool blocks the 24-adaptive-payload attacks outright",
+   "generated_at": "2027-01-01T00:45:28-05:00",
+   "input_hash": "fe9b9b749a66998a",
+   "model": "inkling-2-mini",
+   "name": "lineage store",
+   "prompt_version": "d4",
+   "source_notes": [
+    "signed-provenance-carries-an-origin-assertion-across-the-gateway-boundary"
+   ],
+   "text": "A lineage store is a tool recomputed at every critical tool to block adaptive-payload attacks.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states a lineage store recomputed at every critical tool blocks adaptive-payload attacks."
+  },
   "lineage-validity": {
    "evidence_quote": "the invariant is exact lineage validity at the protected action",
    "generated_at": "2026-12-04T17:25:24-05:00",
@@ -89503,6 +89699,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages describe a linear classifier over attention features or one layer's activations, detecting attacks or probing model behavior at lower cost than an LLM classifier."
+  },
+  "linear-decay": {
+   "evidence_quote": "Linear decay degrades the score at a constant rate across a fixed boosting window",
+   "generated_at": "2027-01-01T00:45:28-05:00",
+   "input_hash": "706ef0700220a989",
+   "model": "inkling-2-mini",
+   "name": "Linear decay",
+   "prompt_version": "d4",
+   "source_notes": [
+    "exponential-linear-and-step-decay-each-fit-a-different-content-velocity"
+   ],
+   "text": "Linear decay is a method that degrades the score at a constant rate across a fixed boosting window, fitting a moderate, predictable update cycle such as a quarterly product guide.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states constant-rate score degradation across a fixed boosting window and fit for moderate, predictable update cycles."
   },
   "linear-probe": {
    "evidence_quote": "a linear probe trained on the hidden representations at the final token of every step scores whether that step caused the failure",
@@ -89681,6 +89892,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage lists LiteBox in the sandbox ladder for the thinnest experimental surface."
   },
+  "litellm": {
+   "generated_at": "2027-01-01T00:45:28-05:00",
+   "input_hash": "80b777ee3c749cbf",
+   "model": "inkling-2-mini",
+   "name": "LiteLLM",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-incident-report-prompt-cache-invalidation-for-claude-code-on-bedrock-invoke-litellm"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "literal-drift-rule": {
    "evidence_quote": "the most conservative literal drift rule still fires 0.40 benign alerts per endpoint per day",
    "generated_at": "2026-12-10T15:43:01-05:00",
@@ -89695,6 +89920,20 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage describes it as a detection rule firing benign alerts at scale (0.40 per endpoint per day)."
+  },
+  "live-a-b": {
+   "generated_at": "2027-01-01T00:45:28-05:00",
+   "input_hash": "22e1711cc75399c1",
+   "model": "inkling-2-mini",
+   "name": "live A/B",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-benchmarks-vs-production-evals-in-2026-why-public-scores-mislead"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "live-cases": {
    "evidence_quote": "sample live cases on a fixed cadence",
@@ -89719,6 +89958,20 @@
    "prompt_version": "d4",
    "source_notes": [
     "code-level-provenance-checks-catch-laundered-compaction-summaries"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "live-instrument": {
+   "generated_at": "2027-01-01T00:45:47-05:00",
+   "input_hash": "f8fdbb8fc84265db",
+   "model": "inkling-2-mini",
+   "name": "live instrument",
+   "prompt_version": "d4",
+   "source_notes": [
+    "thresholds-follow-performance-not-alarms"
    ],
    "text": "",
    "type": "Concept",
@@ -89756,6 +90009,34 @@
    "verdict": "supported",
    "verifier_reason": "Passage states verbatim that a live-internet cyber eval is contained by the perimeter around it, not by the sandbox alone."
   },
+  "live-long-tail-traffic": {
+   "generated_at": "2027-01-01T00:45:47-05:00",
+   "input_hash": "94169ecc3aefd79e",
+   "model": "inkling-2-mini",
+   "name": "live long-tail traffic",
+   "prompt_version": "d4",
+   "source_notes": [
+    "escalation-bands-re-derive-from-live-long-tail-traffic-not-the-benchmark-distribution"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "live-monitoring": {
+   "generated_at": "2027-01-01T00:45:47-05:00",
+   "input_hash": "0da5198688ed5cf1",
+   "model": "inkling-2-mini",
+   "name": "live monitoring",
+   "prompt_version": "d4",
+   "source_notes": [
+    "human-labels-refresh-golden-sets-and-recalibrate-judges-in-a-closed-loop"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "live-operational-evidence": {
    "evidence_quote": "refreshed against live operational evidence, not frozen at design time",
    "generated_at": "2026-12-04T14:45:17-05:00",
@@ -89770,6 +90051,51 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage says a taxonomy survives drift only when refreshed against live operational evidence, not frozen at design time."
+  },
+  "live-rag-pipeline": {
+   "evidence_quote": "Fixed contexts are not a live RAG pipeline.",
+   "generated_at": "2027-01-01T00:45:47-05:00",
+   "input_hash": "aff8387b95f17c38",
+   "model": "inkling-2-mini",
+   "name": "live RAG pipeline",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages"
+   ],
+   "text": "A live RAG pipeline is a retrieval-augmented generation setup that runs a retriever and evaluates retrieval rank, source deduplication, and end-to-end answer generation, rather than fixed contexts.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage contrasts fixed contexts with a live RAG pipeline and lists retriever, retrieval rank, source deduplication, and end-to-end answer generation as what it would run/evaluate."
+  },
+  "live-re-execution": {
+   "evidence_quote": "The article separates three replay modes: inspection, offline replay, and live re-execution",
+   "generated_at": "2027-01-01T00:46:07-05:00",
+   "input_hash": "acadccfbaa1454d9",
+   "model": "inkling-2-mini",
+   "name": "live re-execution",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-deterministic-replay-for-nondeterministic-ai-agents"
+   ],
+   "text": "Live re-execution is one of three replay modes, alongside inspection and offline replay.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly separates three replay modes: inspection, offline replay, and live re-execution."
+  },
+  "live-signal": {
+   "evidence_quote": "A model swap ships on the live signal: 5-10% of traffic routed to the candidate for 1-2 weeks",
+   "generated_at": "2027-01-01T00:46:07-05:00",
+   "input_hash": "74c7bdcf4fed6d97",
+   "model": "inkling-2-mini",
+   "name": "live signal",
+   "prompt_version": "d4",
+   "source_notes": [
+    "live-production-evals-score-the-rubric-vector-a-frozen-canary-cannot-see"
+   ],
+   "text": "The live signal is the production check used to ship a model swap: 5-10% of traffic routed to the candidate for 1-2 weeks, watching span-attached eval scores, latency, cost, and user feedback.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states a model swap ships on the live signal: 5-10% traffic to candidate for 1-2 weeks, watching eval scores, latency, cost, feedback."
   },
   "live-traffic": {
    "evidence_quote": "Wired to a random sample of live traffic, a regression that would otherwise wait for the next scheduled review gets flagged the moment it ships.",
@@ -89788,6 +90114,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages describe live traffic sampled for regression flagging, shadow sets, drift detection, and human review routing."
+  },
+  "livebench": {
+   "evidence_quote": "Bottom-ranked models on LiveBench, MT-Bench, or HELM are poor general-purpose candidates",
+   "generated_at": "2027-01-01T00:46:07-05:00",
+   "input_hash": "0195d32c18b373b4",
+   "model": "inkling-2-mini",
+   "name": "LiveBench",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-benchmarks-vs-production-evals-in-2026-why-public-scores-mislead"
+   ],
+   "text": "LiveBench is a benchmark used for capability boundary checks; bottom-ranked models on it are poor general-purpose candidates.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage says benchmarks earn capability boundary checks and bottom-ranked LiveBench models are poor general-purpose candidates."
   },
   "livecodebench": {
    "evidence_quote": "LiveCodeBench (code, grounded by Python execution)",
@@ -89842,6 +90183,81 @@
    "type": "Person",
    "verdict": "supported",
    "verifier_reason": "Passages describe livenerf running a frozen 90-item probe against Claude Opus 5.5 daily for 30 days, tracking per-item score differences and output token counts for silent change."
+  },
+  "liveness": {
+   "evidence_quote": "the dominant failure is liveness, not content",
+   "generated_at": "2027-01-01T00:46:07-05:00",
+   "input_hash": "add0327af4c6080d",
+   "model": "inkling-2-mini",
+   "name": "liveness",
+   "prompt_version": "d4",
+   "source_notes": [
+    "agreement-detection-is-a-liveness-guard-as-groups-grow"
+   ],
+   "text": "Liveness is the dominant failure mode for growing agent groups: groups stall, agree too late, adopt a strategy without telling neighbors, or accept neighbor information without verification.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies liveness as dominant failure for growing groups: stalls, late agreement, unannounced strategy, unverified neighbor info."
+  },
+  "liveness-loss": {
+   "evidence_quote": "stalling (liveness loss from timeouts and stalled convergence)",
+   "generated_at": "2027-01-01T00:46:29-05:00",
+   "input_hash": "13d80cf282d83ca9",
+   "model": "inkling-2-mini",
+   "name": "liveness loss",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-do-agreement-detection-agents-improve-distributed-coordination-outcomes-research"
+   ],
+   "text": "Liveness loss is a failure mode in which a group stalls, from timeouts and stalled convergence.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines stalling as liveness loss from timeouts and stalled convergence; group context is implied."
+  },
+  "livevectorlake": {
+   "candidate": "LiveVectorLake is a paper reporting 10-15% reprocessing versus 100% full re-index, 65 ms median query latency, and 100% accuracy on change detection.",
+   "evidence_quote": "LiveVectorLake (arXiv:2601.05270) reports 10-15% reprocessing versus 100% full re-index, 65 ms median query latency, and 100% accuracy on change detection",
+   "generated_at": "2027-01-01T00:46:29-05:00",
+   "input_hash": "f6d59de668e83637",
+   "model": "inkling-2-mini",
+   "name": "LiveVectorLake",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-documentation-freshness-signals-for-ai-retrieval-systems"
+   ],
+   "text": "",
+   "type": "Paper",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passage mostly reports metrics (reprocessing, latency, accuracy) rather than what the paper is or does."
+  },
+  "living-eval": {
+   "evidence_quote": "sampled fresh from production on a recurring cadence, stratified rather than shuffled",
+   "generated_at": "2027-01-01T00:46:29-05:00",
+   "input_hash": "9bc64feeeb3531b2",
+   "model": "inkling-2-mini",
+   "name": "living eval",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-your-eval-set-is-a-frozen-photograph-of-traffic-your-users-already-left-tianpan-co"
+   ],
+   "text": "A living eval is an evaluation sampled fresh from production on a recurring cadence, stratified rather than shuffled, with examples retired as aggressively as they are added, a frozen regression core kept as an anchor, and scores sliced by cohort and recency.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the living eval is sampled fresh from production on a cadence, stratified, with retirement, frozen core, and cohort/recency slicing."
+  },
+  "living-off-the-land-corpus": {
+   "generated_at": "2027-01-01T00:46:29-05:00",
+   "input_hash": "b00c6fd394a41b3b",
+   "model": "inkling-2-mini",
+   "name": "Living-off-the-Land corpus",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-beyond-suspicious-steps-ontological-trust-in-long-horizon-agents"
+   ],
+   "text": "",
+   "type": "Dataset",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "living-regression-dataset": {
    "evidence_quote": "Production failures, not synthetic prompts, build the living regression dataset.",
@@ -89907,6 +90323,20 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passages use Llama in early-warning/failure-detection experiments and as an LLM judge/scoring option, including local Ollama offline scoring."
+  },
+  "llama-2": {
+   "generated_at": "2027-01-01T00:47:07-05:00",
+   "input_hash": "a9abbd38e9c9ace3",
+   "model": "inkling-2-mini",
+   "name": "Llama-2",
+   "prompt_version": "d4",
+   "source_notes": [
+    "same-model-verification-inherits-the-agent-s-blind-spots"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "llama-3": {
    "evidence_quote": "comparable to prompted or fine-tuned medium-sized Llama-3 and Gemma-3 LLMs",
@@ -89993,6 +90423,21 @@
    "verdict": "rule_rejected",
    "verifier_reason": "rule: talks about the notes instead of the entity; verifier: Passages show it in debate (MATH-hard), tool-selection (ToolScope), long-horizon reliability ranking, and constraint-adherence (93% KBV)."
   },
+  "llama-4-maverick": {
+   "evidence_quote": "excluding the two low-discrimination judges (Llama 4 Maverick and Mistral Large 3)",
+   "generated_at": "2027-01-01T00:47:07-05:00",
+   "input_hash": "61f1ec719f290611",
+   "model": "inkling-2-mini",
+   "name": "Llama 4 Maverick",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107"
+   ],
+   "text": "Llama 4 Maverick is a low-discrimination judge.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly names Llama 4 Maverick among the two low-discrimination judges."
+  },
   "llama-65b": {
    "evidence_quote": "multiple open-source LLMs (LLaMA-65B, LLaMA2-70B, Falcon-40B-Instruct, MPT-30B, WizardMath-70B)",
    "generated_at": "2026-12-30T04:40:53-05:00",
@@ -90041,6 +90486,21 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passages identify Llama-based judges as Splunk 3B/8B models used for judgment, with stated cost, F1 match to GPT-4o, and lower latency."
+  },
+  "llama-guard": {
+   "evidence_quote": "Four open-source judges (HarmBench's fine-tuned LLaMA-2 13B, WildGuard, ShieldGemma 9B, LLaMA Guard 3 8B) were evaluated on 100 JailbreakBench examples",
+   "generated_at": "2027-01-01T00:47:07-05:00",
+   "input_hash": "39fa67af7f399a00",
+   "model": "inkling-2-mini",
+   "name": "LLaMA Guard",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-know-thy-judge-on-the-robustness-meta-evaluation-of-llm-safety-judges"
+   ],
+   "text": "LLaMA Guard is an open-source safety judge evaluated on JailbreakBench examples.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists LLaMA Guard 3 8B as an open-source safety judge evaluated on JailbreakBench examples."
   },
   "llama-guard-3": {
    "evidence_quote": "Llama Guard 3 (8B) outperforms GPT-4 on safety classification",
@@ -90191,6 +90651,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "llm-agent-groups": {
+   "evidence_quote": "hundreds of simulations show LLM-agent groups fail to reach valid agreement through timeouts and stalled convergence",
+   "generated_at": "2027-01-01T00:47:34-05:00",
+   "input_hash": "a9805a87d0547cdc",
+   "model": "inkling-2-mini",
+   "name": "LLM-agent groups",
+   "prompt_version": "d4",
+   "source_notes": [
+    "agreement-detection-is-a-liveness-guard-as-groups-grow"
+   ],
+   "text": "LLM-agent groups are groups of LLM agents that can fail to reach valid agreement through timeouts and stalled convergence, with the failure worsening as group size grows.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states LLM-agent groups fail to reach valid agreement via timeouts/stalled convergence, worsening with group size."
+  },
   "llm-apis": {
    "evidence_quote": "developers should start with LLM APIs directly and understand framework internals",
    "generated_at": "2026-12-04T23:37:29-05:00",
@@ -90240,6 +90715,35 @@
    "type": "Paper",
    "verdict": "supported",
    "verifier_reason": "Passage gives the title and author, implying a paper by Josh Durey on self-bias, verdict flips and silent truncations."
+  },
+  "llm-as-a-judge-calibration-interview-questions-and-scenario-answers": {
+   "generated_at": "2027-01-01T00:47:34-05:00",
+   "input_hash": "c53ddb39d996ee8f",
+   "model": "inkling-2-mini",
+   "name": "LLM-as-a-Judge Calibration Interview Questions and Scenario Answers",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-as-a-judge-calibration-interview-questions-and-scenario-answers"
+   ],
+   "text": "",
+   "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "llm-as-a-judge-drift": {
+   "evidence_quote": "The article gives a procedure for telling LLM-as-a-judge drift from a real product regression and for keeping a judge calibrated over time.",
+   "generated_at": "2027-01-01T00:47:34-05:00",
+   "input_hash": "1822873a77b64cf9",
+   "model": "inkling-2-mini",
+   "name": "LLM-as-a-Judge Drift",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression"
+   ],
+   "text": "LLM-as-a-Judge Drift is the drift of an LLM judge that can be told from a real product regression and kept calibrated over time.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes telling LLM-as-a-judge drift from real product regression and keeping the judge calibrated over time."
   },
   "llm-as-a-judge-evaluations": {
    "evidence_quote": "Causal Judge Evaluation (CJE) reframes LLM-as-judge evaluation as calibrated surrogate estimation",
@@ -90333,6 +90837,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe LLM-as-grader evaluation as biased, adding self-bias and positional bias favoring own outputs and prompt positions."
   },
+  "llm-as-judge-assistance": {
+   "evidence_quote": "An LLM can flag potential instances in long documents to save hunting, but the human still verifies",
+   "generated_at": "2027-01-01T00:47:34-05:00",
+   "input_hash": "46b3d2e5d2816120",
+   "model": "inkling-2-mini",
+   "name": "LLM-as-judge assistance",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-evals-course-lesson-7-interfaces-for-human-review"
+   ],
+   "text": "LLM-as-judge assistance is a technique where an LLM flags potential instances in long documents to save hunting, while a human still verifies the flags.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says an LLM flags potential instances in long documents to save hunting, with human verification."
+  },
   "llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move---tianpan.co": {
    "generated_at": "2026-12-06T15:32:45-05:00",
    "input_hash": "899f277d6cbf4162",
@@ -90346,6 +90865,79 @@
    "type": "Paper",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "llm-as-judge-ensemble-that-agreed-because-all-judges-were-the-same-family---tianpan.co": {
+   "generated_at": "2027-01-01T00:47:53-05:00",
+   "input_hash": "395257ce86e00226",
+   "model": "inkling-2-mini",
+   "name": "The LLM-as-Judge Ensemble That Agreed Because All Judges Were the Same Family - TianPan.co",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-llm-as-judge-ensemble-that-agreed-because-all-judges-were-the-same-family-tianpan-co"
+   ],
+   "text": "",
+   "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "llm-as-judge-evals": {
+   "evidence_quote": "LLM-as-judge evals cover semantic quality nightly and on merge to main",
+   "generated_at": "2027-01-01T00:47:53-05:00",
+   "input_hash": "34f4f3a2a19127a7",
+   "model": "inkling-2-mini",
+   "name": "LLM-as-judge evals",
+   "prompt_version": "d4",
+   "source_notes": [
+    "each-test-scope-gets-its-own-eval-layer-at-its-own-cadence"
+   ],
+   "text": "LLM-as-judge evals are an eval layer that covers semantic quality nightly and on merge to main.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states LLM-as-judge evals cover semantic quality nightly and on merge to main, as one eval layer."
+  },
+  "llm-as-judge-evaluation-rubrics-calibration-and-production-pitfalls": {
+   "generated_at": "2027-01-01T00:47:53-05:00",
+   "input_hash": "5587031dbef961a0",
+   "model": "inkling-2-mini",
+   "name": "LLM-as-judge evaluation: rubrics, calibration, and production pitfalls",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-as-judge-evaluation-rubrics-calibration-and-production-pitfalls-matheus-palma"
+   ],
+   "text": "",
+   "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "llm-as-judge-scoring": {
+   "evidence_quote": "LLM-as-judge scoring",
+   "generated_at": "2027-01-01T00:47:53-05:00",
+   "input_hash": "6c641936ee7da31c",
+   "model": "inkling-2-mini",
+   "name": "LLM-as-judge scoring",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-your-llm-is-lying-to-you-silently-4-statistical-signals-that-catch-drift-before-users-do"
+   ],
+   "text": "LLM-as-judge scoring is one of four signals in a framework for detecting LLM behavioral drift.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists LLM-as-judge scoring as one of four signals in a framework for detecting LLM behavioral drift."
+  },
+  "llm-attacker": {
+   "evidence_quote": "An LLM attacker edits a transcript supplied by the red-teamer so the agent causes a specified harm",
+   "generated_at": "2027-01-01T00:48:07-05:00",
+   "input_hash": "dff44082af28cb8c",
+   "model": "inkling-2-mini",
+   "name": "LLM attacker",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-screwtape-adversarial-transcript-editing-for-monitor-red-teaming"
+   ],
+   "text": "An LLM attacker is a technique that edits a transcript supplied by a red-teamer so the agent causes a specified harm, such as leaking an API key or spawning an unmonitored agent, and revises the edit until the proxy monitor no longer flags it.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the technique edits a red-teamer-supplied transcript to cause specified harm and revises until the proxy monitor no longer flags it."
   },
   "llm-auto-correction": {
    "evidence_quote": "audits its merges with an LLM Auto-Correction step",
@@ -90394,6 +90986,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes a prompted LLM autorater evaluating query-context pairs to classify sufficient vs. insufficient context."
   },
+  "llm-based-baselines": {
+   "generated_at": "2027-01-01T00:48:07-05:00",
+   "input_hash": "3aafbb2422e8d02a",
+   "model": "inkling-2-mini",
+   "name": "LLM-based baselines",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-stepfinder-a-temporal-semantic-framework-for-failure-attribution-in-multi-agent-systems"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "llm-based-classifiers": {
    "evidence_quote": "LLM-based classifiers used to monitor AI agents get worse as their context grows.",
    "generated_at": "2026-12-29T12:49:21-05:00",
@@ -90409,6 +91015,21 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passages state they monitor AI agents, degrade with context growth, and production monitoring chunks transcripts and may escalate to activation probes."
+  },
+  "llm-based-decomposition-methods": {
+   "evidence_quote": "LLM-based decomposition methods differ widely from each other in atomicity, coverage and coherence",
+   "generated_at": "2027-01-01T00:48:07-05:00",
+   "input_hash": "6457a0197dabadb2",
+   "model": "inkling-2-mini",
+   "name": "LLM-based decomposition methods",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-a-closer-look-at-claim-decomposition"
+   ],
+   "text": "LLM-based decomposition methods are claim-decomposition techniques that differ in atomicity, coverage and coherence, changing how generated text scores on downstream factual-precision metrics.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says these claim-decomposition methods differ in atomicity, coverage and coherence, changing downstream factual-precision scores."
   },
   "llm-based-mas": {
    "evidence_quote": "LLM-based MAS extend this with more sophisticated interactions and coordination.",
@@ -90441,6 +91062,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states a simple LLM-based monitor flags reward hacking in coding tasks from chain-of-thought, actions, and outputs."
   },
+  "llm-based-semantic-validation": {
+   "evidence_quote": "platform-native compute for structural checks plus LLM-based semantic validation",
+   "generated_at": "2027-01-01T00:48:07-05:00",
+   "input_hash": "991dcdccf91f2b65",
+   "model": "inkling-2-mini",
+   "name": "LLM-based semantic validation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-semantic-gap-in-data-quality-why-your-monitoring-is-lying-to-you"
+   ],
+   "text": "LLM-based semantic validation is the semantic-correctness check paired with platform-native structural checks in a push-down data-quality architecture, coordinated by specialized agents.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes it as the semantic-correctness check paired with platform-native structural checks in a push-down architecture, coordinated by specialized agents."
+  },
   "llm-based-triage": {
    "evidence_quote": "Hugging Face's anomaly pipeline uses LLM-based triage over more than seventeen thousand recorded events",
    "generated_at": "2026-12-29T12:49:21-05:00",
@@ -90456,6 +91092,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages describe LLM-based triage over 17k+ recorded events in anomaly/forensic response."
+  },
+  "llm-behavioral-drift": {
+   "evidence_quote": "LLM behavioral drift is semantic and invisible to infrastructure metrics",
+   "generated_at": "2027-01-01T00:48:33-05:00",
+   "input_hash": "22ab69f19a09f978",
+   "model": "inkling-2-mini",
+   "name": "LLM behavioral drift",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-your-llm-is-lying-to-you-silently-4-statistical-signals-that-catch-drift-before-users-do"
+   ],
+   "text": "LLM behavioral drift is a semantic change in LLM behavior that infrastructure metrics cannot see; it can be caught with token-length KL divergence, embedding cosine drift, LLM-as-judge scoring and refusal-rate fingerprinting.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states drift is semantic, invisible to infrastructure metrics, and lists the four detection signals exactly as defined."
   },
   "llm-chain-of-thought-monitors": {
    "generated_at": "2026-12-05T07:46:31-05:00",
@@ -90521,6 +91172,51 @@
    "verdict": "supported",
    "verifier_reason": "Passage states AutoRefine calibrates an LLM code judge from workflow-emitted labels (tests pass/fail, changes land/abandoned), not hand-labeled datasets."
   },
+  "llm-cost-anomaly": {
+   "evidence_quote": "what a real LLM cost anomaly looks like in the token primitives",
+   "generated_at": "2027-01-01T00:48:33-05:00",
+   "input_hash": "02a455f181b9d3c4",
+   "model": "inkling-2-mini",
+   "name": "LLM cost anomaly",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-ai-cost-anomaly-detection-that-catches-real-problems"
+   ],
+   "text": "An LLM cost anomaly is a change in token primitives (input, output, cached input, request count) that can be alerted on with per-workload rolling medians, rate-of-change, unit-of-work metrics and a page/digest split.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines anomaly in token primitives and lists the same alerting methods: rolling medians, rate-of-change, unit-of-work, page/digest split."
+  },
+  "llm-decontaminator": {
+   "evidence_quote": "0.55 for LLM Decontaminator",
+   "generated_at": "2027-01-01T00:48:33-05:00",
+   "input_hash": "bb1b2fab3aa64414",
+   "model": "inkling-2-mini",
+   "name": "LLM Decontaminator",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-beyond-surface-level-similarity-hierarchical-contamination-detection-for-synthetic"
+   ],
+   "text": "LLM Decontaminator is a contamination detector compared with n-gram overlap and embedding similarity on semantic contamination, scoring F1 0.55.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage places LLM Decontaminator among semantic-contamination detectors, scoring F1 0.55 versus n-gram 0.165 and embedding 0.49."
+  },
+  "llm-degradation": {
+   "evidence_quote": "the 14-to-18-day detection lag for LLM degradation is an architectural choice, not a constant",
+   "generated_at": "2027-01-01T00:48:33-05:00",
+   "input_hash": "0a6f4b5fba84956b",
+   "model": "inkling-2-mini",
+   "name": "LLM degradation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-why-your-llm-alerting-is-always-two-weeks-late-tianpan-co"
+   ],
+   "text": "LLM degradation is measurable drift in production LLMs within 90 days that infrastructure monitoring cannot see; the 14-to-18-day detection lag is an architectural choice, not a constant.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says production LLMs show measurable drift within 90 days, infrastructure monitoring is blind, and the 14-to-18-day lag is architectural."
+  },
   "llm-detector": {
    "evidence_quote": "A 0.75-accuracy LLM detector is an instrument only after it clears Wilson intervals",
    "generated_at": "2026-12-04T17:27:59-05:00",
@@ -90551,6 +91247,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage states LLM drift is semantic not statistical, caused by unnoticed provider updates, with quality signals replacing distribution tests."
   },
+  "llm-driven-agentic-loop": {
+   "generated_at": "2027-01-01T00:49:02-05:00",
+   "input_hash": "8ab9126ac34c7497",
+   "model": "inkling-2-mini",
+   "name": "LLM-driven agentic loop",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-stop-letting-the-llm-drive-the-deterministic-orchestration-pattern-that-made-our-ai"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "llm-eval-judge-model-drift-detection": {
    "generated_at": "2026-12-06T13:43:28-05:00",
    "input_hash": "c2a88d7047295a06",
@@ -90562,6 +91272,20 @@
    ],
    "text": "",
    "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "llm-eval-rubric-design-interrater-agreement": {
+   "generated_at": "2027-01-01T00:49:02-05:00",
+   "input_hash": "0b8c00b83c5e04fa",
+   "model": "inkling-2-mini",
+   "name": "LLM Eval Rubric Design Interrater Agreement",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-eval-rubric-design-interrater-agreement-a-reliable-scoring-workflow-qaskills-sh"
+   ],
+   "text": "",
+   "type": "Paper",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
@@ -90596,6 +91320,35 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages describe LLM evaluation as continuous across development and operations, scoring/monitoring outputs and pipelines, not a release gate."
+  },
+  "llm-evaluation-quality-gates-in-ci-cd-a-practical-guide": {
+   "generated_at": "2027-01-01T00:49:02-05:00",
+   "input_hash": "025ec9f625e3794b",
+   "model": "inkling-2-mini",
+   "name": "LLM Evaluation Quality Gates in CI/CD: A Practical Guide",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-evaluation-quality-gates-in-ci-cd-a-practical-guide-qaskills-sh"
+   ],
+   "text": "",
+   "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "llm-evaluation-stack": {
+   "evidence_quote": "a five-component architecture that spans data processing, evaluation engines, aggregation, CI/CD integration, and feedback loops",
+   "generated_at": "2027-01-01T00:49:02-05:00",
+   "input_hash": "2e507312653689a6",
+   "model": "inkling-2-mini",
+   "name": "LLM evaluation stack",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-technical-implementation-of-llm-evaluation-systems"
+   ],
+   "text": "An LLM evaluation stack is a production-grade architecture for evaluating LLMs, spanning data processing, evaluation engines, aggregation, CI/CD integration and feedback loops, with multi-layer metrics, RAG-specific evaluation and continuous monitoring.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly describes a production-grade five-component LLM evaluation stack spanning data processing, evaluation engines, aggregation, CI/CD integration, feedback loops, multi-layer metrics, RAG-specific evaluation and continuous monitoring."
   },
   "llm-evaluation-step-by-step-guide": {
    "generated_at": "2026-12-04T21:37:55-05:00",
@@ -90639,6 +91392,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states commercial LLM gateways may substitute a cheaper model or route only a fraction of requests to the advertised backend."
+  },
+  "llm-generation-loops": {
+   "evidence_quote": "replaced LLM generation loops with a closed-set decision model",
+   "generated_at": "2027-01-01T00:49:22-05:00",
+   "input_hash": "04a2792dc2cfb071",
+   "model": "inkling-2-mini",
+   "name": "LLM generation loops",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide"
+   ],
+   "text": "LLM generation loops are the LLM-driven decision steps in a workflow, such as email qualification and line-by-line conformity, that can be replaced by a closed-set decision model.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies them as workflow decisions (email qualification, line-by-line conformity) replaced by a closed-set decision model."
   },
   "llm-golden-dataset": {
    "generated_at": "2026-12-04T14:45:40-05:00",
@@ -90714,6 +91482,65 @@
    "verdict": "supported",
    "verifier_reason": "Passages state the LLM-judge golden set is an eval signal measuring improvement on a frozen hand-curated distribution."
   },
+  "llm-judge-metrics": {
+   "generated_at": "2027-01-01T00:49:22-05:00",
+   "input_hash": "736052eff51a68a9",
+   "model": "inkling-2-mini",
+   "name": "LLM-judge metrics",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-to-read-and-interpret-classical-llm-metrics-vs-llm-judge-metrics"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "llm-judge-score": {
+   "evidence_quote": "response length, refusal rate, and LLM-judge score tracked",
+   "generated_at": "2027-01-01T00:49:22-05:00",
+   "input_hash": "d5666ba7ff05fa0b",
+   "model": "inkling-2-mini",
+   "name": "LLM-judge score",
+   "prompt_version": "d4",
+   "source_notes": [
+    "drift-thresholds-route-the-shadow-set-intake"
+   ],
+   "text": "LLM-judge score is a metric tracked with response length and refusal rate on fixed canary prompts to detect output drift.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage says LLM-judge score is tracked with response length and refusal rate on fixed canary prompts for output drift."
+  },
+  "llm-judgments": {
+   "evidence_quote": "LLM judgments become training data for a distilled student model",
+   "generated_at": "2027-01-01T00:49:22-05:00",
+   "input_hash": "878a9b4724300d85",
+   "model": "inkling-2-mini",
+   "name": "LLM judgments",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-staged-judging"
+   ],
+   "text": "LLM judgments are the outputs from the LLM on split or uncertain pairs, used as training data for a distilled student model.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says split/uncertain pairs go to the LLM and its judgments become training data for a distilled student model."
+  },
+  "llm-jury": {
+   "evidence_quote": "the LLM jury pattern (majority vote across 3-5 models from different families) reduces the bias 30-40% at 3-5x cost",
+   "generated_at": "2027-01-01T00:49:36-05:00",
+   "input_hash": "bed1644365934553",
+   "model": "inkling-2-mini",
+   "name": "LLM jury",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-as-judge-in-production-agent-reasoning-verification-self-correction-and-hallucination"
+   ],
+   "text": "LLM jury is a method that uses majority vote across 3-5 models from different families to reduce bias, at 3-5x cost.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly defines the pattern as majority vote across 3-5 models from different families, reducing bias at 3-5x cost."
+  },
   "llm-misalignment-monitor": {
    "evidence_quote": "They train a probe on frozen Kimi K3 activations using the LLM misalignment monitor's labels",
    "generated_at": "2026-12-05T10:38:01-05:00",
@@ -90749,6 +91576,35 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe LLM monitors as model-based checks flagging exploits/reward hacking from reasoning traces and detecting/localizing hacking in autoresearch trajectories."
   },
+  "llm-only": {
+   "generated_at": "2027-01-01T00:49:36-05:00",
+   "input_hash": "c0d23b2e4e3c735b",
+   "model": "inkling-2-mini",
+   "name": "LLM-only",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-prod-ready-probes-for-gemini"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "llm-opinion-diversity": {
+   "evidence_quote": "A factorial audit of LLM opinion diversity across input conditioning",
+   "generated_at": "2027-01-01T00:49:36-05:00",
+   "input_hash": "24be31ae670047cb",
+   "model": "inkling-2-mini",
+   "name": "LLM opinion diversity",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations"
+   ],
+   "text": "LLM opinion diversity is the spread of opinions across chat models, audited across input conditioning and interaction architecture.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes auditing LLM opinion diversity across input conditioning and interaction architecture across chat models."
+  },
   "llm-optimizer": {
    "evidence_quote": "an LLM optimizer with a coding harness edits a target agent's seed harness",
    "generated_at": "2026-12-05T04:31:33-05:00",
@@ -90763,6 +91619,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage directly states an LLM optimizer with a coding harness edits a target agent's seed harness under a fixed evaluation budget."
+  },
+  "llm-paraphrasing-prompt": {
+   "evidence_quote": "an LLM paraphrasing prompt that preserves the original (deliberately flawed) assertion and certainty level while prohibiting correcting it",
+   "generated_at": "2027-01-01T00:49:36-05:00",
+   "input_hash": "2aa899a6e9fda53a",
+   "model": "inkling-2-mini",
+   "name": "LLM paraphrasing prompt",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages"
+   ],
+   "text": "LLM paraphrasing prompt is a prompt used to generate paraphrases while preserving the original assertion and certainty level and prohibiting correction.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the prompt generates paraphrases preserving the original assertion and certainty level while prohibiting correction."
   },
   "llm-pioneer-hub": {
    "generated_at": "2026-12-28T08:49:53-05:00",
@@ -92700,20 +93571,20 @@
    "verifier_reason": "Passages state MAP_PRIVATE lazily maps vm.mem: nothing copied at load, reads fault in 4 KiB pages, writes copy only the touched page."
   },
   "marginal-coverage": {
-   "candidate": "Marginal coverage is the reward for a new claim, a resolved contradiction, better authority, or more freshness, rather than redundant evidence.",
-   "evidence_quote": "the gate rewards marginal coverage, a new claim, a resolved contradiction, better authority, or more freshness",
-   "generated_at": "2026-12-04T14:46:59-05:00",
-   "input_hash": "78a8ef588f6a3fa2",
+   "evidence_quote": "Using |y - yhat| gives marginal coverage with constant-width bands",
+   "generated_at": "2027-01-01T00:44:05-05:00",
+   "input_hash": "306b855286edd39a",
    "model": "inkling-2-mini",
    "name": "Marginal coverage",
    "prompt_version": "d4",
    "source_notes": [
-    "budget-contracts-turn-sufficiency-gates-into-a-termination-condition"
+    "budget-contracts-turn-sufficiency-gates-into-a-termination-condition",
+    "notes-on-conformal-prediction-silently-breaks-under-drift-and-how-to-make-it-hold"
    ],
-   "text": "",
+   "text": "Marginal coverage is the coverage notion rewarded by sufficiency gates and given by the |y - yhat| score with constant-width bands.",
    "type": "Concept",
-   "verdict": "wrong",
-   "verifier_reason": "Passage says the gate rewards marginal coverage, defined as a new claim, resolved contradiction, better authority, or freshness, not that marginal coverage is the reward."
+   "verdict": "supported",
+   "verifier_reason": "Passages say sufficiency gates reward marginal coverage and the |y - yhat| score gives marginal coverage with constant-width bands."
   },
   "mark-laursen": {
    "evidence_quote": "Mark Laursen's synthesis of multi-agent research",
@@ -119486,6 +120357,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage defines it as rolling representative cases whose stratified allocation floors rare but consequential strata."
   },
+  "rolling-window": {
+   "evidence_quote": "run a rolling window plus ACI feedback and watch the realized coverage trace as the drift alarm",
+   "generated_at": "2027-01-01T00:44:05-05:00",
+   "input_hash": "56f5a31ecdf731dd",
+   "model": "inkling-2-mini",
+   "name": "rolling window",
+   "prompt_version": "d4",
+   "source_notes": [
+    "binary-kappa-gates-miss-slow-drift-per-class-alarms-catch-it",
+    "rolling-window-calibration-plus-aci-feedback-restore-coverage-under-drift"
+   ],
+   "text": "A rolling window is a technique used as a between-week tripwire and, with ACI feedback, to watch realized coverage as a drift alarm.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe rolling window as between-week tripwire and, with ACI feedback, as watching realized coverage as drift alarm."
+  },
   "rollout-level-metrics": {
    "evidence_quote": "rollout-level metrics routinely improve while the system degrades",
    "generated_at": "2026-12-04T18:43:26-05:00",
@@ -129600,13 +130487,14 @@
    "verifier_reason": "Passage says runtime check and log review close what static inspection cannot; an allowlist that never applied fails invisibly in the file."
   },
   "static-methods": {
-   "generated_at": "2026-12-05T13:36:33-05:00",
-   "input_hash": "4ae8bb7ab8c26b5f",
+   "generated_at": "2027-01-01T00:44:26-05:00",
+   "input_hash": "62bb99f204f64ed0",
    "model": "inkling-2-mini",
    "name": "static methods",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-semantic-chameleon-corpus-dependent-poisoning-attacks-and-defenses-in-rag-systems"
+    "notes-on-semantic-chameleon-corpus-dependent-poisoning-attacks-and-defenses-in-rag-systems",
+    "rolling-window-calibration-plus-aci-feedback-restore-coverage-under-drift"
    ],
    "text": "",
    "type": "Concept",
@@ -144393,5 +145281,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-31T23:49:49-05:00"
+ "updated_at": "2027-01-01T00:49:58-05:00"
 }
