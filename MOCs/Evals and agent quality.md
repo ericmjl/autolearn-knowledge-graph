@@ -451,6 +451,7 @@
 - [[notes-on-the-judge-can-debias-itself-awareness-and-self-debiasing-for-reliable-llm-as-a-judge|The Judge Can Debias Itself: Awareness and Self-Debiasing for Reliable LLM-as-a-Judge]]
 - [[notes-on-human-in-the-loop-ai-agents-approval-gates-that-work|Human in the Loop AI Agents: Approval Gates That Work]]
 - [[notes-on-your-trace-sample-is-probably-hiding-the-incident-you-need|Your trace sample is probably hiding the incident you need]]
+- [[notes-on-a-new-framework-for-evaluating-voice-agents-eva|A New Framework for Evaluating Voice Agents (EVA)]]
 
 ## Notes
 
@@ -933,6 +934,7 @@
 - [[two-tier-rotation-not-the-detection-layer-keeps-a-private-benchmark-s-scores-honest|Two-tier rotation, not the detection layer, keeps a private benchmark's scores honest]]
 - [[prompting-the-judge-to-reason-about-bias-closes-the-channels-error-rate-calibration|Prompting the judge to reason about bias closes the channels error-rate calibration leaves open]]
 - [[production-trace-sampling-serves-risk-not-volume|Production trace sampling serves risk, not volume]]
+- [[joint-whole-conversation-scoring-exposes-the-accuracy-experience-tradeoff|Joint whole-conversation scoring exposes the accuracy-experience tradeoff]]
 
 ## Open questions
 

@@ -52102,6 +52102,56 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/top-k-tool-retrieval-cuts-tokens-but-paraphrase-recall-hinges-on-example-requests.md"
+    },
+    {
+      "id": "raw-a-new-framework-for-evaluating-voice-agents-eva",
+      "type": "RawArticle",
+      "label": "A New Framework for Evaluating Voice Agents (EVA)",
+      "title": "A New Framework for Evaluating Voice Agents (EVA)",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva",
+      "hash_sha256": "1bb9a5bd597bbe17",
+      "fetched_at": "2027-01-01T19:00:51Z",
+      "fetch_status": "ok",
+      "domain": "huggingface.co",
+      "path": "raw/a-new-framework-for-evaluating-voice-agents-eva.md",
+      "created_at": "2027-01-01T19:07:38Z"
+    },
+    {
+      "id": "notes-on-a-new-framework-for-evaluating-voice-agents-eva",
+      "type": "SourceNote",
+      "label": "Notes on: A New Framework for Evaluating Voice Agents (EVA)",
+      "title": "Notes on: A New Framework for Evaluating Voice Agents (EVA)",
+      "raw": "a-new-framework-for-evaluating-voice-agents-eva",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva",
+      "created_at": "2027-01-01T19:01:10Z",
+      "updated_at": "2027-01-01T19:01:10Z",
+      "path": "source-notes/notes-on-a-new-framework-for-evaluating-voice-agents-eva.md"
+    },
+    {
+      "id": "joint-whole-conversation-scoring-exposes-the-accuracy-experience-tradeoff",
+      "type": "EvergreenNote",
+      "label": "Joint whole-conversation scoring exposes the accuracy-experience tradeoff",
+      "title": "Joint whole-conversation scoring exposes the accuracy-experience tradeoff",
+      "slug": "joint-whole-conversation-scoring-exposes-the-accuracy-experience-tradeoff",
+      "inputs": [
+        "notes-on-a-new-framework-for-evaluating-voice-agents-eva",
+        "whole-conversation-evals-catch-the-frustration-that-span-level-checks-miss",
+        "reliability-aware-evals-must-score-pass-k-and-end-state-outcomes"
+      ],
+      "provenance_urls": [
+        "https://huggingface.co/blog/ServiceNow-AI/eva",
+        "https://montecarlo.ai/blog-optimizing-agents-through-evals",
+        "https://sierra.ai/blog/benchmarking-ai-agents",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2027-01-01T19:06:26Z",
+      "updated_at": "2027-01-01T19:06:26Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/joint-whole-conversation-scoring-exposes-the-accuracy-experience-tradeoff.md"
     }
   ],
   "edges": [
@@ -80171,6 +80221,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "top-k-tool-retrieval-cuts-tokens-but-paraphrase-recall-hinges-on-example-requests",
+      "target": "every-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "top-k-tool-retrieval-cuts-tokens-but-paraphrase-recall-hinges-on-example-requests",
+      "target": "right-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "top-k-tool-retrieval-cuts-tokens-but-paraphrase-recall-hinges-on-example-requests",
+      "target": "wrong-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -80229,6 +80300,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control",
       "target": "raw-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-a-new-framework-for-evaluating-voice-agents-eva",
+      "target": "raw-a-new-framework-for-evaluating-voice-agents-eva"
     },
     {
       "type": "SUMMARIZES",
@@ -90960,6 +91036,21 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "joint-whole-conversation-scoring-exposes-the-accuracy-experience-tradeoff",
+      "target": "notes-on-a-new-framework-for-evaluating-voice-agents-eva"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "joint-whole-conversation-scoring-exposes-the-accuracy-experience-tradeoff",
+      "target": "whole-conversation-evals-catch-the-frustration-that-span-level-checks-miss"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "joint-whole-conversation-scoring-exposes-the-accuracy-experience-tradeoff",
+      "target": "reliability-aware-evals-must-score-pass-k-and-end-state-outcomes"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "judge-bias-audits-convert-a-biased-oracle-into-a-calibrated-instrument",
       "target": "notes-on-your-llm-judge-has-a-length-bias-a-position-bias-and-a-format-bias-and-nobody-is-auditing"
     },
@@ -96515,22 +96606,15 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "top-k-tool-retrieval-cuts-tokens-but-paraphrase-recall-hinges-on-example-requests",
-      "target": "every-tool",
+      "source": "notes-on-a-new-framework-for-evaluating-voice-agents-eva",
+      "target": "evaluation-framework",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "top-k-tool-retrieval-cuts-tokens-but-paraphrase-recall-hinges-on-example-requests",
-      "target": "right-tool",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "top-k-tool-retrieval-cuts-tokens-but-paraphrase-recall-hinges-on-example-requests",
-      "target": "wrong-tool",
+      "source": "notes-on-a-new-framework-for-evaluating-voice-agents-eva",
+      "target": "tool-results",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
