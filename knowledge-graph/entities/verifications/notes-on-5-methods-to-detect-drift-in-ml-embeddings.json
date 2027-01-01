@@ -1,0 +1,94 @@
+{
+ "note": "notes-on-5-methods-to-detect-drift-in-ml-embeddings",
+ "verifier_version": "v2",
+ "candidates": 10,
+ "prompt_tokens": 1353,
+ "completion_tokens": 2065,
+ "reasoning_tokens": 1648,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 42.9,
+ "completion_tokens_all": 2065,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Domain-classifier",
+   "relation": "improves_on",
+   "target": "drifted-component-ratio method",
+   "verdict": "supported",
+   "reason": "Quote says domain-classifier is best consistent default, ratio method close second."
+  },
+  {
+   "id": 1,
+   "source": "Domain-classifier",
+   "relation": "uses",
+   "target": "ROC AUC",
+   "verdict": "wrong_type",
+   "reason": "Quote says classifier is scored by ROC AUC, i.e. measured_by, not uses."
+  },
+  {
+   "id": 2,
+   "source": "absolute-distance metrics",
+   "relation": "measured_by",
+   "target": "Euclidean distance",
+   "verdict": "wrong_type",
+   "reason": "Quote says Euclidean distance is measured to track drift, not that metrics are measured_by it."
+  },
+  {
+   "id": 3,
+   "source": "MMD",
+   "relation": "evaluated_on",
+   "target": "food reviews",
+   "verdict": "supported",
+   "reason": "Quote states MMD is not sensitive to drift on noisy food reviews."
+  },
+  {
+   "id": 4,
+   "source": "statistical testing",
+   "relation": "uses",
+   "target": "ROC AUC",
+   "verdict": "supported",
+   "reason": "Quote says compare measured distance/ROC AUC/MMD to reference values."
+  },
+  {
+   "id": 5,
+   "source": "Wikipedia comments",
+   "relation": "uses",
+   "target": "BERT",
+   "verdict": "supported",
+   "reason": "Quote lists Wikipedia comments among items using BERT and FastText embeddings."
+  },
+  {
+   "id": 6,
+   "source": "news categories",
+   "relation": "uses",
+   "target": "FastText",
+   "verdict": "supported",
+   "reason": "Quote lists news categories among items using BERT and FastText embeddings."
+  },
+  {
+   "id": 7,
+   "source": "food reviews",
+   "relation": "uses",
+   "target": "BERT",
+   "verdict": "supported",
+   "reason": "Quote lists food reviews among items using BERT and FastText embeddings."
+  },
+  {
+   "id": 8,
+   "source": "Domain-classifier",
+   "relation": "contrasts_with",
+   "target": "absolute-distance metrics",
+   "verdict": "supported",
+   "reason": "Quote contrasts domain-classifier default with absolute-distance metrics needing thresholds."
+  },
+  {
+   "id": 9,
+   "source": "absolute-distance metrics",
+   "relation": "contrasts_with",
+   "target": "MMD",
+   "verdict": "supported",
+   "reason": "Quote contrasts useful absolute-distance metrics with MMD missing drift."
+  }
+ ]
+}

@@ -60756,7 +60756,9 @@
   "statistical-tests": {
    "name": "statistical tests",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "statistical testing"
+   ],
    "status": "auto"
   },
   "distance-metrics": {
@@ -71972,6 +71974,80 @@
   "multi-turn-verifier": {
    "name": "multi-turn verifier",
    "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "model-based-domain-classifier-drift-detection": {
+   "name": "Model-based domain-classifier drift detection",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "embedding-space-drift": {
+   "name": "embedding-space drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fasttext": {
+   "name": "FastText",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "domain-classifier": {
+   "name": "domain classifier",
+   "type": "Method",
+   "aliases": [
+    "Domain-classifier"
+   ],
+   "status": "auto"
+  },
+  "drifted-component-ratio-method": {
+   "name": "drifted-component-ratio method",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "noisy-food-reviews": {
+   "name": "noisy food reviews",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hashed-version-stamped-chunks": {
+   "name": "hashed, version-stamped chunks",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "absolute-distance-metrics": {
+   "name": "absolute-distance metrics",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "wikipedia-comments": {
+   "name": "Wikipedia comments",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "news-categories": {
+   "name": "news categories",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "food-reviews": {
+   "name": "food reviews",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "euclidean-distance": {
+   "name": "Euclidean distance",
+   "type": "Metric",
    "aliases": [],
    "status": "auto"
   }
@@ -112729,6 +112805,46 @@
    "string": 0.8,
    "cosine": 0.787,
    "note": "trained-solvability-judgment-turns-multi-turn-abstention-into-a-verifiable-skill",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "embedding-space drift",
+   "b": "embedding cosine drift",
+   "b_id": "embedding-cosine-drift",
+   "string": 0.837,
+   "cosine": 0.863,
+   "note": "model-based-domain-classifier-drift-detection-is-the-strongest-default-for-embedding",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "domain classifier",
+   "b": "Input classifiers",
+   "b_id": "input-classifiers",
+   "string": 0.788,
+   "cosine": 0.804,
+   "note": "model-based-domain-classifier-drift-detection-is-the-strongest-default-for-embedding",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "absolute-distance metrics",
+   "b": "distance metrics",
+   "b_id": "distance-metrics",
+   "string": 0.769,
+   "cosine": 0.879,
+   "note": "notes-on-5-methods-to-detect-drift-in-ml-embeddings",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "food reviews",
+   "b": "noisy food reviews",
+   "b_id": "noisy-food-reviews",
+   "string": 0.786,
+   "cosine": 0.828,
+   "note": "notes-on-5-methods-to-detect-drift-in-ml-embeddings",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

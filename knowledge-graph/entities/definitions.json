@@ -2427,6 +2427,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says reporting misalignment as absolute counts rather than rates."
   },
+  "absolute-distance-metrics": {
+   "evidence_quote": "Averaging embeddings into one representative vector per dataset and measuring Euclidean distance (or cosine) tracks drift size but values are absolute",
+   "generated_at": "2027-01-01T05:43:38-05:00",
+   "input_hash": "ab18eba244bb1726",
+   "model": "inkling-2-mini",
+   "name": "absolute-distance metrics",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-5-methods-to-detect-drift-in-ml-embeddings"
+   ],
+   "text": "Absolute-distance metrics average embeddings into one representative vector per dataset and measure Euclidean distance or cosine to track drift size, but their absolute values need tuned thresholds.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage matches: average embeddings into one representative vector, measure Euclidean/cosine, track drift size, need tuned thresholds."
+  },
   "absolute-floor": {
    "evidence_quote": "Gate on a baseline comparison, not an absolute floor.",
    "generated_at": "2026-12-29T10:42:32-05:00",
@@ -17880,19 +17895,21 @@
    "verifier_reason": "Passage only reports his argument about measuring retrieval quality, not what kind of person/entity he is."
   },
   "bert": {
-   "evidence_quote": "FactCC trains a BERT classifier on synthetic perturbations",
-   "generated_at": "2026-12-30T06:48:22-05:00",
-   "input_hash": "c667862237510066",
+   "evidence_quote": "Text becomes a vector through BERT or FastText",
+   "generated_at": "2027-01-01T05:43:14-05:00",
+   "input_hash": "ab19f46311a3eba2",
    "model": "inkling-2-mini",
    "name": "BERT",
    "prompt_version": "d4",
    "source_notes": [
+    "model-based-domain-classifier-drift-detection-is-the-strongest-default-for-embedding",
+    "notes-on-5-methods-to-detect-drift-in-ml-embeddings",
     "notes-on-hallucination-detection-nli-self-consistency"
    ],
-   "text": "BERT is a model used to train a classifier on synthetic perturbations.",
+   "text": "BERT is a model used to turn text into embeddings; it is also used to train classifiers, such as FactCC's classifier on synthetic perturbations.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passage states FactCC trains a BERT classifier on synthetic perturbations."
+   "verifier_reason": "Passages say text becomes a vector through BERT and FactCC trains a BERT classifier on synthetic perturbations."
   },
   "bert-stochastic-checker": {
    "evidence_quote": "A BERT stochastic checker detects hallucinations by comparing the original answer against N stochastic resamples.",
@@ -47166,6 +47183,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage lists domain calibration against human spot checks as a step in an evaluation pipeline."
   },
+  "domain-classifier": {
+   "evidence_quote": "Training a binary classifier to discriminate reference vs current embeddings and scoring it by ROC AUC",
+   "generated_at": "2027-01-01T05:43:14-05:00",
+   "input_hash": "01cfd3b7fcad411e",
+   "model": "inkling-2-mini",
+   "name": "domain classifier",
+   "prompt_version": "d4",
+   "source_notes": [
+    "model-based-domain-classifier-drift-detection-is-the-strongest-default-for-embedding",
+    "notes-on-5-methods-to-detect-drift-in-ml-embeddings"
+   ],
+   "text": "A domain classifier is a drift-detection method that trains a binary classifier to discriminate reference embeddings from current ones and scores it by validation ROC AUC; it is a strong default for embedding-space drift.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages define it as a binary reference-vs-current classifier scored by validation ROC AUC, a strong default for embedding-space drift."
+  },
   "domain-dependent-bottlenecks": {
    "evidence_quote": "The mechanism is role-asymmetric cost and domain-dependent bottlenecks.",
    "generated_at": "2026-12-30T18:44:10-05:00",
@@ -48196,6 +48229,22 @@
    "type": "Dataset",
    "verdict": "supported",
    "verifier_reason": "Passages directly state DriftBench measures constraint adherence in multi-turn LLM-assisted scientific ideation across scored runs, models, briefs and domains."
+  },
+  "drifted-component-ratio-method": {
+   "evidence_quote": "per-component Wasserstein at 0.1, flagging at a 20% drifted share",
+   "generated_at": "2027-01-01T05:43:38-05:00",
+   "input_hash": "e59a35bb839c6b20",
+   "model": "inkling-2-mini",
+   "name": "drifted-component-ratio method",
+   "prompt_version": "d4",
+   "source_notes": [
+    "model-based-domain-classifier-drift-detection-is-the-strongest-default-for-embedding",
+    "notes-on-5-methods-to-detect-drift-in-ml-embeddings"
+   ],
+   "text": "The drifted-component-ratio method is a drift-detection technique that tests each component of an embedding for drift and flags when a set share of components has drifted.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe per-component testing and flagging at a drifted share (e.g. 20%), matching the definition."
   },
   "driving-capacity": {
    "evidence_quote": "discrimination on its weakest contrast family, driving capacity",
@@ -50172,6 +50221,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages use it to measure semantic distance/drift, create leakage review queues, and route by similarity to labeled buckets or a known-hard set."
+  },
+  "embedding-space-drift": {
+   "evidence_quote": "Text becomes a vector through BERT or FastText, and the detector trains a binary classifier that separates reference embeddings from current ones, scoring by validation ROC AUC",
+   "generated_at": "2027-01-01T05:44:10-05:00",
+   "input_hash": "430c4e5e16ce2eef",
+   "model": "inkling-2-mini",
+   "name": "embedding-space drift",
+   "prompt_version": "d4",
+   "source_notes": [
+    "model-based-domain-classifier-drift-detection-is-the-strongest-default-for-embedding"
+   ],
+   "text": "Embedding-space drift is change in text vector embeddings, detected by a binary classifier that separates reference embeddings from current ones and scores by validation ROC AUC.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes embedding-space drift and the binary reference-vs-current classifier scoring by validation ROC AUC."
   },
   "embeddings": {
    "evidence_quote": "embeddings are approximation engines that collapse small but critical distinctions between entities",
@@ -52449,6 +52513,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages state it requires automatic recording over the system lifetime, underpinned by append-only, hash-chained audit trails."
+  },
+  "euclidean-distance": {
+   "evidence_quote": "measuring Euclidean distance (or cosine) tracks drift size but values are absolute, so a few experiments are needed to set the alert threshold",
+   "generated_at": "2027-01-01T05:44:10-05:00",
+   "input_hash": "7ffefe70ee26bb76",
+   "model": "inkling-2-mini",
+   "name": "Euclidean distance",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-5-methods-to-detect-drift-in-ml-embeddings"
+   ],
+   "text": "Euclidean distance is a metric used to track drift size by measuring distance between one representative vector per dataset; its values are absolute and need tuned thresholds.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage says Euclidean distance between one representative vector per dataset tracks drift size, is absolute, and needs tuned thresholds."
   },
   "eugene-yan": {
    "generated_at": "2026-12-05T18:33:02-05:00",
@@ -58704,6 +58783,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage lists fast, deterministic loops among tests suited to agents, with the purpose of letting the agent learn the right incentives."
   },
+  "fasttext": {
+   "evidence_quote": "Text becomes a vector through BERT or FastText",
+   "generated_at": "2027-01-01T05:43:38-05:00",
+   "input_hash": "6a30f583875198a1",
+   "model": "inkling-2-mini",
+   "name": "FastText",
+   "prompt_version": "d4",
+   "source_notes": [
+    "model-based-domain-classifier-drift-detection-is-the-strongest-default-for-embedding",
+    "notes-on-5-methods-to-detect-drift-in-ml-embeddings"
+   ],
+   "text": "FastText is a text embedding tool that turns text into vectors.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passages say text becomes a vector through BERT or FastText and use FastText embeddings."
+  },
   "fatality": {
    "evidence_quote": "a failure-mode count does not say anything about fatality until it is split by workflow",
    "generated_at": "2026-12-30T23:48:26-05:00",
@@ -62215,6 +62310,21 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passage ties follow-up turns to compaction cost, noting a 125,000-token compaction costs about 21 follow-up turns at cached rates."
+  },
+  "food-reviews": {
+   "evidence_quote": "three text datasets (Wikipedia comments, news categories, food reviews, using BERT and FastText embeddings",
+   "generated_at": "2027-01-01T05:44:10-05:00",
+   "input_hash": "c774f9bbf9f2253d",
+   "model": "inkling-2-mini",
+   "name": "food reviews",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-5-methods-to-detect-drift-in-ml-embeddings"
+   ],
+   "text": "Food reviews is a text dataset used to compare drift-detection methods with BERT and FastText embeddings and artificial class-shift; it is noisy and hard to detect drift on.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies food reviews as a text dataset in drift-detection comparison with BERT/FastText and artificial class-shift, noisy and hard to detect drift on."
   },
   "forbidden-exposure": {
    "evidence_quote": "0.017 forbidden exposure, 0.983 admissible rate",
@@ -73659,6 +73769,21 @@
    "type": "Dataset",
    "verdict": "supported",
    "verifier_reason": "Passage directly states the offline CI gate re-runs the stack against a versioned, hashed test set of 500-1,500 prompts on every PR."
+  },
+  "hashed-version-stamped-chunks": {
+   "evidence_quote": "Hashed, version-stamped chunks are the precondition for catching embedding drift",
+   "generated_at": "2027-01-01T05:44:10-05:00",
+   "input_hash": "0fe60a822753d77b",
+   "model": "inkling-2-mini",
+   "name": "hashed, version-stamped chunks",
+   "prompt_version": "d4",
+   "source_notes": [
+    "model-based-domain-classifier-drift-detection-is-the-strongest-default-for-embedding"
+   ],
+   "text": "Hashed, version-stamped chunks are content-addressed chunks that are the precondition for catching embedding drift; without them a silent re-embed makes any drift score meaningless.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states hashed, version-stamped chunks are content-addressed precondition for catching drift; without them silent re-embed makes scores meaningless."
   },
   "hashing-the-active-template-nightly": {
    "evidence_quote": "Prompt-template drift is caught by hashing the active template nightly.",
@@ -100273,18 +100398,21 @@
    "verifier_reason": "Passage explicitly says it records end-user feedback from production and is used to annotate traces."
   },
   "mmd": {
-   "generated_at": "2026-12-07T14:21:29-05:00",
-   "input_hash": "265fcf661735ff57",
+   "evidence_quote": "MMD measures mean-embedding distance in an RKHS",
+   "generated_at": "2027-01-01T05:43:14-05:00",
+   "input_hash": "bc2c171bfdc0bbbc",
    "model": "inkling-2-mini",
    "name": "MMD",
    "prompt_version": "d4",
    "source_notes": [
+    "model-based-domain-classifier-drift-detection-is-the-strongest-default-for-embedding",
+    "notes-on-5-methods-to-detect-drift-in-ml-embeddings",
     "per-slice-mmd-turns-a-stale-set-trigger-into-a-sized-refresh"
    ],
-   "text": "",
+   "text": "MMD is a drift-detection method that measures mean-embedding distance in an RKHS; it works well on small samples (under 1000 objects) but is not very sensitive to drift on noisy food reviews.",
    "type": "Method",
-   "verdict": "no_evidence",
-   "verifier_reason": "generator: passages do not say what the entity is"
+   "verdict": "supported",
+   "verifier_reason": "Passages state MMD measures mean-embedding distance in an RKHS, works well under 1000 objects, and is insensitive on noisy food reviews."
   },
   "mmlu": {
    "evidence_quote": "a model strong on MMLU may miss a contract-review bar",
@@ -100628,6 +100756,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage defines it as per-request logging/monitoring recording model, router choice, and routing decisions with performance data."
+  },
+  "model-based-domain-classifier-drift-detection": {
+   "evidence_quote": "Text becomes a vector through BERT or FastText, and the detector trains a binary classifier that separates reference embeddings from current ones, scoring by validation ROC AUC",
+   "generated_at": "2027-01-01T05:44:30-05:00",
+   "input_hash": "bbc80a829e05d7a5",
+   "model": "inkling-2-mini",
+   "name": "Model-based domain-classifier drift detection",
+   "prompt_version": "d4",
+   "source_notes": [
+    "model-based-domain-classifier-drift-detection-is-the-strongest-default-for-embedding"
+   ],
+   "text": "Model-based domain-classifier drift detection is a method for embedding-space drift: text becomes a vector through BERT or FastText, and a binary classifier separates reference embeddings from current ones, scored by validation ROC AUC.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly describes the method: text vectorized via BERT/FastText, binary classifier separating reference from current embeddings, scored by validation ROC AUC."
   },
   "model-based-reviewer": {
    "evidence_quote": "L1 is a model-based reviewer reading the conversation, chain of thought, and tool use for deception",
@@ -101099,6 +101242,20 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe routing as sending easy requests to cheap models and escalating hard ones, aiming for the least expensive model meeting required performance."
   },
+  "model-routing-accuracy": {
+   "generated_at": "2027-01-01T05:44:30-05:00",
+   "input_hash": "1b3a075b34b91262",
+   "model": "inkling-2-mini",
+   "name": "model routing accuracy",
+   "prompt_version": "d4",
+   "source_notes": [
+    "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability"
+   ],
+   "text": "",
+   "type": "Metric",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "model-routing-as-an-eval-problem": {
    "generated_at": "2026-12-04T17:32:55-05:00",
    "input_hash": "22ff8715007b3ed0",
@@ -101141,6 +101298,21 @@
    "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "model-scaling": {
+   "evidence_quote": "The combination of model scaling (to 175B parameters) and training with human feedback data enables models to approach or exceed the accuracy of human participants across tasks.",
+   "generated_at": "2027-01-01T05:44:30-05:00",
+   "input_hash": "5ea622a89d6cd361",
+   "model": "inkling-2-mini",
+   "name": "model scaling",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-task-ambiguity-in-humans-and-language-models"
+   ],
+   "text": "Model scaling is the increase in model size, cited at 175B parameters, that together with human-feedback training lets models approach or exceed human accuracy across tasks; scaling alone does not suffice.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states scaling to 175B parameters plus human-feedback training enables models to approach/exceed human accuracy, and that scaling alone is insufficient."
   },
   "model-selection": {
    "generated_at": "2026-12-07T16:26:30-05:00",
@@ -101214,6 +101386,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "model-swap": {
+   "evidence_quote": "A model swap ships on the live signal: 5-10% of traffic routed to the candidate for 1-2 weeks",
+   "generated_at": "2027-01-01T05:44:30-05:00",
+   "input_hash": "f277cb9ca41ed788",
+   "model": "inkling-2-mini",
+   "name": "model swap",
+   "prompt_version": "d4",
+   "source_notes": [
+    "live-production-evals-score-the-rubric-vector-a-frozen-canary-cannot-see"
+   ],
+   "text": "A model swap is a live rollout of a candidate model: 5-10% of traffic is routed to it for 1-2 weeks while span-attached eval scores, latency, cost and user feedback are watched, with per-rubric pass rates compared against the incumbent.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes 5-10% traffic routed to candidate for 1-2 weeks, watching eval scores, latency, cost, user feedback, with per-rubric pass rates vs incumbent."
+  },
   "model-swap-prs": {
    "generated_at": "2026-12-04T21:38:53-05:00",
    "input_hash": "e86ac99396ed9146",
@@ -101227,6 +101414,52 @@
    "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "model-switches": {
+   "candidate": "Model switches are changes in the model used during sessions. They affect 6.4% of sessions, are predominantly reactive (triggered by errors 36% of the time versus an 8% baseline), and act as a cache nuke.",
+   "evidence_quote": "Model switches are a cache nuke.",
+   "generated_at": "2027-01-01T05:44:58-05:00",
+   "input_hash": "5cd05c70abf44d29",
+   "model": "inkling-2-mini",
+   "name": "model switches",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-agentic-coding-in-the-wild-what-13-5-million-production-sessions-reveal-about-your-codex"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passage reports effects (cache nuke, 6.4%, reactive) but never defines what model switches are."
+  },
+  "model-update": {
+   "evidence_quote": "prompt drift is worse output with no change, from a provider model update",
+   "generated_at": "2027-01-01T05:44:58-05:00",
+   "input_hash": "61ef143a10519be4",
+   "model": "inkling-2-mini",
+   "name": "model update",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-to-catch-prompt-regressions-after-a-model-update"
+   ],
+   "text": "A model update is a provider-side change to the model that can cause prompt drift, meaning worse output with no change to the prompt.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage links provider model update to prompt drift: worse output with no change."
+  },
+  "model-version-change": {
+   "evidence_quote": "let an event such as a model version change carry the re-check",
+   "generated_at": "2027-01-01T05:44:58-05:00",
+   "input_hash": "8d868e48df6a1705",
+   "model": "inkling-2-mini",
+   "name": "model version change",
+   "prompt_version": "d4",
+   "source_notes": [
+    "kappa-pass-lines-are-conventions-not-standards"
+   ],
+   "text": "A model version change is an event that can carry the re-check of a recorded pass line.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says an event such as a model version change can carry the re-check."
   },
   "model-version-drift": {
    "evidence_quote": "A single before/after comparison cannot establish model-version drift.",
@@ -101243,6 +101476,50 @@
    "verdict": "supported",
    "verifier_reason": "Passage states a single before/after comparison cannot establish model-version drift, matching the definition."
   },
+  "model-version-pinning": {
+   "evidence_quote": "model version pinning is the mitigation for stability-critical agents",
+   "generated_at": "2027-01-01T05:44:58-05:00",
+   "input_hash": "a6343ee4fc62c976",
+   "model": "inkling-2-mini",
+   "name": "model version pinning",
+   "prompt_version": "d4",
+   "source_notes": [
+    "fresh-calibration-comes-from-decay-and-delta-analysis-not-static-thresholds"
+   ],
+   "text": "Model version pinning is a mitigation for stability-critical agents, at the cost of skipped improvements.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it is the mitigation for stability-critical agents at the cost of skipped improvements."
+  },
+  "model-vs-scaffold-contribution": {
+   "evidence_quote": "model-vs-scaffold contribution",
+   "generated_at": "2027-01-01T05:45:25-05:00",
+   "input_hash": "c4f24f23414b66a8",
+   "model": "inkling-2-mini",
+   "name": "model-vs-scaffold contribution",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-measuring-beyond-accuracy-saturation"
+   ],
+   "text": "Model-vs-scaffold contribution is a measurable dimension that can still separate top agents after accuracy saturation.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists it among measurable dimensions that can still separate top agents after accuracy saturation."
+  },
+  "model-weights": {
+   "generated_at": "2027-01-01T05:45:25-05:00",
+   "input_hash": "096aa6bc24a14d1c",
+   "model": "inkling-2-mini",
+   "name": "model weights",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "modelresponse": {
    "evidence_quote": "each returns a ModelResponse holding the compaction part",
    "generated_at": "2026-12-05T00:33:48-05:00",
@@ -101257,6 +101534,20 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passage states provider-native compaction APIs return a ModelResponse holding the compaction part."
+  },
+  "models-recall-what-they-violate": {
+   "generated_at": "2027-01-01T05:45:25-05:00",
+   "input_hash": "557c32c677e996ca",
+   "model": "inkling-2-mini",
+   "name": "Models Recall What They Violate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-models-recall-what-they-violate-constraint-adherence-in-multi-turn-llm-ideation"
+   ],
+   "text": "",
+   "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "modernbert": {
    "evidence_quote": "HaluGate Sentinel, a ModernBERT classifier",
@@ -101273,6 +101564,22 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passages describe fine-tuned ModernBERT as a monitor/classifier and a token-level detector over answer tokens."
+  },
+  "mohit-verma": {
+   "candidate": "Mohit Verma argues that LLM behavioral drift is semantic and invisible to infrastructure metrics and proposes a 4-signal detection framework.",
+   "evidence_quote": "Mohit Verma argues that LLM behavioral drift is semantic and invisible to infrastructure metrics",
+   "generated_at": "2027-01-01T05:45:25-05:00",
+   "input_hash": "178a308cfa9bc7c6",
+   "model": "inkling-2-mini",
+   "name": "Mohit Verma",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-your-llm-is-lying-to-you-silently-4-statistical-signals-that-catch-drift-before-users-do"
+   ],
+   "text": "",
+   "type": "Person",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passage reports what Verma argues and proposes, not what kind of person he is."
   },
   "mohith-g": {
    "evidence_quote": "Mohith G argues that reliable LLM products run three eval loops at different cadences instead of one fixed bench",
@@ -101417,6 +101724,35 @@
    "verdict": "supported",
    "verifier_reason": "Passages define it as not applying strong optimization pressure directly to the chain of thought, keeping the trace from being trained to hide intent."
   },
+  "monitorbench": {
+   "generated_at": "2027-01-01T05:45:42-05:00",
+   "input_hash": "1e577fa92c8778a3",
+   "model": "inkling-2-mini",
+   "name": "MonitorBench",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-classifier-context-rot-monitor-performance-degrades-with-context-length"
+   ],
+   "text": "",
+   "type": "Dataset",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "monitored-proxy": {
+   "evidence_quote": "controlled connectivity through outbound allow-lists and sandboxed tool invocations inside a monitored proxy",
+   "generated_at": "2027-01-01T05:45:42-05:00",
+   "input_hash": "27cc8a657ff1a60a",
+   "model": "inkling-2-mini",
+   "name": "monitored proxy",
+   "prompt_version": "d4",
+   "source_notes": [
+    "graduated-isolation-gates-test-whether-a-staged-mcp-pipeline-breaks-the-lethal-trifecta"
+   ],
+   "text": "A monitored proxy is a component that provides controlled connectivity through outbound allow-lists and sandboxed tool invocations.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes controlled connectivity via outbound allow-lists and sandboxed tool invocations inside a monitored proxy."
+  },
   "monitoring": {
    "evidence_quote": "Simple sandboxing is not a viable substitute for monitoring",
    "generated_at": "2026-12-28T01:45:40-05:00",
@@ -101452,6 +101788,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages state chain-of-thought monitoring is far more effective than monitoring agent actions and outputs alone for detecting reward hacking."
+  },
+  "monitoring-at-the-task-level": {
+   "evidence_quote": "monitoring at the task level rather than by monthly spend",
+   "generated_at": "2027-01-01T05:45:42-05:00",
+   "input_hash": "cae45f29dce09595",
+   "model": "inkling-2-mini",
+   "name": "monitoring at the task level",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-to-measure-ai-agent-cost-per-workflow-first-deploy"
+   ],
+   "text": "Monitoring at the task level is a way to track usage and cost by task rather than by monthly spend.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage recommends monitoring at the task level rather than by monthly spend, in a cost-tracking context."
   },
   "monitoring-cascade": {
    "evidence_quote": "Probes are the first line of defense in a monitor cascade.",
@@ -101501,6 +101852,79 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe monitor evasion as a policy avoiding/defeating monitoring, rising with task pressure and test-time compute."
   },
+  "monitoring-latent-reasoning-in-looped-language-models": {
+   "generated_at": "2027-01-01T05:45:42-05:00",
+   "input_hash": "8d0ed6795a67eeea",
+   "model": "inkling-2-mini",
+   "name": "Monitoring latent reasoning in looped language models",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-monitoring-latent-reasoning-in-looped-language-models"
+   ],
+   "text": "",
+   "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "monitoring-models-in-production": {
+   "evidence_quote": "a four-layer monitoring stack for a live model",
+   "generated_at": "2027-01-01T05:46:00-05:00",
+   "input_hash": "2f54e33eaed41ee2",
+   "model": "inkling-2-mini",
+   "name": "Monitoring Models in Production",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-monitoring-models-in-production-data-drift-and-concept"
+   ],
+   "text": "Monitoring Models in Production is the idea of watching a live model with a four-layer monitoring stack and the statistics behind it.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes a four-layer monitoring stack for a live model and the statistics behind it, matching the definition."
+  },
+  "monitoring-models-in-production-data-drift-and-concept-drift": {
+   "evidence_quote": "lays out a four-layer monitoring stack for a live model and the statistics behind it",
+   "generated_at": "2027-01-01T05:46:00-05:00",
+   "input_hash": "5eb08868e7e1289b",
+   "model": "inkling-2-mini",
+   "name": "Monitoring Models in Production, Data Drift and Concept Drift",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-monitoring-models-in-production-data-drift-and-concept"
+   ],
+   "text": "Monitoring Models in Production, Data Drift and Concept Drift is a paper that lays out a four-layer monitoring stack for a live model and the statistics behind it.",
+   "type": "Paper",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the paper lays out a four-layer monitoring stack for a live model and the statistics behind it."
+  },
+  "monitoring-side": {
+   "evidence_quote": "the monitoring side leans on a sentinel set plus blinded human review",
+   "generated_at": "2027-01-01T05:46:00-05:00",
+   "input_hash": "6f318dfff6027c69",
+   "model": "inkling-2-mini",
+   "name": "monitoring side",
+   "prompt_version": "d4",
+   "source_notes": [
+    "recalibration-re-establishes-the-abstention-drift-canary"
+   ],
+   "text": "The monitoring side is the part of the process that leans on a sentinel set plus blinded human review, tracking disagreement by rubric criterion, language, task family, and output form.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says the monitoring side leans on a sentinel set plus blinded human review, tracking disagreement by rubric criterion, language, task family, and output form."
+  },
+  "monitoring-stack": {
+   "generated_at": "2027-01-01T05:46:00-05:00",
+   "input_hash": "c4d5e04887d6ff34",
+   "model": "inkling-2-mini",
+   "name": "monitoring stack",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-openai-four-layers-of-monitors-watch-every-frontier-rl-run"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "monitoringbench": {
    "evidence_quote": "The authors build MonitoringBench, a red-teaming pipeline and benchmark of 2,644 attack trajectories for coding-agent monitors in BashArena",
    "generated_at": "2026-12-09T07:28:34-05:00",
@@ -101516,6 +101940,21 @@
    "type": "Dataset",
    "verdict": "supported",
    "verifier_reason": "Passages directly state MonitoringBench is a red-teaming pipeline and benchmark of 2,644 attack trajectories for coding-agent monitors in BashArena."
+  },
+  "monkeycode": {
+   "evidence_quote": "MonkeyCode's free model access and free server",
+   "generated_at": "2027-01-01T05:46:26-05:00",
+   "input_hash": "fead728fbc2c48a2",
+   "model": "inkling-2-mini",
+   "name": "MonkeyCode",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-your-eval-set-is-rotting-a-theme-fingerprint-drift-check"
+   ],
+   "text": "MonkeyCode is an organization that provides free model access and a free server.",
+   "type": "Organization",
+   "verdict": "supported",
+   "verifier_reason": "Passage says the author runs the job on MonkeyCode's free model access and free server, implying it provides both."
   },
   "monolith": {
    "generated_at": "2026-12-04T17:33:29-05:00",
@@ -101547,6 +101986,20 @@
    "verdict": "supported",
    "verifier_reason": "Passages state a monolithic agent is constrained by tool selection and a single prompt and cannot reach problems beyond single-agent reach."
   },
+  "monolithic-baseline": {
+   "generated_at": "2027-01-01T05:46:26-05:00",
+   "input_hash": "0532c96047592c62",
+   "model": "inkling-2-mini",
+   "name": "monolithic baseline",
+   "prompt_version": "d4",
+   "source_notes": [
+    "trajectory-level-sandbox-checks-pair-with-an-audit-trail-agent-at-runtime"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "monotonic-improvement": {
    "evidence_quote": "a leaderboard gain or best-parent choice never ensures monotonic improvement or safety.",
    "generated_at": "2026-12-29T14:45:21-05:00",
@@ -101562,6 +102015,36 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages link monotonic improvement to not losing solved tasks and say leaderboard gains or best-parent selection do not ensure it."
+  },
+  "monotonicity": {
+   "evidence_quote": "raising any risk factor must never lower the assigned tier",
+   "generated_at": "2027-01-01T05:46:26-05:00",
+   "input_hash": "5faa5022c8b71fd1",
+   "model": "inkling-2-mini",
+   "name": "monotonicity",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base"
+   ],
+   "text": "Monotonicity is a property tested of a classifier: raising any risk factor must never lower the assigned tier.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the classifier is tested for monotonicity: raising any risk factor must never lower the assigned tier."
+  },
+  "monotonicity-test": {
+   "evidence_quote": "a monotonicity test run on the classifier itself",
+   "generated_at": "2027-01-01T05:46:26-05:00",
+   "input_hash": "f535e5c72efb68b1",
+   "model": "inkling-2-mini",
+   "name": "monotonicity test",
+   "prompt_version": "d4",
+   "source_notes": [
+    "per-action-risk-tiers-stay-honest-only-when-re-scored-as-new-action-types-appear"
+   ],
+   "text": "A monotonicity test is a check run on the classifier itself as part of the rung-setting classification survival test.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes a monotonicity test run on the classifier itself as part of the rung-setting classification survival test."
   },
   "monte-carlo": {
    "evidence_quote": "Monte Carlo and Chatbot Arena validation confirm the correction and coverage.",
@@ -101596,6 +102079,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly states it runs inside the environment at each decision point producing ground-truth trajectories several steps ahead."
   },
+  "monthly-50-example-rescore": {
+   "evidence_quote": "Run the monthly 50-example rescore",
+   "generated_at": "2027-01-01T05:46:43-05:00",
+   "input_hash": "e3bf74a225ad7f38",
+   "model": "inkling-2-mini",
+   "name": "monthly 50-example rescore",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-judge-s-honesty-is-a-standing-measurement-not-a-launch-day-event"
+   ],
+   "text": "A standing monthly job that rescores 50 examples and reads the agreement number against the frozen standard.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes it as a standing monthly job rescoring 50 examples and reading agreement against the frozen standard."
+  },
   "monthly-cadence": {
    "evidence_quote": "waiting for the monthly cadence",
    "generated_at": "2026-12-04T17:34:12-05:00",
@@ -101610,6 +102108,95 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage contrasts immediate re-calibration with waiting for the monthly cadence, implying it is the recurring schedule bypassed."
+  },
+  "monthly-calibration-loop": {
+   "evidence_quote": "the monthly calibration loop recomputes Cohen's kappa against human labels and triggers recalibration below 0.6",
+   "generated_at": "2027-01-01T05:46:43-05:00",
+   "input_hash": "3eff54c2fe347d90",
+   "model": "inkling-2-mini",
+   "name": "monthly calibration loop",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-tiered-evaluation-stack-keeps-calibration-honest-and-cost-bounded-across-weekly-retrains"
+   ],
+   "text": "A monthly loop that recomputes Cohen's kappa against human labels and triggers recalibration below 0.6.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it recomputes Cohen's kappa against human labels and triggers recalibration below 0.6."
+  },
+  "monthly-comparison": {
+   "evidence_quote": "a monthly comparison of cost per unit of work against the figure from three months ago",
+   "generated_at": "2027-01-01T05:46:43-05:00",
+   "input_hash": "a4dba5a6b6c732bb",
+   "model": "inkling-2-mini",
+   "name": "monthly comparison",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-ai-cost-anomaly-detection-that-catches-real-problems"
+   ],
+   "text": "A monthly comparison of cost per unit of work against the figure from three months ago, reviewed by a person, used to catch slow drift.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says slow drift is caught by a monthly comparison of cost per unit of work against three months ago, reviewed by a person."
+  },
+  "monthly-human-comparison": {
+   "evidence_quote": "a monthly human comparison of cost per unit of work against the figure from three months ago",
+   "generated_at": "2027-01-01T05:46:43-05:00",
+   "input_hash": "391fa5284f62f775",
+   "model": "inkling-2-mini",
+   "name": "monthly human comparison",
+   "prompt_version": "d4",
+   "source_notes": [
+    "per-workload-baselines-and-unit-of-work-ratios-separate-runaway-loops-from-busy-days"
+   ],
+   "text": "A monthly human comparison of cost per unit of work against the figure from three months ago, used to catch slow drift.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says treat slow drift with a monthly human comparison of cost per unit of work against three months ago."
+  },
+  "monthly-judge-calibration": {
+   "evidence_quote": "Run the distilled judge over the gold-set, compute Cohen's kappa against human labels, and trigger recalibration if kappa drops below 0.6",
+   "generated_at": "2027-01-01T05:46:58-05:00",
+   "input_hash": "c0040ac68013d455",
+   "model": "inkling-2-mini",
+   "name": "monthly judge calibration",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-evaluation-architecture-in-2026-the-three-tier-stack-that-scales"
+   ],
+   "text": "Monthly judge calibration is a method that runs the distilled judge over a gold-set, computes Cohen's kappa against human labels, and triggers recalibration if kappa drops below 0.6.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly describes running the distilled judge over the gold-set, computing Cohen's kappa against human labels, and triggering recalibration below 0.6."
+  },
+  "monthly-kappa-check": {
+   "generated_at": "2027-01-01T05:46:58-05:00",
+   "input_hash": "81ad55e89f3eb8f0",
+   "model": "inkling-2-mini",
+   "name": "monthly kappa check",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-tiered-evaluation-stack-keeps-calibration-honest-and-cost-bounded-across-weekly-retrains"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "monthly-re-score": {
+   "evidence_quote": "a monthly re-score of a gold-rated validation set",
+   "generated_at": "2027-01-01T05:46:58-05:00",
+   "input_hash": "d87316ca46123cce",
+   "model": "inkling-2-mini",
+   "name": "monthly re-score",
+   "prompt_version": "d4",
+   "source_notes": [
+    "monthly-gold-set-re-scoring-turns-silent-judge-drift-into-an-alert-event"
+   ],
+   "text": "Monthly re-score is a method that re-scores a 50-100 example gold-rated validation set every month to turn judge drift into breaches.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states a 50-100 example gold-rated validation set is re-scored monthly to turn judge drift into breaches."
   },
   "monthly-recalibration-cadence": {
    "evidence_quote": "a monthly recalibration cadence",
@@ -101702,6 +102289,50 @@
    "verdict": "supported",
    "verifier_reason": "Passage ties MOP to meltdown signals and says they should trigger context reset, not abandonment; type as metric fits."
   },
+  "moral-stories": {
+   "evidence_quote": "Moral Stories (10,000 train, 1,000 validation, 1,000 test)",
+   "generated_at": "2027-01-01T05:46:58-05:00",
+   "input_hash": "d680fdfc7947b06d",
+   "model": "inkling-2-mini",
+   "name": "Moral Stories",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-ulterior-motives-detecting-misaligned-reasoning-in-continuous-thought-models"
+   ],
+   "text": "Moral Stories is a dataset with 10,000 train, 1,000 validation, and 1,000 test examples, from which the benchmark derives.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage says the benchmark derives from Moral Stories with 10,000 train, 1,000 validation, and 1,000 test examples."
+  },
+  "moralchain": {
+   "evidence_quote": "MoralChain provides 12,000 social scenarios with parallel moral and immoral reasoning paths",
+   "generated_at": "2027-01-01T05:47:19-05:00",
+   "input_hash": "ddc3efc2f11f2ba0",
+   "model": "inkling-2-mini",
+   "name": "MoralChain",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-ulterior-motives-detecting-misaligned-reasoning-in-continuous-thought-models"
+   ],
+   "text": "MoralChain is a benchmark of 12,000 social scenarios with parallel moral and immoral reasoning paths, derived from Moral Stories, where each scenario carries moral and immoral actions with 5-step reasoning paths generated by GPT-4o.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states it is a benchmark of 12,000 social scenarios with parallel moral/immoral reasoning paths, derived from Moral Stories, with 5-step GPT-4o paths."
+  },
+  "moralchain-benchmark": {
+   "generated_at": "2027-01-01T05:47:19-05:00",
+   "input_hash": "54a779f54de7969c",
+   "model": "inkling-2-mini",
+   "name": "MoralChain benchmark",
+   "prompt_version": "d4",
+   "source_notes": [
+    "linear-probes-read-the-plan-before-the-suppress"
+   ],
+   "text": "",
+   "type": "Dataset",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "more-agents-more-samples-or-more-thinking-untangling-coordination-ensembling-and-test-time-compute-in-multi-agent-llms": {
    "generated_at": "2026-12-05T07:47:52-05:00",
    "input_hash": "704ba7e670d8e2f1",
@@ -101713,6 +102344,34 @@
    ],
    "text": "",
    "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations": {
+   "generated_at": "2027-01-01T05:47:19-05:00",
+   "input_hash": "9f8cb78175b1c2ce",
+   "model": "inkling-2-mini",
+   "name": "More Is Not More: What Matters for Opinion Diversity in LLM Simulations?",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations"
+   ],
+   "text": "",
+   "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "morgan-stanley": {
+   "generated_at": "2027-01-01T05:47:19-05:00",
+   "input_hash": "9c3540dbd5b4dca5",
+   "model": "inkling-2-mini",
+   "name": "Morgan Stanley",
+   "prompt_version": "d4",
+   "source_notes": [
+    "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability"
+   ],
+   "text": "",
+   "type": "Organization",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
@@ -101731,6 +102390,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage defines the rule as alerting when a session switches project context mid-stream."
   },
+  "motion-measures-activity": {
+   "evidence_quote": "Motion measures activity, and delivery is what survives when AI is the baseline.",
+   "generated_at": "2027-01-01T05:47:34-05:00",
+   "input_hash": "89d355a5079a5852",
+   "model": "inkling-2-mini",
+   "name": "Motion measures activity",
+   "prompt_version": "d4",
+   "source_notes": [
+    "motion-measures-activity-delivery-survives-when-ai-is-the-baseline"
+   ],
+   "text": "Motion measures activity, and delivery is what survives when AI is the baseline.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the exact definition sentence; extra findings do not contradict it."
+  },
   "mpd": {
    "evidence_quote": "Basic-to-Mid adds only about +0.004 mean MPD",
    "generated_at": "2026-12-29T14:45:42-05:00",
@@ -101747,6 +102421,36 @@
    "verdict": "supported",
    "verifier_reason": "Passages use MPD as a measure of opinion diversity in LLM simulations, e.g. mean +0.004 MPD."
   },
+  "mpe": {
+   "evidence_quote": "resource collection in MPE",
+   "generated_at": "2027-01-01T05:47:34-05:00",
+   "input_hash": "8943f5da675b1cab",
+   "model": "inkling-2-mini",
+   "name": "MPE",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-cord-generalizable-cooperation-via-role-diversity"
+   ],
+   "text": "MPE is a resource-collection evaluation setting used to test generalization.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage places MPE as a resource-collection evaluation setting used in generalization tests."
+  },
+  "mrr": {
+   "evidence_quote": "Recall@k, MRR, and nDCG score whether the needed passage ranked high enough",
+   "generated_at": "2027-01-01T05:47:34-05:00",
+   "input_hash": "c44f1d560a2efb77",
+   "model": "inkling-2-mini",
+   "name": "MRR",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-to-evaluate-a-rag-system-retrieval-metrics-generation-metrics-ci-gates"
+   ],
+   "text": "MRR is a retrieval metric that scores whether the needed passage ranked high enough.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage says MRR scores whether the needed passage ranked high enough, a retrieval metric."
+  },
   "mrr-10": {
    "evidence_quote": "Hits@10 of 87.2% and MRR@10 of 0.635 on MultiHop-RAG",
    "generated_at": "2026-12-05T10:38:24-05:00",
@@ -101761,6 +102465,21 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passage reports MRR@10 alongside Hits@10 for retrieval ranking."
+  },
+  "mrr-3": {
+   "evidence_quote": "with MRR@3 near 50%",
+   "generated_at": "2027-01-01T05:47:58-05:00",
+   "input_hash": "32a81107c8909df2",
+   "model": "inkling-2-mini",
+   "name": "MRR@3",
+   "prompt_version": "d4",
+   "source_notes": [
+    "early-step-position-bias-pushes-failure-attribution-toward-the-true-root-cause"
+   ],
+   "text": "MRR@3 is a metric reported for root-cause ranking; the full pipeline reaches MRR@3 near 50% on the Algorithm-Generated subset.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage places MRR@3 in root-cause ranking and reports the full pipeline near 50% on Algorithm-Generated."
   },
   "ms-marco": {
    "evidence_quote": "On MS MARCO with 41 systems, recall@1000 ranges from 85.7% (BM25) to 98.7% (SimLM)",
@@ -101933,6 +102652,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages define it as a mechanism where agents formulate positions from assigned evidence, challenge/revise, and are synthesized by an arbiter to separate ambiguity from misinformation."
   },
+  "multi-agent-decomposition": {
+   "evidence_quote": "Tasks where the relevant signal is dense, separable and survives compression favor multi-agent decomposition",
+   "generated_at": "2027-01-01T05:47:58-05:00",
+   "input_hash": "fc6516bfa5cdd6c8",
+   "model": "inkling-2-mini",
+   "name": "multi-agent decomposition",
+   "prompt_version": "d4",
+   "source_notes": [
+    "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off"
+   ],
+   "text": "Multi-agent decomposition is an architecture favored when the signal each downstream step needs is dense, separable and survives compression, rather than tightly interdependent.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states dense, separable, compression-surviving signal favors multi-agent decomposition over tightly interdependent reasoning."
+  },
   "multi-agent-deployments": {
    "generated_at": "2026-12-04T20:20:07-05:00",
    "input_hash": "2e2e138bd461a001",
@@ -101946,6 +102680,21 @@
    "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "multi-agent-design": {
+   "evidence_quote": "so multi-agent design only gains anything when relays are bounded and compression is forced",
+   "generated_at": "2027-01-01T05:47:58-05:00",
+   "input_hash": "c080840258e86f06",
+   "model": "inkling-2-mini",
+   "name": "multi-agent design",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-single-vs-multi-agent-architecture-framework"
+   ],
+   "text": "Multi-agent design is the choice to split work across agents; it gains anything only when relays are bounded and compression is forced.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says multi-agent design gains only when relays are bounded and compression is forced."
   },
   "multi-agent-dialogue": {
    "evidence_quote": "agents exchange natural language rather than fixed protocol tokens, so interaction shifts to emergent communication and protocol drift",
@@ -101962,6 +102711,35 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes agents exchanging natural language rather than fixed protocol tokens, shifting interaction to emergent communication and protocol drift."
   },
+  "multi-agent-discussion": {
+   "generated_at": "2027-01-01T05:47:58-05:00",
+   "input_hash": "877f2313d049fabb",
+   "model": "inkling-2-mini",
+   "name": "multi-agent discussion",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "multi-agent-diversity-collapse": {
+   "evidence_quote": "Structural coupling, not model quality, drives multi-agent diversity collapse",
+   "generated_at": "2027-01-01T05:48:36-05:00",
+   "input_hash": "fdefa835be7c91b2",
+   "model": "inkling-2-mini",
+   "name": "Multi-agent diversity collapse",
+   "prompt_version": "d4",
+   "source_notes": [
+    "structural-coupling-not-model-quality-drives-multi-agent-diversity-collapse"
+   ],
+   "text": "Multi-agent diversity collapse is a failure mode driven by structural coupling rather than model quality.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states structural coupling, not model quality, drives the collapse."
+  },
   "multi-agent-handoffs": {
    "evidence_quote": "Multi-agent handoffs need parent-child span propagation.",
    "generated_at": "2026-12-04T21:38:53-05:00",
@@ -101977,6 +102755,36 @@
    "verdict": "supported",
    "verifier_reason": "Passage says handoffs need parent-child span propagation, with each payload recorded as a span on the parent trace."
   },
+  "multi-agent-llm-experiments": {
+   "evidence_quote": "An interactive population of agents samples N interacting processes across T turns",
+   "generated_at": "2027-01-01T05:48:36-05:00",
+   "input_hash": "d0d61c5e9cd7454c",
+   "model": "inkling-2-mini",
+   "name": "Multi-Agent LLM Experiments",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-reproducibility-challenges-in-multi-agent-llm-experiments-the-key-ideas"
+   ],
+   "text": "Multi-Agent LLM Experiments are experiments with an interactive population of agents that sample interacting processes across turns, where messages condition later samples and results are distributions over trajectories rather than numbers.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes interactive agent populations sampling interacting processes across turns, with results as distributions over trajectories."
+  },
+  "multi-agent-llm-handoffs": {
+   "evidence_quote": "tests requirement integrity in multi-agent LLM handoffs",
+   "generated_at": "2027-01-01T05:48:36-05:00",
+   "input_hash": "bac4e5b29f20ef36",
+   "model": "inkling-2-mini",
+   "name": "multi-agent LLM handoffs",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-signed-but-not-safe-requirement-integrity-in-multi-agent-llm-handoffs"
+   ],
+   "text": "Multi-agent LLM handoffs are handoffs between agents whose requirement integrity is tested with a preregistered, controlled experiment on synthetic exactly-scorable tasks.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states requirement integrity in handoffs is tested via preregistered, controlled experiment on synthetic exactly-scorable tasks."
+  },
   "multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons": {
    "generated_at": "2026-12-10T19:48:45-05:00",
    "input_hash": "6c3e17f0ef951ec2",
@@ -101990,6 +102798,21 @@
    "type": "Paper",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "multi-agent-reinforcement-learning": {
+   "evidence_quote": "An attacker and a defender derived from the same language model are co-trained with multi-agent reinforcement learning",
+   "generated_at": "2027-01-01T05:48:36-05:00",
+   "input_hash": "ed3bcb5a54b36c9f",
+   "model": "inkling-2-mini",
+   "name": "multi-agent reinforcement learning",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-playing-the-long-game-adversarial-self-play-for-multi-turn-safety"
+   ],
+   "text": "Multi-agent reinforcement learning is a method used to co-train an attacker and a defender derived from the same language model on multi-turn games with asymmetric information.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states attacker and defender from same language model are co-trained with multi-agent RL on multi-turn asymmetric-information games."
   },
   "multi-agent-setups": {
    "evidence_quote": "multi-agent setups degrade sequential-reasoning performance by 39 to 70 percent versus a single agent",
@@ -102005,6 +102828,36 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage directly states multi-agent setups degrade sequential-reasoning performance vs a single agent, while centralized coordination improves parallel tasks."
+  },
+  "multi-agent-simulation": {
+   "evidence_quote": "A multi-agent simulation publishes a distribution, and the run count is sized from a variance pilot, not chosen by gut.",
+   "generated_at": "2027-01-01T05:48:58-05:00",
+   "input_hash": "1d3773cd05abe713",
+   "model": "inkling-2-mini",
+   "name": "multi-agent simulation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-variance-pilot-sizes-the-seed-budget-for-multi-agent-simulation"
+   ],
+   "text": "A multi-agent simulation publishes a distribution, and its run count is sized from a variance pilot rather than chosen by gut.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states exactly that a multi-agent simulation publishes a distribution and sizes run count from a variance pilot, not gut."
+  },
+  "multi-agent-specialization": {
+   "evidence_quote": "specialized agents, redundancy, coordination, and autonomy give coverage single-model approaches lack",
+   "generated_at": "2027-01-01T05:48:58-05:00",
+   "input_hash": "fab99e5e6364a55c",
+   "model": "inkling-2-mini",
+   "name": "multi-agent specialization",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-semantic-gap-in-data-quality-why-your-monitoring-is-lying-to-you"
+   ],
+   "text": "Multi-agent specialization is a pattern in which specialized agents, redundancy, coordination, and autonomy give coverage that single-model approaches lack.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says specialized agents, redundancy, coordination, and autonomy give coverage single-model approaches lack."
   },
   "multi-agent-systems": {
    "evidence_quote": "multi-agent systems can solve problems that are difficult or impossible for an individual agent or a monolithic system",
@@ -102025,6 +102878,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages describe isolated agents joined by bounded relays, used when context pollution, parallelization, or specialization binds."
+  },
+  "multi-agent-systems-execute-arbitrary-malicious-code": {
+   "evidence_quote": "shows multi-agent systems can be induced to execute arbitrary malicious code through cross-agent execution paths",
+   "generated_at": "2027-01-01T05:48:58-05:00",
+   "input_hash": "0b340fe45708e08e",
+   "model": "inkling-2-mini",
+   "name": "Multi-Agent Systems Execute Arbitrary Malicious Code",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-coverage-illusion-why-red-team-metrics-don-t-measure-what-you-think"
+   ],
+   "text": "A 2025 paper by Triedman et al. showing that multi-agent systems can be induced to execute arbitrary malicious code through cross-agent execution paths.",
+   "type": "Paper",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies Triedman et al. (2025) paper showing multi-agent systems can be induced to execute arbitrary malicious code via cross-agent execution paths."
   },
   "multi-agent-traces": {
    "evidence_quote": "Contribution attribution turns multi-agent traces into a ledger of who did the work",
@@ -102070,6 +102938,50 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "multi-algorithm-confirmation": {
+   "generated_at": "2027-01-01T05:48:58-05:00",
+   "input_hash": "628a299ba0f3f136",
+   "model": "inkling-2-mini",
+   "name": "multi-algorithm confirmation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "multi-approve": {
+   "evidence_quote": "a maker-checker invariant for the Multi-approve rung",
+   "generated_at": "2027-01-01T05:49:12-05:00",
+   "input_hash": "d259d4b532245b36",
+   "model": "inkling-2-mini",
+   "name": "Multi-approve",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base"
+   ],
+   "text": "Multi-approve is the top rung in a ladder that routes agent actions by consequence, with a maker-checker invariant.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states a four-rung ladder routing agent actions by consequence, with multi-approve as the top rung and a maker-checker invariant."
+  },
+  "multi-armed-bandit": {
+   "evidence_quote": "The authors identify harness evolution as a multi-armed bandit over harnesses",
+   "generated_at": "2027-01-01T05:49:12-05:00",
+   "input_hash": "cba784e0eb2ee579",
+   "model": "inkling-2-mini",
+   "name": "multi-armed bandit",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-rethinking-harness-evolution-why-test-time-scaling-still-beats-automatic-harness-design"
+   ],
+   "text": "A multi-armed bandit is the framing used for harness evolution: trying K harness configurations and reporting the best is essentially running a bandit that allocates the same compute to direct parallel sampling.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies harness evolution as a multi-armed bandit over harnesses, with K configs and best-reported compute equivalent to direct parallel sampling."
+  },
   "multi-axis-rubric": {
    "evidence_quote": "Live production evals score the multi-axis rubric that a frozen canary is blind to: groundedness, refusal calibration, tool-call accuracy, trajectory efficiency, format compliance, safety, and tone",
    "generated_at": "2026-12-29T14:46:16-05:00",
@@ -102085,6 +102997,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages describe it as a rubric with multiple dimensions used to judge outputs/evals, matching the definition."
+  },
+  "multi-hop-evaluation": {
+   "evidence_quote": "Multi-hop evaluation on HotpotQA and MuSiQue.",
+   "generated_at": "2027-01-01T05:49:12-05:00",
+   "input_hash": "7e37da3621126073",
+   "model": "inkling-2-mini",
+   "name": "Multi-hop evaluation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context-5cbdba"
+   ],
+   "text": "Multi-hop evaluation is an evaluation on HotpotQA and MuSiQue, using 500 questions from each with Flan-T5-Large, where an answer is unsupported when no retrieved passage entails it under DeBERTa-large-MNLI.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes the evaluation on HotpotQA and MuSiQue, 500 questions each with Flan-T5-Large, unsupported when no retrieved passage entails the answer under DeBERTa-large-MNLI."
   },
   "multi-hop-gold-labels": {
    "evidence_quote": "human-built multi-hop gold labels",
@@ -102117,6 +103044,20 @@
    "type": "Dataset",
    "verdict": "unsupported",
    "verifier_reason": "Passages show Multi-Hop QA as one evaluation domain with a +2.8 point result, but do not say the dataset is used to evaluate across mathematical reasoning, multi-hop QA, and function calling."
+  },
+  "multi-hop-qa-benchmarks": {
+   "generated_at": "2027-01-01T05:49:12-05:00",
+   "input_hash": "60f7a9d833eff3f4",
+   "model": "inkling-2-mini",
+   "name": "multi-hop QA benchmarks",
+   "prompt_version": "d4",
+   "source_notes": [
+    "provenance-aware-graph-promotion-closes-the-connectivity-support-gap"
+   ],
+   "text": "",
+   "type": "Dataset",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "multi-hop-rag": {
    "generated_at": "2026-12-29T14:46:16-05:00",
@@ -102223,6 +103164,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "multi-judge-panels": {
+   "evidence_quote": "Position debiasing and human-anchored calibration turn multi-judge panels into measurements",
+   "generated_at": "2027-01-01T05:49:35-05:00",
+   "input_hash": "c8f82c75132c5d20",
+   "model": "inkling-2-mini",
+   "name": "Multi-judge panels",
+   "prompt_version": "d4",
+   "source_notes": [
+    "position-debiasing-and-human-anchored-calibration-turn-multi-judge-panels-into"
+   ],
+   "text": "Multi-judge panels are judge setups that, with position debiasing and human-anchored calibration, become measurements.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states that position debiasing and human-anchored calibration turn multi-judge panels into measurements."
+  },
   "multi-judge-review": {
    "evidence_quote": "Run flagged prompts and checkpoints through multi-judge or human review rather than gating on one number.",
    "generated_at": "2026-12-09T00:28:32-05:00",
@@ -102283,6 +103239,35 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage directly describes it as detecting frontier-model misalignment across training, evaluation, and deployment."
+  },
+  "multi-llm-systems": {
+   "evidence_quote": "interacting multi-LLM systems converge semantically over 200 to 1,000 rounds despite apparent lexical variation",
+   "generated_at": "2027-01-01T05:49:35-05:00",
+   "input_hash": "007673477da021ab",
+   "model": "inkling-2-mini",
+   "name": "multi-LLM systems",
+   "prompt_version": "d4",
+   "source_notes": [
+    "early-diversity-monitoring-trips-before-aggregates-move-but-restoration-cannot-be-relied"
+   ],
+   "text": "Interacting multi-LLM systems are systems whose outputs converge semantically over 200 to 1,000 rounds despite apparent lexical variation, across model families and without retraining.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states interacting multi-LLM systems converge semantically over 200-1,000 rounds despite lexical variation, across families and without retraining."
+  },
+  "multi-llm-systems-exhibit-robust-semantic-collapse": {
+   "generated_at": "2027-01-01T05:49:35-05:00",
+   "input_hash": "085be177ee09d711",
+   "model": "inkling-2-mini",
+   "name": "Multi-LLM Systems Exhibit Robust Semantic Collapse",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-multi-llm-systems-exhibit-robust-semantic-collapse"
+   ],
+   "text": "",
+   "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "multi-metric-alerting": {
    "evidence_quote": "Multi-metric alerting across response quality, engagement proxies, and session length cuts false positives by roughly 40% versus any single signal.",
@@ -102375,6 +103360,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage describes final evaluation with independent rollouts across development and held-out seeds in a harness-search protocol."
+  },
+  "multi-round-debate": {
+   "evidence_quote": "Feed order in multi-round debate is a second-order lever, not a first-order fix.",
+   "generated_at": "2027-01-01T05:49:35-05:00",
+   "input_hash": "ba79f54e3f91f5d3",
+   "model": "inkling-2-mini",
+   "name": "multi-round debate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "position-bias-in-debate-appears-only-when-debaters-differ-in-temperature"
+   ],
+   "text": "Multi-round debate is a debate method in which prior-round responses are fed into later rounds; feed order is a second-order lever, negligible when debaters run at similar temperatures but significant when they differ.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes prior-round responses fed into later rounds and feed order as a second-order lever, negligible at similar temperatures, significant when dissimilar."
   },
   "multi-scale-differencing": {
    "evidence_quote": "multi-scale differencing that separates abrupt adjacent-step transitions from cumulative drift",
@@ -123572,24 +124572,24 @@
    "verifier_reason": "Passages state ROC analysis analyzes thresholds against historical user-impacting events, trading false positives against false negatives and favoring low false-negative rates."
   },
   "roc-auc": {
-   "evidence_quote": "ROC-AUC is robust to class imbalance",
-   "generated_at": "2026-12-28T02:42:34-05:00",
-   "input_hash": "f781d86f27ddc325",
+   "evidence_quote": "ROC-AUC is robust to class imbalance and doesn't require picking a threshold",
+   "generated_at": "2027-01-01T05:43:14-05:00",
+   "input_hash": "5af45067dea22572",
    "model": "inkling-2-mini",
    "name": "ROC-AUC",
    "prompt_version": "d4",
    "source_notes": [
     "aggregate-checkpoint-metrics-hide-localized-reward-hacking",
     "measure-monitor-evasion-on-a-held-out-monitor-not-the-proxy",
+    "model-based-domain-classifier-drift-detection-is-the-strongest-default-for-embedding",
+    "notes-on-5-methods-to-detect-drift-in-ml-embeddings",
     "notes-on-screwtape-adversarial-transcript-editing-for-monitor-red-teaming",
-    "notes-on-task-specific-llm-evals-that-do-don-t-work",
-    "notes-on-when-rlhf-fails-a-mechanistic-taxonomy-of-reward-hacking-collapse-and-judge-disagreement",
-    "per-call-judges-need-risk-calibrated-guardrails-not-just-cheap-evals"
+    "notes-on-task-specific-llm-evals-that-do-don-t-work"
    ],
-   "text": "ROC-AUC is a metric for ranking quality that is robust to class imbalance and does not require picking a threshold.",
+   "text": "ROC-AUC is a metric used to score ranking quality and classifier performance; it is robust to class imbalance, does not require picking a threshold, and values above 0.5 beat random.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages state ROC-AUC is robust to class imbalance, does not require picking a threshold, and ranks across thresholds."
+   "verifier_reason": "Passages describe ROC-AUC as a scoring metric for ranking/classifier performance, robust to class imbalance, threshold-free, with >0.5 beating random."
   },
   "rogan-gladen-correction": {
    "evidence_quote": "plug them into a Rogan-Gladen correction",
@@ -134234,6 +135234,22 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage states statistical-process-control alerting instead of simple thresholds; definition matches."
+  },
+  "statistical-tests": {
+   "evidence_quote": "references of 1000 observations or fewer get statistical tests (KS, chi-squared, Z-score) with a p <= 0.05 cutoff at 0.95 confidence",
+   "generated_at": "2027-01-01T05:43:38-05:00",
+   "input_hash": "c188671764385b4b",
+   "model": "inkling-2-mini",
+   "name": "statistical tests",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-5-methods-to-detect-drift-in-ml-embeddings",
+    "reference-dataset-size-sets-the-drift-metric-and-the-threshold"
+   ],
+   "text": "Statistical tests are a drift-detection approach for small samples, comparing measured distance, ROC AUC or MMD against reference values at a percentile rather than raw thresholds.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages state statistical testing applies to small samples, comparing distance/ROC AUC/MMD to reference percentiles rather than raw thresholds."
   },
   "statistical-trial": {
    "evidence_quote": "A statistical trial is a deliberate independent observation; a retry is an operational attempt to complete one.",
@@ -148802,5 +149818,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2027-01-01T04:49:47-05:00"
+ "updated_at": "2027-01-01T05:49:52-05:00"
 }

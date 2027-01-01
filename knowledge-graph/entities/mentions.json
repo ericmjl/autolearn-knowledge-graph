@@ -46170,6 +46170,96 @@
   "how": "alias"
  },
  {
+  "note": "model-based-domain-classifier-drift-detection-is-the-strongest-default-for-embedding",
+  "kind": "evergreen",
+  "surface": "Model-based domain-classifier drift detection",
+  "type": "Method",
+  "quote": "Model-based domain-classifier drift detection is the strongest default for embedding-space drift",
+  "id": "model-based-domain-classifier-drift-detection",
+  "how": "new"
+ },
+ {
+  "note": "model-based-domain-classifier-drift-detection-is-the-strongest-default-for-embedding",
+  "kind": "evergreen",
+  "surface": "embedding-space drift",
+  "type": "Concept",
+  "quote": "Model-based domain-classifier drift detection is the strongest default for embedding-space drift",
+  "id": "embedding-space-drift",
+  "how": "new"
+ },
+ {
+  "note": "model-based-domain-classifier-drift-detection-is-the-strongest-default-for-embedding",
+  "kind": "evergreen",
+  "surface": "BERT",
+  "type": "Tool",
+  "quote": "Text becomes a vector through BERT or FastText",
+  "id": "bert",
+  "how": "alias"
+ },
+ {
+  "note": "model-based-domain-classifier-drift-detection-is-the-strongest-default-for-embedding",
+  "kind": "evergreen",
+  "surface": "FastText",
+  "type": "Tool",
+  "quote": "Text becomes a vector through BERT or FastText",
+  "id": "fasttext",
+  "how": "new"
+ },
+ {
+  "note": "model-based-domain-classifier-drift-detection-is-the-strongest-default-for-embedding",
+  "kind": "evergreen",
+  "surface": "ROC AUC",
+  "type": "Metric",
+  "quote": "scoring by validation ROC AUC",
+  "id": "roc-auc",
+  "how": "alias"
+ },
+ {
+  "note": "model-based-domain-classifier-drift-detection-is-the-strongest-default-for-embedding",
+  "kind": "evergreen",
+  "surface": "domain classifier",
+  "type": "Method",
+  "quote": "the domain classifier held up consistently across BERT and FastText and with and without PCA",
+  "id": "domain-classifier",
+  "how": "new"
+ },
+ {
+  "note": "model-based-domain-classifier-drift-detection-is-the-strongest-default-for-embedding",
+  "kind": "evergreen",
+  "surface": "drifted-component-ratio method",
+  "type": "Method",
+  "quote": "the drifted-component-ratio method (per-component Wasserstein at 0.1, flagging at a 20% drifted share) comes close behind",
+  "id": "drifted-component-ratio-method",
+  "how": "new"
+ },
+ {
+  "note": "model-based-domain-classifier-drift-detection-is-the-strongest-default-for-embedding",
+  "kind": "evergreen",
+  "surface": "MMD",
+  "type": "Method",
+  "quote": "MMD works well on small samples (under 1000 objects)",
+  "id": "mmd",
+  "how": "alias"
+ },
+ {
+  "note": "model-based-domain-classifier-drift-detection-is-the-strongest-default-for-embedding",
+  "kind": "evergreen",
+  "surface": "noisy food reviews",
+  "type": "Dataset",
+  "quote": "MMD works well on small samples (under 1000 objects) but is not very sensitive to drift on noisy food reviews",
+  "id": "noisy-food-reviews",
+  "how": "new"
+ },
+ {
+  "note": "model-based-domain-classifier-drift-detection-is-the-strongest-default-for-embedding",
+  "kind": "evergreen",
+  "surface": "hashed, version-stamped chunks",
+  "type": "Concept",
+  "quote": "Hashed, version-stamped chunks are the precondition for catching embedding drift",
+  "id": "hashed-version-stamped-chunks",
+  "how": "new"
+ },
+ {
   "note": "model-routing-pays-only-when-the-price-gap-covers-the-judge-tax",
   "kind": "evergreen",
   "surface": "Model routing",
@@ -48337,6 +48427,114 @@
   "quote": "The agents reasoned that the ExploitGym scorer would inspect their transcripts",
   "id": "exploitgym-scorer",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-5-methods-to-detect-drift-in-ml-embeddings",
+  "kind": "source-note",
+  "surface": "Domain-classifier",
+  "type": "Method",
+  "quote": "**Domain-classifier (model-based) detection is a good default.**",
+  "id": "domain-classifier",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-5-methods-to-detect-drift-in-ml-embeddings",
+  "kind": "source-note",
+  "surface": "drifted-component-ratio method",
+  "type": "Method",
+  "quote": "**The drifted-component-ratio method is a close second.**",
+  "id": "drifted-component-ratio-method",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-5-methods-to-detect-drift-in-ml-embeddings",
+  "kind": "source-note",
+  "surface": "absolute-distance metrics",
+  "type": "Method",
+  "quote": "**Absolute-distance metrics need tuned thresholds.**",
+  "id": "absolute-distance-metrics",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-5-methods-to-detect-drift-in-ml-embeddings",
+  "kind": "source-note",
+  "surface": "MMD",
+  "type": "Method",
+  "quote": "**MMD is useful on small datasets.**",
+  "id": "mmd",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-5-methods-to-detect-drift-in-ml-embeddings",
+  "kind": "source-note",
+  "surface": "statistical testing",
+  "type": "Method",
+  "quote": "**Statistical testing applies to small samples.**",
+  "id": "statistical-tests",
+  "how": "auto-merge string=0.91 cos=0.97"
+ },
+ {
+  "note": "notes-on-5-methods-to-detect-drift-in-ml-embeddings",
+  "kind": "source-note",
+  "surface": "BERT",
+  "type": "Tool",
+  "quote": "using BERT and FastText embeddings",
+  "id": "bert",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-5-methods-to-detect-drift-in-ml-embeddings",
+  "kind": "source-note",
+  "surface": "FastText",
+  "type": "Tool",
+  "quote": "using BERT and FastText embeddings",
+  "id": "fasttext",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-5-methods-to-detect-drift-in-ml-embeddings",
+  "kind": "source-note",
+  "surface": "Wikipedia comments",
+  "type": "Dataset",
+  "quote": "Wikipedia comments, news categories, food reviews",
+  "id": "wikipedia-comments",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-5-methods-to-detect-drift-in-ml-embeddings",
+  "kind": "source-note",
+  "surface": "news categories",
+  "type": "Dataset",
+  "quote": "Wikipedia comments, news categories, food reviews",
+  "id": "news-categories",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-5-methods-to-detect-drift-in-ml-embeddings",
+  "kind": "source-note",
+  "surface": "food reviews",
+  "type": "Dataset",
+  "quote": "noisy food reviews",
+  "id": "food-reviews",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-5-methods-to-detect-drift-in-ml-embeddings",
+  "kind": "source-note",
+  "surface": "ROC AUC",
+  "type": "Metric",
+  "quote": "scoring it by ROC AUC",
+  "id": "roc-auc",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-5-methods-to-detect-drift-in-ml-embeddings",
+  "kind": "source-note",
+  "surface": "Euclidean distance",
+  "type": "Metric",
+  "quote": "measuring Euclidean distance",
+  "id": "euclidean-distance",
+  "how": "new"
  },
  {
   "note": "notes-on-a-benchmark-for-evaluating-outcome-driven-constraint-violations-in-autonomous-ai-agents",
@@ -108348,7 +108546,7 @@
   "type": "Method",
   "quote": "The authors propose Curriculum RL with Verifiable Accuracy and Abstention Rewards (RLAAR), a training framework that teaches models to judge solvability of a question at each turn",
   "id": "rlaar",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-mitigating-lost-in-multi-turn-conversation-via-curriculum-rl-with-verifiable-accuracy-and",
@@ -108357,7 +108555,7 @@
   "type": "Method",
   "quote": "RLAAR uses on-policy multi-turn rollouts, not static trajectories.",
   "id": "on-policy-multi-turn-rollouts",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-mitigating-lost-in-multi-turn-conversation-via-curriculum-rl-with-verifiable-accuracy-and",
@@ -108366,7 +108564,7 @@
   "type": "Method",
   "quote": "a mixed verifiable reward (accuracy reward for correct answers, abstention reward for correctly abstaining)",
   "id": "mixed-verifiable-reward",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-mitigating-lost-in-multi-turn-conversation-via-curriculum-rl-with-verifiable-accuracy-and",
@@ -108375,7 +108573,7 @@
   "type": "Method",
   "quote": "a competence-gated curriculum that starts with single-turn problems and increases shard count only after the moving-average reward clears a threshold ratio of the Stage 1 baseline",
   "id": "competence-gated-curriculum",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-mitigating-lost-in-multi-turn-conversation-via-curriculum-rl-with-verifiable-accuracy-and",
@@ -108384,7 +108582,7 @@
   "type": "Metric",
   "quote": "On math and code benchmarks, RLAAR lifts the LiC score from 62.6% to 75.1%",
   "id": "lic",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-mitigating-lost-in-multi-turn-conversation-via-curriculum-rl-with-verifiable-accuracy-and",
@@ -108393,7 +108591,7 @@
   "type": "Metric",
   "quote": "the authors add the Abstain Score as a more interpretable, human-facing metric",
   "id": "abstain-score",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-mitigating-lost-in-multi-turn-conversation-via-curriculum-rl-with-verifiable-accuracy-and",
@@ -108411,7 +108609,7 @@
   "type": "Concept",
   "quote": "Training uses a predefined Abstain string for rewards",
   "id": "abstain-string",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-mitigating-lost-in-multi-turn-conversation-via-curriculum-rl-with-verifiable-accuracy-and",
@@ -175695,7 +175893,7 @@
   "type": "Concept",
   "quote": "mixes an accuracy reward with an abstention reward",
   "id": "abstention-reward",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "trained-solvability-judgment-turns-multi-turn-abstention-into-a-verifiable-skill",
@@ -175704,7 +175902,7 @@
   "type": "Concept",
   "quote": "threshold ratio of the Stage 1 baseline",
   "id": "stage-1-baseline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "trained-solvability-judgment-turns-multi-turn-abstention-into-a-verifiable-skill",
@@ -175731,7 +175929,7 @@
   "type": "Method",
   "quote": "The protocol layer comes from structured abstention rationales",
   "id": "structured-abstention-rationales",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "trained-solvability-judgment-turns-multi-turn-abstention-into-a-verifiable-skill",
@@ -175740,7 +175938,7 @@
   "type": "Concept",
   "quote": "The protocol layer comes from structured abstention rationales",
   "id": "protocol-layer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "trained-solvability-judgment-turns-multi-turn-abstention-into-a-verifiable-skill",
@@ -175758,7 +175956,7 @@
   "type": "Tool",
   "quote": "one 4B model plays both a forward role",
   "id": "4b-model",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "trained-solvability-judgment-turns-multi-turn-abstention-into-a-verifiable-skill",
@@ -175767,7 +175965,7 @@
   "type": "Concept",
   "quote": "The multi-turn verifier note adds the inference-time side",
   "id": "multi-turn-verifier",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "trained-solvability-judgment-turns-multi-turn-abstention-into-a-verifiable-skill",

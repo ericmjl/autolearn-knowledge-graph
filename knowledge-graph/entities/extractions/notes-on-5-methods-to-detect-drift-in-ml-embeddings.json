@@ -1,0 +1,177 @@
+{
+ "note": "notes-on-5-methods-to-detect-drift-in-ml-embeddings",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "610b896399ac0464",
+ "extracted_at": "2027-01-01T05:09:17-05:00",
+ "prompt_tokens": 1652,
+ "completion_tokens": 4446,
+ "reasoning_tokens": 3214,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 76.9,
+ "completion_tokens_all": 4446,
+ "entities": [
+  {
+   "name": "Domain-classifier",
+   "type": "Method",
+   "quote": "**Domain-classifier (model-based) detection is a good default.**"
+  },
+  {
+   "name": "drifted-component-ratio method",
+   "type": "Method",
+   "quote": "**The drifted-component-ratio method is a close second.**"
+  },
+  {
+   "name": "absolute-distance metrics",
+   "type": "Method",
+   "quote": "**Absolute-distance metrics need tuned thresholds.**"
+  },
+  {
+   "name": "MMD",
+   "type": "Method",
+   "quote": "**MMD is useful on small datasets.**"
+  },
+  {
+   "name": "statistical testing",
+   "type": "Method",
+   "quote": "**Statistical testing applies to small samples.**"
+  },
+  {
+   "name": "BERT",
+   "type": "Tool",
+   "quote": "using BERT and FastText embeddings"
+  },
+  {
+   "name": "FastText",
+   "type": "Tool",
+   "quote": "using BERT and FastText embeddings"
+  },
+  {
+   "name": "Wikipedia comments",
+   "type": "Dataset",
+   "quote": "Wikipedia comments, news categories, food reviews"
+  },
+  {
+   "name": "news categories",
+   "type": "Dataset",
+   "quote": "Wikipedia comments, news categories, food reviews"
+  },
+  {
+   "name": "food reviews",
+   "type": "Dataset",
+   "quote": "noisy food reviews"
+  },
+  {
+   "name": "ROC AUC",
+   "type": "Metric",
+   "quote": "scoring it by ROC AUC"
+  },
+  {
+   "name": "Euclidean distance",
+   "type": "Metric",
+   "quote": "measuring Euclidean distance"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Domain-classifier",
+   "relation": "improves_on",
+   "target": "drifted-component-ratio method",
+   "quote": "The domain-classifier (model-based, ROC AUC of a binary reference-vs-current classifier) gives the best consistent default; the drifted-component-ratio method is a close second",
+   "verifier": "supported",
+   "verifier_reason": "Quote says domain-classifier is best consistent default, ratio method close second."
+  },
+  {
+   "source": "MMD",
+   "relation": "evaluated_on",
+   "target": "food reviews",
+   "quote": "MMD measures mean-embedding distance in an RKHS; threshold directly for large datasets, or compare current values against reference percentiles (95%) for datasets under 1000 objects; it is not very sensitive to drift on noisy food reviews.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states MMD is not sensitive to drift on noisy food reviews."
+  },
+  {
+   "source": "Wikipedia comments",
+   "relation": "uses",
+   "target": "BERT",
+   "quote": "Wikipedia comments, news categories, food reviews, using BERT and FastText embeddings",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists Wikipedia comments among items using BERT and FastText embeddings.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "news categories",
+   "relation": "uses",
+   "target": "FastText",
+   "quote": "Wikipedia comments, news categories, food reviews, using BERT and FastText embeddings",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists news categories among items using BERT and FastText embeddings.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "food reviews",
+   "relation": "uses",
+   "target": "BERT",
+   "quote": "food reviews, using BERT and FastText embeddings",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists food reviews among items using BERT and FastText embeddings.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Domain-classifier",
+   "relation": "contrasts_with",
+   "target": "absolute-distance metrics",
+   "quote": "The domain-classifier (model-based, ROC AUC of a binary reference-vs-current classifier) gives the best consistent default; the drifted-component-ratio method is a close second; absolute-distance metrics (Euclidean, cosine) are useful for tracking drift size but need tuned thresholds",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts domain-classifier default with absolute-distance metrics needing thresholds."
+  },
+  {
+   "source": "absolute-distance metrics",
+   "relation": "contrasts_with",
+   "target": "MMD",
+   "quote": "absolute-distance metrics (Euclidean, cosine) are useful for tracking drift size but need tuned thresholds; MMD and the ratio method both miss drift on noisy food reviews",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts useful absolute-distance metrics with MMD missing drift."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 10
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Domain-classifier",
+   "relation": "uses",
+   "target": "ROC AUC",
+   "quote": "**Domain-classifier (model-based) detection is a good default.** Training a binary classifier to discriminate reference vs current embeddings and scoring it by ROC AUC",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says classifier is scored by ROC AUC, i.e. measured_by, not uses.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "absolute-distance metrics",
+   "relation": "measured_by",
+   "target": "Euclidean distance",
+   "quote": "**Absolute-distance metrics need tuned thresholds.** Averaging embeddings into one representative vector per dataset and measuring Euclidean distance (or cosine) tracks drift size",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says Euclidean distance is measured to track drift, not that metrics are measured_by it."
+  },
+  {
+   "source": "statistical testing",
+   "relation": "uses",
+   "target": "ROC AUC",
+   "quote": "**Statistical testing applies to small samples.** For smaller samples (e.g. below 1000), compare the measured distance/ROC AUC/MMD to reference values at a set percentile (95% default) rather than raw thresholds",
+   "verifier": "supported",
+   "verifier_reason": "Quote says compare measured distance/ROC AUC/MMD to reference values.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

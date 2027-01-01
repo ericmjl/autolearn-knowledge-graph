@@ -1,0 +1,133 @@
+{
+ "note": "model-based-domain-classifier-drift-detection-is-the-strongest-default-for-embedding",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "bcb50ce481959cd9",
+ "extracted_at": "2027-01-01T05:09:30-05:00",
+ "prompt_tokens": 1550,
+ "completion_tokens": 4460,
+ "reasoning_tokens": 3441,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 90.5,
+ "completion_tokens_all": 4460,
+ "entities": [
+  {
+   "name": "Model-based domain-classifier drift detection",
+   "type": "Method",
+   "quote": "Model-based domain-classifier drift detection is the strongest default for embedding-space drift"
+  },
+  {
+   "name": "embedding-space drift",
+   "type": "Concept",
+   "quote": "Model-based domain-classifier drift detection is the strongest default for embedding-space drift"
+  },
+  {
+   "name": "BERT",
+   "type": "Tool",
+   "quote": "Text becomes a vector through BERT or FastText"
+  },
+  {
+   "name": "FastText",
+   "type": "Tool",
+   "quote": "Text becomes a vector through BERT or FastText"
+  },
+  {
+   "name": "ROC AUC",
+   "type": "Metric",
+   "quote": "scoring by validation ROC AUC"
+  },
+  {
+   "name": "domain classifier",
+   "type": "Method",
+   "quote": "the domain classifier held up consistently across BERT and FastText and with and without PCA"
+  },
+  {
+   "name": "drifted-component-ratio method",
+   "type": "Method",
+   "quote": "the drifted-component-ratio method (per-component Wasserstein at 0.1, flagging at a 20% drifted share) comes close behind"
+  },
+  {
+   "name": "MMD",
+   "type": "Method",
+   "quote": "MMD works well on small samples (under 1000 objects)"
+  },
+  {
+   "name": "noisy food reviews",
+   "type": "Dataset",
+   "quote": "MMD works well on small samples (under 1000 objects) but is not very sensitive to drift on noisy food reviews"
+  },
+  {
+   "name": "hashed, version-stamped chunks",
+   "type": "Concept",
+   "quote": "Hashed, version-stamped chunks are the precondition for catching embedding drift"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Model-based domain-classifier drift detection",
+   "relation": "measured_by",
+   "target": "ROC AUC",
+   "quote": "Model-based domain-classifier drift detection is the strongest default for embedding-space drift. Text becomes a vector through BERT or FastText, and the detector trains a binary classifier that separates reference embeddings from current ones, scoring by validation ROC AUC",
+   "verifier": "supported",
+   "verifier_reason": "Quote says detector scores by validation ROC AUC."
+  },
+  {
+   "source": "Model-based domain-classifier drift detection",
+   "relation": "uses",
+   "target": "BERT",
+   "quote": "Model-based domain-classifier drift detection is the strongest default for embedding-space drift. Text becomes a vector through BERT or FastText, and the detector trains a binary classifier that separates reference embeddings from current ones, scoring by validation ROC AUC",
+   "verifier": "supported",
+   "verifier_reason": "Quote says text becomes a vector through BERT.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Model-based domain-classifier drift detection",
+   "relation": "uses",
+   "target": "FastText",
+   "quote": "Model-based domain-classifier drift detection is the strongest default for embedding-space drift. Text becomes a vector through BERT or FastText, and the detector trains a binary classifier that separates reference embeddings from current ones, scoring by validation ROC AUC",
+   "verifier": "supported",
+   "verifier_reason": "Quote says text becomes a vector through FastText.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "domain classifier",
+   "relation": "contrasts_with",
+   "target": "drifted-component-ratio method",
+   "quote": "the domain classifier held up consistently across BERT and FastText and with and without PCA, while the drifted-component-ratio method (per-component Wasserstein at 0.1, flagging at a 20% drifted share) comes close behind",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts domain classifier with drifted-component-ratio method."
+  },
+  {
+   "source": "MMD",
+   "relation": "evaluated_on",
+   "target": "noisy food reviews",
+   "quote": "MMD works well on small samples (under 1000 objects) but is not very sensitive to drift on noisy food reviews",
+   "verifier": "supported",
+   "verifier_reason": "Quote assesses MMD sensitivity on noisy food reviews."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "embedding-space drift",
+    "relation": "depends_on",
+    "target": "hashed, version-stamped chunks",
+    "quote": "Hashed, version-stamped chunks are the precondition for catching embedding drift"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

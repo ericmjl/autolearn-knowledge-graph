@@ -1,0 +1,54 @@
+{
+ "note": "model-based-domain-classifier-drift-detection-is-the-strongest-default-for-embedding",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1164,
+ "completion_tokens": 725,
+ "reasoning_tokens": 537,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.9,
+ "completion_tokens_all": 725,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Model-based domain-classifier drift detection",
+   "relation": "measured_by",
+   "target": "ROC AUC",
+   "verdict": "supported",
+   "reason": "Quote says detector scores by validation ROC AUC."
+  },
+  {
+   "id": 1,
+   "source": "Model-based domain-classifier drift detection",
+   "relation": "uses",
+   "target": "BERT",
+   "verdict": "supported",
+   "reason": "Quote says text becomes a vector through BERT."
+  },
+  {
+   "id": 2,
+   "source": "Model-based domain-classifier drift detection",
+   "relation": "uses",
+   "target": "FastText",
+   "verdict": "supported",
+   "reason": "Quote says text becomes a vector through FastText."
+  },
+  {
+   "id": 3,
+   "source": "domain classifier",
+   "relation": "contrasts_with",
+   "target": "drifted-component-ratio method",
+   "verdict": "supported",
+   "reason": "Quote contrasts domain classifier with drifted-component-ratio method."
+  },
+  {
+   "id": 4,
+   "source": "MMD",
+   "relation": "evaluated_on",
+   "target": "noisy food reviews",
+   "verdict": "supported",
+   "reason": "Quote assesses MMD sensitivity on noisy food reviews."
+  }
+ ]
+}
