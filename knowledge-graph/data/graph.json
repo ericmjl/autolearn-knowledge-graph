@@ -51670,6 +51670,58 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/model-based-domain-classifier-drift-detection-is-the-strongest-default-for-embedding.md"
+    },
+    {
+      "id": "raw-chapter-4-scaling-evals-with-slms",
+      "type": "RawArticle",
+      "label": "Chapter 4: Scaling Evals with SLMs",
+      "title": "Chapter 4: Scaling Evals with SLMs",
+      "url": "https://permi.tech/eval-engineering-book/scaling-evals-with-slms/",
+      "hash_sha256": "3ddae8ba88ce230f",
+      "fetched_at": "2027-01-01T11:01:28Z",
+      "fetch_status": "ok",
+      "domain": "permi.tech",
+      "path": "raw/chapter-4-scaling-evals-with-slms.md",
+      "created_at": "2027-01-01T11:08:43Z"
+    },
+    {
+      "id": "notes-on-chapter-4-scaling-evals-with-slms",
+      "type": "SourceNote",
+      "label": "Notes on: Chapter 4: Scaling Evals with SLMs",
+      "title": "Notes on: Chapter 4: Scaling Evals with SLMs",
+      "raw": "chapter-4-scaling-evals-with-slms",
+      "url": "https://permi.tech/eval-engineering-book/scaling-evals-with-slms/",
+      "created_at": "2027-01-01T11:02:16Z",
+      "updated_at": "2027-01-01T11:02:16Z",
+      "path": "source-notes/notes-on-chapter-4-scaling-evals-with-slms.md"
+    },
+    {
+      "id": "metric-degradation-triggers-fire-retraining-for-a-deployed-slm-judge",
+      "type": "EvergreenNote",
+      "label": "Metric-degradation triggers fire retraining for a deployed SLM judge",
+      "title": "Metric-degradation triggers fire retraining for a deployed SLM judge",
+      "slug": "metric-degradation-triggers-fire-retraining-for-a-deployed-slm-judge",
+      "inputs": [
+        "notes-on-chapter-4-scaling-evals-with-slms",
+        "shadow-mode-disagreements-and-f1-gaps-catch-slm-judge-drift"
+      ],
+      "provenance_urls": [
+        "https://permi.tech/eval-engineering-book/scaling-evals-with-slms/",
+        "https://www.splunk.com/en_us/blog/learn/build-slm-judge.html",
+        "https://www.splunk.com/en_us/blog/learn/llm-judges-vs-slm-judges.html",
+        "https://galileo.ai/blog/llm-evaluation-step-by-step-guide",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502",
+        "https://galileo.ai/blog/multi-agent-ai-system-failure-recovery",
+        "https://en.wikipedia.org/wiki/Test",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2027-01-01T11:07:24Z",
+      "updated_at": "2027-01-01T11:07:24Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/metric-degradation-triggers-fire-retraining-for-a-deployed-slm-judge.md"
     }
   ],
   "edges": [
@@ -80430,6 +80482,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-chapter-4-scaling-evals-with-slms",
+      "target": "raw-chapter-4-scaling-evals-with-slms"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-characterizing-and-detecting-unfaithful-work-reports-by-coding-agents",
       "target": "raw-characterizing-and-detecting-unfaithful-work-reports-by-coding-agents"
     },
@@ -90954,6 +91011,16 @@
       "type": "SYNTHESIZES",
       "source": "meta-evaluation-on-the-evaluator-keeps-automated-judges-honest",
       "target": "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "metric-degradation-triggers-fire-retraining-for-a-deployed-slm-judge",
+      "target": "notes-on-chapter-4-scaling-evals-with-slms"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "metric-degradation-triggers-fire-retraining-for-a-deployed-slm-judge",
+      "target": "shadow-mode-disagreements-and-f1-gaps-catch-slm-judge-drift"
     },
     {
       "type": "SYNTHESIZES",

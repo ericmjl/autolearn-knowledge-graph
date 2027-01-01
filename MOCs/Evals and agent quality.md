@@ -445,6 +445,7 @@
 - [[notes-on-llm-as-a-judge-still-drifts-calibrating-automated-rag-evaluation|LLM-as-a-Judge Still Drifts: Calibrating Automated RAG Evaluation]]
 - [[notes-on-regression-testing-for-ai-agents-a-practical-guide|Regression Testing for AI Agents: A Practical Guide]]
 - [[notes-on-mitigating-lost-in-multi-turn-conversation-via-curriculum-rl-with-verifiable-accuracy-and|Mitigating Lost in Multi-turn Conversation via Curriculum RL with Verifiable Accuracy and Abstention Rewards]]
+- [[notes-on-chapter-4-scaling-evals-with-slms|Chapter 4: Scaling Evals with SLMs]]
 
 ## Notes
 
@@ -922,6 +923,7 @@
 - [[absence-proofs-need-a-verified-hash-chain-and-measured-witness-coverage|Absence proofs need a verified hash chain and measured witness coverage]]
 - [[sentence-level-grounding-judges-recalibrate-on-evidence-with-a-stratified-golden-set|Sentence-level grounding judges recalibrate on evidence with a stratified golden set]]
 - [[trained-solvability-judgment-turns-multi-turn-abstention-into-a-verifiable-skill|Trained solvability judgment turns multi-turn abstention into a verifiable skill]]
+- [[metric-degradation-triggers-fire-retraining-for-a-deployed-slm-judge|Metric-degradation triggers fire retraining for a deployed SLM judge]]
 
 ## Open questions
 
