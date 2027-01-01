@@ -51903,6 +51903,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/two-tier-rotation-not-the-detection-layer-keeps-a-private-benchmark-s-scores-honest.md"
+    },
+    {
+      "id": "raw-the-judge-can-debias-itself-awareness-and-self-debiasing-for-reliable-llm-as-a-judge",
+      "type": "RawArticle",
+      "label": "The Judge Can Debias Itself: Awareness and Self-Debiasing for Reliable LLM-as-a-Judge",
+      "title": "The Judge Can Debias Itself: Awareness and Self-Debiasing for Reliable LLM-as-a-Judge",
+      "url": "https://arxiv.org/abs/2610.24320",
+      "hash_sha256": "1c0df18fbfaae4e1",
+      "fetched_at": "2027-01-01T15:02:48Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/the-judge-can-debias-itself-awareness-and-self-debiasing-for-reliable-llm-as-a-judge.md",
+      "created_at": "2027-01-01T15:09:32Z"
+    },
+    {
+      "id": "notes-on-the-judge-can-debias-itself-awareness-and-self-debiasing-for-reliable-llm-as-a-judge",
+      "type": "SourceNote",
+      "label": "Notes on: The Judge Can Debias Itself: Awareness and Self-Debiasing for Reliable LLM-as-a-Judge",
+      "title": "Notes on: The Judge Can Debias Itself: Awareness and Self-Debiasing for Reliable LLM-as-a-Judge",
+      "raw": "the-judge-can-debias-itself-awareness-and-self-debiasing-for-reliable-llm-as-a-judge",
+      "url": "https://arxiv.org/abs/2610.24320",
+      "created_at": "2027-01-01T15:03:29Z",
+      "updated_at": "2027-01-01T15:03:29Z",
+      "path": "source-notes/notes-on-the-judge-can-debias-itself-awareness-and-self-debiasing-for-reliable-llm-as-a-judge.md"
+    },
+    {
+      "id": "prompting-the-judge-to-reason-about-bias-closes-the-channels-error-rate-calibration",
+      "type": "EvergreenNote",
+      "label": "Prompting the judge to reason about bias closes the channels error-rate calibration leaves open",
+      "title": "Prompting the judge to reason about bias closes the channels error-rate calibration leaves open",
+      "slug": "prompting-the-judge-to-reason-about-bias-closes-the-channels-error-rate-calibration",
+      "inputs": [
+        "notes-on-the-judge-can-debias-itself-awareness-and-self-debiasing-for-reliable-llm-as-a-judge",
+        "statistical-calibration-corrects-error-rate-bias-but-not-authorship-bias"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/abs/2610.24320",
+        "https://arxiv.org/html/2511.21140",
+        "https://aclanthology.org/2026.findings-emnlp.1571/",
+        "https://aws.amazon.com/blogs/machine-learning/detect-hallucinations-for-rag-based-systems/",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2027-01-01T15:08:21Z",
+      "updated_at": "2027-01-01T15:08:21Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/prompting-the-judge-to-reason-about-bias-closes-the-channels-error-rate-calibration.md"
     }
   ],
   "edges": [
@@ -79797,6 +79846,69 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-harness-delta-attribution-dissecting-gains-from-harness-evolution",
+      "target": "held-out-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-interpretability-probes",
+      "target": "held-out-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-private-benchmark-contamination-rotation-and-holdout-hygiene-for-ai-labs",
+      "target": "held-out-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-private-benchmark-contamination-rotation-and-holdout-hygiene-for-ai-labs",
+      "target": "overfitting",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-held-out-partition-inside-the-benchmark-hides-harness-overfitting",
+      "target": "held-out-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "deepmind-s-probe-cascade-routes-8-of-traffic-to-the-llm-judge",
+      "target": "held-out-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "held-out-cases-are-finite-inventory-never-a-renewable-service",
+      "target": "held-out-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "held-out-evaluation-gates-harness-evolution-layered-checks-only-guide-it",
+      "target": "held-out-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "product-specific-evals-beat-generic-benchmarks",
+      "target": "held-out-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -83755,6 +83867,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product",
       "target": "raw-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-the-judge-can-debias-itself-awareness-and-self-debiasing-for-reliable-llm-as-a-judge",
+      "target": "raw-the-judge-can-debias-itself-awareness-and-self-debiasing-for-reliable-llm-as-a-judge"
     },
     {
       "type": "SUMMARIZES",
@@ -92519,6 +92636,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "prompting-the-judge-to-reason-about-bias-closes-the-channels-error-rate-calibration",
+      "target": "notes-on-the-judge-can-debias-itself-awareness-and-self-debiasing-for-reliable-llm-as-a-judge"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "prompting-the-judge-to-reason-about-bias-closes-the-channels-error-rate-calibration",
+      "target": "statistical-calibration-corrects-error-rate-bias-but-not-authorship-bias"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "protect-governance-rules-as-state-the-compactor-cannot-read",
       "target": "notes-on-context-compaction-in-llm-agents-part-4-theory-and-safety-nazmi"
     },
@@ -96083,69 +96210,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-harness-delta-attribution-dissecting-gains-from-harness-evolution",
-      "target": "held-out-evaluation",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-interpretability-probes",
-      "target": "held-out-evaluation",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-private-benchmark-contamination-rotation-and-holdout-hygiene-for-ai-labs",
-      "target": "held-out-evaluation",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-private-benchmark-contamination-rotation-and-holdout-hygiene-for-ai-labs",
-      "target": "overfitting",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-held-out-partition-inside-the-benchmark-hides-harness-overfitting",
-      "target": "held-out-evaluation",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "deepmind-s-probe-cascade-routes-8-of-traffic-to-the-llm-judge",
-      "target": "held-out-evaluation",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "held-out-cases-are-finite-inventory-never-a-renewable-service",
-      "target": "held-out-evaluation",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "held-out-evaluation-gates-harness-evolution-layered-checks-only-guide-it",
-      "target": "held-out-evaluation",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "product-specific-evals-beat-generic-benchmarks",
-      "target": "held-out-evaluation",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }
