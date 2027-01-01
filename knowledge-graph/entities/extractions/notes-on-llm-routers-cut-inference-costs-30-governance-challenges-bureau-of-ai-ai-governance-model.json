@@ -1,0 +1,131 @@
+{
+ "note": "notes-on-llm-routers-cut-inference-costs-30-governance-challenges-bureau-of-ai-ai-governance-model",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "adfdad3c2d5a9720",
+ "extracted_at": "2026-12-31T18:12:22-05:00",
+ "prompt_tokens": 1720,
+ "completion_tokens": 6286,
+ "reasoning_tokens": 5301,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 333.0,
+ "completion_tokens_all": 18286,
+ "entities": [
+  {
+   "name": "LLM routers",
+   "type": "Method",
+   "quote": "LLM routers turn model selection into millions of dynamic routing choices daily"
+  },
+  {
+   "name": "one-application-one-model assumption",
+   "type": "Concept",
+   "quote": "a one-application-one-model governance assumption breaks"
+  },
+  {
+   "name": "Ramp Router",
+   "type": "Tool",
+   "quote": "Ramp Router cut their inference bill by about 30% while managing trillions of tokens monthly"
+  },
+  {
+   "name": "quality threshold",
+   "type": "Concept",
+   "quote": "directing each request to the least expensive model that meets a quality threshold"
+  },
+  {
+   "name": "LLM-as-a-judge",
+   "type": "Method",
+   "quote": "sending every response to an external LLM-as-a-judge"
+  },
+  {
+   "name": "purpose-built evaluators",
+   "type": "Method",
+   "quote": "purpose-built evaluators that run with low latency and no external API calls keep verification manageable"
+  },
+  {
+   "name": "task-specific quality thresholds",
+   "type": "Concept",
+   "quote": "Task-specific quality thresholds are policy controls"
+  },
+  {
+   "name": "precision",
+   "type": "Metric",
+   "quote": "A contract clause extraction task may require 95% precision while a chatbot greeting tolerates 80%"
+  },
+  {
+   "name": "AI Management System",
+   "type": "Concept",
+   "quote": "documented in the AI Management System with governance approval and version control"
+  },
+  {
+   "name": "MMLU",
+   "type": "Dataset",
+   "quote": "A model that scores well on MMLU may perform differently on a team's contract review prompts or support ticket classifications"
+  },
+  {
+   "name": "model-aware telemetry",
+   "type": "Concept",
+   "quote": "Model-aware telemetry is required on every request"
+  },
+  {
+   "name": "FinOps tools",
+   "type": "Tool",
+   "quote": "FinOps tools attribute tokens by team and product"
+  }
+ ],
+ "relations": [
+  {
+   "source": "LLM routers",
+   "relation": "contrasts_with",
+   "target": "one-application-one-model assumption",
+   "quote": "LLM routers turn model selection into millions of dynamic routing choices daily, and that a one-application-one-model governance assumption breaks",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts dynamic routing with the breaking one-application-one-model assumption."
+  },
+  {
+   "source": "Ramp Router",
+   "relation": "uses",
+   "target": "quality threshold",
+   "quote": "Ramp Router cut their inference bill by about 30% while managing trillions of tokens monthly, directing each request to the least expensive model that meets a quality threshold",
+   "verifier": "supported",
+   "verifier_reason": "Ramp Router directs requests to least expensive model meeting a quality threshold.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "LLM-as-a-judge",
+   "relation": "contrasts_with",
+   "target": "purpose-built evaluators",
+   "quote": "If verifying routed traffic requires sending every response to an external LLM-as-a-judge, the savings from routing can be offset by evaluation costs; purpose-built evaluators that run with low latency and no external API calls keep verification manageable",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets external LLM-as-a-judge against low-latency purpose-built evaluators."
+  },
+  {
+   "source": "task-specific quality thresholds",
+   "relation": "measured_by",
+   "target": "precision",
+   "quote": "Task-specific quality thresholds are policy controls. A contract clause extraction task may require 95% precision while a chatbot greeting tolerates 80%",
+   "verifier": "supported",
+   "verifier_reason": "Thresholds are expressed as precision requirements (95%, 80%)."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "task-specific quality thresholds",
+   "relation": "part_of",
+   "target": "AI Management System",
+   "quote": "Task-specific quality thresholds are policy controls. A contract clause extraction task may require 95% precision while a chatbot greeting tolerates 80%; these bars need to be explicit, measurable, and task-specific, documented in the AI Management System with governance approval and version control",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says thresholds are documented in the AI Management System, not that they are components of it."
+  }
+ ]
+}

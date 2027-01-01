@@ -1,0 +1,94 @@
+{
+ "note": "a-routing-audit-trail-records-model-rationale-and-measured-quality-against-a-task",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "275999a4db4dd794",
+ "extracted_at": "2026-12-31T18:12:20-05:00",
+ "prompt_tokens": 1653,
+ "completion_tokens": 5520,
+ "reasoning_tokens": 4908,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 330.6,
+ "completion_tokens_all": 17520,
+ "entities": [
+  {
+   "name": "routing audit trail",
+   "type": "Concept",
+   "quote": "A routing audit trail that records only the router's own decision is a claim, not evidence."
+  },
+  {
+   "name": "task-specific threshold",
+   "type": "Concept",
+   "quote": "the quality score against the task-specific threshold"
+  },
+  {
+   "name": "precision",
+   "type": "Metric",
+   "quote": "95% precision for contract clause extraction"
+  },
+  {
+   "name": "Bureau of AI",
+   "type": "Organization",
+   "quote": "The Bureau of AI source turns those gaps into five priorities."
+  },
+  {
+   "name": "MMLU",
+   "type": "Dataset",
+   "quote": "a model strong on MMLU may miss a contract-review bar"
+  },
+  {
+   "name": "continuous evaluation",
+   "type": "Method",
+   "quote": "Priority 3 runs continuous evaluation on production traffic"
+  },
+  {
+   "name": "evaluation trust tax",
+   "type": "Concept",
+   "quote": "tight price gaps let the evaluation trust tax eat routing savings"
+  },
+  {
+   "name": "drift detection",
+   "type": "Concept",
+   "quote": "baselines, regression tests, and drift detection must track which model served each request"
+  },
+  {
+   "name": "compliance ledger",
+   "type": "Concept",
+   "quote": "the trail is both the compliance ledger and the re-verification target"
+  },
+  {
+   "name": "black-box claim",
+   "type": "Concept",
+   "quote": "the trail itself re-verified as a black-box claim"
+  }
+ ],
+ "relations": [
+  {
+   "source": "task-specific threshold",
+   "relation": "measured_by",
+   "target": "precision",
+   "quote": "Priority 2 maps each AI use case to explicit, measurable, task-specific thresholds (95% precision for contract clause extraction, tolerating 80% for a chatbot greeting)",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives task-specific thresholds as precision percentages."
+  },
+  {
+   "source": "routing audit trail",
+   "relation": "depends_on",
+   "target": "task-specific threshold",
+   "quote": "A routing audit trail that records only the router's own decision is a claim, not evidence. Routing governance needs the trail to record which model served each request, why the router chose it, and the quality score against the task-specific threshold.",
+   "verifier": "supported",
+   "verifier_reason": "Trail is needed to record quality score against the threshold."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 2
+ },
+ "rejected_by_verifier": []
+}

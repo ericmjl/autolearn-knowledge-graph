@@ -1,0 +1,30 @@
+{
+ "note": "a-routing-audit-trail-records-model-rationale-and-measured-quality-against-a-task",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 945,
+ "completion_tokens": 656,
+ "reasoning_tokens": 574,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.2,
+ "completion_tokens_all": 656,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "task-specific threshold",
+   "relation": "measured_by",
+   "target": "precision",
+   "verdict": "supported",
+   "reason": "Quote gives task-specific thresholds as precision percentages."
+  },
+  {
+   "id": 1,
+   "source": "routing audit trail",
+   "relation": "depends_on",
+   "target": "task-specific threshold",
+   "verdict": "supported",
+   "reason": "Trail is needed to record quality score against the threshold."
+  }
+ ]
+}

@@ -71109,6 +71109,72 @@
    "type": "Tool",
    "aliases": [],
    "status": "auto"
+  },
+  "task-specific-threshold": {
+   "name": "task-specific threshold",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bureau-of-ai": {
+   "name": "Bureau of AI",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "compliance-ledger": {
+   "name": "compliance ledger",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "black-box-claim": {
+   "name": "black-box claim",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "one-application-one-model-assumption": {
+   "name": "one-application-one-model assumption",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "quality-threshold": {
+   "name": "quality threshold",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "purpose-built-evaluators": {
+   "name": "purpose-built evaluators",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "task-specific-quality-thresholds": {
+   "name": "task-specific quality thresholds",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ai-management-system": {
+   "name": "AI Management System",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "model-aware-telemetry": {
+   "name": "model-aware telemetry",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "finops-tools": {
+   "name": "FinOps tools",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -111224,6 +111290,66 @@
    "string": 0.811,
    "cosine": 0.926,
    "note": "intent-verification-on-each-delegation-hop-is-the-mitigation-floor-under-delegation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "task-specific threshold",
+   "b": "task-specific harness",
+   "b_id": "task-specific-harness",
+   "string": 0.818,
+   "cosine": 0.763,
+   "note": "a-routing-audit-trail-records-model-rationale-and-measured-quality-against-a-task",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "black-box claim",
+   "b": "black-box audit",
+   "b_id": "black-box-audit",
+   "string": 0.8,
+   "cosine": 0.839,
+   "note": "a-routing-audit-trail-records-model-rationale-and-measured-quality-against-a-task",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "quality threshold",
+   "b": "alert thresholds",
+   "b_id": "alert-thresholds",
+   "string": 0.812,
+   "cosine": 0.739,
+   "note": "notes-on-llm-routers-cut-inference-costs-30-governance-challenges-bureau-of-ai-ai-governance-model",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "purpose-built evaluators",
+   "b": "purpose-built small evaluator",
+   "b_id": "purpose-built-small-evaluator",
+   "string": 0.885,
+   "cosine": 0.917,
+   "note": "notes-on-llm-routers-cut-inference-costs-30-governance-challenges-bureau-of-ai-ai-governance-model",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "task-specific quality thresholds",
+   "b": "task-specific threshold",
+   "b_id": "task-specific-threshold",
+   "string": 0.852,
+   "cosine": 0.912,
+   "note": "notes-on-llm-routers-cut-inference-costs-30-governance-challenges-bureau-of-ai-ai-governance-model",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "AI Management System",
+   "b": "Active management",
+   "b_id": "active-management",
+   "string": 0.867,
+   "cosine": 0.745,
+   "note": "notes-on-llm-routers-cut-inference-costs-30-governance-challenges-bureau-of-ai-ai-governance-model",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

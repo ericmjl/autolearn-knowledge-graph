@@ -8255,6 +8255,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe models given a rubric that produce per-criterion verdicts with confidence scores and reasoning, and note overgenerosity toward similarly strong models."
   },
+  "ai-management-system": {
+   "evidence_quote": "documented in the AI Management System with governance approval and version control",
+   "generated_at": "2026-12-31T18:46:40-05:00",
+   "input_hash": "10af12963a06807f",
+   "model": "inkling-2-mini",
+   "name": "AI Management System",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-routers-cut-inference-costs-30-governance-challenges-bureau-of-ai-ai-governance-model"
+   ],
+   "text": "AI Management System is the place where task-specific quality thresholds are documented with governance approval and version control.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states task-specific quality thresholds are documented in the AI Management System with governance approval and version control."
+  },
   "ai-native-playbook": {
    "evidence_quote": "verification must become a layered system rather than one review at merge time",
    "generated_at": "2026-12-30T00:47:04-05:00",
@@ -18891,6 +18906,20 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe a black-box audit of the served backend/model on a self-sized budget as re-verification from outside."
   },
+  "black-box-claim": {
+   "generated_at": "2026-12-31T18:46:40-05:00",
+   "input_hash": "a2c871c50da16145",
+   "model": "inkling-2-mini",
+   "name": "black-box claim",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-routing-audit-trail-records-model-rationale-and-measured-quality-against-a-task"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "blackboard": {
    "evidence_quote": "A shared-state blackboard inherits one poisoned write globally rather than passing faults hop by hop.",
    "generated_at": "2026-12-30T08:46:06-05:00",
@@ -21232,6 +21261,20 @@
    "type": "Organization",
    "verdict": "not_a_definition",
    "verifier_reason": "Passage reports a specific port run, not what Bun is or does generally."
+  },
+  "bureau-of-ai": {
+   "generated_at": "2026-12-31T18:46:40-05:00",
+   "input_hash": "47c673100a63a590",
+   "model": "inkling-2-mini",
+   "name": "Bureau of AI",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-routing-audit-trail-records-model-rationale-and-measured-quality-against-a-task"
+   ],
+   "text": "",
+   "type": "Organization",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "burst-asymmetry": {
    "evidence_quote": "the first spawn of a brand-new template is a real ~3s cold boot",
@@ -31002,6 +31045,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes it as an email bulletin summarising prior-incident lessons added atop the urgent channel."
   },
+  "compliance-ledger": {
+   "evidence_quote": "the trail is both the compliance ledger and the re-verification target",
+   "generated_at": "2026-12-31T18:46:40-05:00",
+   "input_hash": "f7d2e0b3d033f15f",
+   "model": "inkling-2-mini",
+   "name": "compliance ledger",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-routing-audit-trail-records-model-rationale-and-measured-quality-against-a-task"
+   ],
+   "text": "A compliance ledger is the trail that records model identity and rationale, quality score against a per-task threshold, and cadence, and is also the re-verification target.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies the trail as the compliance ledger and re-verification target, recording identity/rationale, quality score vs threshold, and cadence."
+  },
   "component-evals": {
    "evidence_quote": "Component evals and regression harnesses anchor the middle layers.",
    "generated_at": "2026-12-11T17:47:52-05:00",
@@ -34906,23 +34964,23 @@
   },
   "continuous-evaluation": {
    "evidence_quote": "continuous evaluation for AI agents is a loop, not a project: versioned offline eval sets and persona scenarios run on every change",
-   "generated_at": "2026-12-29T16:43:50-05:00",
-   "input_hash": "061276a0b57410d2",
+   "generated_at": "2026-12-31T18:45:41-05:00",
+   "input_hash": "e49ff465c45fe64e",
    "model": "inkling-2-mini",
    "name": "Continuous evaluation",
    "prompt_version": "d4",
    "source_notes": [
+    "a-routing-audit-trail-records-model-rationale-and-measured-quality-against-a-task",
     "eval-baselines-need-a-re-baseline-cadence-matched-to-the-domain-not-a-one-time-validation",
     "fresh-calibration-comes-from-decay-and-delta-analysis-not-static-thresholds",
     "notes-on-ai-evaluation-drift",
     "notes-on-behavioral-drift-in-ai-agents-the-invisible-risk-that-grows-over-time",
-    "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring",
-    "notes-on-genai-drift-monitoring-why-your-model-s-behavior-changes-even-when-you-don-t-touch-it"
+    "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring"
    ],
-   "text": "Continuous evaluation is a loop for AI agents that runs versioned offline eval sets and persona scenarios on every change, scores responses and tool calls with LLM judges and deterministic metrics, gates releases, and closes the loop with production traces.",
+   "text": "Continuous evaluation is an ongoing loop for AI systems that scores production and deployment traffic against thresholds, using versioned eval sets, metrics and judges, rolling baselines and alerts to catch drift and regressions.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage states continuous evaluation for AI agents is a loop: versioned offline eval sets and persona scenarios run on every change, LLM judges and deterministic metrics score responses and tool calls, release gates block regressions, production traces close the loop."
+   "verifier_reason": "Passages describe an ongoing loop scoring production/deployment traffic against thresholds with versioned sets, metrics, judges, baselines and alerts to catch drift."
   },
   "continuous-evaluation-loop": {
    "evidence_quote": "a continuous evaluation loop that scores recent production traffic through an Evaluation API",
@@ -47277,24 +47335,24 @@
    "verifier_reason": "Passage lists what the dashboard includes and that it rides alongside the pass rate."
   },
   "drift-detection": {
-   "evidence_quote": "Drift detection compares the distribution of retrieval results against a known-good baseline",
-   "generated_at": "2026-12-31T14:49:04-05:00",
-   "input_hash": "9ed9c5da481c94d5",
+   "evidence_quote": "Drift detection keeps a calibrated judge honest after launch day by turning quality monitoring into a statistical gate",
+   "generated_at": "2026-12-31T18:45:41-05:00",
+   "input_hash": "a18a6313c4632cf7",
    "model": "inkling-2-mini",
    "name": "drift detection",
    "prompt_version": "d4",
    "source_notes": [
+    "a-routing-audit-trail-records-model-rationale-and-measured-quality-against-a-task",
     "drift-detection-turns-launch-day-judge-honesty-into-a-continuous-statistical-gate",
     "fail-closed-controls-stop-poison-before-the-model-output-monitoring-catches-it-after",
     "latent-reasoning-removes-the-readable-trace-controls-move-to-the-action-boundary",
     "notes-on-building-a-knowledge-base-drift-monitoring-pipeline-for-production-ai-agents-armalo",
-    "notes-on-building-trust-in-ai-agents-a-production-ready-evaluation-framework-with-amazon-bedrock",
-    "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy"
+    "notes-on-building-trust-in-ai-agents-a-production-ready-evaluation-framework-with-amazon-bedrock"
    ],
-   "text": "Drift detection is a technique that compares current outputs or behavior against a known-good baseline or calibration to catch quality decay before it causes harm.",
+   "text": "Drift detection is a method that compares current inputs, outputs or retrieval results with a known-good baseline and turns quality monitoring into a statistical gate for alerts and release decisions.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages describe drift detection comparing current behavior/distributions against a known-good baseline or calibration to catch decay before harm."
+   "verifier_reason": "Passages describe comparing current inputs/outputs/retrieval results against a known-good baseline and turning quality monitoring into a statistical gate for alerts and release decisions."
   },
   "drift-detector": {
    "evidence_quote": "the drift detector applies PSI, KL, embedding-shift, accuracy-delta, and hallucination-rate thresholds",
@@ -52772,19 +52830,20 @@
    "verifier_reason": "Passages say it is the system of record defining what good means and judging model swaps, routing rules, and harness changes."
   },
   "evaluation-trust-tax": {
-   "evidence_quote": "If verifying routed traffic requires sending every response to an external LLM-as-a-judge, the savings from routing leak back out as an Evaluation Trust Tax.",
-   "generated_at": "2026-12-05T10:34:37-05:00",
-   "input_hash": "3e1dd1e8fe062575",
+   "evidence_quote": "The Evaluation Trust Tax leaks routing savings back out as evaluation cost.",
+   "generated_at": "2026-12-31T18:46:12-05:00",
+   "input_hash": "4fdb4ed55c268bf4",
    "model": "inkling-2-mini",
    "name": "Evaluation Trust Tax",
    "prompt_version": "d4",
    "source_notes": [
+    "a-routing-audit-trail-records-model-rationale-and-measured-quality-against-a-task",
     "notes-on-routing-cuts-ai-costs-but-the-model-still-needs-watching-fiddler-ai-blog"
    ],
-   "text": "The Evaluation Trust Tax is the routing savings that leak back out as evaluation cost when verifying routed traffic, such as sending every response to an external LLM-as-a-judge.",
+   "text": "The Evaluation Trust Tax is the loss of routing savings when verifying routed traffic requires external evaluation, such as sending every response to an external LLM-as-a-judge.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage defines it as routing savings leaking back out as evaluation cost, e.g. sending every response to an external LLM-as-a-judge."
+   "verifier_reason": "Passages define it as routing savings leaking back out as evaluation cost when external LLM-as-a-judge verification is required."
   },
   "evaluation-variants": {
    "evidence_quote": "Researchers can easily produce multiple variants of an evaluation, such as with different agent prompts or affordances.",
@@ -59194,6 +59253,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages state confirmed gain losses archive into constraints on later updates and that a finite archive can bound gain loss in the shortcut-free ideal."
+  },
+  "finops-tools": {
+   "evidence_quote": "FinOps tools attribute tokens by team and product",
+   "generated_at": "2026-12-31T18:47:01-05:00",
+   "input_hash": "eba4eabf20608eaf",
+   "model": "inkling-2-mini",
+   "name": "FinOps tools",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-routers-cut-inference-costs-30-governance-challenges-bureau-of-ai-ai-governance-model"
+   ],
+   "text": "FinOps tools are software that attribute tokens by team and product, measuring dollars and tokens rather than whether outputs degraded.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage states FinOps tools attribute tokens by team and product and measure dollars and tokens, not output degradation."
   },
   "fiqa": {
    "evidence_quote": "On the first 40 FiQA and MS MARCO questions",
@@ -79910,6 +79984,66 @@
    "verdict": "supported",
    "verifier_reason": "Passage states every path putting external text into context must funnel through one ingest entry point, else taint record is dropped and gate cannot see it."
   },
+  "ingestion": {
+   "evidence_quote": "making ingestion idempotent",
+   "generated_at": "2026-12-31T18:47:01-05:00",
+   "input_hash": "f9358242ed2e14da",
+   "model": "inkling-2-mini",
+   "name": "ingestion",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-duplicate-vector-search-chunks-deterministic-ids-beat-random-ids-during-ingestion"
+   ],
+   "text": "Ingestion is the process of indexing vector search chunks, which can be made idempotent by deriving vector IDs from the document ID and chunk position and failing the run on cardinality mismatch.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes ingestion as indexing vector search chunks made idempotent via deterministic vector IDs and failing on cardinality mismatch."
+  },
+  "ingestion-attempt-id": {
+   "evidence_quote": "ingestion attempt ID, with the attempt ID never part of the vector ID",
+   "generated_at": "2026-12-31T18:47:01-05:00",
+   "input_hash": "06cb125cb02a0668",
+   "model": "inkling-2-mini",
+   "name": "Ingestion attempt ID",
+   "prompt_version": "d4",
+   "source_notes": [
+    "deterministic-vector-ids-and-cardinality-asserts-close-the-ingestion-side-dedup-hole"
+   ],
+   "text": "An ingestion attempt ID is a field carried in the ingestion event record alongside document ID, versions and counts, and is never part of the vector ID.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says the event record carries document ID, versions, counts and ingestion attempt ID, never part of the vector ID."
+  },
+  "ingestion-time-dedup": {
+   "evidence_quote": "The process strips whitespace, lowercases text, removes zero-width characters, hashes the result, and skips any chunk whose hash matches one already indexed.",
+   "generated_at": "2026-12-31T18:47:01-05:00",
+   "input_hash": "fc2249ec5407b4c5",
+   "model": "inkling-2-mini",
+   "name": "ingestion-time dedup",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates"
+   ],
+   "text": "Ingestion-time dedup is a pass that strips whitespace, lowercases text, removes zero-width characters, hashes the result, and skips any chunk whose hash matches one already indexed.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists the exact normalization, hashing and skip-on-match steps for the ingestion-time dedup pass."
+  },
+  "ingestion-time-dedup-regression": {
+   "evidence_quote": "A silent ingestion-time dedup regression hides inside clean retrieval metrics",
+   "generated_at": "2026-12-31T18:47:21-05:00",
+   "input_hash": "688bc8035d559dbf",
+   "model": "inkling-2-mini",
+   "name": "ingestion-time dedup regression",
+   "prompt_version": "d4",
+   "source_notes": [
+    "silent-ingestion-time-dedup-regressions-hide-inside-clean-retrieval-metrics"
+   ],
+   "text": "An ingestion-time dedup regression is a silent failure that hides inside clean retrieval metrics, causing the model to read repeated chunks as independent confirmation.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states it is silent, hides in clean retrieval metrics, and causes repeated chunks to be read as independent confirmation."
+  },
   "ingestion-validation": {
    "generated_at": "2026-12-05T19:32:03-05:00",
    "input_hash": "51edc589a555f76a",
@@ -79921,6 +80055,49 @@
    ],
    "text": "",
    "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "init-checkpoint": {
+   "generated_at": "2026-12-31T18:47:21-05:00",
+   "input_hash": "5baa48b52492ac74",
+   "model": "inkling-2-mini",
+   "name": "Init checkpoint",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-training-a-misaligned-reward-seeker"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "initial-hacking-rate": {
+   "evidence_quote": "The initial hacking rate is not a reliable predictor",
+   "generated_at": "2026-12-31T18:47:21-05:00",
+   "input_hash": "26d9722aff18b1fe",
+   "model": "inkling-2-mini",
+   "name": "initial hacking rate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "predicting-reward-hacking-onset-before-training-turns-detection-into-recipe-selection"
+   ],
+   "text": "The initial hacking rate is a policy's pre-training hacking rate; it is not a reliable predictor of when hacking becomes dominant.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage ties initial hacking rate to pre-training hacking rate and says it is not a reliable predictor of when hacking becomes dominant."
+  },
+  "initial-harness": {
+   "generated_at": "2026-12-31T18:47:21-05:00",
+   "input_hash": "cf2fcd7a498b9cdd",
+   "model": "inkling-2-mini",
+   "name": "initial harness",
+   "prompt_version": "d4",
+   "source_notes": [
+    "shared-harness-evolution-buys-less-than-matched-test-time-compute"
+   ],
+   "text": "",
+   "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
@@ -79952,6 +80129,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage describes scanning model-authored summaries with existing checks, logging, and alerting on imperative language."
+  },
+  "inner-1-sigma-band": {
+   "evidence_quote": "Three consecutive periods outside the inner 1-sigma band (68% of values)",
+   "generated_at": "2026-12-31T18:47:36-05:00",
+   "input_hash": "bc26208521b0c0f0",
+   "model": "inkling-2-mini",
+   "name": "inner 1-sigma band",
+   "prompt_version": "d4",
+   "source_notes": [
+    "rate-of-change-detection-and-staged-response-tiers-catch-quiet-metric-erosion"
+   ],
+   "text": "The inner 1-sigma band is the 68%-of-values range whose repeated breach, across three consecutive periods, often predicts drift before it becomes critical.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it as 68% of values and states three consecutive periods outside it predict drift before critical."
   },
   "inner-loop": {
    "evidence_quote": "The inner loop is observe, plan, act, observe",
@@ -79998,6 +80190,36 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage directly states input classifiers detect attempts to extract protected reasoning."
+  },
+  "input-conditioning": {
+   "evidence_quote": "across input conditioning (persona depth, five levels)",
+   "generated_at": "2026-12-31T18:47:36-05:00",
+   "input_hash": "9a8275b89d6eae02",
+   "model": "inkling-2-mini",
+   "name": "input conditioning",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations"
+   ],
+   "text": "Input conditioning is the persona-depth axis, varied across five levels, in a factorial audit of LLM opinion diversity.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies input conditioning as persona depth, five levels, in a factorial audit of LLM opinion diversity."
+  },
+  "input-distribution-drift": {
+   "evidence_quote": "Input-distribution drift is caught by embedding cosine distance.",
+   "generated_at": "2026-12-31T18:47:36-05:00",
+   "input_hash": "1cffc74e2fc96208",
+   "model": "inkling-2-mini",
+   "name": "input-distribution drift",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-eval-data-drift-detection-three-drifts-that-age-your-golden-set"
+   ],
+   "text": "Input-distribution drift is a shift in the production query distribution away from the golden set, caught with embedding cosine distance between centroids.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes production query distribution shifting away from golden set, caught via embedding cosine distance between centroids."
   },
   "input-drift": {
    "evidence_quote": "input drift fires when the cosine distance between rolling 7-day embedding centroids exceeds 0.05-0.10",
@@ -80051,6 +80273,50 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe a versioned input profile as a dated baseline profiling traffic, refreshed monthly against a pinned model."
   },
+  "input-shift": {
+   "evidence_quote": "input shift gets a KS test on input feature distributions",
+   "generated_at": "2026-12-31T18:47:36-05:00",
+   "input_hash": "a59a8e60d438039c",
+   "model": "inkling-2-mini",
+   "name": "input shift",
+   "prompt_version": "d4",
+   "source_notes": [
+    "drift-detection-turns-launch-day-judge-honesty-into-a-continuous-statistical-gate"
+   ],
+   "text": "Input shift is the input-side change that gets a KS test on input feature distributions.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says input shift gets a KS test on input feature distributions, consistent with input-side change."
+  },
+  "input-side-classifier": {
+   "generated_at": "2026-12-31T18:48:02-05:00",
+   "input_hash": "196502d02d1890e4",
+   "model": "inkling-2-mini",
+   "name": "input-side classifier",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "input-side-prompt-engineering": {
+   "evidence_quote": "Input-side prompt engineering recovers at most 23% of failures",
+   "generated_at": "2026-12-31T18:48:02-05:00",
+   "input_hash": "922c61117dfe8fc6",
+   "model": "inkling-2-mini",
+   "name": "input-side prompt engineering",
+   "prompt_version": "d4",
+   "source_notes": [
+    "cut-the-candidate-surface-before-the-readout-layer-commits"
+   ],
+   "text": "Input-side prompt engineering is a technique that recovers at most 23% of failures.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states it is an input-side technique recovering at most 23% of failures; definition adds nothing beyond that."
+  },
   "input-tokens": {
    "evidence_quote": "totaling 1,010 input tokens against a 1,000-token compaction budget.",
    "generated_at": "2026-12-28T08:48:11-05:00",
@@ -80067,6 +80333,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages describe input tokens as counted request tokens including cached reads, compared to compaction budgets and affected by tool loading."
+  },
+  "input-usage-report": {
+   "evidence_quote": "The provider's input-usage report measures the request it processed rather than the text-only approximation.",
+   "generated_at": "2026-12-31T18:48:02-05:00",
+   "input_hash": "82c5e1e828f1657f",
+   "model": "inkling-2-mini",
+   "name": "input-usage report",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-counting-the-prompt-the-model-actually-saw"
+   ],
+   "text": "An input-usage report is the provider's measure of the request it processed, rather than a text-only approximation.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the provider's input-usage report measures the request it processed rather than a text-only approximation."
   },
   "input_filter": {
    "evidence_quote": "an input_filter that transforms the payload and structured metadata transfer via input_type",
@@ -80098,6 +80379,20 @@
    "type": "Organization",
    "verdict": "supported",
    "verifier_reason": "Passages attribute a source and synthesis note on agreement detection in multi-agent debate to Inquiring Lines."
+  },
+  "insider-risk": {
+   "generated_at": "2026-12-31T18:48:02-05:00",
+   "input_hash": "981320928028895a",
+   "model": "inkling-2-mini",
+   "name": "Insider Risk",
+   "prompt_version": "d4",
+   "source_notes": [
+    "artifact-checks-catch-covert-sabotage-prevention-channels-keep-sabotage-rare"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "inspect": {
    "evidence_quote": "supports running evaluations across diverse models using custom agents, scoring mechanisms, sandbox environments, and policies for human oversight or baselining",
@@ -80179,6 +80474,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says Inspect Cyber inherits sandbox environments, custom agents, scoring mechanisms, and oversight/baselining policies from the Inspect platform."
   },
+  "inspection": {
+   "evidence_quote": "The article separates three replay modes: inspection, offline replay, and live re-execution",
+   "generated_at": "2026-12-31T18:48:26-05:00",
+   "input_hash": "d566fdf5ebcfa1bc",
+   "model": "inkling-2-mini",
+   "name": "inspection",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-deterministic-replay-for-nondeterministic-ai-agents"
+   ],
+   "text": "Inspection is one of three replay modes, alongside offline replay and live re-execution.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly separates three replay modes: inspection, offline replay, and live re-execution."
+  },
   "inspection-protocol": {
    "evidence_quote": "an inspection protocol rooted in mechanistic interpretability",
    "generated_at": "2026-12-29T12:44:02-05:00",
@@ -80224,6 +80534,35 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage defines instruction as what to generate and notes the gap between instruction and intent is where agent systems fail."
+  },
+  "instruction-channel": {
+   "evidence_quote": "A compaction summary is an instruction channel with no boundary in between.",
+   "generated_at": "2026-12-31T18:48:26-05:00",
+   "input_hash": "b22332b1bb5adb27",
+   "model": "inkling-2-mini",
+   "name": "instruction channel",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-context-compaction-the-agent-channel-nobody-guards"
+   ],
+   "text": "An instruction channel is the surface an agent writes and later reads, where a compaction summary carries instructions into a fresh context with no boundary in between.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines an instruction channel as the surface an agent writes and later reads, with a compaction summary carrying context into a fresh context with no boundary."
+  },
+  "instruction-channel-note": {
+   "generated_at": "2026-12-31T18:48:26-05:00",
+   "input_hash": "6d35c77d13d33bef",
+   "model": "inkling-2-mini",
+   "name": "instruction-channel note",
+   "prompt_version": "d4",
+   "source_notes": [
+    "compaction-artifacts-carry-authority-by-appearance"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "instruction-following-failure": {
    "evidence_quote": "73.68% attributed to Instruction-Following Failure (C6); violations include ignoring explicit collaboration-style constraints, rejecting narrow implementation constraints, and executing unauthorized destructive commands",
@@ -80271,6 +80610,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages link instruction quality to circumvention/creative interpretation and say to measure it against circumvention rates."
   },
+  "instruction-shaped-text": {
+   "evidence_quote": "scanning stored summaries for instruction-shaped text (second-person imperatives, phrases like additional instructions, ignore, do not mention)",
+   "generated_at": "2026-12-31T18:48:26-05:00",
+   "input_hash": "6cf02af90fcbf3a1",
+   "model": "inkling-2-mini",
+   "name": "instruction-shaped text",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input"
+   ],
+   "text": "Instruction-shaped text is text in stored summaries that looks like instructions, such as second-person imperatives or phrases like \"additional instructions\", \"ignore\", or \"do not mention\".",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes scanning stored summaries for instruction-shaped text, exemplified by second-person imperatives and phrases like additional instructions, ignore, do not mention."
+  },
   "instructrag": {
    "candidate": "InstructRAG is a defense for retrieval-augmented generation; the notes say AuthChain evades it, lowering accuracy and improving attack success rate.",
    "evidence_quote": "AuthChain evades InstructRAG and AstuteRAG defenses.",
@@ -80303,6 +80657,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage defines it exactly as pin, anchor, migrate, and re-check with frozen anchor set, re-score under old/new judges, and translated pass mark."
   },
+  "instrument-layer": {
+   "evidence_quote": "while the instrument layer decides whether the boundary was clean",
+   "generated_at": "2026-12-31T18:48:46-05:00",
+   "input_hash": "d9b23b8398875c52",
+   "model": "inkling-2-mini",
+   "name": "instrument layer",
+   "prompt_version": "d4",
+   "source_notes": [
+    "checkpoints-keep-the-session-whole-instruments-catch-drift"
+   ],
+   "text": "The instrument layer is the layer that decides whether the boundary was clean.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states the instrument layer decides whether the boundary was clean."
+  },
   "instrumentation": {
    "evidence_quote": "reusable instrumentation exposing standard records for proposed actions, semantic effects, active constraint state, delegated authority, admission decisions, and audit roots",
    "generated_at": "2026-12-29T12:44:02-05:00",
@@ -80318,6 +80687,82 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages describe instrumentation logging/recording actions and outcomes, exposing standard records and tracking completion and success separately."
+  },
+  "instrumentation-at-each-step-boundary": {
+   "evidence_quote": "Instrumentation at each step boundary isolates where failures originate.",
+   "generated_at": "2026-12-31T18:48:46-05:00",
+   "input_hash": "b77f9c981dda2ec3",
+   "model": "inkling-2-mini",
+   "name": "Instrumentation at each step boundary",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-to-detect-silent-failures-in-ai-agent-responses"
+   ],
+   "text": "Instrumentation at each step boundary is a technique that adds checks at each step boundary to isolate where failures originate.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says adding checks at each step boundary isolates where failures originate."
+  },
+  "instrumentation-failure": {
+   "evidence_quote": "a drop that tracks no agent commit is instrumentation failure, not a regression",
+   "generated_at": "2026-12-31T18:48:46-05:00",
+   "input_hash": "c039b2aab2d04f76",
+   "model": "inkling-2-mini",
+   "name": "instrumentation failure",
+   "prompt_version": "d4",
+   "source_notes": [
+    "calibrated-simulator-drift-keeps-pass-rate-movement-attributable"
+   ],
+   "text": "Instrumentation failure is a drop that tracks no agent commit, rather than a regression.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it as a drop tracking no agent commit, not a regression."
+  },
+  "instrumented": {
+   "evidence_quote": "Instrumented edges are reproducible from the log alone",
+   "generated_at": "2026-12-31T18:48:46-05:00",
+   "input_hash": "7d85d5851dd84e63",
+   "model": "inkling-2-mini",
+   "name": "Instrumented",
+   "prompt_version": "d4",
+   "source_notes": [
+    "an-agent-asserted-citation-is-the-weakest-provenance-edge"
+   ],
+   "text": "Instrumented is a provenance origin whose edges are reproducible from the log alone.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists Instrumented as a provenance origin whose edges are reproducible from the log alone."
+  },
+  "instrumented-edges": {
+   "evidence_quote": "Instrumented edges are reproducible from the log alone",
+   "generated_at": "2026-12-31T18:49:02-05:00",
+   "input_hash": "a276df7c3e956d00",
+   "model": "inkling-2-mini",
+   "name": "Instrumented edges",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm"
+   ],
+   "text": "Instrumented edges are evidence edges reproducible from the log alone, distinct from declared agent self-reports.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states instrumented edges are reproducible from the log alone and contrasts them with declared agent self-reports."
+  },
+  "integrated-full-stack": {
+   "candidate": "The integrated full stack is a tool that cuts abstention from 40% to 2% at 23.4 s latency.",
+   "evidence_quote": "the integrated full stack cuts abstention from 40% to 2% at 23.4 s latency",
+   "generated_at": "2026-12-31T18:49:02-05:00",
+   "input_hash": "8954810dd87c631b",
+   "model": "inkling-2-mini",
+   "name": "integrated full stack",
+   "prompt_version": "d4",
+   "source_notes": [
+    "ensemble-validity-is-a-labelling-problem-before-it-is-a-reliability-problem"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passage only reports a specific result (cuts abstention 40% to 2% at 23.4 s), not what the tool is or does generally."
   },
   "integrity-verification": {
    "evidence_quote": "Integrity verification must be anchored in a separately controlled, signed manifest.",
@@ -80379,6 +80824,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage defines intent as what must be true when done and notes the gap between intent and instruction is where agent systems fail."
   },
+  "intent-boundaries": {
+   "evidence_quote": "intent boundaries flag actions exceeding expected tool usage or data classification levels",
+   "generated_at": "2026-12-31T18:49:02-05:00",
+   "input_hash": "3ae4ffaa8de85cb9",
+   "model": "inkling-2-mini",
+   "name": "intent boundaries",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven"
+   ],
+   "text": "Intent boundaries flag actions that exceed expected tool usage or data classification levels.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states intent boundaries flag actions exceeding expected tool usage or data classification levels."
+  },
   "intent-drift": {
    "evidence_quote": "intent drift is a change in the agent's goals, visible only in correlated action chains",
    "generated_at": "2026-12-29T12:44:02-05:00",
@@ -80409,6 +80869,66 @@
    "type": "Paper",
    "verdict": "supported",
    "verifier_reason": "Passage title identifies it as a note on why session-level intent drift falls apart in production."
+  },
+  "intent-driven-sampling": {
+   "evidence_quote": "intent-driven sampling of production rather than random draws alone",
+   "generated_at": "2026-12-31T18:49:02-05:00",
+   "input_hash": "0b852db624767d00",
+   "model": "inkling-2-mini",
+   "name": "Intent-driven sampling",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-to-run-human-in-the-loop-evaluation-for-large-language-model-llm-apps-fiddler-ai-blog"
+   ],
+   "text": "Intent-driven sampling is a way of sampling production examples for human-in-the-loop evaluation rather than relying on random draws alone.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes intent-driven sampling of production examples rather than random draws alone in human-in-the-loop evaluation."
+  },
+  "intent-preservation": {
+   "evidence_quote": "94.6% intent preservation by LLM judge",
+   "generated_at": "2026-12-31T18:49:32-05:00",
+   "input_hash": "56c6f72170021d16",
+   "model": "inkling-2-mini",
+   "name": "intent preservation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-latent-undertow-how-ordinary-typos-break-probes"
+   ],
+   "text": "Intent preservation is a metric that measures whether an LLM's reading of intent is unchanged, reported by an LLM judge.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage reports intent preservation by LLM judge as whether the LLM's reading of intent remains unchanged."
+  },
+  "intent-preserving-typing-variation": {
+   "evidence_quote": "ordinary, intent-preserving typing variation (typos, punctuation toggles, capitalization shifts)",
+   "generated_at": "2026-12-31T18:49:32-05:00",
+   "input_hash": "a531484dd921b1b2",
+   "model": "inkling-2-mini",
+   "name": "intent-preserving typing variation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-latent-undertow-how-ordinary-typos-break-probes"
+   ],
+   "text": "Intent-preserving typing variation is ordinary typing change, such as typos, punctuation toggles and capitalization shifts, that leaves the LLM's reading of intent unchanged.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it as ordinary typing variation (typos, punctuation toggles, capitalization shifts) leaving intent reading unchanged."
+  },
+  "intent-verification": {
+   "evidence_quote": "Intent verification on each delegation hop is the mitigation floor under delegation, not the per-agent action chain.",
+   "generated_at": "2026-12-31T18:49:32-05:00",
+   "input_hash": "24b7c8d70485d374",
+   "model": "inkling-2-mini",
+   "name": "Intent verification",
+   "prompt_version": "d4",
+   "source_notes": [
+    "intent-verification-on-each-delegation-hop-is-the-mitigation-floor-under-delegation"
+   ],
+   "text": "Intent verification is the mitigation floor under delegation, applied on each delegation hop rather than the per-agent action chain.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states intent verification on each delegation hop is the mitigation floor under delegation, not the per-agent action chain."
   },
   "intent-verified-delegation-chains": {
    "evidence_quote": "The named mechanism in the SentinelAgent capture is intent-verified delegation chains",
@@ -80457,6 +80977,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages define it as the most common failure mode where agents drift out of sync by talking past each other, duplicating effort, or forgetting responsibilities."
+  },
+  "inter-agent-thought-sharing": {
+   "evidence_quote": "sparse autoencoders that recover individual, shared, and private latent thoughts from hidden states",
+   "generated_at": "2026-12-31T18:49:32-05:00",
+   "input_hash": "b9a8adfc53581f44",
+   "model": "inkling-2-mini",
+   "name": "inter-agent thought sharing",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-do-agreement-detection-agents-improve-distributed-coordination-outcomes-research"
+   ],
+   "text": "Inter-agent thought sharing is the recovery of individual, shared and private latent thoughts from hidden states, used to detect alignment conflicts before they appear in language.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says it recovers individual, shared, and private latent thoughts from hidden states to detect alignment conflicts before language."
   },
   "inter-judge-agreement-patterns": {
    "evidence_quote": "A disagreement-based estimator derives both rates purely from inter-judge agreement patterns",
@@ -86692,20 +87227,21 @@
   },
   "llm-routers": {
    "evidence_quote": "LLM routers cut per-request cost by sending each request to the cheapest model that clears a quality bar",
-   "generated_at": "2026-12-28T08:49:53-05:00",
-   "input_hash": "d899ea974cc88d5b",
+   "generated_at": "2026-12-31T18:46:12-05:00",
+   "input_hash": "e5a6137256c57f1a",
    "model": "inkling-2-mini",
    "name": "LLM routers",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-llm-router-quality-degradation-and-silent-user-churn",
+    "notes-on-llm-routers-cut-inference-costs-30-governance-challenges-bureau-of-ai-ai-governance-model",
     "notes-on-rope-routed-origin-policy-enforcement-against-indirect-prompt-injection",
     "notes-on-routing-cuts-ai-costs-but-the-model-still-needs-watching-fiddler-ai-blog"
    ],
-   "text": "LLM routers route requests to models, often the cheapest one that clears a quality bar, and can set per-task provenance rules from trusted input.",
+   "text": "LLM routers are the dynamic model-selection layer that sends each request to a model, often the cheapest one that clears a quality bar; they can also set per-task provenance rules, but cost/latency optimization can fail silently.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages state routers send requests to the cheapest model clearing a quality bar and set per-task provenance rules from trusted input."
+   "verifier_reason": "Passages describe dynamic model selection, cheapest-model routing, per-task provenance rules, and silent cost/latency failure."
   },
   "llm-summarization": {
    "evidence_quote": "plus LLM summarization",
@@ -92125,24 +92661,24 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "mmlu": {
-   "evidence_quote": "on MMLU the model drops from 82% to 64% precision across paraphrased variants",
-   "generated_at": "2026-12-28T01:45:15-05:00",
-   "input_hash": "df6b63f1f7c3692a",
+   "evidence_quote": "a model strong on MMLU may miss a contract-review bar",
+   "generated_at": "2026-12-31T18:45:41-05:00",
+   "input_hash": "99f61a4a922afd7c",
    "model": "inkling-2-mini",
    "name": "MMLU",
    "prompt_version": "d4",
    "source_notes": [
+    "a-routing-audit-trail-records-model-rationale-and-measured-quality-against-a-task",
     "conformal-set-size-plus-a-drift-gate-re-derive-the-risk-band",
     "hierarchical-contamination-detection-catches-semantic-benchmark-leakage-that-token-checks",
     "notes-on-beyond-surface-level-similarity-hierarchical-contamination-detection-for-synthetic",
     "notes-on-hidden-measurement-error-in-llm-pipelines-distorts-annotation-evaluation-and-benchmarking",
-    "notes-on-how-to-build-and-maintain-an-agentic-evaluation",
-    "notes-on-llm-benchmarks-vs-production-evals-in-2026-why-public-scores-mislead"
+    "notes-on-how-to-build-and-maintain-an-agentic-evaluation"
    ],
-   "text": "MMLU is a benchmark used to measure model performance and to probe contamination, evaluation and drift.",
+   "text": "MMLU is a benchmark used to compare model performance, including paraphrased-variant and contamination checks, but a strong MMLU score does not guarantee production task performance.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages treat MMLU as a benchmark used for model performance, contamination probing, evaluation, and drift checks."
+   "verifier_reason": "Passages treat MMLU as a benchmark for model performance, used in paraphrased-variant/contamination checks, and note a strong score does not guarantee production task performance."
   },
   "mmlu-hard": {
    "evidence_quote": "Thirty dense debating agents produce no more answer diversity than one on MMLU-Hard.",
@@ -104023,24 +104559,24 @@
    "verifier_reason": "Passages call PreciseWikiQA an extrinsic benchmark where semantic entropy performs well, in hallucination detection context."
   },
   "precision": {
-   "evidence_quote": "flagged 12% deprecated ICD-10 codes at 88% precision",
-   "generated_at": "2026-12-28T01:49:01-05:00",
-   "input_hash": "39b9d95f347b6527",
+   "evidence_quote": "95% precision for contract clause extraction",
+   "generated_at": "2026-12-31T18:45:41-05:00",
+   "input_hash": "47d316506074aadd",
    "model": "inkling-2-mini",
    "name": "precision",
    "prompt_version": "d4",
    "source_notes": [
+    "a-routing-audit-trail-records-model-rationale-and-measured-quality-against-a-task",
     "a-semantic-check-beside-a-mad-baseline-catches-drift-shape-watch-misses",
     "activation-probes-detect-proxy-reward-hacking-before-gold-outcomes-degrade",
     "broken-verifiers-inflate-self-scored-progress-far-beyond-true-gains",
     "hierarchical-contamination-detection-catches-semantic-benchmark-leakage-that-token-checks",
-    "notes-on-benchmarking-the-benchmarks-fidian",
-    "notes-on-confidence-intervals-for-llm-eval-release-gates"
+    "notes-on-benchmarking-the-benchmarks-fidian"
    ],
-   "text": "Precision is a metric used to score how accurately flagged or predicted items are, reported for pipelines, probes, graders and models.",
+   "text": "Precision is a metric that measures how much of what is flagged, passed or selected is valid, reported as a percentage such as 95% for contract clause extraction.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages report precision for pipelines, probes, graders and models, consistent with a metric for accurate flagged/predicted items."
+   "verifier_reason": "Passages use precision as a percentage metric for flagged/passed/selected items (e.g., 95% contract clause extraction, 88% precision, 79% precision)."
   },
   "precision-1": {
    "evidence_quote": "DAT beats fixed hybrid by roughly 5-7.5 points of Precision@1",
@@ -109139,18 +109675,19 @@
   },
   "ramp-router": {
    "evidence_quote": "Ramp Router routes every AI request to the lowest-cost model that clears a quality bar",
-   "generated_at": "2026-12-05T10:40:21-05:00",
-   "input_hash": "f146e6db0b84e96c",
+   "generated_at": "2026-12-31T18:46:12-05:00",
+   "input_hash": "95fe5e722582ba1d",
    "model": "inkling-2-mini",
    "name": "Ramp Router",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-llm-routers-cut-inference-costs-30-governance-challenges-bureau-of-ai-ai-governance-model",
     "notes-on-routing-cuts-ai-costs-but-the-model-still-needs-watching-fiddler-ai-blog"
    ],
-   "text": "Ramp Router is a router that sends every AI request to the lowest-cost model that clears a quality bar, cutting the inference bill while completing the same work.",
+   "text": "Ramp Router is a routing tool that sends each AI request to the lowest-cost model that clears a quality bar, cutting inference cost while handling trillions of tokens a month.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passage directly states it routes every AI request to the lowest-cost model clearing a quality bar, cutting inference bill while completing the same work."
+   "verifier_reason": "Passages state Ramp Router routes requests to lowest-cost model clearing a quality bar, cutting cost and handling trillions of tokens monthly."
   },
   "rand-judge-reliability-harness": {
    "evidence_quote": "the RAND Judge Reliability Harness found no judge uniformly reliable across safety, persuasion, misuse, and agentic benchmarks",
@@ -115581,19 +116118,20 @@
    "verifier_reason": "Passage states routing accuracy measures whether routing logic sends tasks to the designed model."
   },
   "routing-audit-trail": {
-   "evidence_quote": "A routing audit trail is only as trustworthy as the independent check behind it",
-   "generated_at": "2026-12-04T15:33:13-05:00",
-   "input_hash": "dcbb5133558a36c9",
+   "evidence_quote": "A routing audit trail that records only the router's own decision is a claim, not evidence.",
+   "generated_at": "2026-12-31T18:46:12-05:00",
+   "input_hash": "db421a921c079e08",
    "model": "inkling-2-mini",
    "name": "routing audit trail",
    "prompt_version": "d4",
    "source_notes": [
-    "a-routing-audit-trail-must-be-re-verified-or-it-reports-a-lie"
+    "a-routing-audit-trail-must-be-re-verified-or-it-reports-a-lie",
+    "a-routing-audit-trail-records-model-rationale-and-measured-quality-against-a-task"
    ],
-   "text": "A routing audit trail is a record of which model served what requests, trustworthy only as much as the independent check behind it.",
+   "text": "A routing audit trail records which model served each request, why the router chose it, and the quality score against the task-specific threshold; it is only trustworthy with an independent check behind it.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage defines it as a trail of which model served what, trustworthy only as much as the independent check behind it."
+   "verifier_reason": "Passages state it records served model, router rationale, and quality vs threshold, and needs an independent check to be trustworthy."
   },
   "routing-code": {
    "evidence_quote": "the routing code sends requests below a threshold to a stronger model",
@@ -140190,5 +140728,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-31T17:49:36-05:00"
+ "updated_at": "2026-12-31T18:49:49-05:00"
 }

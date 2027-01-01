@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-llm-routers-cut-inference-costs-30-governance-challenges-bureau-of-ai-ai-governance-model",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1130,
+ "completion_tokens": 908,
+ "reasoning_tokens": 687,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 17.0,
+ "completion_tokens_all": 908,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "LLM routers",
+   "relation": "contrasts_with",
+   "target": "one-application-one-model assumption",
+   "verdict": "supported",
+   "reason": "Quote contrasts dynamic routing with the breaking one-application-one-model assumption."
+  },
+  {
+   "id": 1,
+   "source": "Ramp Router",
+   "relation": "uses",
+   "target": "quality threshold",
+   "verdict": "supported",
+   "reason": "Ramp Router directs requests to least expensive model meeting a quality threshold."
+  },
+  {
+   "id": 2,
+   "source": "LLM-as-a-judge",
+   "relation": "contrasts_with",
+   "target": "purpose-built evaluators",
+   "verdict": "supported",
+   "reason": "Quote sets external LLM-as-a-judge against low-latency purpose-built evaluators."
+  },
+  {
+   "id": 3,
+   "source": "task-specific quality thresholds",
+   "relation": "measured_by",
+   "target": "precision",
+   "verdict": "supported",
+   "reason": "Thresholds are expressed as precision requirements (95%, 80%)."
+  },
+  {
+   "id": 4,
+   "source": "task-specific quality thresholds",
+   "relation": "part_of",
+   "target": "AI Management System",
+   "verdict": "co_mention",
+   "reason": "Quote says thresholds are documented in the AI Management System, not that they are components of it."
+  }
+ ]
+}
