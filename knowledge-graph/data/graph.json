@@ -51611,6 +51611,65 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/trained-solvability-judgment-turns-multi-turn-abstention-into-a-verifiable-skill.md"
+    },
+    {
+      "id": "raw-5-methods-to-detect-drift-in-ml-embeddings",
+      "type": "RawArticle",
+      "label": "5 methods to detect drift in ML embeddings",
+      "title": "5 methods to detect drift in ML embeddings",
+      "url": "https://www.evidentlyai.com/blog/embedding-drift-detection",
+      "hash_sha256": "b673d2eb79ac0a48",
+      "fetched_at": "2027-01-01T10:00:58Z",
+      "fetch_status": "ok",
+      "domain": "www.evidentlyai.com",
+      "path": "raw/5-methods-to-detect-drift-in-ml-embeddings.md",
+      "created_at": "2027-01-01T10:07:14Z"
+    },
+    {
+      "id": "notes-on-5-methods-to-detect-drift-in-ml-embeddings",
+      "type": "SourceNote",
+      "label": "Notes on: 5 methods to detect drift in ML embeddings",
+      "title": "Notes on: 5 methods to detect drift in ML embeddings",
+      "raw": "5-methods-to-detect-drift-in-ml-embeddings",
+      "url": "https://www.evidentlyai.com/blog/embedding-drift-detection",
+      "created_at": "2027-01-01T10:01:19Z",
+      "updated_at": "2027-01-01T10:01:19Z",
+      "path": "source-notes/notes-on-5-methods-to-detect-drift-in-ml-embeddings.md"
+    },
+    {
+      "id": "model-based-domain-classifier-drift-detection-is-the-strongest-default-for-embedding",
+      "type": "EvergreenNote",
+      "label": "Model-based domain-classifier drift detection is the strongest default for embedding-space drift",
+      "title": "Model-based domain-classifier drift detection is the strongest default for embedding-space drift",
+      "slug": "model-based-domain-classifier-drift-detection-is-the-strongest-default-for-embedding",
+      "inputs": [
+        "notes-on-5-methods-to-detect-drift-in-ml-embeddings",
+        "reference-dataset-size-sets-the-drift-metric-and-the-threshold",
+        "hashed-version-stamped-chunks-are-the-precondition-for-catching-embedding-drift"
+      ],
+      "provenance_urls": [
+        "https://www.evidentlyai.com/blog/embedding-drift-detection",
+        "https://fdetimes.net/en/tools/evidently-ai-data-drift-checks/",
+        "https://www.codexical.com/posts/2026-06-18-llm-production-drift-reference-dataset",
+        "https://agility-at-scale.com/ai/generative/continuous-evaluation-and-drift-monitoring/",
+        "https://www.endorlabs.com/learn/why-evals-are-the-missing-layer-in-integration-testing",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://www.ertas.ai/blog/embedding-drift-stale-vectors-rag-pipeline",
+        "https://tianpan.co/blog/2026/04/15/stale-retrieval-rag-data-quality",
+        "https://atlan.com/know/llm-knowledge-base-freshness-scoring/",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model",
+        "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f"
+      ],
+      "created_at": "2027-01-01T10:06:00Z",
+      "updated_at": "2027-01-01T10:06:00Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/model-based-domain-classifier-drift-detection-is-the-strongest-default-for-embedding.md"
     }
   ],
   "edges": [
@@ -79496,6 +79555,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-5-methods-to-detect-drift-in-ml-embeddings",
+      "target": "raw-5-methods-to-detect-drift-in-ml-embeddings"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-a-benchmark-for-evaluating-outcome-driven-constraint-violations-in-autonomous-ai-agents",
       "target": "raw-a-benchmark-for-evaluating-outcome-driven-constraint-violations-in-autonomous-ai-agents"
     },
@@ -90930,6 +90994,21 @@
       "type": "SYNTHESIZES",
       "source": "milestone-credit-must-supplement-binary-task-success-for-long-horizon-evals",
       "target": "notes-on-milestone-based-agent-evaluation-snorkel-research-d6a3d1"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "model-based-domain-classifier-drift-detection-is-the-strongest-default-for-embedding",
+      "target": "notes-on-5-methods-to-detect-drift-in-ml-embeddings"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "model-based-domain-classifier-drift-detection-is-the-strongest-default-for-embedding",
+      "target": "reference-dataset-size-sets-the-drift-metric-and-the-threshold"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "model-based-domain-classifier-drift-detection-is-the-strongest-default-for-embedding",
+      "target": "hashed-version-stamped-chunks-are-the-precondition-for-catching-embedding-drift"
     },
     {
       "type": "SYNTHESIZES",

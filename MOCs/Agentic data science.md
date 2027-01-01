@@ -58,6 +58,7 @@ Agents that do data analysis and exploration: notebooks, dataframes, SQL, plotti
 - [[notes-on-reward-hacking-challenges-oversight-of-autonomous-research-agents|Reward Hacking Challenges Oversight of Autonomous Research Agents]]
 - [[notes-on-ai-agent-hallucination-detecting-false-completion-reports-testmu-ai|AI Agent Hallucination: Detecting False Completion Reports | TestMu AI]]
 - [[notes-on-arxiv-org-abs-2604-02767|arxiv.org/abs/2604.02767]]
+- [[notes-on-5-methods-to-detect-drift-in-ml-embeddings|5 methods to detect drift in ML embeddings]]
 
 ## Notes
 
@@ -92,6 +93,7 @@ Agents that do data analysis and exploration: notebooks, dataframes, SQL, plotti
 - [[unresolved-wiki-contradictions-close-through-exact-human-approved-diffs-and-regression|Unresolved wiki contradictions close through exact human-approved diffs and regression lint]]
 - [[agent-level-d-study-sizing-moves-the-variance-unit-from-a-call-to-a-trajectory|Agent-level D-study sizing moves the variance unit from a call to a trajectory]]
 - [[golden-run-fingerprints-catch-structural-regression-output-tests-miss|Golden-run fingerprints catch structural regression output tests miss]]
+- [[model-based-domain-classifier-drift-detection-is-the-strongest-default-for-embedding|Model-based domain-classifier drift detection is the strongest default for embedding-space drift]]
 
 ## Open questions
 
