@@ -51284,6 +51284,64 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/chronic-delegation-compounds-cognitive-debt-invisibly-until-unaided-performance-is.md"
+    },
+    {
+      "id": "raw-why-your-llm-alerting-is-always-two-weeks-late-tianpan-co",
+      "type": "RawArticle",
+      "label": "Why Your LLM Alerting Is Always Two Weeks Late - TianPan.co",
+      "title": "Why Your LLM Alerting Is Always Two Weeks Late - TianPan.co",
+      "url": "https://tianpan.co/blog/2026/04/20/llm-alerting-two-weeks-late",
+      "hash_sha256": "7d92d37e3428a7f2",
+      "fetched_at": "2027-01-01T04:01:08Z",
+      "fetch_status": "ok",
+      "domain": "tianpan.co",
+      "path": "raw/why-your-llm-alerting-is-always-two-weeks-late-tianpan-co.md",
+      "created_at": "2027-01-01T04:05:19Z"
+    },
+    {
+      "id": "notes-on-why-your-llm-alerting-is-always-two-weeks-late-tianpan-co",
+      "type": "SourceNote",
+      "label": "Notes on: Why Your LLM Alerting Is Always Two Weeks Late - TianPan.co",
+      "title": "Notes on: Why Your LLM Alerting Is Always Two Weeks Late - TianPan.co",
+      "raw": "why-your-llm-alerting-is-always-two-weeks-late-tianpan-co",
+      "url": "https://tianpan.co/blog/2026/04/20/llm-alerting-two-weeks-late",
+      "created_at": "2027-01-01T04:01:36Z",
+      "updated_at": "2027-01-01T04:01:36Z",
+      "path": "source-notes/notes-on-why-your-llm-alerting-is-always-two-weeks-late-tianpan-co.md"
+    },
+    {
+      "id": "weighted-multi-metric-convergence-catches-silent-llm-degradation-days-before-complaints",
+      "type": "EvergreenNote",
+      "label": "Weighted multi-metric convergence catches silent LLM degradation days before complaints",
+      "title": "Weighted multi-metric convergence catches silent LLM degradation days before complaints",
+      "slug": "weighted-multi-metric-convergence-catches-silent-llm-degradation-days-before-complaints",
+      "inputs": [
+        "notes-on-why-your-llm-alerting-is-always-two-weeks-late-tianpan-co",
+        "a-weekly-online-eval-refresh-turns-user-drift-into-a-pageable-alert"
+      ],
+      "provenance_urls": [
+        "https://tianpan.co/blog/2026/04/20/llm-alerting-two-weeks-late",
+        "https://learnaiengineering.dev/series/llm-evaluation/chapter/online-eval-and-regression",
+        "https://tianpan.co/blog/2026-07-02-your-users-drift-while-your-model-stands-still",
+        "https://oneuptime.com/blog/post/2026-08-31-maintain-stale-llm-golden-dataset/view",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/",
+        "https://www.ratkonikolic.com/p/evaluation-how-do-you-know-any-of",
+        "https://arxiv.org/html/2604.22891v4",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model",
+        "https://www.shiftquality.com/post/tutorial-6-monitor-for-prompt-drift"
+      ],
+      "created_at": "2027-01-01T04:04:07Z",
+      "updated_at": "2027-01-01T04:04:07Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/weighted-multi-metric-convergence-catches-silent-llm-degradation-days-before-complaints.md"
     }
   ],
   "edges": [
@@ -78982,6 +79040,20 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-frontiers-cognitive-debt-a-deskilling-based-theoretical-framework-for-the-erosion-of",
+      "target": "cognitive-debt",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "chronic-delegation-compounds-cognitive-debt-invisibly-until-unaided-performance-is",
+      "target": "cognitive-debt",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -83390,6 +83462,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-why-vector-search-alone-isn-t-enough-hybrid-retrieval-for-rag",
       "target": "raw-why-vector-search-alone-isn-t-enough-hybrid-retrieval-for-rag"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-why-your-llm-alerting-is-always-two-weeks-late-tianpan-co",
+      "target": "raw-why-your-llm-alerting-is-always-two-weeks-late-tianpan-co"
     },
     {
       "type": "SUMMARIZES",
@@ -94918,6 +94995,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "weighted-multi-metric-convergence-catches-silent-llm-degradation-days-before-complaints",
+      "target": "notes-on-why-your-llm-alerting-is-always-two-weeks-late-tianpan-co"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "weighted-multi-metric-convergence-catches-silent-llm-degradation-days-before-complaints",
+      "target": "a-weekly-online-eval-refresh-turns-user-drift-into-a-pageable-alert"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "well-crafted-tool-interfaces-rival-model-choice",
       "target": "notes-on-designing-tools-for-agents-the-agent-computer-interface-agentengineering-org"
     },
@@ -95091,15 +95178,29 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-frontiers-cognitive-debt-a-deskilling-based-theoretical-framework-for-the-erosion-of",
-      "target": "cognitive-debt",
+      "source": "notes-on-why-your-llm-alerting-is-always-two-weeks-late-tianpan-co",
+      "target": "context-rot",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "chronic-delegation-compounds-cognitive-debt-invisibly-until-unaided-performance-is",
-      "target": "cognitive-debt",
+      "source": "notes-on-why-your-llm-alerting-is-always-two-weeks-late-tianpan-co",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-why-your-llm-alerting-is-always-two-weeks-late-tianpan-co",
+      "target": "token-counts",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "weighted-multi-metric-convergence-catches-silent-llm-degradation-days-before-complaints",
+      "target": "routing",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
