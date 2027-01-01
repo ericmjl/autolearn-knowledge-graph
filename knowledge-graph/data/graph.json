@@ -52320,6 +52320,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/per-task-paired-gates-catch-regressions-that-pass-k-hides.md"
+    },
+    {
+      "id": "raw-understanding-authorization-in-mcp-model-context-protocol",
+      "type": "RawArticle",
+      "label": "Understanding Authorization in MCP - Model Context Protocol",
+      "title": "Understanding Authorization in MCP - Model Context Protocol",
+      "url": "https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/authorization",
+      "hash_sha256": "5fc2fb4ff3605af1",
+      "fetched_at": "2027-01-01T23:01:46Z",
+      "fetch_status": "ok",
+      "domain": "modelcontextprotocol.io",
+      "path": "raw/understanding-authorization-in-mcp-model-context-protocol.md",
+      "created_at": "2027-01-01T23:10:33Z"
+    },
+    {
+      "id": "notes-on-understanding-authorization-in-mcp-model-context-protocol",
+      "type": "SourceNote",
+      "label": "Notes on: Understanding Authorization in MCP - Model Context Protocol",
+      "title": "Notes on: Understanding Authorization in MCP - Model Context Protocol",
+      "raw": "understanding-authorization-in-mcp-model-context-protocol",
+      "url": "https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/authorization",
+      "created_at": "2027-01-01T23:02:46Z",
+      "updated_at": "2027-01-01T23:02:46Z",
+      "path": "source-notes/notes-on-understanding-authorization-in-mcp-model-context-protocol.md"
+    },
+    {
+      "id": "oauth-step-up-scopes-make-per-tool-grants-re-checkable-in-a-registry-tracked-gateway",
+      "type": "EvergreenNote",
+      "label": "OAuth step-up scopes make per-tool grants re-checkable in a registry-tracked gateway",
+      "title": "OAuth step-up scopes make per-tool grants re-checkable in a registry-tracked gateway",
+      "slug": "oauth-step-up-scopes-make-per-tool-grants-re-checkable-in-a-registry-tracked-gateway",
+      "inputs": [
+        "notes-on-understanding-authorization-in-mcp-model-context-protocol",
+        "a-static-catalog-least-privilege-gateway-waits-on-the-registry-that-is-coming"
+      ],
+      "provenance_urls": [
+        "https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/authorization",
+        "https://a16z.com/a-deep-dive-into-mcp-and-the-future-of-ai-tooling/",
+        "https://www.infoq.com/articles/building-ai-agent-gateway-mcp/",
+        "https://martinfowler.com/articles/agentic-ai-security.html",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2027-01-01T23:09:16Z",
+      "updated_at": "2027-01-01T23:09:16Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/oauth-step-up-scopes-make-per-tool-grants-re-checkable-in-a-registry-tracked-gateway.md"
     }
   ],
   "edges": [
@@ -80522,6 +80571,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-github-gjusev-reliagate-your-agent-passed-ci-once-that-proves-nothing-pass-k-paired",
+      "target": "agent-evals",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-github-gjusev-reliagate-your-agent-passed-ci-once-that-proves-nothing-pass-k-paired",
+      "target": "your-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-github-gjusev-reliagate-your-agent-passed-ci-once-that-proves-nothing-pass-k-paired",
+      "target": "agentic-systems",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -84750,6 +84820,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-uncovering-errors-in-ai-s-most-popular-benchmarks",
       "target": "raw-uncovering-errors-in-ai-s-most-popular-benchmarks"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-understanding-authorization-in-mcp-model-context-protocol",
+      "target": "raw-understanding-authorization-in-mcp-model-context-protocol"
     },
     {
       "type": "SUMMARIZES",
@@ -92385,6 +92460,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "oauth-step-up-scopes-make-per-tool-grants-re-checkable-in-a-registry-tracked-gateway",
+      "target": "notes-on-understanding-authorization-in-mcp-model-context-protocol"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "oauth-step-up-scopes-make-per-tool-grants-re-checkable-in-a-registry-tracked-gateway",
+      "target": "a-static-catalog-least-privilege-gateway-waits-on-the-registry-that-is-coming"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "on-a-long-window-compaction-moves-into-the-model",
       "target": "notes-on-ctxagent-self-controlled-context-management-of-llm-agents"
     },
@@ -96931,22 +97016,36 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-github-gjusev-reliagate-your-agent-passed-ci-once-that-proves-nothing-pass-k-paired",
-      "target": "agent-evals",
+      "source": "notes-on-understanding-authorization-in-mcp-model-context-protocol",
+      "target": "mcp-server",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-github-gjusev-reliagate-your-agent-passed-ci-once-that-proves-nothing-pass-k-paired",
-      "target": "your-agent",
+      "source": "notes-on-understanding-authorization-in-mcp-model-context-protocol",
+      "target": "access-tokens",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-github-gjusev-reliagate-your-agent-passed-ci-once-that-proves-nothing-pass-k-paired",
-      "target": "agentic-systems",
+      "source": "notes-on-understanding-authorization-in-mcp-model-context-protocol",
+      "target": "model-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "oauth-step-up-scopes-make-per-tool-grants-re-checkable-in-a-registry-tracked-gateway",
+      "target": "mcp-server",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "oauth-step-up-scopes-make-per-tool-grants-re-checkable-in-a-registry-tracked-gateway",
+      "target": "access-tokens",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

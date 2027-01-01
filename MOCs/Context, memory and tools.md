@@ -90,6 +90,7 @@
 - [[notes-on-zero-trust-authorization-and-discovery-for-enterprise-mcp|Zero-Trust Authorization and Discovery for Enterprise MCP]]
 - [[notes-on-longmemeval-v2-evaluating-long-term-agent-memory-toward-experienced-colleagues|LongMemEval-V2: Evaluating Long-Term Agent Memory Toward Experienced Colleagues]]
 - [[notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts|Signed provenance for MCP tool results: the envelope, and the consumer that acts]]
+- [[notes-on-understanding-authorization-in-mcp-model-context-protocol|Understanding Authorization in MCP - Model Context Protocol]]
 
 ## Notes
 
@@ -158,6 +159,7 @@
 - [[registry-driven-discovery-keeps-a-least-privilege-gateway-s-catalog-current|Registry-driven discovery keeps a least-privilege gateway's catalog current]]
 - [[trajectory-memory-fails-without-event-and-strategy-layers|Trajectory memory fails without event and strategy layers]]
 - [[signed-provenance-carries-an-origin-assertion-across-the-gateway-boundary|Signed provenance carries an origin assertion across the gateway boundary]]
+- [[oauth-step-up-scopes-make-per-tool-grants-re-checkable-in-a-registry-tracked-gateway|OAuth step-up scopes make per-tool grants re-checkable in a registry-tracked gateway]]
 
 ## Open questions
 
