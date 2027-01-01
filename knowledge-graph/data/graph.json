@@ -52270,6 +52270,56 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-bootstrap-bound-ci-gate-needs-a-rolling-baseline-and-a-canary-over-live-traffic.md"
+    },
+    {
+      "id": "raw-github-gjusev-reliagate-your-agent-passed-ci-once-that-proves-nothing-pass-k-paired",
+      "type": "RawArticle",
+      "label": "GitHub - Gjusev/reliagate: Your agent passed CI once. That proves nothing. pass^k, paired McNemar and an exit-coded CI gate for AI agents evaluated with repeated runs. Pure Python, zero dependencies.",
+      "title": "GitHub - Gjusev/reliagate: Your agent passed CI once. That proves nothing. pass^k, paired McNemar and an exit-coded CI gate for AI agents evaluated with repeated runs. Pure Python, zero dependencies.",
+      "url": "https://github.com/Gjusev/reliagate",
+      "hash_sha256": "9c02ce7b8cac8639",
+      "fetched_at": "2027-01-01T22:01:38Z",
+      "fetch_status": "ok",
+      "domain": "github.com",
+      "path": "raw/github-gjusev-reliagate-your-agent-passed-ci-once-that-proves-nothing-pass-k-paired.md",
+      "created_at": "2027-01-01T22:10:50Z"
+    },
+    {
+      "id": "notes-on-github-gjusev-reliagate-your-agent-passed-ci-once-that-proves-nothing-pass-k-paired",
+      "type": "SourceNote",
+      "label": "Notes on: GitHub - Gjusev/reliagate: Your agent passed CI once. That proves nothing. pass^k, paired McNemar and an exit-coded CI gate for AI agents evaluated with repeated runs. Pure Python, zero dependencies.",
+      "title": "Notes on: GitHub - Gjusev/reliagate: Your agent passed CI once. That proves nothing. pass^k, paired McNemar and an exit-coded CI gate for AI agents evaluated with repeated runs. Pure Python, zero dependencies.",
+      "raw": "github-gjusev-reliagate-your-agent-passed-ci-once-that-proves-nothing-pass-k-paired",
+      "url": "https://github.com/Gjusev/reliagate",
+      "created_at": "2027-01-01T22:02:23Z",
+      "updated_at": "2027-01-01T22:02:23Z",
+      "path": "source-notes/notes-on-github-gjusev-reliagate-your-agent-passed-ci-once-that-proves-nothing-pass-k-paired.md"
+    },
+    {
+      "id": "per-task-paired-gates-catch-regressions-that-pass-k-hides",
+      "type": "EvergreenNote",
+      "label": "Per-task paired gates catch regressions that pass@k hides",
+      "title": "Per-task paired gates catch regressions that pass@k hides",
+      "slug": "per-task-paired-gates-catch-regressions-that-pass-k-hides",
+      "inputs": [
+        "notes-on-github-gjusev-reliagate-your-agent-passed-ci-once-that-proves-nothing-pass-k-paired",
+        "fast-cheap-checks-gate-merges-while-paired-pass-k-runs-nightly-and-pre-release"
+      ],
+      "provenance_urls": [
+        "https://github.com/Gjusev/reliagate",
+        "https://www.evalsuites.com/guides/production-ai-agent-eval-suite-ci-cd",
+        "https://makeyouragent.ai/blog/stop-flaky-ai-agent-evals-release-gates",
+        "https://www.endorlabs.com/learn/why-evals-are-the-missing-layer-in-integration-testing",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2027-01-01T22:09:08Z",
+      "updated_at": "2027-01-01T22:09:08Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/per-task-paired-gates-catch-regressions-that-pass-k-hides.md"
     }
   ],
   "edges": [
@@ -80388,6 +80438,90 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-agent-failure-patterns-a-field-guide-papaya",
+      "target": "support-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow",
+      "target": "support-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow",
+      "target": "judge-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow",
+      "target": "exit-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring",
+      "target": "support-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-encrypted-reasoning-blocks-need-request-path-policy",
+      "target": "support-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-guard-explained-improve-agent-harnesses-without-hiding-regressions",
+      "target": "support-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
+      "target": "support-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "agent-observability-is-a-lifecycle-not-a-dashboard",
+      "target": "support-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "failure-patterns-only-separate-fatal-from-non-fatal-when-measured-per-business-use-case",
+      "target": "support-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "freshness-is-a-machine-checked-precondition-of-the-write",
+      "target": "support-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability",
+      "target": "support-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -82061,6 +82195,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-github-effram360-judgecal-statistically-rigorous-batch-first-reliability-auditing-for-llm",
       "target": "raw-github-effram360-judgecal-statistically-rigorous-batch-first-reliability-auditing-for-llm"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-github-gjusev-reliagate-your-agent-passed-ci-once-that-proves-nothing-pass-k-paired",
+      "target": "raw-github-gjusev-reliagate-your-agent-passed-ci-once-that-proves-nothing-pass-k-paired"
     },
     {
       "type": "SUMMARIZES",
@@ -92726,6 +92865,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "per-task-paired-gates-catch-regressions-that-pass-k-hides",
+      "target": "notes-on-github-gjusev-reliagate-your-agent-passed-ci-once-that-proves-nothing-pass-k-paired"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "per-task-paired-gates-catch-regressions-that-pass-k-hides",
+      "target": "fast-cheap-checks-gate-merges-while-paired-pass-k-runs-nightly-and-pre-release"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "per-turn-conformal-error-budgets-turn-stopping-into-a-coverage-guaranteed-rule",
       "target": "notes-on-adaptive-stopping-for-multi-turn-llm-reasoning"
     },
@@ -96782,85 +96931,22 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-ai-agent-failure-patterns-a-field-guide-papaya",
-      "target": "support-agent",
+      "source": "notes-on-github-gjusev-reliagate-your-agent-passed-ci-once-that-proves-nothing-pass-k-paired",
+      "target": "agent-evals",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow",
-      "target": "support-agent",
+      "source": "notes-on-github-gjusev-reliagate-your-agent-passed-ci-once-that-proves-nothing-pass-k-paired",
+      "target": "your-agent",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow",
-      "target": "judge-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow",
-      "target": "exit-code",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring",
-      "target": "support-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-encrypted-reasoning-blocks-need-request-path-policy",
-      "target": "support-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-guard-explained-improve-agent-harnesses-without-hiding-regressions",
-      "target": "support-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
-      "target": "support-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "agent-observability-is-a-lifecycle-not-a-dashboard",
-      "target": "support-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "failure-patterns-only-separate-fatal-from-non-fatal-when-measured-per-business-use-case",
-      "target": "support-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "freshness-is-a-machine-checked-precondition-of-the-write",
-      "target": "support-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability",
-      "target": "support-agent",
+      "source": "notes-on-github-gjusev-reliagate-your-agent-passed-ci-once-that-proves-nothing-pass-k-paired",
+      "target": "agentic-systems",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

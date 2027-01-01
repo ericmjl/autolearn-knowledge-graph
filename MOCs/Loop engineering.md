@@ -240,6 +240,7 @@
 - [[notes-on-why-your-llm-alerting-is-always-two-weeks-late-tianpan-co|Why Your LLM Alerting Is Always Two Weeks Late - TianPan.co]]
 - [[notes-on-conformal-prediction-silently-breaks-under-drift-and-how-to-make-it-hold|Conformal prediction silently breaks under drift - and how to make it hold]]
 - [[notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents|What 1,000+ Harness Experiments Taught Me About Self-Improving Agents]]
+- [[notes-on-github-gjusev-reliagate-your-agent-passed-ci-once-that-proves-nothing-pass-k-paired|GitHub - Gjusev/reliagate: Your agent passed CI once. That proves nothing. pass^k, paired McNemar and an exit-coded CI gate for AI agents evaluated with repeated runs. Pure Python, zero dependencies.]]
 
 ## Notes
 
@@ -504,6 +505,7 @@
 - [[golden-run-fingerprints-catch-structural-regression-output-tests-miss|Golden-run fingerprints catch structural regression output tests miss]]
 - [[a-supervisor-boundary-and-persistent-working-memory-keep-self-improving-harness-edits|A supervisor boundary and persistent working memory keep self-improving harness edits compounding]]
 - [[a-bootstrap-bound-ci-gate-needs-a-rolling-baseline-and-a-canary-over-live-traffic|A bootstrap-bound CI gate needs a rolling baseline and a canary over live traffic]]
+- [[per-task-paired-gates-catch-regressions-that-pass-k-hides|Per-task paired gates catch regressions that pass@k hides]]
 
 ## Open questions
 
