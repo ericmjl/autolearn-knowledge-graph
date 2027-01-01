@@ -1259,6 +1259,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "chapter-4-scaling-evals-with-slms": {
+  "title": "Chapter 4: Scaling Evals with SLMs",
+  "url": "https://permi.tech/eval-engineering-book/scaling-evals-with-slms/",
+  "authors": "",
+  "publication": "Eval Engineering",
+  "date": "2026-04-08"
+ },
  "characterizing-and-detecting-unfaithful-work-reports-by-coding-agents": {
   "title": "Characterizing and Detecting Unfaithful Work Reports by Coding Agents",
   "url": "https://arxiv.org/html/2611.25760v1",
