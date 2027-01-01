@@ -1,0 +1,108 @@
+{
+ "note": "per-task-paired-gates-catch-regressions-that-pass-k-hides",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "540730a7d0076c59",
+ "extracted_at": "2027-01-01T17:14:47-05:00",
+ "prompt_tokens": 1510,
+ "completion_tokens": 3979,
+ "reasoning_tokens": 3267,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 155.9,
+ "completion_tokens_all": 3979,
+ "entities": [
+  {
+   "name": "paired gates",
+   "type": "Concept",
+   "quote": "Per-task paired gates catch regressions that pass@k hides"
+  },
+  {
+   "name": "reliagate",
+   "type": "Tool",
+   "quote": "In the reliagate source, every task runs k times"
+  },
+  {
+   "name": "McNemar test",
+   "type": "Method",
+   "quote": "with an exact McNemar test, Wilcoxon and a Newcombe interval alongside"
+  },
+  {
+   "name": "pass@k",
+   "type": "Metric",
+   "quote": "at k=4 the pass@k minus pass^k gap reaches +0.20"
+  },
+  {
+   "name": "pass^2",
+   "type": "Metric",
+   "quote": "pass^2 = 0.907 with a Wilson 95% CI of [0.878, 0.930]"
+  },
+  {
+   "name": "tau-bench retail",
+   "type": "Dataset",
+   "quote": "On 494 tau-bench retail tasks at k=2"
+  },
+  {
+   "name": "Gjusev",
+   "type": "Person",
+   "quote": "GitHub - Gjusev/reliagate: Your agent passed CI once."
+  }
+ ],
+ "relations": [
+  {
+   "source": "paired gates",
+   "relation": "improves_on",
+   "target": "pass@k",
+   "quote": "Per-task paired gates catch regressions that pass@k hides",
+   "verifier": "supported",
+   "verifier_reason": "Quote says paired gates catch regressions pass@k hides."
+  },
+  {
+   "source": "reliagate",
+   "relation": "uses",
+   "target": "McNemar test",
+   "quote": "In the reliagate source, every task runs k times and the release gate reads paired switches between baseline and candidate on \"consistently solved\" with an exact McNemar test",
+   "verifier": "supported",
+   "verifier_reason": "Quote says reliagate uses an exact McNemar test.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "pass^2",
+   "relation": "evaluated_on",
+   "target": "tau-bench retail",
+   "quote": "On 494 tau-bench retail tasks at k=2, pass^2 = 0.907",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports pass^2 on 494 tau-bench retail tasks."
+  },
+  {
+   "source": "reliagate",
+   "relation": "proposed_by",
+   "target": "Gjusev",
+   "quote": "GitHub - Gjusev/reliagate: Your agent passed CI once.",
+   "verifier": "supported",
+   "verifier_reason": "GitHub path Gjusev/reliagate indicates Gjusev as author/owner."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "pass@k",
+    "relation": "contrasts_with",
+    "target": "pass^k",
+    "quote": "at k=4 the pass@k minus pass^k gap reaches +0.20"
+   },
+   "reason": "self relation"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

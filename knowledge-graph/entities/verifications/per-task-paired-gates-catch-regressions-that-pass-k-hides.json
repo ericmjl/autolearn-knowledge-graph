@@ -1,0 +1,46 @@
+{
+ "note": "per-task-paired-gates-catch-regressions-that-pass-k-hides",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 984,
+ "completion_tokens": 723,
+ "reasoning_tokens": 553,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 27.8,
+ "completion_tokens_all": 723,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "paired gates",
+   "relation": "improves_on",
+   "target": "pass@k",
+   "verdict": "supported",
+   "reason": "Quote says paired gates catch regressions pass@k hides."
+  },
+  {
+   "id": 1,
+   "source": "reliagate",
+   "relation": "uses",
+   "target": "McNemar test",
+   "verdict": "supported",
+   "reason": "Quote says reliagate uses an exact McNemar test."
+  },
+  {
+   "id": 2,
+   "source": "pass^2",
+   "relation": "evaluated_on",
+   "target": "tau-bench retail",
+   "verdict": "supported",
+   "reason": "Quote reports pass^2 on 494 tau-bench retail tasks."
+  },
+  {
+   "id": 3,
+   "source": "reliagate",
+   "relation": "proposed_by",
+   "target": "Gjusev",
+   "verdict": "supported",
+   "reason": "GitHub path Gjusev/reliagate indicates Gjusev as author/owner."
+  }
+ ]
+}

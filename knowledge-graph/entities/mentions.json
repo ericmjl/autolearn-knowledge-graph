@@ -240,7 +240,7 @@
   "type": "Concept",
   "quote": "A green merge gate can miss production drift for days. A 200-example suite returns 0.91 on suite groundedness while live traffic sits at 0.68 for hours, and a bootstrap-bound gate can pass every PR.",
   "id": "bootstrap-bound-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-bootstrap-bound-ci-gate-needs-a-rolling-baseline-and-a-canary-over-live-traffic",
@@ -249,7 +249,7 @@
   "type": "Concept",
   "quote": "a rolling 7-day baseline, refreshed nightly, keeps the gate pointed at what the product produces now.",
   "id": "rolling-7-day-baseline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-bootstrap-bound-ci-gate-needs-a-rolling-baseline-and-a-canary-over-live-traffic",
@@ -276,7 +276,7 @@
   "type": "Method",
   "quote": "captured traces score against the incumbent rolling mean on a paired bootstrap CI",
   "id": "paired-bootstrap-ci",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-bootstrap-bound-ci-gate-needs-a-rolling-baseline-and-a-canary-over-live-traffic",
@@ -285,7 +285,7 @@
   "type": "Tool",
   "quote": "In the Future AGI workflow, cheap and fast come from the deterministic and NLI-backed classifier layers that run on every PR",
   "id": "future-agi-workflow",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-bootstrap-bound-ci-gate-needs-a-rolling-baseline-and-a-canary-over-live-traffic",
@@ -294,7 +294,7 @@
   "type": "Metric",
   "quote": "A 200-example suite returns 0.91 on suite groundedness while live traffic sits at 0.68 for hours",
   "id": "suite-groundedness",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-bootstrap-bound-ci-gate-needs-a-rolling-baseline-and-a-canary-over-live-traffic",
@@ -303,7 +303,7 @@
   "type": "Concept",
   "quote": "the delta gate (Welch's t-test, p below 0.05, effect above a 0.03 noise floor) catches slow drift the floor misses",
   "id": "delta-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-bootstrap-bound-ci-gate-needs-a-rolling-baseline-and-a-canary-over-live-traffic",
@@ -330,7 +330,7 @@
   "type": "Concept",
   "quote": "Absolute per-rubric floors catch catastrophic drift; the delta gate (Welch's t-test, p below 0.05, effect above a 0.03 noise floor) catches slow drift the floor misses",
   "id": "per-rubric-floors",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-cache-breakpoint-at-the-system-prompt-boundary-holds-the-system-prompt-across-compaction",
@@ -68874,7 +68874,7 @@
   "type": "Method",
   "quote": "dual gating (absolute per-rubric floors plus Welch t-test delta against a rolling 7-day baseline)",
   "id": "dual-gating",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow",
@@ -68883,7 +68883,7 @@
   "type": "Method",
   "quote": "dual gating (absolute per-rubric floors plus Welch t-test delta against a rolling 7-day baseline)",
   "id": "welch-s-t-test",
-  "how": "auto-merge string=0.92 cos=0.97"
+  "how": "alias"
  },
  {
   "note": "notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow",
@@ -68901,7 +68901,7 @@
   "type": "Method",
   "quote": "The classifier cascade drops judge cost by roughly an order of magnitude. JSON schema validation, regex on tool-call structure, exact-match on golden examples, citation existence and Scanner classes run at zero API spend; the NLI-backed classifier rubrics (faithfulness, claim_support, rag_faithfulness, factual_consistency) score the semantic axes pattern-matching cannot see.",
   "id": "classifier-cascade",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow",
@@ -68910,7 +68910,7 @@
   "type": "Method",
   "quote": "The classifier cascade drops judge cost by roughly an order of magnitude. JSON schema validation, regex on tool-call structure, exact-match on golden examples, citation existence and Scanner classes run at zero API spend; the NLI-backed classifier rubrics (faithfulness, claim_support, rag_faithfulness, factual_consistency) score the semantic axes pattern-matching cannot see.",
   "id": "nli-backed-classifier",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow",
@@ -68919,7 +68919,7 @@
   "type": "Method",
   "quote": "Paired-comparison bootstrap CI detects smaller regressions at the same sample budget. The paired test runs the same examples through the candidate and the baseline (n_boot = 10,000) and returns the 95 percent CI for the delta; the paired test has tighter variance than the independent two-sample test.",
   "id": "paired-comparison-bootstrap-ci",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow",
@@ -68928,7 +68928,7 @@
   "type": "Method",
   "quote": "Paired-comparison bootstrap CI detects smaller regressions at the same sample budget. The paired test runs the same examples through the candidate and the baseline (n_boot = 10,000) and returns the 95 percent CI for the delta; the paired test has tighter variance than the independent two-sample test.",
   "id": "independent-two-sample-test",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow",
@@ -68937,7 +68937,7 @@
   "type": "Tool",
   "quote": "The fi CLI (agent-learn eval-cli) partitions exits: 0 pass, 1 assertion failure, 2 hard-fail, 3 alarm, 4, 5, 6 retry, 7 escalate. Treat the exit code as the contract",
   "id": "fi-cli",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow",
@@ -68946,7 +68946,7 @@
   "type": "Concept",
   "quote": "The fi CLI (agent-learn eval-cli) partitions exits: 0 pass, 1 assertion failure, 2 hard-fail, 3 alarm, 4, 5, 6 retry, 7 escalate. Treat the exit code as the contract",
   "id": "exit-code",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow",
@@ -85182,6 +85182,51 @@
   "type": "Paper",
   "quote": "a IJCNLP 2025 systematic study reports the median model flipping its verdict",
   "id": "ijcnlp-2025-systematic-study",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-gjusev-reliagate-your-agent-passed-ci-once-that-proves-nothing-pass-k-paired",
+  "kind": "source-note",
+  "surface": "reliagate",
+  "type": "Tool",
+  "quote": "reliagate (Youssef Ouhaghi) is a zero-dependency, 148-test toolkit for evaluating agentic systems with repeated runs.",
+  "id": "reliagate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-gjusev-reliagate-your-agent-passed-ci-once-that-proves-nothing-pass-k-paired",
+  "kind": "source-note",
+  "surface": "Youssef Ouhaghi",
+  "type": "Person",
+  "quote": "reliagate (Youssef Ouhaghi) is a zero-dependency, 148-test toolkit for evaluating agentic systems with repeated runs.",
+  "id": "youssef-ouhaghi",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-gjusev-reliagate-your-agent-passed-ci-once-that-proves-nothing-pass-k-paired",
+  "kind": "source-note",
+  "surface": "pass^k",
+  "type": "Metric",
+  "quote": "reliagate runs every task k times and asks whether it is solved consistently: pass^k measures all-k success, unbiased pass@k measures at-least-once",
+  "id": "pass-k",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-gjusev-reliagate-your-agent-passed-ci-once-that-proves-nothing-pass-k-paired",
+  "kind": "source-note",
+  "surface": "unbiased pass@k",
+  "type": "Metric",
+  "quote": "reliagate runs every task k times and asks whether it is solved consistently: pass^k measures all-k success, unbiased pass@k measures at-least-once",
+  "id": "unbiased-pass-k",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-gjusev-reliagate-your-agent-passed-ci-once-that-proves-nothing-pass-k-paired",
+  "kind": "source-note",
+  "surface": "tau-bench",
+  "type": "Dataset",
+  "quote": "The first study applies reliagate to 494 tau-bench retail tasks at k=2",
+  "id": "tau-bench",
   "how": "alias"
  },
  {
@@ -154609,6 +154654,69 @@
   "quote": "agentic routing multiplies cost further",
   "id": "agentic-routing",
   "how": "alias"
+ },
+ {
+  "note": "per-task-paired-gates-catch-regressions-that-pass-k-hides",
+  "kind": "evergreen",
+  "surface": "paired gates",
+  "type": "Concept",
+  "quote": "Per-task paired gates catch regressions that pass@k hides",
+  "id": "paired-gates",
+  "how": "new"
+ },
+ {
+  "note": "per-task-paired-gates-catch-regressions-that-pass-k-hides",
+  "kind": "evergreen",
+  "surface": "reliagate",
+  "type": "Tool",
+  "quote": "In the reliagate source, every task runs k times",
+  "id": "reliagate",
+  "how": "alias"
+ },
+ {
+  "note": "per-task-paired-gates-catch-regressions-that-pass-k-hides",
+  "kind": "evergreen",
+  "surface": "McNemar test",
+  "type": "Method",
+  "quote": "with an exact McNemar test, Wilcoxon and a Newcombe interval alongside",
+  "id": "mcnemar-s-test",
+  "how": "alias"
+ },
+ {
+  "note": "per-task-paired-gates-catch-regressions-that-pass-k-hides",
+  "kind": "evergreen",
+  "surface": "pass@k",
+  "type": "Metric",
+  "quote": "at k=4 the pass@k minus pass^k gap reaches +0.20",
+  "id": "pass-k",
+  "how": "alias"
+ },
+ {
+  "note": "per-task-paired-gates-catch-regressions-that-pass-k-hides",
+  "kind": "evergreen",
+  "surface": "pass^2",
+  "type": "Metric",
+  "quote": "pass^2 = 0.907 with a Wilson 95% CI of [0.878, 0.930]",
+  "id": "pass-2",
+  "how": "alias"
+ },
+ {
+  "note": "per-task-paired-gates-catch-regressions-that-pass-k-hides",
+  "kind": "evergreen",
+  "surface": "tau-bench retail",
+  "type": "Dataset",
+  "quote": "On 494 tau-bench retail tasks at k=2",
+  "id": "tau-bench-retail",
+  "how": "new"
+ },
+ {
+  "note": "per-task-paired-gates-catch-regressions-that-pass-k-hides",
+  "kind": "evergreen",
+  "surface": "Gjusev",
+  "type": "Person",
+  "quote": "GitHub - Gjusev/reliagate: Your agent passed CI once.",
+  "id": "gjusev",
+  "how": "new"
  },
  {
   "note": "per-turn-conformal-error-budgets-turn-stopping-into-a-coverage-guaranteed-rule",

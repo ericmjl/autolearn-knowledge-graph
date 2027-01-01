@@ -11722,7 +11722,8 @@
    "name": "McNemar's test",
    "type": "Method",
    "aliases": [
-    "McNemar tests"
+    "McNemar tests",
+    "McNemar test"
    ],
    "status": "auto"
   },
@@ -72943,6 +72944,42 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "reliagate": {
+   "name": "reliagate",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "youssef-ouhaghi": {
+   "name": "Youssef Ouhaghi",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "unbiased-pass-k": {
+   "name": "unbiased pass@k",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "paired-gates": {
+   "name": "paired gates",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tau-bench-retail": {
+   "name": "tau-bench retail",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gjusev": {
+   "name": "Gjusev",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -114398,6 +114435,26 @@
    "string": 0.75,
    "cosine": 0.855,
    "note": "notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "paired gates",
+   "b": "hard gates",
+   "b_id": "hard-gates",
+   "string": 0.8,
+   "cosine": 0.771,
+   "note": "per-task-paired-gates-catch-regressions-that-pass-k-hides",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "tau-bench retail",
+   "b": "tau^2-Retail",
+   "b_id": "tau-2-retail",
+   "string": 0.786,
+   "cosine": 0.848,
+   "note": "per-task-paired-gates-catch-regressions-that-pass-k-hides",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

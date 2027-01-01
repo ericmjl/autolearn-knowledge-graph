@@ -1,0 +1,87 @@
+{
+ "note": "notes-on-github-gjusev-reliagate-your-agent-passed-ci-once-that-proves-nothing-pass-k-paired",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "33678901e3d5dd05",
+ "extracted_at": "2027-01-01T17:14:25-05:00",
+ "prompt_tokens": 1779,
+ "completion_tokens": 3346,
+ "reasoning_tokens": 2729,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 134.0,
+ "completion_tokens_all": 3346,
+ "entities": [
+  {
+   "name": "reliagate",
+   "type": "Tool",
+   "quote": "reliagate (Youssef Ouhaghi) is a zero-dependency, 148-test toolkit for evaluating agentic systems with repeated runs."
+  },
+  {
+   "name": "Youssef Ouhaghi",
+   "type": "Person",
+   "quote": "reliagate (Youssef Ouhaghi) is a zero-dependency, 148-test toolkit for evaluating agentic systems with repeated runs."
+  },
+  {
+   "name": "pass^k",
+   "type": "Metric",
+   "quote": "reliagate runs every task k times and asks whether it is solved consistently: pass^k measures all-k success, unbiased pass@k measures at-least-once"
+  },
+  {
+   "name": "unbiased pass@k",
+   "type": "Metric",
+   "quote": "reliagate runs every task k times and asks whether it is solved consistently: pass^k measures all-k success, unbiased pass@k measures at-least-once"
+  },
+  {
+   "name": "tau-bench",
+   "type": "Dataset",
+   "quote": "The first study applies reliagate to 494 tau-bench retail tasks at k=2"
+  }
+ ],
+ "relations": [
+  {
+   "source": "reliagate",
+   "relation": "proposed_by",
+   "target": "Youssef Ouhaghi",
+   "quote": "reliagate (Youssef Ouhaghi) is a zero-dependency, 148-test toolkit for evaluating agentic systems with repeated runs.",
+   "verifier": "supported",
+   "verifier_reason": "Quote identifies Youssef Ouhaghi as reliagate's creator/author."
+  },
+  {
+   "source": "reliagate",
+   "relation": "measured_by",
+   "target": "pass^k",
+   "quote": "reliagate runs every task k times and asks whether it is solved consistently: pass^k measures all-k success, unbiased pass@k measures at-least-once",
+   "verifier": "supported",
+   "verifier_reason": "Quote says reliagate runs tasks k times and pass^k measures all-k success."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 5,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "reliagate",
+   "relation": "uses",
+   "target": "unbiased pass@k",
+   "quote": "reliagate runs every task k times and asks whether it is solved consistently: pass^k measures all-k success, unbiased pass@k measures at-least-once",
+   "verifier": "co_mention",
+   "verifier_reason": "Unbiased pass@k is defined but not explicitly said to be used by reliagate.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "reliagate",
+   "relation": "evaluated_on",
+   "target": "tau-bench",
+   "quote": "The first study applies reliagate to 494 tau-bench retail tasks at k=2",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says reliagate is applied to tau-bench tasks, not that reliagate is evaluated on it."
+  }
+ ]
+}

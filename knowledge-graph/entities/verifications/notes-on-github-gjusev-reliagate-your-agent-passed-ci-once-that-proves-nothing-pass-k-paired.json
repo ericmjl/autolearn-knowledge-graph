@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-github-gjusev-reliagate-your-agent-passed-ci-once-that-proves-nothing-pass-k-paired",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1019,
+ "completion_tokens": 1568,
+ "reasoning_tokens": 1376,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 61.9,
+ "completion_tokens_all": 1568,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "reliagate",
+   "relation": "proposed_by",
+   "target": "Youssef Ouhaghi",
+   "verdict": "supported",
+   "reason": "Quote identifies Youssef Ouhaghi as reliagate's creator/author."
+  },
+  {
+   "id": 1,
+   "source": "reliagate",
+   "relation": "measured_by",
+   "target": "pass^k",
+   "verdict": "supported",
+   "reason": "Quote says reliagate runs tasks k times and pass^k measures all-k success."
+  },
+  {
+   "id": 2,
+   "source": "reliagate",
+   "relation": "uses",
+   "target": "unbiased pass@k",
+   "verdict": "co_mention",
+   "reason": "Unbiased pass@k is defined but not explicitly said to be used by reliagate."
+  },
+  {
+   "id": 3,
+   "source": "reliagate",
+   "relation": "evaluated_on",
+   "target": "tau-bench",
+   "verdict": "wrong_type",
+   "reason": "Quote says reliagate is applied to tau-bench tasks, not that reliagate is evaluated on it."
+  }
+ ]
+}
