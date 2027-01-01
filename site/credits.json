@@ -2064,6 +2064,13 @@
   "publication": "LatentEval",
   "date": "2026-07-10"
  },
+ "evidence-grounded-disagreement-in-agentic-code-review-adversarial-review-agentpatterns-ai": {
+  "title": "Evidence-Grounded Disagreement in Agentic Code Review (Adversarial Review) — AgentPatterns.ai",
+  "url": "https://agentpatterns.ai/code-review/evidence-grounded-disagreement/",
+  "authors": "",
+  "publication": "AgentPatterns.ai",
+  "date": "2026-08-25"
+ },
  "evidentialrag-quantifying-and-mitigating-information-conflict-in-multi-source-retrieval": {
   "title": "EvidentialRAG: Quantifying and Mitigating Information Conflict in Multi-Source Retrieval-Augmented Generation via Evidential Deep Learning",
   "url": "https://arxiv.org/html/2607.10491",
