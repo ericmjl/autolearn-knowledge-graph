@@ -5921,6 +5921,13 @@
   "publication": "Beaker",
   "date": "2026-11-19"
  },
+ "understanding-authorization-in-mcp-model-context-protocol": {
+  "title": "Understanding Authorization in MCP - Model Context Protocol",
+  "url": "https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/authorization",
+  "authors": "Understanding Authorization",
+  "publication": "Model Context Protocol",
+  "date": "2026-07-28"
+ },
  "updating-the-taxonomy-of-failure-modes-in-agentic-ai-systems-what-a-year-of-red-teaming": {
   "title": "Updating the taxonomy of failure modes in agentic AI systems: What a year of red teaming taught us | Microsoft Security Blog",
   "url": "https://www.microsoft.com/en-us/security/blog/2026/06/04/updating-taxonomy-failure-modes-agentic-ai-systems-year-red-teaming-taught-us/",
