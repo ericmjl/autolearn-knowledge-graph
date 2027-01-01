@@ -3842,6 +3842,13 @@
   "publication": "arXiv",
   "date": "2025-04-10"
  },
+ "mitigating-lost-in-multi-turn-conversation-via-curriculum-rl-with-verifiable-accuracy-and": {
+  "title": "Mitigating Lost in Multi-turn Conversation via Curriculum RL with Verifiable Accuracy and Abstention Rewards",
+  "url": "https://arxiv.org/html/2510.18731",
+  "authors": "Affiliation University",
+  "publication": "arXiv",
+  "date": "2025-05-08"
+ },
  "mlflow-open-source-ai-platform-for-agents-llms-models": {
   "title": "MLflow — Open Source AI Platform for Agents, LLMs & Models",
   "url": "https://mlflow.org/docs/latest/genai/eval-monitor/running-evaluation/traces/",
