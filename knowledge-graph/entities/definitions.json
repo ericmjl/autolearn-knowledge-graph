@@ -6575,6 +6575,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage identifies it as Lars Faye's paper and reports its arguments about atrophy, 47% debugging drop-off, and truncated junior learning."
   },
+  "agentic-coding-velocity": {
+   "candidate": "Agentic coding velocity is a measure of how much coding velocity agentic work preserves; graduated oversight preserves 84-97% of it (91% central estimate) while keeping compliance evidence coverage.",
+   "evidence_quote": "Graduated oversight preserves 84-97% of agentic coding velocity (91% central estimate) while keeping compliance evidence coverage.",
+   "generated_at": "2026-12-31T20:47:35-05:00",
+   "input_hash": "0389dc840fa07114",
+   "model": "inkling-2-mini",
+   "name": "agentic coding velocity",
+   "prompt_version": "d4",
+   "source_notes": [
+    "per-action-risk-tiers-stay-honest-only-when-re-scored-as-new-action-types-appear"
+   ],
+   "text": "",
+   "type": "Metric",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passage only reports that graduated oversight preserves 84-97% of it; no definition of what it is."
+  },
   "agentic-context-engineering": {
    "evidence_quote": "Agentic Context Engineering (ACE) has three components to maintain one context playbook of bullet points",
    "generated_at": "2026-12-05T04:24:03-05:00",
@@ -11262,6 +11278,21 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passage tracks approval rate alongside time-to-decision, denials/modifications, requests per shift, and failed post-action checks."
+  },
+  "approve-rung": {
+   "evidence_quote": "with MCP elicitation and LangGraph human-in-the-loop as the Approve rung",
+   "generated_at": "2026-12-31T20:47:35-05:00",
+   "input_hash": "88b922ecb05de950",
+   "model": "inkling-2-mini",
+   "name": "Approve rung",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base"
+   ],
+   "text": "The Approve rung is one of four rungs in a ladder that routes agent actions by consequence, implemented with MCP elicitation and LangGraph human-in-the-loop.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it is one of four rungs routing agent actions by consequence, implemented via MCP elicitation and LangGraph human-in-the-loop."
   },
   "apps-code-backdooring": {
    "generated_at": "2026-12-05T22:25:59-05:00",
@@ -29899,6 +29930,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage identifies collusion checks as control evaluations used to estimate monitor recall on adversarially-constructed distributions."
+  },
+  "combined-score": {
+   "evidence_quote": "A combined score in 0..6 picks the baseline tier (auto <=1, validate <=3, approve <=5, multi_approve above)",
+   "generated_at": "2026-12-31T20:47:35-05:00",
+   "input_hash": "0a3cc7cc528e868a",
+   "model": "inkling-2-mini",
+   "name": "combined score",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base"
+   ],
+   "text": "A combined score is a 0..6 measure that picks the baseline tier for agent actions, with auto <=1, validate <=3, approve <=5, and multi_approve above; reversibility and regulatory impact floor the tier rather than lower it.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage states a 0..6 combined score picks the baseline tier with the given thresholds and flooring behavior."
   },
   "cometkiwi": {
    "evidence_quote": "COMETKiwi top reference-free in WMT22 and WMT23",
@@ -65199,6 +65245,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says TELBench collects real trajectories from GAIA-val among other sources."
   },
+  "gaie": {
+   "evidence_quote": "The GAIE framework, a three-tier graduated oversight model for regulated-domain agentic coding",
+   "generated_at": "2026-12-31T20:47:57-05:00",
+   "input_hash": "f4ad24ccc02610da",
+   "model": "inkling-2-mini",
+   "name": "GAIE",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base"
+   ],
+   "text": "GAIE is a three-tier graduated oversight model for regulated-domain agentic coding that reports preserving 84-97% of agentic coding velocity while maintaining compliance evidence coverage.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly defines GAIE as a three-tier graduated oversight model for regulated-domain agentic coding reporting 84-97% velocity preservation with compliance evidence coverage."
+  },
   "gain": {
    "evidence_quote": "drops HarnessEvolve's gain from 8.57 to 3.81 percentage points",
    "generated_at": "2026-12-06T02:29:12-05:00",
@@ -68535,6 +68596,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly states dedicated authority checking work rather than sitting in shared context, with Congress overseeing agencies as example."
   },
+  "governance-theater": {
+   "evidence_quote": "A gate with a perfect promotion policy on a stale tier is governance theater",
+   "generated_at": "2026-12-31T20:47:57-05:00",
+   "input_hash": "acbb2e26c474a919",
+   "model": "inkling-2-mini",
+   "name": "governance theater",
+   "prompt_version": "d4",
+   "source_notes": [
+    "per-action-risk-tiers-stay-honest-only-when-re-scored-as-new-action-types-appear"
+   ],
+   "text": "Governance theater is what a gate becomes when it has a perfect promotion policy on a stale tier, or when a correctly scored tier is never re-validated as new tools or action types appear.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly equates governance theater with a perfect promotion policy on a stale tier or a correctly scored tier never re-validated as new tools/action types appear."
+  },
   "governed-metadata-catalog": {
    "evidence_quote": "the enterprise answer is a governed metadata catalog connected to LLMs via MCP or API",
    "generated_at": "2026-12-05T07:44:46-05:00",
@@ -69641,6 +69717,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage states the model runs isolated testing first, then controlled connectivity via allow-lists, sandboxed tools, monitored proxy, and promotion gates."
+  },
+  "graduated-oversight": {
+   "evidence_quote": "Calibrating oversight to the actual risk of an action rather than uniform approval everywhere keeps the ladder credible.",
+   "generated_at": "2026-12-31T20:47:57-05:00",
+   "input_hash": "586e4770788d6fe0",
+   "model": "inkling-2-mini",
+   "name": "Graduated oversight",
+   "prompt_version": "d4",
+   "source_notes": [
+    "per-action-risk-tiers-stay-honest-only-when-re-scored-as-new-action-types-appear"
+   ],
+   "text": "Graduated oversight calibrates oversight to the actual risk of an action rather than uniform approval everywhere, preserving 84-97% of agentic coding velocity while keeping compliance evidence coverage.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states graduated oversight calibrates oversight to actual action risk rather than uniform approval, preserving 84-97% velocity with compliance evidence coverage."
   },
   "graduated-promotion-system": {
    "evidence_quote": "run the agent fully air-gapped, open connectivity incrementally, and gate each tier on observed behavior",
@@ -81919,6 +82010,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage lists it among four abuse vectors enabled by portable encrypted reasoning traces."
   },
+  "invocation-logging": {
+   "generated_at": "2026-12-31T20:47:57-05:00",
+   "input_hash": "be93bc6fcf130571",
+   "model": "inkling-2-mini",
+   "name": "invocation logging",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-monitoring-a-bedrock-pilot-in-production"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "invoice-classification-agent": {
    "evidence_quote": "If an invoice-classification agent normally spends 9,000 tokens per accepted invoice and suddenly spends 90,000",
    "generated_at": "2026-12-10T23:49:19-05:00",
@@ -81933,6 +82038,50 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage ties tokens per accepted invoice to early warning for runaway spend."
+  },
+  "invoice-extraction-article": {
+   "evidence_quote": "In the invoice-extraction article, the team replaced a 12-step loop with a single-shot JSON-schema call at temperature 0",
+   "generated_at": "2026-12-31T20:48:16-05:00",
+   "input_hash": "3b9692a4f0d4d839",
+   "model": "inkling-2-mini",
+   "name": "invoice-extraction article",
+   "prompt_version": "d4",
+   "source_notes": [
+    "deterministic-orchestration-beats-agentic-loops-for-bounded-workflows"
+   ],
+   "text": "The invoice-extraction article is a paper describing a team's replacement of a 12-step agentic loop with a single-shot JSON-schema call for invoice extraction.",
+   "type": "Paper",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies it as an article whose team replaced a 12-step loop with a single-shot JSON-schema call for invoice extraction."
+  },
+  "invoke-primitive": {
+   "evidence_quote": "JAZ argues a single expressive invoke primitive can subsume these specialized harnesses.",
+   "generated_at": "2026-12-31T20:48:16-05:00",
+   "input_hash": "e06cbc9246f3612f",
+   "model": "inkling-2-mini",
+   "name": "invoke primitive",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact"
+   ],
+   "text": "An invoke primitive is a single expressive interface that JAZ argues can subsume specialized harnesses.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states JAZ argues a single expressive invoke primitive can subsume specialized harnesses."
+  },
+  "iquest-coder-v1": {
+   "generated_at": "2026-12-31T20:48:16-05:00",
+   "input_hash": "691a371d9558483b",
+   "model": "inkling-2-mini",
+   "name": "IQuest-Coder-V1",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-we-broke-top-ai-agent-benchmarks-and-what-comes-next"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "iris": {
    "evidence_quote": "IRIS is an audit that needs only the returned text",
@@ -81950,6 +82099,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe IRIS as a text-only audit that fingerprints backends from generated numbers/strings, detects substitution/dilution, attributes backend, estimates routing fraction, and sizes query budget."
   },
+  "ironclad-telemetry": {
+   "evidence_quote": "Ironclad Telemetry (a 145-person industrial IoT platform)",
+   "generated_at": "2026-12-31T20:48:16-05:00",
+   "input_hash": "79693c6ceae58c3e",
+   "model": "inkling-2-mini",
+   "name": "Ironclad Telemetry",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-what-is-slice-based-evaluation-why-aggregate-accuracy-numbers-lie-alpesh-nakrani"
+   ],
+   "text": "Ironclad Telemetry is a 145-person industrial IoT platform.",
+   "type": "Organization",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes Ironclad Telemetry as a 145-person industrial IoT platform."
+  },
   "irreversible-side-effects": {
    "evidence_quote": "Irreversible side effects need idempotency plus server-side atomic enforcement.",
    "generated_at": "2026-12-05T13:34:25-05:00",
@@ -81965,6 +82129,36 @@
    "verdict": "supported",
    "verifier_reason": "Passage states idempotency plus server-side atomic enforcement, commit-boundary authorization, idempotent retries."
   },
+  "irreversible-tool-and-authorization-behaviors": {
+   "evidence_quote": "especially irreversible tool and authorization behaviors",
+   "generated_at": "2026-12-31T20:48:41-05:00",
+   "input_hash": "1fb2d78bd9182959",
+   "model": "inkling-2-mini",
+   "name": "irreversible tool and authorization behaviors",
+   "prompt_version": "d4",
+   "source_notes": [
+    "frozen-regression-suites-and-held-out-transfer-not-benchmark-gains-gate-harness-promotion"
+   ],
+   "text": "Irreversible tool and authorization behaviors are previously passed work that can fail even when a task passes the selected benchmark.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states these are previously passed work that can fail even when a task passes the selected benchmark."
+  },
+  "is_termination_msg-hook": {
+   "evidence_quote": "AutoGen reads token usage from the response metadata into a shared counter in the is_termination_msg hook",
+   "generated_at": "2026-12-31T20:48:41-05:00",
+   "input_hash": "39fb0f131d6f44ca",
+   "model": "inkling-2-mini",
+   "name": "is_termination_msg hook",
+   "prompt_version": "d4",
+   "source_notes": [
+    "per-task-class-ceilings-with-tiered-slowdown-keep-agent-cost-inside-a-ceiling"
+   ],
+   "text": "The is_termination_msg hook is the AutoGen hook that reads token usage from response metadata into a shared counter.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states AutoGen reads token usage from response metadata into a shared counter in the is_termination_msg hook."
+  },
   "isaac-dunn": {
    "generated_at": "2026-12-08T23:29:11-05:00",
    "input_hash": "52e0411d4bb976f9",
@@ -81978,6 +82172,21 @@
    "type": "Person",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "iserror": {
+   "evidence_quote": "the isError flag is unsigned and attacker-malleable in transit",
+   "generated_at": "2026-12-31T20:48:41-05:00",
+   "input_hash": "fdb55634db186427",
+   "model": "inkling-2-mini",
+   "name": "isError",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts"
+   ],
+   "text": "isError is the flag that retry logic reads; it is unsigned and attacker-malleable in transit.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states retry logic reads isError and that the flag is unsigned and attacker-malleable in transit."
   },
   "isolated-classification": {
    "evidence_quote": "Contrastive setup beats isolated classification for reward-hack detection.",
@@ -82056,6 +82265,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages state isolation belongs in test-environment design from the outset and takes collections offline or read-only without deleting anything."
+  },
+  "isolation-tier": {
+   "evidence_quote": "Isolation tier sets the floor this pool cannot move",
+   "generated_at": "2026-12-31T20:48:41-05:00",
+   "input_hash": "6038d2c8cf0cec6e",
+   "model": "inkling-2-mini",
+   "name": "Isolation tier",
+   "prompt_version": "d4",
+   "source_notes": [
+    "warm-pool-sizing-is-a-control-loop-over-burst-shape-cost-and-drain-rate"
+   ],
+   "text": "Isolation tier sets the floor a warm pool cannot move, with Firecracker microVMs booting in 125ms with under 5 MiB overhead.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states isolation tier sets the floor the warm pool cannot move, with Firecracker microVMs booting in 125ms under 5 MiB overhead."
   },
   "isolation-triggered-steering": {
    "evidence_quote": "Isolation-triggered self-steering injects an activation vector only when an agent diverges from the contextual majority.",
@@ -82148,6 +82372,35 @@
    "verdict": "supported",
    "verifier_reason": "Passage says Issue #51857 pulls together four community reports on attempted-vs-correct verification, including silent image-handling fallback."
   },
+  "issue-centric-quality": {
+   "generated_at": "2026-12-31T20:48:59-05:00",
+   "input_hash": "e3ae4fdef35eb8f7",
+   "model": "inkling-2-mini",
+   "name": "Issue-Centric Quality",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "issue-lifecycle": {
+   "evidence_quote": "The issue lifecycle is the engine. Every issue moves Open, Annotated, Tested, Fixed, Verified",
+   "generated_at": "2026-12-31T20:48:59-05:00",
+   "input_hash": "83dcb192736784f1",
+   "model": "inkling-2-mini",
+   "name": "issue lifecycle",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric"
+   ],
+   "text": "The issue lifecycle is the engine that moves every issue through Open, Annotated, Tested, Fixed and Verified, with SLOs per state transition to keep it from devolving into a backlog.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states it is the engine moving issues through Open, Annotated, Tested, Fixed, Verified with SLOs per transition."
+  },
   "it-bench": {
    "evidence_quote": "Diagnose Why Enterprise Agents Fail Using IT-Bench and MAST",
    "generated_at": "2026-12-05T17:35:33-05:00",
@@ -82210,6 +82463,65 @@
    "verdict": "supported",
    "verifier_reason": "Passage says MAST was applied to 310 ITBench SRE traces to diagnose failures."
   },
+  "item-by-judge-interaction": {
+   "evidence_quote": "the item-by-judge interaction accounts for 43.9% of total variance",
+   "generated_at": "2026-12-31T20:48:59-05:00",
+   "input_hash": "7c6073b60a00f003",
+   "model": "inkling-2-mini",
+   "name": "item-by-judge interaction",
+   "prompt_version": "d4",
+   "source_notes": [
+    "judge-variance-is-a-named-component-budget-problem-not-a-temperature-problem"
+   ],
+   "text": "The item-by-judge interaction is the component of score variance from the interaction between items and judges in a crossed-random-effects linear mixed model.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes it as a variance component from item-by-judge interaction in a crossed-random-effects linear mixed model."
+  },
+  "item-level-results": {
+   "generated_at": "2026-12-31T20:48:59-05:00",
+   "input_hash": "7822581b881be997",
+   "model": "inkling-2-mini",
+   "name": "item-level results",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-eval-canary-separate-regression-from-sampling-noise"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "item-preference": {
+   "evidence_quote": "separate item preference from presentation-order bias",
+   "generated_at": "2026-12-31T20:49:18-05:00",
+   "input_hash": "86c8bf4128071f84",
+   "model": "inkling-2-mini",
+   "name": "item preference",
+   "prompt_version": "d4",
+   "source_notes": [
+    "paired-order-swapped-calls-and-tie-open-labels-separate-item-preference-from-presentation"
+   ],
+   "text": "Item preference is the genuine preference for one response in pairwise evaluation, distinct from presentation-order bias.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it as genuine preference separated from presentation-order/slot bias in pairwise evaluation."
+  },
+  "iteration-count": {
+   "evidence_quote": "Iteration count drives cost per outcome.",
+   "generated_at": "2026-12-31T20:49:18-05:00",
+   "input_hash": "28af3d801e4ace61",
+   "model": "inkling-2-mini",
+   "name": "iteration count",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing"
+   ],
+   "text": "Iteration count is the number of model calls an agent makes for a task, and it drives cost per outcome.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage ties iteration count to model calls an agent makes and states it drives cost per outcome."
+  },
   "iteration-efficiency": {
    "evidence_quote": "iteration efficiency is the ratio of task-completing runs to total runs weighted by token cost",
    "generated_at": "2026-12-30T08:44:14-05:00",
@@ -82226,6 +82538,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages define iteration efficiency as the ratio of task-completing runs to total runs weighted by token cost."
   },
+  "iterative-hardening": {
+   "evidence_quote": "all closed by iterative hardening and by systematic transcript analysis of successful escapes",
+   "generated_at": "2026-12-31T20:49:18-05:00",
+   "input_hash": "4d732149175f46c7",
+   "model": "inkling-2-mini",
+   "name": "iterative hardening",
+   "prompt_version": "d4",
+   "source_notes": [
+    "the-solution-variant-is-a-harness-check-not-just-a-task-check"
+   ],
+   "text": "Iterative hardening is the process of closing harness-level holes and unintended escape paths through repeated fixes and transcript analysis.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says harness-level holes/escape paths were closed by iterative hardening and transcript analysis."
+  },
   "iterative-self-refinement": {
    "generated_at": "2026-12-04T17:22:15-05:00",
    "input_hash": "5a40ef3819a976a7",
@@ -82237,6 +82564,20 @@
    ],
    "text": "",
    "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "itmo-university": {
+   "generated_at": "2026-12-31T20:49:18-05:00",
+   "input_hash": "70c96956b9a854bb",
+   "model": "inkling-2-mini",
+   "name": "ITMO University",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-query-adaptive-hybrid-search"
+   ],
+   "text": "",
+   "type": "Organization",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
@@ -82272,6 +82613,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes cross-language Jaccard overlap for evolved harnesses, moderate at concept level and near-none at implementation level."
   },
+  "jaccard-similarity": {
+   "evidence_quote": "whose probability of matching equals the Jaccard similarity of the underlying sets",
+   "generated_at": "2026-12-31T20:49:35-05:00",
+   "input_hash": "5d819ef45bdd5a68",
+   "model": "inkling-2-mini",
+   "name": "Jaccard similarity",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-benchmark-contamination-in-llms-detection"
+   ],
+   "text": "Jaccard similarity is a measure of overlap between sets; in MinHash and LSH it is the probability that independent hash functions produce matching signatures.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage ties Jaccard similarity to set overlap and to matching probability of independent hash signatures in MinHash/LSH."
+  },
   "jaccard-word-set-check": {
    "evidence_quote": "An order-insensitive Jaccard word-set check",
    "generated_at": "2026-12-08T08:24:40-05:00",
@@ -82302,6 +82658,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes it as an order-insensitive Jaccard word-set detector used in the benchmark-leak experiment, reaching high recall on exact/reorder/synonym pairs."
   },
+  "jace.ai": {
+   "generated_at": "2026-12-31T20:49:35-05:00",
+   "input_hash": "31c81211fbbcf0c3",
+   "model": "inkling-2-mini",
+   "name": "Jace.AI",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-webgrapheval-multi-turn-trajectory-evaluation-for-web-agents-using-graph-representation"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "jaeger": {
    "evidence_quote": "three to ten orphaned root spans in Jaeger or Zipkin",
    "generated_at": "2026-12-29T12:45:28-05:00",
@@ -82317,6 +82687,36 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passages describe Jaeger as a tracing/dashboard tool where multi-agent requests produce orphaned root spans that cannot be joined in the dashboard."
+  },
+  "jaehun-jung": {
+   "generated_at": "2026-12-31T20:49:35-05:00",
+   "input_hash": "7e6cddfe8b1bee02",
+   "model": "inkling-2-mini",
+   "name": "Jaehun Jung",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-staged-judging"
+   ],
+   "text": "",
+   "type": "Person",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "jahanzaib-ahmed": {
+   "candidate": "Jahanzaib Ahmed is a person who reads OpenAI's September 2026 misalignment framework and six incidents end to end and draws the line between the four perimeter reports and the two compaction reports.",
+   "evidence_quote": "Jahanzaib Ahmed reads OpenAI's September 2026 misalignment framework and six incidents end to end",
+   "generated_at": "2026-12-31T20:49:35-05:00",
+   "input_hash": "7ea3cd7f4d572812",
+   "model": "inkling-2-mini",
+   "name": "Jahanzaib Ahmed",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-context-compaction-the-agent-channel-nobody-guards"
+   ],
+   "text": "",
+   "type": "Person",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passage reports what he did in one case, not what kind of person he is."
   },
   "jailbreak-like-instructions": {
    "generated_at": "2026-12-10T15:41:20-05:00",
@@ -89199,6 +89599,22 @@
    "type": "Dataset",
    "verdict": "supported",
    "verifier_reason": "Passages call it a deceptive long-dialogue game used in the study of whether LLMs articulate implicitly learned behaviors."
+  },
+  "maker-checker-invariant": {
+   "evidence_quote": "a maker-checker invariant that rejects self-approval and double-counted replays",
+   "generated_at": "2026-12-31T20:47:35-05:00",
+   "input_hash": "8cb44fa9b3d1929c",
+   "model": "inkling-2-mini",
+   "name": "maker-checker invariant",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base",
+    "per-action-risk-tiers-stay-honest-only-when-re-scored-as-new-action-types-appear"
+   ],
+   "text": "A maker-checker invariant is a rule for the Multi-approve rung that rejects self-approval and double-counted replays.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages state it is a rule for the Multi-approve rung that rejects self-approval and double-counted replays."
   },
   "mallm": {
    "evidence_quote": "frameworks such as CAMEL and MALLM vary in orchestration and need evaluation",
@@ -141121,5 +141537,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-31T19:49:48-05:00"
+ "updated_at": "2026-12-31T20:49:57-05:00"
 }

@@ -1,0 +1,62 @@
+{
+ "note": "per-action-risk-tiers-stay-honest-only-when-re-scored-as-new-action-types-appear",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1158,
+ "completion_tokens": 944,
+ "reasoning_tokens": 694,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.4,
+ "completion_tokens_all": 944,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Graduated oversight",
+   "relation": "measured_by",
+   "target": "agentic coding velocity",
+   "verdict": "co_mention",
+   "reason": "Quote reports velocity preservation, not measurement of oversight by it."
+  },
+  {
+   "id": 1,
+   "source": "MCP",
+   "relation": "contrasts_with",
+   "target": "LangGraph",
+   "verdict": "supported",
+   "reason": "MCP elicitation and LangGraph human-in-the-loop are presented as alternatives."
+  },
+  {
+   "id": 2,
+   "source": "Validate gate",
+   "relation": "part_of",
+   "target": "survival test",
+   "verdict": "supported",
+   "reason": "Validate gate is listed as a component of the survival test."
+  },
+  {
+   "id": 3,
+   "source": "maker-checker invariant",
+   "relation": "part_of",
+   "target": "survival test",
+   "verdict": "supported",
+   "reason": "Maker-checker invariant is listed as a component of the survival test."
+  },
+  {
+   "id": 4,
+   "source": "monotonicity test",
+   "relation": "part_of",
+   "target": "survival test",
+   "verdict": "supported",
+   "reason": "Monotonicity test is listed as a component of the survival test."
+  },
+  {
+   "id": 5,
+   "source": "governance theater",
+   "relation": "depends_on",
+   "target": "stale tier",
+   "verdict": "co_mention",
+   "reason": "Quote defines governance theater as a gate on a stale tier, not a dependency."
+  }
+ ]
+}

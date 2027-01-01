@@ -1,0 +1,116 @@
+{
+ "note": "notes-on-risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "6cf89affeb17a6dd",
+ "extracted_at": "2026-12-31T20:10:00-05:00",
+ "prompt_tokens": 1768,
+ "completion_tokens": 5167,
+ "reasoning_tokens": 4403,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 99.7,
+ "completion_tokens_all": 5167,
+ "entities": [
+  {
+   "name": "GAIE",
+   "type": "Tool",
+   "quote": "GAIE reports 84-97% velocity preserved."
+  },
+  {
+   "name": "velocity",
+   "type": "Metric",
+   "quote": "reports graduated oversight preserves 84-97% of agentic coding velocity (91% central estimate)"
+  },
+  {
+   "name": "maker-checker invariant",
+   "type": "Concept",
+   "quote": "a maker-checker invariant for the Multi-approve rung"
+  },
+  {
+   "name": "tier classification",
+   "type": "Concept",
+   "quote": "tier classification can go stale when new tools or action types appear"
+  },
+  {
+   "name": "Validate check",
+   "type": "Concept",
+   "quote": "the Validate check itself can silently rubber-stamp"
+  },
+  {
+   "name": "monotonicity",
+   "type": "Concept",
+   "quote": "The classifier is also tested for monotonicity: raising any risk factor must never lower the assigned tier."
+  },
+  {
+   "name": "combined score",
+   "type": "Metric",
+   "quote": "A combined score in 0..6 picks the baseline tier"
+  },
+  {
+   "name": "Approve rung",
+   "type": "Concept",
+   "quote": "with MCP elicitation and LangGraph human-in-the-loop as the Approve rung"
+  },
+  {
+   "name": "Multi-approve",
+   "type": "Concept",
+   "quote": "a maker-checker invariant for the Multi-approve rung"
+  },
+  {
+   "name": "MCP elicitation",
+   "type": "Tool",
+   "quote": "MCP elicitation gives three responses, never a silent close."
+  },
+  {
+   "name": "LangGraph human-in-the-loop",
+   "type": "Tool",
+   "quote": "with MCP elicitation and LangGraph human-in-the-loop as the Approve rung"
+  }
+ ],
+ "relations": [
+  {
+   "source": "GAIE",
+   "relation": "measured_by",
+   "target": "velocity",
+   "quote": "GAIE reports 84-97% velocity preserved.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says GAIE reports velocity preserved, i.e. measured by velocity."
+  },
+  {
+   "source": "MCP elicitation",
+   "relation": "part_of",
+   "target": "Approve rung",
+   "quote": "with MCP elicitation and LangGraph human-in-the-loop as the Approve rung",
+   "verifier": "supported",
+   "verifier_reason": "Quote presents MCP elicitation as part of the Approve rung."
+  },
+  {
+   "source": "LangGraph human-in-the-loop",
+   "relation": "part_of",
+   "target": "Approve rung",
+   "quote": "with MCP elicitation and LangGraph human-in-the-loop as the Approve rung",
+   "verifier": "supported",
+   "verifier_reason": "Quote presents LangGraph human-in-the-loop as part of the Approve rung."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "maker-checker invariant",
+   "relation": "part_of",
+   "target": "Multi-approve",
+   "quote": "a maker-checker invariant for the Multi-approve rung",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says invariant is for the Multi-approve rung, not that it is a component."
+  }
+ ]
+}

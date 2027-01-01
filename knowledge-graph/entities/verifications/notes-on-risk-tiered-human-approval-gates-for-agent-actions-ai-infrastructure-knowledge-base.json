@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 972,
+ "completion_tokens": 735,
+ "reasoning_tokens": 554,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.1,
+ "completion_tokens_all": 735,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "GAIE",
+   "relation": "measured_by",
+   "target": "velocity",
+   "verdict": "supported",
+   "reason": "Quote says GAIE reports velocity preserved, i.e. measured by velocity."
+  },
+  {
+   "id": 1,
+   "source": "MCP elicitation",
+   "relation": "part_of",
+   "target": "Approve rung",
+   "verdict": "supported",
+   "reason": "Quote presents MCP elicitation as part of the Approve rung."
+  },
+  {
+   "id": 2,
+   "source": "LangGraph human-in-the-loop",
+   "relation": "part_of",
+   "target": "Approve rung",
+   "verdict": "supported",
+   "reason": "Quote presents LangGraph human-in-the-loop as part of the Approve rung."
+  },
+  {
+   "id": 3,
+   "source": "maker-checker invariant",
+   "relation": "part_of",
+   "target": "Multi-approve",
+   "verdict": "co_mention",
+   "reason": "Quote says invariant is for the Multi-approve rung, not that it is a component."
+  }
+ ]
+}

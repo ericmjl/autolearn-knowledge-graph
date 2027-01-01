@@ -1,0 +1,130 @@
+{
+ "note": "per-action-risk-tiers-stay-honest-only-when-re-scored-as-new-action-types-appear",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "54e475f4421608be",
+ "extracted_at": "2026-12-31T20:14:24-05:00",
+ "seconds": 357.8,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 4673,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "per-action risk tiers",
+   "type": "Concept",
+   "quote": "Per-action risk tiers stay honest only when they get re-scored as new action types appear"
+  },
+  {
+   "name": "governance theater",
+   "type": "Concept",
+   "quote": "A gate with a perfect promotion policy on a stale tier is governance theater"
+  },
+  {
+   "name": "stale tier",
+   "type": "Concept",
+   "quote": "A gate with a perfect promotion policy on a stale tier is governance theater"
+  },
+  {
+   "name": "Graduated oversight",
+   "type": "Method",
+   "quote": "Graduated oversight preserves 84-97% of agentic coding velocity (91% central estimate) while keeping compliance evidence coverage."
+  },
+  {
+   "name": "agentic coding velocity",
+   "type": "Metric",
+   "quote": "Graduated oversight preserves 84-97% of agentic coding velocity (91% central estimate) while keeping compliance evidence coverage."
+  },
+  {
+   "name": "MCP",
+   "type": "Tool",
+   "quote": "approve for one human via MCP elicitation or LangGraph human-in-the-loop"
+  },
+  {
+   "name": "LangGraph",
+   "type": "Tool",
+   "quote": "approve for one human via MCP elicitation or LangGraph human-in-the-loop"
+  },
+  {
+   "name": "survival test",
+   "type": "Concept",
+   "quote": "The rung-setting classification needs its own survival test: a Validate gate that never answers with a third outcome, a maker-checker invariant that rejects self-approval and double-counted replays, and a monotonicity test run on the classifier itself."
+  },
+  {
+   "name": "Validate gate",
+   "type": "Concept",
+   "quote": "The rung-setting classification needs its own survival test: a Validate gate that never answers with a third outcome, a maker-checker invariant that rejects self-approval and double-counted replays, and a monotonicity test run on the classifier itself."
+  },
+  {
+   "name": "maker-checker invariant",
+   "type": "Concept",
+   "quote": "The rung-setting classification needs its own survival test: a Validate gate that never answers with a third outcome, a maker-checker invariant that rejects self-approval and double-counted replays, and a monotonicity test run on the classifier itself."
+  },
+  {
+   "name": "monotonicity test",
+   "type": "Method",
+   "quote": "The rung-setting classification needs its own survival test: a Validate gate that never answers with a third outcome, a maker-checker invariant that rejects self-approval and double-counted replays, and a monotonicity test run on the classifier itself."
+  }
+ ],
+ "relations": [
+  {
+   "source": "MCP",
+   "relation": "contrasts_with",
+   "target": "LangGraph",
+   "quote": "approve for one human via MCP elicitation or LangGraph human-in-the-loop",
+   "verifier": "supported",
+   "verifier_reason": "MCP elicitation and LangGraph human-in-the-loop are presented as alternatives."
+  },
+  {
+   "source": "Validate gate",
+   "relation": "part_of",
+   "target": "survival test",
+   "quote": "The rung-setting classification needs its own survival test: a Validate gate that never answers with a third outcome, a maker-checker invariant that rejects self-approval and double-counted replays, and a monotonicity test run on the classifier itself.",
+   "verifier": "supported",
+   "verifier_reason": "Validate gate is listed as a component of the survival test."
+  },
+  {
+   "source": "maker-checker invariant",
+   "relation": "part_of",
+   "target": "survival test",
+   "quote": "The rung-setting classification needs its own survival test: a Validate gate that never answers with a third outcome, a maker-checker invariant that rejects self-approval and double-counted replays, and a monotonicity test run on the classifier itself.",
+   "verifier": "supported",
+   "verifier_reason": "Maker-checker invariant is listed as a component of the survival test."
+  },
+  {
+   "source": "monotonicity test",
+   "relation": "part_of",
+   "target": "survival test",
+   "quote": "The rung-setting classification needs its own survival test: a Validate gate that never answers with a third outcome, a maker-checker invariant that rejects self-approval and double-counted replays, and a monotonicity test run on the classifier itself.",
+   "verifier": "supported",
+   "verifier_reason": "Monotonicity test is listed as a component of the survival test."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Graduated oversight",
+   "relation": "measured_by",
+   "target": "agentic coding velocity",
+   "quote": "Graduated oversight preserves 84-97% of agentic coding velocity (91% central estimate) while keeping compliance evidence coverage.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote reports velocity preservation, not measurement of oversight by it."
+  },
+  {
+   "source": "governance theater",
+   "relation": "depends_on",
+   "target": "stale tier",
+   "quote": "A gate with a perfect promotion policy on a stale tier is governance theater",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote defines governance theater as a gate on a stale tier, not a dependency."
+  }
+ ]
+}

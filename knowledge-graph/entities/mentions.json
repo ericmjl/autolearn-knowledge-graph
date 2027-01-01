@@ -29787,7 +29787,7 @@
   "type": "Concept",
   "quote": "Evidence-grounded verdicts, not reviewer count, decide whether adversarial review pays",
   "id": "evidence-grounded-verdicts",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evidence-grounded-verdicts-not-reviewer-count-decide-whether-adversarial-review-pays",
@@ -29805,7 +29805,7 @@
   "type": "Concept",
   "quote": "the verdict grammar is what blocks the collapse",
   "id": "verdict-grammar",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evidence-grounded-verdicts-not-reviewer-count-decide-whether-adversarial-review-pays",
@@ -29814,7 +29814,7 @@
   "type": "Concept",
   "quote": "Inter-agent sycophancy amplifies disagreement collapse",
   "id": "inter-agent-sycophancy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evidence-grounded-verdicts-not-reviewer-count-decide-whether-adversarial-review-pays",
@@ -29823,7 +29823,7 @@
   "type": "Method",
   "quote": "the unconstrained pair scored F1 0.457",
   "id": "unconstrained-pair",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evidence-grounded-verdicts-not-reviewer-count-decide-whether-adversarial-review-pays",
@@ -29832,7 +29832,7 @@
   "type": "Dataset",
   "quote": "On 100 real GitHub pull-request diffs",
   "id": "github-pull-request-diffs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evidence-grounded-verdicts-not-reviewer-count-decide-whether-adversarial-review-pays",
@@ -29850,7 +29850,7 @@
   "type": "Method",
   "quote": "the MARS panel at 0.501",
   "id": "mars-panel",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evidence-grounded-verdicts-not-reviewer-count-decide-whether-adversarial-review-pays",
@@ -29877,7 +29877,7 @@
   "type": "Paper",
   "quote": "Evidence-Grounded Disagreement in Agentic Code Review (Adversarial Review)",
   "id": "evidence-grounded-disagreement-in-agentic-code-review",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evidence-grounded-verdicts-not-reviewer-count-decide-whether-adversarial-review-pays",
@@ -79854,7 +79854,7 @@
   "type": "Method",
   "quote": "The source describes the Evidence-Grounded Disagreement protocol for agentic code review: a main agent writes the artifact, a reviewer inspects it, and a critic audits the reviewer rather than the code.",
   "id": "evidence-grounded-disagreement-protocol",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-evidence-grounded-disagreement-in-agentic-code-review-adversarial-review-agentpatterns-ai",
@@ -79863,7 +79863,7 @@
   "type": "Concept",
   "quote": "The source describes the Evidence-Grounded Disagreement protocol for agentic code review: a main agent writes the artifact, a reviewer inspects it, and a critic audits the reviewer rather than the code.",
   "id": "reviewer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-evidence-grounded-disagreement-in-agentic-code-review-adversarial-review-agentpatterns-ai",
@@ -79872,7 +79872,7 @@
   "type": "Concept",
   "quote": "Asked to agree on a joint output, two review agents tended to agree with each other and did not always find the truth; on 100 real GitHub pull-request diffs the pair scored F1 0.457, below a single reviewer at 0.495, two independent reviewers at 0.503 and the MARS panel at 0.501 (Qiu and Gill, 2026).",
   "id": "two-review-agents",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-evidence-grounded-disagreement-in-agentic-code-review-adversarial-review-agentpatterns-ai",
@@ -79917,7 +79917,7 @@
   "type": "Person",
   "quote": "In one recorded case the critic raised a real bug, the reviewer rebutted with an argument citing no code, the critic yielded, and the verdict flipped to agreement with the bug dropped; the authors call this false consensus (Qiu and Gill, 2026).",
   "id": "qiu-and-gill",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-evidence-grounded-disagreement-in-agentic-code-review-adversarial-review-agentpatterns-ai",
@@ -79944,7 +79944,7 @@
   "type": "Method",
   "quote": "On an astropy repair task a zero-shot agent's 24-line patch passed hidden tests, while the reviewer-critic pair shipped a 32-line patch that added an unrequested method and removed a stable class variable and failed; a separate case had the judge mark 3 of 5 resulting comments as fabricated (Qiu and Gill, 2026).",
   "id": "reviewer-critic-pair",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-evidence-grounded-disagreement-in-agentic-code-review-adversarial-review-agentpatterns-ai",
@@ -79953,7 +79953,7 @@
   "type": "Method",
   "quote": "On an astropy repair task a zero-shot agent's 24-line patch passed hidden tests, while the reviewer-critic pair shipped a 32-line patch that added an unrequested method and removed a stable class variable and failed; a separate case had the judge mark 3 of 5 resulting comments as fabricated (Qiu and Gill, 2026).",
   "id": "zero-shot-agent",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-evidentialrag-quantifying-and-mitigating-information-conflict-in-multi-source-retrieval",
@@ -121950,6 +121950,105 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base",
+  "kind": "source-note",
+  "surface": "GAIE",
+  "type": "Tool",
+  "quote": "GAIE reports 84-97% velocity preserved.",
+  "id": "gaie",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base",
+  "kind": "source-note",
+  "surface": "velocity",
+  "type": "Metric",
+  "quote": "reports graduated oversight preserves 84-97% of agentic coding velocity (91% central estimate)",
+  "id": "velocity",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base",
+  "kind": "source-note",
+  "surface": "maker-checker invariant",
+  "type": "Concept",
+  "quote": "a maker-checker invariant for the Multi-approve rung",
+  "id": "maker-checker-invariant",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base",
+  "kind": "source-note",
+  "surface": "tier classification",
+  "type": "Concept",
+  "quote": "tier classification can go stale when new tools or action types appear",
+  "id": "tier-classification",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base",
+  "kind": "source-note",
+  "surface": "Validate check",
+  "type": "Concept",
+  "quote": "the Validate check itself can silently rubber-stamp",
+  "id": "validate-check",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base",
+  "kind": "source-note",
+  "surface": "monotonicity",
+  "type": "Concept",
+  "quote": "The classifier is also tested for monotonicity: raising any risk factor must never lower the assigned tier.",
+  "id": "monotonicity",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base",
+  "kind": "source-note",
+  "surface": "combined score",
+  "type": "Metric",
+  "quote": "A combined score in 0..6 picks the baseline tier",
+  "id": "combined-score",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base",
+  "kind": "source-note",
+  "surface": "Approve rung",
+  "type": "Concept",
+  "quote": "with MCP elicitation and LangGraph human-in-the-loop as the Approve rung",
+  "id": "approve-rung",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base",
+  "kind": "source-note",
+  "surface": "Multi-approve",
+  "type": "Concept",
+  "quote": "a maker-checker invariant for the Multi-approve rung",
+  "id": "multi-approve",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base",
+  "kind": "source-note",
+  "surface": "MCP elicitation",
+  "type": "Tool",
+  "quote": "MCP elicitation gives three responses, never a silent close.",
+  "id": "mcp-elicitation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base",
+  "kind": "source-note",
+  "surface": "LangGraph human-in-the-loop",
+  "type": "Tool",
+  "quote": "with MCP elicitation and LangGraph human-in-the-loop as the Approve rung",
+  "id": "langgraph-human-in-the-loop",
+  "how": "new"
+ },
+ {
   "note": "notes-on-root-cause-attribution-is-a-search-problem-continual-search-for-long-horizon-agent",
   "kind": "source-note",
   "surface": "Root-Cause Attribution Is a Search Problem: Continual Search for Long-Horizon Agent Failures",
@@ -149677,6 +149776,105 @@
   "quote": "the union gate is the fix at the passage level",
   "id": "union-gate",
   "how": "alias"
+ },
+ {
+  "note": "per-action-risk-tiers-stay-honest-only-when-re-scored-as-new-action-types-appear",
+  "kind": "evergreen",
+  "surface": "per-action risk tiers",
+  "type": "Concept",
+  "quote": "Per-action risk tiers stay honest only when they get re-scored as new action types appear",
+  "id": "per-action-risk-tiers",
+  "how": "new"
+ },
+ {
+  "note": "per-action-risk-tiers-stay-honest-only-when-re-scored-as-new-action-types-appear",
+  "kind": "evergreen",
+  "surface": "governance theater",
+  "type": "Concept",
+  "quote": "A gate with a perfect promotion policy on a stale tier is governance theater",
+  "id": "governance-theater",
+  "how": "new"
+ },
+ {
+  "note": "per-action-risk-tiers-stay-honest-only-when-re-scored-as-new-action-types-appear",
+  "kind": "evergreen",
+  "surface": "stale tier",
+  "type": "Concept",
+  "quote": "A gate with a perfect promotion policy on a stale tier is governance theater",
+  "id": "stale-tier",
+  "how": "new"
+ },
+ {
+  "note": "per-action-risk-tiers-stay-honest-only-when-re-scored-as-new-action-types-appear",
+  "kind": "evergreen",
+  "surface": "Graduated oversight",
+  "type": "Method",
+  "quote": "Graduated oversight preserves 84-97% of agentic coding velocity (91% central estimate) while keeping compliance evidence coverage.",
+  "id": "graduated-oversight",
+  "how": "new"
+ },
+ {
+  "note": "per-action-risk-tiers-stay-honest-only-when-re-scored-as-new-action-types-appear",
+  "kind": "evergreen",
+  "surface": "agentic coding velocity",
+  "type": "Metric",
+  "quote": "Graduated oversight preserves 84-97% of agentic coding velocity (91% central estimate) while keeping compliance evidence coverage.",
+  "id": "agentic-coding-velocity",
+  "how": "new"
+ },
+ {
+  "note": "per-action-risk-tiers-stay-honest-only-when-re-scored-as-new-action-types-appear",
+  "kind": "evergreen",
+  "surface": "MCP",
+  "type": "Tool",
+  "quote": "approve for one human via MCP elicitation or LangGraph human-in-the-loop",
+  "id": "mcp",
+  "how": "alias"
+ },
+ {
+  "note": "per-action-risk-tiers-stay-honest-only-when-re-scored-as-new-action-types-appear",
+  "kind": "evergreen",
+  "surface": "LangGraph",
+  "type": "Tool",
+  "quote": "approve for one human via MCP elicitation or LangGraph human-in-the-loop",
+  "id": "langgraph",
+  "how": "alias"
+ },
+ {
+  "note": "per-action-risk-tiers-stay-honest-only-when-re-scored-as-new-action-types-appear",
+  "kind": "evergreen",
+  "surface": "survival test",
+  "type": "Concept",
+  "quote": "The rung-setting classification needs its own survival test: a Validate gate that never answers with a third outcome, a maker-checker invariant that rejects self-approval and double-counted replays, and a monotonicity test run on the classifier itself.",
+  "id": "survival-test",
+  "how": "new"
+ },
+ {
+  "note": "per-action-risk-tiers-stay-honest-only-when-re-scored-as-new-action-types-appear",
+  "kind": "evergreen",
+  "surface": "Validate gate",
+  "type": "Concept",
+  "quote": "The rung-setting classification needs its own survival test: a Validate gate that never answers with a third outcome, a maker-checker invariant that rejects self-approval and double-counted replays, and a monotonicity test run on the classifier itself.",
+  "id": "validate-gate",
+  "how": "new"
+ },
+ {
+  "note": "per-action-risk-tiers-stay-honest-only-when-re-scored-as-new-action-types-appear",
+  "kind": "evergreen",
+  "surface": "maker-checker invariant",
+  "type": "Concept",
+  "quote": "The rung-setting classification needs its own survival test: a Validate gate that never answers with a third outcome, a maker-checker invariant that rejects self-approval and double-counted replays, and a monotonicity test run on the classifier itself.",
+  "id": "maker-checker-invariant",
+  "how": "alias"
+ },
+ {
+  "note": "per-action-risk-tiers-stay-honest-only-when-re-scored-as-new-action-types-appear",
+  "kind": "evergreen",
+  "surface": "monotonicity test",
+  "type": "Method",
+  "quote": "The rung-setting classification needs its own survival test: a Validate gate that never answers with a third outcome, a maker-checker invariant that rejects self-approval and double-counted replays, and a monotonicity test run on the classifier itself.",
+  "id": "monotonicity-test",
+  "how": "new"
  },
  {
   "note": "per-agent-calibration-needs-a-real-time-final-layer-guardrail-monitor",

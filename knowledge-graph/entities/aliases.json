@@ -71255,6 +71255,120 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "gaie": {
+   "name": "GAIE",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "velocity": {
+   "name": "velocity",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "maker-checker-invariant": {
+   "name": "maker-checker invariant",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tier-classification": {
+   "name": "tier classification",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "validate-check": {
+   "name": "Validate check",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "monotonicity": {
+   "name": "monotonicity",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "combined-score": {
+   "name": "combined score",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "approve-rung": {
+   "name": "Approve rung",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "multi-approve": {
+   "name": "Multi-approve",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mcp-elicitation": {
+   "name": "MCP elicitation",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "langgraph-human-in-the-loop": {
+   "name": "LangGraph human-in-the-loop",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-action-risk-tiers": {
+   "name": "per-action risk tiers",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "governance-theater": {
+   "name": "governance theater",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stale-tier": {
+   "name": "stale tier",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "graduated-oversight": {
+   "name": "Graduated oversight",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agentic-coding-velocity": {
+   "name": "agentic coding velocity",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "survival-test": {
+   "name": "survival test",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "validate-gate": {
+   "name": "Validate gate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "monotonicity-test": {
+   "name": "monotonicity test",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -111460,6 +111574,96 @@
    "string": 0.857,
    "cosine": 0.727,
    "note": "notes-on-evidence-grounded-disagreement-in-agentic-code-review-adversarial-review-agentpatterns-ai",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "GAIE",
+   "b": "AIDE",
+   "b_id": "aide",
+   "string": 0.75,
+   "cosine": 0.629,
+   "note": "notes-on-risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "tier classification",
+   "b": "query classification",
+   "b_id": "query-classification",
+   "string": 0.872,
+   "cosine": 0.724,
+   "note": "notes-on-risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Validate check",
+   "b": "one validation check",
+   "b_id": "one-validation-check",
+   "string": 0.765,
+   "cosine": 0.831,
+   "note": "notes-on-risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "combined score",
+   "b": "composite score",
+   "b_id": "composite-score",
+   "string": 0.759,
+   "cosine": 0.844,
+   "note": "notes-on-risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "LangGraph human-in-the-loop",
+   "b": "human-in-the-loop loop",
+   "b_id": "human-in-the-loop-loop",
+   "string": 0.8,
+   "cosine": 0.874,
+   "note": "notes-on-risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "governance theater",
+   "b": "governance layer",
+   "b_id": "governance-layer",
+   "string": 0.824,
+   "cosine": 0.766,
+   "note": "per-action-risk-tiers-stay-honest-only-when-re-scored-as-new-action-types-appear",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "stale tier",
+   "b": "stale gate",
+   "b_id": "stale-gate",
+   "string": 0.8,
+   "cosine": 0.715,
+   "note": "per-action-risk-tiers-stay-honest-only-when-re-scored-as-new-action-types-appear",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Validate gate",
+   "b": "validation gate",
+   "b_id": "validation-gate",
+   "string": 0.857,
+   "cosine": 0.919,
+   "note": "per-action-risk-tiers-stay-honest-only-when-re-scored-as-new-action-types-appear",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "monotonicity test",
+   "b": "monotonicity",
+   "b_id": "monotonicity",
+   "string": 0.828,
+   "cosine": 0.9,
+   "note": "per-action-risk-tiers-stay-honest-only-when-re-scored-as-new-action-types-appear",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
