@@ -51978,6 +51978,82 @@
       "created_at": "2027-01-01T16:01:31Z",
       "updated_at": "2027-01-01T16:01:31Z",
       "path": "source-notes/notes-on-human-in-the-loop-ai-agents-approval-gates-that-work.md"
+    },
+    {
+      "id": "production-trace",
+      "type": "Concept",
+      "label": "Production Trace",
+      "created_at": "2027-01-01T17:06:55.693068Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "diversity-sampling-buys-breadth-where-uniform-sampling-buys-fidelity",
+        "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring",
+        "notes-on-judge-calibration-meta-evaluation",
+        "notes-on-your-trace-sample-is-probably-hiding-the-incident-you-need",
+        "notes-on-zero-trust-authorization-and-discovery-for-enterprise-mcp",
+        "production-trace-evaluation-catches-step-level-failures-behind-correct-answers",
+        "production-trace-sampling-serves-risk-not-volume",
+        "repeated-scenario-passes-graduate-into-tiered-regression-gates"
+      ]
+    },
+    {
+      "id": "raw-your-trace-sample-is-probably-hiding-the-incident-you-need",
+      "type": "RawArticle",
+      "label": "Your trace sample is probably hiding the incident you need",
+      "title": "Your trace sample is probably hiding the incident you need",
+      "url": "https://qabattle.com/blog/production-agent-trace-evaluation-sampling",
+      "hash_sha256": "8e9a9e03c1f9c675",
+      "fetched_at": "2027-01-01T17:01:00Z",
+      "fetch_status": "ok",
+      "domain": "qabattle.com",
+      "path": "raw/your-trace-sample-is-probably-hiding-the-incident-you-need.md",
+      "created_at": "2027-01-01T17:06:55Z"
+    },
+    {
+      "id": "notes-on-your-trace-sample-is-probably-hiding-the-incident-you-need",
+      "type": "SourceNote",
+      "label": "Notes on: Your trace sample is probably hiding the incident you need",
+      "title": "Notes on: Your trace sample is probably hiding the incident you need",
+      "raw": "your-trace-sample-is-probably-hiding-the-incident-you-need",
+      "url": "https://qabattle.com/blog/production-agent-trace-evaluation-sampling",
+      "created_at": "2027-01-01T17:01:25Z",
+      "updated_at": "2027-01-01T17:01:25Z",
+      "path": "source-notes/notes-on-your-trace-sample-is-probably-hiding-the-incident-you-need.md"
+    },
+    {
+      "id": "production-trace-sampling-serves-risk-not-volume",
+      "type": "EvergreenNote",
+      "label": "Production trace sampling serves risk, not volume",
+      "title": "Production trace sampling serves risk, not volume",
+      "slug": "production-trace-sampling-serves-risk-not-volume",
+      "inputs": [
+        "notes-on-your-trace-sample-is-probably-hiding-the-incident-you-need",
+        "agent-observability-is-a-lifecycle-not-a-dashboard"
+      ],
+      "provenance_urls": [
+        "https://qabattle.com/blog/production-agent-trace-evaluation-sampling",
+        "https://mlflow.org/articles/agent-observability-patterns/",
+        "https://wandb.ai/site/articles/evaluating-llms-in-production/",
+        "https://mlflow.org/articles/judge-consistency-llm/",
+        "https://arxiv.org/html/2606.19544v1",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model",
+        "https://mlflow.org/articles/continuous-llm-evaluation/",
+        "https://arxiv.org/html/2608.18300v3",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/"
+      ],
+      "created_at": "2027-01-01T17:05:43Z",
+      "updated_at": "2027-01-01T17:05:43Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/production-trace-sampling-serves-risk-not-volume.md"
     }
   ],
   "edges": [
@@ -79935,6 +80011,34 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-human-in-the-loop-ai-agents-approval-gates-that-work",
+      "target": "tool-name",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-human-in-the-loop-ai-agents-approval-gates-that-work",
+      "target": "human-in-the-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-human-in-the-loop-ai-agents-approval-gates-that-work",
+      "target": "langgraph",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded",
+      "target": "tool-name",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -84588,6 +84692,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-your-static-evals-are-lying-to-you-the-llm-production-drift-problem-codexical",
       "target": "raw-your-static-evals-are-lying-to-you-the-llm-production-drift-problem-codexical"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-your-trace-sample-is-probably-hiding-the-incident-you-need",
+      "target": "raw-your-trace-sample-is-probably-hiding-the-incident-you-need"
     },
     {
       "type": "SUMMARIZES",
@@ -92635,6 +92744,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "production-trace-sampling-serves-risk-not-volume",
+      "target": "notes-on-your-trace-sample-is-probably-hiding-the-incident-you-need"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "production-trace-sampling-serves-risk-not-volume",
+      "target": "agent-observability-is-a-lifecycle-not-a-dashboard"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "production-trajectory-evaluation-stacks-deterministic-and-llm-judges",
       "target": "notes-on-how-cresta-grades-its-ai-agent-evaluators"
     },
@@ -96249,29 +96368,85 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-human-in-the-loop-ai-agents-approval-gates-that-work",
-      "target": "tool-name",
+      "source": "notes-on-automated-regression-testing-for-custom-llms-in-2026-divinci-ai",
+      "target": "production-trace",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-human-in-the-loop-ai-agents-approval-gates-that-work",
-      "target": "human-in-the-loop",
+      "source": "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring",
+      "target": "production-trace",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-human-in-the-loop-ai-agents-approval-gates-that-work",
-      "target": "langgraph",
+      "source": "notes-on-judge-calibration-meta-evaluation",
+      "target": "production-trace",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded",
-      "target": "tool-name",
+      "source": "notes-on-llm-evaluation-infrastructure-the-complete-guide",
+      "target": "production-trace",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-trace-sample-is-probably-hiding-the-incident-you-need",
+      "target": "tool-choice",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-trace-sample-is-probably-hiding-the-incident-you-need",
+      "target": "production-trace",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-zero-trust-authorization-and-discovery-for-enterprise-mcp",
+      "target": "production-trace",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "diversity-sampling-buys-breadth-where-uniform-sampling-buys-fidelity",
+      "target": "production-trace",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "production-trace-evaluation-catches-step-level-failures-behind-correct-answers",
+      "target": "production-trace",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "production-trace-sampling-serves-risk-not-volume",
+      "target": "tool-choice",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "production-trace-sampling-serves-risk-not-volume",
+      "target": "production-trace",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "repeated-scenario-passes-graduate-into-tiered-regression-gates",
+      "target": "production-trace",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

@@ -450,6 +450,7 @@
 - [[notes-on-private-benchmark-contamination-rotation-and-holdout-hygiene-for-ai-labs|Private Benchmark Contamination, Rotation, and Holdout Hygiene for AI Labs]]
 - [[notes-on-the-judge-can-debias-itself-awareness-and-self-debiasing-for-reliable-llm-as-a-judge|The Judge Can Debias Itself: Awareness and Self-Debiasing for Reliable LLM-as-a-Judge]]
 - [[notes-on-human-in-the-loop-ai-agents-approval-gates-that-work|Human in the Loop AI Agents: Approval Gates That Work]]
+- [[notes-on-your-trace-sample-is-probably-hiding-the-incident-you-need|Your trace sample is probably hiding the incident you need]]
 
 ## Notes
 
@@ -931,6 +932,7 @@
 - [[a-product-change-triggers-label-re-validation-not-a-silent-refresh|A product change triggers label re-validation, not a silent refresh]]
 - [[two-tier-rotation-not-the-detection-layer-keeps-a-private-benchmark-s-scores-honest|Two-tier rotation, not the detection layer, keeps a private benchmark's scores honest]]
 - [[prompting-the-judge-to-reason-about-bias-closes-the-channels-error-rate-calibration|Prompting the judge to reason about bias closes the channels error-rate calibration leaves open]]
+- [[production-trace-sampling-serves-risk-not-volume|Production trace sampling serves risk, not volume]]
 
 ## Open questions
 
