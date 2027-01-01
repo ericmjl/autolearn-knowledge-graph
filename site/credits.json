@@ -2414,6 +2414,13 @@
   "publication": "langfuse.com",
   "date": "2026-11-20"
  },
+ "golden-dataset-for-llm-testing-curate-label-version-2026-qaskills-sh": {
+  "title": "Golden Dataset for LLM Testing: Curate, Label, Version (2026) | QASkills.sh",
+  "url": "https://qaskills.sh/blog/golden-dataset-llm-testing-guide-2026",
+  "authors": "Pramod Dutta, The Testing Academy",
+  "publication": "The Testing Academy",
+  "date": "2026-06-15"
+ },
  "golden-eval-datasets-rot-how-to-keep-yours-honest": {
   "title": "Golden Eval Datasets Rot: How to Keep Yours Honest",
   "url": "https://usqrd.com/insights/golden-eval-datasets-rot",
