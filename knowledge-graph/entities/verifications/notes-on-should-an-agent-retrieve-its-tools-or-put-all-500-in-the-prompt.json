@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-should-an-agent-retrieve-its-tools-or-put-all-500-in-the-prompt",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1134,
+ "completion_tokens": 1781,
+ "reasoning_tokens": 1483,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 55.0,
+ "completion_tokens_all": 1781,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "BM25 retrieval",
+   "relation": "evaluated_on",
+   "target": "500-tool catalogue",
+   "verdict": "supported",
+   "reason": "Quote says BM25 retrieval is benchmarked over the 500-tool catalogue."
+  },
+  {
+   "id": 1,
+   "source": "Top-5 retrieval",
+   "relation": "measured_by",
+   "target": "schema tokens",
+   "verdict": "supported",
+   "reason": "Quote reports Top-5 retrieval cutting schema tokens ~80x."
+  },
+  {
+   "id": 2,
+   "source": "Vendor-style tool documentation",
+   "relation": "contrasts_with",
+   "target": "plain-language example requests",
+   "verdict": "supported",
+   "reason": "Quote contrasts vendor-style documentation with plain-language example requests."
+  },
+  {
+   "id": 3,
+   "source": "plain-language example requests",
+   "relation": "measured_by",
+   "target": "paraphrase recall@5",
+   "verdict": "supported",
+   "reason": "Quote ties plain-language example requests to paraphrase recall@5 lift."
+  },
+  {
+   "id": 4,
+   "source": "run_benchmark.py",
+   "relation": "uses",
+   "target": "bootstrap 95% confidence intervals",
+   "verdict": "supported",
+   "reason": "Quote says run_benchmark.py precomputes the sweep with bootstrap 95% CIs."
+  },
+  {
+   "id": 5,
+   "source": "dense search",
+   "relation": "uses",
+   "target": "Milvus Lite",
+   "verdict": "supported",
+   "reason": "Quote explicitly says dense search uses Milvus Lite."
+  },
+  {
+   "id": 6,
+   "source": "Milvus Lite",
+   "relation": "uses",
+   "target": "TF-IDF-SVD vectors",
+   "verdict": "co_mention",
+   "reason": "Quote says dense search uses Milvus Lite over TF-IDF-SVD vectors, not Milvus Lite using them."
+  }
+ ]
+}

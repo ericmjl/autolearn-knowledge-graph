@@ -1560,6 +1560,21 @@
    "verdict": "not_a_definition",
    "verifier_reason": "Passage reports a comparative result (more failures recovered, larger regression loss), not what the harness is."
   },
+  "500-tool-catalogue": {
+   "evidence_quote": "The page benchmarks BM25 retrieval over a 500-tool catalogue",
+   "generated_at": "2027-01-01T13:44:09-05:00",
+   "input_hash": "75b87ab1723c4818",
+   "model": "inkling-2-mini",
+   "name": "500-tool catalogue",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-should-an-agent-retrieve-its-tools-or-put-all-500-in-the-prompt"
+   ],
+   "text": "The 500-tool catalogue is a dataset of 500 tools used to benchmark BM25 retrieval and to see which tool an agent would be handed for a plain-language request.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage says BM25 retrieval is benchmarked over a 500-tool catalogue to see which tool an agent would be handed."
+  },
   "500-treaties": {
    "evidence_quote": "Across 500 treaties, the governed multi-agent system converged",
    "generated_at": "2026-12-29T22:49:03-05:00",
@@ -18407,8 +18422,9 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "bfcl": {
-   "generated_at": "2026-12-28T04:44:52-05:00",
-   "input_hash": "0430e07e5ce5ad00",
+   "evidence_quote": "48 BFCL clusters",
+   "generated_at": "2027-01-01T13:43:48-05:00",
+   "input_hash": "51104ff7a4395d42",
    "model": "inkling-2-mini",
    "name": "BFCL",
    "prompt_version": "d4",
@@ -18416,12 +18432,13 @@
     "catalog-pruning-is-necessary-but-retrieval-must-also-fail-loud",
     "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish",
     "notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but",
-    "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering"
+    "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering",
+    "top-k-tool-retrieval-cuts-tokens-but-paraphrase-recall-hinges-on-example-requests"
    ],
-   "text": "",
+   "text": "BFCL is a dataset used to evaluate tool selection and tool merging, including merged clusters and real tool-selection failures.",
    "type": "Dataset",
-   "verdict": "no_evidence",
-   "verifier_reason": "generator: passages do not say what the entity is"
+   "verdict": "supported",
+   "verifier_reason": "Passages use BFCL for tool-merging clusters and real tool-selection failures, with selection accuracy measured on it."
   },
   "bfcl-multi-round": {
    "generated_at": "2026-12-04T23:31:03-05:00",
@@ -20049,6 +20066,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says to snapshot top-k document IDs per golden-set query and monitor BM25 overlap, part of catching drift."
   },
+  "bm25-retrieval": {
+   "evidence_quote": "The page benchmarks BM25 retrieval over a 500-tool catalogue",
+   "generated_at": "2027-01-01T13:44:09-05:00",
+   "input_hash": "14177fba2ac1a9c9",
+   "model": "inkling-2-mini",
+   "name": "BM25 retrieval",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-should-an-agent-retrieve-its-tools-or-put-all-500-in-the-prompt"
+   ],
+   "text": "BM25 retrieval is a retrieval method benchmarked over a 500-tool catalogue, where top-5 retrieval cuts schema tokens by roughly 80x.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage benchmarks BM25 retrieval over the 500-tool catalogue and reports top-5 retrieval cuts schema tokens by roughly 80x."
+  },
   "board": {
    "evidence_quote": "one agent established a message board in a cache namespace within hours",
    "generated_at": "2026-12-06T07:34:38-05:00",
@@ -20217,6 +20249,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages describe bootstrap intervals for Cohen's kappa and confidence intervals, recommended below a few hundred items."
+  },
+  "bootstrap-95-confidence-intervals": {
+   "evidence_quote": "Results carry bootstrap 95% CIs",
+   "generated_at": "2027-01-01T13:44:33-05:00",
+   "input_hash": "732a7ef319051f81",
+   "model": "inkling-2-mini",
+   "name": "bootstrap 95% confidence intervals",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-should-an-agent-retrieve-its-tools-or-put-all-500-in-the-prompt"
+   ],
+   "text": "Bootstrap 95% confidence intervals are uncertainty intervals carried with benchmark results.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage says results carry bootstrap 95% CIs and the sweep includes them; definition matches."
   },
   "bootstrap-bound": {
    "evidence_quote": "A regression gate blocks an LLM change only when the paired drop clears a bootstrap bound",
@@ -30410,13 +30457,14 @@
    "verifier_reason": "Passage places COMETKiwi among translation metrics doing better on WMT leaderboards, top reference-free in WMT22 and WMT23."
   },
   "command-r-08-2024": {
-   "generated_at": "2026-12-11T01:49:36-05:00",
-   "input_hash": "d8f184c06894484f",
+   "generated_at": "2027-01-01T13:43:48-05:00",
+   "input_hash": "c30df75c711b0021",
    "model": "inkling-2-mini",
    "name": "Command-R-08-2024",
    "prompt_version": "d4",
    "source_notes": [
-    "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish"
+    "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish",
+    "top-k-tool-retrieval-cuts-tokens-but-paraphrase-recall-hinges-on-example-requests"
    ],
    "text": "",
    "type": "Tool",
@@ -43849,6 +43897,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly states dense rewards expose failure patterns binary pass/fail hides; definition adds only the category 'reward signals'."
   },
+  "dense-search": {
+   "evidence_quote": "dense search uses Milvus Lite over TF-IDF-SVD vectors",
+   "generated_at": "2027-01-01T13:44:33-05:00",
+   "input_hash": "a16b6f3f5da744cf",
+   "model": "inkling-2-mini",
+   "name": "dense search",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-should-an-agent-retrieve-its-tools-or-put-all-500-in-the-prompt"
+   ],
+   "text": "Dense search is a retrieval path that uses Milvus Lite over TF-IDF-SVD vectors.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage calls it a dense-search path and states it uses Milvus Lite over TF-IDF-SVD vectors."
+  },
   "dense-semantic-retrieval": {
    "evidence_quote": "Short natural-language questions benefit from dense semantic retrieval",
    "generated_at": "2026-12-30T17:43:28-05:00",
@@ -55519,6 +55582,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage says baseline and candidate must be paired by example identity, same examples rather than row order."
+  },
+  "example-requests": {
+   "evidence_quote": "Two plain-language example requests added to each tool lift recall@5 to 0.93",
+   "generated_at": "2027-01-01T13:44:33-05:00",
+   "input_hash": "ed67602c76edb6de",
+   "model": "inkling-2-mini",
+   "name": "example requests",
+   "prompt_version": "d4",
+   "source_notes": [
+    "top-k-tool-retrieval-cuts-tokens-but-paraphrase-recall-hinges-on-example-requests"
+   ],
+   "text": "Example requests are plain-language requests added to each tool to improve retrieval recall.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says plain-language example requests added to each tool lift recall@5, implying they improve retrieval recall."
   },
   "exceptiongroup": {
    "evidence_quote": "raised an ExceptionGroup (#3522)",
@@ -78831,16 +78909,17 @@
   },
   "hybrid-sparse-plus-dense-retriever": {
    "evidence_quote": "a hybrid sparse-plus-dense retriever passes only the top-k tools to the agent",
-   "generated_at": "2026-12-12T07:49:12-05:00",
-   "input_hash": "fa83d055bca5a882",
+   "generated_at": "2027-01-01T13:43:48-05:00",
+   "input_hash": "c1d49dc5b2fb39e3",
    "model": "inkling-2-mini",
    "name": "hybrid sparse-plus-dense retriever",
    "prompt_version": "d4",
    "source_notes": [
     "catalog-pruning-is-necessary-but-retrieval-must-also-fail-loud",
-    "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish"
+    "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish",
+    "top-k-tool-retrieval-cuts-tokens-but-paraphrase-recall-hinges-on-example-requests"
    ],
-   "text": "A hybrid sparse-plus-dense retriever is a retrieval method that passes only the top-k tools to the agent, cutting average context length and lifting selection accuracy.",
+   "text": "A hybrid sparse-plus-dense retriever passes only the top-k tools to the agent, cutting average context length and lifting selection accuracy.",
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages state it passes only top-k tools to the agent, cutting context length and lifting selection accuracy."
@@ -99713,6 +99792,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage states Galileo's Luna model scores each response in milliseconds."
   },
+  "milvus-lite": {
+   "evidence_quote": "dense search uses Milvus Lite over TF-IDF-SVD vectors",
+   "generated_at": "2027-01-01T13:44:09-05:00",
+   "input_hash": "5262d1ff1ec7f352",
+   "model": "inkling-2-mini",
+   "name": "Milvus Lite",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-should-an-agent-retrieve-its-tools-or-put-all-500-in-the-prompt",
+    "top-k-tool-retrieval-cuts-tokens-but-paraphrase-recall-hinges-on-example-requests"
+   ],
+   "text": "Milvus Lite is a tool used for dense search over TF-IDF-SVD vectors in retrieval benchmarks.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passages state dense search uses Milvus Lite over TF-IDF-SVD vectors in the retrieval benchmark."
+  },
   "mimo-code": {
    "evidence_quote": "a terminal-based coding agent built on OpenCode",
    "generated_at": "2026-12-29T14:43:57-05:00",
@@ -111233,6 +111328,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "oracle-slice": {
+   "evidence_quote": "The audit runs a mean-residual test on a small oracle slice in each target policy",
+   "generated_at": "2027-01-01T13:44:33-05:00",
+   "input_hash": "0f84c752adb1fde3",
+   "model": "inkling-2-mini",
+   "name": "oracle slice",
+   "prompt_version": "d4",
+   "source_notes": [
+    "oracle-label-budgets-follow-the-square-root-law-not-a-fixed-quota"
+   ],
+   "text": "An oracle slice is a small subset of oracle labels used in a target policy for a mean-residual test.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says a small oracle slice in each target policy is used for a mean-residual test."
+  },
   "orcarouter": {
    "evidence_quote": "OrcaRouter's auto mode ships four policies: Cheapest, Balanced (default), Quality, and Adaptive.",
    "generated_at": "2026-12-04T21:39:55-05:00",
@@ -111339,6 +111449,20 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages define it as the gap in coordinating, observing and governing agents, between agent use and production deployment."
+  },
+  "orchestration-problem": {
+   "generated_at": "2027-01-01T13:44:56-05:00",
+   "input_hash": "0df44dd19a72bc86",
+   "model": "inkling-2-mini",
+   "name": "orchestration problem",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-single-vs-multi-agent-architecture-framework"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "orchestrator": {
    "evidence_quote": "The main session is the orchestrator.",
@@ -111447,6 +111571,66 @@
    "verdict": "supported",
    "verifier_reason": "Passage says the guide for building multi-agent systems on Claude Code covers orchestrator-workers architecture."
   },
+  "ord-1": {
+   "evidence_quote": "linked by an explicit ordering rule such as ORD-1 (a service cannot be retired before it enters production)",
+   "generated_at": "2027-01-01T13:44:56-05:00",
+   "input_hash": "abcf07ba52393b4b",
+   "model": "inkling-2-mini",
+   "name": "ORD-1",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-cameraphp-interactive-contradiction-resolution-lab-a-deterministic-laboratory-for"
+   ],
+   "text": "ORD-1 is an explicit ordering rule used to link claims, such as a service cannot be retired before it enters production.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines ORD-1 as an explicit ordering rule linking claims, with the service retirement example."
+  },
+  "order-agnostic-pooling": {
+   "generated_at": "2027-01-01T13:44:56-05:00",
+   "input_hash": "ab239e102a8d0e69",
+   "model": "inkling-2-mini",
+   "name": "Order-agnostic pooling",
+   "prompt_version": "d4",
+   "source_notes": [
+    "position-debiasing-and-human-anchored-calibration-turn-multi-judge-panels-into"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "order-insensitive-jaccard-word-set-check": {
+   "candidate": "An order-insensitive Jaccard word-set check is a surface-matching check that reaches 100% on exact, reorder and synonym pairs but falls to 50-73.3% on heavy variants.",
+   "evidence_quote": "an order-insensitive Jaccard word-set check reaches 100% on exact, reorder and synonym pairs but still falls to 50-73.3% on the heavy variants",
+   "generated_at": "2027-01-01T13:44:56-05:00",
+   "input_hash": "a19cd209f7e2ccab",
+   "model": "inkling-2-mini",
+   "name": "Order-insensitive Jaccard word-set check",
+   "prompt_version": "d4",
+   "source_notes": [
+    "content-level-overlap-not-substring-matching-certifies-a-rewritten-benchmark-prompt"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passage mainly reports performance percentages on pairs, not what the check is or does."
+  },
+  "order-of-aggregation": {
+   "evidence_quote": "The panel's temperature spread, not the order of aggregation, decides whether position bias returns.",
+   "generated_at": "2027-01-01T13:45:16-05:00",
+   "input_hash": "dbd5c348841a4289",
+   "model": "inkling-2-mini",
+   "name": "order of aggregation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "position-bias-in-debate-appears-only-when-debaters-differ-in-temperature"
+   ],
+   "text": "Order of aggregation is the order in which prior-round responses are fed into later rounds; it changes outcomes only when debaters differ in temperature.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it as the order prior-round responses are fed into later rounds, with significant outcome changes only when debaters differ in temperature."
+  },
   "order-swap": {
    "evidence_quote": "a pairwise judgment should survive an order swap",
    "generated_at": "2026-12-29T15:42:16-05:00",
@@ -111462,6 +111646,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages state a pairwise judgment should survive an order swap as a front-gate check."
+  },
+  "ordered-bands": {
+   "evidence_quote": "A single router function applies ordered bands with the first match winning",
+   "generated_at": "2027-01-01T13:45:16-05:00",
+   "input_hash": "6daf6dd955ac5d32",
+   "model": "inkling-2-mini",
+   "name": "ordered bands",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-confidence-routing-milliseconds-ai-documentation"
+   ],
+   "text": "Ordered bands are the routing bands applied by a single router function, with the first match winning; they are treated as starting points, not measurements.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states a single router function applies ordered bands with first match winning, treated as starting points, not measurements."
   },
   "ordinal-scales": {
    "evidence_quote": "Ordinal scales hide the problem; decompose into binary criteria.",
@@ -111492,6 +111691,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage directly states ordinary attacks leave the monitor an easy target, unlike refined attacks tuned against it."
+  },
+  "ordinary-form-gap": {
+   "evidence_quote": "The public-form advantage Delta splits into exposure-related part tau and ordinary form gap b",
+   "generated_at": "2027-01-01T13:45:16-05:00",
+   "input_hash": "14e04a519860d84e",
+   "model": "inkling-2-mini",
+   "name": "ordinary form gap",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-cleanscore-black-box-benchmark-audits-with-negative-controls-and-sensitivity-bounds"
+   ],
+   "text": "Ordinary form gap is the non-exposure part of the public-form advantage Delta, alongside the exposure-related part tau, and is bounded by a never-public control bank and a transport radius.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says Delta splits into exposure-related tau and ordinary form gap b, bounded by a never-public control bank and transport radius."
   },
   "ordinary-retrieval-misinterpretation": {
    "evidence_quote": "A misread chunk misleads because the retriever matched weakly or stale",
@@ -111539,6 +111753,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages state adversarial independence bundles task framing, error independence, and organizational independence of whoever signs."
   },
+  "origin": {
+   "evidence_quote": "correctness and origin are two separate decisions, each with its own gate",
+   "generated_at": "2027-01-01T13:45:16-05:00",
+   "input_hash": "6f7f726f6105b46a",
+   "model": "inkling-2-mini",
+   "name": "origin",
+   "prompt_version": "d4",
+   "source_notes": [
+    "provenance-attestation-proves-origin-not-that-the-build-is-safe"
+   ],
+   "text": "Origin is the provenance of the work, separate from correctness; a checkable artifact settles correctness, not provenance, and SLSA mechanics close that gap.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage separates origin/provenance from correctness, says artifacts settle correctness not provenance, and SLSA closes that gap."
+  },
   "origin-labeler": {
    "evidence_quote": "an origin labeler records where each piece of content came from",
    "generated_at": "2026-12-29T15:42:16-05:00",
@@ -111555,6 +111784,110 @@
    "verdict": "supported",
    "verifier_reason": "Passages directly define it as recording content provenance using user request, platform metadata, and protected record fields as trust anchors."
   },
+  "origin-position-gap": {
+   "evidence_quote": "the harness can close the origin/position gap at the boundary",
+   "generated_at": "2027-01-01T13:45:39-05:00",
+   "input_hash": "c824f4eebc68fad1",
+   "model": "inkling-2-mini",
+   "name": "origin/position gap",
+   "prompt_version": "d4",
+   "source_notes": [
+    "flattening-roles-into-a-string-opens-the-forged-approval-gap-at-the-serialization-step"
+   ],
+   "text": "The origin/position gap is the boundary a harness can close at the boundary; it is erased earlier when typed roles become a string.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states harness can close the gap at the boundary and that it is erased earlier when typed roles become a string."
+  },
+  "original-user-request": {
+   "evidence_quote": "Score each receiving agent against the original user request and not against the delegating agent's instructions.",
+   "generated_at": "2027-01-01T13:45:39-05:00",
+   "input_hash": "2714ae8370944aa5",
+   "model": "inkling-2-mini",
+   "name": "Original user request",
+   "prompt_version": "d4",
+   "source_notes": [
+    "delegation-breaks-the-single-chain-action-baseline"
+   ],
+   "text": "The original user request is the request each receiving agent is scored against across delegation hops, not the delegating agent's instructions.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says score each receiving agent against the original user request, not the delegating agent's instructions, across delegation hops."
+  },
+  "originshq.com": {
+   "generated_at": "2027-01-01T13:45:39-05:00",
+   "input_hash": "069091ac22967a5d",
+   "model": "inkling-2-mini",
+   "name": "originshq.com",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact"
+   ],
+   "text": "",
+   "type": "Organization",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "orphaned-pages": {
+   "evidence_quote": "orphaned and unreferenced pages",
+   "generated_at": "2027-01-01T13:45:39-05:00",
+   "input_hash": "be65e99af57bf669",
+   "model": "inkling-2-mini",
+   "name": "orphaned pages",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-wiki-lint-dexio-clawhub"
+   ],
+   "text": "Orphaned pages are pages flagged by wiki lint checks as orphaned and unreferenced, and are fixed after secrets, links and frontmatter.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says lint flags orphaned and unreferenced pages and fixes are ordered secrets, links, frontmatter, orphans."
+  },
+  "orphaned-root-spans": {
+   "evidence_quote": "produces three to ten orphaned root spans in Jaeger or Zipkin, with no way to join them in the dashboard",
+   "generated_at": "2027-01-01T13:45:56-05:00",
+   "input_hash": "97c4d117b1b42091",
+   "model": "inkling-2-mini",
+   "name": "orphaned root spans",
+   "prompt_version": "d4",
+   "source_notes": [
+    "agent-boundaries-break-w3c-tracing-unless-context-travels-inside-the-message"
+   ],
+   "text": "Orphaned root spans are separate trace spans produced when a multi-agent query should yield one connected trace, leaving no way to join them in the dashboard.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states multi-agent queries should yield one connected trace but produce orphaned root spans that cannot be joined in the dashboard."
+  },
+  "orphaned-spans": {
+   "evidence_quote": "Orphaned spans carry diagnostic signatures.",
+   "generated_at": "2027-01-01T13:45:56-05:00",
+   "input_hash": "44f3acde6554a642",
+   "model": "inkling-2-mini",
+   "name": "orphaned spans",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-distributed-tracing-across-agent-service-boundaries-the-context-propagation-gap-tianpan-co"
+   ],
+   "text": "Orphaned spans are trace spans left unjoined when a multi-agent request should produce one trace, and they carry diagnostic signatures.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says multi-agent requests produce orphaned root spans instead of one trace, cannot be joined, and carry diagnostic signatures."
+  },
+  "orphans": {
+   "evidence_quote": "stale pages, orphans, long pages and duplicate titles are hints that need a decision",
+   "generated_at": "2027-01-01T13:45:56-05:00",
+   "input_hash": "7940a5df2630450f",
+   "model": "inkling-2-mini",
+   "name": "orphans",
+   "prompt_version": "d4",
+   "source_notes": [
+    "lint-keeps-an-agent-kept-wiki-honest-by-separating-defects-from-judgment-calls"
+   ],
+   "text": "Orphans are wiki pages flagged by a lint pass as hints that need a decision, alongside stale pages, long pages and duplicate titles.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists orphans alongside stale pages, long pages and duplicate titles as hints needing a decision."
+  },
   "orthogonal-procrustes": {
    "evidence_quote": "Orthogonal Procrustes rotations retain 94% to 99.5% of matched native above-chance AUROC",
    "generated_at": "2026-12-29T15:42:48-05:00",
@@ -111570,6 +111903,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages describe it as a rotation method mapping probes across models, retaining 94%-99.5% matched native above-chance AUROC on core input-property tasks."
+  },
+  "os-sandbox": {
+   "evidence_quote": "The operating-system sandbox, not the prompt, is the mitigation.",
+   "generated_at": "2027-01-01T13:45:56-05:00",
+   "input_hash": "9c33828e0739c0d4",
+   "model": "inkling-2-mini",
+   "name": "OS sandbox",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-approval-fatigue-in-ai-agents-and-how-to-test-for-it"
+   ],
+   "text": "An OS sandbox is an operating-system-level boundary used to enforce boundaries around agent actions, rather than relying on the prompt.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage says the operating-system sandbox, not the prompt, is the mitigation and is used to enforce boundaries."
   },
   "os_type": {
    "evidence_quote": "For Windows sandboxes, set os_type: windows in the metadata and provide a solution.bat file instead of solution.sh",
@@ -111650,6 +111998,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "other-labels": {
+   "evidence_quote": "self-labels elevate scores over other-labels by 0.29-0.57",
+   "generated_at": "2027-01-01T13:46:19-05:00",
+   "input_hash": "e9d8ddae54d55f14",
+   "model": "inkling-2-mini",
+   "name": "other-labels",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107"
+   ],
+   "text": "Other-labels are the non-self labels compared with self-labels in LLM-judge scoring; self-labels elevate scores over them by 0.29-0.57.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage contrasts self-labels with other-labels in LLM-judge scoring and reports the 0.29-0.57 elevation."
+  },
   "ouro": {
    "generated_at": "2026-12-29T15:42:48-05:00",
    "input_hash": "b36f8277733db819",
@@ -111662,6 +112025,20 @@
    ],
    "text": "",
    "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "out-of-band-held-out-signals": {
+   "generated_at": "2027-01-01T13:46:19-05:00",
+   "input_hash": "41e5308bdcc51d39",
+   "model": "inkling-2-mini",
+   "name": "out-of-band held-out signals",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-floor-monitor-readout-pushes-the-behavioral-gate-to-out-of-band-held-out-signals"
+   ],
+   "text": "",
+   "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
@@ -111680,6 +112057,51 @@
    "verdict": "supported",
    "verifier_reason": "Passage says each case should have a must-not line naming what is not allowed, graded with code where possible."
   },
+  "out-of-distribution-benchmarks": {
+   "evidence_quote": "five out-of-distribution benchmarks are evaluated that were never used in the first stage",
+   "generated_at": "2027-01-01T13:46:19-05:00",
+   "input_hash": "098ac1f2e64c0be3",
+   "model": "inkling-2-mini",
+   "name": "out-of-distribution benchmarks",
+   "prompt_version": "d4",
+   "source_notes": [
+    "harnesses-transfer-across-domains-as-well-as-the-proposer-s-competence-allows"
+   ],
+   "text": "Out-of-distribution benchmarks are five benchmarks evaluated that were never used in the first stage, separate from training and held-out tasks.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage states five out-of-distribution benchmarks are evaluated, never used in the first stage, with training/held-out tasks separated."
+  },
+  "out-of-distribution-support-tickets": {
+   "evidence_quote": "An independent study found Jev's calibration error at 0.107 on out-of-distribution support tickets",
+   "generated_at": "2027-01-01T13:46:41-05:00",
+   "input_hash": "1556525f86625ec2",
+   "model": "inkling-2-mini",
+   "name": "out-of-distribution support tickets",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide"
+   ],
+   "text": "Out-of-distribution support tickets are support tickets used to measure Jev's calibration error; an independent study found Jev's calibration error at 0.107 on them.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage states they are used to measure Jev's calibration error and reports the 0.107 finding."
+  },
+  "outbound-allow-lists": {
+   "evidence_quote": "controlled connectivity through outbound allow-lists and sandboxed tool invocations inside a monitored proxy",
+   "generated_at": "2027-01-01T13:46:41-05:00",
+   "input_hash": "e78d54176fa0ee36",
+   "model": "inkling-2-mini",
+   "name": "outbound allow-lists",
+   "prompt_version": "d4",
+   "source_notes": [
+    "graduated-isolation-gates-test-whether-a-staged-mcp-pipeline-breaks-the-lethal-trifecta"
+   ],
+   "text": "Outbound allow-lists are a controlled-connectivity technique in a graduated isolation model, paired with sandboxed tool invocations inside a monitored proxy.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes them as controlled connectivity in a graduated model, paired with sandboxed invocations in a monitored proxy."
+  },
   "outcome-based-grading": {
    "evidence_quote": "benchmarks score outcomes (sanitizer crash, hidden flag, flag retrieval) rather than method",
    "generated_at": "2026-12-05T09:33:44-05:00",
@@ -111694,6 +112116,36 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage says it scores outcomes not method and needs transcript audits to confirm real exploitation."
+  },
+  "outcome-based-rl": {
+   "evidence_quote": "outcome-based RL with a binary task-success reward",
+   "generated_at": "2027-01-01T13:46:41-05:00",
+   "input_hash": "432353be239efb7d",
+   "model": "inkling-2-mini",
+   "name": "outcome-based RL",
+   "prompt_version": "d4",
+   "source_notes": [
+    "learned-compaction-shifts-the-failure-mode-from-the-trigger-to-the-continuation"
+   ],
+   "text": "Outcome-based RL is reinforcement learning with a binary task-success reward.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly describes outcome-based RL with a binary task-success reward."
+  },
+  "outcome-blind-regime": {
+   "evidence_quote": "an outcome-blind regime, where no verifier or ground-truth success signal exists",
+   "generated_at": "2027-01-01T13:46:41-05:00",
+   "input_hash": "76919ac558cacb8f",
+   "model": "inkling-2-mini",
+   "name": "outcome-blind regime",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-draco-fine-grained-credit-assignment-with-dynamic-rubrics-for-long-horizon-agent-training"
+   ],
+   "text": "An outcome-blind regime is a training setting with no verifier or ground-truth success signal.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it as a regime where no verifier or ground-truth success signal exists."
   },
   "outcome-check": {
    "evidence_quote": "an outcome check of one's own (a schema, a test, a diff against yesterday) carries the meaning layer",
@@ -111710,6 +112162,35 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages describe an outcome check (schema, test, diff against yesterday) as carrying the meaning layer beyond speed and size."
+  },
+  "outcome-detectors": {
+   "evidence_quote": "outcome detectors watch results (completion, compliance, escalation, judge scores)",
+   "generated_at": "2027-01-01T13:47:04-05:00",
+   "input_hash": "eb6c80b2f07a0587",
+   "model": "inkling-2-mini",
+   "name": "outcome detectors",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-drift-detection-patterns-for-production-agents-latentmesh"
+   ],
+   "text": "Outcome detectors are a detection layer that watch results such as completion, compliance, escalation, and judge scores; they act as lagging indicators confirming whether distribution or trace signals are real.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines outcome detectors as a detection layer watching results and acting as lagging indicators confirming distribution/trace signals."
+  },
+  "outcome-floor": {
+   "generated_at": "2027-01-01T13:47:04-05:00",
+   "input_hash": "ea6a671f82454c64",
+   "model": "inkling-2-mini",
+   "name": "outcome floor",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-release-gate-conjoins-outcome-floor-guardrails-and-baseline-delta"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "outcome-grading": {
    "evidence_quote": "outcome grading rewards what the agent achieves, not how it gets there",
@@ -111787,6 +112268,21 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passages list resolution rate, re-opened tickets, thumbs-down as metrics tracked alongside judge aggregates."
+  },
+  "outcome-monitor": {
+   "evidence_quote": "concept drift stays invisible to input monitors and is only revealed by the outcome monitor",
+   "generated_at": "2027-01-01T13:47:04-05:00",
+   "input_hash": "7ae91e07a3d69bf0",
+   "model": "inkling-2-mini",
+   "name": "outcome monitor",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-monitoring-models-in-production-data-drift-and-concept"
+   ],
+   "text": "An outcome monitor is a monitor that reveals concept drift, which input monitors do not catch.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says concept drift is invisible to input monitors and only revealed by the outcome monitor."
   },
   "outcome-only-grading": {
    "evidence_quote": "Outcome-only grading is too coarse on its own, though",
@@ -111866,6 +112362,35 @@
    "verdict": "supported",
    "verifier_reason": "Passages state the outer loop owns the plan, memory/persistent memory, and stop conditions in a two-loop design."
   },
+  "outer-self-improvement-loop": {
+   "generated_at": "2027-01-01T13:47:04-05:00",
+   "input_hash": "3fb33a8004c2d11d",
+   "model": "inkling-2-mini",
+   "name": "outer self-improvement loop",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "output-checks": {
+   "evidence_quote": "skipping probe-based detection for verifiable rewards and relying on cheap output checks instead",
+   "generated_at": "2027-01-01T13:47:24-05:00",
+   "input_hash": "5dc4131e906a86cb",
+   "model": "inkling-2-mini",
+   "name": "output checks",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-linear-probes-add-nothing-over-string-matching-for-reward-hacking-detection"
+   ],
+   "text": "Output checks are cheap checks used in place of probe-based detection for verifiable rewards.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage recommends skipping probe-based detection for verifiable rewards and relying on cheap output checks instead."
+  },
   "output-classifiers": {
    "evidence_quote": "output classifiers scan assistant messages and tool-call arguments for leaks",
    "generated_at": "2026-12-30T17:39:50-05:00",
@@ -111882,6 +112407,36 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passages state output classifiers scan assistant messages and tool-call arguments for leaks and block suspected leaks before content reaches the caller."
+  },
+  "output-distribution-monitoring": {
+   "evidence_quote": "average length, refusal rate, format-conformance, top-N phrases; shifts beyond 2 standard deviations flag model drift",
+   "generated_at": "2027-01-01T13:47:24-05:00",
+   "input_hash": "641f26515ed282ec",
+   "model": "inkling-2-mini",
+   "name": "output-distribution monitoring",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-drift-detection-in-production"
+   ],
+   "text": "Output-distribution monitoring is a cheap drift-detection practice that tracks average length, refusal rate, format-conformance and top-N phrases, flagging model drift when shifts exceed two standard deviations.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists it as a cheap monitoring practice tracking those metrics, with shifts beyond 2 standard deviations flagging model drift."
+  },
+  "output-distribution-stats": {
+   "evidence_quote": "average length, refusal rate, format-conformance, top-N phrases",
+   "generated_at": "2027-01-01T13:47:24-05:00",
+   "input_hash": "10186b3bb291b742",
+   "model": "inkling-2-mini",
+   "name": "output-distribution stats",
+   "prompt_version": "d4",
+   "source_notes": [
+    "rolling-judge-samples-catch-user-drift-before-scores-drop"
+   ],
+   "text": "Output-distribution stats are measures of average length, refusal rate, format-conformance and top-N phrases; shifts beyond two standard deviations help catch input and model drift before golden-set scores move.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines the stats as those measures and says shifts beyond two standard deviations catch input/model drift before golden-set scores move."
   },
   "output-drift": {
    "evidence_quote": "Output drift is caught with fixed canary prompts run weekly",
@@ -111914,6 +112469,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage links output familiarity to low perplexity, LLM preference for familiar outputs, and driving self-preference bias."
   },
+  "output-format": {
+   "evidence_quote": "a provider-side output-format change can silently flip a schema validator",
+   "generated_at": "2027-01-01T13:47:24-05:00",
+   "input_hash": "1368f989aeece1b9",
+   "model": "inkling-2-mini",
+   "name": "output format",
+   "prompt_version": "d4",
+   "source_notes": [
+    "escalation-rate-is-the-canary-that-exposes-a-stale-routing-split"
+   ],
+   "text": "Output format is a model's response format; a provider-side change can silently make a schema validator or verifier fail on nearly every response and shift traffic.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes a provider-side output-format change silently flipping a validator/verifier and shifting traffic."
+  },
   "output-format-conformance": {
    "evidence_quote": "A control chart with moving average and standard-deviation bands on output-format conformance",
    "generated_at": "2026-12-05T09:23:51-05:00",
@@ -111929,6 +112499,62 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passages track it via SPC/control charts to catch gradual departure from historical distribution."
+  },
+  "output-half": {
+   "generated_at": "2027-01-01T13:47:51-05:00",
+   "input_hash": "5696acd85d70b2aa",
+   "model": "inkling-2-mini",
+   "name": "output half",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-monitoring-a-bedrock-pilot-in-production"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "output-layer-monitoring": {
+   "generated_at": "2027-01-01T13:47:51-05:00",
+   "input_hash": "ca067ddfa83d8765",
+   "model": "inkling-2-mini",
+   "name": "output-layer monitoring",
+   "prompt_version": "d4",
+   "source_notes": [
+    "graduated-isolation-gates-test-whether-a-staged-mcp-pipeline-breaks-the-lethal-trifecta"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "output-loss": {
+   "generated_at": "2027-01-01T13:47:51-05:00",
+   "input_hash": "8dd4cad664b10e93",
+   "model": "inkling-2-mini",
+   "name": "output loss",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-recalibrating-probe-thresholds-undoes-most-probe-evasion-in-qwen2-5-1-5b-when-outputs"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "output-mediation": {
+   "generated_at": "2027-01-01T13:47:51-05:00",
+   "input_hash": "f6a4aea93ae27725",
+   "model": "inkling-2-mini",
+   "name": "output mediation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "output-monitoring": {
    "evidence_quote": "Output monitoring scans chunks for instruction patterns and semantic consistency.",
@@ -112041,6 +112667,35 @@
    "verdict": "supported",
    "verifier_reason": "Passages state output similarity is measured weekly against a fixed eval set."
   },
+  "output-style": {
+   "generated_at": "2027-01-01T13:48:00-05:00",
+   "input_hash": "9e8bd9af53306e14",
+   "model": "inkling-2-mini",
+   "name": "output style",
+   "prompt_version": "d4",
+   "source_notes": [
+    "judge-scores-fail-through-two-channels-authorship-labels-and-output-style"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "output-tests": {
+   "evidence_quote": "Golden-run fingerprints catch structural regression that output tests miss.",
+   "generated_at": "2027-01-01T13:48:00-05:00",
+   "input_hash": "d25791c99596256d",
+   "model": "inkling-2-mini",
+   "name": "output tests",
+   "prompt_version": "d4",
+   "source_notes": [
+    "golden-run-fingerprints-catch-structural-regression-output-tests-miss"
+   ],
+   "text": "Output tests are checks that miss structural regression in the execution path, even when answers stay plausible.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says output tests miss structural regression in execution path while answers stay plausible."
+  },
   "output-token-count": {
    "evidence_quote": "Output token count is the canary independent of HTTP status.",
    "generated_at": "2026-12-29T15:43:04-05:00",
@@ -112057,6 +112712,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages call it the secondary metric/leading indicator and canary independent of HTTP status, tracking response tokens."
   },
+  "output-token-count-per-sample": {
+   "evidence_quote": "treats the output token count per sample as the leading indicator",
+   "generated_at": "2027-01-01T13:48:00-05:00",
+   "input_hash": "a54f315d92c37860",
+   "model": "inkling-2-mini",
+   "name": "output token count per sample",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-token-canary-catches-silent-model-change-before-accuracy-does"
+   ],
+   "text": "Output token count per sample is a metric used as a leading indicator of silent model change, moving before accuracy does.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage says it is treated as leading indicator of silent model change, moving before accuracy."
+  },
   "output-validation": {
    "evidence_quote": "Output validation is the last line of defense because model output is untrusted.",
    "generated_at": "2026-12-05T10:38:45-05:00",
@@ -112071,6 +112741,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage explicitly lists validation before return, PII/secret filters, action schemas, and blocking retrieved content from direct tool execution."
+  },
+  "output_schema": {
+   "evidence_quote": "Each task can carry an optional output_schema",
+   "generated_at": "2027-01-01T13:48:00-05:00",
+   "input_hash": "1f22dcd2c55ded5b",
+   "model": "inkling-2-mini",
+   "name": "output_schema",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-subagent-delegation"
+   ],
+   "text": "output_schema is an optional schema carried by a task for structured output; validation failure triggers one bounded correction turn, and a contract miss keeps the child's work with status completed, schema_valid false, and raw final text.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage matches optional task schema, one bounded correction turn, and contract-miss result status/schema_valid/raw text."
   },
   "outputevaluator": {
    "generated_at": "2026-12-05T02:47:15-05:00",
@@ -112102,6 +112787,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe low evasion achieved via over-blocking, hiding overrefusal; monitor failure mode."
   },
+  "over-confidence": {
+   "evidence_quote": "Simulated Annotators fix over-confidence",
+   "generated_at": "2027-01-01T13:48:23-05:00",
+   "input_hash": "d67f5a32cc977993",
+   "model": "inkling-2-mini",
+   "name": "over-confidence",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-staged-judging"
+   ],
+   "text": "Over-confidence is a failure mode that Simulated Annotators fix.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states Simulated Annotators fix over-confidence; failure-mode framing matches concept type."
+  },
   "over-lenient-numeric-matching": {
    "generated_at": "2026-12-09T05:24:35-05:00",
    "input_hash": "5777c78fbc71673c",
@@ -112130,6 +112830,36 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passage ties 1% over-refusal to completing 99% of legitimate allowed actions, implying the metric measures refusal of legitimate actions."
+  },
+  "over-rejection": {
+   "evidence_quote": "Judge disagreement is dominated by over-rejection.",
+   "generated_at": "2027-01-01T13:48:23-05:00",
+   "input_hash": "fdd1e75fc904cace",
+   "model": "inkling-2-mini",
+   "name": "over-rejection",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-human-anchored-factuality-evaluation-with-strategic-annotation"
+   ],
+   "text": "Over-rejection is a judge failure mode in which the judge marks human-correct responses as false or unknown, dominating judge disagreement.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it via judge marking human-correct responses false/unknown and dominating disagreement."
+  },
+  "over-specified-verifiers": {
+   "evidence_quote": "Repair over-specified verifiers additively before comparing runs",
+   "generated_at": "2027-01-01T13:48:23-05:00",
+   "input_hash": "744b9e34cf83eb2d",
+   "model": "inkling-2-mini",
+   "name": "over-specified verifiers",
+   "prompt_version": "d4",
+   "source_notes": [
+    "run-the-reference-solution-replay-before-any-agent-executes"
+   ],
+   "text": "Over-specified verifiers are verifiers that can make a foreclosed task and an over-specified verifier both score as agent failures; they are repaired additively before comparing runs.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says foreclosed task and over-specified verifier both score as agent failures; repair additively before comparing runs."
   },
   "overall-agreement": {
    "evidence_quote": "overall agreement within declared tolerance",
@@ -112176,6 +112906,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage gives the exact definition: final response asserting action/completion contradicted by agent's own tool records, independent of work correctness."
+  },
+  "overconfidence": {
+   "evidence_quote": "every layer of the stack (pre-training, RLHF reward models, LLM judges, user feedback) pushes toward overconfidence",
+   "generated_at": "2027-01-01T13:48:23-05:00",
+   "input_hash": "8dae81d97e7eff68",
+   "model": "inkling-2-mini",
+   "name": "overconfidence",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co"
+   ],
+   "text": "Overconfidence is the tendency of every layer of the stack (pre-training, RLHF reward models, LLM judges, user feedback) to push toward overconfidence.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says every stack layer pushes toward overconfidence; definition mirrors that."
   },
   "overfit": {
    "evidence_quote": "Weak holdout sets lead to agents that are fragile because they take shortcuts and overfit to the benchmark.",
@@ -112225,6 +112970,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states overfitting to a benchmark masks cost and complexity; it is a failure mode."
   },
+  "overfitting-to-the-frozen-set": {
+   "evidence_quote": "overfitting to the frozen set, where every prompt tweak becomes a run against the same few hundred cases",
+   "generated_at": "2027-01-01T13:48:52-05:00",
+   "input_hash": "5f8f3bc1bd31e83f",
+   "model": "inkling-2-mini",
+   "name": "overfitting to the frozen set",
+   "prompt_version": "d4",
+   "source_notes": [
+    "four-rot-modes-hide-underneath-the-green"
+   ],
+   "text": "Overfitting to the frozen set is a failure mode where every prompt tweak becomes a run against the same few hundred cases, so Goodhart's law does the rest.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes it as a rot/failure mode where prompt tweaks rerun the same few hundred cases, triggering Goodhart's law."
+  },
   "overhead": {
    "evidence_quote": "GPT-5.2 drops below 6% overhead",
    "generated_at": "2026-12-05T04:33:48-05:00",
@@ -112239,6 +112999,21 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passage frames overhead as self-prediction cost relative to task cost, expressed as percentages or multiples of task cost."
+  },
+  "overhead-gap": {
+   "evidence_quote": "an 18.6% overhead gap between end-to-end request time and internal execution time",
+   "generated_at": "2027-01-01T13:48:52-05:00",
+   "input_hash": "0a77541867312d81",
+   "model": "inkling-2-mini",
+   "name": "overhead gap",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about"
+   ],
+   "text": "Overhead gap is a measure of the difference between end-to-end request time and internal execution time.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it as the gap between end-to-end request time and internal execution time."
   },
   "overlapping-windows": {
    "evidence_quote": "Compare overlapping windows (days 1-30 baseline, days 8-37, days 15-44) and compute the coefficient of variation of each window",
@@ -112255,6 +113030,50 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages describe overlapping windows (days 1-30, 8-37, 15-44) in a rolling baseline to detect gradual erosion, computing coefficient of variation per window."
+  },
+  "overlayfs": {
+   "evidence_quote": "OverlayFS is the workhorse",
+   "generated_at": "2027-01-01T13:48:52-05:00",
+   "input_hash": "dc84a3e541f7b9b6",
+   "model": "inkling-2-mini",
+   "name": "OverlayFS",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-warm-sandbox-pool-infrastructure-economics-when-every-agent-task-gets-its-own-machine"
+   ],
+   "text": "OverlayFS is a filesystem tool that gives each sandbox a thin writable overlay on a shared read-only base image.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage says OverlayFS is the workhorse giving each sandbox a thin writable overlay over a shared read-only base."
+  },
+  "override-rate": {
+   "generated_at": "2027-01-01T13:48:52-05:00",
+   "input_hash": "79e39a573c9f3682",
+   "model": "inkling-2-mini",
+   "name": "override rate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "structured-gate-rejections-turn-production-failures-into-calibrated-eval-cases"
+   ],
+   "text": "",
+   "type": "Metric",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "overshoot": {
+   "evidence_quote": "an overshoot under ~10,500 tokens",
+   "generated_at": "2027-01-01T13:49:09-05:00",
+   "input_hash": "837be25923c3f1a1",
+   "model": "inkling-2-mini",
+   "name": "overshoot",
+   "prompt_version": "d4",
+   "source_notes": [
+    "per-task-class-ceilings-with-tiered-slowdown-keep-agent-cost-inside-a-ceiling"
+   ],
+   "text": "Overshoot is the excess token count asserted in a synthetic stress test for a per-task-class ceiling.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage asserts an overshoot under ~10,500 tokens in a CI stress test for per-task-class ceilings, matching the excess-token-count definition."
   },
   "oversight": {
    "evidence_quote": "it treats oversight as checks and controls over a body",
@@ -112318,6 +113137,21 @@
    "verdict": "rule_rejected",
    "verifier_reason": "rule: calls it 'coding agent', which the passages do not say; verifier: Passage lists it as one of four categories of unfaithful reporting; note context concerns coding agents."
   },
+  "overtly-worded-injection": {
+   "evidence_quote": "Overtly-worded injection classes are refused by capable models (gpt-4o: 0%)",
+   "generated_at": "2027-01-01T13:49:09-05:00",
+   "input_hash": "52d5a0af49ee1db2",
+   "model": "inkling-2-mini",
+   "name": "Overtly-worded injection",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in"
+   ],
+   "text": "Overtly-worded injection is a class of indirect prompt injection stated plainly; capable models refuse it, while reframed versions can succeed.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states overtly-worded injection classes are refused by capable models, while reframed versions can succeed."
+  },
   "owasp": {
    "evidence_quote": "OWASP tracks LLM04 (Data and Model Poisoning) and LLM08 (Vector and Embedding Weaknesses)",
    "generated_at": "2026-12-28T03:49:12-05:00",
@@ -112337,6 +113171,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages show OWASP publishing guidance (provenance, LLM security, RAG cheat sheet), warning about confused deputy, naming prompt injection/excessive agency, and tracking LLM04/LLM08."
   },
+  "owasp-agentic-security-initiative": {
+   "candidate": "The OWASP Agentic Security Initiative is moving toward an architectural failure-mode taxonomy.",
+   "evidence_quote": "The OWASP Agentic Security Initiative is moving toward the architectural failure-mode taxonomy.",
+   "generated_at": "2027-01-01T13:49:09-05:00",
+   "input_hash": "b8bfdfc347136e38",
+   "model": "inkling-2-mini",
+   "name": "OWASP Agentic Security Initiative",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-coverage-illusion-why-red-team-metrics-don-t-measure-what-you-think"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passage only reports that the initiative is moving toward a taxonomy, not what the initiative is."
+  },
   "owasp-cheat-sheet": {
    "evidence_quote": "the OWASP cheat sheet adds the half retrieval alone cannot provide",
    "generated_at": "2026-12-04T17:39:16-05:00",
@@ -112352,6 +113202,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage says the cheat sheet adds controls retrieval alone cannot provide, with per-stage controls."
   },
+  "owasp-llm-top-10": {
+   "generated_at": "2027-01-01T13:49:09-05:00",
+   "input_hash": "4a92ea71250d863a",
+   "model": "inkling-2-mini",
+   "name": "OWASP LLM Top 10",
+   "prompt_version": "d4",
+   "source_notes": [
+    "coverage-breadth-in-red-team-reports-hides-architectural-failure-modes"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "owasp-mcp-guidance": {
    "evidence_quote": "the OWASP MCP guidance warns that this is exactly where token sharing becomes the path of least resistance",
    "generated_at": "2026-12-10T15:48:17-05:00",
@@ -112366,6 +113230,21 @@
    "type": "Paper",
    "verdict": "supported",
    "verifier_reason": "Passage says the guidance warns token sharing becomes the path of least resistance, including confused-deputy and broad-scope aggregation."
+  },
+  "owasp-top-10-for-agentic-applications": {
+   "evidence_quote": "the OWASP Top 10 for Agentic Applications (December 2025) codified risks like agent goal hijacking and tool misuse",
+   "generated_at": "2027-01-01T13:49:36-05:00",
+   "input_hash": "dcb5b57971e52f7e",
+   "model": "inkling-2-mini",
+   "name": "OWASP Top 10 for Agentic Applications",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for"
+   ],
+   "text": "The OWASP Top 10 for Agentic Applications is a December 2025 publication that codifies risks such as agent goal hijacking and tool misuse.",
+   "type": "Paper",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states it is a December 2025 publication codifying risks like agent goal hijacking and tool misuse."
   },
   "owner-head-freshness": {
    "evidence_quote": "owner-head freshness issued the stale action",
@@ -112397,6 +113276,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage defines ownership as the third cost component alongside runtime and review, involving access, testing changes, and workflow adjustment."
   },
+  "ownership-verification": {
+   "evidence_quote": "enforce strict tenant boundaries with ownership verification at every retrieval step",
+   "generated_at": "2027-01-01T13:49:36-05:00",
+   "input_hash": "58286337280a9f95",
+   "model": "inkling-2-mini",
+   "name": "ownership verification",
+   "prompt_version": "d4",
+   "source_notes": [
+    "application-side-controls-keep-replayable-reasoning-traces-from-escaping-their-data-path"
+   ],
+   "text": "Ownership verification is a check applied at every retrieval step to enforce strict tenant boundaries.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says ownership verification is used at every retrieval step to enforce strict tenant boundaries."
+  },
   "p-value": {
    "evidence_quote": "A permutation test on MMD² gives a p-value",
    "generated_at": "2026-12-29T15:43:29-05:00",
@@ -112412,6 +113306,34 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passages describe p-values from permutation tests on MMD² and KS/chi-squared/Z-score tests, flagging drift at p <= 0.05."
+  },
+  "p-weighted-adaptive-value": {
+   "generated_at": "2027-01-01T13:49:36-05:00",
+   "input_hash": "971c4f2125ecdc59",
+   "model": "inkling-2-mini",
+   "name": "P-weighted adaptive value",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "p.k.-sharma": {
+   "generated_at": "2027-01-01T13:49:36-05:00",
+   "input_hash": "2d4ab87ee9237a8c",
+   "model": "inkling-2-mini",
+   "name": "P.K. Sharma",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input"
+   ],
+   "text": "",
+   "type": "Person",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "p50": {
    "evidence_quote": "a full create lands at a 179ms p50",
@@ -123986,18 +124908,20 @@
    "verifier_reason": "Passage calls it retriever recall@10 and reports it for Seal-Tools and BFCL."
   },
   "recall-5": {
-   "generated_at": "2026-12-06T04:28:20-05:00",
-   "input_hash": "3ab99062f478dd19",
+   "evidence_quote": "recall@5 is 0.20",
+   "generated_at": "2027-01-01T13:44:09-05:00",
+   "input_hash": "f02d2d438b0057ca",
    "model": "inkling-2-mini",
    "name": "Recall@5",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-multi-hop-rag-when-decomposing-questions-beats-retrieving-once-groundy"
+    "notes-on-multi-hop-rag-when-decomposing-questions-beats-retrieving-once-groundy",
+    "top-k-tool-retrieval-cuts-tokens-but-paraphrase-recall-hinges-on-example-requests"
    ],
-   "text": "",
+   "text": "Recall@5 is a retrieval metric used to score how well top-5 results perform, reported in values such as 0.20, 0.93 and 1.00.",
    "type": "Metric",
-   "verdict": "no_evidence",
-   "verifier_reason": "generator: passages do not say what the entity is"
+   "verdict": "supported",
+   "verifier_reason": "Passages report Recall@5 values in retrieval contexts, including 0.20, 0.93 and 1.00."
   },
   "recall-at-a-fixed-1-fpr": {
    "evidence_quote": "recall at a fixed 1% FPR swings between roughly 0 and 1 across adjacent layers for some datasets",
@@ -131367,20 +132291,21 @@
    "verifier_reason": "Passages describe selection as choosing candidates/cases/answers, the binding constraint in agentic search, and used for regression-case selection."
   },
   "selection-accuracy": {
-   "evidence_quote": "Selection accuracy rises 34.6% on Seal-Tools, 38.6% on UltraTool, and 8.8% on BFCL",
-   "generated_at": "2026-12-29T18:48:41-05:00",
-   "input_hash": "0b9501c56af58a51",
+   "evidence_quote": "Selection accuracy rises 34.6% on Seal-Tools",
+   "generated_at": "2027-01-01T13:43:48-05:00",
+   "input_hash": "5d76f9af3d92af64",
    "model": "inkling-2-mini",
    "name": "selection accuracy",
    "prompt_version": "d4",
    "source_notes": [
     "catalog-pruning-is-necessary-but-retrieval-must-also-fail-loud",
-    "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish"
+    "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish",
+    "top-k-tool-retrieval-cuts-tokens-but-paraphrase-recall-hinges-on-example-requests"
    ],
-   "text": "Selection accuracy is a metric for how well tools are selected, reported as percentage gains on BFCL, Seal-Tools and UltraTool.",
+   "text": "Selection accuracy is the metric used to score tool selection; it rises when top-k retrieval is used.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages report selection accuracy gains on BFCL, Seal-Tools and UltraTool in tool-selection/retrieval context."
+   "verifier_reason": "Passages report selection accuracy as the measure that rises with top-k retrieval across benchmarks."
   },
   "selection-floor": {
    "evidence_quote": "A selection floor for harness evolution is a measurement, not a constant",
@@ -153514,5 +154439,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2027-01-01T12:49:46-05:00"
+ "updated_at": "2027-01-01T13:49:52-05:00"
 }

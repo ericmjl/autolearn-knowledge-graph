@@ -127107,6 +127107,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-should-an-agent-retrieve-its-tools-or-put-all-500-in-the-prompt",
+  "kind": "source-note",
+  "surface": "BM25 retrieval",
+  "type": "Method",
+  "quote": "The page benchmarks BM25 retrieval over a 500-tool catalogue",
+  "id": "bm25-retrieval",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-should-an-agent-retrieve-its-tools-or-put-all-500-in-the-prompt",
+  "kind": "source-note",
+  "surface": "500-tool catalogue",
+  "type": "Dataset",
+  "quote": "The page benchmarks BM25 retrieval over a 500-tool catalogue",
+  "id": "500-tool-catalogue",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-should-an-agent-retrieve-its-tools-or-put-all-500-in-the-prompt",
+  "kind": "source-note",
+  "surface": "Top-5 retrieval",
+  "type": "Method",
+  "quote": "Top-5 retrieval cuts schema tokens ~80x at 500 tools.",
+  "id": "top-5-retrieval",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-should-an-agent-retrieve-its-tools-or-put-all-500-in-the-prompt",
+  "kind": "source-note",
+  "surface": "schema tokens",
+  "type": "Concept",
+  "quote": "Top-5 retrieval cuts schema tokens ~80x at 500 tools.",
+  "id": "schema-tokens",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-should-an-agent-retrieve-its-tools-or-put-all-500-in-the-prompt",
+  "kind": "source-note",
+  "surface": "Vendor-style tool documentation",
+  "type": "Concept",
+  "quote": "Vendor-style tool documentation drops paraphrase recall@5 to 0.20; adding two plain-language example requests per tool lifts it to 0.93.",
+  "id": "vendor-style-tool-documentation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-should-an-agent-retrieve-its-tools-or-put-all-500-in-the-prompt",
+  "kind": "source-note",
+  "surface": "plain-language example requests",
+  "type": "Method",
+  "quote": "Vendor-style tool documentation drops paraphrase recall@5 to 0.20; adding two plain-language example requests per tool lifts it to 0.93.",
+  "id": "plain-language-example-requests",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-should-an-agent-retrieve-its-tools-or-put-all-500-in-the-prompt",
+  "kind": "source-note",
+  "surface": "paraphrase recall@5",
+  "type": "Metric",
+  "quote": "Vendor-style tool documentation drops paraphrase recall@5 to 0.20; adding two plain-language example requests per tool lifts it to 0.93.",
+  "id": "paraphrase-recall-5",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-should-an-agent-retrieve-its-tools-or-put-all-500-in-the-prompt",
+  "kind": "source-note",
+  "surface": "run_benchmark.py",
+  "type": "Tool",
+  "quote": "The full sweep is precomputed by run_benchmark.py with 500 tools, k=5, 60 queries per kind, and bootstrap 95% confidence intervals",
+  "id": "run_benchmark.py",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-should-an-agent-retrieve-its-tools-or-put-all-500-in-the-prompt",
+  "kind": "source-note",
+  "surface": "bootstrap 95% confidence intervals",
+  "type": "Metric",
+  "quote": "The full sweep is precomputed by run_benchmark.py with 500 tools, k=5, 60 queries per kind, and bootstrap 95% confidence intervals",
+  "id": "bootstrap-95-confidence-intervals",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-should-an-agent-retrieve-its-tools-or-put-all-500-in-the-prompt",
+  "kind": "source-note",
+  "surface": "dense search",
+  "type": "Method",
+  "quote": "dense search uses Milvus Lite over TF-IDF-SVD vectors",
+  "id": "dense-search",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-should-an-agent-retrieve-its-tools-or-put-all-500-in-the-prompt",
+  "kind": "source-note",
+  "surface": "Milvus Lite",
+  "type": "Tool",
+  "quote": "dense search uses Milvus Lite over TF-IDF-SVD vectors",
+  "id": "milvus-lite",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-should-an-agent-retrieve-its-tools-or-put-all-500-in-the-prompt",
+  "kind": "source-note",
+  "surface": "TF-IDF-SVD vectors",
+  "type": "Method",
+  "quote": "dense search uses Milvus Lite over TF-IDF-SVD vectors",
+  "id": "tf-idf-svd-vectors",
+  "how": "new"
+ },
+ {
   "note": "notes-on-should-the-model-decide-when-to-compact-its-context",
   "kind": "source-note",
   "surface": "model-driven management",
@@ -149919,7 +150027,7 @@
   "type": "Concept",
   "quote": "The guide argues that a uniform production trace sample answers what ordinary traffic looks like while hiding the rare paths that drive release risk",
   "id": "uniform-production-trace-sample",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-trace-sample-is-probably-hiding-the-incident-you-need",
@@ -149928,7 +150036,7 @@
   "type": "Concept",
   "quote": "the fix is a three-decision sampling design (capture, payload policy, evaluation selection)",
   "id": "three-decision-sampling-design",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-trace-sample-is-probably-hiding-the-incident-you-need",
@@ -149946,7 +150054,7 @@
   "type": "Concept",
   "quote": "Capture decides whether the trace exists, payload policy decides whether model and tool inputs and outputs are included, and evaluation selection decides which available traces are graded",
   "id": "payload-policy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-trace-sample-is-probably-hiding-the-incident-you-need",
@@ -149955,7 +150063,7 @@
   "type": "Concept",
   "quote": "Capture decides whether the trace exists, payload policy decides whether model and tool inputs and outputs are included, and evaluation selection decides which available traces are graded",
   "id": "evaluation-selection",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-trace-sample-is-probably-hiding-the-incident-you-need",
@@ -149964,7 +150072,7 @@
   "type": "Concept",
   "quote": "Use a request log recording a safe request ID, timestamp, workflow version, route, experiment cohort, and coarse outcome as the population ledger",
   "id": "population-ledger",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-trace-sample-is-probably-hiding-the-incident-you-need",
@@ -149973,7 +150081,7 @@
   "type": "Method",
   "quote": "Deterministic bucketing beats random selection.",
   "id": "deterministic-bucketing",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-trace-sample-is-probably-hiding-the-incident-you-need",
@@ -149982,7 +150090,7 @@
   "type": "Method",
   "quote": "Deterministic bucketing beats random selection.",
   "id": "random-selection",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-trace-sample-is-probably-hiding-the-incident-you-need",
@@ -149991,7 +150099,7 @@
   "type": "Concept",
   "quote": "sampling audits establish population coverage",
   "id": "population-coverage",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-trace-sample-is-probably-hiding-the-incident-you-need",
@@ -150000,7 +150108,7 @@
   "type": "Concept",
   "quote": "separate instrumentation contract tests must establish trace completeness",
   "id": "trace-completeness",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-trace-sample-is-probably-hiding-the-incident-you-need",
@@ -150009,7 +150117,7 @@
   "type": "Method",
   "quote": "at higher volume or stricter data controls, head-sample capture and accept that some incidents will only have request logs",
   "id": "head-sample-capture",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-trace-sample-is-probably-hiding-the-incident-you-need",
@@ -150018,7 +150126,7 @@
   "type": "Tool",
   "quote": "capture safe trace structure broadly with trace_include_sensitive_data=False then select a stratified set for grading",
   "id": "trace_include_sensitive_data-false",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-users-drift-while-your-model-stands-still-tianpan-co",
@@ -157164,7 +157272,7 @@
   "type": "Concept",
   "quote": "Production trace sampling serves risk, not volume.",
   "id": "production-trace-sampling",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "production-trace-sampling-serves-risk-not-volume",
@@ -157173,7 +157281,7 @@
   "type": "Concept",
   "quote": "A uniform sample answers what ordinary traffic looks like while release risk hides in rare tools",
   "id": "uniform-sample",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "production-trace-sampling-serves-risk-not-volume",
@@ -157209,7 +157317,7 @@
   "type": "Concept",
   "quote": "instead of relying on process-local randomness",
   "id": "process-local-randomness",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "production-trace-sampling-serves-risk-not-volume",
@@ -176650,6 +176758,114 @@
   "quote": "Names and descriptions are the selection surface, and once every tool rests on that surface the visible pool stops identifying the right tool.",
   "id": "selection-surface",
   "how": "alias"
+ },
+ {
+  "note": "top-k-tool-retrieval-cuts-tokens-but-paraphrase-recall-hinges-on-example-requests",
+  "kind": "evergreen",
+  "surface": "top-k tool retrieval",
+  "type": "Method",
+  "quote": "Top-k tool retrieval cuts tokens, but paraphrase recall hinges on example requests",
+  "id": "top-k-tool-retrieval",
+  "how": "new"
+ },
+ {
+  "note": "top-k-tool-retrieval-cuts-tokens-but-paraphrase-recall-hinges-on-example-requests",
+  "kind": "evergreen",
+  "surface": "BM25",
+  "type": "Method",
+  "quote": "BM25 over a 500-tool catalog with vendor-style docs hands the wrong tool to most paraphrase queries: recall@5 is 0.20.",
+  "id": "bm25",
+  "how": "alias"
+ },
+ {
+  "note": "top-k-tool-retrieval-cuts-tokens-but-paraphrase-recall-hinges-on-example-requests",
+  "kind": "evergreen",
+  "surface": "example requests",
+  "type": "Method",
+  "quote": "Two plain-language example requests added to each tool lift recall@5 to 0.93",
+  "id": "example-requests",
+  "how": "new"
+ },
+ {
+  "note": "top-k-tool-retrieval-cuts-tokens-but-paraphrase-recall-hinges-on-example-requests",
+  "kind": "evergreen",
+  "surface": "recall@5",
+  "type": "Metric",
+  "quote": "Two plain-language example requests added to each tool lift recall@5 to 0.93",
+  "id": "recall-5",
+  "how": "alias"
+ },
+ {
+  "note": "top-k-tool-retrieval-cuts-tokens-but-paraphrase-recall-hinges-on-example-requests",
+  "kind": "evergreen",
+  "surface": "hybrid sparse-plus-dense retrieval",
+  "type": "Method",
+  "quote": "hygiene on the pool, an automated merger and hybrid sparse-plus-dense retrieval, cuts context from 32,563 to 469 tokens on BFCL while lifting selection accuracy 8.8% across GPT-4o, LLaMA-3.3-70B and Command-R-08-2024.",
+  "id": "hybrid-sparse-plus-dense-retriever",
+  "how": "auto-merge string=0.94 cos=0.92"
+ },
+ {
+  "note": "top-k-tool-retrieval-cuts-tokens-but-paraphrase-recall-hinges-on-example-requests",
+  "kind": "evergreen",
+  "surface": "BFCL",
+  "type": "Dataset",
+  "quote": "hygiene on the pool, an automated merger and hybrid sparse-plus-dense retrieval, cuts context from 32,563 to 469 tokens on BFCL while lifting selection accuracy 8.8% across GPT-4o, LLaMA-3.3-70B and Command-R-08-2024.",
+  "id": "bfcl",
+  "how": "alias"
+ },
+ {
+  "note": "top-k-tool-retrieval-cuts-tokens-but-paraphrase-recall-hinges-on-example-requests",
+  "kind": "evergreen",
+  "surface": "selection accuracy",
+  "type": "Metric",
+  "quote": "hygiene on the pool, an automated merger and hybrid sparse-plus-dense retrieval, cuts context from 32,563 to 469 tokens on BFCL while lifting selection accuracy 8.8% across GPT-4o, LLaMA-3.3-70B and Command-R-08-2024.",
+  "id": "selection-accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "top-k-tool-retrieval-cuts-tokens-but-paraphrase-recall-hinges-on-example-requests",
+  "kind": "evergreen",
+  "surface": "GPT-4o",
+  "type": "Tool",
+  "quote": "hygiene on the pool, an automated merger and hybrid sparse-plus-dense retrieval, cuts context from 32,563 to 469 tokens on BFCL while lifting selection accuracy 8.8% across GPT-4o, LLaMA-3.3-70B and Command-R-08-2024.",
+  "id": "gpt-4o",
+  "how": "alias"
+ },
+ {
+  "note": "top-k-tool-retrieval-cuts-tokens-but-paraphrase-recall-hinges-on-example-requests",
+  "kind": "evergreen",
+  "surface": "LLaMA-3.3-70B",
+  "type": "Tool",
+  "quote": "hygiene on the pool, an automated merger and hybrid sparse-plus-dense retrieval, cuts context from 32,563 to 469 tokens on BFCL while lifting selection accuracy 8.8% across GPT-4o, LLaMA-3.3-70B and Command-R-08-2024.",
+  "id": "llama-3.3-70b",
+  "how": "alias"
+ },
+ {
+  "note": "top-k-tool-retrieval-cuts-tokens-but-paraphrase-recall-hinges-on-example-requests",
+  "kind": "evergreen",
+  "surface": "Command-R-08-2024",
+  "type": "Tool",
+  "quote": "hygiene on the pool, an automated merger and hybrid sparse-plus-dense retrieval, cuts context from 32,563 to 469 tokens on BFCL while lifting selection accuracy 8.8% across GPT-4o, LLaMA-3.3-70B and Command-R-08-2024.",
+  "id": "command-r-08-2024",
+  "how": "alias"
+ },
+ {
+  "note": "top-k-tool-retrieval-cuts-tokens-but-paraphrase-recall-hinges-on-example-requests",
+  "kind": "evergreen",
+  "surface": "Milvus Lite",
+  "type": "Tool",
+  "quote": "the dense Milvus Lite numbers, over TF-IDF-SVD vectors, come from committed results folders.",
+  "id": "milvus-lite",
+  "how": "alias"
+ },
+ {
+  "note": "top-k-tool-retrieval-cuts-tokens-but-paraphrase-recall-hinges-on-example-requests",
+  "kind": "evergreen",
+  "surface": "TF-IDF-SVD",
+  "type": "Method",
+  "quote": "the dense Milvus Lite numbers, over TF-IDF-SVD vectors, come from committed results folders.",
+  "id": "tf-idf-svd",
+  "how": "new"
  },
  {
   "note": "topics-clustering-turns-per-turn-alignment-scores-into-triage",

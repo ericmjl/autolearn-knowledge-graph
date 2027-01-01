@@ -1,0 +1,154 @@
+{
+ "note": "notes-on-should-an-agent-retrieve-its-tools-or-put-all-500-in-the-prompt",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "9cfe554704c22680",
+ "extracted_at": "2027-01-01T13:08:50-05:00",
+ "prompt_tokens": 1519,
+ "completion_tokens": 5314,
+ "reasoning_tokens": 4170,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 133.3,
+ "completion_tokens_all": 5314,
+ "entities": [
+  {
+   "name": "BM25 retrieval",
+   "type": "Method",
+   "quote": "The page benchmarks BM25 retrieval over a 500-tool catalogue"
+  },
+  {
+   "name": "500-tool catalogue",
+   "type": "Dataset",
+   "quote": "The page benchmarks BM25 retrieval over a 500-tool catalogue"
+  },
+  {
+   "name": "Top-5 retrieval",
+   "type": "Method",
+   "quote": "Top-5 retrieval cuts schema tokens ~80x at 500 tools."
+  },
+  {
+   "name": "schema tokens",
+   "type": "Concept",
+   "quote": "Top-5 retrieval cuts schema tokens ~80x at 500 tools."
+  },
+  {
+   "name": "Vendor-style tool documentation",
+   "type": "Concept",
+   "quote": "Vendor-style tool documentation drops paraphrase recall@5 to 0.20; adding two plain-language example requests per tool lifts it to 0.93."
+  },
+  {
+   "name": "plain-language example requests",
+   "type": "Method",
+   "quote": "Vendor-style tool documentation drops paraphrase recall@5 to 0.20; adding two plain-language example requests per tool lifts it to 0.93."
+  },
+  {
+   "name": "paraphrase recall@5",
+   "type": "Metric",
+   "quote": "Vendor-style tool documentation drops paraphrase recall@5 to 0.20; adding two plain-language example requests per tool lifts it to 0.93."
+  },
+  {
+   "name": "run_benchmark.py",
+   "type": "Tool",
+   "quote": "The full sweep is precomputed by run_benchmark.py with 500 tools, k=5, 60 queries per kind, and bootstrap 95% confidence intervals"
+  },
+  {
+   "name": "bootstrap 95% confidence intervals",
+   "type": "Metric",
+   "quote": "The full sweep is precomputed by run_benchmark.py with 500 tools, k=5, 60 queries per kind, and bootstrap 95% confidence intervals"
+  },
+  {
+   "name": "dense search",
+   "type": "Method",
+   "quote": "dense search uses Milvus Lite over TF-IDF-SVD vectors"
+  },
+  {
+   "name": "Milvus Lite",
+   "type": "Tool",
+   "quote": "dense search uses Milvus Lite over TF-IDF-SVD vectors"
+  },
+  {
+   "name": "TF-IDF-SVD vectors",
+   "type": "Method",
+   "quote": "dense search uses Milvus Lite over TF-IDF-SVD vectors"
+  }
+ ],
+ "relations": [
+  {
+   "source": "BM25 retrieval",
+   "relation": "evaluated_on",
+   "target": "500-tool catalogue",
+   "quote": "The page benchmarks BM25 retrieval over a 500-tool catalogue",
+   "verifier": "supported",
+   "verifier_reason": "Quote says BM25 retrieval is benchmarked over the 500-tool catalogue."
+  },
+  {
+   "source": "Top-5 retrieval",
+   "relation": "measured_by",
+   "target": "schema tokens",
+   "quote": "Top-5 retrieval cuts schema tokens ~80x at 500 tools.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Top-5 retrieval cutting schema tokens ~80x."
+  },
+  {
+   "source": "Vendor-style tool documentation",
+   "relation": "contrasts_with",
+   "target": "plain-language example requests",
+   "quote": "Vendor-style tool documentation drops paraphrase recall@5 to 0.20; adding two plain-language example requests per tool lifts it to 0.93.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts vendor-style documentation with plain-language example requests."
+  },
+  {
+   "source": "plain-language example requests",
+   "relation": "measured_by",
+   "target": "paraphrase recall@5",
+   "quote": "Vendor-style tool documentation drops paraphrase recall@5 to 0.20; adding two plain-language example requests per tool lifts it to 0.93.",
+   "verifier": "supported",
+   "verifier_reason": "Quote ties plain-language example requests to paraphrase recall@5 lift."
+  },
+  {
+   "source": "dense search",
+   "relation": "uses",
+   "target": "Milvus Lite",
+   "quote": "dense search uses Milvus Lite over TF-IDF-SVD vectors",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says dense search uses Milvus Lite.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [
+  {
+   "name": "schema tokens",
+   "from": "Metric",
+   "to": "Concept"
+  }
+ ],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "run_benchmark.py",
+   "relation": "uses",
+   "target": "bootstrap 95% confidence intervals",
+   "quote": "The full sweep is precomputed by run_benchmark.py with 500 tools, k=5, 60 queries per kind, and bootstrap 95% confidence intervals",
+   "verifier": "supported",
+   "verifier_reason": "Quote says run_benchmark.py precomputes the sweep with bootstrap 95% CIs.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "Milvus Lite",
+   "relation": "uses",
+   "target": "TF-IDF-SVD vectors",
+   "quote": "dense search uses Milvus Lite over TF-IDF-SVD vectors",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says dense search uses Milvus Lite over TF-IDF-SVD vectors, not Milvus Lite using them."
+  }
+ ]
+}

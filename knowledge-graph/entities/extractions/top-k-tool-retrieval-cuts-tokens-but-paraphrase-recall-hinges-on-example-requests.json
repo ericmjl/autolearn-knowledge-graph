@@ -1,0 +1,163 @@
+{
+ "note": "top-k-tool-retrieval-cuts-tokens-but-paraphrase-recall-hinges-on-example-requests",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "234ce1e19e286a54",
+ "extracted_at": "2027-01-01T13:08:41-05:00",
+ "prompt_tokens": 1458,
+ "completion_tokens": 5318,
+ "reasoning_tokens": 3540,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 124.6,
+ "completion_tokens_all": 5318,
+ "entities": [
+  {
+   "name": "top-k tool retrieval",
+   "type": "Method",
+   "quote": "Top-k tool retrieval cuts tokens, but paraphrase recall hinges on example requests"
+  },
+  {
+   "name": "BM25",
+   "type": "Method",
+   "quote": "BM25 over a 500-tool catalog with vendor-style docs hands the wrong tool to most paraphrase queries: recall@5 is 0.20."
+  },
+  {
+   "name": "example requests",
+   "type": "Method",
+   "quote": "Two plain-language example requests added to each tool lift recall@5 to 0.93"
+  },
+  {
+   "name": "recall@5",
+   "type": "Metric",
+   "quote": "Two plain-language example requests added to each tool lift recall@5 to 0.93"
+  },
+  {
+   "name": "hybrid sparse-plus-dense retrieval",
+   "type": "Method",
+   "quote": "hygiene on the pool, an automated merger and hybrid sparse-plus-dense retrieval, cuts context from 32,563 to 469 tokens on BFCL while lifting selection accuracy 8.8% across GPT-4o, LLaMA-3.3-70B and Command-R-08-2024."
+  },
+  {
+   "name": "BFCL",
+   "type": "Dataset",
+   "quote": "hygiene on the pool, an automated merger and hybrid sparse-plus-dense retrieval, cuts context from 32,563 to 469 tokens on BFCL while lifting selection accuracy 8.8% across GPT-4o, LLaMA-3.3-70B and Command-R-08-2024."
+  },
+  {
+   "name": "selection accuracy",
+   "type": "Metric",
+   "quote": "hygiene on the pool, an automated merger and hybrid sparse-plus-dense retrieval, cuts context from 32,563 to 469 tokens on BFCL while lifting selection accuracy 8.8% across GPT-4o, LLaMA-3.3-70B and Command-R-08-2024."
+  },
+  {
+   "name": "GPT-4o",
+   "type": "Tool",
+   "quote": "hygiene on the pool, an automated merger and hybrid sparse-plus-dense retrieval, cuts context from 32,563 to 469 tokens on BFCL while lifting selection accuracy 8.8% across GPT-4o, LLaMA-3.3-70B and Command-R-08-2024."
+  },
+  {
+   "name": "LLaMA-3.3-70B",
+   "type": "Tool",
+   "quote": "hygiene on the pool, an automated merger and hybrid sparse-plus-dense retrieval, cuts context from 32,563 to 469 tokens on BFCL while lifting selection accuracy 8.8% across GPT-4o, LLaMA-3.3-70B and Command-R-08-2024."
+  },
+  {
+   "name": "Command-R-08-2024",
+   "type": "Tool",
+   "quote": "hygiene on the pool, an automated merger and hybrid sparse-plus-dense retrieval, cuts context from 32,563 to 469 tokens on BFCL while lifting selection accuracy 8.8% across GPT-4o, LLaMA-3.3-70B and Command-R-08-2024."
+  },
+  {
+   "name": "Milvus Lite",
+   "type": "Tool",
+   "quote": "the dense Milvus Lite numbers, over TF-IDF-SVD vectors, come from committed results folders."
+  },
+  {
+   "name": "TF-IDF-SVD",
+   "type": "Method",
+   "quote": "the dense Milvus Lite numbers, over TF-IDF-SVD vectors, come from committed results folders."
+  }
+ ],
+ "relations": [
+  {
+   "source": "BM25",
+   "relation": "measured_by",
+   "target": "recall@5",
+   "quote": "BM25 over a 500-tool catalog with vendor-style docs hands the wrong tool to most paraphrase queries: recall@5 is 0.20.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states BM25 yields recall@5 of 0.20."
+  },
+  {
+   "source": "hybrid sparse-plus-dense retrieval",
+   "relation": "evaluated_on",
+   "target": "BFCL",
+   "quote": "hygiene on the pool, an automated merger and hybrid sparse-plus-dense retrieval, cuts context from 32,563 to 469 tokens on BFCL while lifting selection accuracy 8.8% across GPT-4o, LLaMA-3.3-70B and Command-R-08-2024.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly places hybrid retrieval on BFCL."
+  },
+  {
+   "source": "hybrid sparse-plus-dense retrieval",
+   "relation": "measured_by",
+   "target": "selection accuracy",
+   "quote": "hygiene on the pool, an automated merger and hybrid sparse-plus-dense retrieval, cuts context from 32,563 to 469 tokens on BFCL while lifting selection accuracy 8.8% across GPT-4o, LLaMA-3.3-70B and Command-R-08-2024.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says hybrid retrieval lifts selection accuracy."
+  },
+  {
+   "source": "GPT-4o",
+   "relation": "measured_by",
+   "target": "selection accuracy",
+   "quote": "hygiene on the pool, an automated merger and hybrid sparse-plus-dense retrieval, cuts context from 32,563 to 469 tokens on BFCL while lifting selection accuracy 8.8% across GPT-4o, LLaMA-3.3-70B and Command-R-08-2024.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says selection accuracy lifts across GPT-4o."
+  },
+  {
+   "source": "LLaMA-3.3-70B",
+   "relation": "measured_by",
+   "target": "selection accuracy",
+   "quote": "hygiene on the pool, an automated merger and hybrid sparse-plus-dense retrieval, cuts context from 32,563 to 469 tokens on BFCL while lifting selection accuracy 8.8% across GPT-4o, LLaMA-3.3-70B and Command-R-08-2024.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says selection accuracy lifts across LLaMA-3.3-70B."
+  },
+  {
+   "source": "Command-R-08-2024",
+   "relation": "measured_by",
+   "target": "selection accuracy",
+   "quote": "hygiene on the pool, an automated merger and hybrid sparse-plus-dense retrieval, cuts context from 32,563 to 469 tokens on BFCL while lifting selection accuracy 8.8% across GPT-4o, LLaMA-3.3-70B and Command-R-08-2024.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says selection accuracy lifts across Command-R-08-2024."
+  },
+  {
+   "source": "Milvus Lite",
+   "relation": "uses",
+   "target": "TF-IDF-SVD",
+   "quote": "the dense Milvus Lite numbers, over TF-IDF-SVD vectors, come from committed results folders.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Milvus Lite numbers are over TF-IDF-SVD vectors.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "BM25",
+   "relation": "contrasts_with",
+   "target": "Milvus Lite",
+   "quote": "the page's headline numbers come from BM25; the dense Milvus Lite numbers, over TF-IDF-SVD vectors, come from committed results folders.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts BM25 headline numbers with dense Milvus Lite numbers."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 9
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "example requests",
+   "relation": "measured_by",
+   "target": "recall@5",
+   "quote": "Two plain-language example requests added to each tool lift recall@5 to 0.93",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says example requests lift recall@5, not that they are scored by it."
+  }
+ ]
+}

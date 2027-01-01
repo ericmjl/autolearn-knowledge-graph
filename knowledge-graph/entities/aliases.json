@@ -35346,7 +35346,9 @@
   "hybrid-sparse-plus-dense-retriever": {
    "name": "hybrid sparse-plus-dense retriever",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "hybrid sparse-plus-dense retrieval"
+   ],
    "status": "auto"
   },
   "bfcl": {
@@ -72543,6 +72545,96 @@
   "process-local-randomness": {
    "name": "process-local randomness",
    "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bm25-retrieval": {
+   "name": "BM25 retrieval",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "500-tool-catalogue": {
+   "name": "500-tool catalogue",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "top-5-retrieval": {
+   "name": "Top-5 retrieval",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "schema-tokens": {
+   "name": "schema tokens",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "vendor-style-tool-documentation": {
+   "name": "Vendor-style tool documentation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "plain-language-example-requests": {
+   "name": "plain-language example requests",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "paraphrase-recall-5": {
+   "name": "paraphrase recall@5",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "run_benchmark.py": {
+   "name": "run_benchmark.py",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bootstrap-95-confidence-intervals": {
+   "name": "bootstrap 95% confidence intervals",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dense-search": {
+   "name": "dense search",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "milvus-lite": {
+   "name": "Milvus Lite",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tf-idf-svd-vectors": {
+   "name": "TF-IDF-SVD vectors",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "top-k-tool-retrieval": {
+   "name": "top-k tool retrieval",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "example-requests": {
+   "name": "example requests",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tf-idf-svd": {
+   "name": "TF-IDF-SVD",
+   "type": "Method",
    "aliases": [],
    "status": "auto"
   }
@@ -113630,6 +113722,96 @@
    "string": 0.867,
    "cosine": 0.942,
    "note": "production-trace-sampling-serves-risk-not-volume",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "BM25 retrieval",
+   "b": "retrieval",
+   "b_id": "retrieval",
+   "string": 0.783,
+   "cosine": 0.728,
+   "note": "notes-on-should-an-agent-retrieve-its-tools-or-put-all-500-in-the-prompt",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Top-5 retrieval",
+   "b": "Top-3 retrieval",
+   "b_id": "top-3-retrieval",
+   "string": 0.933,
+   "cosine": 0.884,
+   "note": "notes-on-should-an-agent-retrieve-its-tools-or-put-all-500-in-the-prompt",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "schema tokens",
+   "b": "scoped tokens",
+   "b_id": "scoped-tokens",
+   "string": 0.75,
+   "cosine": 0.767,
+   "note": "notes-on-should-an-agent-retrieve-its-tools-or-put-all-500-in-the-prompt",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "paraphrase recall@5",
+   "b": "Recall@5",
+   "b_id": "recall-5",
+   "string": 0.667,
+   "cosine": 0.899,
+   "note": "notes-on-should-an-agent-retrieve-its-tools-or-put-all-500-in-the-prompt",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "bootstrap 95% confidence intervals",
+   "b": "bootstrap interval",
+   "b_id": "bootstrap-interval",
+   "string": 0.72,
+   "cosine": 0.881,
+   "note": "notes-on-should-an-agent-retrieve-its-tools-or-put-all-500-in-the-prompt",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "dense search",
+   "b": "Dense rewards",
+   "b_id": "dense-rewards",
+   "string": 0.75,
+   "cosine": 0.795,
+   "note": "notes-on-should-an-agent-retrieve-its-tools-or-put-all-500-in-the-prompt",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "TF-IDF-SVD vectors",
+   "b": "TF-IDF detector",
+   "b_id": "tf-idf-detector",
+   "string": 0.812,
+   "cosine": 0.803,
+   "note": "notes-on-should-an-agent-retrieve-its-tools-or-put-all-500-in-the-prompt",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "top-k tool retrieval",
+   "b": "Tool Retrieval",
+   "b_id": "tool-retrieval",
+   "string": 0.824,
+   "cosine": 0.837,
+   "note": "top-k-tool-retrieval-cuts-tokens-but-paraphrase-recall-hinges-on-example-requests",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "TF-IDF-SVD",
+   "b": "TF-IDF-SVD vectors",
+   "b_id": "tf-idf-svd-vectors",
+   "string": 0.75,
+   "cosine": 0.93,
+   "note": "top-k-tool-retrieval-cuts-tokens-but-paraphrase-recall-hinges-on-example-requests",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

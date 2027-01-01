@@ -1,0 +1,86 @@
+{
+ "note": "top-k-tool-retrieval-cuts-tokens-but-paraphrase-recall-hinges-on-example-requests",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1458,
+ "completion_tokens": 1996,
+ "reasoning_tokens": 1638,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 60.4,
+ "completion_tokens_all": 1996,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "BM25",
+   "relation": "measured_by",
+   "target": "recall@5",
+   "verdict": "supported",
+   "reason": "Quote states BM25 yields recall@5 of 0.20."
+  },
+  {
+   "id": 1,
+   "source": "example requests",
+   "relation": "measured_by",
+   "target": "recall@5",
+   "verdict": "co_mention",
+   "reason": "Quote says example requests lift recall@5, not that they are scored by it."
+  },
+  {
+   "id": 2,
+   "source": "hybrid sparse-plus-dense retrieval",
+   "relation": "evaluated_on",
+   "target": "BFCL",
+   "verdict": "supported",
+   "reason": "Quote explicitly places hybrid retrieval on BFCL."
+  },
+  {
+   "id": 3,
+   "source": "hybrid sparse-plus-dense retrieval",
+   "relation": "measured_by",
+   "target": "selection accuracy",
+   "verdict": "supported",
+   "reason": "Quote says hybrid retrieval lifts selection accuracy."
+  },
+  {
+   "id": 4,
+   "source": "GPT-4o",
+   "relation": "measured_by",
+   "target": "selection accuracy",
+   "verdict": "supported",
+   "reason": "Quote says selection accuracy lifts across GPT-4o."
+  },
+  {
+   "id": 5,
+   "source": "LLaMA-3.3-70B",
+   "relation": "measured_by",
+   "target": "selection accuracy",
+   "verdict": "supported",
+   "reason": "Quote says selection accuracy lifts across LLaMA-3.3-70B."
+  },
+  {
+   "id": 6,
+   "source": "Command-R-08-2024",
+   "relation": "measured_by",
+   "target": "selection accuracy",
+   "verdict": "supported",
+   "reason": "Quote says selection accuracy lifts across Command-R-08-2024."
+  },
+  {
+   "id": 7,
+   "source": "Milvus Lite",
+   "relation": "uses",
+   "target": "TF-IDF-SVD",
+   "verdict": "supported",
+   "reason": "Quote says Milvus Lite numbers are over TF-IDF-SVD vectors."
+  },
+  {
+   "id": 8,
+   "source": "BM25",
+   "relation": "contrasts_with",
+   "target": "Milvus Lite",
+   "verdict": "supported",
+   "reason": "Quote contrasts BM25 headline numbers with dense Milvus Lite numbers."
+  }
+ ]
+}
