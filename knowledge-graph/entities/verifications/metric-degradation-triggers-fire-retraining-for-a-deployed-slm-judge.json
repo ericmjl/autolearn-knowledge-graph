@@ -1,0 +1,62 @@
+{
+ "note": "metric-degradation-triggers-fire-retraining-for-a-deployed-slm-judge",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1105,
+ "completion_tokens": 1355,
+ "reasoning_tokens": 1118,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 32.5,
+ "completion_tokens_all": 1355,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "SLM",
+   "relation": "uses",
+   "target": "metric-degradation trigger",
+   "verdict": "co_mention",
+   "reason": "Trigger fires retraining; SLM is not shown using it."
+  },
+  {
+   "id": 1,
+   "source": "distribution shift",
+   "relation": "measured_by",
+   "target": "F1",
+   "verdict": "supported",
+   "reason": "Production F1 gap is used to detect distribution shift."
+  },
+  {
+   "id": 2,
+   "source": "Shadow mode",
+   "relation": "uses",
+   "target": "SLM",
+   "verdict": "supported",
+   "reason": "Shadow mode runs all traffic through the new SLM."
+  },
+  {
+   "id": 3,
+   "source": "SLM",
+   "relation": "measured_by",
+   "target": "calibration",
+   "verdict": "supported",
+   "reason": "Calibration is checked for the new SLM on the 80% line."
+  },
+  {
+   "id": 4,
+   "source": "LLM judge",
+   "relation": "contrasts_with",
+   "target": "SLM",
+   "verdict": "supported",
+   "reason": "LLM judge is set against SLM with versus pricing/accuracy."
+  },
+  {
+   "id": 5,
+   "source": "confidence thresholding",
+   "relation": "uses",
+   "target": "LLM",
+   "verdict": "supported",
+   "reason": "Confidence thresholding escalates low-confidence cases to the LLM."
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "note": "metric-degradation-triggers-fire-retraining-for-a-deployed-slm-judge",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f3731c4fa549265f",
+ "extracted_at": "2027-01-01T06:10:51-05:00",
+ "prompt_tokens": 1405,
+ "completion_tokens": 3878,
+ "reasoning_tokens": 2894,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 72.0,
+ "completion_tokens_all": 3878,
+ "entities": [
+  {
+   "name": "metric-degradation trigger",
+   "type": "Concept",
+   "quote": "A deployed SLM judge stays honest when a metric-degradation trigger fires retraining, not a calendar."
+  },
+  {
+   "name": "distribution shift",
+   "type": "Concept",
+   "quote": "Continuous monitoring for distribution shift is the gate: a production F1 gap above 3-5% on held-out SME-labeled samples (500+) means the training data no longer represents production."
+  },
+  {
+   "name": "F1",
+   "type": "Metric",
+   "quote": "Continuous monitoring for distribution shift is the gate: a production F1 gap above 3-5% on held-out SME-labeled samples (500+) means the training data no longer represents production."
+  },
+  {
+   "name": "SLM",
+   "type": "Tool",
+   "quote": "Shadow mode runs all traffic through the new SLM while the incumbent stays authoritative, every disagreement gets investigated, and calibration is checked on the 80% line"
+  },
+  {
+   "name": "calibration",
+   "type": "Metric",
+   "quote": "Shadow mode runs all traffic through the new SLM while the incumbent stays authoritative, every disagreement gets investigated, and calibration is checked on the 80% line"
+  },
+  {
+   "name": "Shadow mode",
+   "type": "Method",
+   "quote": "Shadow mode runs all traffic through the new SLM while the incumbent stays authoritative, every disagreement gets investigated, and calibration is checked on the 80% line"
+  },
+  {
+   "name": "LLM judge",
+   "type": "Tool",
+   "quote": "the switch prices at $30,000/day for a 94%-accurate LLM judge versus $600/day for an SLM at 15-150ms"
+  },
+  {
+   "name": "confidence thresholding",
+   "type": "Method",
+   "quote": "novel failures get confidence thresholding that escalates low-confidence cases to the LLM."
+  },
+  {
+   "name": "LLM",
+   "type": "Tool",
+   "quote": "novel failures get confidence thresholding that escalates low-confidence cases to the LLM."
+  }
+ ],
+ "relations": [
+  {
+   "source": "distribution shift",
+   "relation": "measured_by",
+   "target": "F1",
+   "quote": "Continuous monitoring for distribution shift is the gate: a production F1 gap above 3-5% on held-out SME-labeled samples (500+) means the training data no longer represents production.",
+   "verifier": "supported",
+   "verifier_reason": "Production F1 gap is used to detect distribution shift."
+  },
+  {
+   "source": "Shadow mode",
+   "relation": "uses",
+   "target": "SLM",
+   "quote": "Shadow mode runs all traffic through the new SLM while the incumbent stays authoritative, every disagreement gets investigated, and calibration is checked on the 80% line",
+   "verifier": "supported",
+   "verifier_reason": "Shadow mode runs all traffic through the new SLM.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "SLM",
+   "relation": "measured_by",
+   "target": "calibration",
+   "quote": "Shadow mode runs all traffic through the new SLM while the incumbent stays authoritative, every disagreement gets investigated, and calibration is checked on the 80% line",
+   "verifier": "supported",
+   "verifier_reason": "Calibration is checked for the new SLM on the 80% line."
+  },
+  {
+   "source": "LLM judge",
+   "relation": "contrasts_with",
+   "target": "SLM",
+   "quote": "the switch prices at $30,000/day for a 94%-accurate LLM judge versus $600/day for an SLM at 15-150ms",
+   "verifier": "supported",
+   "verifier_reason": "LLM judge is set against SLM with versus pricing/accuracy."
+  },
+  {
+   "source": "confidence thresholding",
+   "relation": "uses",
+   "target": "LLM",
+   "quote": "novel failures get confidence thresholding that escalates low-confidence cases to the LLM.",
+   "verifier": "supported",
+   "verifier_reason": "Confidence thresholding escalates low-confidence cases to the LLM.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "SLM",
+   "relation": "uses",
+   "target": "metric-degradation trigger",
+   "quote": "A deployed SLM judge stays honest when a metric-degradation trigger fires retraining, not a calendar.",
+   "verifier": "co_mention",
+   "verifier_reason": "Trigger fires retraining; SLM is not shown using it."
+  }
+ ]
+}

@@ -17462,7 +17462,8 @@
    "type": "Concept",
    "aliases": [
     "Confidence thresholding",
-    "confidence thresholds"
+    "confidence thresholds",
+    "confidence thresholding"
    ],
    "status": "auto"
   },
@@ -72048,6 +72049,36 @@
   "euclidean-distance": {
    "name": "Euclidean distance",
    "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "metric-degradation-trigger": {
+   "name": "metric-degradation trigger",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "held-out-production-examples": {
+   "name": "held-out production examples",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "language-detection-classifier": {
+   "name": "language-detection classifier",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "multilingual-llm": {
+   "name": "multilingual LLM",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "nvidia-research": {
+   "name": "NVIDIA Research",
+   "type": "Organization",
    "aliases": [],
    "status": "auto"
   }

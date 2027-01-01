@@ -32678,23 +32678,24 @@
    "verifier_reason": "Passage says a fast, biased judge can turn every pull request into confidence theater, implying a false sense of reliable review."
   },
   "confidence-threshold": {
-   "evidence_quote": "confidence thresholds gate repair or human escalation",
-   "generated_at": "2026-12-30T01:44:11-05:00",
-   "input_hash": "d08163069a82993f",
+   "evidence_quote": "gate any automatic action on a confidence threshold rather than on the shape change alone",
+   "generated_at": "2027-01-01T06:46:45-05:00",
+   "input_hash": "15046b2f2b93cbdb",
    "model": "inkling-2-mini",
    "name": "confidence threshold",
    "prompt_version": "d4",
    "source_notes": [
     "a-semantic-check-beside-a-mad-baseline-catches-drift-shape-watch-misses",
+    "metric-degradation-triggers-fire-retraining-for-a-deployed-slm-judge",
+    "notes-on-chapter-4-scaling-evals-with-slms",
     "notes-on-multi-agent-handoff-patterns-that-actually-work",
     "notes-on-stop-letting-the-llm-drive-the-deterministic-orchestration-pattern-that-made-our-ai",
-    "shadow-mode-disagreements-and-f1-gaps-catch-slm-judge-drift",
-    "step-level-parallel-monitors-scope-the-trace-bet"
+    "shadow-mode-disagreements-and-f1-gaps-catch-slm-judge-drift"
    ],
-   "text": "A confidence threshold is a cutoff used to decide whether to act, route a case to a fallback, or trigger repair or human escalation.",
+   "text": "A confidence threshold is a cutoff used to gate automatic actions or route low-confidence cases to a more expensive fallback, the LLM, or human escalation.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe it as a cutoff gating automatic actions, fallback routing, repair/human escalation, and interrupts."
+   "verifier_reason": "Passages describe confidence thresholds gating automatic actions and routing low-confidence cases to LLM, fallback, or human escalation."
   },
   "confident-verdict": {
    "generated_at": "2026-12-04T13:48:49-05:00",
@@ -46649,23 +46650,23 @@
   },
   "distribution-shift": {
    "evidence_quote": "distribution shift changes the traffic mix",
-   "generated_at": "2026-12-27T22:49:05-05:00",
-   "input_hash": "f02690bc60cbc33e",
+   "generated_at": "2027-01-01T06:46:45-05:00",
+   "input_hash": "8073075a53300eeb",
    "model": "inkling-2-mini",
    "name": "distribution shift",
    "prompt_version": "d4",
    "source_notes": [
     "abstention-drift-is-the-leading-canary-for-judge-reliability-at-scale",
     "distribution-shift-forces-recalibration-of-the-evidence-gates-not-re-labeling",
+    "metric-degradation-triggers-fire-retraining-for-a-deployed-slm-judge",
     "notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale",
     "notes-on-latent-reasoning-the-trace-you-stop-getting",
-    "notes-on-monitoring-judge-drift",
-    "notes-on-probes-in-production"
+    "notes-on-monitoring-judge-drift"
    ],
-   "text": "Distribution shift is a change in the input or traffic mix that can make eval sets stale, degrade probes, and force evidence-gate recalibration.",
+   "text": "Distribution shift is a change in traffic mix or input conditions that can degrade calibrated behavior, so it is monitored and used to trigger recalibration or retraining.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages define it as traffic-mix/input change causing stale evals, degraded probes, and evidence-gate recalibration."
+   "verifier_reason": "Passages describe distribution shift as changing traffic mix/input conditions, degrading calibrated behavior, monitored to trigger recalibration or retraining."
   },
   "distribution-signals": {
    "generated_at": "2026-12-05T12:42:17-05:00",
@@ -74314,6 +74315,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages report held-out pass rates for harness edits, including Self-Harness's rise from 40.5% to 61.9% for MiniMax M2.5."
   },
+  "held-out-production-examples": {
+   "evidence_quote": "Hold out 500+ SME-labeled examples from actual production traffic; if production F1 differs from test F1 by more than 3-5%, the training data does not represent production.",
+   "generated_at": "2027-01-01T06:47:14-05:00",
+   "input_hash": "e96743d28491308f",
+   "model": "inkling-2-mini",
+   "name": "held-out production examples",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-chapter-4-scaling-evals-with-slms"
+   ],
+   "text": "Held-out production examples are a validation gate: 500+ SME-labeled examples held out from actual production traffic, used to check whether production F1 matches test F1 within 3-5%.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage states held-out production examples are the validation gate: 500+ SME-labeled examples from actual production traffic, checking production F1 vs test F1 within 3-5%."
+  },
   "held-out-ranking-agreement": {
    "evidence_quote": "reached strong held-out ranking agreement",
    "generated_at": "2026-12-31T10:49:37-05:00",
@@ -87804,6 +87820,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe LangSmith traces, annotation queues, datasets, and rerunning targets and evaluators, plus its observability role."
   },
+  "language-detection-classifier": {
+   "evidence_quote": "Unknown languages get a language-detection classifier routed to a multilingual LLM",
+   "generated_at": "2027-01-01T06:47:51-05:00",
+   "input_hash": "b0dcb50cf254483f",
+   "model": "inkling-2-mini",
+   "name": "language-detection classifier",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-chapter-4-scaling-evals-with-slms"
+   ],
+   "text": "A language-detection classifier is a tool that detects unknown languages and routes them to a multilingual LLM.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage says unknown languages get a language-detection classifier routed to a multilingual LLM."
+  },
   "langwatch": {
    "evidence_quote": "the LangWatch study measured what compaction actually costs and what it actually saves",
    "generated_at": "2026-12-05T22:29:34-05:00",
@@ -91081,24 +91112,24 @@
    "verifier_reason": "Passage explicitly defines the LLJ card as the minimum field set carried by judge validation reports, matching the proposed list."
   },
   "llm": {
-   "evidence_quote": "Retrieval-augmented generation works by having the LLM refer to a specified set of external documents before responding",
-   "generated_at": "2026-12-28T01:43:27-05:00",
-   "input_hash": "be4210943adb67c0",
+   "evidence_quote": "A user simulator is an LLM",
+   "generated_at": "2027-01-01T06:46:45-05:00",
+   "input_hash": "a2e0b4c72188099a",
    "model": "inkling-2-mini",
    "name": "LLM",
    "prompt_version": "d4",
    "source_notes": [
     "dynamic-per-query-alpha-beats-fixed-hybrid-weighting",
     "grounding-reduces-hallucination-but-cannot-eliminate-it",
+    "metric-degradation-triggers-fire-retraining-for-a-deployed-slm-judge",
     "notes-on-agent-simulation-testing-put-a-simulated-user-in-front-of-your-agent-before-real-traffic",
     "notes-on-agentic-verification",
-    "notes-on-can-ai-systems-detect-when-they-ve-genuinely-reached-agreement-synthesis-note-from-llm",
-    "notes-on-dat-dynamic-alpha-tuning-for-hybrid-retrieval-in-retrieval-augmented-generation"
+    "notes-on-can-ai-systems-detect-when-they-ve-genuinely-reached-agreement-synthesis-note-from-llm"
    ],
-   "text": "An LLM is a large language model used as a component in agentic systems, scoring retrieval results, referring to external documents in retrieval-augmented generation, and playing the other side of a conversation in a user simulator.",
+   "text": "An LLM is a model used in agentic systems to score outputs, simulate users, judge criteria, or handle cases escalated outside a smaller system.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages show LLMs scoring retrieval results, referring to external documents in RAG, playing the other side in user simulators, and appearing in agentic systems."
+   "verifier_reason": "Passages show LLMs scoring outputs, simulating users, judging criteria, and handling escalated cases outside smaller systems."
   },
   "llm-activations": {
    "evidence_quote": "clean and poisoned retrievals push the model through different internal states, so the activations of the final input token across all layers separate the two classes",
@@ -98569,6 +98600,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages state user drift breaks assumptions in prompts, evals and launch benchmarks, producing metric decay with no deploy."
   },
+  "metric-degradation-trigger": {
+   "evidence_quote": "A deployed SLM judge stays honest when a metric-degradation trigger fires retraining, not a calendar.",
+   "generated_at": "2027-01-01T06:47:51-05:00",
+   "input_hash": "7d46bef7cfb1f612",
+   "model": "inkling-2-mini",
+   "name": "metric-degradation trigger",
+   "prompt_version": "d4",
+   "source_notes": [
+    "metric-degradation-triggers-fire-retraining-for-a-deployed-slm-judge"
+   ],
+   "text": "A metric-degradation trigger is a condition that fires retraining for a deployed SLM judge when production metrics degrade, rather than on a calendar.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says a metric-degradation trigger fires retraining for a deployed SLM judge, not a calendar, gated by production F1 gap."
+  },
   "metric-drift": {
    "evidence_quote": "The only signal of invalidity is metric drift that does not correlate to any model or infrastructure change",
    "generated_at": "2026-12-10T15:45:20-05:00",
@@ -102405,6 +102451,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states the exact definition sentence; extra findings do not contradict it."
   },
+  "motion-versus-delivery-gap": {
+   "evidence_quote": "dashboards counting PR opens cannot distinguish shipping from thrash",
+   "generated_at": "2027-01-01T06:47:51-05:00",
+   "input_hash": "ffb6ff3199bd7b8a",
+   "model": "inkling-2-mini",
+   "name": "motion-versus-delivery gap",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-measuring-ai-productivity-why-your-numbers-are-flat-and-your-rework-is-up-unblocked"
+   ],
+   "text": "A motion-versus-delivery gap is the mismatch between rising AI usage and rising delivery, where dashboards counting PR opens cannot distinguish shipping from thrash.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it as the gap between AI usage up ~65% and PR throughput up only 7.76%, with PR-open dashboards unable to distinguish shipping from thrash."
+  },
   "mpd": {
    "evidence_quote": "Basic-to-Mid adds only about +0.004 mean MPD",
    "generated_at": "2026-12-29T14:45:42-05:00",
@@ -103376,6 +103437,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes prior-round responses fed into later rounds and feed order as a second-order lever, negligible at similar temperatures, significant when dissimilar."
   },
+  "multi-sample-agreement": {
+   "evidence_quote": "multi-sample agreement is most reliable but costs N times tokens",
+   "generated_at": "2027-01-01T06:47:51-05:00",
+   "input_hash": "dc29b86eb99fcdcc",
+   "model": "inkling-2-mini",
+   "name": "Multi-sample agreement",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co"
+   ],
+   "text": "Multi-sample agreement is an uncertainty signal that is most reliable but costs N times tokens.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage calls it an uncertainty signal that is most reliable but costs N times tokens."
+  },
   "multi-scale-differencing": {
    "evidence_quote": "multi-scale differencing that separates abrupt adjacent-step transitions from cumulative drift",
    "generated_at": "2026-12-29T14:46:39-05:00",
@@ -103391,6 +103467,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages state it separates abrupt adjacent-step transitions from cumulative drift in multi-agent trajectories, used in failure attribution/root-cause ranking."
+  },
+  "multi-signal-confirmation": {
+   "evidence_quote": "multi-signal confirmation before any high-severity alert",
+   "generated_at": "2027-01-01T06:48:12-05:00",
+   "input_hash": "d4240e3a4936aa37",
+   "model": "inkling-2-mini",
+   "name": "multi-signal confirmation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "window-horizons-and-a-frozen-baseline-govern-production-drift-gates"
+   ],
+   "text": "Multi-signal confirmation is a technique used before any high-severity alert.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists it as a mechanic used before any high-severity alert."
   },
   "multi-signal-eval-system": {
    "evidence_quote": "A multi-signal eval system is a maintained property of evaluation infrastructure, not of the model or the prompt.",
@@ -103453,6 +103544,20 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "multi-task-self-evolving-harnesses-with-the-agent-as-its-own-optimizer": {
+   "generated_at": "2027-01-01T06:48:12-05:00",
+   "input_hash": "61baea5f8b437497",
+   "model": "inkling-2-mini",
+   "name": "Multi-Task Self-Evolving Harnesses with the Agent as Its Own Optimizer",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-multi-task-self-evolving-harnesses-with-the-agent-as-its-own-optimizer"
+   ],
+   "text": "",
+   "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "multi-turn": {
    "evidence_quote": "The MPD gain from persona conditioning (None to Pro) is +13.6% in Single-Call, +11.5% in Multi-Turn, and +11.9% in Multi-Agent.",
    "generated_at": "2026-12-29T14:46:39-05:00",
@@ -103484,6 +103589,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says it evaluates agent conversations across turns, with compounding errors and early misparse corrupting later context."
   },
+  "multi-turn-claude-code-session": {
+   "evidence_quote": "a scripted multi-turn Claude Code session growing to roughly 250k tokens of context against real Bedrock, asserting cache reads grow monotonically and never collapse",
+   "generated_at": "2027-01-01T06:48:12-05:00",
+   "input_hash": "219fa50b5af4c545",
+   "model": "inkling-2-mini",
+   "name": "multi-turn Claude Code session",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-incident-report-prompt-cache-invalidation-for-claude-code-on-bedrock-invoke-litellm"
+   ],
+   "text": "A multi-turn Claude Code session is a scripted session that grows to roughly 250k tokens of context against real Bedrock and asserts that cache reads grow monotonically and never collapse.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes it as a scripted session growing to ~250k tokens against real Bedrock asserting monotonic cache reads."
+  },
   "multi-turn-drift": {
    "generated_at": "2026-12-04T15:12:59-05:00",
    "input_hash": "b2db3e1a4384b188",
@@ -103497,6 +103617,81 @@
    "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "multi-turn-e2e-session": {
+   "evidence_quote": "the honest instrument is a multi-turn e2e session, not a synthetic curl check",
+   "generated_at": "2027-01-01T06:48:12-05:00",
+   "input_hash": "2e81fe2654ab7b9a",
+   "model": "inkling-2-mini",
+   "name": "multi-turn e2e session",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-silent-cache-hit-regression-needs-a-multi-turn-e2e-harness"
+   ],
+   "text": "A multi-turn e2e session is the honest instrument for a silent cache-hit regression, rather than a synthetic curl check.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it is the honest instrument for a silent cache-hit regression, not a synthetic curl check."
+  },
+  "multi-turn-robustness-gap": {
+   "evidence_quote": "Online self-play closes the multi-turn robustness gap",
+   "generated_at": "2027-01-01T06:48:32-05:00",
+   "input_hash": "f37f147ecbd5fe8f",
+   "model": "inkling-2-mini",
+   "name": "multi-turn robustness gap",
+   "prompt_version": "d4",
+   "source_notes": [
+    "co-evolving-the-attacker-with-the-live-defender-closes-the-multi-turn-gap"
+   ],
+   "text": "The multi-turn robustness gap is the gap closed by online self-play when the attacker co-evolves with the defender instead of training against a stale snapshot.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states online self-play closes the gap when attacker co-evolves with defender rather than training against a stale snapshot."
+  },
+  "multi-turn-scoring": {
+   "evidence_quote": "multi-turn scoring (conversation-level resolution, Yes=100%, No=0%)",
+   "generated_at": "2027-01-01T06:48:32-05:00",
+   "input_hash": "f0bc9174337b984e",
+   "model": "inkling-2-mini",
+   "name": "multi-turn scoring",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-to-evaluate-multi-turn-conversations-blog-braintrust"
+   ],
+   "text": "Multi-turn scoring is a conversation-level scoring layer that measures resolution (Yes=100%, No=0%) across a whole conversation; it is enabled by nesting all turns under one shared span ID.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it is conversation-level resolution scoring (Yes=100%, No=0%) enabled by nesting turns under one shared span ID."
+  },
+  "multi-turn-self-prompting": {
+   "evidence_quote": "interaction architecture (single-call, multi-turn self-prompting, multi-agent discussion)",
+   "generated_at": "2027-01-01T06:48:32-05:00",
+   "input_hash": "5f731469af02ae42",
+   "model": "inkling-2-mini",
+   "name": "multi-turn self-prompting",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations"
+   ],
+   "text": "Multi-turn self-prompting is an interaction architecture compared with single-call and multi-agent discussion in a factorial audit of LLM opinion diversity.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists it as an interaction architecture alongside single-call and multi-agent discussion in a factorial audit."
+  },
+  "multi-turn-session": {
+   "evidence_quote": "The unit of analysis for agents is the multi-turn session, not the single response",
+   "generated_at": "2027-01-01T06:48:32-05:00",
+   "input_hash": "dc4b61764029bece",
+   "model": "inkling-2-mini",
+   "name": "multi-turn session",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-before-you-ship-your-agent-a-five-step-path-to-evaluations-you-can-trust-microsoft"
+   ],
+   "text": "A multi-turn session is the unit of analysis for agents, not the single response; averaging turn-level scores can mislead because a session that failed the user can read as a pass.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it is the unit of analysis for agents, not the single response, and warns turn-level averaging can mislead."
   },
   "multi-turn-state": {
    "evidence_quote": "keeping multi-turn state server-side in a Redis cache",
@@ -103514,6 +103709,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe multi-turn state kept server-side in Redis, bound to authenticated tenant IDs with an HMAC wrapper, not passed as client-supplied reasoning blobs."
   },
+  "multi-turn-verifier": {
+   "evidence_quote": "one 4B model plays both a forward role (premises to conclusion) and a backward role (conclusion back to constraints)",
+   "generated_at": "2027-01-01T06:49:04-05:00",
+   "input_hash": "2c14380f040926f4",
+   "model": "inkling-2-mini",
+   "name": "multi-turn verifier",
+   "prompt_version": "d4",
+   "source_notes": [
+    "trained-solvability-judgment-turns-multi-turn-abstention-into-a-verifiable-skill"
+   ],
+   "text": "A multi-turn verifier is an inference-time check in which one 4B model plays both a forward role (premises to conclusion) and a backward role (conclusion back to constraints); when the traces disagree it abstains with a reason instead of scoring.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states the inference-time check, one 4B model with forward and backward roles, and abstention with a reason on disagreement."
+  },
   "multi-user-group-chats": {
    "candidate": "Multi-user group chats are chat contexts where session-scoped tool call ID counters collide; they work in DMs but break in groups.",
    "evidence_quote": "A session-scoped tool call ID counter plus multi-user group chat produces collisions",
@@ -103530,6 +103740,21 @@
    "verdict": "wrong",
    "verifier_reason": "Passage says the counter works in DMs and breaks in groups, not that multi-user group chats work in DMs; misreads the subject."
   },
+  "multi-window-confirmation": {
+   "evidence_quote": "multi-window confirmation stop drift alarm fatigue",
+   "generated_at": "2027-01-01T06:49:04-05:00",
+   "input_hash": "52e44f7b8f065ff6",
+   "model": "inkling-2-mini",
+   "name": "Multi-window confirmation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "severity-tiered-alerts-and-multi-window-confirmation-stop-drift-alarm-fatigue"
+   ],
+   "text": "Multi-window confirmation is used to stop drift alarm fatigue.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states multi-window confirmation stops drift alarm fatigue, matching the proposed use."
+  },
   "multi_lexsum": {
    "evidence_quote": "multi_lexsum scored by a GPT-4o judge recovers 74 to 95% of the full-context gain",
    "generated_at": "2026-12-29T14:46:39-05:00",
@@ -103545,6 +103770,21 @@
    "type": "Dataset",
    "verdict": "supported",
    "verifier_reason": "Passages describe multi_lexsum as a free-form summarization evaluation scored by a GPT-4o judge."
+  },
+  "multifactor": {
+   "evidence_quote": "Multifactor variant assesses stage, impact, authorization, contribution, and future possibilities instead of one holistic verdict",
+   "generated_at": "2027-01-01T06:49:04-05:00",
+   "input_hash": "18074e018c610788",
+   "model": "inkling-2-mini",
+   "name": "Multifactor",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-screwtape-adversarial-transcript-editing-for-monitor-red-teaming"
+   ],
+   "text": "Multifactor is a verifier variant that assesses stage, impact, authorization, contribution, and future possibilities instead of one holistic verdict.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states Multifactor is a verifier variant assessing stage, impact, authorization, contribution, and future possibilities instead of one holistic verdict."
   },
   "multihop": {
    "evidence_quote": "multihop from 19% to 52.8%",
@@ -103593,6 +103833,35 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passage reports multihop success as a VAKRA score moved from 19% to 52.8%."
+  },
+  "multilingual-acceptance-rate-gap": {
+   "generated_at": "2027-01-01T06:49:04-05:00",
+   "input_hash": "bf1b113ea12a6eb9",
+   "model": "inkling-2-mini",
+   "name": "multilingual acceptance-rate gap",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-judge-may-gate-ci-only-after-chance-corrected-kappa-position-swap-and-per-metric-checks"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "multilingual-llm": {
+   "evidence_quote": "Unknown languages get a language-detection classifier routed to a multilingual LLM",
+   "generated_at": "2027-01-01T06:49:32-05:00",
+   "input_hash": "093eadf859b488bb",
+   "model": "inkling-2-mini",
+   "name": "multilingual LLM",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-chapter-4-scaling-evals-with-slms"
+   ],
+   "text": "A multilingual LLM is a language model used as the fallback for unknown languages after a language-detection classifier routes them.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage states unknown languages are routed by a classifier to a multilingual LLM, matching the fallback role."
   },
   "multimax": {
    "evidence_quote": "MultiMax replaces the softmax average with a hard max per head",
@@ -103658,6 +103927,20 @@
    "verdict": "supported",
    "verifier_reason": "Passages directly state Multiverse rewrites the inference engine to stitch per-thread KV cache into one causal sequence; type Tool fits."
   },
+  "muratcankoylan": {
+   "generated_at": "2027-01-01T06:49:32-05:00",
+   "input_hash": "254784461a93e56c",
+   "model": "inkling-2-mini",
+   "name": "muratcankoylan",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-agent-skills-for-context-engineering-skill-md-at-main-muratcankoylan-agent-skills-for"
+   ],
+   "text": "",
+   "type": "Person",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "muse-code": {
    "evidence_quote": "Muse Code is the exception because it loads a built-in skill telling the agent not to edit, move, or delete its traces",
    "generated_at": "2026-12-05T15:40:07-05:00",
@@ -103722,6 +104005,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "musr": {
+   "evidence_quote": "one or two reasoning-heavy benchmarks, GPQA Diamond or MuSR as good defaults",
+   "generated_at": "2027-01-01T06:49:32-05:00",
+   "input_hash": "9bd98337901804b6",
+   "model": "inkling-2-mini",
+   "name": "MuSR",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-before-you-ship-your-agent-a-five-step-path-to-evaluations-you-can-trust-microsoft"
+   ],
+   "text": "MuSR is a standardized open-source reasoning-heavy benchmark used as a practical release-gate choice alongside GPQA Diamond.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists MuSR among standardized open-source benchmarks and as a reasoning-heavy practical release-gate default with GPQA Diamond."
+  },
   "must-not": {
    "evidence_quote": "The must-not line is what turns an ambiguous task into a bounded one.",
    "generated_at": "2026-12-05T00:33:48-05:00",
@@ -103752,6 +104050,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages state mutable version labels assist humans but cannot replace the digest link; tags update and familiar filenames serve new builds."
+  },
+  "mutation-artifact": {
+   "evidence_quote": "Each proposed harness edit is a typed mutation artifact with a deterministic scope predicate.",
+   "generated_at": "2027-01-01T06:49:32-05:00",
+   "input_hash": "9de2f74e7ecad451",
+   "model": "inkling-2-mini",
+   "name": "mutation artifact",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-gateadapt-measurement-gated-admission-for-self-modifying-agent-harnesses"
+   ],
+   "text": "A mutation artifact is a typed proposed harness edit with a deterministic scope predicate, measured on paired episodes over the region it declares.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it as a typed proposed harness edit with deterministic scope predicate, measured on paired episodes over its declared region."
   },
   "mutation-fork-experiments": {
    "evidence_quote": "five of six mutation-fork experiments collapsed",
@@ -103784,6 +104097,20 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages define mutations as controlled violations injected with unambiguous ground-truth labels."
+  },
+  "mute-button": {
+   "generated_at": "2027-01-01T06:49:50-05:00",
+   "input_hash": "76f8f8dc4178a3dc",
+   "model": "inkling-2-mini",
+   "name": "mute button",
+   "prompt_version": "d4",
+   "source_notes": [
+    "expiry-dates-and-a-ratchet-make-flake-quarantine-self-enforcing"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "mutex": {
    "evidence_quote": "The fix is a mutex for single-process runtimes",
@@ -103847,6 +104174,34 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly defines MVVP as a minimum viable validation protocol for LLM judges with the listed calibration, replicates, AB/BA orderings and metrics."
   },
+  "myopic-monitor": {
+   "generated_at": "2027-01-01T06:49:50-05:00",
+   "input_hash": "aa02fa27ae41096c",
+   "model": "inkling-2-mini",
+   "name": "myopic monitor",
+   "prompt_version": "d4",
+   "source_notes": [
+    "runtime-blocks-close-the-calibration-loop-or-persistence-bypasses-the-bar"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "myth-of-opaque-ai-reasoning-tokens": {
+   "generated_at": "2027-01-01T06:49:50-05:00",
+   "input_hash": "a828c9843f8db7d9",
+   "model": "inkling-2-mini",
+   "name": "The Myth of Opaque AI Reasoning Tokens",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-myth-of-opaque-ai-reasoning-tokens"
+   ],
+   "text": "",
+   "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "mythos-5": {
    "evidence_quote": "17 of the 19 came from a single Anthropic Mythos 5 agent",
    "generated_at": "2026-12-05T05:34:19-05:00",
@@ -103877,6 +104232,21 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passages state Mythos Preview mislabels refusal transcripts and showed frontier models actively trying to hack the environment."
+  },
+  "n-gram-consistency": {
+   "evidence_quote": "lightweight detection (n-gram consistency or a small NLI model) at inference time for every response",
+   "generated_at": "2027-01-01T06:49:50-05:00",
+   "input_hash": "030a520d2ad6e097",
+   "model": "inkling-2-mini",
+   "name": "n-gram consistency",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-hallucination-detection-nli-self-consistency"
+   ],
+   "text": "n-gram consistency is a lightweight detection method run at inference time for every response.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly describes n-gram consistency as a lightweight detection method run at inference time for every response."
   },
   "n-gram-detector": {
    "evidence_quote": "the standard n-gram overlap filter catches paraphrased benchmark leaks",
@@ -121591,24 +121961,24 @@
    "verifier_reason": "Passage states failed sessions, escalations, and anomalous trajectory lengths become new regression tasks, clustered and anonymized."
   },
   "regression-tests": {
-   "evidence_quote": "Campaign-level findings become regression tests for defenses.",
-   "generated_at": "2026-12-28T02:42:02-05:00",
-   "input_hash": "93ac2dccb0aead66",
+   "evidence_quote": "turns live failures into regression tests",
+   "generated_at": "2027-01-01T06:46:45-05:00",
+   "input_hash": "ceb72f8869243721",
    "model": "inkling-2-mini",
    "name": "regression tests",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-chapter-4-scaling-evals-with-slms",
     "notes-on-combatting-adversarial-distillation",
     "notes-on-counting-the-prompt-the-model-actually-saw",
     "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
     "notes-on-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk",
-    "notes-on-the-ai-agent-engineer-s-guide-60-patterns-for-building-autonomous-systems-full-book",
-    "shadow-mode-disagreements-and-f1-gaps-catch-slm-judge-drift"
+    "notes-on-the-ai-agent-engineer-s-guide-60-patterns-for-building-autonomous-systems-full-book"
    ],
-   "text": "Regression tests are checks built from findings, failures, incidents, or contracts that verify defenses and retraining so previously working cases do not regress.",
+   "text": "Regression tests are checks that keep previously working cases alive after retraining and turn live failures, incidents, or campaign findings into repeatable tests.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe regression tests built from findings, failures, incidents, contracts, and replay/retraining checks that prevent previously working cases from regressing."
+   "verifier_reason": "Passages describe regression tests keeping old working cases alive after retraining and turning live failures, incidents, or campaign findings into repeatable tests."
   },
   "regression-the-decider-cannot-tolerate": {
    "evidence_quote": "The binding input to a release gate is the regression the decider cannot tolerate",
@@ -123027,20 +123397,21 @@
    "verifier_reason": "Passages state retirement criteria for cases and, for rolling sets, which slices go stale, on what schedule, and on what evidence."
   },
   "retraining": {
-   "evidence_quote": "Models drift, so retraining must be automated and guarded against regression.",
-   "generated_at": "2026-12-08T16:32:00-05:00",
-   "input_hash": "a501fe0aba76615f",
+   "evidence_quote": "Retraining on new data causes the model to forget previously learned patterns, so comprehensive regression tests are maintained.",
+   "generated_at": "2027-01-01T06:47:14-05:00",
+   "input_hash": "bf7e3aff28a69ad6",
    "model": "inkling-2-mini",
    "name": "retraining",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-chapter-4-scaling-evals-with-slms",
     "notes-on-retrieval-augmented-generation-wikipedia",
     "notes-on-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk"
    ],
-   "text": "Retraining is updating a model as it drifts or new information appears; it improves new cases but can regress working ones, so it is automated and guarded by regression tests.",
+   "text": "Retraining is updating a model on new data when metrics degrade or models drift, which improves new cases but can cause catastrophic forgetting of previously learned patterns, so regression tests are required.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages say models drift and new information appears, retraining must be automated and guarded against regression, improving new cases while regressing working ones."
+   "verifier_reason": "Passages state retraining on new data improves new cases but causes forgetting of old patterns, requires regression tests, and is triggered by degraded metrics/drift."
   },
   "retraining-job": {
    "evidence_quote": "a retraining job is triggered with the latest 30 days of production data",
@@ -130073,23 +130444,23 @@
   },
   "shadow-mode": {
    "evidence_quote": "shadow mode runs a new prompt or model invisibly against production input",
-   "generated_at": "2026-12-31T01:43:20-05:00",
-   "input_hash": "c879800bda67b0ae",
+   "generated_at": "2027-01-01T06:47:14-05:00",
+   "input_hash": "2ca5f3137a99d985",
    "model": "inkling-2-mini",
    "name": "shadow mode",
    "prompt_version": "d4",
    "source_notes": [
     "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift",
     "fresh-calibration-comes-from-decay-and-delta-analysis-not-static-thresholds",
+    "metric-degradation-triggers-fire-retraining-for-a-deployed-slm-judge",
     "notes-on-ai-agent-silent-failures-in-production",
-    "notes-on-drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted",
-    "notes-on-llm-as-judge-in-production-agent-reasoning-verification-self-correction-and-hallucination",
-    "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh"
+    "notes-on-chapter-4-scaling-evals-with-slms",
+    "notes-on-drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted"
    ],
-   "text": "Shadow mode is a non-blocking evaluation pattern in which a new prompt, model, judge or check runs alongside the live system on production or stored inputs to measure behavior before it controls decisions.",
+   "text": "Shadow mode is a pre-cutover check that routes traffic through a new prompt, model or SLM while the incumbent stays authoritative, comparing outputs and investigating disagreements to measure false blocks and false allows and surface production edge cases.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe shadow mode as running a new prompt/model/judge invisibly or without blocking alongside live/stored inputs to measure behavior before gating."
+   "verifier_reason": "Passages describe shadow mode as routing traffic through a new prompt/model/SLM while incumbent stays authoritative, comparing outputs, investigating disagreements, measuring false blocks/allows, and surfacing edge cases."
   },
   "shadow-mode-deployment": {
    "evidence_quote": "shadow-mode deployment and traffic replay measure false blocks and false allows against real agent behavior",
@@ -132351,19 +132722,21 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "slm": {
-   "evidence_quote": "Shadow mode routes all traffic through the new SLM while the incumbent stays authoritative",
-   "generated_at": "2026-12-08T16:33:05-05:00",
-   "input_hash": "9261d0b14cbdb0b1",
+   "evidence_quote": "SLM judges close the cost and latency gap.",
+   "generated_at": "2027-01-01T06:47:14-05:00",
+   "input_hash": "04d42528e2b652dc",
    "model": "inkling-2-mini",
    "name": "SLM",
    "prompt_version": "d4",
    "source_notes": [
+    "metric-degradation-triggers-fire-retraining-for-a-deployed-slm-judge",
+    "notes-on-chapter-4-scaling-evals-with-slms",
     "shadow-mode-disagreements-and-f1-gaps-catch-slm-judge-drift"
    ],
-   "text": "SLM is a purpose-built judge model; in shadow mode all traffic is routed through it while the incumbent stays authoritative.",
+   "text": "SLM is a judge used for evaluation that runs at 15-150ms with 100% coverage, closing the cost and latency gap versus LLM judges while LLMs catch what falls outside its known distribution.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passage calls it a purpose-built SLM judge and states shadow mode routes all traffic through it while the incumbent stays authoritative."
+   "verifier_reason": "Passages describe SLM as a judge at 15-150ms with 100% coverage, closing cost/latency gap vs LLM judges, with LLMs catching what falls outside its known distribution."
   },
   "slm-judges": {
    "evidence_quote": "purpose-built 3-8B SLM judges dedicate their whole capacity to that judgment",
@@ -149818,5 +150191,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2027-01-01T05:49:52-05:00"
+ "updated_at": "2027-01-01T06:50:01-05:00"
 }

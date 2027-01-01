@@ -1,0 +1,143 @@
+{
+ "note": "notes-on-chapter-4-scaling-evals-with-slms",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "27039147b5df9286",
+ "extracted_at": "2027-01-01T06:13:03-05:00",
+ "prompt_tokens": 1602,
+ "completion_tokens": 3354,
+ "reasoning_tokens": 2249,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 200.6,
+ "completion_tokens_all": 15354,
+ "entities": [
+  {
+   "name": "SLM",
+   "type": "Concept",
+   "quote": "moves from a $30,000/day 94%-accurate LLM judge at 1-3s latency with 1% sampling to a $600/day SLM at 15-150ms with 100% coverage"
+  },
+  {
+   "name": "LLM judge",
+   "type": "Concept",
+   "quote": "moves from a $30,000/day 94%-accurate LLM judge at 1-3s latency with 1% sampling to a $600/day SLM at 15-150ms with 100% coverage"
+  },
+  {
+   "name": "shadow mode",
+   "type": "Concept",
+   "quote": "Shadow mode runs all traffic before anything goes authoritative. Route all traffic through the new SLM while keeping the existing system authoritative"
+  },
+  {
+   "name": "held-out production examples",
+   "type": "Dataset",
+   "quote": "Held-out production examples are the validation gate. Hold out 500+ SME-labeled examples from actual production traffic; if production F1 differs from test F1 by more than 3-5%, the training data does not represent production."
+  },
+  {
+   "name": "F1",
+   "type": "Metric",
+   "quote": "if production F1 differs from test F1 by more than 3-5%, the training data does not represent production"
+  },
+  {
+   "name": "retraining",
+   "type": "Method",
+   "quote": "Retraining on new data causes the model to forget previously learned patterns, so comprehensive regression tests are maintained."
+  },
+  {
+   "name": "regression tests",
+   "type": "Method",
+   "quote": "Retraining on new data causes the model to forget previously learned patterns, so comprehensive regression tests are maintained."
+  },
+  {
+   "name": "language-detection classifier",
+   "type": "Tool",
+   "quote": "Unknown languages get a language-detection classifier routed to a multilingual LLM"
+  },
+  {
+   "name": "multilingual LLM",
+   "type": "Tool",
+   "quote": "Unknown languages get a language-detection classifier routed to a multilingual LLM"
+  },
+  {
+   "name": "confidence thresholding",
+   "type": "Method",
+   "quote": "novel failures get confidence thresholding that escalates low-confidence cases to the LLM"
+  },
+  {
+   "name": "LLM",
+   "type": "Tool",
+   "quote": "novel failures get confidence thresholding that escalates low-confidence cases to the LLM"
+  },
+  {
+   "name": "NVIDIA Research",
+   "type": "Organization",
+   "quote": "NVIDIA Research reports 10-30x cost reduction and 5-10% accuracy gains after fine-tuning"
+  }
+ ],
+ "relations": [
+  {
+   "source": "SLM",
+   "relation": "improves_on",
+   "target": "LLM judge",
+   "quote": "moves from a $30,000/day 94%-accurate LLM judge at 1-3s latency with 1% sampling to a $600/day SLM at 15-150ms with 100% coverage",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts LLM judge with SLM as better cost/latency/coverage."
+  },
+  {
+   "source": "shadow mode",
+   "relation": "uses",
+   "target": "SLM",
+   "quote": "Shadow mode runs all traffic before anything goes authoritative. Route all traffic through the new SLM while keeping the existing system authoritative",
+   "verifier": "supported",
+   "verifier_reason": "Shadow mode routes all traffic through the new SLM.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "language-detection classifier",
+   "relation": "uses",
+   "target": "multilingual LLM",
+   "quote": "Unknown languages get a language-detection classifier routed to a multilingual LLM",
+   "verifier": "supported",
+   "verifier_reason": "Classifier is routed to a multilingual LLM for unknown languages.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "confidence thresholding",
+   "relation": "uses",
+   "target": "LLM",
+   "quote": "novel failures get confidence thresholding that escalates low-confidence cases to the LLM",
+   "verifier": "supported",
+   "verifier_reason": "Confidence thresholding escalates low-confidence cases to the LLM.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "held-out production examples",
+   "relation": "measured_by",
+   "target": "F1",
+   "quote": "Held-out production examples are the validation gate. Hold out 500+ SME-labeled examples from actual production traffic; if production F1 differs from test F1 by more than 3-5%, the training data does not represent production.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions held-out examples and F1, but does not explicitly say examples are measured by F1."
+  },
+  {
+   "source": "retraining",
+   "relation": "depends_on",
+   "target": "regression tests",
+   "quote": "Retraining on new data causes the model to forget previously learned patterns, so comprehensive regression tests are maintained.",
+   "verifier": "co_mention",
+   "verifier_reason": "Regression tests are maintained because retraining risks forgetting; not stated as a dependency."
+  }
+ ]
+}

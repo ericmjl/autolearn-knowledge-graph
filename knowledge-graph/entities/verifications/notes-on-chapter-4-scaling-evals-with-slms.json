@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-chapter-4-scaling-evals-with-slms",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1096,
+ "completion_tokens": 1352,
+ "reasoning_tokens": 1097,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.6,
+ "completion_tokens_all": 1352,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "SLM",
+   "relation": "improves_on",
+   "target": "LLM judge",
+   "verdict": "supported",
+   "reason": "Quote contrasts LLM judge with SLM as better cost/latency/coverage."
+  },
+  {
+   "id": 1,
+   "source": "shadow mode",
+   "relation": "uses",
+   "target": "SLM",
+   "verdict": "supported",
+   "reason": "Shadow mode routes all traffic through the new SLM."
+  },
+  {
+   "id": 2,
+   "source": "held-out production examples",
+   "relation": "measured_by",
+   "target": "F1",
+   "verdict": "co_mention",
+   "reason": "Quote mentions held-out examples and F1, but does not explicitly say examples are measured by F1."
+  },
+  {
+   "id": 3,
+   "source": "retraining",
+   "relation": "depends_on",
+   "target": "regression tests",
+   "verdict": "co_mention",
+   "reason": "Regression tests are maintained because retraining risks forgetting; not stated as a dependency."
+  },
+  {
+   "id": 4,
+   "source": "language-detection classifier",
+   "relation": "uses",
+   "target": "multilingual LLM",
+   "verdict": "supported",
+   "reason": "Classifier is routed to a multilingual LLM for unknown languages."
+  },
+  {
+   "id": 5,
+   "source": "confidence thresholding",
+   "relation": "uses",
+   "target": "LLM",
+   "verdict": "supported",
+   "reason": "Confidence thresholding escalates low-confidence cases to the LLM."
+  }
+ ]
+}

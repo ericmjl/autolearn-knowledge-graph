@@ -45855,6 +45855,87 @@
   "how": "alias"
  },
  {
+  "note": "metric-degradation-triggers-fire-retraining-for-a-deployed-slm-judge",
+  "kind": "evergreen",
+  "surface": "metric-degradation trigger",
+  "type": "Concept",
+  "quote": "A deployed SLM judge stays honest when a metric-degradation trigger fires retraining, not a calendar.",
+  "id": "metric-degradation-trigger",
+  "how": "new"
+ },
+ {
+  "note": "metric-degradation-triggers-fire-retraining-for-a-deployed-slm-judge",
+  "kind": "evergreen",
+  "surface": "distribution shift",
+  "type": "Concept",
+  "quote": "Continuous monitoring for distribution shift is the gate: a production F1 gap above 3-5% on held-out SME-labeled samples (500+) means the training data no longer represents production.",
+  "id": "distribution-shift",
+  "how": "alias"
+ },
+ {
+  "note": "metric-degradation-triggers-fire-retraining-for-a-deployed-slm-judge",
+  "kind": "evergreen",
+  "surface": "F1",
+  "type": "Metric",
+  "quote": "Continuous monitoring for distribution shift is the gate: a production F1 gap above 3-5% on held-out SME-labeled samples (500+) means the training data no longer represents production.",
+  "id": "f1",
+  "how": "alias"
+ },
+ {
+  "note": "metric-degradation-triggers-fire-retraining-for-a-deployed-slm-judge",
+  "kind": "evergreen",
+  "surface": "SLM",
+  "type": "Tool",
+  "quote": "Shadow mode runs all traffic through the new SLM while the incumbent stays authoritative, every disagreement gets investigated, and calibration is checked on the 80% line",
+  "id": "slm",
+  "how": "alias"
+ },
+ {
+  "note": "metric-degradation-triggers-fire-retraining-for-a-deployed-slm-judge",
+  "kind": "evergreen",
+  "surface": "calibration",
+  "type": "Metric",
+  "quote": "Shadow mode runs all traffic through the new SLM while the incumbent stays authoritative, every disagreement gets investigated, and calibration is checked on the 80% line",
+  "id": "calibration",
+  "how": "alias"
+ },
+ {
+  "note": "metric-degradation-triggers-fire-retraining-for-a-deployed-slm-judge",
+  "kind": "evergreen",
+  "surface": "Shadow mode",
+  "type": "Method",
+  "quote": "Shadow mode runs all traffic through the new SLM while the incumbent stays authoritative, every disagreement gets investigated, and calibration is checked on the 80% line",
+  "id": "shadow-mode",
+  "how": "alias"
+ },
+ {
+  "note": "metric-degradation-triggers-fire-retraining-for-a-deployed-slm-judge",
+  "kind": "evergreen",
+  "surface": "LLM judge",
+  "type": "Tool",
+  "quote": "the switch prices at $30,000/day for a 94%-accurate LLM judge versus $600/day for an SLM at 15-150ms",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "metric-degradation-triggers-fire-retraining-for-a-deployed-slm-judge",
+  "kind": "evergreen",
+  "surface": "confidence thresholding",
+  "type": "Method",
+  "quote": "novel failures get confidence thresholding that escalates low-confidence cases to the LLM.",
+  "id": "confidence-threshold",
+  "how": "alias"
+ },
+ {
+  "note": "metric-degradation-triggers-fire-retraining-for-a-deployed-slm-judge",
+  "kind": "evergreen",
+  "surface": "LLM",
+  "type": "Tool",
+  "quote": "novel failures get confidence thresholding that escalates low-confidence cases to the LLM.",
+  "id": "llm",
+  "how": "alias"
+ },
+ {
   "note": "mid-conversation-tool-injection-rides-system-input-not-the-top-level-tools-list",
   "kind": "evergreen",
   "surface": "Gemini",
@@ -46176,7 +46257,7 @@
   "type": "Method",
   "quote": "Model-based domain-classifier drift detection is the strongest default for embedding-space drift",
   "id": "model-based-domain-classifier-drift-detection",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "model-based-domain-classifier-drift-detection-is-the-strongest-default-for-embedding",
@@ -46185,7 +46266,7 @@
   "type": "Concept",
   "quote": "Model-based domain-classifier drift detection is the strongest default for embedding-space drift",
   "id": "embedding-space-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "model-based-domain-classifier-drift-detection-is-the-strongest-default-for-embedding",
@@ -46203,7 +46284,7 @@
   "type": "Tool",
   "quote": "Text becomes a vector through BERT or FastText",
   "id": "fasttext",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "model-based-domain-classifier-drift-detection-is-the-strongest-default-for-embedding",
@@ -46221,7 +46302,7 @@
   "type": "Method",
   "quote": "the domain classifier held up consistently across BERT and FastText and with and without PCA",
   "id": "domain-classifier",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "model-based-domain-classifier-drift-detection-is-the-strongest-default-for-embedding",
@@ -46230,7 +46311,7 @@
   "type": "Method",
   "quote": "the drifted-component-ratio method (per-component Wasserstein at 0.1, flagging at a 20% drifted share) comes close behind",
   "id": "drifted-component-ratio-method",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "model-based-domain-classifier-drift-detection-is-the-strongest-default-for-embedding",
@@ -46248,7 +46329,7 @@
   "type": "Dataset",
   "quote": "MMD works well on small samples (under 1000 objects) but is not very sensitive to drift on noisy food reviews",
   "id": "noisy-food-reviews",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "model-based-domain-classifier-drift-detection-is-the-strongest-default-for-embedding",
@@ -46257,7 +46338,7 @@
   "type": "Concept",
   "quote": "Hashed, version-stamped chunks are the precondition for catching embedding drift",
   "id": "hashed-version-stamped-chunks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "model-routing-pays-only-when-the-price-gap-covers-the-judge-tax",
@@ -48453,7 +48534,7 @@
   "type": "Method",
   "quote": "**Absolute-distance metrics need tuned thresholds.**",
   "id": "absolute-distance-metrics",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-5-methods-to-detect-drift-in-ml-embeddings",
@@ -48471,7 +48552,7 @@
   "type": "Method",
   "quote": "**Statistical testing applies to small samples.**",
   "id": "statistical-tests",
-  "how": "auto-merge string=0.91 cos=0.97"
+  "how": "alias"
  },
  {
   "note": "notes-on-5-methods-to-detect-drift-in-ml-embeddings",
@@ -48498,7 +48579,7 @@
   "type": "Dataset",
   "quote": "Wikipedia comments, news categories, food reviews",
   "id": "wikipedia-comments",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-5-methods-to-detect-drift-in-ml-embeddings",
@@ -48507,7 +48588,7 @@
   "type": "Dataset",
   "quote": "Wikipedia comments, news categories, food reviews",
   "id": "news-categories",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-5-methods-to-detect-drift-in-ml-embeddings",
@@ -48516,7 +48597,7 @@
   "type": "Dataset",
   "quote": "noisy food reviews",
   "id": "food-reviews",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-5-methods-to-detect-drift-in-ml-embeddings",
@@ -48534,7 +48615,7 @@
   "type": "Metric",
   "quote": "measuring Euclidean distance",
   "id": "euclidean-distance",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-a-benchmark-for-evaluating-outcome-driven-constraint-violations-in-autonomous-ai-agents",
@@ -67948,6 +68029,114 @@
   "quote": "provenance hashing proves the recorded package has not changed",
   "id": "provenance-hashing",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-chapter-4-scaling-evals-with-slms",
+  "kind": "source-note",
+  "surface": "SLM",
+  "type": "Concept",
+  "quote": "moves from a $30,000/day 94%-accurate LLM judge at 1-3s latency with 1% sampling to a $600/day SLM at 15-150ms with 100% coverage",
+  "id": "slm",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-chapter-4-scaling-evals-with-slms",
+  "kind": "source-note",
+  "surface": "LLM judge",
+  "type": "Concept",
+  "quote": "moves from a $30,000/day 94%-accurate LLM judge at 1-3s latency with 1% sampling to a $600/day SLM at 15-150ms with 100% coverage",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-chapter-4-scaling-evals-with-slms",
+  "kind": "source-note",
+  "surface": "shadow mode",
+  "type": "Concept",
+  "quote": "Shadow mode runs all traffic before anything goes authoritative. Route all traffic through the new SLM while keeping the existing system authoritative",
+  "id": "shadow-mode",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-chapter-4-scaling-evals-with-slms",
+  "kind": "source-note",
+  "surface": "held-out production examples",
+  "type": "Dataset",
+  "quote": "Held-out production examples are the validation gate. Hold out 500+ SME-labeled examples from actual production traffic; if production F1 differs from test F1 by more than 3-5%, the training data does not represent production.",
+  "id": "held-out-production-examples",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-chapter-4-scaling-evals-with-slms",
+  "kind": "source-note",
+  "surface": "F1",
+  "type": "Metric",
+  "quote": "if production F1 differs from test F1 by more than 3-5%, the training data does not represent production",
+  "id": "f1",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-chapter-4-scaling-evals-with-slms",
+  "kind": "source-note",
+  "surface": "retraining",
+  "type": "Method",
+  "quote": "Retraining on new data causes the model to forget previously learned patterns, so comprehensive regression tests are maintained.",
+  "id": "retraining",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-chapter-4-scaling-evals-with-slms",
+  "kind": "source-note",
+  "surface": "regression tests",
+  "type": "Method",
+  "quote": "Retraining on new data causes the model to forget previously learned patterns, so comprehensive regression tests are maintained.",
+  "id": "regression-tests",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-chapter-4-scaling-evals-with-slms",
+  "kind": "source-note",
+  "surface": "language-detection classifier",
+  "type": "Tool",
+  "quote": "Unknown languages get a language-detection classifier routed to a multilingual LLM",
+  "id": "language-detection-classifier",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-chapter-4-scaling-evals-with-slms",
+  "kind": "source-note",
+  "surface": "multilingual LLM",
+  "type": "Tool",
+  "quote": "Unknown languages get a language-detection classifier routed to a multilingual LLM",
+  "id": "multilingual-llm",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-chapter-4-scaling-evals-with-slms",
+  "kind": "source-note",
+  "surface": "confidence thresholding",
+  "type": "Method",
+  "quote": "novel failures get confidence thresholding that escalates low-confidence cases to the LLM",
+  "id": "confidence-threshold",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-chapter-4-scaling-evals-with-slms",
+  "kind": "source-note",
+  "surface": "LLM",
+  "type": "Tool",
+  "quote": "novel failures get confidence thresholding that escalates low-confidence cases to the LLM",
+  "id": "llm",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-chapter-4-scaling-evals-with-slms",
+  "kind": "source-note",
+  "surface": "NVIDIA Research",
+  "type": "Organization",
+  "quote": "NVIDIA Research reports 10-30x cost reduction and 5-10% accuracy gains after fine-tuning",
+  "id": "nvidia-research",
+  "how": "new"
  },
  {
   "note": "notes-on-characterizing-and-detecting-unfaithful-work-reports-by-coding-agents",
