@@ -5543,6 +5543,13 @@
   "publication": "Tianpan_Co",
   "date": "2026-07-05"
  },
+ "the-judge-can-debias-itself-awareness-and-self-debiasing-for-reliable-llm-as-a-judge": {
+  "title": "The Judge Can Debias Itself: Awareness and Self-Debiasing for Reliable LLM-as-a-Judge",
+  "url": "https://arxiv.org/abs/2610.24320",
+  "authors": "Yin, Youbing, Wu, Jingyu, Kumar, Anoop, Novotney, Scott, Liu, Daben, Babinsky, Erin",
+  "publication": "arXiv.org",
+  "date": "2026-10-16"
+ },
  "the-lethal-trifecta-for-ai-agents-simon-willison": {
   "title": "The lethal trifecta for AI agents (Simon Willison)",
   "url": "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
