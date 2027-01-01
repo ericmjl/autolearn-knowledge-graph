@@ -446,6 +446,7 @@
 - [[notes-on-regression-testing-for-ai-agents-a-practical-guide|Regression Testing for AI Agents: A Practical Guide]]
 - [[notes-on-mitigating-lost-in-multi-turn-conversation-via-curriculum-rl-with-verifiable-accuracy-and|Mitigating Lost in Multi-turn Conversation via Curriculum RL with Verifiable Accuracy and Abstention Rewards]]
 - [[notes-on-chapter-4-scaling-evals-with-slms|Chapter 4: Scaling Evals with SLMs]]
+- [[notes-on-golden-dataset-for-llm-testing-curate-label-version-2026-qaskills-sh|Golden Dataset for LLM Testing: Curate, Label, Version (2026) | QASkills.sh]]
 
 ## Notes
 
@@ -924,6 +925,7 @@
 - [[sentence-level-grounding-judges-recalibrate-on-evidence-with-a-stratified-golden-set|Sentence-level grounding judges recalibrate on evidence with a stratified golden set]]
 - [[trained-solvability-judgment-turns-multi-turn-abstention-into-a-verifiable-skill|Trained solvability judgment turns multi-turn abstention into a verifiable skill]]
 - [[metric-degradation-triggers-fire-retraining-for-a-deployed-slm-judge|Metric-degradation triggers fire retraining for a deployed SLM judge]]
+- [[a-product-change-triggers-label-re-validation-not-a-silent-refresh|A product change triggers label re-validation, not a silent refresh]]
 
 ## Open questions
 
