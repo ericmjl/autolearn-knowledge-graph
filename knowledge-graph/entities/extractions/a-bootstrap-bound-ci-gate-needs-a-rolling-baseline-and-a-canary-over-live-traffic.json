@@ -1,0 +1,121 @@
+{
+ "note": "a-bootstrap-bound-ci-gate-needs-a-rolling-baseline-and-a-canary-over-live-traffic",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f773ddef8771a977",
+ "extracted_at": "2027-01-01T16:13:43-05:00",
+ "prompt_tokens": 1391,
+ "completion_tokens": 4779,
+ "reasoning_tokens": 3784,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 95.9,
+ "completion_tokens_all": 4779,
+ "entities": [
+  {
+   "name": "bootstrap-bound gate",
+   "type": "Concept",
+   "quote": "A green merge gate can miss production drift for days. A 200-example suite returns 0.91 on suite groundedness while live traffic sits at 0.68 for hours, and a bootstrap-bound gate can pass every PR."
+  },
+  {
+   "name": "rolling 7-day baseline",
+   "type": "Concept",
+   "quote": "a rolling 7-day baseline, refreshed nightly, keeps the gate pointed at what the product produces now."
+  },
+  {
+   "name": "canary",
+   "type": "Concept",
+   "quote": "The canary closes the second half of the story."
+  },
+  {
+   "name": "Welch's t-test",
+   "type": "Method",
+   "quote": "the delta gate (Welch's t-test, p below 0.05, effect above a 0.03 noise floor) catches slow drift the floor misses"
+  },
+  {
+   "name": "paired bootstrap CI",
+   "type": "Method",
+   "quote": "captured traces score against the incumbent rolling mean on a paired bootstrap CI"
+  },
+  {
+   "name": "Future AGI workflow",
+   "type": "Tool",
+   "quote": "In the Future AGI workflow, cheap and fast come from the deterministic and NLI-backed classifier layers that run on every PR"
+  },
+  {
+   "name": "suite groundedness",
+   "type": "Metric",
+   "quote": "A 200-example suite returns 0.91 on suite groundedness while live traffic sits at 0.68 for hours"
+  },
+  {
+   "name": "delta gate",
+   "type": "Concept",
+   "quote": "the delta gate (Welch's t-test, p below 0.05, effect above a 0.03 noise floor) catches slow drift the floor misses"
+  },
+  {
+   "name": "frontier judge",
+   "type": "Method",
+   "quote": "the frontier judge runs nightly and only on the low-confidence cases"
+  },
+  {
+   "name": "production drift",
+   "type": "Concept",
+   "quote": "A green merge gate can miss production drift for days."
+  },
+  {
+   "name": "per-rubric floors",
+   "type": "Concept",
+   "quote": "Absolute per-rubric floors catch catastrophic drift; the delta gate (Welch's t-test, p below 0.05, effect above a 0.03 noise floor) catches slow drift the floor misses"
+  }
+ ],
+ "relations": [
+  {
+   "source": "delta gate",
+   "relation": "uses",
+   "target": "Welch's t-test",
+   "quote": "the delta gate (Welch's t-test, p below 0.05, effect above a 0.03 noise floor) catches slow drift the floor misses",
+   "verifier": "supported",
+   "verifier_reason": "Quote identifies the delta gate as Welch's t-test.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "canary",
+   "relation": "uses",
+   "target": "paired bootstrap CI",
+   "quote": "The canary closes the second half of the story. A team-selected 5 percent sample of production traffic runs the candidate while the rest stays on the incumbent; captured traces score against the incumbent rolling mean on a paired bootstrap CI",
+   "verifier": "supported",
+   "verifier_reason": "Captured traces score on a paired bootstrap CI.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Future AGI workflow",
+   "relation": "uses",
+   "target": "frontier judge",
+   "quote": "In the Future AGI workflow, cheap and fast come from the deterministic and NLI-backed classifier layers that run on every PR; the frontier judge runs nightly and only on the low-confidence cases",
+   "verifier": "supported",
+   "verifier_reason": "Frontier judge runs within the Future AGI workflow.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "delta gate",
+   "relation": "improves_on",
+   "target": "per-rubric floors",
+   "quote": "Absolute per-rubric floors catch catastrophic drift; the delta gate (Welch's t-test, p below 0.05, effect above a 0.03 noise floor) catches slow drift the floor misses",
+   "verifier": "supported",
+   "verifier_reason": "Delta gate catches slow drift that per-rubric floors miss."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

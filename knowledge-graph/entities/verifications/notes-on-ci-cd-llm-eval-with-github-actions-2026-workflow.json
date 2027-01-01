@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1217,
+ "completion_tokens": 735,
+ "reasoning_tokens": 483,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.6,
+ "completion_tokens_all": 735,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "CI eval gate",
+   "relation": "proposed_by",
+   "target": "Future AGI",
+   "verdict": "co_mention",
+   "reason": "Future AGI workflow argues about the gate; it does not introduce it."
+  },
+  {
+   "id": 1,
+   "source": "dual gating",
+   "relation": "uses",
+   "target": "Welch t-test",
+   "verdict": "supported",
+   "reason": "Dual gating explicitly includes a Welch t-test delta."
+  },
+  {
+   "id": 2,
+   "source": "dual gating",
+   "relation": "depends_on",
+   "target": "rolling 7-day baseline",
+   "verdict": "supported",
+   "reason": "The Welch t-test delta is computed against a rolling 7-day baseline."
+  },
+  {
+   "id": 3,
+   "source": "classifier cascade",
+   "relation": "uses",
+   "target": "NLI-backed classifier",
+   "verdict": "supported",
+   "reason": "NLI-backed classifier rubrics are part of the classifier cascade."
+  },
+  {
+   "id": 4,
+   "source": "paired-comparison bootstrap CI",
+   "relation": "improves_on",
+   "target": "independent two-sample test",
+   "verdict": "supported",
+   "reason": "Paired bootstrap CI detects smaller regressions and has tighter variance."
+  },
+  {
+   "id": 5,
+   "source": "fi CLI",
+   "relation": "uses",
+   "target": "exit code",
+   "verdict": "supported",
+   "reason": "The fi CLI partitions exits and treats the exit code as the contract."
+  }
+ ]
+}

@@ -234,6 +234,105 @@
   "how": "alias"
  },
  {
+  "note": "a-bootstrap-bound-ci-gate-needs-a-rolling-baseline-and-a-canary-over-live-traffic",
+  "kind": "evergreen",
+  "surface": "bootstrap-bound gate",
+  "type": "Concept",
+  "quote": "A green merge gate can miss production drift for days. A 200-example suite returns 0.91 on suite groundedness while live traffic sits at 0.68 for hours, and a bootstrap-bound gate can pass every PR.",
+  "id": "bootstrap-bound-gate",
+  "how": "new"
+ },
+ {
+  "note": "a-bootstrap-bound-ci-gate-needs-a-rolling-baseline-and-a-canary-over-live-traffic",
+  "kind": "evergreen",
+  "surface": "rolling 7-day baseline",
+  "type": "Concept",
+  "quote": "a rolling 7-day baseline, refreshed nightly, keeps the gate pointed at what the product produces now.",
+  "id": "rolling-7-day-baseline",
+  "how": "new"
+ },
+ {
+  "note": "a-bootstrap-bound-ci-gate-needs-a-rolling-baseline-and-a-canary-over-live-traffic",
+  "kind": "evergreen",
+  "surface": "canary",
+  "type": "Concept",
+  "quote": "The canary closes the second half of the story.",
+  "id": "canary",
+  "how": "alias"
+ },
+ {
+  "note": "a-bootstrap-bound-ci-gate-needs-a-rolling-baseline-and-a-canary-over-live-traffic",
+  "kind": "evergreen",
+  "surface": "Welch's t-test",
+  "type": "Method",
+  "quote": "the delta gate (Welch's t-test, p below 0.05, effect above a 0.03 noise floor) catches slow drift the floor misses",
+  "id": "welch-s-t-test",
+  "how": "alias"
+ },
+ {
+  "note": "a-bootstrap-bound-ci-gate-needs-a-rolling-baseline-and-a-canary-over-live-traffic",
+  "kind": "evergreen",
+  "surface": "paired bootstrap CI",
+  "type": "Method",
+  "quote": "captured traces score against the incumbent rolling mean on a paired bootstrap CI",
+  "id": "paired-bootstrap-ci",
+  "how": "new"
+ },
+ {
+  "note": "a-bootstrap-bound-ci-gate-needs-a-rolling-baseline-and-a-canary-over-live-traffic",
+  "kind": "evergreen",
+  "surface": "Future AGI workflow",
+  "type": "Tool",
+  "quote": "In the Future AGI workflow, cheap and fast come from the deterministic and NLI-backed classifier layers that run on every PR",
+  "id": "future-agi-workflow",
+  "how": "new"
+ },
+ {
+  "note": "a-bootstrap-bound-ci-gate-needs-a-rolling-baseline-and-a-canary-over-live-traffic",
+  "kind": "evergreen",
+  "surface": "suite groundedness",
+  "type": "Metric",
+  "quote": "A 200-example suite returns 0.91 on suite groundedness while live traffic sits at 0.68 for hours",
+  "id": "suite-groundedness",
+  "how": "new"
+ },
+ {
+  "note": "a-bootstrap-bound-ci-gate-needs-a-rolling-baseline-and-a-canary-over-live-traffic",
+  "kind": "evergreen",
+  "surface": "delta gate",
+  "type": "Concept",
+  "quote": "the delta gate (Welch's t-test, p below 0.05, effect above a 0.03 noise floor) catches slow drift the floor misses",
+  "id": "delta-gate",
+  "how": "new"
+ },
+ {
+  "note": "a-bootstrap-bound-ci-gate-needs-a-rolling-baseline-and-a-canary-over-live-traffic",
+  "kind": "evergreen",
+  "surface": "frontier judge",
+  "type": "Method",
+  "quote": "the frontier judge runs nightly and only on the low-confidence cases",
+  "id": "frontier-judge",
+  "how": "alias"
+ },
+ {
+  "note": "a-bootstrap-bound-ci-gate-needs-a-rolling-baseline-and-a-canary-over-live-traffic",
+  "kind": "evergreen",
+  "surface": "production drift",
+  "type": "Concept",
+  "quote": "A green merge gate can miss production drift for days.",
+  "id": "production-drift",
+  "how": "alias"
+ },
+ {
+  "note": "a-bootstrap-bound-ci-gate-needs-a-rolling-baseline-and-a-canary-over-live-traffic",
+  "kind": "evergreen",
+  "surface": "per-rubric floors",
+  "type": "Concept",
+  "quote": "Absolute per-rubric floors catch catastrophic drift; the delta gate (Welch's t-test, p below 0.05, effect above a 0.03 noise floor) catches slow drift the floor misses",
+  "id": "per-rubric-floors",
+  "how": "new"
+ },
+ {
   "note": "a-cache-breakpoint-at-the-system-prompt-boundary-holds-the-system-prompt-across-compaction",
   "kind": "evergreen",
   "surface": "cache_control breakpoint",
@@ -14784,7 +14883,7 @@
   "type": "Tool",
   "quote": "the W3C traceparent header carries only trace and parent identifiers",
   "id": "w3c-traceparent",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "authority-records-not-traces-decide-what-stays-per-agent-at-delegation-boundaries",
@@ -14793,7 +14892,7 @@
   "type": "Concept",
   "quote": "which is exactly the wrong-exchange failure a per-agent latency rollup cannot see.",
   "id": "per-agent-latency-rollup",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "authority-records-not-traces-decide-what-stays-per-agent-at-delegation-boundaries",
@@ -14802,7 +14901,7 @@
   "type": "Concept",
   "quote": "which is exactly the wrong-exchange failure a per-agent latency rollup cannot see.",
   "id": "wrong-exchange-failure",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "authority-records-not-traces-decide-what-stays-per-agent-at-delegation-boundaries",
@@ -14820,7 +14919,7 @@
   "type": "Concept",
   "quote": "keep every delegation record and authority grant",
   "id": "authority-grant",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "authority-records-not-traces-decide-what-stays-per-agent-at-delegation-boundaries",
@@ -14829,7 +14928,7 @@
   "type": "Concept",
   "quote": "retain interaction records longer than trace retention",
   "id": "interaction-record",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "authority-records-not-traces-decide-what-stays-per-agent-at-delegation-boundaries",
@@ -14838,7 +14937,7 @@
   "type": "Concept",
   "quote": "retain interaction records longer than trace retention",
   "id": "trace-retention",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "authority-records-not-traces-decide-what-stays-per-agent-at-delegation-boundaries",
@@ -14847,7 +14946,7 @@
   "type": "Concept",
   "quote": "The interaction layer adds the half a per-agent rollup cannot survive, per-hop authority inheritance",
   "id": "per-hop-authority-inheritance",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "authority-records-not-traces-decide-what-stays-per-agent-at-delegation-boundaries",
@@ -14856,7 +14955,7 @@
   "type": "Concept",
   "quote": "a receiving agent needs the same chain identity plus the grant per hop",
   "id": "chain-identity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "authority-records-not-traces-decide-what-stays-per-agent-at-delegation-boundaries",
@@ -14865,7 +14964,7 @@
   "type": "Concept",
   "quote": "The interaction layer adds the half a per-agent rollup cannot survive",
   "id": "interaction-layer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "automated-benchmark-auditing-surfaces-major-defects-that-headline-scores-hide",
@@ -68751,6 +68850,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow",
+  "kind": "source-note",
+  "surface": "Future AGI",
+  "type": "Organization",
+  "quote": "The Future AGI workflow argues that a CI eval gate that is cheap, fast, or statistically significant on its own is theater",
+  "id": "future-agi",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow",
+  "kind": "source-note",
+  "surface": "CI eval gate",
+  "type": "Concept",
+  "quote": "The Future AGI workflow argues that a CI eval gate that is cheap, fast, or statistically significant on its own is theater",
+  "id": "ci-eval-gate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow",
+  "kind": "source-note",
+  "surface": "dual gating",
+  "type": "Method",
+  "quote": "dual gating (absolute per-rubric floors plus Welch t-test delta against a rolling 7-day baseline)",
+  "id": "dual-gating",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow",
+  "kind": "source-note",
+  "surface": "Welch t-test",
+  "type": "Method",
+  "quote": "dual gating (absolute per-rubric floors plus Welch t-test delta against a rolling 7-day baseline)",
+  "id": "welch-s-t-test",
+  "how": "auto-merge string=0.92 cos=0.97"
+ },
+ {
+  "note": "notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow",
+  "kind": "source-note",
+  "surface": "rolling 7-day baseline",
+  "type": "Concept",
+  "quote": "dual gating (absolute per-rubric floors plus Welch t-test delta against a rolling 7-day baseline)",
+  "id": "rolling-7-day-baseline",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow",
+  "kind": "source-note",
+  "surface": "classifier cascade",
+  "type": "Method",
+  "quote": "The classifier cascade drops judge cost by roughly an order of magnitude. JSON schema validation, regex on tool-call structure, exact-match on golden examples, citation existence and Scanner classes run at zero API spend; the NLI-backed classifier rubrics (faithfulness, claim_support, rag_faithfulness, factual_consistency) score the semantic axes pattern-matching cannot see.",
+  "id": "classifier-cascade",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow",
+  "kind": "source-note",
+  "surface": "NLI-backed classifier",
+  "type": "Method",
+  "quote": "The classifier cascade drops judge cost by roughly an order of magnitude. JSON schema validation, regex on tool-call structure, exact-match on golden examples, citation existence and Scanner classes run at zero API spend; the NLI-backed classifier rubrics (faithfulness, claim_support, rag_faithfulness, factual_consistency) score the semantic axes pattern-matching cannot see.",
+  "id": "nli-backed-classifier",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow",
+  "kind": "source-note",
+  "surface": "paired-comparison bootstrap CI",
+  "type": "Method",
+  "quote": "Paired-comparison bootstrap CI detects smaller regressions at the same sample budget. The paired test runs the same examples through the candidate and the baseline (n_boot = 10,000) and returns the 95 percent CI for the delta; the paired test has tighter variance than the independent two-sample test.",
+  "id": "paired-comparison-bootstrap-ci",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow",
+  "kind": "source-note",
+  "surface": "independent two-sample test",
+  "type": "Method",
+  "quote": "Paired-comparison bootstrap CI detects smaller regressions at the same sample budget. The paired test runs the same examples through the candidate and the baseline (n_boot = 10,000) and returns the 95 percent CI for the delta; the paired test has tighter variance than the independent two-sample test.",
+  "id": "independent-two-sample-test",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow",
+  "kind": "source-note",
+  "surface": "fi CLI",
+  "type": "Tool",
+  "quote": "The fi CLI (agent-learn eval-cli) partitions exits: 0 pass, 1 assertion failure, 2 hard-fail, 3 alarm, 4, 5, 6 retry, 7 escalate. Treat the exit code as the contract",
+  "id": "fi-cli",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow",
+  "kind": "source-note",
+  "surface": "exit code",
+  "type": "Concept",
+  "quote": "The fi CLI (agent-learn eval-cli) partitions exits: 0 pass, 1 assertion failure, 2 hard-fail, 3 alarm, 4, 5, 6 retry, 7 escalate. Treat the exit code as the contract",
+  "id": "exit-code",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow",
+  "kind": "source-note",
+  "surface": "Groundedness",
+  "type": "Metric",
+  "quote": "Starting floors: Groundedness >= 0.85, ContextRelevance >= 0.80, Completeness >= 0.75, ChunkAttribution >= 0.80, citation validity >= 0.99.",
+  "id": "groundedness",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-citations-were-not-enough-for-safety-critical-requirements-rag-konstantin-tarandevich",
   "kind": "source-note",
   "surface": "Citations Were Not Enough for Safety-Critical Requirements RAG",
@@ -112281,7 +112488,7 @@
   "type": "Concept",
   "quote": "Notes on: Multi-Agent Observability: A Guide to Interaction-Level Visibility",
   "id": "multi-agent-observability",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility",
@@ -112290,7 +112497,7 @@
   "type": "Concept",
   "quote": "Multi-Agent Observability: A Guide to Interaction-Level Visibility",
   "id": "interaction-level-visibility",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility",
@@ -112299,7 +112506,7 @@
   "type": "Paper",
   "quote": "Notes on: Multi-Agent Observability: A Guide to Interaction-Level Visibility",
   "id": "multi-agent-observability-a-guide-to-interaction-level-visibility",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility",
@@ -112317,7 +112524,7 @@
   "type": "Tool",
   "quote": "Cross-company edges expose request, response, latency, and status only, and A2A securitySchemes narrows the gap without exposing the receiving agent's interior.",
   "id": "a2a-securityschemes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility",
@@ -112326,7 +112533,7 @@
   "type": "Concept",
   "quote": "End-to-end observability layers LLM call tracing, agent step tracing, interaction and delegation tracing, and audit export as four layers, sampling the first and never the third.",
   "id": "end-to-end-observability",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility",
@@ -112335,7 +112542,7 @@
   "type": "Method",
   "quote": "End-to-end observability layers LLM call tracing, agent step tracing, interaction and delegation tracing, and audit export as four layers, sampling the first and never the third.",
   "id": "llm-call-tracing",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility",
@@ -112344,7 +112551,7 @@
   "type": "Method",
   "quote": "End-to-end observability layers LLM call tracing, agent step tracing, interaction and delegation tracing, and audit export as four layers, sampling the first and never the third.",
   "id": "agent-step-tracing",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility",
@@ -112353,7 +112560,7 @@
   "type": "Method",
   "quote": "End-to-end observability layers LLM call tracing, agent step tracing, interaction and delegation tracing, and audit export as four layers, sampling the first and never the third.",
   "id": "interaction-and-delegation-tracing",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility",
@@ -112362,7 +112569,7 @@
   "type": "Method",
   "quote": "End-to-end observability layers LLM call tracing, agent step tracing, interaction and delegation tracing, and audit export as four layers, sampling the first and never the third.",
   "id": "audit-export",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility",
@@ -112371,7 +112578,7 @@
   "type": "Concept",
   "quote": "Delegation authority degrades by inheritance: each hop passes down a grant broader than the work in front of it, while context degrades by omission, one handoff dropping what the next needed.",
   "id": "delegation-authority",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility",
@@ -112380,7 +112587,7 @@
   "type": "Concept",
   "quote": "Cross-company edges expose request, response, latency, and status only, and A2A securitySchemes narrows the gap without exposing the receiving agent's interior.",
   "id": "cross-company-edges",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility",
@@ -112407,7 +112614,7 @@
   "type": "Tool",
   "quote": "tracestate should not be treated as a permission or governance channel.",
   "id": "tracestate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility",
@@ -112434,7 +112641,7 @@
   "type": "Concept",
   "quote": "an audit-layer query descends to a specific prompt via one canonical task identifier",
   "id": "canonical-task-identifier",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility",
@@ -112443,7 +112650,7 @@
   "type": "Method",
   "quote": "an audit-layer query descends to a specific prompt via one canonical task identifier",
   "id": "audit-layer-query",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility",
@@ -112452,7 +112659,7 @@
   "type": "Concept",
   "quote": "Across four layers (LLM call tracing, agent step tracing, interaction and delegation tracing, audit export)",
   "id": "four-layers",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility",
@@ -112461,7 +112668,7 @@
   "type": "Concept",
   "quote": "Identity conflation breaks past ten agents.",
   "id": "identity-conflation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-multi-agent-simulation-how-to-test-complex-agentic-workflows-in-a-sandbox-before-they",

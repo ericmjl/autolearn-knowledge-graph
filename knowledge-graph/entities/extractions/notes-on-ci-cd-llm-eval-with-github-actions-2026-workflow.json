@@ -1,0 +1,143 @@
+{
+ "note": "notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "2c1cde17a3fab93c",
+ "extracted_at": "2027-01-01T16:14:26-05:00",
+ "prompt_tokens": 2193,
+ "completion_tokens": 7578,
+ "reasoning_tokens": 6078,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 139.4,
+ "completion_tokens_all": 7578,
+ "entities": [
+  {
+   "name": "Future AGI",
+   "type": "Organization",
+   "quote": "The Future AGI workflow argues that a CI eval gate that is cheap, fast, or statistically significant on its own is theater"
+  },
+  {
+   "name": "CI eval gate",
+   "type": "Concept",
+   "quote": "The Future AGI workflow argues that a CI eval gate that is cheap, fast, or statistically significant on its own is theater"
+  },
+  {
+   "name": "dual gating",
+   "type": "Method",
+   "quote": "dual gating (absolute per-rubric floors plus Welch t-test delta against a rolling 7-day baseline)"
+  },
+  {
+   "name": "Welch t-test",
+   "type": "Method",
+   "quote": "dual gating (absolute per-rubric floors plus Welch t-test delta against a rolling 7-day baseline)"
+  },
+  {
+   "name": "rolling 7-day baseline",
+   "type": "Concept",
+   "quote": "dual gating (absolute per-rubric floors plus Welch t-test delta against a rolling 7-day baseline)"
+  },
+  {
+   "name": "classifier cascade",
+   "type": "Method",
+   "quote": "The classifier cascade drops judge cost by roughly an order of magnitude. JSON schema validation, regex on tool-call structure, exact-match on golden examples, citation existence and Scanner classes run at zero API spend; the NLI-backed classifier rubrics (faithfulness, claim_support, rag_faithfulness, factual_consistency) score the semantic axes pattern-matching cannot see."
+  },
+  {
+   "name": "NLI-backed classifier",
+   "type": "Method",
+   "quote": "The classifier cascade drops judge cost by roughly an order of magnitude. JSON schema validation, regex on tool-call structure, exact-match on golden examples, citation existence and Scanner classes run at zero API spend; the NLI-backed classifier rubrics (faithfulness, claim_support, rag_faithfulness, factual_consistency) score the semantic axes pattern-matching cannot see."
+  },
+  {
+   "name": "paired-comparison bootstrap CI",
+   "type": "Method",
+   "quote": "Paired-comparison bootstrap CI detects smaller regressions at the same sample budget. The paired test runs the same examples through the candidate and the baseline (n_boot = 10,000) and returns the 95 percent CI for the delta; the paired test has tighter variance than the independent two-sample test."
+  },
+  {
+   "name": "independent two-sample test",
+   "type": "Method",
+   "quote": "Paired-comparison bootstrap CI detects smaller regressions at the same sample budget. The paired test runs the same examples through the candidate and the baseline (n_boot = 10,000) and returns the 95 percent CI for the delta; the paired test has tighter variance than the independent two-sample test."
+  },
+  {
+   "name": "fi CLI",
+   "type": "Tool",
+   "quote": "The fi CLI (agent-learn eval-cli) partitions exits: 0 pass, 1 assertion failure, 2 hard-fail, 3 alarm, 4, 5, 6 retry, 7 escalate. Treat the exit code as the contract"
+  },
+  {
+   "name": "exit code",
+   "type": "Concept",
+   "quote": "The fi CLI (agent-learn eval-cli) partitions exits: 0 pass, 1 assertion failure, 2 hard-fail, 3 alarm, 4, 5, 6 retry, 7 escalate. Treat the exit code as the contract"
+  },
+  {
+   "name": "Groundedness",
+   "type": "Metric",
+   "quote": "Starting floors: Groundedness >= 0.85, ContextRelevance >= 0.80, Completeness >= 0.75, ChunkAttribution >= 0.80, citation validity >= 0.99."
+  }
+ ],
+ "relations": [
+  {
+   "source": "dual gating",
+   "relation": "uses",
+   "target": "Welch t-test",
+   "quote": "dual gating (absolute per-rubric floors plus Welch t-test delta against a rolling 7-day baseline)",
+   "verifier": "supported",
+   "verifier_reason": "Dual gating explicitly includes a Welch t-test delta.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "dual gating",
+   "relation": "depends_on",
+   "target": "rolling 7-day baseline",
+   "quote": "dual gating (absolute per-rubric floors plus Welch t-test delta against a rolling 7-day baseline)",
+   "verifier": "supported",
+   "verifier_reason": "The Welch t-test delta is computed against a rolling 7-day baseline."
+  },
+  {
+   "source": "classifier cascade",
+   "relation": "uses",
+   "target": "NLI-backed classifier",
+   "quote": "The classifier cascade drops judge cost by roughly an order of magnitude. JSON schema validation, regex on tool-call structure, exact-match on golden examples, citation existence and Scanner classes run at zero API spend; the NLI-backed classifier rubrics (faithfulness, claim_support, rag_faithfulness, factual_consistency) score the semantic axes pattern-matching cannot see.",
+   "verifier": "supported",
+   "verifier_reason": "NLI-backed classifier rubrics are part of the classifier cascade.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "paired-comparison bootstrap CI",
+   "relation": "improves_on",
+   "target": "independent two-sample test",
+   "quote": "Paired-comparison bootstrap CI detects smaller regressions at the same sample budget. The paired test runs the same examples through the candidate and the baseline (n_boot = 10,000) and returns the 95 percent CI for the delta; the paired test has tighter variance than the independent two-sample test.",
+   "verifier": "supported",
+   "verifier_reason": "Paired bootstrap CI detects smaller regressions and has tighter variance."
+  },
+  {
+   "source": "fi CLI",
+   "relation": "uses",
+   "target": "exit code",
+   "quote": "The fi CLI (agent-learn eval-cli) partitions exits: 0 pass, 1 assertion failure, 2 hard-fail, 3 alarm, 4, 5, 6 retry, 7 escalate. Treat the exit code as the contract",
+   "verifier": "supported",
+   "verifier_reason": "The fi CLI partitions exits and treats the exit code as the contract.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "CI eval gate",
+   "relation": "proposed_by",
+   "target": "Future AGI",
+   "quote": "The Future AGI workflow argues that a CI eval gate that is cheap, fast, or statistically significant on its own is theater",
+   "verifier": "co_mention",
+   "verifier_reason": "Future AGI workflow argues about the gate; it does not introduce it."
+  }
+ ]
+}

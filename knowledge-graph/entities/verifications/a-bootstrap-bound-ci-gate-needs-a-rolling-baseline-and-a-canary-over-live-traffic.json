@@ -1,0 +1,46 @@
+{
+ "note": "a-bootstrap-bound-ci-gate-needs-a-rolling-baseline-and-a-canary-over-live-traffic",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1071,
+ "completion_tokens": 752,
+ "reasoning_tokens": 594,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.5,
+ "completion_tokens_all": 752,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "delta gate",
+   "relation": "uses",
+   "target": "Welch's t-test",
+   "verdict": "supported",
+   "reason": "Quote identifies the delta gate as Welch's t-test."
+  },
+  {
+   "id": 1,
+   "source": "canary",
+   "relation": "uses",
+   "target": "paired bootstrap CI",
+   "verdict": "supported",
+   "reason": "Captured traces score on a paired bootstrap CI."
+  },
+  {
+   "id": 2,
+   "source": "Future AGI workflow",
+   "relation": "uses",
+   "target": "frontier judge",
+   "verdict": "supported",
+   "reason": "Frontier judge runs within the Future AGI workflow."
+  },
+  {
+   "id": 3,
+   "source": "delta gate",
+   "relation": "improves_on",
+   "target": "per-rubric floors",
+   "verdict": "supported",
+   "reason": "Delta gate catches slow drift that per-rubric floors miss."
+  }
+ ]
+}

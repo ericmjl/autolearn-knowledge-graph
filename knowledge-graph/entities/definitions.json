@@ -20386,6 +20386,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states a regression gate blocks an LLM change only when the paired drop clears a bootstrap bound."
   },
+  "bootstrap-bound-gate": {
+   "evidence_quote": "a bootstrap-bound gate can pass every PR",
+   "generated_at": "2027-01-01T16:49:20-05:00",
+   "input_hash": "ddb23fc85112cffd",
+   "model": "inkling-2-mini",
+   "name": "bootstrap-bound gate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-bootstrap-bound-ci-gate-needs-a-rolling-baseline-and-a-canary-over-live-traffic"
+   ],
+   "text": "A bootstrap-bound gate is a merge gate that can pass every PR even when live traffic drifts, because a suite score can look healthy while production sits lower.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states a bootstrap-bound gate can pass every PR while suite score is healthy (0.91) and live traffic is lower (0.68)."
+  },
   "bootstrap-ci": {
    "evidence_quote": "a 95% bootstrap CI (1000 resamples)",
    "generated_at": "2026-12-30T08:49:14-05:00",
@@ -23541,23 +23556,23 @@
   },
   "canary": {
    "evidence_quote": "A canary is a fixed set of prompts through the production model path, judged by a pinned judge.",
-   "generated_at": "2026-12-27T22:42:40-05:00",
-   "input_hash": "ee2a29c1a79d5213",
+   "generated_at": "2027-01-01T16:48:34-05:00",
+   "input_hash": "e5af670f8993b624",
    "model": "inkling-2-mini",
    "name": "canary",
    "prompt_version": "d4",
    "source_notes": [
+    "a-bootstrap-bound-ci-gate-needs-a-rolling-baseline-and-a-canary-over-live-traffic",
     "a-fixed-canary-with-a-pinned-cross-provider-judge-isolates-silent-provider-swaps",
     "a-frozen-canary-settles-model-drift-apart-from-input-drift-in-minutes",
     "live-production-evals-score-the-rubric-vector-a-frozen-canary-cannot-see",
     "notes-on-your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea",
-    "per-slice-mmd-turns-a-stale-set-trigger-into-a-sized-refresh",
-    "query-novelty-is-the-trigger-to-refresh-a-frozen-canary-set"
+    "per-slice-mmd-turns-a-stale-set-trigger-into-a-sized-refresh"
    ],
-   "text": "A canary is a fixed set of prompts run through the production model path on a schedule, judged by a pinned judge, that separates model drift from input drift.",
+   "text": "A canary is a fixed set of prompts run through the production model path, or a small live-traffic sample, judged against a pinned judge or incumbent baseline to catch silent provider swaps, model drift, and rollout regressions.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages define a canary as a fixed set of prompts run through the production model path on a schedule, judged by a pinned judge, separating model drift from input drift."
+   "verifier_reason": "Passages describe fixed prompt sets or live-traffic samples run through the production model path, judged against pinned judges or incumbent baselines, catching provider swaps, drift, and regressions."
   },
   "canary-cadence": {
    "evidence_quote": "The canary cadence, 30-minute windows with 90-minute confirmation",
@@ -26776,20 +26791,21 @@
    "verifier_reason": "Passages describe it as a gate component blocking promotion while approval is missing or either condition is unmet."
   },
   "ci-eval-gate": {
-   "evidence_quote": "A green CI eval gate protects the moment of deploy, and nothing after it",
-   "generated_at": "2026-12-04T16:24:20-05:00",
-   "input_hash": "a78593ffe732cf2a",
+   "evidence_quote": "A green CI eval gate protects the moment of deploy",
+   "generated_at": "2027-01-01T16:48:59-05:00",
+   "input_hash": "4d95d09066e9e5a2",
    "model": "inkling-2-mini",
    "name": "CI eval gate",
    "prompt_version": "d4",
    "source_notes": [
     "a-ci-gate-misses-slow-leaks-baselines-and-shadow-evals-catch-them",
-    "eval-gates-at-the-onset-seam-not-end-of-run-catch-trajectory-failure"
+    "eval-gates-at-the-onset-seam-not-end-of-run-catch-trajectory-failure",
+    "notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow"
    ],
-   "text": "A CI eval gate is a deploy-time check that fails the build when pass rate drops below a bar; it protects the moment of deploy but not later slow leaks.",
+   "text": "A CI eval gate is a deploy-time check that fails a build when evaluation metrics drop below a bar; it can miss slow post-deploy leaks, so it is paired with baselines, shadow evals, and independent checks.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages state the deploy-time gate fails the build below a pass-rate bar and misses later slow leaks."
+   "verifier_reason": "Passages state it is a deploy-time gate failing builds below a bar, misses slow post-deploy leaks, and is paired with baselines, shadow evals, and independent checks."
   },
   "ci-evals": {
    "evidence_quote": "CI catches regressions the team introduced",
@@ -27770,6 +27786,21 @@
    "type": "Metric",
    "verdict": "not_a_definition",
    "verifier_reason": "Passage only reports AUC values (0.94, 0.93), not what the metric is or what it measures."
+  },
+  "classifier-cascade": {
+   "evidence_quote": "The classifier cascade drops judge cost by roughly an order of magnitude",
+   "generated_at": "2027-01-01T16:49:20-05:00",
+   "input_hash": "bc59002d9aa0dd2e",
+   "model": "inkling-2-mini",
+   "name": "classifier cascade",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow"
+   ],
+   "text": "A classifier cascade is a pattern that combines zero-API deterministic checks with NLI-backed classifier rubrics to score semantic axes, dropping judge cost by roughly an order of magnitude.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes deterministic zero-API checks plus NLI-backed rubrics scoring semantic axes, dropping judge cost by roughly an order of magnitude."
   },
   "classifier-context-rot": {
    "evidence_quote": "Monitor Performance Degrades with Context Length",
@@ -43400,6 +43431,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage defines delegation as active context management with main agent state, bounded briefs, condensed reports, isolated raw trajectories."
   },
+  "delegation-authority": {
+   "evidence_quote": "Delegation authority degrades by inheritance: each hop passes down a grant broader than the work in front of it",
+   "generated_at": "2027-01-01T16:49:20-05:00",
+   "input_hash": "4d803797eb6512b1",
+   "model": "inkling-2-mini",
+   "name": "delegation authority",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility"
+   ],
+   "text": "Delegation authority is the grant passed between agents across handoffs, which degrades by inheritance as each hop passes down a grant broader than the work in front of it.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says delegation authority degrades by inheritance, each hop passing down a grant broader than the work in front of it."
+  },
   "delegation-chain": {
    "evidence_quote": "The delegation chain from user through agent through subagent to tool or service is auditable as an append-only chain of commitments",
    "generated_at": "2026-12-05T23:25:47-05:00",
@@ -43716,6 +43762,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states the gate treats the repeated scenario as the measurement and the gate as the decision."
+  },
+  "delta-gate": {
+   "evidence_quote": "the delta gate (Welch's t-test, p below 0.05, effect above a 0.03 noise floor) catches slow drift the floor misses",
+   "generated_at": "2027-01-01T16:49:20-05:00",
+   "input_hash": "d2e4ea159a2d0d7a",
+   "model": "inkling-2-mini",
+   "name": "delta gate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-bootstrap-bound-ci-gate-needs-a-rolling-baseline-and-a-canary-over-live-traffic"
+   ],
+   "text": "A delta gate is a check using Welch's t-test (p below 0.05, effect above a 0.03 noise floor) that catches slow drift that absolute per-rubric floors miss.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines the delta gate as Welch's t-test, p below 0.05, effect above a 0.03 noise floor, catching slow drift floors miss."
   },
   "delta_bs": {
    "evidence_quote": "with Delta_BS +8.65%, while CHASE leads the neutralized benchmark at 38.30% with +23.08% surviving gain and Delta_BS -17.79%",
@@ -48910,6 +48971,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states dual criterion accepts only steps with mean confidence above 0.6 and consensus dispersion below 0.1."
   },
+  "dual-gating": {
+   "evidence_quote": "dual gating (absolute per-rubric floors plus Welch t-test delta against a rolling 7-day baseline)",
+   "generated_at": "2027-01-01T16:49:38-05:00",
+   "input_hash": "dcad03398d9f732f",
+   "model": "inkling-2-mini",
+   "name": "dual gating",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow"
+   ],
+   "text": "Dual gating is a CI eval gating pattern that combines absolute per-rubric floors with a Welch t-test delta against a rolling 7-day baseline.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines dual gating as absolute per-rubric floors plus Welch t-test delta against a rolling 7-day baseline in a CI eval gate pattern."
+  },
   "dual-intervals": {
    "evidence_quote": "Dual intervals (a conservative bound and a finite-population Wald estimate) carry the sampling noise",
    "generated_at": "2026-12-30T18:46:09-05:00",
@@ -51451,6 +51527,21 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passage uses end-to-end latency as a system timing measure, cut from 18-42 seconds to under 6 seconds."
+  },
+  "end-to-end-observability": {
+   "evidence_quote": "End-to-end observability layers LLM call tracing, agent step tracing, interaction and delegation tracing, and audit export as four layers, sampling the first and never the third.",
+   "generated_at": "2027-01-01T16:49:38-05:00",
+   "input_hash": "55c5051864e392b9",
+   "model": "inkling-2-mini",
+   "name": "end-to-end observability",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility"
+   ],
+   "text": "End-to-end observability layers LLM call tracing, agent step tracing, interaction and delegation tracing, and audit export as four layers, sampling the first and never the third.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states end-to-end observability layers four tracing/export layers, sampling the first and never the third."
   },
   "end-to-end-red-team": {
    "evidence_quote": "METR's end-to-end red-team turns that gap into numbers rather than an assumption",
@@ -56167,6 +56258,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states the count of clean runs is set by the measured rate, not a fixed bar, the lane must reach it, and it becomes the lease renewal bar."
   },
+  "exit-code": {
+   "evidence_quote": "The CI contract is exit codes, not stdout greps.",
+   "generated_at": "2027-01-01T16:49:38-05:00",
+   "input_hash": "daa63184dc9bd319",
+   "model": "inkling-2-mini",
+   "name": "exit code",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow"
+   ],
+   "text": "An exit code is the CI contract for LLM evals, partitioning outcomes into pass, assertion failure, hard-fail, alarm, retry and escalate so CI policies can wire on top of it.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage calls exit codes the CI contract, partitioning outcomes into pass, assertion failure, hard-fail, alarm, retry, escalate for CI policies."
+  },
   "exit-count": {
    "evidence_quote": "The exit count is sized from the lower of the entry rate and the combined rate",
    "generated_at": "2026-12-31T05:41:48-05:00",
@@ -59749,6 +59855,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage states it adapts LLMs without fine-tuning via a few Q&A/task examples in the input."
+  },
+  "fi-cli": {
+   "evidence_quote": "The fi CLI (agent-learn eval-cli) partitions exits: 0 pass, 1 assertion failure, 2 hard-fail, 3 alarm, 4, 5, 6 retry, 7 escalate.",
+   "generated_at": "2027-01-01T16:49:38-05:00",
+   "input_hash": "a2a862e4047a49c7",
+   "model": "inkling-2-mini",
+   "name": "fi CLI",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow"
+   ],
+   "text": "The fi CLI (agent-learn eval-cli) is a command-line tool that partitions eval exits: 0 pass, 1 assertion failure, 2 hard-fail, 3 alarm, 4, 5, 6 retry, 7 escalate.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies the fi CLI (agent-learn eval-cli) as partitioning exits 0-7 with the listed meanings."
   },
   "fiddler-ai": {
    "generated_at": "2026-12-06T01:24:49-05:00",
@@ -64784,24 +64905,24 @@
    "verifier_reason": "Passage states front-loaded acceptance makes vague criteria unable to start."
   },
   "frontier-judge": {
-   "evidence_quote": "Frontier judges cannot locate the first mistake",
-   "generated_at": "2026-12-27T23:45:04-05:00",
-   "input_hash": "c96000ea408e5b3c",
+   "evidence_quote": "frontier judges only for calibration runs",
+   "generated_at": "2027-01-01T16:48:34-05:00",
+   "input_hash": "7c0e05cf2907aa27",
    "model": "inkling-2-mini",
    "name": "Frontier judge",
    "prompt_version": "d4",
    "source_notes": [
+    "a-bootstrap-bound-ci-gate-needs-a-rolling-baseline-and-a-canary-over-live-traffic",
     "always-on-judges-age-through-drift-coverage-alignment-and-freshness",
     "cohort-evals-flip-from-change-triggered-review-to-continuous-coverage",
     "first-mistake-localization-is-the-missing-signal-in-reliability-aware-evals",
     "notes-on-agent-observability-splunk",
-    "notes-on-agent-observability-splunk-6c47c1",
-    "notes-on-llm-as-judge-best-practices-in-2026-calibration-bias-and-cost"
+    "notes-on-agent-observability-splunk-6c47c1"
    ],
-   "text": "Frontier judge is a costly LLM judge used to evaluate outputs; passages contrast it with cheaper distilled or purpose-built judges and note that it cannot locate the first mistake.",
+   "text": "A frontier judge is a high-capability LLM evaluator used for calibration runs and low-confidence or hard cases, at higher cost than purpose-built small models.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages contrast frontier judges with cheaper purpose-built/distilled judges and state they cannot locate the first mistake; they are evaluation judges."
+   "verifier_reason": "Passages describe frontier judges as LLM judges used for calibration/low-confidence cases, at higher cost than purpose-built small models."
   },
   "frontier-judge-cost": {
    "evidence_quote": "at a fraction of frontier-judge cost",
@@ -66402,21 +66523,23 @@
    "verifier_reason": "Passage says routing lives per class and the fusion gate tells the generator when to answer, abstain, or state disagreement."
   },
   "future-agi": {
+   "candidate": "Future AGI is an organization whose workflows and write-ups cover LLM evaluation architecture, including tiered evaluation stacks, CI gates, drift handling, and offline-to-production gaps.",
    "evidence_quote": "Future AGI's architecture write-up turns evaluation from a single tier into a five-tier stack",
-   "generated_at": "2026-12-29T17:40:30-05:00",
-   "input_hash": "05d610c94af384ed",
+   "generated_at": "2027-01-01T16:48:34-05:00",
+   "input_hash": "6e7b265cc325404e",
    "model": "inkling-2-mini",
    "name": "Future AGI",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow",
     "notes-on-kappa-thresholds-for-llm-judges-and-who-published-each-one-latenteval",
     "notes-on-llm-evaluation-architecture-in-2026-the-three-tier-stack-that-scales",
     "notes-on-your-agent-passes-evals-and-fails-in-production-here-s-why-2026"
    ],
-   "text": "Future AGI is an organization whose published work covers LLM evaluation architecture and judge calibration, including a five-tier evaluation stack and inter-annotator and judge-to-human kappa bands.",
+   "text": "",
    "type": "Organization",
-   "verdict": "supported",
-   "verifier_reason": "Passages describe Future AGI's five-tier evaluation stack and its inter-annotator and judge-to-human kappa bands."
+   "verdict": "rule_rejected",
+   "verifier_reason": "rule: lists what the person or organization reported instead of saying what it is; verifier: Passages describe Future AGI's workflows and write-ups covering LLM evaluation architecture: tiered stacks, CI gates, drift handling, offline-to-production gaps."
   },
   "future-commit-leakage": {
    "evidence_quote": "Future-commit leakage hides reference fixes inside coding-agent benchmarks",
@@ -71642,20 +71765,21 @@
   },
   "groundedness": {
    "evidence_quote": "Groundedness is the hardest of the four",
-   "generated_at": "2026-12-28T08:46:04-05:00",
-   "input_hash": "bc4bec6f74ce3ee8",
+   "generated_at": "2027-01-01T16:48:34-05:00",
+   "input_hash": "5956abd08da93bc0",
    "model": "inkling-2-mini",
    "name": "groundedness",
    "prompt_version": "d4",
    "source_notes": [
     "human-labels-refresh-golden-sets-and-recalibrate-judges-in-a-closed-loop",
     "notes-on-before-you-ship-your-agent-a-five-step-path-to-evaluations-you-can-trust-microsoft",
+    "notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow",
     "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk"
    ],
-   "text": "Groundedness is a metric used to score whether agent outputs are grounded; it is treated as an aggregate trend signal, with low-scoring sessions routed to human review.",
+   "text": "Groundedness is a metric used to score output grounding, tracked as an aggregate trend signal and gated with a floor, often via semantic graders.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages call it a metric, hardest of four, aggregate trend signal, with low-scoring sessions routed to human review."
+   "verifier_reason": "Passages describe groundedness as a scored metric, gated with floors, tracked as aggregate trend signal, handled by semantic graders."
   },
   "groundedness-protocol": {
    "evidence_quote": "The mechanism is the calibration loop from the groundedness protocol",
@@ -120135,6 +120259,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages state product-specific evals run on every transaction and beat generic benchmarks, purpose-built."
   },
+  "production-drift": {
+   "evidence_quote": "A green merge gate can miss production drift for days.",
+   "generated_at": "2027-01-01T16:48:59-05:00",
+   "input_hash": "a64efa2f9ee114d9",
+   "model": "inkling-2-mini",
+   "name": "production drift",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-bootstrap-bound-ci-gate-needs-a-rolling-baseline-and-a-canary-over-live-traffic",
+    "nightly-eval-with-explicit-thresholds-catches-drift-in-hours-not-weeks"
+   ],
+   "text": "Production drift is a change in live behavior that a green merge gate can miss for days; nightly evals with explicit drift thresholds catch it in hours.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages say green merge gates can miss production drift for days and nightly evals with explicit thresholds catch it in hours."
+  },
   "production-drift-detection": {
    "evidence_quote": "Production drift detection uses four statistical signals with bounded cost.",
    "generated_at": "2026-12-10T10:48:19-05:00",
@@ -130322,6 +130462,22 @@
    "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "rolling-7-day-baseline": {
+   "evidence_quote": "a rolling 7-day baseline, refreshed nightly, keeps the gate pointed at what the product produces now.",
+   "generated_at": "2027-01-01T16:48:59-05:00",
+   "input_hash": "341f961d3f65fc6f",
+   "model": "inkling-2-mini",
+   "name": "rolling 7-day baseline",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-bootstrap-bound-ci-gate-needs-a-rolling-baseline-and-a-canary-over-live-traffic",
+    "notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow"
+   ],
+   "text": "A rolling 7-day baseline is a nightly-refreshed reference used for Welch t-test delta gating, keeping the gate pointed at what the product produces now.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe it as a nightly-refreshed reference for Welch t-test delta gating, keeping the gate pointed at current product behavior."
   },
   "rolling-baseline": {
    "evidence_quote": "Rolling baselines (the last 7 to 14 days) adapt to intentional change but can mask gradual drift",
@@ -153942,6 +154098,23 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly states the guide treats post-upgrade AI calls as experiments: frozen workflow-mirroring tasks, repeated calls, before/after comparison, separate average quality and critical-failure decisions."
   },
+  "welch-s-t-test": {
+   "evidence_quote": "the delta gate (Welch's t-test, p below 0.05, effect above a 0.03 noise floor) catches slow drift the floor misses",
+   "generated_at": "2027-01-01T16:48:59-05:00",
+   "input_hash": "4ba72a264cac57b4",
+   "model": "inkling-2-mini",
+   "name": "Welch's t-test",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-bootstrap-bound-ci-gate-needs-a-rolling-baseline-and-a-canary-over-live-traffic",
+    "notes-on-ai-evaluation-for-ml-engineers-calibration-judges-as-code-and-failure-mode-driven-test",
+    "notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow"
+   ],
+   "text": "Welch's t-test is a statistical test used to compare per-trace or per-rubric scores against a baseline, gating on significance and effect size rather than raw deltas.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe it as a statistical test on per-trace/per-rubric scores against a baseline, gating on significance and effect size rather than raw deltas."
+  },
   "wen-et-al.": {
    "evidence_quote": "Wen et al. (2024) documented U-Sophistry: RLHF improves human approval without correctness",
    "generated_at": "2026-12-04T19:20:57-05:00",
@@ -155535,5 +155708,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2027-01-01T15:49:57-05:00"
+ "updated_at": "2027-01-01T16:49:57-05:00"
 }

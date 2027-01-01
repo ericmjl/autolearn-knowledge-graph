@@ -52201,7 +52201,9 @@
   "welch-s-t-test": {
    "name": "Welch's t-test",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "Welch t-test"
+   ],
    "status": "auto"
   },
   "workload-sample": {
@@ -72854,6 +72856,90 @@
   },
   "identity-conflation": {
    "name": "Identity conflation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bootstrap-bound-gate": {
+   "name": "bootstrap-bound gate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rolling-7-day-baseline": {
+   "name": "rolling 7-day baseline",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "paired-bootstrap-ci": {
+   "name": "paired bootstrap CI",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "future-agi-workflow": {
+   "name": "Future AGI workflow",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "suite-groundedness": {
+   "name": "suite groundedness",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "delta-gate": {
+   "name": "delta gate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-rubric-floors": {
+   "name": "per-rubric floors",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dual-gating": {
+   "name": "dual gating",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "classifier-cascade": {
+   "name": "classifier cascade",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "nli-backed-classifier": {
+   "name": "NLI-backed classifier",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "paired-comparison-bootstrap-ci": {
+   "name": "paired-comparison bootstrap CI",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "independent-two-sample-test": {
+   "name": "independent two-sample test",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fi-cli": {
+   "name": "fi CLI",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "exit-code": {
+   "name": "exit code",
    "type": "Concept",
    "aliases": [],
    "status": "auto"
@@ -114212,6 +114298,106 @@
    "string": 0.865,
    "cosine": 0.765,
    "note": "notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "bootstrap-bound gate",
+   "b": "bootstrap bound",
+   "b_id": "bootstrap-bound",
+   "string": 0.857,
+   "cosine": 0.885,
+   "note": "a-bootstrap-bound-ci-gate-needs-a-rolling-baseline-and-a-canary-over-live-traffic",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "rolling 7-day baseline",
+   "b": "rolling baseline",
+   "b_id": "rolling-baseline",
+   "string": 0.842,
+   "cosine": 0.814,
+   "note": "a-bootstrap-bound-ci-gate-needs-a-rolling-baseline-and-a-canary-over-live-traffic",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "paired bootstrap CI",
+   "b": "paired bootstrap",
+   "b_id": "paired-bootstrap",
+   "string": 0.914,
+   "cosine": 0.907,
+   "note": "a-bootstrap-bound-ci-gate-needs-a-rolling-baseline-and-a-canary-over-live-traffic",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Future AGI workflow",
+   "b": "three-agent workflow",
+   "b_id": "three-agent-workflow",
+   "string": 0.769,
+   "cosine": 0.708,
+   "note": "a-bootstrap-bound-ci-gate-needs-a-rolling-baseline-and-a-canary-over-live-traffic",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "suite groundedness",
+   "b": "groundedness",
+   "b_id": "groundedness",
+   "string": 0.8,
+   "cosine": 0.835,
+   "note": "a-bootstrap-bound-ci-gate-needs-a-rolling-baseline-and-a-canary-over-live-traffic",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "classifier cascade",
+   "b": "classifier model",
+   "b_id": "classifier-model",
+   "string": 0.765,
+   "cosine": 0.8,
+   "note": "notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "NLI-backed classifier",
+   "b": "LLM-based classifiers",
+   "b_id": "llm-based-classifiers",
+   "string": 0.829,
+   "cosine": 0.77,
+   "note": "notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "paired-comparison bootstrap CI",
+   "b": "paired bootstrap CI",
+   "b_id": "paired-bootstrap-ci",
+   "string": 0.776,
+   "cosine": 0.911,
+   "note": "notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "fi CLI",
+   "b": "CLI",
+   "b_id": "cli",
+   "string": 0.667,
+   "cosine": 0.883,
+   "note": "notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "exit code",
+   "b": "green exit code",
+   "b_id": "green-exit-code",
+   "string": 0.75,
+   "cosine": 0.855,
+   "note": "notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
