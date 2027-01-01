@@ -51829,6 +51829,80 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-supervisor-boundary-and-persistent-working-memory-keep-self-improving-harness-edits.md"
+    },
+    {
+      "id": "held-out-evaluation",
+      "type": "Concept",
+      "label": "Held-out Evaluation",
+      "created_at": "2027-01-01T14:05:10.305216Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "a-held-out-partition-inside-the-benchmark-hides-harness-overfitting",
+        "deepmind-s-probe-cascade-routes-8-of-traffic-to-the-llm-judge",
+        "held-out-cases-are-finite-inventory-never-a-renewable-service",
+        "held-out-evaluation-gates-harness-evolution-layered-checks-only-guide-it",
+        "notes-on-harness-delta-attribution-dissecting-gains-from-harness-evolution",
+        "notes-on-interpretability-probes",
+        "notes-on-private-benchmark-contamination-rotation-and-holdout-hygiene-for-ai-labs",
+        "product-specific-evals-beat-generic-benchmarks"
+      ]
+    },
+    {
+      "id": "raw-private-benchmark-contamination-rotation-and-holdout-hygiene-for-ai-labs",
+      "type": "RawArticle",
+      "label": "Private Benchmark Contamination, Rotation, and Holdout Hygiene for AI Labs",
+      "title": "Private Benchmark Contamination, Rotation, and Holdout Hygiene for AI Labs",
+      "url": "https://auraone.ai/resources/blog/private-benchmark-contamination-rotation-and-holdout-hygiene",
+      "hash_sha256": "b026c5010489c66b",
+      "fetched_at": "2027-01-01T14:00:58Z",
+      "fetch_status": "ok",
+      "domain": "auraone.ai",
+      "path": "raw/private-benchmark-contamination-rotation-and-holdout-hygiene-for-ai-labs.md",
+      "created_at": "2027-01-01T14:05:10Z"
+    },
+    {
+      "id": "notes-on-private-benchmark-contamination-rotation-and-holdout-hygiene-for-ai-labs",
+      "type": "SourceNote",
+      "label": "Notes on: Private Benchmark Contamination, Rotation, and Holdout Hygiene for AI Labs",
+      "title": "Notes on: Private Benchmark Contamination, Rotation, and Holdout Hygiene for AI Labs",
+      "raw": "private-benchmark-contamination-rotation-and-holdout-hygiene-for-ai-labs",
+      "url": "https://auraone.ai/resources/blog/private-benchmark-contamination-rotation-and-holdout-hygiene",
+      "created_at": "2027-01-01T14:01:11Z",
+      "updated_at": "2027-01-01T14:01:11Z",
+      "path": "source-notes/notes-on-private-benchmark-contamination-rotation-and-holdout-hygiene-for-ai-labs.md"
+    },
+    {
+      "id": "two-tier-rotation-not-the-detection-layer-keeps-a-private-benchmark-s-scores-honest",
+      "type": "EvergreenNote",
+      "label": "Two-tier rotation, not the detection layer, keeps a private benchmark's scores honest",
+      "title": "Two-tier rotation, not the detection layer, keeps a private benchmark's scores honest",
+      "slug": "two-tier-rotation-not-the-detection-layer-keeps-a-private-benchmark-s-scores-honest",
+      "inputs": [
+        "notes-on-private-benchmark-contamination-rotation-and-holdout-hygiene-for-ai-labs",
+        "content-level-overlap-not-substring-matching-certifies-a-rewritten-benchmark-prompt"
+      ],
+      "provenance_urls": [
+        "https://auraone.ai/resources/blog/private-benchmark-contamination-rotation-and-holdout-hygiene",
+        "https://mbrenndoerfer.com/writing/benchmark-contamination-llm-detection-mitigation",
+        "https://nexbytelab.com/ngram-dedup-paraphrase-benchmark-leak-detection/",
+        "https://arxiv.org/abs/2607.20911",
+        "https://arxiv.org/html/2606.12344v2",
+        "https://cursor.com/blog/reward-hacking-coding-benchmarks",
+        "https://eugeneyan.com/writing/cybersecurity-evals",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent"
+      ],
+      "created_at": "2027-01-01T14:03:59Z",
+      "updated_at": "2027-01-01T14:03:59Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/two-tier-rotation-not-the-detection-layer-keeps-a-private-benchmark-s-scores-honest.md"
     }
   ],
   "edges": [
@@ -79695,6 +79769,34 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
+      "target": "harness-around",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
+      "target": "frozen-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-supervisor-boundary-and-persistent-working-memory-keep-self-improving-harness-edits",
+      "target": "agent-never",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -82838,6 +82940,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-preventing-train-test-leakage-in-private-llm-evaluation-sets",
       "target": "raw-preventing-train-test-leakage-in-private-llm-evaluation-sets"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-private-benchmark-contamination-rotation-and-holdout-hygiene-for-ai-labs",
+      "target": "raw-private-benchmark-contamination-rotation-and-holdout-hygiene-for-ai-labs"
     },
     {
       "type": "SUMMARIZES",
@@ -95469,6 +95576,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "two-tier-rotation-not-the-detection-layer-keeps-a-private-benchmark-s-scores-honest",
+      "target": "notes-on-private-benchmark-contamination-rotation-and-holdout-hygiene-for-ai-labs"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "two-tier-rotation-not-the-detection-layer-keeps-a-private-benchmark-s-scores-honest",
+      "target": "content-level-overlap-not-substring-matching-certifies-a-rewritten-benchmark-prompt"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "two-versioned-baselines-refreshed-monthly-keep-the-nightly-replay-honest",
       "target": "notes-on-monitoring-a-bedrock-pilot-in-production"
     },
@@ -95969,29 +96086,64 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
-      "target": "routing",
+      "source": "notes-on-harness-delta-attribution-dissecting-gains-from-harness-evolution",
+      "target": "held-out-evaluation",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
-      "target": "harness-around",
+      "source": "notes-on-interpretability-probes",
+      "target": "held-out-evaluation",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
-      "target": "frozen-harness",
+      "source": "notes-on-private-benchmark-contamination-rotation-and-holdout-hygiene-for-ai-labs",
+      "target": "held-out-evaluation",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "a-supervisor-boundary-and-persistent-working-memory-keep-self-improving-harness-edits",
-      "target": "agent-never",
+      "source": "notes-on-private-benchmark-contamination-rotation-and-holdout-hygiene-for-ai-labs",
+      "target": "overfitting",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-held-out-partition-inside-the-benchmark-hides-harness-overfitting",
+      "target": "held-out-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "deepmind-s-probe-cascade-routes-8-of-traffic-to-the-llm-judge",
+      "target": "held-out-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "held-out-cases-are-finite-inventory-never-a-renewable-service",
+      "target": "held-out-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "held-out-evaluation-gates-harness-evolution-layered-checks-only-guide-it",
+      "target": "held-out-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "product-specific-evals-beat-generic-benchmarks",
+      "target": "held-out-evaluation",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

@@ -447,6 +447,7 @@
 - [[notes-on-mitigating-lost-in-multi-turn-conversation-via-curriculum-rl-with-verifiable-accuracy-and|Mitigating Lost in Multi-turn Conversation via Curriculum RL with Verifiable Accuracy and Abstention Rewards]]
 - [[notes-on-chapter-4-scaling-evals-with-slms|Chapter 4: Scaling Evals with SLMs]]
 - [[notes-on-golden-dataset-for-llm-testing-curate-label-version-2026-qaskills-sh|Golden Dataset for LLM Testing: Curate, Label, Version (2026) | QASkills.sh]]
+- [[notes-on-private-benchmark-contamination-rotation-and-holdout-hygiene-for-ai-labs|Private Benchmark Contamination, Rotation, and Holdout Hygiene for AI Labs]]
 
 ## Notes
 
@@ -926,6 +927,7 @@
 - [[trained-solvability-judgment-turns-multi-turn-abstention-into-a-verifiable-skill|Trained solvability judgment turns multi-turn abstention into a verifiable skill]]
 - [[metric-degradation-triggers-fire-retraining-for-a-deployed-slm-judge|Metric-degradation triggers fire retraining for a deployed SLM judge]]
 - [[a-product-change-triggers-label-re-validation-not-a-silent-refresh|A product change triggers label re-validation, not a silent refresh]]
+- [[two-tier-rotation-not-the-detection-layer-keeps-a-private-benchmark-s-scores-honest|Two-tier rotation, not the detection layer, keeps a private benchmark's scores honest]]
 
 ## Open questions
 
