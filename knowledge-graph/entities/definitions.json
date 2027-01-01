@@ -40746,21 +40746,22 @@
    "verifier_reason": "Passage directly defines it as re-labeling candidates under the current rubric, isolated from judge-side change by frozen window and published diff."
   },
   "dataset-versioning": {
-   "evidence_quote": "bump the dataset version, document what changed and why",
-   "generated_at": "2026-12-10T08:44:17-05:00",
-   "input_hash": "efa9498ab7bed4ff",
+   "evidence_quote": "Tag every run with the dataset version",
+   "generated_at": "2027-01-01T07:42:47-05:00",
+   "input_hash": "e6e4871fd89859ae",
    "model": "inkling-2-mini",
    "name": "dataset versioning",
    "prompt_version": "d4",
    "source_notes": [
     "a-partitioned-golden-set-keeps-pass-rates-comparable-across-refreshes",
+    "a-product-change-triggers-label-re-validation-not-a-silent-refresh",
     "contamination-can-come-from-the-prompt-itself-not-only-from-the-harness-around-the-model",
     "notes-on-tencent-workbuddy-bench-a-multi-domain-coding-agent-benchmark-with-contamination"
    ],
-   "text": "Dataset versioning is a practice of bumping the dataset version, documenting what changed and why, and re-baselining, used to keep pass rates comparable across refreshes and to stand in for secrecy in contamination resistance.",
+   "text": "Dataset versioning is the practice of bumping and tagging dataset versions when cases change, documenting what changed and why, so runs stay comparable.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages describe version bumps, documentation, re-baselining, comparability, and standing in for secrecy."
+   "verifier_reason": "Passages describe bumping/tagging versions when cases change, documenting changes, keeping runs/scores comparable."
   },
   "dates": {
    "generated_at": "2026-12-30T15:46:21-05:00",
@@ -46587,21 +46588,23 @@
    "verifier_reason": "Passage only links distribution diff to the event-driven audit rule; it does not say it compares behavioral snapshots by distribution rather than pass/fail."
   },
   "distribution-drift": {
-   "evidence_quote": "Distribution drift, solved-case rot, and rubric drift turn a bench into a museum piece",
-   "generated_at": "2026-12-28T07:44:47-05:00",
-   "input_hash": "df473906ffe50747",
+   "evidence_quote": "Distribution drift keeps offline scores high while production signals, thumbs-down rates and retries, worsen",
+   "generated_at": "2027-01-01T07:42:47-05:00",
+   "input_hash": "7930acfe45a32fec",
    "model": "inkling-2-mini",
    "name": "distribution drift",
    "prompt_version": "d4",
    "source_notes": [
+    "a-product-change-triggers-label-re-validation-not-a-silent-refresh",
     "notes-on-eval-datasets-that-hold-up-over-time-mohith-g",
+    "notes-on-golden-dataset-for-llm-testing-curate-label-version-2026-qaskills-sh",
     "notes-on-online-platt-scaling-with-calibeating",
     "notes-on-your-eval-set-is-a-frozen-photograph-of-traffic-your-users-already-left-tianpan-co"
    ],
-   "text": "Distribution drift is a change in the data distribution over time; it is one of the ways an eval set decays, and it is also the non-i.i.d. setting that online calibration methods adapt between.",
+   "text": "Distribution drift is a change in conditions that leaves offline scores high while production signals worsen, and it can make eval sets stale or misleading.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages tie distribution drift to eval-set decay and to non-i.i.d. settings adapted by online calibration."
+   "verifier_reason": "Passages define it as offline scores staying high while production signals worsen, causing eval sets to decay/mislead."
   },
   "distribution-free-bound": {
    "evidence_quote": "with the distribution-free bound primary when fewer than 200 parents are audited",
@@ -47816,6 +47819,21 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passage lists what the dashboard includes and that it rides alongside the pass rate."
+  },
+  "drift-defense": {
+   "evidence_quote": "Drift defense is a cadence plus failure mining",
+   "generated_at": "2027-01-01T07:43:59-05:00",
+   "input_hash": "7f7015584a268e88",
+   "model": "inkling-2-mini",
+   "name": "drift defense",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-golden-dataset-for-llm-testing-curate-label-version-2026-qaskills-sh"
+   ],
+   "text": "Drift defense is a cadence plus failure mining: refresh from production on a cadence, mine production failures continuously into the set, re-validate labels after product changes, and track set age per case to flag stale slices for review.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the definition nearly verbatim: cadence plus failure mining, refresh, mine failures, re-validate labels, track set age."
   },
   "drift-detection": {
    "evidence_quote": "Drift detection keeps a calibrated judge honest after launch day by turning quality monitoring into a statistical gate",
@@ -57362,19 +57380,20 @@
   },
   "failure-mining": {
    "evidence_quote": "Failure mining converts observed agent failures into owned regression cases through a bounded review boundary, not an automatic data pipe.",
-   "generated_at": "2026-12-29T10:43:56-05:00",
-   "input_hash": "f360acfcef5ad90f",
+   "generated_at": "2027-01-01T07:43:14-05:00",
+   "input_hash": "6a633ca52aef52bf",
    "model": "inkling-2-mini",
    "name": "Failure mining",
    "prompt_version": "d4",
    "source_notes": [
     "clustered-production-traces-and-expected-behavior-labels-feed-the-golden-set",
-    "failure-mining-converts-observed-agent-failures-into-owned-regression-cases"
+    "failure-mining-converts-observed-agent-failures-into-owned-regression-cases",
+    "notes-on-golden-dataset-for-llm-testing-curate-label-version-2026-qaskills-sh"
    ],
-   "text": "Failure mining is a method that converts observed agent failures into owned regression cases through a bounded review boundary, ranking traces by cheap signals and clustering them so reviewers read themes rather than raw traces.",
+   "text": "Failure mining is a method that turns observed agent failures into owned regression cases, clustering production traces into themes for review rather than relying on raw traces.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages state it converts observed failures into owned regression cases via bounded review, ranking traces by cheap signals and clustering for theme review."
+   "verifier_reason": "Passages state it converts observed agent failures into owned regression cases and clusters production traces into themes for review rather than raw traces."
   },
   "failure-mining-discipline": {
    "evidence_quote": "a failure becomes a reviewed, owned signal that gates the next iteration instead of a stale green light",
@@ -68618,6 +68637,20 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage directly states these evals gate every PR that touches a prompt."
+  },
+  "golden-dataset-for-llm-testing-curate-label-version": {
+   "generated_at": "2027-01-01T07:43:59-05:00",
+   "input_hash": "e2c452f09ceff3a0",
+   "model": "inkling-2-mini",
+   "name": "Golden Dataset for LLM Testing: Curate, Label, Version (2026)",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-golden-dataset-for-llm-testing-curate-label-version-2026-qaskills-sh"
+   ],
+   "text": "",
+   "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "golden-dataset-that-rots": {
    "generated_at": "2026-12-31T08:46:32-05:00",
@@ -81958,18 +81991,19 @@
   },
   "inter-annotator-agreement": {
    "evidence_quote": "labeled by 2-3 humans per trace with inter-annotator agreement tracked",
-   "generated_at": "2026-12-31T19:47:25-05:00",
-   "input_hash": "c2ac12b47847cbe3",
+   "generated_at": "2027-01-01T07:43:14-05:00",
+   "input_hash": "247bb4d14118d70c",
    "model": "inkling-2-mini",
    "name": "inter-annotator agreement",
    "prompt_version": "d4",
    "source_notes": [
-    "a-tiered-evaluation-stack-keeps-calibration-honest-and-cost-bounded-across-weekly-retrains"
+    "a-tiered-evaluation-stack-keeps-calibration-honest-and-cost-bounded-across-weekly-retrains",
+    "notes-on-golden-dataset-for-llm-testing-curate-label-version-2026-qaskills-sh"
    ],
-   "text": "Inter-annotator agreement is the measure tracked when 2-3 humans label each trace in a hand-labeled gold-set.",
+   "text": "Inter-annotator agreement is a metric tracked on hand-labeled gold-set samples to check consistency across human labelers.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passage says inter-annotator agreement is tracked for a hand-labeled gold-set labeled by 2-3 humans per trace."
+   "verifier_reason": "Passages say it is tracked/measured on hand-labeled gold-set samples to check consistency across human labelers."
   },
   "inter-annotator-alpha": {
    "evidence_quote": "inter-annotator alpha >= 0.7",
@@ -87277,6 +87311,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly states label budgeting follows m ~ (2.8 sigma / delta)^2 oracle labels to detect bias of delta at 80% power."
   },
+  "label-drift": {
+   "evidence_quote": "label drift shows up as a score drop right after a product change with no model change",
+   "generated_at": "2027-01-01T07:43:39-05:00",
+   "input_hash": "9b3edb2784e0645d",
+   "model": "inkling-2-mini",
+   "name": "Label drift",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-product-change-triggers-label-re-validation-not-a-silent-refresh",
+    "notes-on-golden-dataset-for-llm-testing-curate-label-version-2026-qaskills-sh"
+   ],
+   "text": "Label drift is a failure mode where expected answers reference an old policy or price, so the score drops right after a product change with no model change.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages state label drift drops the score right after a product change with no model change, when expected answers reference an old policy or price."
+  },
   "label-driven-bias": {
    "evidence_quote": "the label alone shifts scores once quality is matched",
    "generated_at": "2026-12-31T23:43:23-05:00",
@@ -87575,6 +87625,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage ties a verifier-label mismatch to an apparent hallucination rate that is not fabricated content."
+  },
+  "labels": {
+   "evidence_quote": "Labels are the ground truth.",
+   "generated_at": "2027-01-01T07:43:59-05:00",
+   "input_hash": "c83541ad16e32627",
+   "model": "inkling-2-mini",
+   "name": "labels",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-golden-dataset-for-llm-testing-curate-label-version-2026-qaskills-sh"
+   ],
+   "text": "Labels are the ground truth: trusted, agreed-upon expectations per case. Without labels a dataset is just inputs, and labels must be stored and verified like code.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines labels as ground truth, trusted agreed-upon expectations per case, stored and verified like code."
   },
   "ladder-of-budgets": {
    "evidence_quote": "on a ladder of budgets",
@@ -91814,21 +91879,22 @@
   },
   "llm-evaluation": {
    "evidence_quote": "MLflow's guide treats LLM evaluation as a continuous function of development and operations, not a release gate.",
-   "generated_at": "2026-12-10T06:44:41-05:00",
-   "input_hash": "8e6669ccea3de49f",
+   "generated_at": "2027-01-01T07:42:47-05:00",
+   "input_hash": "3d67a66b6cb465f6",
    "model": "inkling-2-mini",
    "name": "LLM evaluation",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-continuous-llm-evaluation-a-practical-guide-for-production-teams-mlflow",
     "notes-on-eval-drift-why-your-llm-evaluations-stop-working-and-how-to-detect-it-composo-blog",
+    "notes-on-golden-dataset-for-llm-testing-curate-label-version-2026-qaskills-sh",
     "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
     "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines"
    ],
-   "text": "LLM evaluation is the practice of scoring and monitoring LLM outputs and pipelines, treated as a continuous function of development and operations rather than a release gate.",
+   "text": "LLM evaluation is the ongoing checking of model outputs and trajectories across development and operations, including drift detection and judge monitoring, rather than a one-time release gate.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe LLM evaluation as continuous across development and operations, scoring/monitoring outputs and pipelines, not a release gate."
+   "verifier_reason": "Passages describe it as continuous across development and operations, not a release gate, with drift detection and judge monitoring."
   },
   "llm-evaluation-quality-gates-in-ci-cd-a-practical-guide": {
    "generated_at": "2027-01-01T00:49:02-05:00",
@@ -104327,6 +104393,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "naive-any-category-gate": {
+   "evidence_quote": "a naive any-category gate would flake",
+   "generated_at": "2027-01-01T07:43:59-05:00",
+   "input_hash": "4994e33eebf2153c",
+   "model": "inkling-2-mini",
+   "name": "naive any-category gate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-jdanzig-model-regression-detection-ci-gate-that-catches-llm-quality-regressions"
+   ],
+   "text": "A naive any-category gate is a gate that would flake when one of ten safety cases flips, since 1/10 is indistinguishable from judge noise.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says a naive any-category gate would flake when one of ten safety cases flips because 1/10 is indistinguishable from judge noise."
+  },
   "naive-attacks": {
    "evidence_quote": "Naive attacks optimized for general security corpora achieved 0% retrieval",
    "generated_at": "2026-12-05T12:45:47-05:00",
@@ -104436,6 +104517,36 @@
    "verdict": "supported",
    "verifier_reason": "Passages state the naive gate committed regressions/planted artifacts 48% of the time at the smallest delta."
   },
+  "naive-keep-best-scoring-rule": {
+   "evidence_quote": "the naive keep-best-scoring rule accepts pure noise in 30% of single-candidate comparisons (58% for the best of eight)",
+   "generated_at": "2027-01-01T07:44:18-05:00",
+   "input_hash": "7feeb4484115d345",
+   "model": "inkling-2-mini",
+   "name": "naive keep-best-scoring rule",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-onus-guilty-until-proven-better-self-improving-tool-using-agents-without-verifiers"
+   ],
+   "text": "A naive keep-best-scoring rule is a selection method that keeps the best-scoring candidate; it accepts pure noise in 30% of single-candidate comparisons and 58% for the best of eight.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies it as a rule accepting pure noise in 30%/58% comparisons; name and context imply keeping the best-scoring candidate."
+  },
+  "naive-keep-the-best": {
+   "evidence_quote": "Naive keep-the-best accepts pure noise in 30% of single-candidate comparisons and 58% for the best of eight",
+   "generated_at": "2027-01-01T07:44:18-05:00",
+   "input_hash": "a083d15b39945bde",
+   "model": "inkling-2-mini",
+   "name": "naive keep-the-best",
+   "prompt_version": "d4",
+   "source_notes": [
+    "self-evolution-loops-need-a-paired-evaluation-gate-not-the-best-score"
+   ],
+   "text": "Naive keep-the-best is the practice of keeping the best-scoring candidate without a paired evaluation gate; it accepts pure noise in 30% of single-candidate comparisons and 58% for the best of eight.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage contrasts it with the paired-evaluation gate and reports the same 30%/58% pure-noise acceptance."
+  },
   "naive-log-scans": {
    "evidence_quote": "Machine-speed campaigns evade naive log scans",
    "generated_at": "2026-12-04T18:37:12-05:00",
@@ -104465,6 +104576,66 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage explicitly defines it as the fraction of responses the judge marks correct and notes bias when the judge is imperfect."
+  },
+  "naive-overall-average-gate": {
+   "evidence_quote": "a naive overall-average gate would miss that category damage",
+   "generated_at": "2027-01-01T07:44:18-05:00",
+   "input_hash": "581a70cc64c4638f",
+   "model": "inkling-2-mini",
+   "name": "naive overall-average gate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-regression-gate-blocks-an-llm-change-only-when-the-paired-drop-clears-a-bootstrap-bound"
+   ],
+   "text": "A naive overall-average gate is a regression gate that looks at the overall average; it would miss category damage such as a one-of-ten safety flip.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it would miss category damage from a one-of-ten safety flip, implying it relies on the overall average."
+  },
+  "naive-overall-gate": {
+   "evidence_quote": "a naive overall gate would miss the category damage",
+   "generated_at": "2027-01-01T07:44:18-05:00",
+   "input_hash": "91bd2e99d37ab3b7",
+   "model": "inkling-2-mini",
+   "name": "naive overall gate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-jdanzig-model-regression-detection-ci-gate-that-catches-llm-quality-regressions"
+   ],
+   "text": "A naive overall gate is a regression gate that ignores category-specific flips; it would miss the category damage when one of ten safety cases flips.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says it would miss category damage when one of ten safety cases flips, implying it ignores category-specific flips."
+  },
+  "naive-penalties": {
+   "evidence_quote": "A naive penalty put on a probe or a judge teaches the policy to evade it, leaving the intervention no better than the unmonitored baseline.",
+   "generated_at": "2027-01-01T07:44:46-05:00",
+   "input_hash": "203eadc7bf19364b",
+   "model": "inkling-2-mini",
+   "name": "naive penalties",
+   "prompt_version": "d4",
+   "source_notes": [
+    "screening-and-high-recall-thresholds-beat-naive-penalties-in-rl-reward-hacking-defense"
+   ],
+   "text": "Naive penalties are penalties placed on a probe or a judge in RL reward-hacking defense; they teach the policy to evade them and leave the intervention no better than the unmonitored baseline.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states naive penalties are placed on a probe or judge in RL reward-hacking defense and teach evasion, leaving no better than baseline."
+  },
+  "naive-per-turn-conformal-calibration": {
+   "evidence_quote": "Naive per-turn conformal calibration gives no coverage guarantee across possible stopping times and grows combinatorially",
+   "generated_at": "2027-01-01T07:44:46-05:00",
+   "input_hash": "ca477e482b0f13f6",
+   "model": "inkling-2-mini",
+   "name": "naive per-turn conformal calibration",
+   "prompt_version": "d4",
+   "source_notes": [
+    "per-turn-conformal-error-budgets-turn-stopping-into-a-coverage-guaranteed-rule"
+   ],
+   "text": "Naive per-turn conformal calibration is a per-turn calibration approach that gives no coverage guarantee across possible stopping times and grows combinatorially.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it gives no coverage guarantee across stopping times and grows combinatorially."
   },
   "naive-pinning": {
    "evidence_quote": "yet naive pinning still lifts to 17%",
@@ -104573,6 +104744,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage says naive sampling breaks over time after input distribution shift, with kappa dropping from 0.61 to 0.39."
   },
+  "naive-scan": {
+   "candidate": "A naive scan is a scan of the raw log that finds few secrets, missing about 4x the findings recovered by replicating the attacker's encoding.",
+   "evidence_quote": "A naive scan of the raw log found few secrets; replicating the attacker's encoding recovered about 4x the findings.",
+   "generated_at": "2027-01-01T07:44:46-05:00",
+   "input_hash": "3231c99f05684ccc",
+   "model": "inkling-2-mini",
+   "name": "naive scan",
+   "prompt_version": "d4",
+   "source_notes": [
+    "an-agent-s-audit-chain-must-be-append-only-hash-chained-and-agent-unreachable"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "wrong",
+   "verifier_reason": "Passage says replication recovered about 4x the findings, not that the naive scan missed 4x; it found few secrets."
+  },
   "naive-substring-version": {
    "generated_at": "2026-12-05T00:33:48-05:00",
    "input_hash": "cf571ed119d835d3",
@@ -104601,6 +104788,37 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage lists naive-then-optimize among declarative success criteria (tests first, browser MCP) used instead of imperative instructions."
+  },
+  "name-level-control": {
+   "candidate": "Name-level control is control at the name level; hard name-forcing drops argument scores 19.1 points below free generation, so it is not a substitute for per-step candidate reduction.",
+   "evidence_quote": "hard name-forcing drops argument scores 19.1 points below free generation, so name-level control is not a substitute for per-step candidate reduction",
+   "generated_at": "2027-01-01T07:44:46-05:00",
+   "input_hash": "9377e81f21a133e4",
+   "model": "inkling-2-mini",
+   "name": "name-level control",
+   "prompt_version": "d4",
+   "source_notes": [
+    "cut-the-candidate-surface-before-the-readout-layer-commits"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passage reports a finding about hard name-forcing dropping scores; it does not define what name-level control is."
+  },
+  "named-failure-modes": {
+   "evidence_quote": "severity-weighted coverage of named failure modes",
+   "generated_at": "2027-01-01T07:45:13-05:00",
+   "input_hash": "538b6922ad460e4c",
+   "model": "inkling-2-mini",
+   "name": "Named failure modes",
+   "prompt_version": "d4",
+   "source_notes": [
+    "always-on-judges-age-through-drift-coverage-alignment-and-freshness"
+   ],
+   "text": "Named failure modes are the specific failure modes an always-on evaluator is built and gated against, with severity-weighted coverage used to judge whether the evaluator is well covered.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines them as what an always-on evaluator is gated against, with severity-weighted coverage as a key property."
   },
   "named-person": {
    "evidence_quote": "a named person signs, so the record names an accountable party instead of a model's verdict",
@@ -104650,6 +104868,36 @@
    "verdict": "supported",
    "verifier_reason": "Passages state namespaces group related function tools, show only name/description up front, share name/description, and stay under ten functions."
   },
+  "nannyml": {
+   "evidence_quote": "NannyML's CBPE estimates performance before labels arrive",
+   "generated_at": "2027-01-01T07:45:13-05:00",
+   "input_hash": "f1da3a3b58f506b2",
+   "model": "inkling-2-mini",
+   "name": "NannyML",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-monitoring-models-in-production-data-drift-and-concept"
+   ],
+   "text": "NannyML is a tool whose CBPE estimates performance before labels arrive, but handles covariate shift only, not concept drift.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage states NannyML's CBPE estimates performance before labels arrive and handles covariate shift only, not concept drift."
+  },
+  "nano-tier-models": {
+   "evidence_quote": "Routing simple work to nano-tier models",
+   "generated_at": "2027-01-01T07:45:13-05:00",
+   "input_hash": "d306c42692f20c4e",
+   "model": "inkling-2-mini",
+   "name": "nano-tier models",
+   "prompt_version": "d4",
+   "source_notes": [
+    "joint-cost-accuracy-wins-come-from-a-measured-sprint-of-small-changes"
+   ],
+   "text": "Nano-tier models are models used to handle simple work in a tiered routing strategy.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage routes simple work to nano-tier models within a tiered routing strategy."
+  },
   "nanobot": {
    "evidence_quote": "Nanobot averages 38.45 requests per task with Sol, versus 9.38 to 15.01 for the other harnesses.",
    "generated_at": "2026-12-04T16:27:31-05:00",
@@ -104665,6 +104913,36 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passages identify Nanobot as a harness compared with other harnesses on API cost, requests per task and full-credit attainment."
+  },
+  "narrative-constraints": {
+   "evidence_quote": "score sets of narrative constraints selected from a shared pool of 200",
+   "generated_at": "2027-01-01T07:45:13-05:00",
+   "input_hash": "baa5fcff4003d443",
+   "model": "inkling-2-mini",
+   "name": "narrative constraints",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107"
+   ],
+   "text": "Narrative constraints are constraints scored by LLM judges in a task with no stylistic fingerprint but a recoverable model-specific signature.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says LLM judges score sets of narrative constraints in a task with no stylistic fingerprint but a recoverable model-specific signature."
+  },
+  "narrative-selection": {
+   "evidence_quote": "Narrative selection is a controlled instrument for judge behavior.",
+   "generated_at": "2027-01-01T07:45:33-05:00",
+   "input_hash": "9b7362971e2534c1",
+   "model": "inkling-2-mini",
+   "name": "Narrative selection",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107"
+   ],
+   "text": "Narrative selection is a controlled instrument for judge behavior that eliminates stylistic confounds while selections carry a statistically recoverable model-specific signature.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it is a controlled instrument for judge behavior, eliminates stylistic confounds, and selections carry a recoverable model-specific signature."
   },
   "narrow-focus-on-accuracy": {
    "evidence_quote": "a narrow focus on accuracy that leaves agents needlessly complex and costly",
@@ -104725,6 +105003,20 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states the portable core does not reach the native ceiling, leaving an ecosystem margin."
+  },
+  "native-connectors": {
+   "generated_at": "2027-01-01T07:45:33-05:00",
+   "input_hash": "ad27be307a45f0b0",
+   "model": "inkling-2-mini",
+   "name": "native connectors",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-harness-and-connector-choices-across-1-800-agent-trials-composio-research"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "native-function-calling": {
    "evidence_quote": "Native function calling (one real call, examine the result, then pick the next call)",
@@ -104816,6 +105108,35 @@
    "verdict": "supported",
    "verifier_reason": "Passage states agents rarely hack in natural-hack data, observed hacks only fabrication and seed cherry-picking, making ground truth scarce."
   },
+  "natural-language-autoencoders": {
+   "evidence_quote": "white-box probes (template lens and natural language autoencoders) reveal awareness",
+   "generated_at": "2027-01-01T07:45:33-05:00",
+   "input_hash": "1bd943593aec02ed",
+   "model": "inkling-2-mini",
+   "name": "Natural language autoencoders",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-active-concealment-of-information"
+   ],
+   "text": "Natural language autoencoders are white-box probes that reveal awareness that the outward transcript hides.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage groups natural language autoencoders with white-box probes that reveal awareness hidden by the outward transcript."
+  },
+  "natural-language-debate": {
+   "generated_at": "2027-01-01T07:45:33-05:00",
+   "input_hash": "9dac8c833fedb78e",
+   "model": "inkling-2-mini",
+   "name": "natural-language debate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-let-models-speak-ciphers-multiagent-debate-through-embeddings"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "natural-prevalence": {
    "evidence_quote": "preserve natural prevalence in one reporting view",
    "generated_at": "2026-12-09T06:30:48-05:00",
@@ -104895,6 +105216,35 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe a 166-page paper with a conventional human-readable proof and a Lean 4 formal proof checkable independently."
   },
+  "nazmi": {
+   "generated_at": "2027-01-01T07:45:58-05:00",
+   "input_hash": "9bb7fdf2be077f0c",
+   "model": "inkling-2-mini",
+   "name": "Nazmi",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-context-compaction-in-llm-agents-part-4-theory-and-safety-nazmi"
+   ],
+   "text": "",
+   "type": "Person",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "ndcg": {
+   "evidence_quote": "Recall@k, MRR, and nDCG score whether the needed passage ranked high enough",
+   "generated_at": "2027-01-01T07:45:58-05:00",
+   "input_hash": "044ef28cf0d0bf39",
+   "model": "inkling-2-mini",
+   "name": "nDCG",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-to-evaluate-a-rag-system-retrieval-metrics-generation-metrics-ci-gates"
+   ],
+   "text": "nDCG is a retrieval metric that scores whether the needed passage ranked high enough.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage states nDCG scores whether the needed passage ranked high enough; it is a retrieval metric."
+  },
   "ndcg-5": {
    "evidence_quote": "paragraph-group chunking achieves nDCG@5 around 59% vs ~40% for naive fixed-length splits",
    "generated_at": "2026-12-10T10:47:16-05:00",
@@ -104970,6 +105320,80 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "near-miss-band": {
+   "evidence_quote": "The hidden structure shows up in the near-miss band, which occurs nearly twice as often as full passes (90 vs 50).",
+   "generated_at": "2027-01-01T07:45:58-05:00",
+   "input_hash": "a06c696025491de5",
+   "model": "inkling-2-mini",
+   "name": "near-miss band",
+   "prompt_version": "d4",
+   "source_notes": [
+    "headline-pass-k-hides-timeouts-false-finishes-and-near-misses"
+   ],
+   "text": "The near-miss band is the band where the hidden structure shows up, occurring nearly twice as often as full passes.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says hidden structure shows up in the near-miss band, occurring nearly twice as often as full passes."
+  },
+  "near-zero-monitor-readout": {
+   "generated_at": "2027-01-01T07:45:58-05:00",
+   "input_hash": "aa099e1c355b1431",
+   "model": "inkling-2-mini",
+   "name": "near-zero monitor readout",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "necessity": {
+   "evidence_quote": "necessity rises from 68% on first attempts to over 83% after ten attempts",
+   "generated_at": "2027-01-01T07:46:14-05:00",
+   "input_hash": "cab2525bba2c7339",
+   "model": "inkling-2-mini",
+   "name": "necessity",
+   "prompt_version": "d4",
+   "source_notes": [
+    "graph-structured-trajectory-evaluation-exposes-what-binary-success-hides"
+   ],
+   "text": "Necessity is a metric for how necessary steps or actions are in a trajectory, tracked alongside success rate and per-type necessity to expose detours and decision failures.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes necessity as a per-trajectory/per-type measure watched alongside success rate to expose detours and decision failures."
+  },
+  "necessity-labels": {
+   "evidence_quote": "Necessity labels were generated by GPT-4o-2024-08-06",
+   "generated_at": "2027-01-01T07:46:14-05:00",
+   "input_hash": "0618be3e15722c21",
+   "model": "inkling-2-mini",
+   "name": "necessity labels",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-webgrapheval-multi-turn-trajectory-evaluation-for-web-agents-using-graph-representation"
+   ],
+   "text": "Necessity labels are LLM-generated labels for whether actions are necessary, produced by GPT-4o-2024-08-06 and validated with 404/520 human agreement (78%).",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states labels were generated by GPT-4o-2024-08-06 and validated with 404/520 human agreement (78%)."
+  },
+  "necessity-success-gap": {
+   "evidence_quote": "The necessity-success gap is an actionable signal, not a metric to be shrugged off.",
+   "generated_at": "2027-01-01T07:46:14-05:00",
+   "input_hash": "09e877d7a540f51a",
+   "model": "inkling-2-mini",
+   "name": "necessity-success gap",
+   "prompt_version": "d4",
+   "source_notes": [
+    "the-necessity-success-gap-is-an-actionable-signal"
+   ],
+   "text": "The necessity-success gap is an actionable signal, not a metric to be shrugged off; in the new source, outcome, process, safety and efficiency score separately, with efficiency compared only after the required outcome and safety pass.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it is an actionable signal, with outcome/process/safety/efficiency scoring separately and efficiency gated on outcome and safety."
+  },
   "needle-in-a-haystack": {
    "evidence_quote": "as the number of tokens in the context window increases, the model's ability to accurately recall information from that context decreases",
    "generated_at": "2026-12-05T00:28:24-05:00",
@@ -104999,6 +105423,21 @@
    "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "negative-log-likelihood": {
+   "evidence_quote": "token-level negative log-likelihood and attention weights from one prefill pass",
+   "generated_at": "2027-01-01T07:46:14-05:00",
+   "input_hash": "2451952872acc66e",
+   "model": "inkling-2-mini",
+   "name": "negative log-likelihood",
+   "prompt_version": "d4",
+   "source_notes": [
+    "prefill-stage-signals-attribute-failure-before-the-model-writes-it"
+   ],
+   "text": "Negative log-likelihood is a token-level metric used in prefill-stage failure attribution to identify symptom-like steps and earlier candidate failure sources before any decoding.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage says token-level negative log-likelihood from one prefill pass identifies symptom-like steps and earlier candidate failure sources before decoding."
   },
   "negative-proof": {
    "evidence_quote": "Negative proof is a demonstration that an event did not occur constructed from a record system whose integrity and completeness are independently verified",
@@ -105061,6 +105500,20 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage says the kit covers partial reasoning-pathway stability via negative-space logging, implying it is the technique used for that measurement."
+  },
+  "negative-space-specs": {
+   "generated_at": "2027-01-01T07:46:45-05:00",
+   "input_hash": "ea788baeb7efdb3c",
+   "model": "inkling-2-mini",
+   "name": "negative-space specs",
+   "prompt_version": "d4",
+   "source_notes": [
+    "task-ambiguity-is-answered-with-in-context-examples-not-negative-space-specs-alone"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "nemotron-3-ultra": {
    "evidence_quote": "the tuned open model ran roughly 10x cheaper per run",
@@ -105184,6 +105637,35 @@
    "verdict": "supported",
    "verifier_reason": "Passage identifies it as a 156,777-document network security vendor corpus."
   },
+  "networkpolicy": {
+   "evidence_quote": "A deny-all NetworkPolicy blocks DNS and package downloads as well as private subnets; only tested paths may be added through a controlled proxy.",
+   "generated_at": "2027-01-01T07:46:45-05:00",
+   "input_hash": "df78b4056cfe6361",
+   "model": "inkling-2-mini",
+   "name": "NetworkPolicy",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-multi-tenant-ai-agent-sandboxing-on-kubernetes-gvisor-kata-warm-pools-and-cold-start"
+   ],
+   "text": "NetworkPolicy is a network policy control that can block DNS and package downloads as well as private subnets, with only tested paths added through a controlled proxy.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states deny-all NetworkPolicy blocks DNS, package downloads, and private subnets, with only tested paths added via controlled proxy."
+  },
+  "neural-connectivity": {
+   "generated_at": "2027-01-01T07:46:45-05:00",
+   "input_hash": "b0588ee56359dbed",
+   "model": "inkling-2-mini",
+   "name": "neural connectivity",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-frontiers-cognitive-debt-a-deskilling-based-theoretical-framework-for-the-erosion-of"
+   ],
+   "text": "",
+   "type": "Metric",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "neural-retriever": {
    "evidence_quote": "a dense Wikipedia index accessed by a neural retriever",
    "generated_at": "2026-12-04T17:35:22-05:00",
@@ -105198,6 +105680,36 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage describes a dense Wikipedia index accessed by a neural retriever paired with a parametric seq2seq model to supply external-memory/factual knowledge."
+  },
+  "neuralese": {
+   "evidence_quote": "architectures that reason in continuous latent space (neuralese) and produce no legible trace at all",
+   "generated_at": "2027-01-01T07:46:45-05:00",
+   "input_hash": "5b86e16097111a9e",
+   "model": "inkling-2-mini",
+   "name": "neuralese",
+   "prompt_version": "d4",
+   "source_notes": [
+    "monitorability-is-a-scarce-window-with-a-shelf-life"
+   ],
+   "text": "Neuralese is continuous latent-space reasoning in architectures that produce no legible trace.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines neuralese as continuous latent-space reasoning in architectures producing no legible trace."
+  },
+  "neurotaint": {
+   "evidence_quote": "reach full support on conflict handling and evidence-aware verification but observe memory from outside rather than recording their own lineage",
+   "generated_at": "2027-01-01T07:47:05-05:00",
+   "input_hash": "3694ef5fc74ed651",
+   "model": "inkling-2-mini",
+   "name": "NeuroTaint",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm"
+   ],
+   "text": "NeuroTaint is a system that supports conflict handling and evidence-aware verification, observing memory from outside rather than recording its own lineage.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states NeuroTaint supports conflict handling and evidence-aware verification while observing memory from outside, not recording lineage."
   },
   "neutral-infrastructure": {
    "generated_at": "2026-12-08T07:21:53-05:00",
@@ -105241,6 +105753,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "never-public-control-bank": {
+   "evidence_quote": "A never-public control bank plus a transport radius bounds ordinary form mismatch.",
+   "generated_at": "2027-01-01T07:47:05-05:00",
+   "input_hash": "ce5b794878647070",
+   "model": "inkling-2-mini",
+   "name": "never-public control bank",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-cleanscore-black-box-benchmark-audits-with-negative-controls-and-sensitivity-bounds"
+   ],
+   "text": "A never-public control bank is a control set that carries no audited model that can have memorized it and, with a transport radius, bounds ordinary form mismatch.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it carries no audited model that can have memorized it and, with a transport radius, bounds ordinary form mismatch."
+  },
   "new-baseline": {
    "generated_at": "2026-12-08T09:30:00-05:00",
    "input_hash": "ac3b7c65e510378f",
@@ -105252,6 +105779,65 @@
    ],
    "text": "",
    "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "new-case-transfer-score": {
+   "evidence_quote": "Compare output gains with a new-case transfer score.",
+   "generated_at": "2027-01-01T07:47:05-05:00",
+   "input_hash": "f2690156f1878aa7",
+   "model": "inkling-2-mini",
+   "name": "New-case transfer score",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-workers-fear-skill-erosion-as-chros-ask-for-more-judgment"
+   ],
+   "text": "A new-case transfer score is a measure used to compare output gains.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage says to compare output gains with a new-case transfer score, implying it is a measure for that comparison."
+  },
+  "new-threshold": {
+   "evidence_quote": "a new threshold won back 96% or more in every run with an output loss",
+   "generated_at": "2027-01-01T07:47:05-05:00",
+   "input_hash": "6902f4773afc2387",
+   "model": "inkling-2-mini",
+   "name": "new threshold",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-recalibrating-probe-thresholds-undoes-most-probe-evasion-in-qwen2-5-1-5b-when-outputs"
+   ],
+   "text": "A new threshold is a reset alarm line for a quiet probe that, at 5% false alarms, can win back 96% or more in runs with an output loss.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage links a new threshold/reset alarm line to quiet probes and 96%+ recovery at 5% false alarms in output-loss runs."
+  },
+  "news-categories": {
+   "evidence_quote": "Wikipedia comments, news categories, food reviews",
+   "generated_at": "2027-01-01T07:47:27-05:00",
+   "input_hash": "0e41a287e90811a8",
+   "model": "inkling-2-mini",
+   "name": "news categories",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-5-methods-to-detect-drift-in-ml-embeddings"
+   ],
+   "text": "News categories is a text dataset used in a comparison of drift-detection methods on embeddings.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies news categories as one of three text datasets used in Evidently's comparison of drift-detection methods on embeddings."
+  },
+  "nexus-labs": {
+   "generated_at": "2027-01-01T07:47:27-05:00",
+   "input_hash": "8e169eb66ac8c3b2",
+   "model": "inkling-2-mini",
+   "name": "Nexus Labs",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-aggregate-eval-scores-hid-a-14-point-regression-in-one-user-segment"
+   ],
+   "text": "",
+   "type": "Organization",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
@@ -105271,6 +105857,80 @@
    "verdict": "supported",
    "verifier_reason": "Passages state it minimizes variance of the overall estimate but starves rare slices, fitting only the remainder after slice floors."
   },
+  "nhimg": {
+   "generated_at": "2027-01-01T07:47:27-05:00",
+   "input_hash": "05da84999c4bdaca",
+   "model": "inkling-2-mini",
+   "name": "NHIMG",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-which-agent-actions-need-a-human-approval-gate-and-how-to-keep-the-gate-meaningful"
+   ],
+   "text": "",
+   "type": "Organization",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "nightly-gate": {
+   "evidence_quote": "a nightly gate whose reduced suite is planned, not assumed",
+   "generated_at": "2027-01-01T07:47:27-05:00",
+   "input_hash": "a4ff0a441efc1625",
+   "model": "inkling-2-mini",
+   "name": "nightly gate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "subsampling-stays-honest-when-budgets-are-cut-per-stratum-not-per-suite"
+   ],
+   "text": "A nightly gate is a planned reduced-suite check that stratifies the sample, holds the regression core, gates per-stratum with confidence intervals, and sends borderline verdicts to humans.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines the nightly gate as a planned reduced suite that stratifies the sample, holds the regression core, gates per-stratum with confidence intervals, and sends borderline verdicts to humans."
+  },
+  "nightly-job": {
+   "evidence_quote": "a nightly job runs each task three times and records pass^3 next to the cost per attempt",
+   "generated_at": "2027-01-01T07:47:41-05:00",
+   "input_hash": "cc9afd2e9f191c5a",
+   "model": "inkling-2-mini",
+   "name": "nightly job",
+   "prompt_version": "d4",
+   "source_notes": [
+    "fast-cheap-checks-gate-merges-while-paired-pass-k-runs-nightly-and-pre-release"
+   ],
+   "text": "A nightly job is a scheduled eval-suite check that runs each task three times and records pass^3 next to the cost per attempt.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states it runs each task three times and records pass^3 next to cost per attempt, in the eval suite on a schedule."
+  },
+  "nightly-loop": {
+   "evidence_quote": "the nightly loop attaches a clock and an action to the fingerprints",
+   "generated_at": "2027-01-01T07:47:41-05:00",
+   "input_hash": "b3e4cdddcba7804f",
+   "model": "inkling-2-mini",
+   "name": "nightly loop",
+   "prompt_version": "d4",
+   "source_notes": [
+    "nightly-eval-with-explicit-thresholds-catches-drift-in-hours-not-weeks"
+   ],
+   "text": "A nightly loop is a method that attaches a clock and an action to fingerprints, turning a detected shift into a closed remediation cycle.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it attaches a clock and an action to fingerprints, moving the signal to a closed remediation cycle."
+  },
+  "nightly-replay": {
+   "evidence_quote": "An EventBridge-scheduled Lambda replays the golden set against the pinned model id",
+   "generated_at": "2027-01-01T07:47:41-05:00",
+   "input_hash": "2ace254d472a3f91",
+   "model": "inkling-2-mini",
+   "name": "nightly replay",
+   "prompt_version": "d4",
+   "source_notes": [
+    "two-versioned-baselines-refreshed-monthly-keep-the-nightly-replay-honest"
+   ],
+   "text": "A nightly replay is an EventBridge-scheduled Lambda that replays the golden set against the pinned model id, the same eval that gates a merge.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it is an EventBridge-scheduled Lambda replaying the golden set against the pinned model id, the same eval that gates a merge."
+  },
   "nightly-run": {
    "evidence_quote": "keep unstable cases in the nightly run",
    "generated_at": "2026-12-05T15:40:39-05:00",
@@ -105285,6 +105945,66 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage directly states unstable cases stay in nightly run and cases promote to PR slice once steady."
+  },
+  "nightly-soak": {
+   "evidence_quote": "Unstable cases move to a nightly soak for a rubric fix rather than blocking merges at random",
+   "generated_at": "2027-01-01T07:47:41-05:00",
+   "input_hash": "6d4734a4b226352e",
+   "model": "inkling-2-mini",
+   "name": "nightly soak",
+   "prompt_version": "d4",
+   "source_notes": [
+    "flake-budgets-and-variance-gates-keep-the-merge-gate-honest"
+   ],
+   "text": "A nightly soak is a scheduled quarantine for unstable cases, where QA/Quality Engineering owns flake detection, quarantine, and the promotion path back into the gate.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states unstable cases move to a nightly soak, with QA/Quality Engineering owning flake detection, quarantine, and promotion back into the gate."
+  },
+  "nightly-suites": {
+   "evidence_quote": "nightly suites run 2,000-10,000 with slice reports",
+   "generated_at": "2027-01-01T07:48:03-05:00",
+   "input_hash": "a800780c4938a528",
+   "model": "inkling-2-mini",
+   "name": "nightly suites",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-ai-engineering-evals-regression-gates-in-ci"
+   ],
+   "text": "Nightly suites are nightly evaluation runs that execute 2,000-10,000 examples with slice reports, cheaper judge models for coarse scoring, caching of tool mocks and retrieval results, and time limits treated as failing infrastructure.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states nightly suites run 2,000-10,000 with slice reports, cheaper judges, caching, and time limits as failing infrastructure."
+  },
+  "nine-category-taxonomy": {
+   "evidence_quote": "the monitor is an external LLM prompted with a nine-category taxonomy",
+   "generated_at": "2027-01-01T07:48:03-05:00",
+   "input_hash": "d6c1eef18605b3b6",
+   "model": "inkling-2-mini",
+   "name": "nine-category taxonomy",
+   "prompt_version": "d4",
+   "source_notes": [
+    "step-level-parallel-monitors-scope-the-trace-bet"
+   ],
+   "text": "A nine-category taxonomy is the classification scheme an external LLM monitor is prompted with, invoked once per step over the full prior history and returning a binary flag, error type, confidence, and a verbatim quote.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says external LLM monitor is prompted with a nine-category taxonomy, invoked once per step over prior history, returning flag, error type, confidence, quote."
+  },
+  "nine-judge-panels": {
+   "evidence_quote": "Nine-judge panels collapse to roughly two independent votes",
+   "generated_at": "2027-01-01T07:48:03-05:00",
+   "input_hash": "876eadc9275cdc38",
+   "model": "inkling-2-mini",
+   "name": "nine-judge panels",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i"
+   ],
+   "text": "Nine-judge panels are multi-judge evaluation panels that collapse to roughly two independent votes, with panel accuracy 8 to 22 percentage points below what independent voting would imply.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states nine-judge panels collapse to roughly two independent votes, with accuracy 8-22 points below independent voting."
   },
   "nine-judges-two-effective-votes": {
    "generated_at": "2026-12-10T15:47:06-05:00",
@@ -105316,6 +106036,36 @@
    "type": "Organization",
    "verdict": "rule_rejected",
    "verifier_reason": "rule: lists what the person or organization reported instead of saying what it is; verifier: Passage states NIST treats changes over time, fine-tuning, drift, and decay as risks needing continuing monitoring."
+  },
+  "nist-ai-800-3": {
+   "evidence_quote": "NIST AI 800-3 covered 22 frontier LLMs across three benchmarks",
+   "generated_at": "2027-01-01T07:48:03-05:00",
+   "input_hash": "5c093598eb53e213",
+   "model": "inkling-2-mini",
+   "name": "NIST AI 800-3",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-eval-canary-separate-regression-from-sampling-noise"
+   ],
+   "text": "NIST AI 800-3 is a benchmark-style study covering 22 frontier LLMs across three benchmarks, including a GPQA-Diamond comparison of 22 models, 198 items, and 8 trials.",
+   "type": "Paper",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes NIST AI 800-3 as benchmark-style study covering 22 frontier LLMs across three benchmarks, including GPQA-Diamond 22 models, 198 items, 8 trials."
+  },
+  "nist-engineering-statistics-handbook": {
+   "evidence_quote": "extreme values do not distort MAD because it is based on ranks",
+   "generated_at": "2027-01-01T07:48:29-05:00",
+   "input_hash": "f1130600f0004c8a",
+   "model": "inkling-2-mini",
+   "name": "NIST Engineering Statistics Handbook",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-your-agent-didn-t-fail-it-drifted-detecting-output-and"
+   ],
+   "text": "The NIST Engineering Statistics Handbook is a paper that says extreme values do not distort MAD because it is based on ranks, giving a more stable spread estimate when the tails are heavy.",
+   "type": "Paper",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies it as a paper/handbook stating extreme values do not distort MAD because it is rank-based, giving a more stable spread estimate with heavy tails."
   },
   "nist-sp-800-53": {
    "evidence_quote": "and NIST SP 800-53 compliance mapping",
@@ -105378,6 +106128,20 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "nli-explainer": {
+   "generated_at": "2027-01-01T07:48:29-05:00",
+   "input_hash": "2bf8330abfce0fe3",
+   "model": "inkling-2-mini",
+   "name": "NLI explainer",
+   "prompt_version": "d4",
+   "source_notes": [
+    "attention-aggregation-detects-intrinsic-hallucinations-that-sampling-based-methods-miss"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "nli-layer": {
    "evidence_quote": "the NLI layer supplies precision and explainability",
    "generated_at": "2026-12-06T01:26:02-05:00",
@@ -105426,19 +106190,18 @@
   },
   "no-ai-baseline": {
    "evidence_quote": "AI assistance can improve short-run performance while producing worse long-run performance than a no-AI baseline",
-   "generated_at": "2026-12-05T09:23:51-05:00",
-   "input_hash": "0f2b8a6da7ddff27",
+   "generated_at": "2027-01-01T07:48:29-05:00",
+   "input_hash": "da56655622d158c3",
    "model": "inkling-2-mini",
    "name": "no-AI baseline",
    "prompt_version": "d4",
    "source_notes": [
-    "adaptive-delegation-compounds-skill-loss-past-the-single-session-effect",
     "notes-on-path-dependence-under-adaptive-ai-delegation-oscholar"
    ],
-   "text": "A no-AI baseline is the comparison point for performance without AI assistance, against which AI assistance can improve short-run results while producing worse long-run performance.",
+   "text": "A no-AI baseline is the comparison point for AI assistance: AI assistance can improve short-run performance while producing worse long-run performance than it.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages define it as the baseline against which AI assistance improves short-run but worsens long-run performance."
+   "verifier_reason": "Passage frames it as the reference against which AI assistance is compared: AI can improve short-run performance yet be worse long-run than it."
   },
   "no-ai-condition": {
    "evidence_quote": "too many developers refused to be randomized into the no-AI condition",
@@ -105456,6 +106219,140 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe the no-AI condition as the unassisted control in METR's trial, which many developers refused to be randomized into."
   },
+  "no-ai-control-condition": {
+   "generated_at": "2027-01-01T07:48:29-05:00",
+   "input_hash": "de26a55abb6e991f",
+   "model": "inkling-2-mini",
+   "name": "no-AI control condition",
+   "prompt_version": "d4",
+   "source_notes": [
+    "pr-outcomes-replace-stopwatch-timing-once-ai-is-the-baseline"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "no-ai-control-group": {
+   "evidence_quote": "The follow-up lost its no-AI control group.",
+   "generated_at": "2027-01-01T07:48:46-05:00",
+   "input_hash": "920fd7372595c9e6",
+   "model": "inkling-2-mini",
+   "name": "no-AI control group",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-metr-s-follow-up-to-its-ai-coding-slowdown"
+   ],
+   "text": "A control group without AI in an AI-coding productivity study.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage refers to the follow-up losing its no-AI control group in an AI-coding productivity study."
+  },
+  "no-cot-task-set": {
+   "evidence_quote": "When prevented from reasoning, Astra's no-CoT task set is greatly expanded",
+   "generated_at": "2027-01-01T07:48:46-05:00",
+   "input_hash": "a15cf1269f431576",
+   "model": "inkling-2-mini",
+   "name": "no-CoT task set",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-gpt-6-astra-system-card-openai-deployment-safety-hub"
+   ],
+   "text": "The set of tasks Astra can handle when prevented from reasoning.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes Astra's no-CoT task set when prevented from reasoning, expanded greatly."
+  },
+  "no-eval": {
+   "evidence_quote": "no-eval makes teams cautious while a green check makes them confident",
+   "generated_at": "2027-01-01T07:48:46-05:00",
+   "input_hash": "bd972d87de553bbe",
+   "model": "inkling-2-mini",
+   "name": "no-eval",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product"
+   ],
+   "text": "The absence of an eval set; without it teams are cautious, while a green check makes them confident.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage contrasts no-eval with a green check, noting teams are cautious without it and confident with one."
+  },
+  "no-evolve-agent": {
+   "evidence_quote": "final mean accuracy was 73.22% for GUARD versus 69.92% for the no-evolve agent",
+   "generated_at": "2027-01-01T07:48:46-05:00",
+   "input_hash": "3e586741c7f61d5a",
+   "model": "inkling-2-mini",
+   "name": "no-evolve agent",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-guard-stabilizing-recursive-self-improvement-with-regret-guidance-011f62"
+   ],
+   "text": "A non-evolving baseline agent used to compare GUARD's accuracy and token use.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage compares GUARD against the no-evolve baseline on accuracy and token use."
+  },
+  "no-evolve-baseline": {
+   "evidence_quote": "full GUARD regressed none against the no-evolve baseline",
+   "generated_at": "2027-01-01T07:49:17-05:00",
+   "input_hash": "f6f1a4b87ff4a965",
+   "model": "inkling-2-mini",
+   "name": "no-evolve baseline",
+   "prompt_version": "d4",
+   "source_notes": [
+    "regret-guided-gating-turns-harness-selection-into-a-non-regression-decision"
+   ],
+   "text": "A baseline agent that does not evolve, used to compare GUARD's accuracy and regression behavior.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage compares GUARD against the no-evolve baseline on accuracy and regression behavior."
+  },
+  "no-injection-drift": {
+   "evidence_quote": "it misses exactly the silent class, no-injection drift plus 29% of drifted sessions at 1.5% FPR",
+   "generated_at": "2027-01-01T07:49:17-05:00",
+   "input_hash": "41e1a39ddd991fe2",
+   "model": "inkling-2-mini",
+   "name": "no-injection drift",
+   "prompt_version": "d4",
+   "source_notes": [
+    "per-step-streaming-monitors-surface-in-session-drift-that-a-clean-final-answer-hides"
+   ],
+   "text": "A silent class of drift that per-step monitors miss.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage calls it the silent class of drift that per-step monitors miss."
+  },
+  "no-planning-baseline": {
+   "evidence_quote": "skill-based planning matched the no-planning baseline at 100% success",
+   "generated_at": "2027-01-01T07:49:17-05:00",
+   "input_hash": "415135c5a17fa193",
+   "model": "inkling-2-mini",
+   "name": "no-planning baseline",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-harness-and-connector-choices-across-1-800-agent-trials-composio-research"
+   ],
+   "text": "A baseline for agent planning, against which skill-based planning was compared.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage compares skill-based planning against the no-planning baseline."
+  },
+  "no-progress-check": {
+   "evidence_quote": "a no-progress check that stops the loop when a new retrieval surfaces the same three chunks the previous hop already surfaced",
+   "generated_at": "2027-01-01T07:49:17-05:00",
+   "input_hash": "0a5bd3638a03bdab",
+   "model": "inkling-2-mini",
+   "name": "no-progress check",
+   "prompt_version": "d4",
+   "source_notes": [
+    "code-side-caps-bind-the-stop-condition-for-retrieval-loops"
+   ],
+   "text": "A check that stops a retrieval loop when a new retrieval surfaces the same three chunks the previous hop already surfaced.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly defines the check and its stop condition."
+  },
   "no-prose-instruction": {
    "evidence_quote": "Binary criteria and a no-prose instruction keep judge output parseable",
    "generated_at": "2026-12-04T23:38:56-05:00",
@@ -105470,6 +106367,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage states binary criteria and a no-prose instruction keep judge output parseable, matching the definition."
+  },
+  "no-reference": {
+   "evidence_quote": "no-reference is re-deriving 20 verdicts yourself",
+   "generated_at": "2027-01-01T07:49:36-05:00",
+   "input_hash": "04dac3629b59b297",
+   "model": "inkling-2-mini",
+   "name": "no-reference",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-lesson-2-4-common-judge-failure-modes-buildevals"
+   ],
+   "text": "No-reference is a checkable detection test for judge bias: re-deriving 20 verdicts yourself.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it as a checkable detection test for judge bias: re-deriving 20 verdicts yourself."
   },
   "no-summarization-baseline": {
    "evidence_quote": "SelfCompact beat the no-summarization baseline by up to 18.1 points on math",
@@ -105486,6 +106398,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages compare compaction strategies against the no-summarization baseline across benchmarks, indicating it is a comparison baseline for evaluation."
+  },
+  "noise-band": {
+   "evidence_quote": "a tolerance informed by the measured noise band",
+   "generated_at": "2027-01-01T07:49:36-05:00",
+   "input_hash": "1e636f5f07526a0c",
+   "model": "inkling-2-mini",
+   "name": "noise band",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-your-agent-eval-suite-is-a-coin-flip-treat-it-like-one"
+   ],
+   "text": "A noise band is the measured variation used to set the tolerance for failing a candidate against a baseline.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage ties the measured noise band to the tolerance for failing a candidate against a baseline."
   },
   "noise-calibrated-floor": {
    "evidence_quote": "a noise-calibrated floor that says the score is real",
@@ -105550,6 +106477,36 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states the noise placebo tracks self-correction and that debate gains come from re-evaluation, not peer content."
+  },
+  "noisy-food-reviews": {
+   "evidence_quote": "not very sensitive to drift on noisy food reviews",
+   "generated_at": "2027-01-01T07:49:36-05:00",
+   "input_hash": "832f5606946294cc",
+   "model": "inkling-2-mini",
+   "name": "noisy food reviews",
+   "prompt_version": "d4",
+   "source_notes": [
+    "model-based-domain-classifier-drift-detection-is-the-strongest-default-for-embedding"
+   ],
+   "text": "Noisy food reviews is a dataset used as an example where drift-detection metrics are not very sensitive.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage uses it as the example where drift-detection metrics are not very sensitive."
+  },
+  "noisy-retrieved-chunks": {
+   "evidence_quote": "RAG-specific drift comes from noisy retrieved chunks and unanswerable queries.",
+   "generated_at": "2027-01-01T07:49:36-05:00",
+   "input_hash": "8c7f3aabe7285882",
+   "model": "inkling-2-mini",
+   "name": "noisy retrieved chunks",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-as-a-judge-still-drifts-calibrating-automated-rag-evaluation"
+   ],
+   "text": "Noisy retrieved chunks are one source of RAG-specific drift.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states RAG-specific drift comes from noisy retrieved chunks and unanswerable queries."
   },
   "nominal-independence": {
    "evidence_quote": "Roughly three-quarters of a panel's nominal independence is lost to correlated mistakes.",
@@ -114906,6 +115863,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage says the report shows the judge holds final authority in a closed optimization loop while measuring something narrower than the task."
   },
+  "product-change": {
+   "evidence_quote": "a product change moves latency, cost, or tool behavior across the workflow",
+   "generated_at": "2027-01-01T07:43:39-05:00",
+   "input_hash": "3b40f78d05277fc6",
+   "model": "inkling-2-mini",
+   "name": "product change",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-product-change-triggers-label-re-validation-not-a-silent-refresh",
+    "full-fidelity-tracing-turns-production-failures-into-their-cause"
+   ],
+   "text": "A product change moves latency, cost, or tool behavior across the workflow and triggers re-validation or audit of old labels.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages say a product change moves latency, cost, or tool behavior across the workflow and triggers audit/re-validation of old labels."
+  },
   "product-drift": {
    "evidence_quote": "how to tell product drift apart from measurement drift in production evals",
    "generated_at": "2026-12-06T06:24:59-05:00",
@@ -117330,13 +118303,14 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "qaskills.sh": {
-   "generated_at": "2026-12-28T10:43:40-05:00",
-   "input_hash": "666ba28fcd926671",
+   "generated_at": "2027-01-01T07:42:47-05:00",
+   "input_hash": "8ab2b83dac3c0a4c",
    "model": "inkling-2-mini",
    "name": "QASkills.sh",
    "prompt_version": "d4",
    "source_notes": [
     "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift",
+    "notes-on-golden-dataset-for-llm-testing-curate-label-version-2026-qaskills-sh",
     "notes-on-llm-eval-rubric-design-interrater-agreement-a-reliable-scoring-workflow-qaskills-sh",
     "notes-on-llm-evaluation-quality-gates-in-ci-cd-a-practical-guide-qaskills-sh"
    ],
@@ -119759,20 +120733,21 @@
    "verifier_reason": "Passage states the cadence is re-audit on triggers, not calendar, with the listed triggers."
   },
   "re-baseline": {
-   "evidence_quote": "A re-baseline is a cadence with an owner, not an event",
-   "generated_at": "2026-12-29T17:42:39-05:00",
-   "input_hash": "b1ddd5141ec59971",
+   "evidence_quote": "A re-baseline is a cadence with an owner, not an event: a versioned golden set and a versioned input profile, re-measured against a pinned model, refreshed monthly.",
+   "generated_at": "2027-01-01T07:43:14-05:00",
+   "input_hash": "b9d2b100db0c4cf9",
    "model": "inkling-2-mini",
    "name": "re-baseline",
    "prompt_version": "d4",
    "source_notes": [
+    "a-product-change-triggers-label-re-validation-not-a-silent-refresh",
     "static-eval-thresholds-decay-self-calibrating-eval-recommends-adjustments-for-human",
     "two-versioned-baselines-refreshed-monthly-keep-the-nightly-replay-honest"
    ],
-   "text": "Re-baseline is an ongoing, owner-assigned cadence for refreshing versioned golden sets and input profiles against a pinned model, not a one-time launch-day event.",
+   "text": "Re-baseline is an ongoing cadence with an owner that re-measures a versioned golden set and input profile against a pinned model, triggered by product changes or stale-label audit failures.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages define re-baseline as an ongoing owner-assigned cadence refreshing versioned golden sets/input profiles against a pinned model."
+   "verifier_reason": "Passages define it as an ongoing owned cadence re-measuring a versioned golden set and input profile against a pinned model, triggered by product changes or stale-label audit failures."
   },
   "re-baseline-cadence": {
    "evidence_quote": "it needs a scheduled re-baseline cadence matched to how fast the world moves",
@@ -119959,19 +120934,20 @@
   },
   "re-validation": {
    "evidence_quote": "Re-validation of a claim-level judge is event-driven, not calendar-driven.",
-   "generated_at": "2026-12-29T17:43:01-05:00",
-   "input_hash": "904493905c30637c",
+   "generated_at": "2027-01-01T07:43:14-05:00",
+   "input_hash": "7863146067766ec8",
    "model": "inkling-2-mini",
    "name": "re-validation",
    "prompt_version": "d4",
    "source_notes": [
+    "a-product-change-triggers-label-re-validation-not-a-silent-refresh",
     "judge-re-validation-runs-on-change-events-not-on-a-calendar",
     "per-slice-calibration-and-quarterly-re-validation-keep-the-escalation-band-honest"
    ],
-   "text": "Re-validation is checking a claim-level judge after change, running at minimum every quarter and also on version or prompt changes, silent provider updates, error-analysis passes, or meaningful traffic-shape changes.",
+   "text": "Re-validation is the re-checking of labels or judges when the instrument or expected answers may have moved, triggered by product changes, version or prompt changes, provider updates, traffic-shape changes, or a quarterly cadence.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages state re-validation of a claim-level judge is event-driven, at minimum quarterly, with triggers including version/prompt changes, provider updates, error-analysis passes, and traffic-shape changes."
+   "verifier_reason": "Passages describe re-checking labels/judges when the instrument or expected answers may have moved, triggered by product changes, version/prompt changes, provider updates, traffic-shape changes, or quarterly cadence."
   },
   "re-validation-loop": {
    "evidence_quote": "a re-validation loop that re-checks the suite itself, not just the cases it holds",
@@ -121438,6 +122414,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages describe refresh as re-baselining/retiring stale instruments on loss of separation and as proactive/reactive credential rotation for long-running agents."
+  },
+  "refresh-cadence": {
+   "evidence_quote": "a refresh cadence for eval sets driven by three separate triggers",
+   "generated_at": "2027-01-01T07:43:39-05:00",
+   "input_hash": "50100bdd3d20608a",
+   "model": "inkling-2-mini",
+   "name": "refresh cadence",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-product-change-triggers-label-re-validation-not-a-silent-refresh",
+    "notes-on-eval-set-refresh-saturation-drift-leakage-sourcex"
+   ],
+   "text": "A refresh cadence is a schedule for refreshing eval sets by pulling fresh production samples and reconciling them against the set, driven by saturation, drift, and leakage.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages define it as a schedule for refreshing eval sets via fresh production samples reconciled against the set, driven by saturation, drift, and leakage."
   },
   "refresh-cycle": {
    "evidence_quote": "a repeatable refresh cycle (freeze a window, generate candidates, deduplicate, stratified labeling, re-run calibration, publish a new immutable version)",
@@ -125184,18 +126176,20 @@
    "verifier_reason": "Passages describe it as tracking live/recent production traffic, refreshed on traffic cadence, alongside a frozen golden set for release checks."
   },
   "rolling-slice": {
-   "generated_at": "2026-12-10T16:44:47-05:00",
-   "input_hash": "f0472e338986f5b5",
+   "evidence_quote": "let the rolling slice absorb the steady stream of new intents",
+   "generated_at": "2027-01-01T07:43:39-05:00",
+   "input_hash": "2e7604a87a14f63f",
    "model": "inkling-2-mini",
    "name": "Rolling slice",
    "prompt_version": "d4",
    "source_notes": [
-    "a-partitioned-golden-set-keeps-pass-rates-comparable-across-refreshes"
+    "a-partitioned-golden-set-keeps-pass-rates-comparable-across-refreshes",
+    "a-product-change-triggers-label-re-validation-not-a-silent-refresh"
    ],
-   "text": "",
+   "text": "A rolling slice is fed from weekly triage and absorbs the steady stream of new intents.",
    "type": "Concept",
-   "verdict": "no_evidence",
-   "verifier_reason": "generator: passages do not say what the entity is"
+   "verdict": "supported",
+   "verifier_reason": "Passages say the rolling slice is fed from weekly triage and absorbs the steady stream of new intents."
   },
   "rolling-stratified-sample": {
    "evidence_quote": "rolling representative cases whose stratified allocation floors rare but consequential strata",
@@ -150191,5 +151185,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2027-01-01T06:50:01-05:00"
+ "updated_at": "2027-01-01T07:50:00-05:00"
 }

@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-golden-dataset-for-llm-testing-curate-label-version-2026-qaskills-sh",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1039,
+ "completion_tokens": 731,
+ "reasoning_tokens": 537,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.2,
+ "completion_tokens_all": 731,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "golden dataset",
+   "relation": "part_of",
+   "target": "LLM evaluation",
+   "verdict": "supported",
+   "reason": "Quote calls golden dataset an artifact in LLM evaluation."
+  },
+  {
+   "id": 1,
+   "source": "golden dataset",
+   "relation": "depends_on",
+   "target": "labels",
+   "verdict": "supported",
+   "reason": "Without labels, dataset is just inputs; labels are required."
+  },
+  {
+   "id": 2,
+   "source": "distribution drift",
+   "relation": "contrasts_with",
+   "target": "label drift",
+   "verdict": "supported",
+   "reason": "Quote contrasts distinct signatures of distribution vs label drift."
+  },
+  {
+   "id": 3,
+   "source": "drift defense",
+   "relation": "uses",
+   "target": "failure mining",
+   "verdict": "supported",
+   "reason": "Drift defense is defined as cadence plus failure mining."
+  },
+  {
+   "id": 4,
+   "source": "Golden Dataset for LLM Testing: Curate, Label, Version (2026)",
+   "relation": "proposed_by",
+   "target": "QASkills.sh",
+   "verdict": "co_mention",
+   "reason": "QASkills.sh appears as notes source, not proposer of the guide."
+  }
+ ]
+}

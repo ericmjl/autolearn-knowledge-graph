@@ -1,0 +1,54 @@
+{
+ "note": "a-product-change-triggers-label-re-validation-not-a-silent-refresh",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1009,
+ "completion_tokens": 634,
+ "reasoning_tokens": 434,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.8,
+ "completion_tokens_all": 634,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Label drift",
+   "relation": "contrasts_with",
+   "target": "Distribution drift",
+   "verdict": "supported",
+   "reason": "Quote explicitly says the two have opposite signatures."
+  },
+  {
+   "id": 1,
+   "source": "Distribution drift",
+   "relation": "uses",
+   "target": "refresh cadence",
+   "verdict": "co_mention",
+   "reason": "Refresh cadence is the defense for drift, not something drift uses."
+  },
+  {
+   "id": 2,
+   "source": "Label drift",
+   "relation": "uses",
+   "target": "re-validation",
+   "verdict": "co_mention",
+   "reason": "Re-validation is the defense for label drift, not something it uses."
+  },
+  {
+   "id": 3,
+   "source": "re-validation",
+   "relation": "contrasts_with",
+   "target": "silent refresh",
+   "verdict": "supported",
+   "reason": "Quote sets re-validation against silent refresh with \"not\"."
+  },
+  {
+   "id": 4,
+   "source": "qaskills guide",
+   "relation": "uses",
+   "target": "re-validation",
+   "verdict": "supported",
+   "reason": "Guide pairs the re-validation habit with continuous mining."
+  }
+ ]
+}

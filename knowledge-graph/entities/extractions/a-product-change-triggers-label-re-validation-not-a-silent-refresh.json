@@ -1,0 +1,142 @@
+{
+ "note": "a-product-change-triggers-label-re-validation-not-a-silent-refresh",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "d8c0bba3fbb6bf2a",
+ "extracted_at": "2027-01-01T07:08:58-05:00",
+ "prompt_tokens": 1437,
+ "completion_tokens": 4157,
+ "reasoning_tokens": 3297,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 105.5,
+ "completion_tokens_all": 4157,
+ "entities": [
+  {
+   "name": "Label drift",
+   "type": "Concept",
+   "quote": "Label drift drops the score right after a product change with no model change"
+  },
+  {
+   "name": "Distribution drift",
+   "type": "Concept",
+   "quote": "Distribution drift keeps offline scores high while production signals, thumbs-down rates and retries, worsen"
+  },
+  {
+   "name": "golden set",
+   "type": "Concept",
+   "quote": "A golden set goes stale on two axes at once."
+  },
+  {
+   "name": "stable core",
+   "type": "Concept",
+   "quote": "The stable core is the only part of the set that survives a refresh unchanged"
+  },
+  {
+   "name": "rolling slice",
+   "type": "Concept",
+   "quote": "let the rolling slice absorb the steady stream of new intents"
+  },
+  {
+   "name": "re-validation",
+   "type": "Method",
+   "quote": "so the defense is re-validation of the affected cases"
+  },
+  {
+   "name": "refresh cadence",
+   "type": "Method",
+   "quote": "so the defense is a refresh cadence"
+  },
+  {
+   "name": "re-baseline",
+   "type": "Concept",
+   "quote": "trigger the re-baseline on a product change"
+  },
+  {
+   "name": "silent refresh",
+   "type": "Concept",
+   "quote": "not a silent refresh"
+  },
+  {
+   "name": "qaskills guide",
+   "type": "Paper",
+   "quote": "In the qaskills guide, the re-validation habit is paired with continuous mining"
+  },
+  {
+   "name": "product change",
+   "type": "Concept",
+   "quote": "after every product change"
+  },
+  {
+   "name": "dataset version",
+   "type": "Concept",
+   "quote": "Tag every run with the dataset version"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Label drift",
+   "relation": "contrasts_with",
+   "target": "Distribution drift",
+   "quote": "Label drift and distribution drift have opposite signatures.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says the two have opposite signatures."
+  },
+  {
+   "source": "re-validation",
+   "relation": "contrasts_with",
+   "target": "silent refresh",
+   "quote": "A product change triggers label re-validation, not a silent refresh",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets re-validation against silent refresh with \"not\"."
+  },
+  {
+   "source": "qaskills guide",
+   "relation": "uses",
+   "target": "re-validation",
+   "quote": "In the qaskills guide, the re-validation habit is paired with continuous mining of production failures into the set",
+   "verifier": "supported",
+   "verifier_reason": "Guide pairs the re-validation habit with continuous mining.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "stable core",
+    "relation": "part_of",
+    "target": "golden set",
+    "quote": "The stable core is the only part of the set that survives a refresh unchanged"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Distribution drift",
+   "relation": "uses",
+   "target": "refresh cadence",
+   "quote": "Distribution drift keeps offline scores high while production signals, thumbs-down rates and retries, worsen, so the defense is a refresh cadence",
+   "verifier": "co_mention",
+   "verifier_reason": "Refresh cadence is the defense for drift, not something drift uses."
+  },
+  {
+   "source": "Label drift",
+   "relation": "uses",
+   "target": "re-validation",
+   "quote": "Label drift drops the score right after a product change with no model change, so the defense is re-validation of the affected cases.",
+   "verifier": "co_mention",
+   "verifier_reason": "Re-validation is the defense for label drift, not something it uses."
+  }
+ ]
+}

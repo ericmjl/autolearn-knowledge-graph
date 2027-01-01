@@ -4770,6 +4770,114 @@
   "how": "alias"
  },
  {
+  "note": "a-product-change-triggers-label-re-validation-not-a-silent-refresh",
+  "kind": "evergreen",
+  "surface": "Label drift",
+  "type": "Concept",
+  "quote": "Label drift drops the score right after a product change with no model change",
+  "id": "label-drift",
+  "how": "new"
+ },
+ {
+  "note": "a-product-change-triggers-label-re-validation-not-a-silent-refresh",
+  "kind": "evergreen",
+  "surface": "Distribution drift",
+  "type": "Concept",
+  "quote": "Distribution drift keeps offline scores high while production signals, thumbs-down rates and retries, worsen",
+  "id": "distribution-drift",
+  "how": "alias"
+ },
+ {
+  "note": "a-product-change-triggers-label-re-validation-not-a-silent-refresh",
+  "kind": "evergreen",
+  "surface": "golden set",
+  "type": "Concept",
+  "quote": "A golden set goes stale on two axes at once.",
+  "id": "golden-set",
+  "how": "alias"
+ },
+ {
+  "note": "a-product-change-triggers-label-re-validation-not-a-silent-refresh",
+  "kind": "evergreen",
+  "surface": "stable core",
+  "type": "Concept",
+  "quote": "The stable core is the only part of the set that survives a refresh unchanged",
+  "id": "stable-core",
+  "how": "new"
+ },
+ {
+  "note": "a-product-change-triggers-label-re-validation-not-a-silent-refresh",
+  "kind": "evergreen",
+  "surface": "rolling slice",
+  "type": "Concept",
+  "quote": "let the rolling slice absorb the steady stream of new intents",
+  "id": "rolling-slice",
+  "how": "alias"
+ },
+ {
+  "note": "a-product-change-triggers-label-re-validation-not-a-silent-refresh",
+  "kind": "evergreen",
+  "surface": "re-validation",
+  "type": "Method",
+  "quote": "so the defense is re-validation of the affected cases",
+  "id": "re-validation",
+  "how": "alias"
+ },
+ {
+  "note": "a-product-change-triggers-label-re-validation-not-a-silent-refresh",
+  "kind": "evergreen",
+  "surface": "refresh cadence",
+  "type": "Method",
+  "quote": "so the defense is a refresh cadence",
+  "id": "refresh-cadence",
+  "how": "alias"
+ },
+ {
+  "note": "a-product-change-triggers-label-re-validation-not-a-silent-refresh",
+  "kind": "evergreen",
+  "surface": "re-baseline",
+  "type": "Concept",
+  "quote": "trigger the re-baseline on a product change",
+  "id": "re-baseline",
+  "how": "alias"
+ },
+ {
+  "note": "a-product-change-triggers-label-re-validation-not-a-silent-refresh",
+  "kind": "evergreen",
+  "surface": "silent refresh",
+  "type": "Concept",
+  "quote": "not a silent refresh",
+  "id": "silent-refresh",
+  "how": "new"
+ },
+ {
+  "note": "a-product-change-triggers-label-re-validation-not-a-silent-refresh",
+  "kind": "evergreen",
+  "surface": "qaskills guide",
+  "type": "Paper",
+  "quote": "In the qaskills guide, the re-validation habit is paired with continuous mining",
+  "id": "qaskills-guide",
+  "how": "new"
+ },
+ {
+  "note": "a-product-change-triggers-label-re-validation-not-a-silent-refresh",
+  "kind": "evergreen",
+  "surface": "product change",
+  "type": "Concept",
+  "quote": "after every product change",
+  "id": "product-change",
+  "how": "alias"
+ },
+ {
+  "note": "a-product-change-triggers-label-re-validation-not-a-silent-refresh",
+  "kind": "evergreen",
+  "surface": "dataset version",
+  "type": "Concept",
+  "quote": "Tag every run with the dataset version",
+  "id": "dataset-versioning",
+  "how": "alias"
+ },
+ {
   "note": "a-production-judge-needs-three-gates-and-a-feedback-loop-not-one-check",
   "kind": "evergreen",
   "surface": "production judge",
@@ -45861,7 +45969,7 @@
   "type": "Concept",
   "quote": "A deployed SLM judge stays honest when a metric-degradation trigger fires retraining, not a calendar.",
   "id": "metric-degradation-trigger",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "metric-degradation-triggers-fire-retraining-for-a-deployed-slm-judge",
@@ -68064,7 +68172,7 @@
   "type": "Dataset",
   "quote": "Held-out production examples are the validation gate. Hold out 500+ SME-labeled examples from actual production traffic; if production F1 differs from test F1 by more than 3-5%, the training data does not represent production.",
   "id": "held-out-production-examples",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-chapter-4-scaling-evals-with-slms",
@@ -68100,7 +68208,7 @@
   "type": "Tool",
   "quote": "Unknown languages get a language-detection classifier routed to a multilingual LLM",
   "id": "language-detection-classifier",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-chapter-4-scaling-evals-with-slms",
@@ -68109,7 +68217,7 @@
   "type": "Tool",
   "quote": "Unknown languages get a language-detection classifier routed to a multilingual LLM",
   "id": "multilingual-llm",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-chapter-4-scaling-evals-with-slms",
@@ -68136,7 +68244,7 @@
   "type": "Organization",
   "quote": "NVIDIA Research reports 10-30x cost reduction and 5-10% accuracy gains after fine-tuning",
   "id": "nvidia-research",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-characterizing-and-detecting-unfaithful-work-reports-by-coding-agents",
@@ -85758,6 +85866,96 @@
   "type": "Concept",
   "quote": "experiments run against pinned versions",
   "id": "pinned-versions",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-golden-dataset-for-llm-testing-curate-label-version-2026-qaskills-sh",
+  "kind": "source-note",
+  "surface": "golden dataset",
+  "type": "Concept",
+  "quote": "The guide treats the golden dataset as the single most important artifact in LLM evaluation",
+  "id": "golden-dataset",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-golden-dataset-for-llm-testing-curate-label-version-2026-qaskills-sh",
+  "kind": "source-note",
+  "surface": "LLM evaluation",
+  "type": "Concept",
+  "quote": "The guide treats the golden dataset as the single most important artifact in LLM evaluation",
+  "id": "llm-evaluation",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-golden-dataset-for-llm-testing-curate-label-version-2026-qaskills-sh",
+  "kind": "source-note",
+  "surface": "labels",
+  "type": "Concept",
+  "quote": "without labels, a dataset is just inputs",
+  "id": "labels",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-golden-dataset-for-llm-testing-curate-label-version-2026-qaskills-sh",
+  "kind": "source-note",
+  "surface": "distribution drift",
+  "type": "Concept",
+  "quote": "Distribution drift shows up as offline scores staying high while production signals worsen",
+  "id": "distribution-drift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-golden-dataset-for-llm-testing-curate-label-version-2026-qaskills-sh",
+  "kind": "source-note",
+  "surface": "label drift",
+  "type": "Concept",
+  "quote": "label drift shows up as a score drop right after a product change",
+  "id": "label-drift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-golden-dataset-for-llm-testing-curate-label-version-2026-qaskills-sh",
+  "kind": "source-note",
+  "surface": "inter-annotator agreement",
+  "type": "Metric",
+  "quote": "measure inter-annotator agreement on a sample",
+  "id": "inter-annotator-agreement",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-golden-dataset-for-llm-testing-curate-label-version-2026-qaskills-sh",
+  "kind": "source-note",
+  "surface": "drift defense",
+  "type": "Concept",
+  "quote": "Drift defense is a cadence plus failure mining",
+  "id": "drift-defense",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-golden-dataset-for-llm-testing-curate-label-version-2026-qaskills-sh",
+  "kind": "source-note",
+  "surface": "failure mining",
+  "type": "Method",
+  "quote": "Drift defense is a cadence plus failure mining",
+  "id": "failure-mining",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-golden-dataset-for-llm-testing-curate-label-version-2026-qaskills-sh",
+  "kind": "source-note",
+  "surface": "Golden Dataset for LLM Testing: Curate, Label, Version (2026)",
+  "type": "Paper",
+  "quote": "Notes on: Golden Dataset for LLM Testing: Curate, Label, Version (2026) | QASkills.sh",
+  "id": "golden-dataset-for-llm-testing-curate-label-version",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-golden-dataset-for-llm-testing-curate-label-version-2026-qaskills-sh",
+  "kind": "source-note",
+  "surface": "QASkills.sh",
+  "type": "Organization",
+  "quote": "Notes on: Golden Dataset for LLM Testing: Curate, Label, Version (2026) | QASkills.sh",
+  "id": "qaskills.sh",
   "how": "alias"
  },
  {

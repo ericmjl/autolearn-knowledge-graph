@@ -4241,7 +4241,8 @@
    "name": "dataset versioning",
    "type": "Method",
    "aliases": [
-    "Dataset version"
+    "Dataset version",
+    "dataset version"
    ],
    "status": "auto"
   },
@@ -72081,6 +72082,48 @@
    "type": "Organization",
    "aliases": [],
    "status": "auto"
+  },
+  "label-drift": {
+   "name": "Label drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stable-core": {
+   "name": "stable core",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "silent-refresh": {
+   "name": "silent refresh",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "qaskills-guide": {
+   "name": "qaskills guide",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "labels": {
+   "name": "labels",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "drift-defense": {
+   "name": "drift defense",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "golden-dataset-for-llm-testing-curate-label-version": {
+   "name": "Golden Dataset for LLM Testing: Curate, Label, Version (2026)",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -112876,6 +112919,46 @@
    "string": 0.786,
    "cosine": 0.828,
    "note": "notes-on-5-methods-to-detect-drift-in-ml-embeddings",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Label drift",
+   "b": "label shift",
+   "b_id": "label-shift",
+   "string": 0.818,
+   "cosine": 0.871,
+   "note": "a-product-change-triggers-label-re-validation-not-a-silent-refresh",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "stable core",
+   "b": "portable core",
+   "b_id": "portable-core",
+   "string": 0.833,
+   "cosine": 0.756,
+   "note": "a-product-change-triggers-label-re-validation-not-a-silent-refresh",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "silent refresh",
+   "b": "Selective refresh",
+   "b_id": "selective-refresh",
+   "string": 0.774,
+   "cosine": 0.837,
+   "note": "a-product-change-triggers-label-re-validation-not-a-silent-refresh",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "labels",
+   "b": "self-labels",
+   "b_id": "self-labels",
+   "string": 0.667,
+   "cosine": 0.862,
+   "note": "notes-on-golden-dataset-for-llm-testing-curate-label-version-2026-qaskills-sh",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

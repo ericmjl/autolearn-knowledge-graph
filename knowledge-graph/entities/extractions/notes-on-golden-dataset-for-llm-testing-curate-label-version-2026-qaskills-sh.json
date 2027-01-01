@@ -1,0 +1,121 @@
+{
+ "note": "notes-on-golden-dataset-for-llm-testing-curate-label-version-2026-qaskills-sh",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "cc64e3921909a131",
+ "extracted_at": "2027-01-01T07:08:40-05:00",
+ "prompt_tokens": 1602,
+ "completion_tokens": 3190,
+ "reasoning_tokens": 2387,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 87.9,
+ "completion_tokens_all": 3190,
+ "entities": [
+  {
+   "name": "golden dataset",
+   "type": "Concept",
+   "quote": "The guide treats the golden dataset as the single most important artifact in LLM evaluation"
+  },
+  {
+   "name": "LLM evaluation",
+   "type": "Concept",
+   "quote": "The guide treats the golden dataset as the single most important artifact in LLM evaluation"
+  },
+  {
+   "name": "labels",
+   "type": "Concept",
+   "quote": "without labels, a dataset is just inputs"
+  },
+  {
+   "name": "distribution drift",
+   "type": "Concept",
+   "quote": "Distribution drift shows up as offline scores staying high while production signals worsen"
+  },
+  {
+   "name": "label drift",
+   "type": "Concept",
+   "quote": "label drift shows up as a score drop right after a product change"
+  },
+  {
+   "name": "inter-annotator agreement",
+   "type": "Metric",
+   "quote": "measure inter-annotator agreement on a sample"
+  },
+  {
+   "name": "drift defense",
+   "type": "Concept",
+   "quote": "Drift defense is a cadence plus failure mining"
+  },
+  {
+   "name": "failure mining",
+   "type": "Method",
+   "quote": "Drift defense is a cadence plus failure mining"
+  },
+  {
+   "name": "Golden Dataset for LLM Testing: Curate, Label, Version (2026)",
+   "type": "Paper",
+   "quote": "Notes on: Golden Dataset for LLM Testing: Curate, Label, Version (2026) | QASkills.sh"
+  },
+  {
+   "name": "QASkills.sh",
+   "type": "Organization",
+   "quote": "Notes on: Golden Dataset for LLM Testing: Curate, Label, Version (2026) | QASkills.sh"
+  }
+ ],
+ "relations": [
+  {
+   "source": "golden dataset",
+   "relation": "part_of",
+   "target": "LLM evaluation",
+   "quote": "The guide treats the golden dataset as the single most important artifact in LLM evaluation",
+   "verifier": "supported",
+   "verifier_reason": "Quote calls golden dataset an artifact in LLM evaluation."
+  },
+  {
+   "source": "golden dataset",
+   "relation": "depends_on",
+   "target": "labels",
+   "quote": "The guide defines the gold in golden dataset as the trusted, agreed-upon expectation per case; without labels, a dataset is just inputs",
+   "verifier": "supported",
+   "verifier_reason": "Without labels, dataset is just inputs; labels are required."
+  },
+  {
+   "source": "distribution drift",
+   "relation": "contrasts_with",
+   "target": "label drift",
+   "quote": "Distribution drift shows up as offline scores staying high while production signals worsen; label drift shows up as a score drop right after a product change",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts distinct signatures of distribution vs label drift."
+  },
+  {
+   "source": "drift defense",
+   "relation": "uses",
+   "target": "failure mining",
+   "quote": "Drift defense is a cadence plus failure mining. Refresh from production on a cadence, mine production failures continuously into the set",
+   "verifier": "supported",
+   "verifier_reason": "Drift defense is defined as cadence plus failure mining.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Golden Dataset for LLM Testing: Curate, Label, Version (2026)",
+   "relation": "proposed_by",
+   "target": "QASkills.sh",
+   "quote": "Notes on: Golden Dataset for LLM Testing: Curate, Label, Version (2026) | QASkills.sh",
+   "verifier": "co_mention",
+   "verifier_reason": "QASkills.sh appears as notes source, not proposer of the guide."
+  }
+ ]
+}
