@@ -2344,6 +2344,13 @@
   "publication": "GitHub",
   "date": "2026-06-11"
  },
+ "github-gjusev-reliagate-your-agent-passed-ci-once-that-proves-nothing-pass-k-paired": {
+  "title": "GitHub - Gjusev/reliagate: Your agent passed CI once. That proves nothing. pass^k, paired McNemar and an exit-coded CI gate for AI agents evaluated with repeated runs. Pure Python, zero dependencies.",
+  "url": "https://github.com/Gjusev/reliagate",
+  "authors": "Youssef Ouhaghi",
+  "publication": "GitHub",
+  "date": "2026-11-11"
+ },
  "github-harsha-moparthy-evalgate-evaluation-driven-ci-for-ai-features-tiered-golden-sets": {
   "title": "GitHub - harsha-moparthy/evalgate: Evaluation-driven CI for AI features: tiered golden sets, paired bootstrap significance on per-item score deltas, validated judges, and a PASS/BLOCK/INCONCLUSIVE merge gate that escalates tiers only when it cannot decide. 300 real gemma4 responses, reproducible offline.",
   "url": "https://github.com/harsha-moparthy/evalgate",
