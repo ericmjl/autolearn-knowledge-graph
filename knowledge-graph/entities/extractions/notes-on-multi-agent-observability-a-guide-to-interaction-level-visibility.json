@@ -1,0 +1,223 @@
+{
+ "note": "notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "a0d340187cff9d72",
+ "extracted_at": "2027-01-01T15:14:14-05:00",
+ "seconds": 461.7,
+ "chunks": 3,
+ "chunk_errors": [],
+ "completion_tokens_all": 9898,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Multi-Agent Observability",
+   "type": "Concept",
+   "quote": "Notes on: Multi-Agent Observability: A Guide to Interaction-Level Visibility"
+  },
+  {
+   "name": "Interaction-Level Visibility",
+   "type": "Concept",
+   "quote": "Multi-Agent Observability: A Guide to Interaction-Level Visibility"
+  },
+  {
+   "name": "Multi-Agent Observability: A Guide to Interaction-Level Visibility",
+   "type": "Paper",
+   "quote": "Notes on: Multi-Agent Observability: A Guide to Interaction-Level Visibility"
+  },
+  {
+   "name": "W3C traceparent",
+   "type": "Tool",
+   "quote": "W3C traceparent carries causality but no authority, permission, scope, or approval data, so teams must keep four identifier types separate instead of substituting one for another."
+  },
+  {
+   "name": "A2A securitySchemes",
+   "type": "Tool",
+   "quote": "Cross-company edges expose request, response, latency, and status only, and A2A securitySchemes narrows the gap without exposing the receiving agent's interior."
+  },
+  {
+   "name": "end-to-end observability",
+   "type": "Concept",
+   "quote": "End-to-end observability layers LLM call tracing, agent step tracing, interaction and delegation tracing, and audit export as four layers, sampling the first and never the third."
+  },
+  {
+   "name": "LLM call tracing",
+   "type": "Method",
+   "quote": "End-to-end observability layers LLM call tracing, agent step tracing, interaction and delegation tracing, and audit export as four layers, sampling the first and never the third."
+  },
+  {
+   "name": "agent step tracing",
+   "type": "Method",
+   "quote": "End-to-end observability layers LLM call tracing, agent step tracing, interaction and delegation tracing, and audit export as four layers, sampling the first and never the third."
+  },
+  {
+   "name": "interaction and delegation tracing",
+   "type": "Method",
+   "quote": "End-to-end observability layers LLM call tracing, agent step tracing, interaction and delegation tracing, and audit export as four layers, sampling the first and never the third."
+  },
+  {
+   "name": "audit export",
+   "type": "Method",
+   "quote": "End-to-end observability layers LLM call tracing, agent step tracing, interaction and delegation tracing, and audit export as four layers, sampling the first and never the third."
+  },
+  {
+   "name": "delegation authority",
+   "type": "Concept",
+   "quote": "Delegation authority degrades by inheritance: each hop passes down a grant broader than the work in front of it, while context degrades by omission, one handoff dropping what the next needed."
+  },
+  {
+   "name": "cross-company edges",
+   "type": "Concept",
+   "quote": "Cross-company edges expose request, response, latency, and status only, and A2A securitySchemes narrows the gap without exposing the receiving agent's interior."
+  },
+  {
+   "name": "BAND",
+   "type": "Organization",
+   "quote": "BAND's guide argues that multi-agent observability reconstructs a task across agent boundaries by recording what was sent, what happened to it, who authorized it, and who the endpoints are."
+  },
+  {
+   "name": "traceparent",
+   "type": "Tool",
+   "quote": "W3C traceparent carries causality only."
+  },
+  {
+   "name": "tracestate",
+   "type": "Tool",
+   "quote": "tracestate should not be treated as a permission or governance channel."
+  },
+  {
+   "name": "interaction records",
+   "type": "Concept",
+   "quote": "Retention of interaction records outlives trace retention."
+  },
+  {
+   "name": "trace retention",
+   "type": "Concept",
+   "quote": "interaction records need retention longer than trace retention; a thirty-day window misses them."
+  },
+  {
+   "name": "canonical task identifier",
+   "type": "Concept",
+   "quote": "an audit-layer query descends to a specific prompt via one canonical task identifier"
+  },
+  {
+   "name": "audit-layer query",
+   "type": "Method",
+   "quote": "an audit-layer query descends to a specific prompt via one canonical task identifier"
+  },
+  {
+   "name": "four layers",
+   "type": "Concept",
+   "quote": "Across four layers (LLM call tracing, agent step tracing, interaction and delegation tracing, audit export)"
+  },
+  {
+   "name": "Identity conflation",
+   "type": "Concept",
+   "quote": "Identity conflation breaks past ten agents."
+  }
+ ],
+ "relations": [
+  {
+   "source": "LLM call tracing",
+   "relation": "part_of",
+   "target": "end-to-end observability",
+   "quote": "End-to-end observability layers LLM call tracing, agent step tracing, interaction and delegation tracing, and audit export as four layers, sampling the first and never the third.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists LLM call tracing as one of four layers of end-to-end observability."
+  },
+  {
+   "source": "agent step tracing",
+   "relation": "part_of",
+   "target": "end-to-end observability",
+   "quote": "End-to-end observability layers LLM call tracing, agent step tracing, interaction and delegation tracing, and audit export as four layers, sampling the first and never the third.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists agent step tracing as one of four layers of end-to-end observability."
+  },
+  {
+   "source": "interaction and delegation tracing",
+   "relation": "part_of",
+   "target": "end-to-end observability",
+   "quote": "End-to-end observability layers LLM call tracing, agent step tracing, interaction and delegation tracing, and audit export as four layers, sampling the first and never the third.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists interaction and delegation tracing as one of four layers."
+  },
+  {
+   "source": "audit export",
+   "relation": "part_of",
+   "target": "end-to-end observability",
+   "quote": "End-to-end observability layers LLM call tracing, agent step tracing, interaction and delegation tracing, and audit export as four layers, sampling the first and never the third.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists audit export as one of four layers of end-to-end observability."
+  },
+  {
+   "source": "A2A securitySchemes",
+   "relation": "improves_on",
+   "target": "cross-company edges",
+   "quote": "Cross-company edges expose request, response, latency, and status only, and A2A securitySchemes narrows the gap without exposing the receiving agent's interior.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says A2A securitySchemes narrows the gap left by cross-company edges."
+  },
+  {
+   "source": "audit-layer query",
+   "relation": "uses",
+   "target": "canonical task identifier",
+   "quote": "an audit-layer query descends to a specific prompt via one canonical task identifier",
+   "verifier": "supported",
+   "verifier_reason": "Quote says an audit-layer query descends via one canonical task identifier.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "LLM call tracing",
+   "relation": "part_of",
+   "target": "four layers",
+   "quote": "Across four layers (LLM call tracing, agent step tracing, interaction and delegation tracing, audit export)",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists LLM call tracing within four layers."
+  },
+  {
+   "source": "interaction and delegation tracing",
+   "relation": "part_of",
+   "target": "four layers",
+   "quote": "Across four layers (LLM call tracing, agent step tracing, interaction and delegation tracing, audit export)",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists interaction and delegation tracing within four layers."
+  },
+  {
+   "source": "audit export",
+   "relation": "part_of",
+   "target": "four layers",
+   "quote": "Across four layers (LLM call tracing, agent step tracing, interaction and delegation tracing, audit export)",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists audit export within four layers."
+  },
+  {
+   "source": "interaction records",
+   "relation": "contrasts_with",
+   "target": "trace retention",
+   "quote": "Retention of interaction records outlives trace retention.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets interaction-record retention against trace retention by comparison."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "band.ai",
+    "type": "Organization",
+    "quote": "Link: <https://www.band.ai/guides/multi-agent-observability>"
+   },
+   "reason": "quote does not name the entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 27,
+  "relations": 10
+ },
+ "rejected_by_verifier": []
+}

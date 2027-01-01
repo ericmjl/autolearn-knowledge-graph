@@ -1,0 +1,38 @@
+{
+ "note": "authority-records-not-traces-decide-what-stays-per-agent-at-delegation-boundaries",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 950,
+ "completion_tokens": 547,
+ "reasoning_tokens": 421,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 13.3,
+ "completion_tokens_all": 547,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Per-hop authority inheritance",
+   "relation": "part_of",
+   "target": "Interaction layer",
+   "verdict": "supported",
+   "reason": "Interaction layer adds per-hop authority inheritance as a component."
+  },
+  {
+   "id": 1,
+   "source": "Per-agent latency rollup",
+   "relation": "contrasts_with",
+   "target": "Wrong-exchange failure",
+   "verdict": "supported",
+   "reason": "Quote sets wrong-exchange failure against what per-agent latency rollup cannot see."
+  },
+  {
+   "id": 2,
+   "source": "Interaction record",
+   "relation": "contrasts_with",
+   "target": "Trace retention",
+   "verdict": "supported",
+   "reason": "Quote contrasts longer interaction-record retention with trace retention."
+  }
+ ]
+}

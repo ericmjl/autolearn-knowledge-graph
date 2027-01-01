@@ -2152,6 +2152,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages state Google's A2A protocol (JSON-RPC 2.0 over HTTPS, Agent Cards) standardizes agent discovery/communication and is complementary to MCP."
   },
+  "a2a-securityschemes": {
+   "evidence_quote": "A2A securitySchemes narrows the gap without exposing the receiving agent's interior",
+   "generated_at": "2027-01-01T15:49:09-05:00",
+   "input_hash": "05f7bdcc01974e38",
+   "model": "inkling-2-mini",
+   "name": "A2A securitySchemes",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility"
+   ],
+   "text": "A2A securitySchemes is a tool that narrows the visibility gap at cross-company edges without exposing the receiving agent's interior.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it narrows the cross-company visibility gap without exposing the receiving agent's interior."
+  },
   "a3c": {
    "generated_at": "2026-12-05T01:33:32-05:00",
    "input_hash": "0f945fdfad83e33f",
@@ -6334,6 +6349,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages state it is a structural drift mode: eight tool calls at 0.95 per-step success land at 0.66 per session."
+  },
+  "agent-step-tracing": {
+   "evidence_quote": "LLM call tracing, agent step tracing, interaction and delegation tracing, and audit export as four layers",
+   "generated_at": "2027-01-01T15:49:09-05:00",
+   "input_hash": "a596b6bbe6eb7acd",
+   "model": "inkling-2-mini",
+   "name": "agent step tracing",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility"
+   ],
+   "text": "Agent step tracing is one of the four layers of end-to-end observability.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists agent step tracing among the four layers of end-to-end observability."
   },
   "agent-swarm": {
    "generated_at": "2026-12-05T05:27:28-05:00",
@@ -13438,6 +13468,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states audit events are emitted by the application server, never on the agent's write path, recording actor, target, and delegating user."
   },
+  "audit-export": {
+   "evidence_quote": "LLM call tracing, agent step tracing, interaction and delegation tracing, and audit export as four layers",
+   "generated_at": "2027-01-01T15:49:09-05:00",
+   "input_hash": "3d4543ac1bce5cf0",
+   "model": "inkling-2-mini",
+   "name": "audit export",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility"
+   ],
+   "text": "Audit export is one of the four layers of end-to-end observability.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists audit export among the four layers of end-to-end observability."
+  },
   "audit-gap": {
    "evidence_quote": "indirect execution makes a delegated action look like plain user access",
    "generated_at": "2026-12-30T04:47:30-05:00",
@@ -13452,6 +13497,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage directly defines the audit gap as indirect execution making delegated action look like plain user access due to differing runtime/IP/device/system."
+  },
+  "audit-layer-query": {
+   "evidence_quote": "an audit-layer query descends to a specific prompt via one canonical task identifier",
+   "generated_at": "2027-01-01T15:49:09-05:00",
+   "input_hash": "5d37161f788e0a5e",
+   "model": "inkling-2-mini",
+   "name": "audit-layer query",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility"
+   ],
+   "text": "An audit-layer query is a query across the four observability layers that descends to a specific prompt via one canonical task identifier.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says an audit-layer query descends across four layers to a specific prompt via one canonical task identifier."
   },
   "audit-log": {
    "evidence_quote": "An agent audit log must record the authority behind a call",
@@ -14024,6 +14084,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages state authority-driven dynamics are a cognition-level pattern suppressing semantic diversity versus junior-dominated groups."
   },
+  "authority-grant": {
+   "evidence_quote": "keep every delegation record and authority grant",
+   "generated_at": "2027-01-01T15:49:26-05:00",
+   "input_hash": "f61f1864dbb4d465",
+   "model": "inkling-2-mini",
+   "name": "Authority grant",
+   "prompt_version": "d4",
+   "source_notes": [
+    "authority-records-not-traces-decide-what-stays-per-agent-at-delegation-boundaries"
+   ],
+   "text": "An authority grant is a record kept for delegation.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage pairs authority grant with delegation record as kept records for delegation."
+  },
   "authority-graph": {
    "generated_at": "2026-12-10T11:47:21-05:00",
    "input_hash": "087cc13ad663c596",
@@ -14054,19 +14129,20 @@
    "verifier_reason": "Passage describes 80 authority-neutral test cases where stale and full-fresh LoRAs emitted identical plans."
   },
   "authority-record": {
-   "evidence_quote": "principal, credential reference, approval, plus a side-channel report of brokered versus self-reported calls",
-   "generated_at": "2026-12-30T04:48:53-05:00",
-   "input_hash": "1d6b0a464c58d892",
+   "evidence_quote": "every delegation edge needs the delegating agent, the receiving agent, the granted scope, the constraint and expiry, and the origin of the authority",
+   "generated_at": "2027-01-01T15:48:16-05:00",
+   "input_hash": "ecb1773b996a4bbe",
    "model": "inkling-2-mini",
    "name": "authority record",
    "prompt_version": "d4",
    "source_notes": [
-    "an-agent-audit-log-must-record-authority-and-survive-side-door-gaps"
+    "an-agent-audit-log-must-record-authority-and-survive-side-door-gaps",
+    "authority-records-not-traces-decide-what-stays-per-agent-at-delegation-boundaries"
    ],
-   "text": "An authority record is the entry an audit chain must carry before it earns authorization: principal, credential reference, approval, and a side-channel report of brokered versus self-reported calls, with self-reported calls flagged.",
+   "text": "An authority record is the delegation-edge record of the delegating agent, receiving agent, granted scope, constraint and expiry, and origin of authority, plus principal, credential reference and approval, needed to prove authorization rather than only byte integrity.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage lists exactly what the entry must carry: principal, credential reference, approval, side-channel brokered vs self-reported report with self-reported flagged."
+   "verifier_reason": "Passages state the authority record carries delegating/receiving agent, granted scope, constraint and expiry, origin of authority, plus principal, credential reference and approval, proving authorization."
   },
   "authority-reuse": {
    "generated_at": "2026-12-05T02:40:46-05:00",
@@ -16171,18 +16247,19 @@
   },
   "band": {
    "evidence_quote": "the band is re-derived on the measured segment table and the error rate on kept answers",
-   "generated_at": "2026-12-30T05:47:09-05:00",
-   "input_hash": "9124849150493a59",
+   "generated_at": "2027-01-01T15:48:16-05:00",
+   "input_hash": "15ef3a00a1a29227",
    "model": "inkling-2-mini",
    "name": "band",
    "prompt_version": "d4",
    "source_notes": [
-    "escalation-bands-re-derive-from-live-long-tail-traffic-not-the-benchmark-distribution"
+    "escalation-bands-re-derive-from-live-long-tail-traffic-not-the-benchmark-distribution",
+    "notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility"
    ],
-   "text": "A band is re-derived from the measured segment table and the error rate on kept answers, never from the benchmark pass rate alone.",
+   "text": "A band is an escalation threshold re-derived from live long-tail traffic on the measured segment table and the error rate on kept answers, not from the benchmark pass rate alone.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage states the band is re-derived on the measured segment table and error rate on kept answers, never on benchmark pass rate alone."
+   "verifier_reason": "Passages state the band is re-derived on the measured segment table and error rate on kept answers, never on benchmark pass rate alone, watching the long tail."
   },
   "band-mechanism": {
    "evidence_quote": "the band mechanism is a cheap calibrated decision model that routes only the uncertain band to a frontier judge",
@@ -23757,6 +23834,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states it defeats summary forging by showing the approver the intercepted canonical action, with payload hashed before execution and re-checked at use time."
   },
+  "canonical-task-identifier": {
+   "evidence_quote": "an audit-layer query descends to a specific prompt via one canonical task identifier",
+   "generated_at": "2027-01-01T15:49:26-05:00",
+   "input_hash": "a2f09b0b7405217c",
+   "model": "inkling-2-mini",
+   "name": "canonical task identifier",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility"
+   ],
+   "text": "A canonical task identifier is the identifier an audit-layer query uses to descend to a specific prompt.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states audit-layer query descends to a specific prompt via one canonical task identifier."
+  },
   "canonicalization": {
    "evidence_quote": "Canonicalization mismatch makes verification fail with no tampering.",
    "generated_at": "2026-12-28T13:45:30-05:00",
@@ -25003,6 +25095,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage identifies the chain fork as the most common implementation bug, where a silently forking chain proves nothing."
+  },
+  "chain-identity": {
+   "evidence_quote": "a receiving agent needs the same chain identity plus the grant per hop",
+   "generated_at": "2027-01-01T15:49:26-05:00",
+   "input_hash": "4dc79d5454515169",
+   "model": "inkling-2-mini",
+   "name": "Chain identity",
+   "prompt_version": "d4",
+   "source_notes": [
+    "authority-records-not-traces-decide-what-stays-per-agent-at-delegation-boundaries"
+   ],
+   "text": "Chain identity is the shared identity a receiving agent needs per hop, alongside the grant.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says receiving agent needs same chain identity plus grant per hop."
   },
   "chain-length": {
    "evidence_quote": "chain length as a proxy for longer-horizon behavior",
@@ -39286,6 +39393,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "cross-company-edges": {
+   "evidence_quote": "Cross-company edges expose request, response, latency, and status only",
+   "generated_at": "2027-01-01T15:49:26-05:00",
+   "input_hash": "91e7131e4cca0736",
+   "model": "inkling-2-mini",
+   "name": "cross-company edges",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility"
+   ],
+   "text": "Cross-company edges expose request, response, latency, and status only.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states cross-company edges expose request, response, latency, and status only."
+  },
   "cross-document-agreement": {
    "evidence_quote": "Mistral-Nemo and Gemma read cross-document agreement as corroboration",
    "generated_at": "2026-12-30T14:49:03-05:00",
@@ -43355,18 +43477,19 @@
   },
   "delegation-record": {
    "evidence_quote": "every hop writes a delegation record",
-   "generated_at": "2026-12-30T17:42:15-05:00",
-   "input_hash": "472ed1b4b0ac6209",
+   "generated_at": "2027-01-01T15:48:49-05:00",
+   "input_hash": "41462f38284e9717",
    "model": "inkling-2-mini",
    "name": "delegation record",
    "prompt_version": "d4",
    "source_notes": [
+    "authority-records-not-traces-decide-what-stays-per-agent-at-delegation-boundaries",
     "correlation-ids-tie-human-approval-checkpoints-to-agent-actions-across-providers"
    ],
-   "text": "A delegation record is the entry every hop writes in an append-only delegation evergreen, letting correlation emerge from shared identifiers rather than a central component.",
+   "text": "A delegation record is a per-hop record written in an append-only delegation chain, carrying chain identity and the grant for that hop so correlation emerges from shared identifiers.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage states every hop writes a delegation record in the append-only delegation evergreen, with correlation from shared identifiers rather than a central component."
+   "verifier_reason": "Passages state each hop writes a delegation record in an append-only chain carrying chain identity and per-hop grant; correlation emerges from shared identifiers."
   },
   "delegation-scope": {
    "evidence_quote": "Delegation scope can only narrow, never widen.",
@@ -82768,6 +82891,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages describe interaction-level misalignment as what developers experience turn by turn that benchmark trajectories miss."
+  },
+  "interaction-record": {
+   "evidence_quote": "Retention of interaction records outlives trace retention.",
+   "generated_at": "2027-01-01T15:48:49-05:00",
+   "input_hash": "33b63cb9360255a9",
+   "model": "inkling-2-mini",
+   "name": "Interaction record",
+   "prompt_version": "d4",
+   "source_notes": [
+    "authority-records-not-traces-decide-what-stays-per-agent-at-delegation-boundaries",
+    "notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility"
+   ],
+   "text": "An interaction record is a record tied to a task identifier across observability layers, retained longer than trace retention to capture rare paths and scopes that keep working after delegation.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages tie interaction records to a canonical task identifier across layers, retained longer than trace retention to capture rare paths and scopes persisting after delegation."
   },
   "interaction-structure": {
    "evidence_quote": "diversity collapse arises primarily from the interaction structure rather than inherent model insufficiency",
@@ -147819,19 +147958,20 @@
   },
   "trace-continuity": {
    "evidence_quote": "trace continuity across every agent handoff (the trace ID follows the task through the chain)",
-   "generated_at": "2026-12-30T21:41:19-05:00",
-   "input_hash": "0eca8ce4f8911c82",
+   "generated_at": "2027-01-01T15:48:16-05:00",
+   "input_hash": "3b69965f4ae428a9",
    "model": "inkling-2-mini",
    "name": "Trace continuity",
    "prompt_version": "d4",
    "source_notes": [
+    "authority-records-not-traces-decide-what-stays-per-agent-at-delegation-boundaries",
     "interim-monitoring-across-delegation-hops-rests-on-trace-continuity-and-per-agent",
     "notes-on-scaling-your-observability-for-multi-agent-ai-systems"
    ],
-   "text": "Trace continuity is the property that the trace ID follows a task through every agent handoff, supporting interim monitoring across trust domains and per-agent attribution.",
+   "text": "Trace continuity is the property that the trace ID follows a task through every agent handoff, so latency, token usage, model version and output signal can be attributed to each agent instead of rolled up to the orchestrator.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages define trace continuity as the trace ID following the task through every agent handoff, enabling interim monitoring across trust domains and per-agent attribution."
+   "verifier_reason": "Passages state trace continuity means the trace ID follows the task through every handoff, attributing latency, token usage, model version and output signal per agent rather than rolling up to the orchestrator."
   },
   "trace-deletion": {
    "evidence_quote": "Deleting a trace does not reliably stop the session, but it does erase later activity.",
@@ -147909,6 +148049,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages state Trace Records are deterministic records from messages, tool calls, tool results, file interactions and artifacts, forming the substrate for the layered trace graph."
+  },
+  "trace-retention": {
+   "evidence_quote": "retain interaction records longer than trace retention",
+   "generated_at": "2027-01-01T15:48:49-05:00",
+   "input_hash": "bbe296ac72b67d59",
+   "model": "inkling-2-mini",
+   "name": "Trace retention",
+   "prompt_version": "d4",
+   "source_notes": [
+    "authority-records-not-traces-decide-what-stays-per-agent-at-delegation-boundaries",
+    "notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility"
+   ],
+   "text": "Trace retention is the retention window for traces, shorter than interaction-record retention, so interaction records outlive it.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages contrast trace retention with interaction-record retention, noting interaction records outlive it and a thirty-day window misses scopes."
   },
   "trace-review": {
    "evidence_quote": "It starts with manual trace review and open/axial coding to derive a failure taxonomy",
@@ -148035,20 +148191,21 @@
    "verifier_reason": "Passages describe Tracely docs with human calibration loop, pass/fail labels, hidden judge verdict, merge gating."
   },
   "traceparent": {
-   "evidence_quote": "traceparent is just a string that can travel through a message body, a database row, or a Redis key",
-   "generated_at": "2026-12-29T21:41:40-05:00",
-   "input_hash": "49e35d6ddab674c7",
+   "evidence_quote": "W3C traceparent carries causality only.",
+   "generated_at": "2027-01-01T15:48:16-05:00",
+   "input_hash": "6e69f62e5d838183",
    "model": "inkling-2-mini",
    "name": "traceparent",
    "prompt_version": "d4",
    "source_notes": [
     "agent-boundaries-break-w3c-tracing-unless-context-travels-inside-the-message",
-    "notes-on-distributed-tracing-across-agent-service-boundaries-the-context-propagation-gap-tianpan-co"
+    "notes-on-distributed-tracing-across-agent-service-boundaries-the-context-propagation-gap-tianpan-co",
+    "notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility"
    ],
-   "text": "traceparent is a string carrying active span context across async or service boundaries, serialized into a message payload and reattached on the consumer side.",
+   "text": "traceparent is a W3C TraceContext string that carries trace and parent identifiers to connect calls across services; it carries causality only, not task authority, approval scope or agent ownership.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages say it is a string carrying active span context, serialized into payload and reattached on consumer side."
+   "verifier_reason": "Passages state W3C traceparent defines trace and parent identifiers to connect calls across services, carries causality only, and does not carry task authority, approval scope or agent ownership."
   },
   "tracer-agent": {
    "evidence_quote": "the Evidence Node groupings, Workflow Node assignments and edges are chosen by a tracer agent",
@@ -153137,6 +153294,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages state it is a standard for synchronous single-HTTP-request flows with traceparent headers, child spans, and breaks at agent boundaries."
   },
+  "w3c-traceparent": {
+   "evidence_quote": "W3C traceparent carries causality but no authority, permission, scope, or approval data",
+   "generated_at": "2027-01-01T15:48:49-05:00",
+   "input_hash": "5aa1ac1ec6cc48f5",
+   "model": "inkling-2-mini",
+   "name": "W3C traceparent",
+   "prompt_version": "d4",
+   "source_notes": [
+    "authority-records-not-traces-decide-what-stays-per-agent-at-delegation-boundaries",
+    "notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility"
+   ],
+   "text": "W3C traceparent is a header that carries causality through trace and parent identifiers but no authority, permission, scope, or approval data.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passages state the header carries only trace and parent identifiers, causality but no authority, permission, scope, or approval data."
+  },
   "wait-until-85-instruction": {
    "evidence_quote": "without the wait-until-85% instruction",
    "generated_at": "2026-12-04T19:20:18-05:00",
@@ -155362,5 +155535,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2027-01-01T14:49:52-05:00"
+ "updated_at": "2027-01-01T15:49:57-05:00"
 }

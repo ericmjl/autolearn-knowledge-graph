@@ -72705,6 +72705,158 @@
    "type": "Dataset",
    "aliases": [],
    "status": "auto"
+  },
+  "w3c-traceparent": {
+   "name": "W3C traceparent",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-agent-latency-rollup": {
+   "name": "Per-agent latency rollup",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "wrong-exchange-failure": {
+   "name": "Wrong-exchange failure",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "authority-grant": {
+   "name": "Authority grant",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "interaction-record": {
+   "name": "Interaction record",
+   "type": "Concept",
+   "aliases": [
+    "interaction records"
+   ],
+   "status": "auto"
+  },
+  "trace-retention": {
+   "name": "Trace retention",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-hop-authority-inheritance": {
+   "name": "Per-hop authority inheritance",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "chain-identity": {
+   "name": "Chain identity",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "interaction-layer": {
+   "name": "Interaction layer",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "multi-agent-observability": {
+   "name": "Multi-Agent Observability",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "interaction-level-visibility": {
+   "name": "Interaction-Level Visibility",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "multi-agent-observability-a-guide-to-interaction-level-visibility": {
+   "name": "Multi-Agent Observability: A Guide to Interaction-Level Visibility",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "a2a-securityschemes": {
+   "name": "A2A securitySchemes",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "end-to-end-observability": {
+   "name": "end-to-end observability",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "llm-call-tracing": {
+   "name": "LLM call tracing",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agent-step-tracing": {
+   "name": "agent step tracing",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "interaction-and-delegation-tracing": {
+   "name": "interaction and delegation tracing",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "audit-export": {
+   "name": "audit export",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "delegation-authority": {
+   "name": "delegation authority",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cross-company-edges": {
+   "name": "cross-company edges",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tracestate": {
+   "name": "tracestate",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "canonical-task-identifier": {
+   "name": "canonical task identifier",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "audit-layer-query": {
+   "name": "audit-layer query",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "four-layers": {
+   "name": "four layers",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "identity-conflation": {
+   "name": "Identity conflation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -113920,6 +114072,146 @@
    "string": 0.96,
    "cosine": 0.893,
    "note": "notes-on-a-new-framework-for-evaluating-voice-agents-eva",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Per-agent latency rollup",
+   "b": "top-level latency rollups",
+   "b_id": "top-level-latency-rollups",
+   "string": 0.75,
+   "cosine": 0.827,
+   "note": "authority-records-not-traces-decide-what-stays-per-agent-at-delegation-boundaries",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Wrong-exchange failure",
+   "b": "wrong-reason failures",
+   "b_id": "wrong-reason-failures",
+   "string": 0.81,
+   "cosine": 0.82,
+   "note": "authority-records-not-traces-decide-what-stays-per-agent-at-delegation-boundaries",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Authority grant",
+   "b": "authority graph",
+   "b_id": "authority-graph",
+   "string": 0.867,
+   "cosine": 0.763,
+   "note": "authority-records-not-traces-decide-what-stays-per-agent-at-delegation-boundaries",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Interaction record",
+   "b": "interaction",
+   "b_id": "interaction",
+   "string": 0.759,
+   "cosine": 0.866,
+   "note": "authority-records-not-traces-decide-what-stays-per-agent-at-delegation-boundaries",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Trace retention",
+   "b": "trace deletion",
+   "b_id": "trace-deletion",
+   "string": 0.828,
+   "cosine": 0.83,
+   "note": "authority-records-not-traces-decide-what-stays-per-agent-at-delegation-boundaries",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Interaction layer",
+   "b": "action layer",
+   "b_id": "action-layer",
+   "string": 0.828,
+   "cosine": 0.823,
+   "note": "authority-records-not-traces-decide-what-stays-per-agent-at-delegation-boundaries",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Multi-Agent Observability",
+   "b": "Agent observability",
+   "b_id": "agent-observability",
+   "string": 0.864,
+   "cosine": 0.925,
+   "note": "notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Interaction-Level Visibility",
+   "b": "interaction-level misalignment",
+   "b_id": "interaction-level-misalignment",
+   "string": 0.793,
+   "cosine": 0.821,
+   "note": "notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "end-to-end observability",
+   "b": "Agent observability",
+   "b_id": "agent-observability",
+   "string": 0.791,
+   "cosine": 0.804,
+   "note": "notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "agent step tracing",
+   "b": "agent self-grading",
+   "b_id": "agent-self-grading",
+   "string": 0.778,
+   "cosine": 0.718,
+   "note": "notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "audit export",
+   "b": "audit record",
+   "b_id": "audit-record",
+   "string": 0.75,
+   "cosine": 0.777,
+   "note": "notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "delegation authority",
+   "b": "action authority",
+   "b_id": "action-authority",
+   "string": 0.833,
+   "cosine": 0.79,
+   "note": "notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "tracestate",
+   "b": "Trace store",
+   "b_id": "trace-store",
+   "string": 0.762,
+   "cosine": 0.805,
+   "note": "notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Identity conflation",
+   "b": "identity isolation",
+   "b_id": "identity-isolation",
+   "string": 0.865,
+   "cosine": 0.765,
+   "note": "notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

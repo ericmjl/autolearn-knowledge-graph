@@ -1,0 +1,94 @@
+{
+ "note": "notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility",
+ "verifier_version": "v2",
+ "candidates": 10,
+ "prompt_tokens": 1292,
+ "completion_tokens": 923,
+ "reasoning_tokens": 531,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.4,
+ "completion_tokens_all": 923,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "LLM call tracing",
+   "relation": "part_of",
+   "target": "end-to-end observability",
+   "verdict": "supported",
+   "reason": "Quote lists LLM call tracing as one of four layers of end-to-end observability."
+  },
+  {
+   "id": 1,
+   "source": "agent step tracing",
+   "relation": "part_of",
+   "target": "end-to-end observability",
+   "verdict": "supported",
+   "reason": "Quote lists agent step tracing as one of four layers of end-to-end observability."
+  },
+  {
+   "id": 2,
+   "source": "interaction and delegation tracing",
+   "relation": "part_of",
+   "target": "end-to-end observability",
+   "verdict": "supported",
+   "reason": "Quote lists interaction and delegation tracing as one of four layers."
+  },
+  {
+   "id": 3,
+   "source": "audit export",
+   "relation": "part_of",
+   "target": "end-to-end observability",
+   "verdict": "supported",
+   "reason": "Quote lists audit export as one of four layers of end-to-end observability."
+  },
+  {
+   "id": 4,
+   "source": "A2A securitySchemes",
+   "relation": "improves_on",
+   "target": "cross-company edges",
+   "verdict": "supported",
+   "reason": "Quote says A2A securitySchemes narrows the gap left by cross-company edges."
+  },
+  {
+   "id": 5,
+   "source": "audit-layer query",
+   "relation": "uses",
+   "target": "canonical task identifier",
+   "verdict": "supported",
+   "reason": "Quote says an audit-layer query descends via one canonical task identifier."
+  },
+  {
+   "id": 6,
+   "source": "LLM call tracing",
+   "relation": "part_of",
+   "target": "four layers",
+   "verdict": "supported",
+   "reason": "Quote lists LLM call tracing within four layers."
+  },
+  {
+   "id": 7,
+   "source": "interaction and delegation tracing",
+   "relation": "part_of",
+   "target": "four layers",
+   "verdict": "supported",
+   "reason": "Quote lists interaction and delegation tracing within four layers."
+  },
+  {
+   "id": 8,
+   "source": "audit export",
+   "relation": "part_of",
+   "target": "four layers",
+   "verdict": "supported",
+   "reason": "Quote lists audit export within four layers."
+  },
+  {
+   "id": 9,
+   "source": "interaction records",
+   "relation": "contrasts_with",
+   "target": "trace retention",
+   "verdict": "supported",
+   "reason": "Quote sets interaction-record retention against trace retention by comparison."
+  }
+ ]
+}
