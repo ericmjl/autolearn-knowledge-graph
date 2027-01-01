@@ -4402,6 +4402,13 @@
   "publication": "The Testing Academy",
   "date": "2026-07-11"
  },
+ "private-benchmark-contamination-rotation-and-holdout-hygiene-for-ai-labs": {
+  "title": "Private Benchmark Contamination, Rotation, and Holdout Hygiene for AI Labs",
+  "url": "https://auraone.ai/resources/blog/private-benchmark-contamination-rotation-and-holdout-hygiene",
+  "authors": "AuraOne Evaluation Team, Gurbaksh Chahal",
+  "publication": "AuraOne",
+  "date": "2026-09-25"
+ },
  "private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms": {
   "title": "Private Benchmarking to Prevent Contamination and Improve Comparative Evaluation of LLMs",
   "url": "https://arxiv.org/html/2403.00393v1",
