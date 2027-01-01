@@ -911,6 +911,7 @@
 - [[evidence-grounded-verdicts-not-reviewer-count-decide-whether-adversarial-review-pays|Evidence-grounded verdicts, not reviewer count, decide whether adversarial review pays]]
 - [[per-action-risk-tiers-stay-honest-only-when-re-scored-as-new-action-types-appear|Per-action risk tiers stay honest only when re-scored as new action types appear]]
 - [[recalibration-re-establishes-the-abstention-drift-canary|Recalibration re-establishes the abstention-drift canary]]
+- [[chronic-delegation-compounds-cognitive-debt-invisibly-until-unaided-performance-is|Chronic delegation compounds cognitive debt invisibly until unaided performance is measured]]
 
 ## Open questions
 
