@@ -52054,6 +52054,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/production-trace-sampling-serves-risk-not-volume.md"
+    },
+    {
+      "id": "raw-should-an-agent-retrieve-its-tools-or-put-all-500-in-the-prompt",
+      "type": "RawArticle",
+      "label": "Should an agent retrieve its tools, or put all 500 in the prompt?",
+      "title": "Should an agent retrieve its tools, or put all 500 in the prompt?",
+      "url": "https://joycezhou66.github.io/tool-retrieval-bench/",
+      "hash_sha256": "4d0146aff9c298cd",
+      "fetched_at": "2027-01-01T18:00:58Z",
+      "fetch_status": "ok",
+      "domain": "joycezhou66.github.io",
+      "path": "raw/should-an-agent-retrieve-its-tools-or-put-all-500-in-the-prompt.md",
+      "created_at": "2027-01-01T18:05:40Z"
+    },
+    {
+      "id": "notes-on-should-an-agent-retrieve-its-tools-or-put-all-500-in-the-prompt",
+      "type": "SourceNote",
+      "label": "Notes on: Should an agent retrieve its tools, or put all 500 in the prompt?",
+      "title": "Notes on: Should an agent retrieve its tools, or put all 500 in the prompt?",
+      "raw": "should-an-agent-retrieve-its-tools-or-put-all-500-in-the-prompt",
+      "url": "https://joycezhou66.github.io/tool-retrieval-bench/",
+      "created_at": "2027-01-01T18:01:15Z",
+      "updated_at": "2027-01-01T18:01:15Z",
+      "path": "source-notes/notes-on-should-an-agent-retrieve-its-tools-or-put-all-500-in-the-prompt.md"
+    },
+    {
+      "id": "top-k-tool-retrieval-cuts-tokens-but-paraphrase-recall-hinges-on-example-requests",
+      "type": "EvergreenNote",
+      "label": "Top-k tool retrieval cuts tokens, but paraphrase recall hinges on example requests",
+      "title": "Top-k tool retrieval cuts tokens, but paraphrase recall hinges on example requests",
+      "slug": "top-k-tool-retrieval-cuts-tokens-but-paraphrase-recall-hinges-on-example-requests",
+      "inputs": [
+        "notes-on-should-an-agent-retrieve-its-tools-or-put-all-500-in-the-prompt",
+        "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish"
+      ],
+      "provenance_urls": [
+        "https://joycezhou66.github.io/tool-retrieval-bench/",
+        "https://arxiv.org/html/2510.20036",
+        "https://agentengineering.org/articles/designing-tools-for-agents/",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2027-01-01T18:04:32Z",
+      "updated_at": "2027-01-01T18:04:32Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/top-k-tool-retrieval-cuts-tokens-but-paraphrase-recall-hinges-on-example-requests.md"
     }
   ],
   "edges": [
@@ -80039,6 +80087,90 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-automated-regression-testing-for-custom-llms-in-2026-divinci-ai",
+      "target": "production-trace",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring",
+      "target": "production-trace",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-judge-calibration-meta-evaluation",
+      "target": "production-trace",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-evaluation-infrastructure-the-complete-guide",
+      "target": "production-trace",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-trace-sample-is-probably-hiding-the-incident-you-need",
+      "target": "tool-choice",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-trace-sample-is-probably-hiding-the-incident-you-need",
+      "target": "production-trace",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-zero-trust-authorization-and-discovery-for-enterprise-mcp",
+      "target": "production-trace",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "diversity-sampling-buys-breadth-where-uniform-sampling-buys-fidelity",
+      "target": "production-trace",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "production-trace-evaluation-catches-step-level-failures-behind-correct-answers",
+      "target": "production-trace",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "production-trace-sampling-serves-risk-not-volume",
+      "target": "tool-choice",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "production-trace-sampling-serves-risk-not-volume",
+      "target": "production-trace",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "repeated-scenario-passes-graduate-into-tiered-regression-gates",
+      "target": "production-trace",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -83652,6 +83784,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-sentinelagent-graph-based-anomaly-detection-in-llm-based-multi-agent-systems",
       "target": "raw-sentinelagent-graph-based-anomaly-detection-in-llm-based-multi-agent-systems"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-should-an-agent-retrieve-its-tools-or-put-all-500-in-the-prompt",
+      "target": "raw-should-an-agent-retrieve-its-tools-or-put-all-500-in-the-prompt"
     },
     {
       "type": "SUMMARIZES",
@@ -95574,6 +95711,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "top-k-tool-retrieval-cuts-tokens-but-paraphrase-recall-hinges-on-example-requests",
+      "target": "notes-on-should-an-agent-retrieve-its-tools-or-put-all-500-in-the-prompt"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "top-k-tool-retrieval-cuts-tokens-but-paraphrase-recall-hinges-on-example-requests",
+      "target": "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "topics-clustering-turns-per-turn-alignment-scores-into-triage",
       "target": "notes-on-how-to-evaluate-multi-turn-conversations-blog-braintrust"
     },
@@ -96368,85 +96515,22 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-automated-regression-testing-for-custom-llms-in-2026-divinci-ai",
-      "target": "production-trace",
+      "source": "top-k-tool-retrieval-cuts-tokens-but-paraphrase-recall-hinges-on-example-requests",
+      "target": "every-tool",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring",
-      "target": "production-trace",
+      "source": "top-k-tool-retrieval-cuts-tokens-but-paraphrase-recall-hinges-on-example-requests",
+      "target": "right-tool",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-judge-calibration-meta-evaluation",
-      "target": "production-trace",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-llm-evaluation-infrastructure-the-complete-guide",
-      "target": "production-trace",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-your-trace-sample-is-probably-hiding-the-incident-you-need",
-      "target": "tool-choice",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-your-trace-sample-is-probably-hiding-the-incident-you-need",
-      "target": "production-trace",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-zero-trust-authorization-and-discovery-for-enterprise-mcp",
-      "target": "production-trace",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "diversity-sampling-buys-breadth-where-uniform-sampling-buys-fidelity",
-      "target": "production-trace",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "production-trace-evaluation-catches-step-level-failures-behind-correct-answers",
-      "target": "production-trace",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "production-trace-sampling-serves-risk-not-volume",
-      "target": "tool-choice",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "production-trace-sampling-serves-risk-not-volume",
-      "target": "production-trace",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "repeated-scenario-passes-graduate-into-tiered-regression-gates",
-      "target": "production-trace",
+      "source": "top-k-tool-retrieval-cuts-tokens-but-paraphrase-recall-hinges-on-example-requests",
+      "target": "wrong-tool",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

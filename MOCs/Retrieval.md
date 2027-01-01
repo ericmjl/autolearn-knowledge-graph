@@ -95,6 +95,7 @@ How agents find, rank, ground, and keep external evidence: RAG, hybrid search, e
 - [[notes-on-when-context-bites-detecting-rag-poisoning-via-document-level-attention-collapse|When Context Bites: Detecting RAG Poisoning via Document-Level Attention Collapse]]
 - [[notes-on-documentation-freshness-signals-for-ai-retrieval-systems|Documentation Freshness Signals for AI Retrieval Systems]]
 - [[notes-on-how-to-evaluate-a-rag-system-retrieval-metrics-generation-metrics-ci-gates|How to Evaluate a RAG System (Retrieval Metrics, Generation Metrics, CI Gates)]]
+- [[notes-on-should-an-agent-retrieve-its-tools-or-put-all-500-in-the-prompt|Should an agent retrieve its tools, or put all 500 in the prompt?]]
 
 ## Notes
 
@@ -164,6 +165,7 @@ How agents find, rank, ground, and keep external evidence: RAG, hybrid search, e
 - [[discovery-stays-honest-when-the-index-rebuilds-only-on-tool-set-change|Discovery stays honest when the index rebuilds only on tool-set change]]
 - [[retrieval-time-absence-signals-do-not-make-agents-abstain|Retrieval-time absence signals do not make agents abstain]]
 - [[registry-driven-discovery-keeps-a-least-privilege-gateway-s-catalog-current|Registry-driven discovery keeps a least-privilege gateway's catalog current]]
+- [[top-k-tool-retrieval-cuts-tokens-but-paraphrase-recall-hinges-on-example-requests|Top-k tool retrieval cuts tokens, but paraphrase recall hinges on example requests]]
 
 ## See also
 
