@@ -4647,6 +4647,13 @@
   "publication": "arXiv",
   "date": "2026-05-08"
  },
+ "regression-testing-for-ai-agents-a-practical-guide": {
+  "title": "Regression Testing for AI Agents: A Practical Guide",
+  "url": "https://dprovenance.dev/guides/regression-testing-for-ai-agents/",
+  "authors": "",
+  "publication": "DProvenanceKit",
+  "date": "2026-07-03"
+ },
  "regression-testing-non-deterministic-ai-agents-in-ci": {
   "title": "Regression testing non-deterministic AI agents in CI",
   "url": "https://www.dailyferment.com/regression-testing-non-deterministic-ai-agents-ci-retries/",
