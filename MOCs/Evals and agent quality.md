@@ -441,6 +441,7 @@
 - [[notes-on-risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base|Risk-Tiered Human Approval Gates for Agent Actions - AI Infrastructure Knowledge Base]]
 - [[notes-on-llm-as-a-judge-calibration-interview-questions-and-scenario-answers|LLM-as-a-Judge Calibration Interview Questions and Scenario Answers]]
 - [[notes-on-why-your-llm-alerting-is-always-two-weeks-late-tianpan-co|Why Your LLM Alerting Is Always Two Weeks Late - TianPan.co]]
+- [[notes-on-how-to-prove-an-ai-agent-did-not-do-something|How to Prove an AI Agent Did Not Do Something]]
 
 ## Notes
 
@@ -915,6 +916,7 @@
 - [[chronic-delegation-compounds-cognitive-debt-invisibly-until-unaided-performance-is|Chronic delegation compounds cognitive debt invisibly until unaided performance is measured]]
 - [[weighted-multi-metric-convergence-catches-silent-llm-degradation-days-before-complaints|Weighted multi-metric convergence catches silent LLM degradation days before complaints]]
 - [[rolling-window-calibration-plus-aci-feedback-restore-coverage-under-drift|Rolling-window calibration plus ACI feedback restore coverage under drift]]
+- [[absence-proofs-need-a-verified-hash-chain-and-measured-witness-coverage|Absence proofs need a verified hash chain and measured witness coverage]]
 
 ## Open questions
 
