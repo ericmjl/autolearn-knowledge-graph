@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-llm-as-a-judge-calibration-interview-questions-and-scenario-answers",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 952,
+ "completion_tokens": 865,
+ "reasoning_tokens": 747,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.1,
+ "completion_tokens_all": 865,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "stable bridge subset",
+   "relation": "part_of",
+   "target": "calibration set",
+   "verdict": "supported",
+   "reason": "Calibration set retains a stable bridge subset as part of it."
+  },
+  {
+   "id": 1,
+   "source": "drift monitoring",
+   "relation": "uses",
+   "target": "sentinel set",
+   "verdict": "supported",
+   "reason": "Drift monitoring watches a sentinel set."
+  },
+  {
+   "id": 2,
+   "source": "abstention",
+   "relation": "measured_by",
+   "target": "abstention rate",
+   "verdict": "supported",
+   "reason": "Quote reports the abstention rate separately from failures."
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "note": "recalibration-re-establishes-the-abstention-drift-canary",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1161,
+ "completion_tokens": 1300,
+ "reasoning_tokens": 1032,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 25.6,
+ "completion_tokens_all": 1300,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "abstention-drift canary",
+   "relation": "depends_on",
+   "target": "stable bridge subset",
+   "verdict": "supported",
+   "reason": "Canary must be re-established on the stable bridge subset."
+  },
+  {
+   "id": 1,
+   "source": "recalibration",
+   "relation": "measured_by",
+   "target": "abstention share",
+   "verdict": "supported",
+   "reason": "Abstention share must return before release gate re-opens after recalibration."
+  },
+  {
+   "id": 2,
+   "source": "monitoring side",
+   "relation": "uses",
+   "target": "sentinel set",
+   "verdict": "supported",
+   "reason": "Monitoring side leans on a sentinel set."
+  },
+  {
+   "id": 3,
+   "source": "monitoring side",
+   "relation": "uses",
+   "target": "blinded human review",
+   "verdict": "supported",
+   "reason": "Monitoring side leans on blinded human review."
+  },
+  {
+   "id": 4,
+   "source": "release gate",
+   "relation": "depends_on",
+   "target": "abstention share",
+   "verdict": "supported",
+   "reason": "Release gate re-opens only after abstention share returns."
+  },
+  {
+   "id": 5,
+   "source": "change-control loop",
+   "relation": "uses",
+   "target": "drift diagnosis",
+   "verdict": "co_mention",
+   "reason": "Change-control loop and drift diagnosis are mentioned but not explicitly linked."
+  },
+  {
+   "id": 6,
+   "source": "recalibration",
+   "relation": "depends_on",
+   "target": "drift diagnosis",
+   "verdict": "supported",
+   "reason": "Drift diagnosis is required before recalibration."
+  }
+ ]
+}

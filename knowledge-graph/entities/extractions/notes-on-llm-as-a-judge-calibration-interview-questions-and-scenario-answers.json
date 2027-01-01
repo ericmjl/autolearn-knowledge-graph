@@ -1,0 +1,114 @@
+{
+ "note": "notes-on-llm-as-a-judge-calibration-interview-questions-and-scenario-answers",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "c228fda168e0121e",
+ "extracted_at": "2026-12-31T21:07:58-05:00",
+ "prompt_tokens": 1656,
+ "completion_tokens": 5203,
+ "reasoning_tokens": 4438,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 104.6,
+ "completion_tokens_all": 5203,
+ "entities": [
+  {
+   "name": "LLM-as-a-judge",
+   "type": "Method",
+   "quote": "A 20-scenario interview guide for LLM-as-a-judge calibration"
+  },
+  {
+   "name": "calibration",
+   "type": "Concept",
+   "quote": "A 20-scenario interview guide for LLM-as-a-judge calibration"
+  },
+  {
+   "name": "drift-detection loop",
+   "type": "Concept",
+   "quote": "The operational spine is a set of recalibration triggers and a drift-detection loop"
+  },
+  {
+   "name": "recalibration triggers",
+   "type": "Concept",
+   "quote": "The operational spine is a set of recalibration triggers and a drift-detection loop"
+  },
+  {
+   "name": "abstention",
+   "type": "Concept",
+   "quote": "Abstention reporting is separate from failure reporting."
+  },
+  {
+   "name": "abstention rate",
+   "type": "Metric",
+   "quote": "reports the abstention rate separately from failures"
+  },
+  {
+   "name": "calibration set",
+   "type": "Dataset",
+   "quote": "The calibration set combines representative traffic with enriched known failures"
+  },
+  {
+   "name": "stable bridge subset",
+   "type": "Concept",
+   "quote": "retains a stable bridge subset for comparison across judge changes"
+  },
+  {
+   "name": "drift monitoring",
+   "type": "Concept",
+   "quote": "Drift monitoring samples judged cases for blinded human review and watches a sentinel set."
+  },
+  {
+   "name": "sentinel set",
+   "type": "Concept",
+   "quote": "Drift monitoring samples judged cases for blinded human review and watches a sentinel set."
+  },
+  {
+   "name": "agreement",
+   "type": "Metric",
+   "quote": "Focusing on aggregate agreement hides costly slice errors."
+  },
+  {
+   "name": "LLM-as-a-Judge Calibration Interview Questions and Scenario Answers",
+   "type": "Paper",
+   "quote": "# Notes on: LLM-as-a-Judge Calibration Interview Questions and Scenario Answers"
+  }
+ ],
+ "relations": [
+  {
+   "source": "stable bridge subset",
+   "relation": "part_of",
+   "target": "calibration set",
+   "quote": "The calibration set combines representative traffic with enriched known failures, adversarial constructions, and near-boundary outputs, keeps source proportions as metadata, refreshes the rare-failure pool from incident reviews, and retains a stable bridge subset for comparison across judge changes.",
+   "verifier": "supported",
+   "verifier_reason": "Calibration set retains a stable bridge subset as part of it."
+  },
+  {
+   "source": "drift monitoring",
+   "relation": "uses",
+   "target": "sentinel set",
+   "quote": "Drift monitoring samples judged cases for blinded human review and watches a sentinel set.",
+   "verifier": "supported",
+   "verifier_reason": "Drift monitoring watches a sentinel set.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "abstention",
+   "relation": "measured_by",
+   "target": "abstention rate",
+   "quote": "reports the abstention rate separately from failures",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports the abstention rate separately from failures."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

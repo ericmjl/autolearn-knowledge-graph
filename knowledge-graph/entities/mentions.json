@@ -99099,6 +99099,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-llm-as-a-judge-calibration-interview-questions-and-scenario-answers",
+  "kind": "source-note",
+  "surface": "LLM-as-a-judge",
+  "type": "Method",
+  "quote": "A 20-scenario interview guide for LLM-as-a-judge calibration",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-calibration-interview-questions-and-scenario-answers",
+  "kind": "source-note",
+  "surface": "calibration",
+  "type": "Concept",
+  "quote": "A 20-scenario interview guide for LLM-as-a-judge calibration",
+  "id": "calibration",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-calibration-interview-questions-and-scenario-answers",
+  "kind": "source-note",
+  "surface": "drift-detection loop",
+  "type": "Concept",
+  "quote": "The operational spine is a set of recalibration triggers and a drift-detection loop",
+  "id": "drift-detection-loop",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-calibration-interview-questions-and-scenario-answers",
+  "kind": "source-note",
+  "surface": "recalibration triggers",
+  "type": "Concept",
+  "quote": "The operational spine is a set of recalibration triggers and a drift-detection loop",
+  "id": "recalibration-triggers",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-calibration-interview-questions-and-scenario-answers",
+  "kind": "source-note",
+  "surface": "abstention",
+  "type": "Concept",
+  "quote": "Abstention reporting is separate from failure reporting.",
+  "id": "abstention",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-calibration-interview-questions-and-scenario-answers",
+  "kind": "source-note",
+  "surface": "abstention rate",
+  "type": "Metric",
+  "quote": "reports the abstention rate separately from failures",
+  "id": "abstention-rate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-calibration-interview-questions-and-scenario-answers",
+  "kind": "source-note",
+  "surface": "calibration set",
+  "type": "Dataset",
+  "quote": "The calibration set combines representative traffic with enriched known failures",
+  "id": "calibration-set",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-calibration-interview-questions-and-scenario-answers",
+  "kind": "source-note",
+  "surface": "stable bridge subset",
+  "type": "Concept",
+  "quote": "retains a stable bridge subset for comparison across judge changes",
+  "id": "stable-bridge-subset",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-calibration-interview-questions-and-scenario-answers",
+  "kind": "source-note",
+  "surface": "drift monitoring",
+  "type": "Concept",
+  "quote": "Drift monitoring samples judged cases for blinded human review and watches a sentinel set.",
+  "id": "drift-monitoring",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-calibration-interview-questions-and-scenario-answers",
+  "kind": "source-note",
+  "surface": "sentinel set",
+  "type": "Concept",
+  "quote": "Drift monitoring samples judged cases for blinded human review and watches a sentinel set.",
+  "id": "sentinel-set",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-calibration-interview-questions-and-scenario-answers",
+  "kind": "source-note",
+  "surface": "agreement",
+  "type": "Metric",
+  "quote": "Focusing on aggregate agreement hides costly slice errors.",
+  "id": "agreement",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-calibration-interview-questions-and-scenario-answers",
+  "kind": "source-note",
+  "surface": "LLM-as-a-Judge Calibration Interview Questions and Scenario Answers",
+  "type": "Paper",
+  "quote": "# Notes on: LLM-as-a-Judge Calibration Interview Questions and Scenario Answers",
+  "id": "llm-as-a-judge-calibration-interview-questions-and-scenario-answers",
+  "how": "new"
+ },
+ {
   "note": "notes-on-llm-as-a-judge-calibration-stopping-self-bias-verdict-flips-silent-truncations-josh-durey",
   "kind": "source-note",
   "surface": "Josh Durey",
@@ -121956,7 +122064,7 @@
   "type": "Tool",
   "quote": "GAIE reports 84-97% velocity preserved.",
   "id": "gaie",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base",
@@ -121965,7 +122073,7 @@
   "type": "Metric",
   "quote": "reports graduated oversight preserves 84-97% of agentic coding velocity (91% central estimate)",
   "id": "velocity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base",
@@ -121974,7 +122082,7 @@
   "type": "Concept",
   "quote": "a maker-checker invariant for the Multi-approve rung",
   "id": "maker-checker-invariant",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base",
@@ -121983,7 +122091,7 @@
   "type": "Concept",
   "quote": "tier classification can go stale when new tools or action types appear",
   "id": "tier-classification",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base",
@@ -121992,7 +122100,7 @@
   "type": "Concept",
   "quote": "the Validate check itself can silently rubber-stamp",
   "id": "validate-check",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base",
@@ -122001,7 +122109,7 @@
   "type": "Concept",
   "quote": "The classifier is also tested for monotonicity: raising any risk factor must never lower the assigned tier.",
   "id": "monotonicity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base",
@@ -122010,7 +122118,7 @@
   "type": "Metric",
   "quote": "A combined score in 0..6 picks the baseline tier",
   "id": "combined-score",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base",
@@ -122019,7 +122127,7 @@
   "type": "Concept",
   "quote": "with MCP elicitation and LangGraph human-in-the-loop as the Approve rung",
   "id": "approve-rung",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base",
@@ -122028,7 +122136,7 @@
   "type": "Concept",
   "quote": "a maker-checker invariant for the Multi-approve rung",
   "id": "multi-approve",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base",
@@ -122037,7 +122145,7 @@
   "type": "Tool",
   "quote": "MCP elicitation gives three responses, never a silent close.",
   "id": "mcp-elicitation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base",
@@ -122046,7 +122154,7 @@
   "type": "Tool",
   "quote": "with MCP elicitation and LangGraph human-in-the-loop as the Approve rung",
   "id": "langgraph-human-in-the-loop",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-root-cause-attribution-is-a-search-problem-continual-search-for-long-horizon-agent",
@@ -149784,7 +149892,7 @@
   "type": "Concept",
   "quote": "Per-action risk tiers stay honest only when they get re-scored as new action types appear",
   "id": "per-action-risk-tiers",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-action-risk-tiers-stay-honest-only-when-re-scored-as-new-action-types-appear",
@@ -149793,7 +149901,7 @@
   "type": "Concept",
   "quote": "A gate with a perfect promotion policy on a stale tier is governance theater",
   "id": "governance-theater",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-action-risk-tiers-stay-honest-only-when-re-scored-as-new-action-types-appear",
@@ -149802,7 +149910,7 @@
   "type": "Concept",
   "quote": "A gate with a perfect promotion policy on a stale tier is governance theater",
   "id": "stale-tier",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-action-risk-tiers-stay-honest-only-when-re-scored-as-new-action-types-appear",
@@ -149811,7 +149919,7 @@
   "type": "Method",
   "quote": "Graduated oversight preserves 84-97% of agentic coding velocity (91% central estimate) while keeping compliance evidence coverage.",
   "id": "graduated-oversight",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-action-risk-tiers-stay-honest-only-when-re-scored-as-new-action-types-appear",
@@ -149820,7 +149928,7 @@
   "type": "Metric",
   "quote": "Graduated oversight preserves 84-97% of agentic coding velocity (91% central estimate) while keeping compliance evidence coverage.",
   "id": "agentic-coding-velocity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-action-risk-tiers-stay-honest-only-when-re-scored-as-new-action-types-appear",
@@ -149847,7 +149955,7 @@
   "type": "Concept",
   "quote": "The rung-setting classification needs its own survival test: a Validate gate that never answers with a third outcome, a maker-checker invariant that rejects self-approval and double-counted replays, and a monotonicity test run on the classifier itself.",
   "id": "survival-test",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-action-risk-tiers-stay-honest-only-when-re-scored-as-new-action-types-appear",
@@ -149856,7 +149964,7 @@
   "type": "Concept",
   "quote": "The rung-setting classification needs its own survival test: a Validate gate that never answers with a third outcome, a maker-checker invariant that rejects self-approval and double-counted replays, and a monotonicity test run on the classifier itself.",
   "id": "validate-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-action-risk-tiers-stay-honest-only-when-re-scored-as-new-action-types-appear",
@@ -149874,7 +149982,7 @@
   "type": "Method",
   "quote": "The rung-setting classification needs its own survival test: a Validate gate that never answers with a third outcome, a maker-checker invariant that rejects self-approval and double-counted replays, and a monotonicity test run on the classifier itself.",
   "id": "monotonicity-test",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-agent-calibration-needs-a-real-time-final-layer-guardrail-monitor",
@@ -157939,6 +158047,105 @@
   "quote": "Recalibrating a probe's alarm threshold after an evasion fine-tune wins back most of the lost catches",
   "id": "alarm-threshold",
   "how": "alias"
+ },
+ {
+  "note": "recalibration-re-establishes-the-abstention-drift-canary",
+  "kind": "evergreen",
+  "surface": "abstention-drift canary",
+  "type": "Concept",
+  "quote": "Recalibration does not reset the abstention-drift canary in place: the canary has to be re-established on a stable bridge subset after any judge change",
+  "id": "abstention-drift-canary",
+  "how": "alias"
+ },
+ {
+  "note": "recalibration-re-establishes-the-abstention-drift-canary",
+  "kind": "evergreen",
+  "surface": "recalibration",
+  "type": "Concept",
+  "quote": "The practical consequence is that recalibration is a re-measurement, not a stamp.",
+  "id": "recalibration",
+  "how": "alias"
+ },
+ {
+  "note": "recalibration-re-establishes-the-abstention-drift-canary",
+  "kind": "evergreen",
+  "surface": "stable bridge subset",
+  "type": "Dataset",
+  "quote": "the canary has to be re-established on a stable bridge subset after any judge change",
+  "id": "stable-bridge-subset",
+  "how": "alias"
+ },
+ {
+  "note": "recalibration-re-establishes-the-abstention-drift-canary",
+  "kind": "evergreen",
+  "surface": "sentinel set",
+  "type": "Dataset",
+  "quote": "the monitoring side leans on a sentinel set plus blinded human review",
+  "id": "sentinel-set",
+  "how": "alias"
+ },
+ {
+  "note": "recalibration-re-establishes-the-abstention-drift-canary",
+  "kind": "evergreen",
+  "surface": "drift diagnosis",
+  "type": "Method",
+  "quote": "it requires drift diagnosis to compare four lineages (judge, rubric, application distribution, reference context) before recalibration",
+  "id": "drift-diagnosis",
+  "how": "new"
+ },
+ {
+  "note": "recalibration-re-establishes-the-abstention-drift-canary",
+  "kind": "evergreen",
+  "surface": "change-control loop",
+  "type": "Concept",
+  "quote": "The mechanism is in the change-control loop.",
+  "id": "change-control-loop",
+  "how": "new"
+ },
+ {
+  "note": "recalibration-re-establishes-the-abstention-drift-canary",
+  "kind": "evergreen",
+  "surface": "abstention share",
+  "type": "Metric",
+  "quote": "demand that the abstention share return to its pre-drift band before a release gate re-opens",
+  "id": "abstention-share",
+  "how": "alias"
+ },
+ {
+  "note": "recalibration-re-establishes-the-abstention-drift-canary",
+  "kind": "evergreen",
+  "surface": "release gate",
+  "type": "Concept",
+  "quote": "before a release gate re-opens",
+  "id": "release-gate",
+  "how": "alias"
+ },
+ {
+  "note": "recalibration-re-establishes-the-abstention-drift-canary",
+  "kind": "evergreen",
+  "surface": "blinded human review",
+  "type": "Method",
+  "quote": "the monitoring side leans on a sentinel set plus blinded human review",
+  "id": "blinded-human-review",
+  "how": "new"
+ },
+ {
+  "note": "recalibration-re-establishes-the-abstention-drift-canary",
+  "kind": "evergreen",
+  "surface": "rare-failure pool",
+  "type": "Concept",
+  "quote": "The interview-questions source keeps the rare-failure pool stable across judge changes",
+  "id": "rare-failure-pool",
+  "how": "new"
+ },
+ {
+  "note": "recalibration-re-establishes-the-abstention-drift-canary",
+  "kind": "evergreen",
+  "surface": "monitoring side",
+  "type": "Concept",
+  "quote": "the monitoring side leans on a sentinel set plus blinded human review",
+  "id": "monitoring-side",
+  "how": "new"
  },
  {
   "note": "recency-sliced-scores-expose-the-drift-the-aggregate-hides",

@@ -62475,7 +62475,9 @@
   "abstention-drift-canary": {
    "name": "abstention drift canary",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "abstention-drift canary"
+   ],
    "status": "auto"
   },
   "calibrated-abstention-source": {
@@ -71367,6 +71369,60 @@
   "monotonicity-test": {
    "name": "monotonicity test",
    "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "drift-detection-loop": {
+   "name": "drift-detection loop",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "recalibration-triggers": {
+   "name": "recalibration triggers",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stable-bridge-subset": {
+   "name": "stable bridge subset",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "llm-as-a-judge-calibration-interview-questions-and-scenario-answers": {
+   "name": "LLM-as-a-Judge Calibration Interview Questions and Scenario Answers",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "drift-diagnosis": {
+   "name": "drift diagnosis",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "change-control-loop": {
+   "name": "change-control loop",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "blinded-human-review": {
+   "name": "blinded human review",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rare-failure-pool": {
+   "name": "rare-failure pool",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "monitoring-side": {
+   "name": "monitoring side",
+   "type": "Concept",
    "aliases": [],
    "status": "auto"
   }
@@ -111664,6 +111720,66 @@
    "string": 0.828,
    "cosine": 0.9,
    "note": "per-action-risk-tiers-stay-honest-only-when-re-scored-as-new-action-types-appear",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "drift-detection loop",
+   "b": "drift detection",
+   "b_id": "drift-detection",
+   "string": 0.857,
+   "cosine": 0.904,
+   "note": "notes-on-llm-as-a-judge-calibration-interview-questions-and-scenario-answers",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "recalibration triggers",
+   "b": "revalidation triggers",
+   "b_id": "revalidation-triggers",
+   "string": 0.878,
+   "cosine": 0.808,
+   "note": "notes-on-llm-as-a-judge-calibration-interview-questions-and-scenario-answers",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "LLM-as-a-Judge Calibration Interview Questions and Scenario Answers",
+   "b": "LLM-as-a-Judge Calibration",
+   "b_id": "llm-as-a-judge-calibration",
+   "string": 0.565,
+   "cosine": 0.897,
+   "note": "notes-on-llm-as-a-judge-calibration-interview-questions-and-scenario-answers",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "change-control loop",
+   "b": "control loop",
+   "b_id": "control-loop",
+   "string": 0.774,
+   "cosine": 0.9,
+   "note": "recalibration-re-establishes-the-abstention-drift-canary",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "blinded human review",
+   "b": "unblinded review",
+   "b_id": "unblinded-review",
+   "string": 0.778,
+   "cosine": 0.785,
+   "note": "recalibration-re-establishes-the-abstention-drift-canary",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "monitoring side",
+   "b": "monitoring cascade",
+   "b_id": "monitoring-cascade",
+   "string": 0.848,
+   "cosine": 0.76,
+   "note": "recalibration-re-establishes-the-abstention-drift-canary",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

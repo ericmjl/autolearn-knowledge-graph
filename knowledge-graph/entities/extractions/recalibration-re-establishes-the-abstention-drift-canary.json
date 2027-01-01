@@ -1,0 +1,144 @@
+{
+ "note": "recalibration-re-establishes-the-abstention-drift-canary",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "6ce509ea0b7da742",
+ "extracted_at": "2026-12-31T21:07:32-05:00",
+ "prompt_tokens": 1396,
+ "completion_tokens": 4648,
+ "reasoning_tokens": 3608,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 78.2,
+ "completion_tokens_all": 4648,
+ "entities": [
+  {
+   "name": "abstention-drift canary",
+   "type": "Concept",
+   "quote": "Recalibration does not reset the abstention-drift canary in place: the canary has to be re-established on a stable bridge subset after any judge change"
+  },
+  {
+   "name": "recalibration",
+   "type": "Concept",
+   "quote": "The practical consequence is that recalibration is a re-measurement, not a stamp."
+  },
+  {
+   "name": "stable bridge subset",
+   "type": "Dataset",
+   "quote": "the canary has to be re-established on a stable bridge subset after any judge change"
+  },
+  {
+   "name": "sentinel set",
+   "type": "Dataset",
+   "quote": "the monitoring side leans on a sentinel set plus blinded human review"
+  },
+  {
+   "name": "drift diagnosis",
+   "type": "Method",
+   "quote": "it requires drift diagnosis to compare four lineages (judge, rubric, application distribution, reference context) before recalibration"
+  },
+  {
+   "name": "change-control loop",
+   "type": "Concept",
+   "quote": "The mechanism is in the change-control loop."
+  },
+  {
+   "name": "abstention share",
+   "type": "Metric",
+   "quote": "demand that the abstention share return to its pre-drift band before a release gate re-opens"
+  },
+  {
+   "name": "release gate",
+   "type": "Concept",
+   "quote": "before a release gate re-opens"
+  },
+  {
+   "name": "blinded human review",
+   "type": "Method",
+   "quote": "the monitoring side leans on a sentinel set plus blinded human review"
+  },
+  {
+   "name": "rare-failure pool",
+   "type": "Concept",
+   "quote": "The interview-questions source keeps the rare-failure pool stable across judge changes"
+  },
+  {
+   "name": "monitoring side",
+   "type": "Concept",
+   "quote": "the monitoring side leans on a sentinel set plus blinded human review"
+  }
+ ],
+ "relations": [
+  {
+   "source": "abstention-drift canary",
+   "relation": "depends_on",
+   "target": "stable bridge subset",
+   "quote": "Recalibration does not reset the abstention-drift canary in place: the canary has to be re-established on a stable bridge subset after any judge change",
+   "verifier": "supported",
+   "verifier_reason": "Canary must be re-established on the stable bridge subset."
+  },
+  {
+   "source": "recalibration",
+   "relation": "measured_by",
+   "target": "abstention share",
+   "quote": "After any recalibration, re-run the bridge subset and the sentinel set, compare abstention and disagreement by criterion and slice, and demand that the abstention share return to its pre-drift band before a release gate re-opens.",
+   "verifier": "supported",
+   "verifier_reason": "Abstention share must return before release gate re-opens after recalibration."
+  },
+  {
+   "source": "monitoring side",
+   "relation": "uses",
+   "target": "sentinel set",
+   "quote": "the monitoring side leans on a sentinel set plus blinded human review",
+   "verifier": "supported",
+   "verifier_reason": "Monitoring side leans on a sentinel set.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "monitoring side",
+   "relation": "uses",
+   "target": "blinded human review",
+   "quote": "the monitoring side leans on a sentinel set plus blinded human review",
+   "verifier": "supported",
+   "verifier_reason": "Monitoring side leans on blinded human review.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "release gate",
+   "relation": "depends_on",
+   "target": "abstention share",
+   "quote": "demand that the abstention share return to its pre-drift band before a release gate re-opens",
+   "verifier": "supported",
+   "verifier_reason": "Release gate re-opens only after abstention share returns."
+  },
+  {
+   "source": "recalibration",
+   "relation": "depends_on",
+   "target": "drift diagnosis",
+   "quote": "it requires drift diagnosis to compare four lineages (judge, rubric, application distribution, reference context) before recalibration",
+   "verifier": "supported",
+   "verifier_reason": "Drift diagnosis is required before recalibration."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "change-control loop",
+   "relation": "uses",
+   "target": "drift diagnosis",
+   "quote": "The mechanism is in the change-control loop. The interview-questions source names rubric, judge prompt, model, output format, domain mix, and application behavior as the recalibration triggers, and it requires drift diagnosis to compare four lineages",
+   "verifier": "co_mention",
+   "verifier_reason": "Change-control loop and drift diagnosis are mentioned but not explicitly linked."
+  }
+ ]
+}
