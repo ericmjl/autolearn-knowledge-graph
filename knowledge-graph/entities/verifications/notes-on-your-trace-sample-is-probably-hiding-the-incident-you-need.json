@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-your-trace-sample-is-probably-hiding-the-incident-you-need",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1120,
+ "completion_tokens": 767,
+ "reasoning_tokens": 505,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.3,
+ "completion_tokens_all": 767,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "capture",
+   "relation": "part_of",
+   "target": "three-decision sampling design",
+   "verdict": "supported",
+   "reason": "Quote lists capture as one of three decisions in the design."
+  },
+  {
+   "id": 1,
+   "source": "payload policy",
+   "relation": "part_of",
+   "target": "three-decision sampling design",
+   "verdict": "supported",
+   "reason": "Quote lists payload policy as one of three decisions."
+  },
+  {
+   "id": 2,
+   "source": "evaluation selection",
+   "relation": "part_of",
+   "target": "three-decision sampling design",
+   "verdict": "supported",
+   "reason": "Quote lists evaluation selection as one of three decisions."
+  },
+  {
+   "id": 3,
+   "source": "deterministic bucketing",
+   "relation": "improves_on",
+   "target": "random selection",
+   "verdict": "supported",
+   "reason": "Quote says deterministic bucketing beats random selection."
+  },
+  {
+   "id": 4,
+   "source": "population coverage",
+   "relation": "contrasts_with",
+   "target": "trace completeness",
+   "verdict": "supported",
+   "reason": "Quote contrasts population coverage with trace completeness via while."
+  },
+  {
+   "id": 5,
+   "source": "head-sample capture",
+   "relation": "contrasts_with",
+   "target": "trace_include_sensitive_data=False",
+   "verdict": "supported",
+   "reason": "Quote sets broad capture with False against head-sample capture."
+  },
+  {
+   "id": 6,
+   "source": "uniform production trace sample",
+   "relation": "contrasts_with",
+   "target": "three-decision sampling design",
+   "verdict": "supported",
+   "reason": "Quote contrasts uniform sample's weakness with the three-decision fix."
+  }
+ ]
+}

@@ -14082,7 +14082,7 @@
   "type": "Metric",
   "quote": "The approval-gates source adds the seeded-case catch rate: in a test with 1,053 paid testers",
   "id": "seeded-case-catch-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded",
@@ -94767,7 +94767,7 @@
   "type": "Concept",
   "quote": "Lies-in-the-Loop forges what the reviewer sees.",
   "id": "lies-in-the-loop",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-human-in-the-loop-ai-agents-approval-gates-that-work",
@@ -94776,7 +94776,7 @@
   "type": "Method",
   "quote": "Canonical action rendering defeats summary forging.",
   "id": "canonical-action-rendering",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-human-in-the-loop-ai-agents-approval-gates-that-work",
@@ -94785,7 +94785,7 @@
   "type": "Method",
   "quote": "Approval binding blocks post-approval substitution.",
   "id": "approval-binding",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-human-in-the-loop-ai-agents-approval-gates-that-work",
@@ -94794,7 +94794,7 @@
   "type": "Concept",
   "quote": "Approval binding blocks post-approval substitution.",
   "id": "post-approval-substitution",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-human-in-the-loop-ai-agents-approval-gates-that-work",
@@ -94803,7 +94803,7 @@
   "type": "Concept",
   "quote": "high rate, short decisions and low catch rate together signal a rubber-stamp gate.",
   "id": "rubber-stamp-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-human-in-the-loop-ai-agents-approval-gates-that-work",
@@ -94812,7 +94812,7 @@
   "type": "Paper",
   "quote": "the Loopjacking paper demonstrated the representation and substitution attacks in seven Agno AgentOS releases up to 3.0.9",
   "id": "loopjacking-paper",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-human-in-the-loop-ai-agents-approval-gates-that-work",
@@ -94839,7 +94839,7 @@
   "type": "Metric",
   "quote": "average decision time in seconds (should not drop)",
   "id": "decision-time",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-human-in-the-loop-ai-agents-approval-gates-that-work",
@@ -94848,7 +94848,7 @@
   "type": "Tool",
   "quote": "seven Agno AgentOS releases up to 3.0.9",
   "id": "agno-agentos",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
@@ -149913,6 +149913,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-your-trace-sample-is-probably-hiding-the-incident-you-need",
+  "kind": "source-note",
+  "surface": "uniform production trace sample",
+  "type": "Concept",
+  "quote": "The guide argues that a uniform production trace sample answers what ordinary traffic looks like while hiding the rare paths that drive release risk",
+  "id": "uniform-production-trace-sample",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-trace-sample-is-probably-hiding-the-incident-you-need",
+  "kind": "source-note",
+  "surface": "three-decision sampling design",
+  "type": "Concept",
+  "quote": "the fix is a three-decision sampling design (capture, payload policy, evaluation selection)",
+  "id": "three-decision-sampling-design",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-trace-sample-is-probably-hiding-the-incident-you-need",
+  "kind": "source-note",
+  "surface": "capture",
+  "type": "Concept",
+  "quote": "Capture decides whether the trace exists, payload policy decides whether model and tool inputs and outputs are included, and evaluation selection decides which available traces are graded",
+  "id": "capture",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-trace-sample-is-probably-hiding-the-incident-you-need",
+  "kind": "source-note",
+  "surface": "payload policy",
+  "type": "Concept",
+  "quote": "Capture decides whether the trace exists, payload policy decides whether model and tool inputs and outputs are included, and evaluation selection decides which available traces are graded",
+  "id": "payload-policy",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-trace-sample-is-probably-hiding-the-incident-you-need",
+  "kind": "source-note",
+  "surface": "evaluation selection",
+  "type": "Concept",
+  "quote": "Capture decides whether the trace exists, payload policy decides whether model and tool inputs and outputs are included, and evaluation selection decides which available traces are graded",
+  "id": "evaluation-selection",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-trace-sample-is-probably-hiding-the-incident-you-need",
+  "kind": "source-note",
+  "surface": "population ledger",
+  "type": "Concept",
+  "quote": "Use a request log recording a safe request ID, timestamp, workflow version, route, experiment cohort, and coarse outcome as the population ledger",
+  "id": "population-ledger",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-trace-sample-is-probably-hiding-the-incident-you-need",
+  "kind": "source-note",
+  "surface": "deterministic bucketing",
+  "type": "Method",
+  "quote": "Deterministic bucketing beats random selection.",
+  "id": "deterministic-bucketing",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-trace-sample-is-probably-hiding-the-incident-you-need",
+  "kind": "source-note",
+  "surface": "random selection",
+  "type": "Method",
+  "quote": "Deterministic bucketing beats random selection.",
+  "id": "random-selection",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-trace-sample-is-probably-hiding-the-incident-you-need",
+  "kind": "source-note",
+  "surface": "population coverage",
+  "type": "Concept",
+  "quote": "sampling audits establish population coverage",
+  "id": "population-coverage",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-trace-sample-is-probably-hiding-the-incident-you-need",
+  "kind": "source-note",
+  "surface": "trace completeness",
+  "type": "Concept",
+  "quote": "separate instrumentation contract tests must establish trace completeness",
+  "id": "trace-completeness",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-trace-sample-is-probably-hiding-the-incident-you-need",
+  "kind": "source-note",
+  "surface": "head-sample capture",
+  "type": "Method",
+  "quote": "at higher volume or stricter data controls, head-sample capture and accept that some incidents will only have request logs",
+  "id": "head-sample-capture",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-trace-sample-is-probably-hiding-the-incident-you-need",
+  "kind": "source-note",
+  "surface": "trace_include_sensitive_data=False",
+  "type": "Tool",
+  "quote": "capture safe trace structure broadly with trace_include_sensitive_data=False then select a stratified set for grading",
+  "id": "trace_include_sensitive_data-false",
+  "how": "new"
+ },
+ {
   "note": "notes-on-your-users-drift-while-your-model-stands-still-tianpan-co",
   "kind": "source-note",
   "surface": "Tian Pan",
@@ -157047,6 +157155,114 @@
   "type": "Method",
   "quote": "The production workflow, per the MLflow source, annotates traces with ground truth",
   "id": "production-workflow",
+  "how": "alias"
+ },
+ {
+  "note": "production-trace-sampling-serves-risk-not-volume",
+  "kind": "evergreen",
+  "surface": "production trace sampling",
+  "type": "Concept",
+  "quote": "Production trace sampling serves risk, not volume.",
+  "id": "production-trace-sampling",
+  "how": "new"
+ },
+ {
+  "note": "production-trace-sampling-serves-risk-not-volume",
+  "kind": "evergreen",
+  "surface": "uniform sample",
+  "type": "Concept",
+  "quote": "A uniform sample answers what ordinary traffic looks like while release risk hides in rare tools",
+  "id": "uniform-sample",
+  "how": "new"
+ },
+ {
+  "note": "production-trace-sampling-serves-risk-not-volume",
+  "kind": "evergreen",
+  "surface": "sampling rule",
+  "type": "Concept",
+  "quote": "the sampling rule needs an independent request log as a population ledger",
+  "id": "sampling-rules",
+  "how": "alias"
+ },
+ {
+  "note": "production-trace-sampling-serves-risk-not-volume",
+  "kind": "evergreen",
+  "surface": "population ledger",
+  "type": "Concept",
+  "quote": "the sampling rule needs an independent request log as a population ledger",
+  "id": "population-ledger",
+  "how": "alias"
+ },
+ {
+  "note": "production-trace-sampling-serves-risk-not-volume",
+  "kind": "evergreen",
+  "surface": "deterministic bucketing",
+  "type": "Method",
+  "quote": "Deterministic bucketing gives reproducibility: hash a stable nonsecret identifier into a fixed range",
+  "id": "deterministic-bucketing",
+  "how": "alias"
+ },
+ {
+  "note": "production-trace-sampling-serves-risk-not-volume",
+  "kind": "evergreen",
+  "surface": "process-local randomness",
+  "type": "Concept",
+  "quote": "instead of relying on process-local randomness",
+  "id": "process-local-randomness",
+  "how": "new"
+ },
+ {
+  "note": "production-trace-sampling-serves-risk-not-volume",
+  "kind": "evergreen",
+  "surface": "sampling",
+  "type": "Concept",
+  "quote": "The mechanism splits sampling into three separate decisions",
+  "id": "sampling-pipeline",
+  "how": "alias"
+ },
+ {
+  "note": "production-trace-sampling-serves-risk-not-volume",
+  "kind": "evergreen",
+  "surface": "evaluation selection",
+  "type": "Concept",
+  "quote": "evaluation selection decides which available traces get graded",
+  "id": "evaluation-selection",
+  "how": "alias"
+ },
+ {
+  "note": "production-trace-sampling-serves-risk-not-volume",
+  "kind": "evergreen",
+  "surface": "payload policy",
+  "type": "Concept",
+  "quote": "payload policy decides whether model and tool inputs and outputs are stored",
+  "id": "payload-policy",
+  "how": "alias"
+ },
+ {
+  "note": "production-trace-sampling-serves-risk-not-volume",
+  "kind": "evergreen",
+  "surface": "capture",
+  "type": "Concept",
+  "quote": "capture decides whether the trace exists",
+  "id": "capture",
+  "how": "alias"
+ },
+ {
+  "note": "production-trace-sampling-serves-risk-not-volume",
+  "kind": "evergreen",
+  "surface": "trace_include_sensitive_data=False",
+  "type": "Concept",
+  "quote": "capture safe trace structure broadly with trace_include_sensitive_data=False",
+  "id": "trace_include_sensitive_data-false",
+  "how": "alias"
+ },
+ {
+  "note": "production-trace-sampling-serves-risk-not-volume",
+  "kind": "evergreen",
+  "surface": "head-sample capture",
+  "type": "Method",
+  "quote": "head-sample capture at higher volume",
+  "id": "head-sample-capture",
   "how": "alias"
  },
  {

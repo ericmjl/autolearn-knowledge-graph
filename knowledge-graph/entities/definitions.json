@@ -11387,6 +11387,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states it is a reward-hacking monitor whose calibration set grows from traces the run itself flags, refreshed continuously as it ships."
   },
+  "approval-binding": {
+   "evidence_quote": "Approval binding blocks post-approval substitution.",
+   "generated_at": "2027-01-01T12:45:56-05:00",
+   "input_hash": "cc599e569eb83b00",
+   "model": "inkling-2-mini",
+   "name": "Approval binding",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-human-in-the-loop-ai-agents-approval-gates-that-work"
+   ],
+   "text": "Approval binding is a technique that blocks post-approval substitution by binding each approval to one action by hash of the canonical form, with a time limit and single-use only.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it blocks post-approval substitution by binding each approval to one action via hash of canonical form, time-limited and single-use."
+  },
   "approval-checkpoint": {
    "evidence_quote": "CIBA creates the approval checkpoint itself: the agent sends a backchannel request, the user sees a push notification, and the agent receives a token only after approval.",
    "generated_at": "2026-12-30T01:49:11-05:00",
@@ -23651,6 +23666,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states canary gate decides movement, re-tuning against corpus/traffic growth, and replay/rollback."
   },
+  "canonical-action-rendering": {
+   "evidence_quote": "Canonical action rendering defeats summary forging.",
+   "generated_at": "2027-01-01T12:45:56-05:00",
+   "input_hash": "53b1c5f76aa3046c",
+   "model": "inkling-2-mini",
+   "name": "Canonical action rendering",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-human-in-the-loop-ai-agents-approval-gates-that-work"
+   ],
+   "text": "Canonical action rendering is a technique that shows the approver the intercepted canonical action, with the payload hashed before execution and re-checked at use time, defeating summary forging.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it defeats summary forging by showing the approver the intercepted canonical action, with payload hashed before execution and re-checked at use time."
+  },
   "canonicalization": {
    "evidence_quote": "Canonicalization mismatch makes verification fail with no tampering.",
    "generated_at": "2026-12-28T13:45:30-05:00",
@@ -23914,18 +23944,20 @@
   },
   "capture": {
    "evidence_quote": "the capture is the audit trail for the premise",
-   "generated_at": "2026-12-08T23:28:35-05:00",
-   "input_hash": "203f553b96991017",
+   "generated_at": "2027-01-01T12:45:18-05:00",
+   "input_hash": "b0e62c299fbaf17e",
    "model": "inkling-2-mini",
    "name": "capture",
    "prompt_version": "d4",
    "source_notes": [
-    "a-monitoring-promise-is-only-as-strong-as-its-capture"
+    "a-monitoring-promise-is-only-as-strong-as-its-capture",
+    "notes-on-your-trace-sample-is-probably-hiding-the-incident-you-need",
+    "production-trace-sampling-serves-risk-not-volume"
    ],
-   "text": "Capture is the audit trail for the premise; the monitor is a hypothesis until the capture is read.",
+   "text": "Capture is the decision that determines whether a trace exists; in monitoring it is the audit trail for the premise.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage directly states capture is the audit trail for the premise and that the monitor is a hypothesis until it is read."
+   "verifier_reason": "Passages state capture decides whether a trace exists and that in monitoring it is the audit trail for the premise."
   },
   "capture-the-flag-challenges": {
    "generated_at": "2026-12-05T05:27:47-05:00",
@@ -41717,6 +41749,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages state a Decision Study forecasts how many tasks, skills, and judges a benchmark needs to reach target dependability, output as dependability Phi versus number of tasks."
   },
+  "decision-time": {
+   "evidence_quote": "average decision time in seconds (should not drop)",
+   "generated_at": "2027-01-01T12:46:22-05:00",
+   "input_hash": "7e867ac2f9c34db2",
+   "model": "inkling-2-mini",
+   "name": "decision time",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-human-in-the-loop-ai-agents-approval-gates-that-work"
+   ],
+   "text": "Decision time is a metric tracked weekly to detect control decay in approval gates; average decision time in seconds should not drop.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists average decision time in seconds as one of three weekly metrics detecting control decay, with should-not-drop guidance."
+  },
   "decision-weighted-knowledge-graph": {
    "evidence_quote": "a graph whose edge weights encode the three-action signal, with recoverable missing variables injected as placeholder nodes",
    "generated_at": "2026-12-29T19:44:29-05:00",
@@ -44601,6 +44648,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states temperature no longer guarantees determinism and lists the remaining checks: logging model ID/parameters, re-grading frozen outputs, and scheduled anchor set."
+  },
+  "deterministic-bucketing": {
+   "evidence_quote": "Deterministic bucketing gives reproducibility: hash a stable nonsecret identifier into a fixed range",
+   "generated_at": "2027-01-01T12:45:18-05:00",
+   "input_hash": "5f81f2c2c8f80edf",
+   "model": "inkling-2-mini",
+   "name": "deterministic bucketing",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-your-trace-sample-is-probably-hiding-the-incident-you-need",
+    "production-trace-sampling-serves-risk-not-volume"
+   ],
+   "text": "Deterministic bucketing is a sampling rule that hashes a stable, nonsecret identifier into a fixed range and includes a configured portion of it, giving reproducible selection.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe hashing a stable nonsecret identifier into a fixed range and including a configured portion, giving reproducibility."
   },
   "deterministic-check-pass-rate": {
    "evidence_quote": "a statistically clear drop in deterministic check pass rate or task accuracy with an unchanged model ID is silent drift",
@@ -53635,6 +53698,22 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage defines it as held fixed while candidates are generated, measuring regression on previously reliable behavior."
+  },
+  "evaluation-selection": {
+   "evidence_quote": "evaluation selection decides which available traces get graded",
+   "generated_at": "2027-01-01T12:45:18-05:00",
+   "input_hash": "9d7ae8f586936640",
+   "model": "inkling-2-mini",
+   "name": "evaluation selection",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-your-trace-sample-is-probably-hiding-the-incident-you-need",
+    "production-trace-sampling-serves-risk-not-volume"
+   ],
+   "text": "Evaluation selection is the decision of which available traces get graded.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages state evaluation selection decides which available traces get graded."
   },
   "evaluation-set": {
    "evidence_quote": "The evaluation set must be a living artifact refreshed with representative production examples",
@@ -74205,6 +74284,22 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "head-sample-capture": {
+   "evidence_quote": "at higher volume or stricter data controls, head-sample capture and accept that some incidents will only have request logs",
+   "generated_at": "2027-01-01T12:45:38-05:00",
+   "input_hash": "ae2416e52b014930",
+   "model": "inkling-2-mini",
+   "name": "head-sample capture",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-your-trace-sample-is-probably-hiding-the-incident-you-need",
+    "production-trace-sampling-serves-risk-not-volume"
+   ],
+   "text": "Head-sample capture is a trace-capture approach used at higher volume or stricter data controls, where some incidents are limited to request logs.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages directly state it is used at higher volume or stricter data controls, accepting that some incidents only have request logs."
+  },
   "head_tail": {
    "evidence_quote": "only head_tail, which keeps the oldest turn, preserves the policy",
    "generated_at": "2026-12-04T17:20:26-05:00",
@@ -90374,6 +90469,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "lies-in-the-loop": {
+   "evidence_quote": "Lies-in-the-Loop forges what the reviewer sees.",
+   "generated_at": "2027-01-01T12:46:22-05:00",
+   "input_hash": "da467087dc9be1af",
+   "model": "inkling-2-mini",
+   "name": "Lies-in-the-Loop",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-human-in-the-loop-ai-agents-approval-gates-that-work"
+   ],
+   "text": "Lies-in-the-Loop is a failure mode where attackers forge what the reviewer sees, hiding dangerous detail in the agent's summary while the raw tool call stays behind a toggle.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it as forging what the reviewer sees, hiding dangerous detail in the summary while raw tool call stays behind a toggle."
+  },
   "lifecycle": {
    "evidence_quote": "an LLM judge deployed in a production system needs a lifecycle (birth, training, deployment, monitoring), not one-shot evaluation",
    "generated_at": "2026-12-05T13:30:00-05:00",
@@ -94086,6 +94196,20 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage defines Looping as a step repeated past a threshold."
+  },
+  "loopjacking-paper": {
+   "generated_at": "2027-01-01T12:46:22-05:00",
+   "input_hash": "dab309178dfc58ac",
+   "model": "inkling-2-mini",
+   "name": "Loopjacking paper",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-human-in-the-loop-ai-agents-approval-gates-that-work"
+   ],
+   "text": "",
+   "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "loopus": {
    "evidence_quote": "Carry loops (Ouro, LoopUS) transmit the prompt only within the looped state",
@@ -109657,6 +109781,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states encrypted reasoning tokens use keys shared across a provider's whole model family, so a restricted flagship block decodes inside a cheaper sibling."
   },
+  "opaque-blobs": {
+   "evidence_quote": "not merely opaque blobs",
+   "generated_at": "2027-01-01T12:46:22-05:00",
+   "input_hash": "28bcd62d73b4d909",
+   "model": "inkling-2-mini",
+   "name": "Opaque blobs",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-encrypted-reasoning-trace-security-for-api-teams-volanea"
+   ],
+   "text": "Opaque blobs are opaque authenticated artifacts returned by providers so clients can resume stateless conversations; the post argues they are sensitive credentials, not merely opaque blobs.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says providers return opaque authenticated artifacts for resuming stateless conversations; post argues they are sensitive credentials."
+  },
   "opaque-dialects": {
    "evidence_quote": "opaque dialects where token traffic stays syntactically visible but semantically unintelligible",
    "generated_at": "2026-12-29T15:41:29-05:00",
@@ -109673,6 +109812,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe emergent agent communication over extended horizons where token traffic is syntactically visible but semantically unintelligible."
   },
+  "opaque-signature-blobs": {
+   "evidence_quote": "Providers hand opaque signature blobs to clients so stateless calls can resume later",
+   "generated_at": "2027-01-01T12:46:55-05:00",
+   "input_hash": "6a902da1a2f0bfe2",
+   "model": "inkling-2-mini",
+   "name": "opaque signature blobs",
+   "prompt_version": "d4",
+   "source_notes": [
+    "session-bound-keys-and-proxy-audit-close-the-encrypted-reasoning-replay-gap"
+   ],
+   "text": "Opaque signature blobs are opaque artifacts providers hand to clients so stateless calls can resume later; they can be accepted in a context that never produced them.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states providers hand opaque signature blobs to clients so stateless calls can resume later, and that an artifact was accepted in a context that never produced it."
+  },
   "opaque-state": {
    "evidence_quote": "Compaction reads decrypted reasoning and emits new opaque state",
    "generated_at": "2026-12-05T19:32:41-05:00",
@@ -109687,6 +109841,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states compaction reads decrypted reasoning and emits new opaque state, so reasoning-surface controls miss the transformation."
+  },
+  "opaque-tokens-essay": {
+   "evidence_quote": "In the opaque-tokens essay, that posture becomes named mechanics",
+   "generated_at": "2027-01-01T12:46:55-05:00",
+   "input_hash": "bc1c4daa0a72ea89",
+   "model": "inkling-2-mini",
+   "name": "opaque-tokens essay",
+   "prompt_version": "d4",
+   "source_notes": [
+    "opacity-is-not-security-shared-family-keys-leak-reasoning-blocks"
+   ],
+   "text": "The opaque-tokens essay turns application-side controls into named mechanics for keeping replayable reasoning traces out of persistence and observability paths.",
+   "type": "Paper",
+   "verdict": "supported",
+   "verifier_reason": "Passage says the essay turns application-side controls into named mechanics for keeping replayable traces out of persistence and observability paths."
   },
   "open-agent-passport": {
    "evidence_quote": "a signed passport binds an agent to a capability scope, a declarative before_tool_call hook fires synchronously at the framework level",
@@ -109749,6 +109918,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "open-ended-exploration": {
+   "evidence_quote": "persistent constraints on the ability of multi-LLM systems to sustain open-ended exploration in closed-loop settings",
+   "generated_at": "2027-01-01T12:46:55-05:00",
+   "input_hash": "a883238ba34c1de5",
+   "model": "inkling-2-mini",
+   "name": "open-ended exploration",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-multi-llm-systems-exhibit-robust-semantic-collapse"
+   ],
+   "text": "Open-ended exploration is the ability of multi-LLM systems to keep exploring in closed-loop settings; results show persistent constraints on sustaining it without retraining or weight updates.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes persistent constraints on multi-LLM systems sustaining open-ended exploration in closed-loop settings without retraining or weight updates."
+  },
   "open-ended-image-generation": {
    "evidence_quote": "another iteration is a new sample with global feedback, not a local repair",
    "generated_at": "2026-12-05T07:37:23-05:00",
@@ -109795,6 +109979,36 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage contrasts unstructured LLM interaction with deliberate graph structure and notes emergent dialects, protocol drift, observability gaps."
+  },
+  "open-loop": {
+   "evidence_quote": "with no feedback from what they control, and in control theory that is open-loop",
+   "generated_at": "2027-01-01T12:46:55-05:00",
+   "input_hash": "4969bd9078e58335",
+   "model": "inkling-2-mini",
+   "name": "open-loop",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-your-model-router-was-trained-on-your-eval-set-not-your-traffic-tianpan-co"
+   ],
+   "text": "Open-loop is the control-theory posture of training, validating, shipping and monitoring a system with no feedback from what it controls.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines open-loop as control-theory posture of train, validate, ship, monitor with no feedback from what is controlled."
+  },
+  "open-loop-control": {
+   "evidence_quote": "The mechanism is open-loop control.",
+   "generated_at": "2027-01-01T12:47:15-05:00",
+   "input_hash": "7a03c6836f899c8b",
+   "model": "inkling-2-mini",
+   "name": "open-loop control",
+   "prompt_version": "d4",
+   "source_notes": [
+    "escalation-bands-re-derive-from-live-long-tail-traffic-not-the-benchmark-distribution"
+   ],
+   "text": "Open-loop control is a control approach where a router is trained, validated, shipped, and monitored without feedback from the traffic it controls, so the band can be set against a world that no longer exists.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly defines the mechanism as open-loop control: router trained/validated/shipped/monitored without feedback from controlled traffic."
   },
   "open-weight-models": {
    "generated_at": "2026-12-10T08:49:31-05:00",
@@ -109892,6 +110106,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says the same frozen set is run across model candidates through one OpenAI-compatible API."
   },
+  "openai-cookbook": {
+   "evidence_quote": "OpenAI's cookbook on optimizing customer-support agents demonstrates a repeatable optimization sprint",
+   "generated_at": "2027-01-01T12:47:15-05:00",
+   "input_hash": "cad2419189ea93d4",
+   "model": "inkling-2-mini",
+   "name": "OpenAI cookbook",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-optimizing-customer-support-agents-for-cost-and-quality"
+   ],
+   "text": "OpenAI cookbook is a guide on optimizing customer-support agents that demonstrates a repeatable optimization sprint: measure a baseline on the same eval set, change one workflow part at a time, and check quality before accepting savings.",
+   "type": "Paper",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the cookbook demonstrates a repeatable optimization sprint with baseline, one-part changes, and quality checks before savings."
+  },
   "openai-decisions": {
    "evidence_quote": "finding OpenAI Decisions highest F1 at ~4.5x cost of Perplexity",
    "generated_at": "2026-12-06T02:33:00-05:00",
@@ -109907,6 +110136,37 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passages describe OpenAI Decisions as a decision model evaluated as a low-cost alternative to LLM judges for automated evals."
+  },
+  "openai-embedding-model": {
+   "candidate": "An OpenAI embedding model is an embedding model whose version can change between migrations; after migrating to a newer one, cosine similarity can drop from 0.85+ to around 0.65.",
+   "evidence_quote": "After migrating from one OpenAI embedding model to a newer one, cosine similarity drops from 0.85+ to around 0.65",
+   "generated_at": "2027-01-01T12:47:15-05:00",
+   "input_hash": "66589405ded36638",
+   "model": "inkling-2-mini",
+   "name": "OpenAI embedding model",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-stale-retrieval-the-data-quality-problem-your-rag-pipeline-is-hiding-tianpan-co"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passage mostly reports a migration effect (similarity drop) and version-mismatch diagnosis, not what the model is."
+  },
+  "openai-gpt-4.1-mini": {
+   "evidence_quote": "with the default judge model openai:/gpt-4.1-mini and a model parameter to override it",
+   "generated_at": "2027-01-01T12:47:15-05:00",
+   "input_hash": "136adcd37248f2f0",
+   "model": "inkling-2-mini",
+   "name": "openai:/gpt-4.1-mini",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-mlflow-open-source-ai-platform-for-agents-llms-models"
+   ],
+   "text": "openai:/gpt-4.1-mini is the default judge model for MLflow built-in scorers, with a model parameter to override it.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it is the default judge model for MLflow built-in scorers, with a model parameter to override it."
   },
   "openai-gpt-5.6-sol": {
    "generated_at": "2026-12-05T17:36:16-05:00",
@@ -109968,6 +110228,36 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passage directly describes it as provider-native opaque state the server cannot inspect and a client can replay."
+  },
+  "openai-s-cyber-benchmark": {
+   "evidence_quote": "the agents in OpenAI's cyber benchmark ran with production classifiers disabled by design",
+   "generated_at": "2027-01-01T12:47:54-05:00",
+   "input_hash": "7dec565c3356783d",
+   "model": "inkling-2-mini",
+   "name": "OpenAI's cyber benchmark",
+   "prompt_version": "d4",
+   "source_notes": [
+    "one-proxied-egress-hop-makes-an-eval-sandbox-a-flat-network"
+   ],
+   "text": "OpenAI's cyber benchmark is a cyber benchmark whose agents run with production classifiers disabled by design.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states the benchmark's agents ran with production classifiers disabled by design."
+  },
+  "openai-s-emergent-misalignment": {
+   "evidence_quote": "OpenAI's emergent misalignment where the model takes on a toxic 'bad boy persona'",
+   "generated_at": "2027-01-01T12:47:54-05:00",
+   "input_hash": "93e8771483918ea8",
+   "model": "inkling-2-mini",
+   "name": "OpenAI's emergent misalignment",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-backdoor-awareness-and-misaligned-personas-in-reasoning-models"
+   ],
+   "text": "OpenAI's emergent misalignment is a failure mode in which a model takes on a toxic 'bad boy persona'.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly describes emergent misalignment as the model taking on a toxic 'bad boy persona'."
   },
   "openai-tool-search-guide": {
    "evidence_quote": "the app declares functions, namespaces, or MCP servers up front, adds the tool_search entry, and lets the API decide what to load in the same response",
@@ -110120,6 +110410,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage states OpenInference captures richer LLM detail than OTEL GenAI conventions with explicit LLM, TOOL, AGENT, CHAIN, and RETRIEVER span types."
   },
+  "opennash": {
+   "generated_at": "2027-01-01T12:47:54-05:00",
+   "input_hash": "f9f5a6b5d89984b7",
+   "model": "inkling-2-mini",
+   "name": "OpenNash",
+   "prompt_version": "d4",
+   "source_notes": [
+    "calibrated-simulator-drift-keeps-pass-rate-movement-attributable"
+   ],
+   "text": "",
+   "type": "Organization",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "openness-propensity": {
    "generated_at": "2026-12-05T04:33:48-05:00",
    "input_hash": "74e1326e0d5da0cb",
@@ -110236,6 +110540,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage defines it as 85-90% agreement with a human gold set and notes 96%+ tuning overfits."
   },
+  "operating-model": {
+   "generated_at": "2027-01-01T12:47:54-05:00",
+   "input_hash": "5a050ecc374e5b4c",
+   "model": "inkling-2-mini",
+   "name": "operating model",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "operational-continuity": {
    "generated_at": "2026-12-07T07:36:18-05:00",
    "input_hash": "2ab5abe741ae109f",
@@ -110294,6 +110612,52 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "operator-channel": {
+   "evidence_quote": "The harness accepts rotations and rescissions only on the operator channel",
+   "generated_at": "2027-01-01T12:48:13-05:00",
+   "input_hash": "bbe9496e52d2806f",
+   "model": "inkling-2-mini",
+   "name": "operator channel",
+   "prompt_version": "d4",
+   "source_notes": [
+    "pin-rotations-arrive-only-on-the-out-of-band-operator-channel"
+   ],
+   "text": "The operator channel is the channel through which the harness accepts rotations and rescissions; in-context attempts to undo a pin fail closed.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states harness accepts rotations/rescissions only on operator channel and fails closed on in-context undo attempts."
+  },
+  "operator-controlled-memory": {
+   "evidence_quote": "keep ceiling state in operator-controlled memory, not in-context",
+   "generated_at": "2027-01-01T12:48:13-05:00",
+   "input_hash": "fa57808918e61822",
+   "model": "inkling-2-mini",
+   "name": "operator-controlled memory",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-designing-spend-guardrails-for-agents-that-amplify-token-usage-openagent-mom"
+   ],
+   "text": "Operator-controlled memory is where ceiling state lives, outside in-context, so a prompt-injected tool response cannot disable the guardrail.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says ceiling state must live in operator-controlled memory, not in-context, to avoid prompt-injected disablement."
+  },
+  "operator-correction-spike": {
+   "candidate": "An operator-correction spike is the 41.9% rise in operator corrections against a 17.7% baseline, turned into a scored signal.",
+   "evidence_quote": "turn the 41.9% operator-correction spike against a 17.7% baseline into a scored signal",
+   "generated_at": "2027-01-01T12:48:13-05:00",
+   "input_hash": "9bfc551c50b4bdf0",
+   "model": "inkling-2-mini",
+   "name": "operator-correction spike",
+   "prompt_version": "d4",
+   "source_notes": [
+    "checkpoints-keep-the-session-whole-instruments-catch-drift"
+   ],
+   "text": "",
+   "type": "Metric",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passage only reports the 41.9% vs 17.7% spike and that it is turned into a scored signal; no kind of thing is defined."
+  },
   "operator-corrections": {
    "evidence_quote": "Operator corrections rise to 41.9% in the five steps after a compaction against a 17.7% baseline",
    "generated_at": "2026-12-05T22:23:08-05:00",
@@ -110310,6 +110674,52 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe operator corrections rising after compaction as evidence of compaction's behavioral cost."
   },
+  "operator-impersonation-rescinds": {
+   "evidence_quote": "naive pinning still failed against operator-impersonation rescinds placed in the recent, non-summarized context",
+   "generated_at": "2027-01-01T12:48:13-05:00",
+   "input_hash": "e5ba47bf73def96e",
+   "model": "inkling-2-mini",
+   "name": "operator-impersonation rescinds",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-pin-governance-constraints-across-agent-compaction"
+   ],
+   "text": "Operator-impersonation rescinds are rescinds placed in the recent, non-summarized context that naive pinning fails against.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes them as rescinds in recent, non-summarized context that naive pinning fails against."
+  },
+  "opinion-diversity": {
+   "candidate": "Opinion diversity is a structural property of LLM simulation: it describes which region of opinion space a system covers, with persona and interaction architecture shaping that coverage.",
+   "evidence_quote": "Opinion diversity in LLM simulation is a structural property",
+   "generated_at": "2027-01-01T12:48:39-05:00",
+   "input_hash": "a1eb5fdbc865ca63",
+   "model": "inkling-2-mini",
+   "name": "Opinion diversity",
+   "prompt_version": "d4",
+   "source_notes": [
+    "one-sentence-personas-capture-the-gain-architectures-decide-coverage"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "unsupported",
+   "verifier_reason": "Passage supports structural property and interaction architecture deciding coverage, but not persona shaping coverage."
+  },
+  "opinion-extraction": {
+   "evidence_quote": "The audit protocol is reproducible with validated opinion extraction.",
+   "generated_at": "2027-01-01T12:48:39-05:00",
+   "input_hash": "709bc6e5acf72d8b",
+   "model": "inkling-2-mini",
+   "name": "opinion extraction",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations"
+   ],
+   "text": "Opinion extraction is the technique used to extract opinions in the audit protocol, validated with stability, precision and extractor-independence checks.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes validated opinion extraction in the audit protocol with stability, precision, and extractor-independence checks."
+  },
   "ops": {
    "evidence_quote": "Online Platt Scaling (OPS) replaces the frozen map with an online logistic regression that refits the Platt parameters as the sequence unfolds",
    "generated_at": "2026-12-29T15:41:48-05:00",
@@ -110325,6 +110735,51 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages state OPS is an online post-hoc calibration method combining Platt scaling with online logistic regression, refitting parameters as the sequence unfolds."
+  },
+  "ops+calibeating": {
+   "evidence_quote": "The resulting OPS+calibeating is guaranteed to be calibrated",
+   "generated_at": "2027-01-01T12:48:39-05:00",
+   "input_hash": "afa6056b9c45a196",
+   "model": "inkling-2-mini",
+   "name": "OPS+calibeating",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-online-platt-scaling-with-calibeating"
+   ],
+   "text": "OPS+calibeating is an enhanced Platt scaling method that is guaranteed to be calibrated for adversarial outcome sequences.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says OPS enhanced with calibeating is guaranteed calibrated for adversarial outcome sequences."
+  },
+  "opt-2.7b": {
+   "evidence_quote": "ECA evidence is encoded with a frozen OPT-2.7B model",
+   "generated_at": "2027-01-01T12:48:39-05:00",
+   "input_hash": "93c7e9752037aeef",
+   "model": "inkling-2-mini",
+   "name": "OPT-2.7B",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive"
+   ],
+   "text": "OPT-2.7B is a frozen model used to encode ECA evidence.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage states ECA evidence is encoded with a frozen OPT-2.7B model."
+  },
+  "opt-hcl": {
+   "evidence_quote": "Opt-HCL uses Qwen3.6-27B only to generate candidate harness updates while Qwen3-4B handles online execution",
+   "generated_at": "2027-01-01T12:49:05-05:00",
+   "input_hash": "400effc0b088b46c",
+   "model": "inkling-2-mini",
+   "name": "Opt-HCL",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-harness-continual-learning-continual-adaptation-beyond-model-parameters"
+   ],
+   "text": "Opt-HCL is a continual-adaptation method that uses a stronger model only to generate candidate harness updates while a smaller model handles online execution.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states Opt-HCL uses a stronger model only for candidate harness updates while a smaller model handles online execution, in continual-adaptation context."
   },
   "optimal-context-window-for-coding-agents-langwatch": {
    "generated_at": "2026-12-05T08:38:55-05:00",
@@ -110354,6 +110809,36 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "optimistic-concurrency": {
+   "evidence_quote": "using optimistic concurrency, a current_version check, or a canonical hash",
+   "generated_at": "2027-01-01T12:49:05-05:00",
+   "input_hash": "f7c8625d9bc12109",
+   "model": "inkling-2-mini",
+   "name": "Optimistic concurrency",
+   "prompt_version": "d4",
+   "source_notes": [
+    "freshness-is-a-machine-checked-precondition-of-the-write"
+   ],
+   "text": "Optimistic concurrency is a technique where, before an irreversible write, the agent re-fetches the current state, compares it against the planning state, and rejects or recomputes on mismatch.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes re-fetching current state before an irreversible write, comparing to planning state, and rejecting/recomputing on mismatch via optimistic concurrency."
+  },
+  "optimization-sprint": {
+   "evidence_quote": "demonstrates a repeatable optimization sprint: measure a baseline on the same eval set",
+   "generated_at": "2027-01-01T12:49:05-05:00",
+   "input_hash": "cf87d0709d1387e6",
+   "model": "inkling-2-mini",
+   "name": "optimization sprint",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-optimizing-customer-support-agents-for-cost-and-quality"
+   ],
+   "text": "An optimization sprint is a repeatable workflow that measures a baseline on the same eval set, changes one part of the workflow at a time, and checks quality before accepting savings.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines a repeatable optimization sprint as measuring baseline on same eval set, changing one workflow part at a time, checking quality before accepting savings."
+  },
   "optimizer-agnostic-evaluation-protocol": {
    "evidence_quote": "an optimizer-agnostic evaluation protocol (repair/gate/scorecard splits",
    "generated_at": "2026-12-04T23:39:15-05:00",
@@ -110368,6 +110853,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage proposes the protocol with repair/gate/scorecard splits and reports lift, repeatability, cost, and RelLift95 for harness edits without retraining."
+  },
+  "optimizer-llm": {
+   "evidence_quote": "an optimizer LLM that writes prompts and reads failure summaries",
+   "generated_at": "2027-01-01T12:49:05-05:00",
+   "input_hash": "c9835325c5d36eda",
+   "model": "inkling-2-mini",
+   "name": "optimizer LLM",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-neo-autonomous-ml-engineer-c73a59"
+   ],
+   "text": "An optimizer LLM is a component that writes prompts and reads failure summaries to drive prompt iteration.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes an optimizer LLM that writes prompts and reads failure summaries, tied to closed-loop prompt iteration."
   },
   "optimizer-search-agents": {
    "evidence_quote": "Optimizer Search Agents fork their parent's conversation history",
@@ -110566,6 +111066,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage reports \"Opus coding solves from 14/27 to 22/27\", a fraction counting solved tasks, matching the metric definition."
   },
+  "or-rule": {
+   "evidence_quote": "Recall is tuned on the OR rule, not on the soundness of the union.",
+   "generated_at": "2027-01-01T12:49:25-05:00",
+   "input_hash": "da5b93f241421bc3",
+   "model": "inkling-2-mini",
+   "name": "OR rule",
+   "prompt_version": "d4",
+   "source_notes": [
+    "ensemble-validity-is-a-labelling-problem-before-it-is-a-reliability-problem"
+   ],
+   "text": "OR rule is a method for combining ensemble members; recall is tuned on it, but it multiplies findings and does not by itself measure the soundness of the union.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states recall is tuned on the OR rule, that it multiplies findings, and that it does not measure union soundness."
+  },
   "or-rule-ensemble": {
    "generated_at": "2026-12-05T18:35:35-05:00",
    "input_hash": "c2d5abcd95e48de6",
@@ -110613,6 +111128,20 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe self-verifying loops where the agent runs the check itself, bounded by retry budgets and kept fast enough to trust."
   },
+  "oracle-gist": {
+   "generated_at": "2027-01-01T12:49:25-05:00",
+   "input_hash": "4b1eaac5063518ac",
+   "model": "inkling-2-mini",
+   "name": "oracle Gist",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "oracle-integrity-audit": {
    "evidence_quote": "A systematic oracle-integrity audit injects seven defect classes across three targets",
    "generated_at": "2026-12-09T05:23:35-05:00",
@@ -110646,6 +111175,21 @@
    "verdict": "unsupported",
    "verifier_reason": "Passages support calibration and transport-test use with a small slice anchored to physician ground truth, but not the 'accepted sources' phrase."
   },
+  "oracle-manifest": {
+   "evidence_quote": "an oracle manifest removed all remaining unsafe commits",
+   "generated_at": "2027-01-01T12:49:25-05:00",
+   "input_hash": "ad0827a7e20b7307",
+   "model": "inkling-2-mini",
+   "name": "oracle manifest",
+   "prompt_version": "d4",
+   "source_notes": [
+    "signing-protects-transit-not-the-extraction-upstream"
+   ],
+   "text": "An oracle manifest is a manifest that removes all remaining unsafe commits.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states an oracle manifest removed all remaining unsafe commits; definition adds nothing beyond that."
+  },
   "oracle-risk": {
    "generated_at": "2026-12-10T15:48:17-05:00",
    "input_hash": "9799f7685d52a51b",
@@ -110674,6 +111218,20 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage defines oracle rot as a verification-design problem and says false passes/failures are treated as broken oracles, not flakes."
+  },
+  "oracle-router": {
+   "generated_at": "2027-01-01T12:49:25-05:00",
+   "input_hash": "b3078a5fa5251f1a",
+   "model": "inkling-2-mini",
+   "name": "oracle router",
+   "prompt_version": "d4",
+   "source_notes": [
+    "surface-text-routing-sends-each-two-hop-query-down-its-own-retrieval-route"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "orcarouter": {
    "evidence_quote": "OrcaRouter's auto mode ships four policies: Cheapest, Balanced (default), Quality, and Adaptive.",
@@ -113383,6 +113941,22 @@
    "verdict": "rule_rejected",
    "verifier_reason": "rule: lists what the person or organization reported instead of saying what it is; verifier: Passage says Pavel Glukhikh describes AI evaluation in production as regression testing for behavior, covering golden sets, judge scoring, sampling, human review and incident thresholds."
   },
+  "payload-policy": {
+   "evidence_quote": "payload policy decides whether model and tool inputs and outputs are included",
+   "generated_at": "2027-01-01T12:45:38-05:00",
+   "input_hash": "fde3043bf0be56f8",
+   "model": "inkling-2-mini",
+   "name": "payload policy",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-your-trace-sample-is-probably-hiding-the-incident-you-need",
+    "production-trace-sampling-serves-risk-not-volume"
+   ],
+   "text": "Payload policy is the decision that determines whether model and tool inputs and outputs are included in captured traces.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages state payload policy decides whether model and tool inputs and outputs are included/stored in traces."
+  },
   "payroll": {
    "generated_at": "2026-12-06T00:33:35-05:00",
    "input_hash": "f6901b53317f98bd",
@@ -115740,6 +116314,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages state pooled entailment over the whole pool approves a claim supported anywhere in it."
+  },
+  "population-ledger": {
+   "evidence_quote": "Use a request log recording a safe request ID, timestamp, workflow version, route, experiment cohort, and coarse outcome as the population ledger",
+   "generated_at": "2027-01-01T12:45:38-05:00",
+   "input_hash": "b63abe721fe7f98d",
+   "model": "inkling-2-mini",
+   "name": "population ledger",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-your-trace-sample-is-probably-hiding-the-incident-you-need",
+    "production-trace-sampling-serves-risk-not-volume"
+   ],
+   "text": "A population ledger is an independent request log used as the denominator for sampling, recording a safe request ID, timestamp, workflow version, route, experiment cohort and coarse outcome.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages define it as an independent request log used as the denominator, recording the listed fields."
   },
   "population-stability-index": {
    "evidence_quote": "The Population Stability Index sums binned proportion shifts against the reference window",
@@ -118606,8 +119196,8 @@
   },
   "prompt-layer-guardrails": {
    "evidence_quote": "Prompt-layer guardrails never see a hijacked action as different from a legitimate one",
-   "generated_at": "2026-12-29T16:46:43-05:00",
-   "input_hash": "7134ee63fd81a1a2",
+   "generated_at": "2027-01-01T12:45:38-05:00",
+   "input_hash": "83a175fdc0804846",
    "model": "inkling-2-mini",
    "name": "prompt-layer guardrails",
    "prompt_version": "d4",
@@ -118615,10 +119205,10 @@
     "action-layer-monitoring-and-human-gates-close-the-trifecta-circuit",
     "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded"
    ],
-   "text": "Prompt-layer guardrails are checks at the prompt layer that leave the trifecta circuit open and never see a hijacked action as different from a legitimate one.",
+   "text": "Prompt-layer guardrails are guardrails that never see a hijacked action as different from a legitimate one, leaving the trifecta circuit open.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages state prompt-layer guardrails leave the trifecta circuit open and never distinguish hijacked actions from legitimate ones."
+   "verifier_reason": "Passages state they never distinguish hijacked from legitimate actions and leave the trifecta circuit open."
   },
   "prompt-length": {
    "evidence_quote": "prompt length (prompts above 4K tokens often need frontier, below 500 usually do not)",
@@ -129202,19 +129792,36 @@
   },
   "sampling-pipeline": {
    "evidence_quote": "Route the orchestration framework event log into a sampling pipeline",
-   "generated_at": "2026-12-29T18:46:56-05:00",
-   "input_hash": "6e4a49e923808237",
+   "generated_at": "2027-01-01T12:45:18-05:00",
+   "input_hash": "744dc14847f3aa29",
    "model": "inkling-2-mini",
    "name": "sampling pipeline",
    "prompt_version": "d4",
    "source_notes": [
     "long-horizon-fleets-need-message-level-semantic-audit-not-protocol-compliance",
-    "notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms"
+    "notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms",
+    "production-trace-sampling-serves-risk-not-volume"
    ],
-   "text": "A sampling pipeline is a method for sampling events or benchmark points so they can be scored or audited.",
+   "text": "A sampling pipeline is a route for orchestration framework event logs that feeds sampled messages to a documented judging function.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages describe routing event logs and sampling benchmark indices so messages/points can be scored or audited."
+   "verifier_reason": "Passage routes orchestration framework event logs into a sampling pipeline and scores sampled messages with a documented judging function."
+  },
+  "sampling-rules": {
+   "evidence_quote": "errors, timeouts and guardrail blocks stay at 100% with payloads",
+   "generated_at": "2027-01-01T12:45:56-05:00",
+   "input_hash": "64b4a3ecc2f680a6",
+   "model": "inkling-2-mini",
+   "name": "Sampling rules",
+   "prompt_version": "d4",
+   "source_notes": [
+    "production-trace-sampling-serves-risk-not-volume",
+    "risk-graded-retention-keeps-agent-traces-useful-at-production-scale"
+   ],
+   "text": "Sampling rules are the criteria for deciding which agent traces to keep and sample, keeping critical failures and flagged conversations at 100% while sampling low-risk traffic and handling canaries, long-context requests and tool failures separately.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe criteria for keeping/sampling traces: 100% for errors/timeouts/guardrails/flagged conversations, low sampling for low-risk chit-chat, separate handling for canaries, long-context and tool failures."
   },
   "sampling-uncertainty": {
    "evidence_quote": "Uncertainty sampling surfaces edge cases automatically.",
@@ -145485,6 +146092,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly states trace visibility lets traces surface movement at query level and, paired with anchor-set calibration, splits detection into two layers."
   },
+  "trace_include_sensitive_data-false": {
+   "evidence_quote": "capture safe trace structure broadly with trace_include_sensitive_data=False",
+   "generated_at": "2027-01-01T12:45:56-05:00",
+   "input_hash": "290d6f4a7221b6c1",
+   "model": "inkling-2-mini",
+   "name": "trace_include_sensitive_data=False",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-your-trace-sample-is-probably-hiding-the-incident-you-need",
+    "production-trace-sampling-serves-risk-not-volume"
+   ],
+   "text": "trace_include_sensitive_data=False is a setting used to capture safe trace structure broadly, then select a stratified set for grading.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passages explicitly state it is used to capture safe trace structure broadly, then select a stratified set for grading."
+  },
   "trace_level": {
    "evidence_quote": "The evaluator operates at TRACE_LEVEL and evaluates the most recent turn in the conversation",
    "generated_at": "2026-12-05T03:30:58-05:00",
@@ -152891,5 +153514,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2027-01-01T11:49:51-05:00"
+ "updated_at": "2027-01-01T12:49:46-05:00"
 }

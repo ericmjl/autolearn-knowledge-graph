@@ -1,0 +1,154 @@
+{
+ "note": "production-trace-sampling-serves-risk-not-volume",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "845abdf8c0f42b5a",
+ "extracted_at": "2027-01-01T12:11:30-05:00",
+ "prompt_tokens": 1606,
+ "completion_tokens": 4203,
+ "reasoning_tokens": 3109,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 224.8,
+ "completion_tokens_all": 16203,
+ "entities": [
+  {
+   "name": "production trace sampling",
+   "type": "Concept",
+   "quote": "Production trace sampling serves risk, not volume."
+  },
+  {
+   "name": "uniform sample",
+   "type": "Concept",
+   "quote": "A uniform sample answers what ordinary traffic looks like while release risk hides in rare tools"
+  },
+  {
+   "name": "sampling rule",
+   "type": "Concept",
+   "quote": "the sampling rule needs an independent request log as a population ledger"
+  },
+  {
+   "name": "population ledger",
+   "type": "Concept",
+   "quote": "the sampling rule needs an independent request log as a population ledger"
+  },
+  {
+   "name": "deterministic bucketing",
+   "type": "Method",
+   "quote": "Deterministic bucketing gives reproducibility: hash a stable nonsecret identifier into a fixed range"
+  },
+  {
+   "name": "process-local randomness",
+   "type": "Concept",
+   "quote": "instead of relying on process-local randomness"
+  },
+  {
+   "name": "sampling",
+   "type": "Concept",
+   "quote": "The mechanism splits sampling into three separate decisions"
+  },
+  {
+   "name": "evaluation selection",
+   "type": "Concept",
+   "quote": "evaluation selection decides which available traces get graded"
+  },
+  {
+   "name": "payload policy",
+   "type": "Concept",
+   "quote": "payload policy decides whether model and tool inputs and outputs are stored"
+  },
+  {
+   "name": "capture",
+   "type": "Concept",
+   "quote": "capture decides whether the trace exists"
+  },
+  {
+   "name": "trace_include_sensitive_data=False",
+   "type": "Concept",
+   "quote": "capture safe trace structure broadly with trace_include_sensitive_data=False"
+  },
+  {
+   "name": "head-sample capture",
+   "type": "Method",
+   "quote": "head-sample capture at higher volume"
+  }
+ ],
+ "relations": [
+  {
+   "source": "production trace sampling",
+   "relation": "contrasts_with",
+   "target": "uniform sample",
+   "quote": "Production trace sampling serves risk, not volume. A uniform sample answers what ordinary traffic looks like",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets production trace sampling against uniform sample as different purposes."
+  },
+  {
+   "source": "sampling rule",
+   "relation": "depends_on",
+   "target": "population ledger",
+   "quote": "the sampling rule needs an independent request log as a population ledger",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the sampling rule needs an independent request log as population ledger."
+  },
+  {
+   "source": "deterministic bucketing",
+   "relation": "contrasts_with",
+   "target": "process-local randomness",
+   "quote": "Deterministic bucketing gives reproducibility: hash a stable nonsecret identifier into a fixed range and include a configured portion of it, instead of relying on process-local randomness.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts deterministic bucketing with process-local randomness via \"instead of\"."
+  },
+  {
+   "source": "evaluation selection",
+   "relation": "part_of",
+   "target": "sampling",
+   "quote": "The mechanism splits sampling into three separate decisions: capture decides whether the trace exists, payload policy decides whether model and tool inputs and outputs are stored, and evaluation selection decides which available traces get graded.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists evaluation selection as one of three sampling decisions."
+  },
+  {
+   "source": "payload policy",
+   "relation": "part_of",
+   "target": "sampling",
+   "quote": "The mechanism splits sampling into three separate decisions: capture decides whether the trace exists, payload policy decides whether model and tool inputs and outputs are stored, and evaluation selection decides which available traces get graded.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists payload policy as one of three sampling decisions."
+  },
+  {
+   "source": "capture",
+   "relation": "part_of",
+   "target": "sampling",
+   "quote": "The mechanism splits sampling into three separate decisions: capture decides whether the trace exists, payload policy decides whether model and tool inputs and outputs are stored, and evaluation selection decides which available traces get graded.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists capture as one of three sampling decisions."
+  },
+  {
+   "source": "capture",
+   "relation": "uses",
+   "target": "trace_include_sensitive_data=False",
+   "quote": "capture safe trace structure broadly with trace_include_sensitive_data=False",
+   "verifier": "supported",
+   "verifier_reason": "Quote says capture is done with trace_include_sensitive_data=False.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "head-sample capture",
+   "relation": "contrasts_with",
+   "target": "capture",
+   "quote": "capture safe trace structure broadly with trace_include_sensitive_data=False and select the stratified grading set from it, or head-sample capture at higher volume",
+   "verifier": "supported",
+   "verifier_reason": "Quote presents capture and head-sample capture as alternatives."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 8
+ },
+ "rejected_by_verifier": []
+}

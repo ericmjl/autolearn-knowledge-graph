@@ -1,0 +1,78 @@
+{
+ "note": "production-trace-sampling-serves-risk-not-volume",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1215,
+ "completion_tokens": 806,
+ "reasoning_tokens": 496,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.8,
+ "completion_tokens_all": 806,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "production trace sampling",
+   "relation": "contrasts_with",
+   "target": "uniform sample",
+   "verdict": "supported",
+   "reason": "Quote sets production trace sampling against uniform sample as different purposes."
+  },
+  {
+   "id": 1,
+   "source": "sampling rule",
+   "relation": "depends_on",
+   "target": "population ledger",
+   "verdict": "supported",
+   "reason": "Quote says the sampling rule needs an independent request log as population ledger."
+  },
+  {
+   "id": 2,
+   "source": "deterministic bucketing",
+   "relation": "contrasts_with",
+   "target": "process-local randomness",
+   "verdict": "supported",
+   "reason": "Quote contrasts deterministic bucketing with process-local randomness via \"instead of\"."
+  },
+  {
+   "id": 3,
+   "source": "evaluation selection",
+   "relation": "part_of",
+   "target": "sampling",
+   "verdict": "supported",
+   "reason": "Quote lists evaluation selection as one of three sampling decisions."
+  },
+  {
+   "id": 4,
+   "source": "payload policy",
+   "relation": "part_of",
+   "target": "sampling",
+   "verdict": "supported",
+   "reason": "Quote lists payload policy as one of three sampling decisions."
+  },
+  {
+   "id": 5,
+   "source": "capture",
+   "relation": "part_of",
+   "target": "sampling",
+   "verdict": "supported",
+   "reason": "Quote lists capture as one of three sampling decisions."
+  },
+  {
+   "id": 6,
+   "source": "capture",
+   "relation": "uses",
+   "target": "trace_include_sensitive_data=False",
+   "verdict": "supported",
+   "reason": "Quote says capture is done with trace_include_sensitive_data=False."
+  },
+  {
+   "id": 7,
+   "source": "head-sample capture",
+   "relation": "contrasts_with",
+   "target": "capture",
+   "verdict": "supported",
+   "reason": "Quote presents capture and head-sample capture as alternatives."
+  }
+ ]
+}

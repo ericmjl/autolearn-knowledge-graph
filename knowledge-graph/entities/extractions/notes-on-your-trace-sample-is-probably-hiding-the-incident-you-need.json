@@ -1,0 +1,144 @@
+{
+ "note": "notes-on-your-trace-sample-is-probably-hiding-the-incident-you-need",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "c60813c5c2e33855",
+ "extracted_at": "2027-01-01T12:09:55-05:00",
+ "prompt_tokens": 1594,
+ "completion_tokens": 6795,
+ "reasoning_tokens": 5705,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 133.3,
+ "completion_tokens_all": 6795,
+ "entities": [
+  {
+   "name": "uniform production trace sample",
+   "type": "Concept",
+   "quote": "The guide argues that a uniform production trace sample answers what ordinary traffic looks like while hiding the rare paths that drive release risk"
+  },
+  {
+   "name": "three-decision sampling design",
+   "type": "Concept",
+   "quote": "the fix is a three-decision sampling design (capture, payload policy, evaluation selection)"
+  },
+  {
+   "name": "capture",
+   "type": "Concept",
+   "quote": "Capture decides whether the trace exists, payload policy decides whether model and tool inputs and outputs are included, and evaluation selection decides which available traces are graded"
+  },
+  {
+   "name": "payload policy",
+   "type": "Concept",
+   "quote": "Capture decides whether the trace exists, payload policy decides whether model and tool inputs and outputs are included, and evaluation selection decides which available traces are graded"
+  },
+  {
+   "name": "evaluation selection",
+   "type": "Concept",
+   "quote": "Capture decides whether the trace exists, payload policy decides whether model and tool inputs and outputs are included, and evaluation selection decides which available traces are graded"
+  },
+  {
+   "name": "population ledger",
+   "type": "Concept",
+   "quote": "Use a request log recording a safe request ID, timestamp, workflow version, route, experiment cohort, and coarse outcome as the population ledger"
+  },
+  {
+   "name": "deterministic bucketing",
+   "type": "Method",
+   "quote": "Deterministic bucketing beats random selection."
+  },
+  {
+   "name": "random selection",
+   "type": "Method",
+   "quote": "Deterministic bucketing beats random selection."
+  },
+  {
+   "name": "population coverage",
+   "type": "Concept",
+   "quote": "sampling audits establish population coverage"
+  },
+  {
+   "name": "trace completeness",
+   "type": "Concept",
+   "quote": "separate instrumentation contract tests must establish trace completeness"
+  },
+  {
+   "name": "head-sample capture",
+   "type": "Method",
+   "quote": "at higher volume or stricter data controls, head-sample capture and accept that some incidents will only have request logs"
+  },
+  {
+   "name": "trace_include_sensitive_data=False",
+   "type": "Tool",
+   "quote": "capture safe trace structure broadly with trace_include_sensitive_data=False then select a stratified set for grading"
+  }
+ ],
+ "relations": [
+  {
+   "source": "capture",
+   "relation": "part_of",
+   "target": "three-decision sampling design",
+   "quote": "the fix is a three-decision sampling design (capture, payload policy, evaluation selection)",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists capture as one of three decisions in the design."
+  },
+  {
+   "source": "payload policy",
+   "relation": "part_of",
+   "target": "three-decision sampling design",
+   "quote": "the fix is a three-decision sampling design (capture, payload policy, evaluation selection)",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists payload policy as one of three decisions."
+  },
+  {
+   "source": "evaluation selection",
+   "relation": "part_of",
+   "target": "three-decision sampling design",
+   "quote": "the fix is a three-decision sampling design (capture, payload policy, evaluation selection)",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists evaluation selection as one of three decisions."
+  },
+  {
+   "source": "deterministic bucketing",
+   "relation": "improves_on",
+   "target": "random selection",
+   "quote": "Deterministic bucketing beats random selection.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says deterministic bucketing beats random selection."
+  },
+  {
+   "source": "population coverage",
+   "relation": "contrasts_with",
+   "target": "trace completeness",
+   "quote": "sampling audits establish population coverage, while separate instrumentation contract tests must establish trace completeness",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts population coverage with trace completeness via while."
+  },
+  {
+   "source": "head-sample capture",
+   "relation": "contrasts_with",
+   "target": "trace_include_sensitive_data=False",
+   "quote": "At lower volume, capture safe trace structure broadly with trace_include_sensitive_data=False then select a stratified set for grading; at higher volume or stricter data controls, head-sample capture",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets broad capture with False against head-sample capture."
+  },
+  {
+   "source": "uniform production trace sample",
+   "relation": "contrasts_with",
+   "target": "three-decision sampling design",
+   "quote": "a uniform production trace sample answers what ordinary traffic looks like while hiding the rare paths that drive release risk, and that the fix is a three-decision sampling design",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts uniform sample's weakness with the three-decision fix."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}
