@@ -52152,6 +52152,57 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/joint-whole-conversation-scoring-exposes-the-accuracy-experience-tradeoff.md"
+    },
+    {
+      "id": "raw-multi-agent-observability-a-guide-to-interaction-level-visibility",
+      "type": "RawArticle",
+      "label": "Multi-Agent Observability: A Guide to Interaction-Level Visibility",
+      "title": "Multi-Agent Observability: A Guide to Interaction-Level Visibility",
+      "url": "https://www.band.ai/guides/multi-agent-observability",
+      "hash_sha256": "9e91ea635a77164c",
+      "fetched_at": "2027-01-01T20:00:54Z",
+      "fetch_status": "ok",
+      "domain": "www.band.ai",
+      "path": "raw/multi-agent-observability-a-guide-to-interaction-level-visibility.md",
+      "created_at": "2027-01-01T20:05:40Z"
+    },
+    {
+      "id": "notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility",
+      "type": "SourceNote",
+      "label": "Notes on: Multi-Agent Observability: A Guide to Interaction-Level Visibility",
+      "title": "Notes on: Multi-Agent Observability: A Guide to Interaction-Level Visibility",
+      "raw": "multi-agent-observability-a-guide-to-interaction-level-visibility",
+      "url": "https://www.band.ai/guides/multi-agent-observability",
+      "created_at": "2027-01-01T20:01:11Z",
+      "updated_at": "2027-01-01T20:01:11Z",
+      "path": "source-notes/notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility.md"
+    },
+    {
+      "id": "authority-records-not-traces-decide-what-stays-per-agent-at-delegation-boundaries",
+      "type": "EvergreenNote",
+      "label": "Authority records, not traces, decide what stays per-agent at delegation boundaries",
+      "title": "Authority records, not traces, decide what stays per-agent at delegation boundaries",
+      "slug": "authority-records-not-traces-decide-what-stays-per-agent-at-delegation-boundaries",
+      "inputs": [
+        "notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility",
+        "interim-monitoring-across-delegation-hops-rests-on-trace-continuity-and-per-agent"
+      ],
+      "provenance_urls": [
+        "https://www.band.ai/guides/multi-agent-observability",
+        "https://blog.sentry.io/scaling-observability-for-multi-agent-ai-systems/",
+        "https://arxiv.org/html/2602.09433",
+        "https://www.armosec.io/blog/detecting-intent-drift-in-ai-agents-with-runtime-behavioral-data/",
+        "https://arxiv.org/abs/2601.04170",
+        "https://blog.langchain.dev/langgraph-multi-agent-workflows/",
+        "https://en.wikipedia.org/wiki/Multi-agent_system",
+        "https://arxiv.org/html/2505.24201v1"
+      ],
+      "created_at": "2027-01-01T20:04:36Z",
+      "updated_at": "2027-01-01T20:04:36Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/authority-records-not-traces-decide-what-stays-per-agent-at-delegation-boundaries.md"
     }
   ],
   "edges": [
@@ -80242,6 +80293,20 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-a-new-framework-for-evaluating-voice-agents-eva",
+      "target": "evaluation-framework",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-a-new-framework-for-evaluating-voice-agents-eva",
+      "target": "tool-results",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -83145,6 +83210,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons-groundy",
       "target": "raw-multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons-groundy"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility",
+      "target": "raw-multi-agent-observability-a-guide-to-interaction-level-visibility"
     },
     {
       "type": "SUMMARIZES",
@@ -87057,6 +87127,16 @@
       "target": "a-least-privilege-agent-gateway-enforces-policy-outside-the-execution-path",
       "why": "Note A takes the outside-the-execution-path principle from Note B and extends it to audit records, adding a new mechanism and scope.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "authority-records-not-traces-decide-what-stays-per-agent-at-delegation-boundaries",
+      "target": "notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "authority-records-not-traces-decide-what-stays-per-agent-at-delegation-boundaries",
+      "target": "interim-monitoring-across-delegation-hops-rests-on-trace-continuity-and-per-agent"
     },
     {
       "type": "SYNTHESIZES",
@@ -96606,15 +96686,15 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-a-new-framework-for-evaluating-voice-agents-eva",
-      "target": "evaluation-framework",
+      "source": "notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility",
+      "target": "agent-observability",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-a-new-framework-for-evaluating-voice-agents-eva",
-      "target": "tool-results",
+      "source": "authority-records-not-traces-decide-what-stays-per-agent-at-delegation-boundaries",
+      "target": "token-usage",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

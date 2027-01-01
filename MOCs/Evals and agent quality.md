@@ -452,6 +452,7 @@
 - [[notes-on-human-in-the-loop-ai-agents-approval-gates-that-work|Human in the Loop AI Agents: Approval Gates That Work]]
 - [[notes-on-your-trace-sample-is-probably-hiding-the-incident-you-need|Your trace sample is probably hiding the incident you need]]
 - [[notes-on-a-new-framework-for-evaluating-voice-agents-eva|A New Framework for Evaluating Voice Agents (EVA)]]
+- [[notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility|Multi-Agent Observability: A Guide to Interaction-Level Visibility]]
 
 ## Notes
 
@@ -935,6 +936,7 @@
 - [[prompting-the-judge-to-reason-about-bias-closes-the-channels-error-rate-calibration|Prompting the judge to reason about bias closes the channels error-rate calibration leaves open]]
 - [[production-trace-sampling-serves-risk-not-volume|Production trace sampling serves risk, not volume]]
 - [[joint-whole-conversation-scoring-exposes-the-accuracy-experience-tradeoff|Joint whole-conversation scoring exposes the accuracy-experience tradeoff]]
+- [[authority-records-not-traces-decide-what-stays-per-agent-at-delegation-boundaries|Authority records, not traces, decide what stays per-agent at delegation boundaries]]
 
 ## Open questions
 

@@ -163,6 +163,7 @@
 - [[notes-on-rag-security-in-production-mirror-academy|RAG Security in Production | Mirror Academy]]
 - [[notes-on-arxiv-org-abs-2604-02767|arxiv.org/abs/2604.02767]]
 - [[notes-on-private-benchmark-contamination-rotation-and-holdout-hygiene-for-ai-labs|Private Benchmark Contamination, Rotation, and Holdout Hygiene for AI Labs]]
+- [[notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility|Multi-Agent Observability: A Guide to Interaction-Level Visibility]]
 
 ## Notes
 
