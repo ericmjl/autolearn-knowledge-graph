@@ -500,6 +500,7 @@
 - [[chronic-delegation-compounds-cognitive-debt-invisibly-until-unaided-performance-is|Chronic delegation compounds cognitive debt invisibly until unaided performance is measured]]
 - [[weighted-multi-metric-convergence-catches-silent-llm-degradation-days-before-complaints|Weighted multi-metric convergence catches silent LLM degradation days before complaints]]
 - [[rolling-window-calibration-plus-aci-feedback-restore-coverage-under-drift|Rolling-window calibration plus ACI feedback restore coverage under drift]]
+- [[golden-run-fingerprints-catch-structural-regression-output-tests-miss|Golden-run fingerprints catch structural regression output tests miss]]
 
 ## Open questions
 

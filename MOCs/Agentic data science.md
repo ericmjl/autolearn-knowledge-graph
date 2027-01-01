@@ -91,6 +91,7 @@ Agents that do data analysis and exploration: notebooks, dataframes, SQL, plotti
 - [[coverage-only-fires-when-the-decomposition-behind-it-is-grounded|Coverage only fires when the decomposition behind it is grounded]]
 - [[unresolved-wiki-contradictions-close-through-exact-human-approved-diffs-and-regression|Unresolved wiki contradictions close through exact human-approved diffs and regression lint]]
 - [[agent-level-d-study-sizing-moves-the-variance-unit-from-a-call-to-a-trajectory|Agent-level D-study sizing moves the variance unit from a call to a trajectory]]
+- [[golden-run-fingerprints-catch-structural-regression-output-tests-miss|Golden-run fingerprints catch structural regression output tests miss]]
 
 ## Open questions
 

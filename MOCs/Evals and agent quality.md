@@ -443,6 +443,7 @@
 - [[notes-on-why-your-llm-alerting-is-always-two-weeks-late-tianpan-co|Why Your LLM Alerting Is Always Two Weeks Late - TianPan.co]]
 - [[notes-on-how-to-prove-an-ai-agent-did-not-do-something|How to Prove an AI Agent Did Not Do Something]]
 - [[notes-on-llm-as-a-judge-still-drifts-calibrating-automated-rag-evaluation|LLM-as-a-Judge Still Drifts: Calibrating Automated RAG Evaluation]]
+- [[notes-on-regression-testing-for-ai-agents-a-practical-guide|Regression Testing for AI Agents: A Practical Guide]]
 
 ## Notes
 
