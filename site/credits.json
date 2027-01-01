@@ -83,6 +83,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "a-new-framework-for-evaluating-voice-agents-eva": {
+  "title": "A New Framework for Evaluating Voice Agents (EVA)",
+  "url": "https://huggingface.co/blog/ServiceNow-AI/eva",
+  "authors": "Tara Bogavelli, Gabrielle Gauthier Melancon, Katrina Stankiewicz, Nifemi Bamgbose, Hoang Nguyen, Raghav Mehndiratta, Hari Subramani, Fanny Riols",
+  "publication": "Huggingface",
+  "date": "2026-03-24"
+ },
  "a-practitioner-s-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock-aws-builder-center": {
   "title": "A Practitioner's Guide to LLM-as-a-Judge Calibration on Amazon Bedrock | AWS Builder Center",
   "url": "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
