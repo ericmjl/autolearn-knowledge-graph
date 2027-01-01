@@ -1,0 +1,70 @@
+{
+ "note": "joint-whole-conversation-scoring-exposes-the-accuracy-experience-tradeoff",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1255,
+ "completion_tokens": 1039,
+ "reasoning_tokens": 764,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.8,
+ "completion_tokens_all": 1039,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "EVA framework",
+   "relation": "uses",
+   "target": "EVA-A",
+   "verdict": "supported",
+   "reason": "EVA framework scores conversations using EVA-A."
+  },
+  {
+   "id": 1,
+   "source": "EVA framework",
+   "relation": "uses",
+   "target": "EVA-X",
+   "verdict": "supported",
+   "reason": "EVA framework scores conversations using EVA-X."
+  },
+  {
+   "id": 2,
+   "source": "EVA-A",
+   "relation": "part_of",
+   "target": "EVA framework",
+   "verdict": "supported",
+   "reason": "EVA-A is listed as a component measured within EVA framework."
+  },
+  {
+   "id": 3,
+   "source": "EVA-X",
+   "relation": "part_of",
+   "target": "EVA framework",
+   "verdict": "supported",
+   "reason": "EVA-X is listed as a component measured within EVA framework."
+  },
+  {
+   "id": 4,
+   "source": "task completion",
+   "relation": "part_of",
+   "target": "EVA-A",
+   "verdict": "supported",
+   "reason": "Task completion is listed as part of EVA-A."
+  },
+  {
+   "id": 5,
+   "source": "repeated-attempts layer",
+   "relation": "part_of",
+   "target": "EVA framework",
+   "verdict": "supported",
+   "reason": "Repeated-attempts layer is described as in the EVA framework."
+  },
+  {
+   "id": 6,
+   "source": "repeated-attempts layer",
+   "relation": "uses",
+   "target": "pass@k",
+   "verdict": "co_mention",
+   "reason": "Layer reports pass@k; it is a metric, not actively used."
+  }
+ ]
+}

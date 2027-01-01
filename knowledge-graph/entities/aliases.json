@@ -72637,6 +72637,74 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "joint-whole-conversation-scoring": {
+   "name": "Joint whole-conversation scoring",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "eva-framework": {
+   "name": "EVA framework",
+   "type": "Tool",
+   "aliases": [
+    "EVA"
+   ],
+   "status": "auto"
+  },
+  "eva-a": {
+   "name": "EVA-A",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "eva-x": {
+   "name": "EVA-X",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "accuracy-experience-tradeoff": {
+   "name": "accuracy-experience tradeoff",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "repeated-attempts-layer": {
+   "name": "repeated-attempts layer",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "span-level-checks": {
+   "name": "span-level checks",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pipecat": {
+   "name": "Pipecat",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "lalm-as-judge": {
+   "name": "LALM-as-judge",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "named-entity-transcription": {
+   "name": "named-entity transcription",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "50-english-airline-scenarios": {
+   "name": "50 English airline scenarios",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -113812,6 +113880,46 @@
    "string": 0.75,
    "cosine": 0.93,
    "note": "top-k-tool-retrieval-cuts-tokens-but-paraphrase-recall-hinges-on-example-requests",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "EVA framework",
+   "b": "evals",
+   "b_id": "evals",
+   "string": 0.857,
+   "cosine": 0.749,
+   "note": "joint-whole-conversation-scoring-exposes-the-accuracy-experience-tradeoff",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "EVA-X",
+   "b": "EVA-A",
+   "b_id": "eva-a",
+   "string": 0.8,
+   "cosine": 0.882,
+   "note": "joint-whole-conversation-scoring-exposes-the-accuracy-experience-tradeoff",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "span-level checks",
+   "b": "claim-level checks",
+   "b_id": "claim-level-checks",
+   "string": 0.788,
+   "cosine": 0.83,
+   "note": "joint-whole-conversation-scoring-exposes-the-accuracy-experience-tradeoff",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "LALM-as-judge",
+   "b": "LLM-as-a-judge",
+   "b_id": "llm-as-a-judge",
+   "string": 0.96,
+   "cosine": 0.893,
+   "note": "notes-on-a-new-framework-for-evaluating-voice-agents-eva",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

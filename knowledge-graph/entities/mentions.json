@@ -40950,6 +40950,87 @@
   "how": "alias"
  },
  {
+  "note": "joint-whole-conversation-scoring-exposes-the-accuracy-experience-tradeoff",
+  "kind": "evergreen",
+  "surface": "Joint whole-conversation scoring",
+  "type": "Method",
+  "quote": "Joint whole-conversation scoring finds that accuracy and experience move against each other when spoken agents are graded on their full interaction.",
+  "id": "joint-whole-conversation-scoring",
+  "how": "new"
+ },
+ {
+  "note": "joint-whole-conversation-scoring-exposes-the-accuracy-experience-tradeoff",
+  "kind": "evergreen",
+  "surface": "EVA framework",
+  "type": "Tool",
+  "quote": "In the EVA framework, complete multi-turn spoken conversations get scored bot-to-bot, with EVA-A (task completion, faithfulness, speech fidelity) and EVA-X (conciseness, conversation progression, turn-taking) measured on the same run.",
+  "id": "eva-framework",
+  "how": "new"
+ },
+ {
+  "note": "joint-whole-conversation-scoring-exposes-the-accuracy-experience-tradeoff",
+  "kind": "evergreen",
+  "surface": "EVA-A",
+  "type": "Metric",
+  "quote": "EVA-A (task completion, faithfulness, speech fidelity)",
+  "id": "eva-a",
+  "how": "new"
+ },
+ {
+  "note": "joint-whole-conversation-scoring-exposes-the-accuracy-experience-tradeoff",
+  "kind": "evergreen",
+  "surface": "EVA-X",
+  "type": "Metric",
+  "quote": "EVA-X (conciseness, conversation progression, turn-taking)",
+  "id": "eva-x",
+  "how": "new"
+ },
+ {
+  "note": "joint-whole-conversation-scoring-exposes-the-accuracy-experience-tradeoff",
+  "kind": "evergreen",
+  "surface": "pass@k",
+  "type": "Metric",
+  "quote": "it reports pass@k and pass^k over three trials per scenario",
+  "id": "pass-k",
+  "how": "alias"
+ },
+ {
+  "note": "joint-whole-conversation-scoring-exposes-the-accuracy-experience-tradeoff",
+  "kind": "evergreen",
+  "surface": "accuracy-experience tradeoff",
+  "type": "Concept",
+  "quote": "so that the accuracy-experience tradeoff stays visible as traffic and scenarios drift.",
+  "id": "accuracy-experience-tradeoff",
+  "how": "new"
+ },
+ {
+  "note": "joint-whole-conversation-scoring-exposes-the-accuracy-experience-tradeoff",
+  "kind": "evergreen",
+  "surface": "task completion",
+  "type": "Concept",
+  "quote": "Task completion is necessary but insufficient",
+  "id": "task-completion",
+  "how": "alias"
+ },
+ {
+  "note": "joint-whole-conversation-scoring-exposes-the-accuracy-experience-tradeoff",
+  "kind": "evergreen",
+  "surface": "repeated-attempts layer",
+  "type": "Method",
+  "quote": "The repeated-attempts layer in the EVA framework sits on top of that view",
+  "id": "repeated-attempts-layer",
+  "how": "new"
+ },
+ {
+  "note": "joint-whole-conversation-scoring-exposes-the-accuracy-experience-tradeoff",
+  "kind": "evergreen",
+  "surface": "span-level checks",
+  "type": "Method",
+  "quote": "span-level checks miss the frustration a user feels across a multi-turn exchange",
+  "id": "span-level-checks",
+  "how": "new"
+ },
+ {
   "note": "judge-bias-audits-convert-a-biased-oracle-into-a-calibrated-instrument",
   "kind": "evergreen",
   "surface": "Judge bias audits",
@@ -49606,6 +49687,87 @@
   "quote": "it remains mixed in more runs than SCL and reaches hacking once",
   "id": "hacking",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-a-new-framework-for-evaluating-voice-agents-eva",
+  "kind": "source-note",
+  "surface": "EVA",
+  "type": "Tool",
+  "quote": "EVA is a bot-to-bot end-to-end evaluation framework for conversational voice agents",
+  "id": "eva-framework",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-a-new-framework-for-evaluating-voice-agents-eva",
+  "kind": "source-note",
+  "surface": "EVA-A",
+  "type": "Metric",
+  "quote": "EVA-A measures three accuracy dimensions.",
+  "id": "eva-a",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-a-new-framework-for-evaluating-voice-agents-eva",
+  "kind": "source-note",
+  "surface": "EVA-X",
+  "type": "Metric",
+  "quote": "EVA-X measures conciseness, progression, and turn-taking.",
+  "id": "eva-x",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-a-new-framework-for-evaluating-voice-agents-eva",
+  "kind": "source-note",
+  "surface": "Pipecat",
+  "type": "Tool",
+  "quote": "a voice agent built in Pipecat",
+  "id": "pipecat",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-a-new-framework-for-evaluating-voice-agents-eva",
+  "kind": "source-note",
+  "surface": "LLM-as-judge",
+  "type": "Method",
+  "quote": "Faithfulness (LLM-as-judge) checks whether responses were grounded",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-a-new-framework-for-evaluating-voice-agents-eva",
+  "kind": "source-note",
+  "surface": "LALM-as-judge",
+  "type": "Method",
+  "quote": "Speech Fidelity (LALM-as-judge) checks the quality",
+  "id": "lalm-as-judge",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-a-new-framework-for-evaluating-voice-agents-eva",
+  "kind": "source-note",
+  "surface": "pass@k",
+  "type": "Metric",
+  "quote": "EVA reports pass@k (at least one of k runs succeeds)",
+  "id": "pass-k",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-a-new-framework-for-evaluating-voice-agents-eva",
+  "kind": "source-note",
+  "surface": "named-entity transcription",
+  "type": "Concept",
+  "quote": "Named-entity transcription is a dominant failure mode.",
+  "id": "named-entity-transcription",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-a-new-framework-for-evaluating-voice-agents-eva",
+  "kind": "source-note",
+  "surface": "50 English airline scenarios",
+  "type": "Dataset",
+  "quote": "The initial release covers 50 English airline scenarios with 15 tools",
+  "id": "50-english-airline-scenarios",
+  "how": "new"
  },
  {
   "note": "notes-on-a-practitioner-s-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock-aws-builder-center",
@@ -127113,7 +127275,7 @@
   "type": "Method",
   "quote": "The page benchmarks BM25 retrieval over a 500-tool catalogue",
   "id": "bm25-retrieval",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-should-an-agent-retrieve-its-tools-or-put-all-500-in-the-prompt",
@@ -127122,7 +127284,7 @@
   "type": "Dataset",
   "quote": "The page benchmarks BM25 retrieval over a 500-tool catalogue",
   "id": "500-tool-catalogue",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-should-an-agent-retrieve-its-tools-or-put-all-500-in-the-prompt",
@@ -127131,7 +127293,7 @@
   "type": "Method",
   "quote": "Top-5 retrieval cuts schema tokens ~80x at 500 tools.",
   "id": "top-5-retrieval",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-should-an-agent-retrieve-its-tools-or-put-all-500-in-the-prompt",
@@ -127140,7 +127302,7 @@
   "type": "Concept",
   "quote": "Top-5 retrieval cuts schema tokens ~80x at 500 tools.",
   "id": "schema-tokens",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-should-an-agent-retrieve-its-tools-or-put-all-500-in-the-prompt",
@@ -127149,7 +127311,7 @@
   "type": "Concept",
   "quote": "Vendor-style tool documentation drops paraphrase recall@5 to 0.20; adding two plain-language example requests per tool lifts it to 0.93.",
   "id": "vendor-style-tool-documentation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-should-an-agent-retrieve-its-tools-or-put-all-500-in-the-prompt",
@@ -127158,7 +127320,7 @@
   "type": "Method",
   "quote": "Vendor-style tool documentation drops paraphrase recall@5 to 0.20; adding two plain-language example requests per tool lifts it to 0.93.",
   "id": "plain-language-example-requests",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-should-an-agent-retrieve-its-tools-or-put-all-500-in-the-prompt",
@@ -127167,7 +127329,7 @@
   "type": "Metric",
   "quote": "Vendor-style tool documentation drops paraphrase recall@5 to 0.20; adding two plain-language example requests per tool lifts it to 0.93.",
   "id": "paraphrase-recall-5",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-should-an-agent-retrieve-its-tools-or-put-all-500-in-the-prompt",
@@ -127176,7 +127338,7 @@
   "type": "Tool",
   "quote": "The full sweep is precomputed by run_benchmark.py with 500 tools, k=5, 60 queries per kind, and bootstrap 95% confidence intervals",
   "id": "run_benchmark.py",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-should-an-agent-retrieve-its-tools-or-put-all-500-in-the-prompt",
@@ -127185,7 +127347,7 @@
   "type": "Metric",
   "quote": "The full sweep is precomputed by run_benchmark.py with 500 tools, k=5, 60 queries per kind, and bootstrap 95% confidence intervals",
   "id": "bootstrap-95-confidence-intervals",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-should-an-agent-retrieve-its-tools-or-put-all-500-in-the-prompt",
@@ -127194,7 +127356,7 @@
   "type": "Method",
   "quote": "dense search uses Milvus Lite over TF-IDF-SVD vectors",
   "id": "dense-search",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-should-an-agent-retrieve-its-tools-or-put-all-500-in-the-prompt",
@@ -127203,7 +127365,7 @@
   "type": "Tool",
   "quote": "dense search uses Milvus Lite over TF-IDF-SVD vectors",
   "id": "milvus-lite",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-should-an-agent-retrieve-its-tools-or-put-all-500-in-the-prompt",
@@ -127212,7 +127374,7 @@
   "type": "Method",
   "quote": "dense search uses Milvus Lite over TF-IDF-SVD vectors",
   "id": "tf-idf-svd-vectors",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-should-the-model-decide-when-to-compact-its-context",
@@ -176766,7 +176928,7 @@
   "type": "Method",
   "quote": "Top-k tool retrieval cuts tokens, but paraphrase recall hinges on example requests",
   "id": "top-k-tool-retrieval",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "top-k-tool-retrieval-cuts-tokens-but-paraphrase-recall-hinges-on-example-requests",
@@ -176784,7 +176946,7 @@
   "type": "Method",
   "quote": "Two plain-language example requests added to each tool lift recall@5 to 0.93",
   "id": "example-requests",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "top-k-tool-retrieval-cuts-tokens-but-paraphrase-recall-hinges-on-example-requests",
@@ -176802,7 +176964,7 @@
   "type": "Method",
   "quote": "hygiene on the pool, an automated merger and hybrid sparse-plus-dense retrieval, cuts context from 32,563 to 469 tokens on BFCL while lifting selection accuracy 8.8% across GPT-4o, LLaMA-3.3-70B and Command-R-08-2024.",
   "id": "hybrid-sparse-plus-dense-retriever",
-  "how": "auto-merge string=0.94 cos=0.92"
+  "how": "alias"
  },
  {
   "note": "top-k-tool-retrieval-cuts-tokens-but-paraphrase-recall-hinges-on-example-requests",
@@ -176865,7 +177027,7 @@
   "type": "Method",
   "quote": "the dense Milvus Lite numbers, over TF-IDF-SVD vectors, come from committed results folders.",
   "id": "tf-idf-svd",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "topics-clustering-turns-per-turn-alignment-scores-into-triage",

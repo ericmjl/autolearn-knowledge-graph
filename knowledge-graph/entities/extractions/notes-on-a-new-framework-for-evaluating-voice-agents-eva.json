@@ -1,0 +1,130 @@
+{
+ "note": "notes-on-a-new-framework-for-evaluating-voice-agents-eva",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "9eee6583217cb49a",
+ "extracted_at": "2027-01-01T14:09:34-05:00",
+ "prompt_tokens": 1673,
+ "completion_tokens": 3633,
+ "reasoning_tokens": 2738,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 69.7,
+ "completion_tokens_all": 3633,
+ "entities": [
+  {
+   "name": "EVA",
+   "type": "Tool",
+   "quote": "EVA is a bot-to-bot end-to-end evaluation framework for conversational voice agents"
+  },
+  {
+   "name": "EVA-A",
+   "type": "Metric",
+   "quote": "EVA-A measures three accuracy dimensions."
+  },
+  {
+   "name": "EVA-X",
+   "type": "Metric",
+   "quote": "EVA-X measures conciseness, progression, and turn-taking."
+  },
+  {
+   "name": "Pipecat",
+   "type": "Tool",
+   "quote": "a voice agent built in Pipecat"
+  },
+  {
+   "name": "LLM-as-judge",
+   "type": "Method",
+   "quote": "Faithfulness (LLM-as-judge) checks whether responses were grounded"
+  },
+  {
+   "name": "LALM-as-judge",
+   "type": "Method",
+   "quote": "Speech Fidelity (LALM-as-judge) checks the quality"
+  },
+  {
+   "name": "pass@k",
+   "type": "Metric",
+   "quote": "EVA reports pass@k (at least one of k runs succeeds)"
+  },
+  {
+   "name": "named-entity transcription",
+   "type": "Concept",
+   "quote": "Named-entity transcription is a dominant failure mode."
+  },
+  {
+   "name": "50 English airline scenarios",
+   "type": "Dataset",
+   "quote": "The initial release covers 50 English airline scenarios with 15 tools"
+  }
+ ],
+ "relations": [
+  {
+   "source": "EVA-A",
+   "relation": "uses",
+   "target": "LLM-as-judge",
+   "quote": "EVA-A measures three accuracy dimensions. Task Completion checks whether the expected end state of the scenario database matches the actual end state; Faithfulness (LLM-as-judge) checks whether responses were grounded",
+   "verifier": "supported",
+   "verifier_reason": "Faithfulness is explicitly labeled LLM-as-judge and used to check grounding.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "EVA-A",
+   "relation": "uses",
+   "target": "LALM-as-judge",
+   "quote": "EVA-A measures three accuracy dimensions. Task Completion checks whether the expected end state of the scenario database matches the actual end state; Faithfulness (LLM-as-judge) checks whether responses were grounded in instructions, policies, user inputs, and tool results; Speech Fidelity (LALM-as-judge) checks the quality",
+   "verifier": "supported",
+   "verifier_reason": "Speech Fidelity is explicitly labeled LALM-as-judge and used to check quality.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "pass^k",
+    "type": "Metric",
+    "quote": "EVA reports pass^k (all k runs succeed)"
+   },
+   "reason": "quote not in note"
+  },
+  {
+   "kind": "entity",
+   "item": {
+    "name": "accuracy-experience tradeoff",
+    "type": "Concept",
+    "quote": "Accuracy and experience trade off."
+   },
+   "reason": "quote does not name the entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "EVA",
+   "relation": "uses",
+   "target": "Pipecat",
+   "quote": "EVA evaluates complete multi-turn spoken conversations over live audio with a user simulator playing the caller, a voice agent built in Pipecat",
+   "verifier": "co_mention",
+   "verifier_reason": "Pipecat builds the voice agent; EVA is not stated to use Pipecat itself."
+  },
+  {
+   "source": "EVA",
+   "relation": "uses",
+   "target": "pass@k",
+   "quote": "EVA reports pass@k (at least one of k runs succeeds) and pass^k (all k runs succeed)",
+   "verifier": "co_mention",
+   "verifier_reason": "pass@k is a metric EVA reports, not a tool EVA uses.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-a-new-framework-for-evaluating-voice-agents-eva",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1062,
+ "completion_tokens": 736,
+ "reasoning_tokens": 552,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.3,
+ "completion_tokens_all": 736,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "EVA",
+   "relation": "uses",
+   "target": "Pipecat",
+   "verdict": "co_mention",
+   "reason": "Pipecat builds the voice agent; EVA is not stated to use Pipecat itself."
+  },
+  {
+   "id": 1,
+   "source": "EVA",
+   "relation": "uses",
+   "target": "pass@k",
+   "verdict": "co_mention",
+   "reason": "pass@k is a metric EVA reports, not a tool EVA uses."
+  },
+  {
+   "id": 2,
+   "source": "EVA-A",
+   "relation": "uses",
+   "target": "LLM-as-judge",
+   "verdict": "supported",
+   "reason": "Faithfulness is explicitly labeled LLM-as-judge and used to check grounding."
+  },
+  {
+   "id": 3,
+   "source": "EVA-A",
+   "relation": "uses",
+   "target": "LALM-as-judge",
+   "verdict": "supported",
+   "reason": "Speech Fidelity is explicitly labeled LALM-as-judge and used to check quality."
+  }
+ ]
+}
