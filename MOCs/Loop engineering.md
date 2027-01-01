@@ -493,6 +493,7 @@
 - [[predicting-reward-hacking-onset-before-training-turns-detection-into-recipe-selection|Predicting reward-hacking onset before training turns detection into recipe selection]]
 - [[pr-time-simulation-gates-keep-drift-attributable-to-the-change|PR-time simulation gates keep drift attributable to the change]]
 - [[a-routing-audit-trail-records-model-rationale-and-measured-quality-against-a-task|A routing audit trail records model, rationale, and measured quality against a task threshold]]
+- [[recalibration-re-establishes-the-abstention-drift-canary|Recalibration re-establishes the abstention-drift canary]]
 
 ## Open questions
 

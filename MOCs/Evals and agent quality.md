@@ -439,6 +439,7 @@
 - [[notes-on-how-we-test-our-agents-by-committing-fraud|How we test our agents: by committing fraud]]
 - [[notes-on-evidence-grounded-disagreement-in-agentic-code-review-adversarial-review-agentpatterns-ai|Evidence-Grounded Disagreement in Agentic Code Review (Adversarial Review) — AgentPatterns.ai]]
 - [[notes-on-risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base|Risk-Tiered Human Approval Gates for Agent Actions - AI Infrastructure Knowledge Base]]
+- [[notes-on-llm-as-a-judge-calibration-interview-questions-and-scenario-answers|LLM-as-a-Judge Calibration Interview Questions and Scenario Answers]]
 
 ## Notes
 
@@ -909,6 +910,7 @@
 - [[pr-time-simulation-gates-keep-drift-attributable-to-the-change|PR-time simulation gates keep drift attributable to the change]]
 - [[evidence-grounded-verdicts-not-reviewer-count-decide-whether-adversarial-review-pays|Evidence-grounded verdicts, not reviewer count, decide whether adversarial review pays]]
 - [[per-action-risk-tiers-stay-honest-only-when-re-scored-as-new-action-types-appear|Per-action risk tiers stay honest only when re-scored as new action types appear]]
+- [[recalibration-re-establishes-the-abstention-drift-canary|Recalibration re-establishes the abstention-drift canary]]
 
 ## Open questions
 

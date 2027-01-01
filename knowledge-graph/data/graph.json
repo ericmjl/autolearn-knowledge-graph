@@ -51185,6 +51185,56 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/per-action-risk-tiers-stay-honest-only-when-re-scored-as-new-action-types-appear.md"
+    },
+    {
+      "id": "raw-llm-as-a-judge-calibration-interview-questions-and-scenario-answers",
+      "type": "RawArticle",
+      "label": "LLM-as-a-Judge Calibration Interview Questions and Scenario Answers",
+      "title": "LLM-as-a-Judge Calibration Interview Questions and Scenario Answers",
+      "url": "https://qabattle.com/blog/llm-judge-calibration-interview-questions-scenarios",
+      "hash_sha256": "767654ab7f27ee9c",
+      "fetched_at": "2027-01-01T02:00:47Z",
+      "fetch_status": "ok",
+      "domain": "qabattle.com",
+      "path": "raw/llm-as-a-judge-calibration-interview-questions-and-scenario-answers.md",
+      "created_at": "2027-01-01T02:05:29Z"
+    },
+    {
+      "id": "notes-on-llm-as-a-judge-calibration-interview-questions-and-scenario-answers",
+      "type": "SourceNote",
+      "label": "Notes on: LLM-as-a-Judge Calibration Interview Questions and Scenario Answers",
+      "title": "Notes on: LLM-as-a-Judge Calibration Interview Questions and Scenario Answers",
+      "raw": "llm-as-a-judge-calibration-interview-questions-and-scenario-answers",
+      "url": "https://qabattle.com/blog/llm-judge-calibration-interview-questions-scenarios",
+      "created_at": "2027-01-01T02:03:23Z",
+      "updated_at": "2027-01-01T02:03:23Z",
+      "path": "source-notes/notes-on-llm-as-a-judge-calibration-interview-questions-and-scenario-answers.md"
+    },
+    {
+      "id": "recalibration-re-establishes-the-abstention-drift-canary",
+      "type": "EvergreenNote",
+      "label": "Recalibration re-establishes the abstention-drift canary",
+      "title": "Recalibration re-establishes the abstention-drift canary",
+      "slug": "recalibration-re-establishes-the-abstention-drift-canary",
+      "inputs": [
+        "notes-on-llm-as-a-judge-calibration-interview-questions-and-scenario-answers",
+        "abstention-drift-is-the-leading-canary-for-judge-reliability-at-scale"
+      ],
+      "provenance_urls": [
+        "https://qabattle.com/blog/llm-judge-calibration-interview-questions-scenarios",
+        "https://arxiv.org/html/2606.00093",
+        "https://arxiv.org/html/2611.09291v1",
+        "https://mlflow.org/articles/llm-judge-calibration/",
+        "https://hamel.dev/blog/posts/decision-model-evals/",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502"
+      ],
+      "created_at": "2027-01-01T02:04:20Z",
+      "updated_at": "2027-01-01T02:04:20Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/recalibration-re-establishes-the-abstention-drift-canary.md"
     }
   ],
   "edges": [
@@ -78841,6 +78891,48 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base",
+      "target": "human-in-the-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base",
+      "target": "langgraph",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base",
+      "target": "access-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "per-action-risk-tiers-stay-honest-only-when-re-scored-as-new-action-types-appear",
+      "target": "human-in-the-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "per-action-risk-tiers-stay-honest-only-when-re-scored-as-new-action-types-appear",
+      "target": "langgraph",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -81179,6 +81271,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-llm-as-a-judge-calibration-for-code-evaluation-datrick",
       "target": "raw-llm-as-a-judge-calibration-for-code-evaluation-datrick"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-llm-as-a-judge-calibration-interview-questions-and-scenario-answers",
+      "target": "raw-llm-as-a-judge-calibration-interview-questions-and-scenario-answers"
     },
     {
       "type": "SUMMARIZES",
@@ -91825,6 +91922,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "recalibration-re-establishes-the-abstention-drift-canary",
+      "target": "notes-on-llm-as-a-judge-calibration-interview-questions-and-scenario-answers"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "recalibration-re-establishes-the-abstention-drift-canary",
+      "target": "abstention-drift-is-the-leading-canary-for-judge-reliability-at-scale"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "recency-sliced-scores-expose-the-drift-the-aggregate-hides",
       "target": "notes-on-your-eval-set-is-a-frozen-photograph-of-traffic-your-users-already-left-tianpan-co"
     },
@@ -94917,48 +95024,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base",
-      "target": "human-in-the-loop",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base",
-      "target": "routing",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base",
-      "target": "langgraph",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base",
-      "target": "access-tokens",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "per-action-risk-tiers-stay-honest-only-when-re-scored-as-new-action-types-appear",
-      "target": "human-in-the-loop",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "per-action-risk-tiers-stay-honest-only-when-re-scored-as-new-action-types-appear",
-      "target": "langgraph",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }
