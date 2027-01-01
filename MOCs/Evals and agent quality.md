@@ -449,6 +449,7 @@
 - [[notes-on-golden-dataset-for-llm-testing-curate-label-version-2026-qaskills-sh|Golden Dataset for LLM Testing: Curate, Label, Version (2026) | QASkills.sh]]
 - [[notes-on-private-benchmark-contamination-rotation-and-holdout-hygiene-for-ai-labs|Private Benchmark Contamination, Rotation, and Holdout Hygiene for AI Labs]]
 - [[notes-on-the-judge-can-debias-itself-awareness-and-self-debiasing-for-reliable-llm-as-a-judge|The Judge Can Debias Itself: Awareness and Self-Debiasing for Reliable LLM-as-a-Judge]]
+- [[notes-on-human-in-the-loop-ai-agents-approval-gates-that-work|Human in the Loop AI Agents: Approval Gates That Work]]
 
 ## Notes
 

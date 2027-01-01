@@ -41867,16 +41867,18 @@
       "slug": "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded",
       "inputs": [
         "notes-on-approval-fatigue-in-ai-agents-and-how-to-test-for-it",
-        "action-layer-monitoring-and-human-gates-close-the-trifecta-circuit"
+        "action-layer-monitoring-and-human-gates-close-the-trifecta-circuit",
+        "notes-on-human-in-the-loop-ai-agents-approval-gates-that-work"
       ],
       "provenance_urls": [
         "https://jeremycleland.com/blog/approval-fatigue-ai-agent-action-gates",
         "https://dev.to/max_quimby/your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for-5233",
         "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
-        "https://blog.anthropic.com/building-effective-agents"
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://securityelites.com/agentic-ai-security/human-in-the-loop-ai-agents/"
       ],
       "created_at": "2026-12-24T06:09:41Z",
-      "updated_at": "2026-12-24T06:09:41Z",
+      "updated_at": "2027-01-01T16:07:06Z",
       "refutation_status": "untested",
       "llm_verified": false,
       "merged_from": [],
@@ -51952,6 +51954,30 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/prompting-the-judge-to-reason-about-bias-closes-the-channels-error-rate-calibration.md"
+    },
+    {
+      "id": "raw-human-in-the-loop-ai-agents-approval-gates-that-work",
+      "type": "RawArticle",
+      "label": "Human in the Loop AI Agents: Approval Gates That Work",
+      "title": "Human in the Loop AI Agents: Approval Gates That Work",
+      "url": "https://securityelites.com/agentic-ai-security/human-in-the-loop-ai-agents/",
+      "hash_sha256": "f3fd9fa28b981e2f",
+      "fetched_at": "2027-01-01T16:01:04Z",
+      "fetch_status": "ok",
+      "domain": "securityelites.com",
+      "path": "raw/human-in-the-loop-ai-agents-approval-gates-that-work.md",
+      "created_at": "2027-01-01T16:08:30Z"
+    },
+    {
+      "id": "notes-on-human-in-the-loop-ai-agents-approval-gates-that-work",
+      "type": "SourceNote",
+      "label": "Notes on: Human in the Loop AI Agents: Approval Gates That Work",
+      "title": "Notes on: Human in the Loop AI Agents: Approval Gates That Work",
+      "raw": "human-in-the-loop-ai-agents-approval-gates-that-work",
+      "url": "https://securityelites.com/agentic-ai-security/human-in-the-loop-ai-agents/",
+      "created_at": "2027-01-01T16:01:31Z",
+      "updated_at": "2027-01-01T16:01:31Z",
+      "path": "source-notes/notes-on-human-in-the-loop-ai-agents-approval-gates-that-work.md"
     }
   ],
   "edges": [
@@ -82030,6 +82056,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-human-in-the-loop-ai-agents-approval-gates-that-work",
+      "target": "raw-human-in-the-loop-ai-agents-approval-gates-that-work"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
       "target": "raw-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days"
     },
@@ -86598,6 +86629,11 @@
       "type": "SYNTHESIZES",
       "source": "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded",
       "target": "action-layer-monitoring-and-human-gates-close-the-trifecta-circuit"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded",
+      "target": "notes-on-human-in-the-loop-ai-agents-approval-gates-that-work"
     },
     {
       "type": "SYNTHESIZES",
@@ -96210,6 +96246,34 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-human-in-the-loop-ai-agents-approval-gates-that-work",
+      "target": "tool-name",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-human-in-the-loop-ai-agents-approval-gates-that-work",
+      "target": "human-in-the-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-human-in-the-loop-ai-agents-approval-gates-that-work",
+      "target": "langgraph",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded",
+      "target": "tool-name",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }
