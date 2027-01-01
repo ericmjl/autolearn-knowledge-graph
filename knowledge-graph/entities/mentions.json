@@ -14042,34 +14042,34 @@
  {
   "note": "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded",
   "kind": "evergreen",
-  "surface": "Approval fatigue",
+  "surface": "approval fatigue",
   "type": "Concept",
-  "quote": "Approval fatigue erodes the action-layer gate",
+  "quote": "Approval fatigue erodes the action-layer gate: a reviewer who approves by habit stops separating safe actions from unsafe ones.",
   "id": "approval-fatigue",
   "how": "alias"
  },
  {
   "note": "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded",
   "kind": "evergreen",
-  "surface": "Action-layer gate",
+  "surface": "action-layer gate",
   "type": "Concept",
-  "quote": "Approval fatigue erodes the action-layer gate",
+  "quote": "Approval fatigue erodes the action-layer gate: a reviewer who approves by habit stops separating safe actions from unsafe ones.",
   "id": "action-layer-gate",
   "how": "alias"
  },
  {
   "note": "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded",
   "kind": "evergreen",
-  "surface": "Prompt-layer guardrails",
+  "surface": "prompt-layer guardrails",
   "type": "Concept",
-  "quote": "Prompt-layer guardrails never see a hijacked action as different from a legitimate one",
+  "quote": "Prompt-layer guardrails never see a hijacked action as different from a legitimate one, so the human gate's value rests on the reviewer actually checking the card.",
   "id": "prompt-layer-guardrails",
   "how": "alias"
  },
  {
   "note": "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded",
   "kind": "evergreen",
-  "surface": "Human gate",
+  "surface": "human gate",
   "type": "Concept",
   "quote": "the human gate's value rests on the reviewer actually checking the card",
   "id": "human-gate",
@@ -14078,10 +14078,19 @@
  {
   "note": "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded",
   "kind": "evergreen",
-  "surface": "Trifecta circuit",
-  "type": "Concept",
-  "quote": "The trifecta circuit needs exactly this attention discipline",
-  "id": "trifecta-circuit",
+  "surface": "seeded-case catch rate",
+  "type": "Metric",
+  "quote": "The approval-gates source adds the seeded-case catch rate: in a test with 1,053 paid testers",
+  "id": "seeded-case-catch-rate",
+  "how": "new"
+ },
+ {
+  "note": "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded",
+  "kind": "evergreen",
+  "surface": "approval rate",
+  "type": "Metric",
+  "quote": "track the approval rate, time from prompt to decision, denials and modifications",
+  "id": "approval-rate",
   "how": "alias"
  },
  {
@@ -14096,55 +14105,19 @@
  {
   "note": "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded",
   "kind": "evergreen",
-  "surface": "Parasuraman and Manzey",
-  "type": "Person",
-  "quote": "Parasuraman and Manzey find complacency under multi-task load",
-  "id": "parasuraman-and-manzey",
-  "how": "alias"
- },
- {
-  "note": "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded",
-  "kind": "evergreen",
-  "surface": "Goddard et al",
-  "type": "Person",
-  "quote": "Goddard et al found that erroneous decision-support advice raised the risk of an incorrect decision by 26%",
-  "id": "goddard-et-al",
-  "how": "alias"
- },
- {
-  "note": "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded",
-  "kind": "evergreen",
-  "surface": "Hospital alert override rates",
-  "type": "Metric",
-  "quote": "Hospital alert override rates run 46.2% to 96.2%",
-  "id": "hospital-alert-override-rates",
-  "how": "alias"
- },
- {
-  "note": "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded",
-  "kind": "evergreen",
-  "surface": "Approval rate",
-  "type": "Metric",
-  "quote": "track the approval rate, time from prompt to decision",
-  "id": "approval-rate",
-  "how": "alias"
- },
- {
-  "note": "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded",
-  "kind": "evergreen",
-  "surface": "Anthropic's sandbox",
+  "surface": "sandbox",
   "type": "Tool",
   "quote": "Anthropic's sandbox cut permission prompts by 84% internally",
-  "id": "anthropic-s-sandbox",
+  "id": "sandbox",
   "how": "alias"
  },
  {
   "note": "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded",
   "kind": "evergreen",
-  "surface": "Bounded action",
+  "surface": "trifecta circuit",
   "type": "Concept",
-  "quote": "a bounded action from a short list of known operations",
-  "id": "bounded-action",
+  "quote": "The trifecta circuit needs exactly this attention discipline.",
+  "id": "trifecta-circuit",
   "how": "alias"
  },
  {
@@ -94779,6 +94752,105 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-human-in-the-loop-ai-agents-approval-gates-that-work",
+  "kind": "source-note",
+  "surface": "Approval fatigue",
+  "type": "Concept",
+  "quote": "Approval fatigue is an attention-budget problem.",
+  "id": "approval-fatigue",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-human-in-the-loop-ai-agents-approval-gates-that-work",
+  "kind": "source-note",
+  "surface": "Lies-in-the-Loop",
+  "type": "Concept",
+  "quote": "Lies-in-the-Loop forges what the reviewer sees.",
+  "id": "lies-in-the-loop",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-human-in-the-loop-ai-agents-approval-gates-that-work",
+  "kind": "source-note",
+  "surface": "Canonical action rendering",
+  "type": "Method",
+  "quote": "Canonical action rendering defeats summary forging.",
+  "id": "canonical-action-rendering",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-human-in-the-loop-ai-agents-approval-gates-that-work",
+  "kind": "source-note",
+  "surface": "Approval binding",
+  "type": "Method",
+  "quote": "Approval binding blocks post-approval substitution.",
+  "id": "approval-binding",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-human-in-the-loop-ai-agents-approval-gates-that-work",
+  "kind": "source-note",
+  "surface": "Post-approval substitution",
+  "type": "Concept",
+  "quote": "Approval binding blocks post-approval substitution.",
+  "id": "post-approval-substitution",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-human-in-the-loop-ai-agents-approval-gates-that-work",
+  "kind": "source-note",
+  "surface": "Rubber-stamp gate",
+  "type": "Concept",
+  "quote": "high rate, short decisions and low catch rate together signal a rubber-stamp gate.",
+  "id": "rubber-stamp-gate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-human-in-the-loop-ai-agents-approval-gates-that-work",
+  "kind": "source-note",
+  "surface": "Loopjacking paper",
+  "type": "Paper",
+  "quote": "the Loopjacking paper demonstrated the representation and substitution attacks in seven Agno AgentOS releases up to 3.0.9",
+  "id": "loopjacking-paper",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-human-in-the-loop-ai-agents-approval-gates-that-work",
+  "kind": "source-note",
+  "surface": "approval rate",
+  "type": "Metric",
+  "quote": "Track approval rate (should not drift toward 100%)",
+  "id": "approval-rate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-human-in-the-loop-ai-agents-approval-gates-that-work",
+  "kind": "source-note",
+  "surface": "seeded-case catch rate",
+  "type": "Metric",
+  "quote": "seeded-case catch rate (percentage of deliberately dangerous test requests reviewers detect)",
+  "id": "seeded-case-catch-rate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-human-in-the-loop-ai-agents-approval-gates-that-work",
+  "kind": "source-note",
+  "surface": "decision time",
+  "type": "Metric",
+  "quote": "average decision time in seconds (should not drop)",
+  "id": "decision-time",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-human-in-the-loop-ai-agents-approval-gates-that-work",
+  "kind": "source-note",
+  "surface": "Agno AgentOS",
+  "type": "Tool",
+  "quote": "seven Agno AgentOS releases up to 3.0.9",
+  "id": "agno-agentos",
+  "how": "new"
+ },
+ {
   "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
   "kind": "source-note",
   "surface": "Human-in-the-Loop AI Review Queues",
@@ -135105,7 +135177,7 @@
   "type": "Method",
   "quote": "bias-aware prompting, which explicitly alerts the judge to potential target biases before evaluation",
   "id": "bias-aware-prompting",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-judge-can-debias-itself-awareness-and-self-debiasing-for-reliable-llm-as-a-judge",
@@ -135114,7 +135186,7 @@
   "type": "Method",
   "quote": "self-debiasing, where the judge critiques its initial judgment for bias influence",
   "id": "self-debiasing",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-judge-can-debias-itself-awareness-and-self-debiasing-for-reliable-llm-as-a-judge",
@@ -135123,7 +135195,7 @@
   "type": "Concept",
   "quote": "authority bias (fabricated citations)",
   "id": "authority-bias",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-judge-can-debias-itself-awareness-and-self-debiasing-for-reliable-llm-as-a-judge",
@@ -135132,7 +135204,7 @@
   "type": "Concept",
   "quote": "confidence bias (assertive phrasing)",
   "id": "confidence-bias",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-judge-can-debias-itself-awareness-and-self-debiasing-for-reliable-llm-as-a-judge",
@@ -135141,7 +135213,7 @@
   "type": "Concept",
   "quote": "formatting bias (structured presentation)",
   "id": "formatting-bias",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-judge-can-debias-itself-awareness-and-self-debiasing-for-reliable-llm-as-a-judge",
@@ -135150,7 +135222,7 @@
   "type": "Concept",
   "quote": "extending the evaluation across seven bias types in total",
   "id": "seven-bias-types",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-judge-can-debias-itself-awareness-and-self-debiasing-for-reliable-llm-as-a-judge",
@@ -135159,7 +135231,7 @@
   "type": "Tool",
   "quote": "A fine-tuned external critic does not generalize as reliably to the new bias types",
   "id": "fine-tuned-external-critic",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-lethal-trifecta-for-ai-agents-simon-willison",
@@ -157362,7 +157434,7 @@
   "type": "Concept",
   "quote": "prompting closes the cue channels the calibration set never sees",
   "id": "cue-channels",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "prompting-the-judge-to-reason-about-bias-closes-the-channels-error-rate-calibration",
@@ -157371,7 +157443,7 @@
   "type": "Concept",
   "quote": "fixes the judge's average error rate",
   "id": "average-error-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "protect-governance-rules-as-state-the-compactor-cannot-read",

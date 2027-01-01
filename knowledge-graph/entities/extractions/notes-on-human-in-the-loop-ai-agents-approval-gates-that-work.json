@@ -1,0 +1,142 @@
+{
+ "note": "notes-on-human-in-the-loop-ai-agents-approval-gates-that-work",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "a0219a01d0be307c",
+ "extracted_at": "2027-01-01T11:11:40-05:00",
+ "prompt_tokens": 1895,
+ "completion_tokens": 5436,
+ "reasoning_tokens": 4340,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 144.6,
+ "completion_tokens_all": 5436,
+ "entities": [
+  {
+   "name": "Approval fatigue",
+   "type": "Concept",
+   "quote": "Approval fatigue is an attention-budget problem."
+  },
+  {
+   "name": "Lies-in-the-Loop",
+   "type": "Concept",
+   "quote": "Lies-in-the-Loop forges what the reviewer sees."
+  },
+  {
+   "name": "Canonical action rendering",
+   "type": "Method",
+   "quote": "Canonical action rendering defeats summary forging."
+  },
+  {
+   "name": "Approval binding",
+   "type": "Method",
+   "quote": "Approval binding blocks post-approval substitution."
+  },
+  {
+   "name": "Post-approval substitution",
+   "type": "Concept",
+   "quote": "Approval binding blocks post-approval substitution."
+  },
+  {
+   "name": "Rubber-stamp gate",
+   "type": "Concept",
+   "quote": "high rate, short decisions and low catch rate together signal a rubber-stamp gate."
+  },
+  {
+   "name": "Loopjacking paper",
+   "type": "Paper",
+   "quote": "the Loopjacking paper demonstrated the representation and substitution attacks in seven Agno AgentOS releases up to 3.0.9"
+  },
+  {
+   "name": "approval rate",
+   "type": "Metric",
+   "quote": "Track approval rate (should not drift toward 100%)"
+  },
+  {
+   "name": "seeded-case catch rate",
+   "type": "Metric",
+   "quote": "seeded-case catch rate (percentage of deliberately dangerous test requests reviewers detect)"
+  },
+  {
+   "name": "decision time",
+   "type": "Metric",
+   "quote": "average decision time in seconds (should not drop)"
+  },
+  {
+   "name": "Agno AgentOS",
+   "type": "Tool",
+   "quote": "seven Agno AgentOS releases up to 3.0.9"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Canonical action rendering",
+   "relation": "improves_on",
+   "target": "Lies-in-the-Loop",
+   "quote": "It demonstrates a Lies-in-the-Loop / HITL dialog-forging attack (padding, metadata tampering, Markdown injection) where the forged summary hides the raw tool call behind a toggle, and fixes it with canonical action rendering",
+   "verifier": "supported",
+   "verifier_reason": "Quote says canonical action rendering fixes the Lies-in-the-Loop attack."
+  },
+  {
+   "source": "Approval binding",
+   "relation": "contrasts_with",
+   "target": "Post-approval substitution",
+   "quote": "Approval binding blocks post-approval substitution.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states approval binding blocks post-approval substitution."
+  },
+  {
+   "source": "Rubber-stamp gate",
+   "relation": "measured_by",
+   "target": "approval rate",
+   "quote": "Track approval rate (should not drift toward 100%), average decision time in seconds (should not drop), and seeded-case catch rate (percentage of deliberately dangerous test requests reviewers detect); high rate, short decisions and low catch rate together signal a rubber-stamp gate.",
+   "verifier": "supported",
+   "verifier_reason": "High approval rate is tracked and signals a rubber-stamp gate."
+  },
+  {
+   "source": "Rubber-stamp gate",
+   "relation": "measured_by",
+   "target": "seeded-case catch rate",
+   "quote": "Track approval rate (should not drift toward 100%), average decision time in seconds (should not drop), and seeded-case catch rate (percentage of deliberately dangerous test requests reviewers detect); high rate, short decisions and low catch rate together signal a rubber-stamp gate.",
+   "verifier": "supported",
+   "verifier_reason": "Low seeded-case catch rate is tracked and signals a rubber-stamp gate."
+  },
+  {
+   "source": "Rubber-stamp gate",
+   "relation": "measured_by",
+   "target": "decision time",
+   "quote": "Track approval rate (should not drift toward 100%), average decision time in seconds (should not drop), and seeded-case catch rate (percentage of deliberately dangerous test requests reviewers detect); high rate, short decisions and low catch rate together signal a rubber-stamp gate.",
+   "verifier": "supported",
+   "verifier_reason": "Short average decision time is tracked and signals a rubber-stamp gate."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "Anthropic",
+    "type": "Organization",
+    "quote": "Anthropic reported users approving roughly 93-97% of manual permission prompts"
+   },
+   "reason": "quote not in note"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Loopjacking paper",
+   "relation": "depends_on",
+   "target": "Agno AgentOS",
+   "quote": "the Loopjacking paper demonstrated the representation and substitution attacks in seven Agno AgentOS releases up to 3.0.9",
+   "verifier": "wrong_type",
+   "verifier_reason": "Paper demonstrated attacks in Agno AgentOS releases; not a dependency."
+  }
+ ]
+}

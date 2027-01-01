@@ -58274,39 +58274,9 @@
    "aliases": [],
    "status": "auto"
   },
-  "parasuraman-and-manzey": {
-   "name": "Parasuraman and Manzey",
-   "type": "Person",
-   "aliases": [],
-   "status": "auto"
-  },
-  "goddard-et-al": {
-   "name": "Goddard et al",
-   "type": "Person",
-   "aliases": [],
-   "status": "auto"
-  },
-  "hospital-alert-override-rates": {
-   "name": "Hospital alert override rates",
-   "type": "Metric",
-   "aliases": [],
-   "status": "auto"
-  },
   "approval-rate": {
    "name": "Approval rate",
    "type": "Metric",
-   "aliases": [],
-   "status": "auto"
-  },
-  "anthropic-s-sandbox": {
-   "name": "Anthropic's sandbox",
-   "type": "Tool",
-   "aliases": [],
-   "status": "auto"
-  },
-  "bounded-action": {
-   "name": "Bounded action",
-   "type": "Concept",
    "aliases": [],
    "status": "auto"
   },
@@ -72433,6 +72403,60 @@
   "average-error-rate": {
    "name": "average error rate",
    "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "seeded-case-catch-rate": {
+   "name": "seeded-case catch rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "lies-in-the-loop": {
+   "name": "Lies-in-the-Loop",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "canonical-action-rendering": {
+   "name": "Canonical action rendering",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "approval-binding": {
+   "name": "Approval binding",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "post-approval-substitution": {
+   "name": "Post-approval substitution",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rubber-stamp-gate": {
+   "name": "Rubber-stamp gate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "loopjacking-paper": {
+   "name": "Loopjacking paper",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "decision-time": {
+   "name": "decision time",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agno-agentos": {
+   "name": "Agno AgentOS",
+   "type": "Tool",
    "aliases": [],
    "status": "auto"
   }
@@ -113460,6 +113484,16 @@
    "string": 0.8,
    "cosine": 0.711,
    "note": "prompting-the-judge-to-reason-about-bias-closes-the-channels-error-rate-calibration",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Rubber-stamp gate",
+   "b": "rubber stamp",
+   "b_id": "rubber-stamp",
+   "string": 0.828,
+   "cosine": 0.856,
+   "note": "notes-on-human-in-the-loop-ai-agents-approval-gates-that-work",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

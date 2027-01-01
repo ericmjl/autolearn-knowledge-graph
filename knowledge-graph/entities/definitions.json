@@ -3643,19 +3643,19 @@
    "verifier_reason": "Passage directly states the action layer is the boundary, not the model, with machine-speed agents and a potentially compromised orchestration layer."
   },
   "action-layer-gate": {
-   "evidence_quote": "Approval fatigue erodes the action-layer gate: a reviewer who approves by habit stops separating safe actions from unsafe ones.",
-   "generated_at": "2026-12-29T23:44:18-05:00",
-   "input_hash": "e30d863946766ffc",
+   "evidence_quote": "Approval fatigue erodes the action-layer gate",
+   "generated_at": "2027-01-01T11:49:28-05:00",
+   "input_hash": "d761f6bb8ef92026",
    "model": "inkling-2-mini",
    "name": "Action-layer gate",
    "prompt_version": "d4",
    "source_notes": [
     "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded"
    ],
-   "text": "The action-layer gate is the human approval checkpoint that separates safe actions from unsafe ones, and its value rests on the reviewer actually checking the card.",
+   "text": "An action-layer gate is the human gate that separates safe actions from unsafe ones; approval fatigue erodes it by making reviewers approve by habit, and its value rests on the reviewer actually checking the card.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage describes the human gate separating safe from unsafe actions and its value depending on the reviewer checking the card."
+   "verifier_reason": "Passage says approval fatigue erodes the gate by making reviewers approve by habit and stop separating safe from unsafe actions; its value rests on the reviewer checking the card."
   },
   "action-layer-monitoring": {
    "evidence_quote": "Action-layer monitoring and human approval gates close the trifecta circuit that prompt-layer guardrails leave open.",
@@ -7708,6 +7708,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage defines it as an aging window that retires items past it, alongside stratified recent production traffic and fresh items each cycle."
   },
+  "agno-agentos": {
+   "generated_at": "2027-01-01T11:49:28-05:00",
+   "input_hash": "7ec14c24d272658e",
+   "model": "inkling-2-mini",
+   "name": "Agno AgentOS",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-human-in-the-loop-ai-agents-approval-gates-that-work"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "agnost": {
    "generated_at": "2026-12-07T21:26:34-05:00",
    "input_hash": "c6ac804954e44be4",
@@ -10757,21 +10771,6 @@
    "verdict": "supported",
    "verifier_reason": "Passage explicitly says the Messages API is stateless and always sends the full conversational history."
   },
-  "anthropic-s-sandbox": {
-   "evidence_quote": "Anthropic's sandbox cut permission prompts by 84% internally",
-   "generated_at": "2026-12-30T01:47:06-05:00",
-   "input_hash": "dd3735c29c08de44",
-   "model": "inkling-2-mini",
-   "name": "Anthropic's sandbox",
-   "prompt_version": "d4",
-   "source_notes": [
-    "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded"
-   ],
-   "text": "Anthropic's sandbox is an environment that cut permission prompts by 84% internally.",
-   "type": "Tool",
-   "verdict": "supported",
-   "verifier_reason": "Passage describes Anthropic's sandbox as an environment where routine safety moved and permission prompts fell 84% internally."
-  },
   "anthropic-safety-fellows": {
    "evidence_quote": "Anthropic Safety Fellows randomized experiment with 52 developers learning a new Python library (Trio)",
    "generated_at": "2026-12-30T01:47:42-05:00",
@@ -11405,34 +11404,36 @@
   },
   "approval-fatigue": {
    "evidence_quote": "Approval fatigue is the failure mode where the gate stops separating safe from unsafe actions",
-   "generated_at": "2026-12-28T11:48:19-05:00",
-   "input_hash": "0164be03f0ed3924",
+   "generated_at": "2027-01-01T11:49:11-05:00",
+   "input_hash": "00fc927b5c341cb6",
    "model": "inkling-2-mini",
    "name": "Approval fatigue",
    "prompt_version": "d4",
    "source_notes": [
     "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded",
-    "notes-on-approval-fatigue-in-ai-agents-and-how-to-test-for-it"
+    "notes-on-approval-fatigue-in-ai-agents-and-how-to-test-for-it",
+    "notes-on-human-in-the-loop-ai-agents-approval-gates-that-work"
    ],
-   "text": "Approval fatigue is the failure mode where an approval gate stops separating safe actions from unsafe ones, so high approval rates hide missed exceptions.",
+   "text": "Approval fatigue is the failure mode where an approval gate stops separating safe from unsafe actions, so high approval rates hide missed exceptions.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages define it as the failure mode where the gate stops separating safe from unsafe actions, hiding missed exceptions."
+   "verifier_reason": "Passages state approval fatigue is the failure mode where the gate stops separating safe from unsafe actions, hiding missed exceptions."
   },
   "approval-rate": {
-   "evidence_quote": "track the approval rate, time from prompt to decision",
-   "generated_at": "2026-12-30T01:49:11-05:00",
-   "input_hash": "665fdcc98c90a23f",
+   "evidence_quote": "Track approval rate (should not drift toward 100%)",
+   "generated_at": "2027-01-01T11:49:11-05:00",
+   "input_hash": "1cf8b6b67cd8d7dc",
    "model": "inkling-2-mini",
    "name": "Approval rate",
    "prompt_version": "d4",
    "source_notes": [
-    "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded"
+    "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded",
+    "notes-on-human-in-the-loop-ai-agents-approval-gates-that-work"
    ],
-   "text": "Approval rate is a metric tracked for the human gate, alongside time from prompt to decision, denials and modifications, requests per on-call shift, and failed post-action checks.",
+   "text": "Approval rate is a tracked measure of how often prompts or actions are approved, used to detect control decay; it should not drift toward 100%.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passage tracks approval rate alongside time-to-decision, denials/modifications, requests per shift, and failed post-action checks."
+   "verifier_reason": "Passages say track approval rate, should not drift toward 100%, and together with other metrics detect control decay."
   },
   "approve-rung": {
    "evidence_quote": "with MCP elicitation and LangGraph human-in-the-loop as the Approve rung",
@@ -20489,21 +20490,6 @@
    "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
-  },
-  "bounded-action": {
-   "evidence_quote": "a bounded action from a short list of known operations",
-   "generated_at": "2026-12-30T09:40:32-05:00",
-   "input_hash": "59ab78d5a5ae5c0d",
-   "model": "inkling-2-mini",
-   "name": "Bounded action",
-   "prompt_version": "d4",
-   "source_notes": [
-    "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded"
-   ],
-   "text": "A bounded action is an action drawn from a short list of known operations; it is the condition that bounds the action itself in the human approval gate.",
-   "type": "Concept",
-   "verdict": "supported",
-   "verifier_reason": "Passage defines bounded action as from a short list of known operations and notes it is the condition that bounds the action itself."
   },
   "bounded-agent": {
    "evidence_quote": "pick a bounded agent when the path cannot be predicted",
@@ -68720,20 +68706,6 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
-  "goddard-et-al": {
-   "generated_at": "2026-12-31T08:45:42-05:00",
-   "input_hash": "834ad6ef0ed147ac",
-   "model": "inkling-2-mini",
-   "name": "Goddard et al",
-   "prompt_version": "d4",
-   "source_notes": [
-    "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded"
-   ],
-   "text": "",
-   "type": "Person",
-   "verdict": "no_evidence",
-   "verifier_reason": "generator: passages do not say what the entity is"
-  },
   "gold-drift-guide": {
    "evidence_quote": "According to the gold drift guide, three signals catch the rot",
    "generated_at": "2026-12-04T21:35:48-05:00",
@@ -76709,22 +76681,6 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passages say teams track hops per query alongside tool selection precision and redundant retrieval rate because answer quality alone is not a proxy for loop health."
-  },
-  "hospital-alert-override-rates": {
-   "candidate": "Hospital alert override rates measure how often hospital alerts are overridden. They run 46.2% to 96.2%, with 29.4% to 100% of overrides judged appropriate, so a high rate alone proves nothing.",
-   "evidence_quote": "Hospital alert override rates run 46.2% to 96.2%",
-   "generated_at": "2026-12-31T15:48:38-05:00",
-   "input_hash": "0b0e613ab16cd5f9",
-   "model": "inkling-2-mini",
-   "name": "Hospital alert override rates",
-   "prompt_version": "d4",
-   "source_notes": [
-    "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded"
-   ],
-   "text": "",
-   "type": "Metric",
-   "verdict": "not_a_definition",
-   "verifier_reason": "Mostly reports numeric ranges and appropriateness findings rather than only what the metric measures."
   },
   "host-side-logs": {
    "evidence_quote": "host-side logs across 556 runs (13,717 model requests) show zero dropped task constraints, zero requests over the context budget, and zero modified test files",
@@ -129293,23 +129249,23 @@
   },
   "sandbox": {
    "evidence_quote": "A sandbox must give isolation, determinism, resource caps, observability, and repeatability.",
-   "generated_at": "2026-12-08T17:33:05-05:00",
-   "input_hash": "b89f0834c413833e",
+   "generated_at": "2027-01-01T11:49:11-05:00",
+   "input_hash": "30ad49647228fe9b",
    "model": "inkling-2-mini",
    "name": "sandbox",
    "prompt_version": "d4",
    "source_notes": [
+    "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded",
     "egress-allowlists-must-be-read-justified-and-paired-with-per-agent-credentials",
     "live-internet-evals-need-perimeters-and-an-offline-world-not-just-a-sandbox",
     "notes-on-breaking-claude-code-opus-5-auto-mode",
     "notes-on-multi-agent-simulation-how-to-test-complex-agentic-workflows-in-a-sandbox-before-they",
-    "notes-on-the-enterprise-guide-to-securing-coding-agents",
-    "safety-classifiers-fail-unattended-agents-need-a-real-sandbox"
+    "notes-on-the-enterprise-guide-to-securing-coding-agents"
    ],
-   "text": "A sandbox is a containment environment for agents that bounds the blast radius and provides isolation, determinism, resource caps, observability, and repeatability.",
+   "text": "A sandbox is an isolated environment for running agents that bounds the blast radius and provides isolation, determinism, resource caps, observability and repeatability.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages define sandbox as containment bounding blast radius, with isolation, determinism, resource caps, observability, repeatability."
+   "verifier_reason": "Passages describe sandbox as isolated environment for agents bounding blast radius, with isolation, determinism, resource caps, observability, repeatability."
   },
   "sandbox-firewall": {
    "evidence_quote": "the sandbox firewall runs on the host outside the microVM",
@@ -130708,6 +130664,22 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages state these tests confirm held-out gains with Holm correction."
+  },
+  "seeded-case-catch-rate": {
+   "evidence_quote": "percentage of deliberately dangerous test requests reviewers detect",
+   "generated_at": "2027-01-01T11:49:28-05:00",
+   "input_hash": "7f51f7a4e14c4fc0",
+   "model": "inkling-2-mini",
+   "name": "seeded-case catch rate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded",
+    "notes-on-human-in-the-loop-ai-agents-approval-gates-that-work"
+   ],
+   "text": "Seeded-case catch rate is a metric that measures the percentage of deliberately dangerous test requests reviewers detect, tracked weekly to show whether approvals are real or rubber-stamped.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passages define it as the weekly-tracked percentage of deliberately dangerous test requests reviewers detect, used to judge whether approvals are real or rubber-stamped."
   },
   "seeded-control-fpr": {
    "evidence_quote": "74.9% seeded recall with a 6.3% seeded-control FPR",
@@ -146460,9 +146432,9 @@
    "verifier_reason": "Passages define trifecta as private data access + untrusted content exposure + external communication enabling data theft, applied as a sequential-risk rule."
   },
   "trifecta-circuit": {
-   "evidence_quote": "Action-layer monitoring and human approval gates close the trifecta circuit that prompt-layer guardrails leave open.",
-   "generated_at": "2026-12-29T21:43:31-05:00",
-   "input_hash": "31a8dcb26c5fb940",
+   "evidence_quote": "the trifecta circuit that prompt-layer guardrails leave open",
+   "generated_at": "2027-01-01T11:49:28-05:00",
+   "input_hash": "46b53c148b9feb05",
    "model": "inkling-2-mini",
    "name": "trifecta circuit",
    "prompt_version": "d4",
@@ -146470,10 +146442,10 @@
     "action-layer-monitoring-and-human-gates-close-the-trifecta-circuit",
     "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded"
    ],
-   "text": "The trifecta circuit is a failure mode in which an agent keeps authorized permissions, reads attacker-controlled content, and writes outside the perimeter; prompt-layer guardrails leave it open, while action-layer monitoring and human approval gates close it.",
+   "text": "The trifecta circuit is the failure pattern in which a composed agent keeps authorized permissions, reads attacker-controlled content, and writes outside the perimeter; prompt-layer guardrails leave it open, while action-layer monitoring and human approval gates close it.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages define it as the failure mode where an agent keeps authorized permissions, reads attacker-controlled content, and writes outside the perimeter, left open by prompt-layer guardrails and closed by action-layer monitoring and human gates."
+   "verifier_reason": "Passages describe the composed agent keeping authorized permissions, reading attacker-controlled content, and writing outside the perimeter; prompt-layer guardrails leave it open, action-layer monitoring and human gates close it."
   },
   "trifecta-combination": {
    "generated_at": "2026-12-05T13:37:53-05:00",
@@ -152919,5 +152891,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2027-01-01T10:49:51-05:00"
+ "updated_at": "2027-01-01T11:49:51-05:00"
 }

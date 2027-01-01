@@ -1,30 +1,38 @@
 {
  "note": "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded",
  "verifier_version": "v2",
- "candidates": 2,
- "prompt_tokens": 925,
- "completion_tokens": 339,
- "reasoning_tokens": 247,
+ "candidates": 3,
+ "prompt_tokens": 955,
+ "completion_tokens": 625,
+ "reasoning_tokens": 489,
  "finish_reason": "stop",
  "attempts": 1,
- "seconds": 10.9,
- "completion_tokens_all": 339,
+ "seconds": 9.4,
+ "completion_tokens_all": 625,
  "judgments": [
   {
    "id": 0,
-   "source": "Prompt-layer guardrails",
+   "source": "prompt-layer guardrails",
    "relation": "contrasts_with",
-   "target": "Human gate",
+   "target": "human gate",
    "verdict": "supported",
-   "reason": "Quote sets prompt-layer guardrails against the human gate's value."
+   "reason": "Quote sets guardrails' blindness against human gate's value, contrasting them."
   },
   {
    "id": 1,
-   "source": "Trifecta circuit",
+   "source": "trifecta circuit",
    "relation": "depends_on",
-   "target": "Human gate",
+   "target": "human gate",
    "verdict": "supported",
-   "reason": "Quote says the human gate is the control that closes the trifecta circuit."
+   "reason": "Circuit needs attention discipline; human gate is the control that closes it."
+  },
+  {
+   "id": 2,
+   "source": "Anthropic",
+   "relation": "uses",
+   "target": "sandbox",
+   "verdict": "supported",
+   "reason": "Anthropic's sandbox is described as cutting permission prompts internally."
   }
  ]
 }

@@ -4,40 +4,45 @@
  "prompt_version": "e3",
  "model": "inkling-2-mini",
  "mode": "whole",
- "note_sha": "6fd3a2abb9e1ff82",
- "extracted_at": "2026-12-24T01:17:14-05:00",
- "prompt_tokens": 1531,
- "completion_tokens": 3938,
- "reasoning_tokens": 3230,
+ "note_sha": "c66f682875edce08",
+ "extracted_at": "2027-01-01T11:14:36-05:00",
+ "prompt_tokens": 1777,
+ "completion_tokens": 4494,
+ "reasoning_tokens": 3810,
  "finish_reason": "stop",
- "attempts": 1,
- "seconds": 127.2,
- "completion_tokens_all": 3938,
+ "attempts": 2,
+ "seconds": 317.0,
+ "completion_tokens_all": 16494,
  "entities": [
   {
-   "name": "Approval fatigue",
+   "name": "approval fatigue",
    "type": "Concept",
-   "quote": "Approval fatigue erodes the action-layer gate"
+   "quote": "Approval fatigue erodes the action-layer gate: a reviewer who approves by habit stops separating safe actions from unsafe ones."
   },
   {
-   "name": "Action-layer gate",
+   "name": "action-layer gate",
    "type": "Concept",
-   "quote": "Approval fatigue erodes the action-layer gate"
+   "quote": "Approval fatigue erodes the action-layer gate: a reviewer who approves by habit stops separating safe actions from unsafe ones."
   },
   {
-   "name": "Prompt-layer guardrails",
+   "name": "prompt-layer guardrails",
    "type": "Concept",
-   "quote": "Prompt-layer guardrails never see a hijacked action as different from a legitimate one"
+   "quote": "Prompt-layer guardrails never see a hijacked action as different from a legitimate one, so the human gate's value rests on the reviewer actually checking the card."
   },
   {
-   "name": "Human gate",
+   "name": "human gate",
    "type": "Concept",
    "quote": "the human gate's value rests on the reviewer actually checking the card"
   },
   {
-   "name": "Trifecta circuit",
-   "type": "Concept",
-   "quote": "The trifecta circuit needs exactly this attention discipline"
+   "name": "seeded-case catch rate",
+   "type": "Metric",
+   "quote": "The approval-gates source adds the seeded-case catch rate: in a test with 1,053 paid testers"
+  },
+  {
+   "name": "approval rate",
+   "type": "Metric",
+   "quote": "track the approval rate, time from prompt to decision, denials and modifications"
   },
   {
    "name": "Anthropic",
@@ -45,60 +50,50 @@
    "quote": "Anthropic reported that users approved roughly 93% of permission prompts"
   },
   {
-   "name": "Parasuraman and Manzey",
-   "type": "Person",
-   "quote": "Parasuraman and Manzey find complacency under multi-task load"
-  },
-  {
-   "name": "Goddard et al",
-   "type": "Person",
-   "quote": "Goddard et al found that erroneous decision-support advice raised the risk of an incorrect decision by 26%"
-  },
-  {
-   "name": "Hospital alert override rates",
-   "type": "Metric",
-   "quote": "Hospital alert override rates run 46.2% to 96.2%"
-  },
-  {
-   "name": "Approval rate",
-   "type": "Metric",
-   "quote": "track the approval rate, time from prompt to decision"
-  },
-  {
-   "name": "Anthropic's sandbox",
+   "name": "sandbox",
    "type": "Tool",
    "quote": "Anthropic's sandbox cut permission prompts by 84% internally"
   },
   {
-   "name": "Bounded action",
+   "name": "trifecta circuit",
    "type": "Concept",
-   "quote": "a bounded action from a short list of known operations"
+   "quote": "The trifecta circuit needs exactly this attention discipline."
   }
  ],
  "relations": [
   {
-   "source": "Prompt-layer guardrails",
+   "source": "prompt-layer guardrails",
    "relation": "contrasts_with",
-   "target": "Human gate",
+   "target": "human gate",
    "quote": "Prompt-layer guardrails never see a hijacked action as different from a legitimate one, so the human gate's value rests on the reviewer actually checking the card.",
    "verifier": "supported",
-   "verifier_reason": "Quote sets prompt-layer guardrails against the human gate's value."
+   "verifier_reason": "Quote sets guardrails' blindness against human gate's value, contrasting them."
   },
   {
-   "source": "Trifecta circuit",
+   "source": "trifecta circuit",
    "relation": "depends_on",
-   "target": "Human gate",
+   "target": "human gate",
    "quote": "The trifecta circuit needs exactly this attention discipline. According to the action-layer note, the human gate is the control that closes it.",
    "verifier": "supported",
-   "verifier_reason": "Quote says the human gate is the control that closes the trifecta circuit."
+   "verifier_reason": "Circuit needs attention discipline; human gate is the control that closes it."
+  },
+  {
+   "source": "Anthropic",
+   "relation": "uses",
+   "target": "sandbox",
+   "quote": "Anthropic's sandbox cut permission prompts by 84% internally",
+   "verifier": "supported",
+   "verifier_reason": "Anthropic's sandbox is described as cutting permission prompts internally.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
   }
  ],
  "dropped": [],
  "direction_flipped": [],
  "retyped": [],
  "raw_counts": {
-  "entities": 12,
-  "relations": 2
+  "entities": 9,
+  "relations": 3
  },
  "rejected_by_verifier": []
 }

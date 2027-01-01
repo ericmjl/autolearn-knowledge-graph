@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-human-in-the-loop-ai-agents-approval-gates-that-work",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1221,
+ "completion_tokens": 1138,
+ "reasoning_tokens": 892,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 33.5,
+ "completion_tokens_all": 1138,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Canonical action rendering",
+   "relation": "improves_on",
+   "target": "Lies-in-the-Loop",
+   "verdict": "supported",
+   "reason": "Quote says canonical action rendering fixes the Lies-in-the-Loop attack."
+  },
+  {
+   "id": 1,
+   "source": "Approval binding",
+   "relation": "contrasts_with",
+   "target": "Post-approval substitution",
+   "verdict": "supported",
+   "reason": "Quote states approval binding blocks post-approval substitution."
+  },
+  {
+   "id": 2,
+   "source": "Rubber-stamp gate",
+   "relation": "measured_by",
+   "target": "approval rate",
+   "verdict": "supported",
+   "reason": "High approval rate is tracked and signals a rubber-stamp gate."
+  },
+  {
+   "id": 3,
+   "source": "Rubber-stamp gate",
+   "relation": "measured_by",
+   "target": "seeded-case catch rate",
+   "verdict": "supported",
+   "reason": "Low seeded-case catch rate is tracked and signals a rubber-stamp gate."
+  },
+  {
+   "id": 4,
+   "source": "Rubber-stamp gate",
+   "relation": "measured_by",
+   "target": "decision time",
+   "verdict": "supported",
+   "reason": "Short average decision time is tracked and signals a rubber-stamp gate."
+  },
+  {
+   "id": 5,
+   "source": "Loopjacking paper",
+   "relation": "depends_on",
+   "target": "Agno AgentOS",
+   "verdict": "wrong_type",
+   "reason": "Paper demonstrated attacks in Agno AgentOS releases; not a dependency."
+  }
+ ]
+}
