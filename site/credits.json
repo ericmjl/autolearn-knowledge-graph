@@ -2834,6 +2834,13 @@
   "publication": "DX",
   "date": "2026-05-19"
  },
+ "how-to-prove-an-ai-agent-did-not-do-something": {
+  "title": "How to Prove an AI Agent Did Not Do Something",
+  "url": "https://flightrecorder.getingeniousai.com/blog/how-to-prove-ai-agent-did-not-do-something",
+  "authors": "the Ingenious AI team",
+  "publication": "Agent Flight Recorder",
+  "date": "2026-11-14"
+ },
  "how-to-read-and-interpret-classical-llm-metrics-vs-llm-judge-metrics": {
   "title": "How to read and interpret classical LLM metrics vs. LLM-judge metrics?",
   "url": "https://scorable.ai/post/llm-metrics-how-to-interpret-results",
