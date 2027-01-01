@@ -4752,6 +4752,13 @@
   "publication": "PyPI",
   "date": "2026-12-03"
  },
+ "risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base": {
+  "title": "Risk-Tiered Human Approval Gates for Agent Actions - AI Infrastructure Knowledge Base",
+  "url": "https://ai-infrastructure.net/agent-risk-tiered-approval/",
+  "authors": "Setloop Io",
+  "publication": "AI Infrastructure Knowledge Base",
+  "date": "2026-07-07"
+ },
  "root-cause-attribution-is-a-search-problem-continual-search-for-long-horizon-agent": {
   "title": "Root-Cause Attribution Is a Search Problem: Continual Search for Long-Horizon Agent Failures",
   "url": "https://arxiv.org/html/2609.13463",
