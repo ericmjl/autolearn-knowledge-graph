@@ -3275,6 +3275,13 @@
   "publication": "Datrick",
   "date": "2026-07-14"
  },
+ "llm-as-a-judge-calibration-interview-questions-and-scenario-answers": {
+  "title": "LLM-as-a-Judge Calibration Interview Questions and Scenario Answers",
+  "url": "https://qabattle.com/blog/llm-judge-calibration-interview-questions-scenarios",
+  "authors": "The Testing Academy",
+  "publication": "The Testing Academy",
+  "date": "2026-07-11"
+ },
  "llm-as-a-judge-calibration-stopping-self-bias-verdict-flips-silent-truncations-josh-durey": {
   "title": "LLM-as-a-Judge Calibration: Stopping Self-Bias, Verdict Flips & Silent Truncations · Josh Durey",
   "url": "https://jdurey.github.io/guides/llm-judge-calibration-and-qc/",
