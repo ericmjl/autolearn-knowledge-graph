@@ -1,0 +1,147 @@
+{
+ "note": "notes-on-llm-as-a-judge-still-drifts-calibrating-automated-rag-evaluation",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f0d55787de85c558",
+ "extracted_at": "2027-01-01T02:09:02-05:00",
+ "prompt_tokens": 1755,
+ "completion_tokens": 6351,
+ "reasoning_tokens": 5379,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 115.7,
+ "completion_tokens_all": 6351,
+ "entities": [
+  {
+   "name": "LLM-as-a-judge",
+   "type": "Method",
+   "quote": "A practical calibration tutorial for LLM-as-a-judge RAG evaluation."
+  },
+  {
+   "name": "variance",
+   "type": "Concept",
+   "quote": "sampling temperature, prompt order, model version, and context length cause variance"
+  },
+  {
+   "name": "bias",
+   "type": "Concept",
+   "quote": "position/verbosity/self-preference bias is deterministic and systematic"
+  },
+  {
+   "name": "RAG-specific drift",
+   "type": "Concept",
+   "quote": "RAG-specific drift comes from noisy retrieved chunks and unanswerable queries."
+  },
+  {
+   "name": "noisy retrieved chunks",
+   "type": "Concept",
+   "quote": "RAG-specific drift comes from noisy retrieved chunks and unanswerable queries."
+  },
+  {
+   "name": "unanswerable queries",
+   "type": "Concept",
+   "quote": "RAG-specific drift comes from noisy retrieved chunks and unanswerable queries."
+  },
+  {
+   "name": "golden set",
+   "type": "Dataset",
+   "quote": "build a human-labeled stratified golden set"
+  },
+  {
+   "name": "discrimination",
+   "type": "Concept",
+   "quote": "Discrimination asks whether the judge ranks known-good over known-bad"
+  },
+  {
+   "name": "agreement",
+   "type": "Concept",
+   "quote": "agreement asks whether its score matches human labels"
+  },
+  {
+   "name": "Cohen's kappa",
+   "type": "Metric",
+   "quote": "Cohen's kappa on binary"
+  },
+  {
+   "name": "pairwise accuracy",
+   "type": "Metric",
+   "quote": ">= 85% pairwise accuracy as a working floor"
+  },
+  {
+   "name": "inter-annotator alpha",
+   "type": "Metric",
+   "quote": "inter-annotator alpha >= 0.7"
+  }
+ ],
+ "relations": [
+  {
+   "source": "variance",
+   "relation": "contrasts_with",
+   "target": "bias",
+   "quote": "It separates variance (sampling temperature, prompt order, model version, context length) from bias (deterministic, systematic preference)",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly separates variance from bias."
+  },
+  {
+   "source": "RAG-specific drift",
+   "relation": "depends_on",
+   "target": "noisy retrieved chunks",
+   "quote": "RAG-specific drift comes from noisy retrieved chunks and unanswerable queries.",
+   "verifier": "supported",
+   "verifier_reason": "Drift is stated to come from noisy retrieved chunks."
+  },
+  {
+   "source": "RAG-specific drift",
+   "relation": "depends_on",
+   "target": "unanswerable queries",
+   "quote": "RAG-specific drift comes from noisy retrieved chunks and unanswerable queries.",
+   "verifier": "supported",
+   "verifier_reason": "Drift is stated to come from unanswerable queries."
+  },
+  {
+   "source": "discrimination",
+   "relation": "measured_by",
+   "target": "pairwise accuracy",
+   "quote": "Discrimination asks whether the judge ranks known-good over known-bad (>= 85% pairwise accuracy as a working floor)",
+   "verifier": "supported",
+   "verifier_reason": "Discrimination is tied to pairwise accuracy floor."
+  },
+  {
+   "source": "agreement",
+   "relation": "measured_by",
+   "target": "Cohen's kappa",
+   "quote": "agreement asks whether its score matches human labels (Cohen's kappa on binary, Spearman on ordinal)",
+   "verifier": "supported",
+   "verifier_reason": "Agreement is tied to Cohen's kappa on binary labels."
+  },
+  {
+   "source": "discrimination",
+   "relation": "contrasts_with",
+   "target": "agreement",
+   "quote": "measure discrimination and agreement separately",
+   "verifier": "supported",
+   "verifier_reason": "Quote says to measure discrimination and agreement separately."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "golden set",
+    "relation": "measured_by",
+    "target": "inter-annotator alpha",
+    "quote": "binary pass/fail plus a 1-5 ordinal score, with inter-annotator alpha >= 0.7 on a 20-30 example subset"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

@@ -8366,7 +8366,8 @@
    "name": "sentence-level grounding judge",
    "type": "Concept",
    "aliases": [
-    "sentence-level grounding judgments"
+    "sentence-level grounding judgments",
+    "Sentence-level grounding judges"
    ],
    "status": "auto"
   },
@@ -71769,6 +71770,36 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "rag-specific-drift": {
+   "name": "RAG-specific drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "noisy-retrieved-chunks": {
+   "name": "noisy retrieved chunks",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "unanswerable-queries": {
+   "name": "unanswerable queries",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "inter-annotator-alpha": {
+   "name": "inter-annotator alpha",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "calibration-fix": {
+   "name": "calibration fix",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -112334,6 +112365,26 @@
    "string": 0.75,
    "cosine": 0.624,
    "note": "notes-on-how-to-prove-an-ai-agent-did-not-do-something",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "inter-annotator alpha",
+   "b": "inter-annotator agreement",
+   "b_id": "inter-annotator-agreement",
+   "string": 0.739,
+   "cosine": 0.874,
+   "note": "notes-on-llm-as-a-judge-still-drifts-calibrating-automated-rag-evaluation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "calibration fix",
+   "b": "calibration",
+   "b_id": "calibration",
+   "string": 0.846,
+   "cosine": 0.879,
+   "note": "sentence-level-grounding-judges-recalibrate-on-evidence-with-a-stratified-golden-set",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

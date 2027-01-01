@@ -8304,7 +8304,7 @@
   "type": "Concept",
   "quote": "Absence proofs need a verified hash chain and measured witness coverage",
   "id": "absence-proofs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "absence-proofs-need-a-verified-hash-chain-and-measured-witness-coverage",
@@ -8322,7 +8322,7 @@
   "type": "Concept",
   "quote": "Completeness is the measured coverage rate against independent downstream witnesses",
   "id": "measured-coverage-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "absence-proofs-need-a-verified-hash-chain-and-measured-witness-coverage",
@@ -8331,7 +8331,7 @@
   "type": "Tool",
   "quote": "the mail platform's sent log, the processor's settlements, and the CRM's change history",
   "id": "mail-platform-s-sent-log",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "absence-proofs-need-a-verified-hash-chain-and-measured-witness-coverage",
@@ -8340,7 +8340,7 @@
   "type": "Tool",
   "quote": "the mail platform's sent log, the processor's settlements, and the CRM's change history",
   "id": "processor-s-settlements",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "absence-proofs-need-a-verified-hash-chain-and-measured-witness-coverage",
@@ -8349,7 +8349,7 @@
   "type": "Tool",
   "quote": "the mail platform's sent log, the processor's settlements, and the CRM's change history",
   "id": "crm-s-change-history",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "absence-proofs-need-a-verified-hash-chain-and-measured-witness-coverage",
@@ -8358,7 +8358,7 @@
   "type": "Tool",
   "quote": "sealed by a certificate minted before the dispute",
   "id": "certificate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "absence-proofs-need-a-verified-hash-chain-and-measured-witness-coverage",
@@ -8367,7 +8367,7 @@
   "type": "Method",
   "quote": "write the claim template (scope, window, record count, verification result, coverage, witnesses)",
   "id": "claim-template",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "absence-proofs-need-a-verified-hash-chain-and-measured-witness-coverage",
@@ -8376,7 +8376,7 @@
   "type": "Concept",
   "quote": "negative proof aims that same fact check at what did not happen",
   "id": "negative-proof",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "absence-proofs-need-a-verified-hash-chain-and-measured-witness-coverage",
@@ -8394,7 +8394,7 @@
   "type": "Tool",
   "quote": "provable from the ledger plus the mail witness",
   "id": "mail-witness",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "abstention-drift-is-the-leading-canary-for-judge-reliability-at-scale",
@@ -92103,7 +92103,7 @@
   "type": "Concept",
   "quote": "integrity (a hash-chained ledger verifies end-to-end over the disputed window, so no record was removed or inserted)",
   "id": "integrity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-prove-an-ai-agent-did-not-do-something",
@@ -92121,7 +92121,7 @@
   "type": "Tool",
   "quote": "integrity (a hash-chained ledger verifies end-to-end over the disputed window, so no record was removed or inserted)",
   "id": "hash-chained-ledger",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-prove-an-ai-agent-did-not-do-something",
@@ -92130,7 +92130,7 @@
   "type": "Concept",
   "quote": "Completeness is measured against downstream witnesses. Reconciliation compares independent downstream evidence (mail platform sent log, processor settlements, CRM change history) against the ledger and reports a measured coverage rate.",
   "id": "downstream-witnesses",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-prove-an-ai-agent-did-not-do-something",
@@ -92139,7 +92139,7 @@
   "type": "Metric",
   "quote": "Completeness is measured against downstream witnesses. Reconciliation compares independent downstream evidence (mail platform sent log, processor settlements, CRM change history) against the ledger and reports a measured coverage rate.",
   "id": "coverage-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-prove-an-ai-agent-did-not-do-something",
@@ -92148,7 +92148,7 @@
   "type": "Tool",
   "quote": "Negative proof is a demonstration that an event did not occur constructed from a record system whose integrity and completeness are independently verified",
   "id": "record-system",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-prove-an-ai-agent-did-not-do-something",
@@ -92157,7 +92157,7 @@
   "type": "Concept",
   "quote": "Negative proof covers reads only within recorded scope.",
   "id": "reads",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-read-and-interpret-classical-llm-metrics-vs-llm-judge-metrics",
@@ -100717,6 +100717,114 @@
   "quote": "A corrupted ground-truth label caused the optimizer to delete correct compliance rules in order to agree with it.",
   "id": "corrupted-ground-truth-label",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-still-drifts-calibrating-automated-rag-evaluation",
+  "kind": "source-note",
+  "surface": "LLM-as-a-judge",
+  "type": "Method",
+  "quote": "A practical calibration tutorial for LLM-as-a-judge RAG evaluation.",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-still-drifts-calibrating-automated-rag-evaluation",
+  "kind": "source-note",
+  "surface": "variance",
+  "type": "Concept",
+  "quote": "sampling temperature, prompt order, model version, and context length cause variance",
+  "id": "variance",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-still-drifts-calibrating-automated-rag-evaluation",
+  "kind": "source-note",
+  "surface": "bias",
+  "type": "Concept",
+  "quote": "position/verbosity/self-preference bias is deterministic and systematic",
+  "id": "bias",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-still-drifts-calibrating-automated-rag-evaluation",
+  "kind": "source-note",
+  "surface": "RAG-specific drift",
+  "type": "Concept",
+  "quote": "RAG-specific drift comes from noisy retrieved chunks and unanswerable queries.",
+  "id": "rag-specific-drift",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-still-drifts-calibrating-automated-rag-evaluation",
+  "kind": "source-note",
+  "surface": "noisy retrieved chunks",
+  "type": "Concept",
+  "quote": "RAG-specific drift comes from noisy retrieved chunks and unanswerable queries.",
+  "id": "noisy-retrieved-chunks",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-still-drifts-calibrating-automated-rag-evaluation",
+  "kind": "source-note",
+  "surface": "unanswerable queries",
+  "type": "Concept",
+  "quote": "RAG-specific drift comes from noisy retrieved chunks and unanswerable queries.",
+  "id": "unanswerable-queries",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-still-drifts-calibrating-automated-rag-evaluation",
+  "kind": "source-note",
+  "surface": "golden set",
+  "type": "Dataset",
+  "quote": "build a human-labeled stratified golden set",
+  "id": "golden-set",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-still-drifts-calibrating-automated-rag-evaluation",
+  "kind": "source-note",
+  "surface": "discrimination",
+  "type": "Concept",
+  "quote": "Discrimination asks whether the judge ranks known-good over known-bad",
+  "id": "discrimination",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-still-drifts-calibrating-automated-rag-evaluation",
+  "kind": "source-note",
+  "surface": "agreement",
+  "type": "Concept",
+  "quote": "agreement asks whether its score matches human labels",
+  "id": "agreement",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-still-drifts-calibrating-automated-rag-evaluation",
+  "kind": "source-note",
+  "surface": "Cohen's kappa",
+  "type": "Metric",
+  "quote": "Cohen's kappa on binary",
+  "id": "cohen-s-kappa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-still-drifts-calibrating-automated-rag-evaluation",
+  "kind": "source-note",
+  "surface": "pairwise accuracy",
+  "type": "Metric",
+  "quote": ">= 85% pairwise accuracy as a working floor",
+  "id": "pairwise-accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-still-drifts-calibrating-automated-rag-evaluation",
+  "kind": "source-note",
+  "surface": "inter-annotator alpha",
+  "type": "Metric",
+  "quote": "inter-annotator alpha >= 0.7",
+  "id": "inter-annotator-alpha",
+  "how": "new"
  },
  {
   "note": "notes-on-llm-as-a-judge-why-frontier-models-fail-50-bias-tests",
@@ -165309,6 +165417,96 @@
   "type": "Concept",
   "quote": "The two inputs converge on a three-part shape",
   "id": "three-part-shape",
+  "how": "alias"
+ },
+ {
+  "note": "sentence-level-grounding-judges-recalibrate-on-evidence-with-a-stratified-golden-set",
+  "kind": "evergreen",
+  "surface": "Sentence-level grounding judges",
+  "type": "Concept",
+  "quote": "Sentence-level grounding judges recalibrate on evidence, not on the calendar",
+  "id": "sentence-level-grounding-judge",
+  "how": "alias"
+ },
+ {
+  "note": "sentence-level-grounding-judges-recalibrate-on-evidence-with-a-stratified-golden-set",
+  "kind": "evergreen",
+  "surface": "calibration fix",
+  "type": "Method",
+  "quote": "The calibration fix starts with a stratified golden set of 100-300 examples",
+  "id": "calibration-fix",
+  "how": "new"
+ },
+ {
+  "note": "sentence-level-grounding-judges-recalibrate-on-evidence-with-a-stratified-golden-set",
+  "kind": "evergreen",
+  "surface": "golden set",
+  "type": "Method",
+  "quote": "The calibration fix starts with a stratified golden set of 100-300 examples",
+  "id": "golden-set",
+  "how": "alias"
+ },
+ {
+  "note": "sentence-level-grounding-judges-recalibrate-on-evidence-with-a-stratified-golden-set",
+  "kind": "evergreen",
+  "surface": "position bias",
+  "type": "Concept",
+  "quote": "position bias over-weights the top-ranked retrieved chunk even when a lower-ranked one contradicts it",
+  "id": "position-bias",
+  "how": "alias"
+ },
+ {
+  "note": "sentence-level-grounding-judges-recalibrate-on-evidence-with-a-stratified-golden-set",
+  "kind": "evergreen",
+  "surface": "verbosity bias",
+  "type": "Concept",
+  "quote": "verbosity bias rewards a padding answer over a terse correct one",
+  "id": "verbosity-bias",
+  "how": "alias"
+ },
+ {
+  "note": "sentence-level-grounding-judges-recalibrate-on-evidence-with-a-stratified-golden-set",
+  "kind": "evergreen",
+  "surface": "inter-annotator alpha",
+  "type": "Metric",
+  "quote": "with inter-annotator alpha >= 0.7 on a 20-30 example subset",
+  "id": "inter-annotator-alpha",
+  "how": "alias"
+ },
+ {
+  "note": "sentence-level-grounding-judges-recalibrate-on-evidence-with-a-stratified-golden-set",
+  "kind": "evergreen",
+  "surface": "pairwise accuracy",
+  "type": "Metric",
+  "quote": "Discrimination (>= 85% pairwise accuracy)",
+  "id": "pairwise-accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "sentence-level-grounding-judges-recalibrate-on-evidence-with-a-stratified-golden-set",
+  "kind": "evergreen",
+  "surface": "Cohen's kappa",
+  "type": "Metric",
+  "quote": "agreement (Cohen's kappa, Spearman)",
+  "id": "cohen-s-kappa",
+  "how": "alias"
+ },
+ {
+  "note": "sentence-level-grounding-judges-recalibrate-on-evidence-with-a-stratified-golden-set",
+  "kind": "evergreen",
+  "surface": "Spearman",
+  "type": "Metric",
+  "quote": "agreement (Cohen's kappa, Spearman)",
+  "id": "spearman",
+  "how": "alias"
+ },
+ {
+  "note": "sentence-level-grounding-judges-recalibrate-on-evidence-with-a-stratified-golden-set",
+  "kind": "evergreen",
+  "surface": "CI gate",
+  "type": "Method",
+  "quote": "run the golden set as a CI gate on every generation-stack, retrieval, or prompt change",
+  "id": "ci-gate",
   "how": "alias"
  },
  {

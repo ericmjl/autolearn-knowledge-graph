@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-llm-as-a-judge-still-drifts-calibrating-automated-rag-evaluation",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1046,
+ "completion_tokens": 878,
+ "reasoning_tokens": 660,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.2,
+ "completion_tokens_all": 878,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "variance",
+   "relation": "contrasts_with",
+   "target": "bias",
+   "verdict": "supported",
+   "reason": "Quote explicitly separates variance from bias."
+  },
+  {
+   "id": 1,
+   "source": "RAG-specific drift",
+   "relation": "depends_on",
+   "target": "noisy retrieved chunks",
+   "verdict": "supported",
+   "reason": "Drift is stated to come from noisy retrieved chunks."
+  },
+  {
+   "id": 2,
+   "source": "RAG-specific drift",
+   "relation": "depends_on",
+   "target": "unanswerable queries",
+   "verdict": "supported",
+   "reason": "Drift is stated to come from unanswerable queries."
+  },
+  {
+   "id": 3,
+   "source": "discrimination",
+   "relation": "measured_by",
+   "target": "pairwise accuracy",
+   "verdict": "supported",
+   "reason": "Discrimination is tied to pairwise accuracy floor."
+  },
+  {
+   "id": 4,
+   "source": "agreement",
+   "relation": "measured_by",
+   "target": "Cohen's kappa",
+   "verdict": "supported",
+   "reason": "Agreement is tied to Cohen's kappa on binary labels."
+  },
+  {
+   "id": 5,
+   "source": "discrimination",
+   "relation": "contrasts_with",
+   "target": "agreement",
+   "verdict": "supported",
+   "reason": "Quote says to measure discrimination and agreement separately."
+  }
+ ]
+}

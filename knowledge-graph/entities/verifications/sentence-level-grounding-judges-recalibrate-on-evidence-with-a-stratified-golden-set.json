@@ -1,0 +1,46 @@
+{
+ "note": "sentence-level-grounding-judges-recalibrate-on-evidence-with-a-stratified-golden-set",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1031,
+ "completion_tokens": 867,
+ "reasoning_tokens": 704,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.0,
+ "completion_tokens_all": 867,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "calibration fix",
+   "relation": "uses",
+   "target": "golden set",
+   "verdict": "supported",
+   "reason": "Quote says calibration fix starts with the golden set."
+  },
+  {
+   "id": 1,
+   "source": "golden set",
+   "relation": "measured_by",
+   "target": "inter-annotator alpha",
+   "verdict": "supported",
+   "reason": "Golden set subset is labeled with inter-annotator alpha >= 0.7."
+  },
+  {
+   "id": 2,
+   "source": "pairwise accuracy",
+   "relation": "contrasts_with",
+   "target": "Cohen's kappa",
+   "verdict": "supported",
+   "reason": "Pairwise accuracy and Cohen's kappa are measured separately as distinct."
+  },
+  {
+   "id": 3,
+   "source": "CI gate",
+   "relation": "uses",
+   "target": "golden set",
+   "verdict": "supported",
+   "reason": "Golden set is run as the CI gate on changes."
+  }
+ ]
+}

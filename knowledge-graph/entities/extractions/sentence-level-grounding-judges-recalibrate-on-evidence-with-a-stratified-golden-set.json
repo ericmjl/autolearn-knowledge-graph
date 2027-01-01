@@ -1,0 +1,124 @@
+{
+ "note": "sentence-level-grounding-judges-recalibrate-on-evidence-with-a-stratified-golden-set",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "4cbf22fa0c830218",
+ "extracted_at": "2027-01-01T02:08:55-05:00",
+ "prompt_tokens": 1639,
+ "completion_tokens": 6125,
+ "reasoning_tokens": 5300,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 109.3,
+ "completion_tokens_all": 6125,
+ "entities": [
+  {
+   "name": "Sentence-level grounding judges",
+   "type": "Concept",
+   "quote": "Sentence-level grounding judges recalibrate on evidence, not on the calendar"
+  },
+  {
+   "name": "calibration fix",
+   "type": "Method",
+   "quote": "The calibration fix starts with a stratified golden set of 100-300 examples"
+  },
+  {
+   "name": "golden set",
+   "type": "Method",
+   "quote": "The calibration fix starts with a stratified golden set of 100-300 examples"
+  },
+  {
+   "name": "position bias",
+   "type": "Concept",
+   "quote": "position bias over-weights the top-ranked retrieved chunk even when a lower-ranked one contradicts it"
+  },
+  {
+   "name": "verbosity bias",
+   "type": "Concept",
+   "quote": "verbosity bias rewards a padding answer over a terse correct one"
+  },
+  {
+   "name": "inter-annotator alpha",
+   "type": "Metric",
+   "quote": "with inter-annotator alpha >= 0.7 on a 20-30 example subset"
+  },
+  {
+   "name": "pairwise accuracy",
+   "type": "Metric",
+   "quote": "Discrimination (>= 85% pairwise accuracy)"
+  },
+  {
+   "name": "Cohen's kappa",
+   "type": "Metric",
+   "quote": "agreement (Cohen's kappa, Spearman)"
+  },
+  {
+   "name": "Spearman",
+   "type": "Metric",
+   "quote": "agreement (Cohen's kappa, Spearman)"
+  },
+  {
+   "name": "CI gate",
+   "type": "Method",
+   "quote": "run the golden set as a CI gate on every generation-stack, retrieval, or prompt change"
+  }
+ ],
+ "relations": [
+  {
+   "source": "calibration fix",
+   "relation": "uses",
+   "target": "golden set",
+   "quote": "The calibration fix starts with a stratified golden set of 100-300 examples",
+   "verifier": "supported",
+   "verifier_reason": "Quote says calibration fix starts with the golden set.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "golden set",
+   "relation": "measured_by",
+   "target": "inter-annotator alpha",
+   "quote": "The calibration fix starts with a stratified golden set of 100-300 examples, covering straightforward, multi-hop, partial-or-contradictory, unanswerable, and adversarial queries, labeled with a binary pass/fail plus a 1-5 ordinal score, with inter-annotator alpha >= 0.7 on a 20-30 example subset.",
+   "verifier": "supported",
+   "verifier_reason": "Golden set subset is labeled with inter-annotator alpha >= 0.7."
+  },
+  {
+   "source": "pairwise accuracy",
+   "relation": "contrasts_with",
+   "target": "Cohen's kappa",
+   "quote": "Discrimination (>= 85% pairwise accuracy) and agreement (Cohen's kappa, Spearman) are measured separately because they fail independently.",
+   "verifier": "supported",
+   "verifier_reason": "Pairwise accuracy and Cohen's kappa are measured separately as distinct."
+  },
+  {
+   "source": "CI gate",
+   "relation": "uses",
+   "target": "golden set",
+   "quote": "run the golden set as a CI gate on every generation-stack, retrieval, or prompt change",
+   "verifier": "supported",
+   "verifier_reason": "Golden set is run as the CI gate on changes.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "self-preference bias",
+    "type": "Concept",
+    "quote": "self-preference inflates scores when the same model family generates and grades"
+   },
+   "reason": "quote does not name the entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}
