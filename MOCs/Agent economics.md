@@ -99,6 +99,7 @@
 - [[slice-floors-sized-to-the-detectable-regression-then-budget-by-traffic|Slice floors sized to the detectable regression, then budget by traffic]]
 - [[position-bias-in-debate-appears-only-when-debaters-differ-in-temperature|Position bias in debate appears only when debaters differ in temperature]]
 - [[span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability|Span-level per-outcome cost is the early signal for agent reliability]]
+- [[a-bootstrap-bound-ci-gate-needs-a-rolling-baseline-and-a-canary-over-live-traffic|A bootstrap-bound CI gate needs a rolling baseline and a canary over live traffic]]
 
 ## Open questions
 

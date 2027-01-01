@@ -503,6 +503,7 @@
 - [[rolling-window-calibration-plus-aci-feedback-restore-coverage-under-drift|Rolling-window calibration plus ACI feedback restore coverage under drift]]
 - [[golden-run-fingerprints-catch-structural-regression-output-tests-miss|Golden-run fingerprints catch structural regression output tests miss]]
 - [[a-supervisor-boundary-and-persistent-working-memory-keep-self-improving-harness-edits|A supervisor boundary and persistent working memory keep self-improving harness edits compounding]]
+- [[a-bootstrap-bound-ci-gate-needs-a-rolling-baseline-and-a-canary-over-live-traffic|A bootstrap-bound CI gate needs a rolling baseline and a canary over live traffic]]
 
 ## Open questions
 

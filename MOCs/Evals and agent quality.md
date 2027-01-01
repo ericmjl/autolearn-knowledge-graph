@@ -453,6 +453,7 @@
 - [[notes-on-your-trace-sample-is-probably-hiding-the-incident-you-need|Your trace sample is probably hiding the incident you need]]
 - [[notes-on-a-new-framework-for-evaluating-voice-agents-eva|A New Framework for Evaluating Voice Agents (EVA)]]
 - [[notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility|Multi-Agent Observability: A Guide to Interaction-Level Visibility]]
+- [[notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow|CI/CD LLM Eval with GitHub Actions: 2026 Workflow]]
 
 ## Notes
 

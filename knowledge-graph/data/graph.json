@@ -52203,6 +52203,73 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/authority-records-not-traces-decide-what-stays-per-agent-at-delegation-boundaries.md"
+    },
+    {
+      "id": "support-agent",
+      "type": "Concept",
+      "label": "Support Agent",
+      "created_at": "2027-01-01T21:11:06.529915Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "agent-observability-is-a-lifecycle-not-a-dashboard",
+        "failure-patterns-only-separate-fatal-from-non-fatal-when-measured-per-business-use-case",
+        "notes-on-ai-agent-failure-patterns-a-field-guide-papaya",
+        "notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow",
+        "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring",
+        "notes-on-encrypted-reasoning-blocks-need-request-path-policy",
+        "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
+        "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability"
+      ]
+    },
+    {
+      "id": "raw-ci-cd-llm-eval-with-github-actions-2026-workflow",
+      "type": "RawArticle",
+      "label": "CI/CD LLM Eval with GitHub Actions: 2026 Workflow",
+      "title": "CI/CD LLM Eval with GitHub Actions: 2026 Workflow",
+      "url": "https://futureagi.com/blog/ci-cd-llm-eval-github-actions-2026/",
+      "hash_sha256": "f42554996d8f531b",
+      "fetched_at": "2027-01-01T21:02:34Z",
+      "fetch_status": "ok",
+      "domain": "futureagi.com",
+      "path": "raw/ci-cd-llm-eval-with-github-actions-2026-workflow.md",
+      "created_at": "2027-01-01T21:11:06Z"
+    },
+    {
+      "id": "notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow",
+      "type": "SourceNote",
+      "label": "Notes on: CI/CD LLM Eval with GitHub Actions: 2026 Workflow",
+      "title": "Notes on: CI/CD LLM Eval with GitHub Actions: 2026 Workflow",
+      "raw": "ci-cd-llm-eval-with-github-actions-2026-workflow",
+      "url": "https://futureagi.com/blog/ci-cd-llm-eval-github-actions-2026/",
+      "created_at": "2027-01-01T21:03:44Z",
+      "updated_at": "2027-01-01T21:03:44Z",
+      "path": "source-notes/notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow.md"
+    },
+    {
+      "id": "a-bootstrap-bound-ci-gate-needs-a-rolling-baseline-and-a-canary-over-live-traffic",
+      "type": "EvergreenNote",
+      "label": "A bootstrap-bound CI gate needs a rolling baseline and a canary over live traffic",
+      "title": "A bootstrap-bound CI gate needs a rolling baseline and a canary over live traffic",
+      "slug": "a-bootstrap-bound-ci-gate-needs-a-rolling-baseline-and-a-canary-over-live-traffic",
+      "inputs": [
+        "notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow",
+        "a-regression-gate-blocks-an-llm-change-only-when-the-paired-drop-clears-a-bootstrap-bound"
+      ],
+      "provenance_urls": [
+        "https://futureagi.com/blog/ci-cd-llm-eval-github-actions-2026/",
+        "https://github.com/jdanzig/model-regression-detection",
+        "https://arxiv.org/html/2606.19544v1",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2027-01-01T21:09:59Z",
+      "updated_at": "2027-01-01T21:09:59Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-bootstrap-bound-ci-gate-needs-a-rolling-baseline-and-a-canary-over-live-traffic.md"
     }
   ],
   "edges": [
@@ -80307,6 +80374,20 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility",
+      "target": "agent-observability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "authority-records-not-traces-decide-what-stays-per-agent-at-delegation-boundaries",
+      "target": "token-usage",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -81230,6 +81311,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-cheapest-coding-agent-per-solved-issue-ten-harnesses-compared-agentfield",
       "target": "raw-cheapest-coding-agent-per-solved-issue-ten-harnesses-compared-agentfield"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow",
+      "target": "raw-ci-cd-llm-eval-with-github-actions-2026-workflow"
     },
     {
       "type": "SUMMARIZES",
@@ -85020,6 +85106,16 @@
       "type": "SYNTHESIZES",
       "source": "a-blind-check-needs-the-conclusion-absent-from-its-reachable-surface",
       "target": "gates-automate-ending-the-run-but-semantics-need-an-external-check"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-bootstrap-bound-ci-gate-needs-a-rolling-baseline-and-a-canary-over-live-traffic",
+      "target": "notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-bootstrap-bound-ci-gate-needs-a-rolling-baseline-and-a-canary-over-live-traffic",
+      "target": "a-regression-gate-blocks-an-llm-change-only-when-the-paired-drop-clears-a-bootstrap-bound"
     },
     {
       "type": "SYNTHESIZES",
@@ -96686,15 +96782,85 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility",
-      "target": "agent-observability",
+      "source": "notes-on-ai-agent-failure-patterns-a-field-guide-papaya",
+      "target": "support-agent",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "authority-records-not-traces-decide-what-stays-per-agent-at-delegation-boundaries",
-      "target": "token-usage",
+      "source": "notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow",
+      "target": "support-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow",
+      "target": "judge-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow",
+      "target": "exit-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring",
+      "target": "support-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-encrypted-reasoning-blocks-need-request-path-policy",
+      "target": "support-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-guard-explained-improve-agent-harnesses-without-hiding-regressions",
+      "target": "support-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing",
+      "target": "support-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "agent-observability-is-a-lifecycle-not-a-dashboard",
+      "target": "support-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "failure-patterns-only-separate-fatal-from-non-fatal-when-measured-per-business-use-case",
+      "target": "support-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "freshness-is-a-machine-checked-precondition-of-the-write",
+      "target": "support-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability",
+      "target": "support-agent",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
