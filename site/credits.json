@@ -5060,6 +5060,13 @@
   "publication": "arXiv",
   "date": "2025-05-19"
  },
+ "should-an-agent-retrieve-its-tools-or-put-all-500-in-the-prompt": {
+  "title": "Should an agent retrieve its tools, or put all 500 in the prompt?",
+  "url": "https://joycezhou66.github.io/tool-retrieval-bench/",
+  "authors": "",
+  "publication": "joycezhou66.github.io",
+  "date": "2026-01-01"
+ },
  "should-the-model-decide-when-to-compact-its-context": {
   "title": "Should the Model Decide When to Compact Its Context?",
   "url": "https://www.ahood.dev/blog/model-managed-context-compaction",
