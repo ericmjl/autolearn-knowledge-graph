@@ -1,0 +1,118 @@
+{
+ "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
+ "verifier_version": "v2",
+ "candidates": 13,
+ "prompt_tokens": 1512,
+ "completion_tokens": 2637,
+ "reasoning_tokens": 2126,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 40.1,
+ "completion_tokens_all": 2637,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Improvement Agent",
+   "relation": "uses",
+   "target": "Task LLM",
+   "verdict": "co_mention",
+   "reason": "Improvement Agent edits harness around Task LLM; no use asserted."
+  },
+  {
+   "id": 1,
+   "source": "Improvement Agent",
+   "relation": "uses",
+   "target": "Terminal Bench 2.0",
+   "verdict": "wrong_type",
+   "reason": "Quote says it solves Terminal Bench 2.0 tasks, not uses it."
+  },
+  {
+   "id": 2,
+   "source": "three-revision promotion gate",
+   "relation": "measured_by",
+   "target": "binomial significance",
+   "verdict": "supported",
+   "reason": "Gate is defined with binomial significance against pooled baseline."
+  },
+  {
+   "id": 3,
+   "source": "harness 'tax'",
+   "relation": "depends_on",
+   "target": "Task LLM",
+   "verdict": "co_mention",
+   "reason": "Tax accrues as rules narrow Task LLM action surface; no dependency asserted."
+  },
+  {
+   "id": 4,
+   "source": "Promotion gate",
+   "relation": "uses",
+   "target": "Pooled baseline",
+   "verdict": "supported",
+   "reason": "Promotion gate is explicitly with a pooled baseline."
+  },
+  {
+   "id": 5,
+   "source": "Prompt instructions",
+   "relation": "contrasts_with",
+   "target": "Enforcement",
+   "verdict": "supported",
+   "reason": "Prompt instructions are set against needed enforcement."
+  },
+  {
+   "id": 6,
+   "source": "core.py",
+   "relation": "uses",
+   "target": "rule engine",
+   "verdict": "supported",
+   "reason": "core.py grew with a rule engine."
+  },
+  {
+   "id": 7,
+   "source": "GPT-OSS 20B",
+   "relation": "contrasts_with",
+   "target": "Claude Sonnet 4.6",
+   "verdict": "supported",
+   "reason": "Rule helped weaker GPT-OSS 20B but harmed Claude Sonnet 4.6."
+  },
+  {
+   "id": 8,
+   "source": "Prefix caching",
+   "relation": "measured_by",
+   "target": "cache hit rate",
+   "verdict": "supported",
+   "reason": "Prefix caching lifted cache hit rate from ~19% to ~77%."
+  },
+  {
+   "id": 9,
+   "source": "Prefix caching",
+   "relation": "measured_by",
+   "target": "average steps",
+   "verdict": "supported",
+   "reason": "Prefix caching cut average steps from 78 to 44."
+  },
+  {
+   "id": 10,
+   "source": "budget_pressure_nudge",
+   "relation": "part_of",
+   "target": "soft controls",
+   "verdict": "supported",
+   "reason": "budget_pressure_nudge is listed among soft controls."
+  },
+  {
+   "id": 11,
+   "source": "command_heavy_progress_checkpoint",
+   "relation": "part_of",
+   "target": "soft controls",
+   "verdict": "supported",
+   "reason": "command_heavy_progress_checkpoint is listed among soft controls."
+  },
+  {
+   "id": 12,
+   "source": "prefer_verify_after_successful_changes",
+   "relation": "part_of",
+   "target": "soft controls",
+   "verdict": "supported",
+   "reason": "prefer_verify_after_successful_changes is listed among soft controls."
+  }
+ ]
+}

@@ -9310,7 +9310,9 @@
   "gpt-oss-20b": {
    "name": "gpt-oss-20B",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "GPT-OSS 20B"
+   ],
    "status": "auto"
   },
   "grok-4.1-fast": {
@@ -27356,7 +27358,8 @@
    "name": "promotion gates",
    "type": "Concept",
    "aliases": [
-    "promotion gate"
+    "promotion gate",
+    "Promotion gate"
    ],
    "status": "auto"
   },
@@ -72124,6 +72127,180 @@
    "type": "Paper",
    "aliases": [],
    "status": "auto"
+  },
+  "supervisor-boundary": {
+   "name": "supervisor boundary",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "improvement-agent": {
+   "name": "Improvement Agent",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "deterministic-supervisor": {
+   "name": "deterministic supervisor",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "baseline-solve-rate": {
+   "name": "baseline solve rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "experiments-learning.md": {
+   "name": "experiments/learning.md",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "launch-gate": {
+   "name": "launch gate",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "focus_name": {
+   "name": "focus_name",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "core.py": {
+   "name": "core.py",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "loc": {
+   "name": "LOC",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "large-scale-text-editing": {
+   "name": "large-scale-text-editing",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "harness-experiments": {
+   "name": "Harness Experiments",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "henry-pan": {
+   "name": "Henry Pan",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "task-llm": {
+   "name": "Task LLM",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "three-revision-promotion-gate": {
+   "name": "three-revision promotion gate",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "binomial-significance": {
+   "name": "binomial significance",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "learning.md": {
+   "name": "learning.md",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "provider-routing": {
+   "name": "provider routing",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "outer-self-improvement-loop": {
+   "name": "outer self-improvement loop",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "naive-aggregate-promotion": {
+   "name": "Naive aggregate promotion",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "prompt-instructions": {
+   "name": "Prompt instructions",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rule-engine": {
+   "name": "rule engine",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "policy-maze": {
+   "name": "policy maze",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "single-trial-per-task-evaluation": {
+   "name": "single-trial-per-task evaluation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "exact-two-sided-binomial-test": {
+   "name": "exact two-sided binomial test",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "average-steps": {
+   "name": "average steps",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "soft-controls": {
+   "name": "soft controls",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "budget_pressure_nudge": {
+   "name": "budget_pressure_nudge",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "command_heavy_progress_checkpoint": {
+   "name": "command_heavy_progress_checkpoint",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "prefer_verify_after_successful_changes": {
+   "name": "prefer_verify_after_successful_changes",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -112959,6 +113136,76 @@
    "string": 0.667,
    "cosine": 0.862,
    "note": "notes-on-golden-dataset-for-llm-testing-curate-label-version-2026-qaskills-sh",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "deterministic supervisor",
+   "b": "Deterministic services",
+   "b_id": "deterministic-services",
+   "string": 0.844,
+   "cosine": 0.821,
+   "note": "a-supervisor-boundary-and-persistent-working-memory-keep-self-improving-harness-edits",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "provider routing",
+   "b": "proxy routing",
+   "b_id": "proxy-routing",
+   "string": 0.759,
+   "cosine": 0.859,
+   "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Prompt instructions",
+   "b": "Compact Instructions",
+   "b_id": "compact-instructions",
+   "string": 0.865,
+   "cosine": 0.795,
+   "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "rule engine",
+   "b": "Thread engine",
+   "b_id": "thread-engine",
+   "string": 0.75,
+   "cosine": 0.802,
+   "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "policy maze",
+   "b": "policy gate",
+   "b_id": "policy-gate",
+   "string": 0.818,
+   "cosine": 0.788,
+   "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "average steps",
+   "b": "average gates",
+   "b_id": "average-gates",
+   "string": 0.833,
+   "cosine": 0.719,
+   "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "soft controls",
+   "b": "solid controls",
+   "b_id": "solid-controls",
+   "string": 0.8,
+   "cosine": 0.761,
+   "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

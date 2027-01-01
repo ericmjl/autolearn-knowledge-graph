@@ -1,0 +1,306 @@
+{
+ "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "bef4df4ff80826ff",
+ "extracted_at": "2027-01-01T08:16:46-05:00",
+ "seconds": 629.2,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 17476,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Self-Improving Agents",
+   "type": "Concept",
+   "quote": "What 1,000+ Harness Experiments Taught Me About Self-Improving Agents"
+  },
+  {
+   "name": "Harness Experiments",
+   "type": "Concept",
+   "quote": "What 1,000+ Harness Experiments Taught Me About Self-Improving Agents"
+  },
+  {
+   "name": "Henry Pan",
+   "type": "Person",
+   "quote": "Henry Pan's account of 1,000+ harness experiments"
+  },
+  {
+   "name": "Improvement Agent",
+   "type": "Concept",
+   "quote": "an Improvement Agent edits a frozen harness around a Task LLM"
+  },
+  {
+   "name": "Task LLM",
+   "type": "Tool",
+   "quote": "a frozen harness around a Task LLM"
+  },
+  {
+   "name": "Terminal Bench 2.0",
+   "type": "Dataset",
+   "quote": "to solve Terminal Bench 2.0 tasks"
+  },
+  {
+   "name": "three-revision promotion gate",
+   "type": "Method",
+   "quote": "Progress is judged by a three-revision promotion gate"
+  },
+  {
+   "name": "binomial significance",
+   "type": "Metric",
+   "quote": "binomial significance against a pooled baseline"
+  },
+  {
+   "name": "deterministic supervisor",
+   "type": "Method",
+   "quote": "a deterministic supervisor with sparse-worktree file boundaries and launch gates"
+  },
+  {
+   "name": "learning.md",
+   "type": "Tool",
+   "quote": "learning.md working memory carries exhausted mechanisms and partial wins across experiments"
+  },
+  {
+   "name": "Prefix caching",
+   "type": "Method",
+   "quote": "Prefix caching and provider routing cut cost and latency"
+  },
+  {
+   "name": "provider routing",
+   "type": "Method",
+   "quote": "Prefix caching and provider routing cut cost and latency"
+  },
+  {
+   "name": "harness 'tax'",
+   "type": "Concept",
+   "quote": "a harness 'tax' accrues as each rule narrows the Task LLM's action surface"
+  },
+  {
+   "name": "outer self-improvement loop",
+   "type": "Concept",
+   "quote": "an outer self-improvement loop"
+  },
+  {
+   "name": "Naive aggregate promotion",
+   "type": "Concept",
+   "quote": "Naive aggregate promotion is too crude."
+  },
+  {
+   "name": "Promotion gate",
+   "type": "Concept",
+   "quote": "Promotion gate is task-level and asymmetric, with a pooled baseline."
+  },
+  {
+   "name": "Pooled baseline",
+   "type": "Concept",
+   "quote": "Promotion gate is task-level and asymmetric, with a pooled baseline."
+  },
+  {
+   "name": "Prompt instructions",
+   "type": "Concept",
+   "quote": "Prompt instructions are not enough; enforcement is needed."
+  },
+  {
+   "name": "Enforcement",
+   "type": "Concept",
+   "quote": "Prompt instructions are not enough; enforcement is needed."
+  },
+  {
+   "name": "core.py",
+   "type": "Tool",
+   "quote": "The single core.py grew to 104 top-level definitions and 2,783 LOC with a rule engine where every commit named an observed failure mode."
+  },
+  {
+   "name": "rule engine",
+   "type": "Method",
+   "quote": "The single core.py grew to 104 top-level definitions and 2,783 LOC with a rule engine where every commit named an observed failure mode."
+  },
+  {
+   "name": "policy maze",
+   "type": "Concept",
+   "quote": "the Task LLM navigated a policy maze instead of the task"
+  },
+  {
+   "name": "single-trial-per-task evaluation",
+   "type": "Method",
+   "quote": "with single-trial-per-task evaluation masking the noise"
+  },
+  {
+   "name": "exact two-sided binomial test",
+   "type": "Method",
+   "quote": "It vetoes on any significant regression (exact two-sided binomial test, alpha 0.05)"
+  },
+  {
+   "name": "GPT-OSS 20B",
+   "type": "Tool",
+   "quote": "A stale-field rejection rule that helped the weaker GPT-OSS 20B became harmful on Claude Sonnet 4.6"
+  },
+  {
+   "name": "Claude Sonnet 4.6",
+   "type": "Tool",
+   "quote": "A stale-field rejection rule that helped the weaker GPT-OSS 20B became harmful on Claude Sonnet 4.6"
+  },
+  {
+   "name": "cache hit rate",
+   "type": "Metric",
+   "quote": "lifted cache hit rate from ~19% to ~77%"
+  },
+  {
+   "name": "average steps",
+   "type": "Concept",
+   "quote": "cut average steps from 78 to 44"
+  },
+  {
+   "name": "soft controls",
+   "type": "Concept",
+   "quote": "Soft controls had reach without lift: budget_pressure_nudge fired 106 times"
+  },
+  {
+   "name": "budget_pressure_nudge",
+   "type": "Concept",
+   "quote": "budget_pressure_nudge fired 106 times"
+  },
+  {
+   "name": "command_heavy_progress_checkpoint",
+   "type": "Concept",
+   "quote": "command_heavy_progress_checkpoint fired 603 times"
+  },
+  {
+   "name": "prefer_verify_after_successful_changes",
+   "type": "Concept",
+   "quote": "prefer_verify_after_successful_changes fired 925 times"
+  },
+  {
+   "name": "large-scale-text-editing",
+   "type": "Dataset",
+   "quote": "to move large-scale-text-editing from 1/6 to 3/3"
+  }
+ ],
+ "relations": [
+  {
+   "source": "three-revision promotion gate",
+   "relation": "measured_by",
+   "target": "binomial significance",
+   "quote": "a three-revision promotion gate (task-level, asymmetric, binomial significance against a pooled baseline",
+   "verifier": "supported",
+   "verifier_reason": "Gate is defined with binomial significance against pooled baseline."
+  },
+  {
+   "source": "Promotion gate",
+   "relation": "uses",
+   "target": "Pooled baseline",
+   "quote": "Promotion gate is task-level and asymmetric, with a pooled baseline.",
+   "verifier": "supported",
+   "verifier_reason": "Promotion gate is explicitly with a pooled baseline.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Prompt instructions",
+   "relation": "contrasts_with",
+   "target": "Enforcement",
+   "quote": "Prompt instructions are not enough; enforcement is needed.",
+   "verifier": "supported",
+   "verifier_reason": "Prompt instructions are set against needed enforcement."
+  },
+  {
+   "source": "core.py",
+   "relation": "uses",
+   "target": "rule engine",
+   "quote": "The single core.py grew to 104 top-level definitions and 2,783 LOC with a rule engine where every commit named an observed failure mode.",
+   "verifier": "supported",
+   "verifier_reason": "core.py grew with a rule engine.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "GPT-OSS 20B",
+   "relation": "contrasts_with",
+   "target": "Claude Sonnet 4.6",
+   "quote": "A stale-field rejection rule that helped the weaker GPT-OSS 20B became harmful on Claude Sonnet 4.6",
+   "verifier": "supported",
+   "verifier_reason": "Rule helped weaker GPT-OSS 20B but harmed Claude Sonnet 4.6."
+  },
+  {
+   "source": "Prefix caching",
+   "relation": "measured_by",
+   "target": "cache hit rate",
+   "quote": "Prefix caching and provider routing cut the wall-clock and cost of the loop. Inference drove 75-80% of wall-clock. Rebuilding the payload as append-only turns (stable task prefix, native tool_calls, full write content replayed) lifted cache hit rate from ~19% to ~77% across a pre/post experiment pair and cut average steps from 78 to 44.",
+   "verifier": "supported",
+   "verifier_reason": "Prefix caching lifted cache hit rate from ~19% to ~77%."
+  },
+  {
+   "source": "Prefix caching",
+   "relation": "measured_by",
+   "target": "average steps",
+   "quote": "Prefix caching and provider routing cut the wall-clock and cost of the loop. Inference drove 75-80% of wall-clock. Rebuilding the payload as append-only turns (stable task prefix, native tool_calls, full write content replayed) lifted cache hit rate from ~19% to ~77% across a pre/post experiment pair and cut average steps from 78 to 44.",
+   "verifier": "supported",
+   "verifier_reason": "Prefix caching cut average steps from 78 to 44."
+  },
+  {
+   "source": "budget_pressure_nudge",
+   "relation": "part_of",
+   "target": "soft controls",
+   "quote": "Soft controls had reach without lift: budget_pressure_nudge fired 106 times",
+   "verifier": "supported",
+   "verifier_reason": "budget_pressure_nudge is listed among soft controls."
+  },
+  {
+   "source": "command_heavy_progress_checkpoint",
+   "relation": "part_of",
+   "target": "soft controls",
+   "quote": "Soft controls had reach without lift: budget_pressure_nudge fired 106 times, command_heavy_progress_checkpoint fired 603 times",
+   "verifier": "supported",
+   "verifier_reason": "command_heavy_progress_checkpoint is listed among soft controls."
+  },
+  {
+   "source": "prefer_verify_after_successful_changes",
+   "relation": "part_of",
+   "target": "soft controls",
+   "quote": "Soft controls had reach without lift: budget_pressure_nudge fired 106 times, command_heavy_progress_checkpoint fired 603 times, and prefer_verify_after_successful_changes fired 925 times",
+   "verifier": "supported",
+   "verifier_reason": "prefer_verify_after_successful_changes is listed among soft controls."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [
+  {
+   "name": "average steps",
+   "from": "Metric",
+   "to": "Concept"
+  }
+ ],
+ "raw_counts": {
+  "entities": 37,
+  "relations": 13
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Improvement Agent",
+   "relation": "uses",
+   "target": "Task LLM",
+   "quote": "an Improvement Agent edits a frozen harness around a Task LLM",
+   "verifier": "co_mention",
+   "verifier_reason": "Improvement Agent edits harness around Task LLM; no use asserted."
+  },
+  {
+   "source": "Improvement Agent",
+   "relation": "uses",
+   "target": "Terminal Bench 2.0",
+   "quote": "an Improvement Agent edits a frozen harness around a Task LLM to solve Terminal Bench 2.0 tasks",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says it solves Terminal Bench 2.0 tasks, not uses it."
+  },
+  {
+   "source": "harness 'tax'",
+   "relation": "depends_on",
+   "target": "Task LLM",
+   "quote": "a harness 'tax' accrues as each rule narrows the Task LLM's action surface",
+   "verifier": "co_mention",
+   "verifier_reason": "Tax accrues as rules narrow Task LLM action surface; no dependency asserted."
+  }
+ ]
+}

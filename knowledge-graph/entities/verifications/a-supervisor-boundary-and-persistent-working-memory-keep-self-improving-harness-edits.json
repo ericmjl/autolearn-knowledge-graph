@@ -1,0 +1,54 @@
+{
+ "note": "a-supervisor-boundary-and-persistent-working-memory-keep-self-improving-harness-edits",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1038,
+ "completion_tokens": 1375,
+ "reasoning_tokens": 1169,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 46.6,
+ "completion_tokens_all": 1375,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Improvement Agent",
+   "relation": "uses",
+   "target": "deterministic supervisor",
+   "verdict": "co_mention",
+   "reason": "Quote mentions both but does not assert Improvement Agent uses the supervisor."
+  },
+  {
+   "id": 1,
+   "source": "promotion gate",
+   "relation": "measured_by",
+   "target": "baseline solve rate",
+   "verdict": "supported",
+   "reason": "Promotion gate compares tasks against baseline solve rate."
+  },
+  {
+   "id": 2,
+   "source": "Persistence",
+   "relation": "uses",
+   "target": "experiments/learning.md",
+   "verdict": "co_mention",
+   "reason": "File records evidence, but quote does not explicitly say Persistence uses it."
+  },
+  {
+   "id": 3,
+   "source": "launch gate",
+   "relation": "depends_on",
+   "target": "focus_name",
+   "verdict": "supported",
+   "reason": "Launch gate rejects candidates outside focus_name, relying on it."
+  },
+  {
+   "id": 4,
+   "source": "core.py",
+   "relation": "measured_by",
+   "target": "LOC",
+   "verdict": "supported",
+   "reason": "core.py is described by LOC (2,783)."
+  }
+ ]
+}

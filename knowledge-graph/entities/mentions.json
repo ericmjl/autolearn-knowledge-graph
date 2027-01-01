@@ -4776,7 +4776,7 @@
   "type": "Concept",
   "quote": "Label drift drops the score right after a product change with no model change",
   "id": "label-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-product-change-triggers-label-re-validation-not-a-silent-refresh",
@@ -4803,7 +4803,7 @@
   "type": "Concept",
   "quote": "The stable core is the only part of the set that survives a refresh unchanged",
   "id": "stable-core",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-product-change-triggers-label-re-validation-not-a-silent-refresh",
@@ -4848,7 +4848,7 @@
   "type": "Concept",
   "quote": "not a silent refresh",
   "id": "silent-refresh",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-product-change-triggers-label-re-validation-not-a-silent-refresh",
@@ -4857,7 +4857,7 @@
   "type": "Paper",
   "quote": "In the qaskills guide, the re-validation habit is paired with continuous mining",
   "id": "qaskills-guide",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-product-change-triggers-label-re-validation-not-a-silent-refresh",
@@ -7117,6 +7117,114 @@
   "quote": "OPA policy as code",
   "id": "policy-as-code",
   "how": "alias"
+ },
+ {
+  "note": "a-supervisor-boundary-and-persistent-working-memory-keep-self-improving-harness-edits",
+  "kind": "evergreen",
+  "surface": "supervisor boundary",
+  "type": "Concept",
+  "quote": "A supervisor boundary and persistent working memory turn harness self-improvement into a compounding experiment system.",
+  "id": "supervisor-boundary",
+  "how": "new"
+ },
+ {
+  "note": "a-supervisor-boundary-and-persistent-working-memory-keep-self-improving-harness-edits",
+  "kind": "evergreen",
+  "surface": "Improvement Agent",
+  "type": "Tool",
+  "quote": "The Improvement Agent never edits the harness directly: a deterministic supervisor syncs the change, validates the patch, freezes the experiment contract, and only then launches the run",
+  "id": "improvement-agent",
+  "how": "new"
+ },
+ {
+  "note": "a-supervisor-boundary-and-persistent-working-memory-keep-self-improving-harness-edits",
+  "kind": "evergreen",
+  "surface": "deterministic supervisor",
+  "type": "Method",
+  "quote": "The Improvement Agent never edits the harness directly: a deterministic supervisor syncs the change, validates the patch, freezes the experiment contract, and only then launches the run",
+  "id": "deterministic-supervisor",
+  "how": "new"
+ },
+ {
+  "note": "a-supervisor-boundary-and-persistent-working-memory-keep-self-improving-harness-edits",
+  "kind": "evergreen",
+  "surface": "promotion gate",
+  "type": "Method",
+  "quote": "the promotion gate compares each task against a baseline solve rate pooled from the active baseline and the 20 most recent eligible candidates",
+  "id": "promotion-gates",
+  "how": "alias"
+ },
+ {
+  "note": "a-supervisor-boundary-and-persistent-working-memory-keep-self-improving-harness-edits",
+  "kind": "evergreen",
+  "surface": "baseline solve rate",
+  "type": "Metric",
+  "quote": "the promotion gate compares each task against a baseline solve rate pooled from the active baseline and the 20 most recent eligible candidates",
+  "id": "baseline-solve-rate",
+  "how": "new"
+ },
+ {
+  "note": "a-supervisor-boundary-and-persistent-working-memory-keep-self-improving-harness-edits",
+  "kind": "evergreen",
+  "surface": "Persistence",
+  "type": "Concept",
+  "quote": "Persistence carries evidence across runs. The file experiments/learning.md records the current bottleneck, exhausted mechanisms, and research leads",
+  "id": "persistence",
+  "how": "alias"
+ },
+ {
+  "note": "a-supervisor-boundary-and-persistent-working-memory-keep-self-improving-harness-edits",
+  "kind": "evergreen",
+  "surface": "experiments/learning.md",
+  "type": "Tool",
+  "quote": "Persistence carries evidence across runs. The file experiments/learning.md records the current bottleneck, exhausted mechanisms, and research leads",
+  "id": "experiments-learning.md",
+  "how": "new"
+ },
+ {
+  "note": "a-supervisor-boundary-and-persistent-working-memory-keep-self-improving-harness-edits",
+  "kind": "evergreen",
+  "surface": "launch gate",
+  "type": "Method",
+  "quote": "with a launch gate that rejects any candidate touching other files or mutating fields outside focus_name",
+  "id": "launch-gate",
+  "how": "new"
+ },
+ {
+  "note": "a-supervisor-boundary-and-persistent-working-memory-keep-self-improving-harness-edits",
+  "kind": "evergreen",
+  "surface": "focus_name",
+  "type": "Concept",
+  "quote": "with a launch gate that rejects any candidate touching other files or mutating fields outside focus_name",
+  "id": "focus_name",
+  "how": "new"
+ },
+ {
+  "note": "a-supervisor-boundary-and-persistent-working-memory-keep-self-improving-harness-edits",
+  "kind": "evergreen",
+  "surface": "core.py",
+  "type": "Tool",
+  "quote": "A single core.py still grew to 104 top-level definitions and 2,783 LOC",
+  "id": "core.py",
+  "how": "new"
+ },
+ {
+  "note": "a-supervisor-boundary-and-persistent-working-memory-keep-self-improving-harness-edits",
+  "kind": "evergreen",
+  "surface": "LOC",
+  "type": "Metric",
+  "quote": "A single core.py still grew to 104 top-level definitions and 2,783 LOC",
+  "id": "loc",
+  "how": "new"
+ },
+ {
+  "note": "a-supervisor-boundary-and-persistent-working-memory-keep-self-improving-harness-edits",
+  "kind": "evergreen",
+  "surface": "large-scale-text-editing",
+  "type": "Dataset",
+  "quote": "an exp-020 late-budget trigger plus a verify-count gate plus an output-side reasoning downgrade moved large-scale-text-editing from 1/6 to 3/3",
+  "id": "large-scale-text-editing",
+  "how": "new"
  },
  {
   "note": "a-task-s-monotonicity-decides-whether-coordination-is-needed",
@@ -85893,7 +86001,7 @@
   "type": "Concept",
   "quote": "without labels, a dataset is just inputs",
   "id": "labels",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-golden-dataset-for-llm-testing-curate-label-version-2026-qaskills-sh",
@@ -85929,7 +86037,7 @@
   "type": "Concept",
   "quote": "Drift defense is a cadence plus failure mining",
   "id": "drift-defense",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-golden-dataset-for-llm-testing-curate-label-version-2026-qaskills-sh",
@@ -85947,7 +86055,7 @@
   "type": "Paper",
   "quote": "Notes on: Golden Dataset for LLM Testing: Curate, Label, Version (2026) | QASkills.sh",
   "id": "golden-dataset-for-llm-testing-curate-label-version",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-golden-dataset-for-llm-testing-curate-label-version-2026-qaskills-sh",
@@ -141387,6 +141495,303 @@
   "type": "Metric",
   "quote": "UI-TARS only achieves 38.7% success",
   "id": "success",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
+  "kind": "source-note",
+  "surface": "Self-Improving Agents",
+  "type": "Concept",
+  "quote": "What 1,000+ Harness Experiments Taught Me About Self-Improving Agents",
+  "id": "self-improving-agents",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
+  "kind": "source-note",
+  "surface": "Harness Experiments",
+  "type": "Concept",
+  "quote": "What 1,000+ Harness Experiments Taught Me About Self-Improving Agents",
+  "id": "harness-experiments",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
+  "kind": "source-note",
+  "surface": "Henry Pan",
+  "type": "Person",
+  "quote": "Henry Pan's account of 1,000+ harness experiments",
+  "id": "henry-pan",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
+  "kind": "source-note",
+  "surface": "Improvement Agent",
+  "type": "Concept",
+  "quote": "an Improvement Agent edits a frozen harness around a Task LLM",
+  "id": "improvement-agent",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
+  "kind": "source-note",
+  "surface": "Task LLM",
+  "type": "Tool",
+  "quote": "a frozen harness around a Task LLM",
+  "id": "task-llm",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
+  "kind": "source-note",
+  "surface": "Terminal Bench 2.0",
+  "type": "Dataset",
+  "quote": "to solve Terminal Bench 2.0 tasks",
+  "id": "terminal-bench-2.0",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
+  "kind": "source-note",
+  "surface": "three-revision promotion gate",
+  "type": "Method",
+  "quote": "Progress is judged by a three-revision promotion gate",
+  "id": "three-revision-promotion-gate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
+  "kind": "source-note",
+  "surface": "binomial significance",
+  "type": "Metric",
+  "quote": "binomial significance against a pooled baseline",
+  "id": "binomial-significance",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
+  "kind": "source-note",
+  "surface": "deterministic supervisor",
+  "type": "Method",
+  "quote": "a deterministic supervisor with sparse-worktree file boundaries and launch gates",
+  "id": "deterministic-supervisor",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
+  "kind": "source-note",
+  "surface": "learning.md",
+  "type": "Tool",
+  "quote": "learning.md working memory carries exhausted mechanisms and partial wins across experiments",
+  "id": "learning.md",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
+  "kind": "source-note",
+  "surface": "Prefix caching",
+  "type": "Method",
+  "quote": "Prefix caching and provider routing cut cost and latency",
+  "id": "prefix-caching",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
+  "kind": "source-note",
+  "surface": "provider routing",
+  "type": "Method",
+  "quote": "Prefix caching and provider routing cut cost and latency",
+  "id": "provider-routing",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
+  "kind": "source-note",
+  "surface": "harness 'tax'",
+  "type": "Concept",
+  "quote": "a harness 'tax' accrues as each rule narrows the Task LLM's action surface",
+  "id": "harness-tax",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
+  "kind": "source-note",
+  "surface": "outer self-improvement loop",
+  "type": "Concept",
+  "quote": "an outer self-improvement loop",
+  "id": "outer-self-improvement-loop",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
+  "kind": "source-note",
+  "surface": "Naive aggregate promotion",
+  "type": "Concept",
+  "quote": "Naive aggregate promotion is too crude.",
+  "id": "naive-aggregate-promotion",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
+  "kind": "source-note",
+  "surface": "Promotion gate",
+  "type": "Concept",
+  "quote": "Promotion gate is task-level and asymmetric, with a pooled baseline.",
+  "id": "promotion-gates",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
+  "kind": "source-note",
+  "surface": "Pooled baseline",
+  "type": "Concept",
+  "quote": "Promotion gate is task-level and asymmetric, with a pooled baseline.",
+  "id": "pooled-baseline",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
+  "kind": "source-note",
+  "surface": "Prompt instructions",
+  "type": "Concept",
+  "quote": "Prompt instructions are not enough; enforcement is needed.",
+  "id": "prompt-instructions",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
+  "kind": "source-note",
+  "surface": "Enforcement",
+  "type": "Concept",
+  "quote": "Prompt instructions are not enough; enforcement is needed.",
+  "id": "enforcement",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
+  "kind": "source-note",
+  "surface": "core.py",
+  "type": "Tool",
+  "quote": "The single core.py grew to 104 top-level definitions and 2,783 LOC with a rule engine where every commit named an observed failure mode.",
+  "id": "core.py",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
+  "kind": "source-note",
+  "surface": "rule engine",
+  "type": "Method",
+  "quote": "The single core.py grew to 104 top-level definitions and 2,783 LOC with a rule engine where every commit named an observed failure mode.",
+  "id": "rule-engine",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
+  "kind": "source-note",
+  "surface": "policy maze",
+  "type": "Concept",
+  "quote": "the Task LLM navigated a policy maze instead of the task",
+  "id": "policy-maze",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
+  "kind": "source-note",
+  "surface": "single-trial-per-task evaluation",
+  "type": "Method",
+  "quote": "with single-trial-per-task evaluation masking the noise",
+  "id": "single-trial-per-task-evaluation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
+  "kind": "source-note",
+  "surface": "exact two-sided binomial test",
+  "type": "Method",
+  "quote": "It vetoes on any significant regression (exact two-sided binomial test, alpha 0.05)",
+  "id": "exact-two-sided-binomial-test",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
+  "kind": "source-note",
+  "surface": "GPT-OSS 20B",
+  "type": "Tool",
+  "quote": "A stale-field rejection rule that helped the weaker GPT-OSS 20B became harmful on Claude Sonnet 4.6",
+  "id": "gpt-oss-20b",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
+  "kind": "source-note",
+  "surface": "Claude Sonnet 4.6",
+  "type": "Tool",
+  "quote": "A stale-field rejection rule that helped the weaker GPT-OSS 20B became harmful on Claude Sonnet 4.6",
+  "id": "claude-sonnet-4.5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
+  "kind": "source-note",
+  "surface": "cache hit rate",
+  "type": "Metric",
+  "quote": "lifted cache hit rate from ~19% to ~77%",
+  "id": "cache-hit-rate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
+  "kind": "source-note",
+  "surface": "average steps",
+  "type": "Concept",
+  "quote": "cut average steps from 78 to 44",
+  "id": "average-steps",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
+  "kind": "source-note",
+  "surface": "soft controls",
+  "type": "Concept",
+  "quote": "Soft controls had reach without lift: budget_pressure_nudge fired 106 times",
+  "id": "soft-controls",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
+  "kind": "source-note",
+  "surface": "budget_pressure_nudge",
+  "type": "Concept",
+  "quote": "budget_pressure_nudge fired 106 times",
+  "id": "budget_pressure_nudge",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
+  "kind": "source-note",
+  "surface": "command_heavy_progress_checkpoint",
+  "type": "Concept",
+  "quote": "command_heavy_progress_checkpoint fired 603 times",
+  "id": "command_heavy_progress_checkpoint",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
+  "kind": "source-note",
+  "surface": "prefer_verify_after_successful_changes",
+  "type": "Concept",
+  "quote": "prefer_verify_after_successful_changes fired 925 times",
+  "id": "prefer_verify_after_successful_changes",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents",
+  "kind": "source-note",
+  "surface": "large-scale-text-editing",
+  "type": "Dataset",
+  "quote": "to move large-scale-text-editing from 1/6 to 3/3",
+  "id": "large-scale-text-editing",
   "how": "alias"
  },
  {

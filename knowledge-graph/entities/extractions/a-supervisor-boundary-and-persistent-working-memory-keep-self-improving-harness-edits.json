@@ -1,0 +1,129 @@
+{
+ "note": "a-supervisor-boundary-and-persistent-working-memory-keep-self-improving-harness-edits",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "a9ccd770f266afad",
+ "extracted_at": "2027-01-01T08:09:25-05:00",
+ "prompt_tokens": 1529,
+ "completion_tokens": 6300,
+ "reasoning_tokens": 5268,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 193.7,
+ "completion_tokens_all": 6300,
+ "entities": [
+  {
+   "name": "supervisor boundary",
+   "type": "Concept",
+   "quote": "A supervisor boundary and persistent working memory turn harness self-improvement into a compounding experiment system."
+  },
+  {
+   "name": "Improvement Agent",
+   "type": "Tool",
+   "quote": "The Improvement Agent never edits the harness directly: a deterministic supervisor syncs the change, validates the patch, freezes the experiment contract, and only then launches the run"
+  },
+  {
+   "name": "deterministic supervisor",
+   "type": "Method",
+   "quote": "The Improvement Agent never edits the harness directly: a deterministic supervisor syncs the change, validates the patch, freezes the experiment contract, and only then launches the run"
+  },
+  {
+   "name": "promotion gate",
+   "type": "Method",
+   "quote": "the promotion gate compares each task against a baseline solve rate pooled from the active baseline and the 20 most recent eligible candidates"
+  },
+  {
+   "name": "baseline solve rate",
+   "type": "Metric",
+   "quote": "the promotion gate compares each task against a baseline solve rate pooled from the active baseline and the 20 most recent eligible candidates"
+  },
+  {
+   "name": "Persistence",
+   "type": "Concept",
+   "quote": "Persistence carries evidence across runs. The file experiments/learning.md records the current bottleneck, exhausted mechanisms, and research leads"
+  },
+  {
+   "name": "experiments/learning.md",
+   "type": "Tool",
+   "quote": "Persistence carries evidence across runs. The file experiments/learning.md records the current bottleneck, exhausted mechanisms, and research leads"
+  },
+  {
+   "name": "launch gate",
+   "type": "Method",
+   "quote": "with a launch gate that rejects any candidate touching other files or mutating fields outside focus_name"
+  },
+  {
+   "name": "focus_name",
+   "type": "Concept",
+   "quote": "with a launch gate that rejects any candidate touching other files or mutating fields outside focus_name"
+  },
+  {
+   "name": "core.py",
+   "type": "Tool",
+   "quote": "A single core.py still grew to 104 top-level definitions and 2,783 LOC"
+  },
+  {
+   "name": "LOC",
+   "type": "Metric",
+   "quote": "A single core.py still grew to 104 top-level definitions and 2,783 LOC"
+  },
+  {
+   "name": "large-scale-text-editing",
+   "type": "Dataset",
+   "quote": "an exp-020 late-budget trigger plus a verify-count gate plus an output-side reasoning downgrade moved large-scale-text-editing from 1/6 to 3/3"
+  }
+ ],
+ "relations": [
+  {
+   "source": "promotion gate",
+   "relation": "measured_by",
+   "target": "baseline solve rate",
+   "quote": "the promotion gate compares each task against a baseline solve rate pooled from the active baseline and the 20 most recent eligible candidates",
+   "verifier": "supported",
+   "verifier_reason": "Promotion gate compares tasks against baseline solve rate."
+  },
+  {
+   "source": "launch gate",
+   "relation": "depends_on",
+   "target": "focus_name",
+   "quote": "with a launch gate that rejects any candidate touching other files or mutating fields outside focus_name",
+   "verifier": "supported",
+   "verifier_reason": "Launch gate rejects candidates outside focus_name, relying on it."
+  },
+  {
+   "source": "core.py",
+   "relation": "measured_by",
+   "target": "LOC",
+   "quote": "A single core.py still grew to 104 top-level definitions and 2,783 LOC",
+   "verifier": "supported",
+   "verifier_reason": "core.py is described by LOC (2,783)."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Improvement Agent",
+   "relation": "uses",
+   "target": "deterministic supervisor",
+   "quote": "The Improvement Agent never edits the harness directly: a deterministic supervisor syncs the change, validates the patch, freezes the experiment contract, and only then launches the run",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions both but does not assert Improvement Agent uses the supervisor."
+  },
+  {
+   "source": "Persistence",
+   "relation": "uses",
+   "target": "experiments/learning.md",
+   "quote": "Persistence carries evidence across runs. The file experiments/learning.md records the current bottleneck, exhausted mechanisms, and research leads",
+   "verifier": "co_mention",
+   "verifier_reason": "File records evidence, but quote does not explicitly say Persistence uses it."
+  }
+ ]
+}
