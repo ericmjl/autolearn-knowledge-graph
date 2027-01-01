@@ -444,6 +444,7 @@
 - [[notes-on-how-to-prove-an-ai-agent-did-not-do-something|How to Prove an AI Agent Did Not Do Something]]
 - [[notes-on-llm-as-a-judge-still-drifts-calibrating-automated-rag-evaluation|LLM-as-a-Judge Still Drifts: Calibrating Automated RAG Evaluation]]
 - [[notes-on-regression-testing-for-ai-agents-a-practical-guide|Regression Testing for AI Agents: A Practical Guide]]
+- [[notes-on-mitigating-lost-in-multi-turn-conversation-via-curriculum-rl-with-verifiable-accuracy-and|Mitigating Lost in Multi-turn Conversation via Curriculum RL with Verifiable Accuracy and Abstention Rewards]]
 
 ## Notes
 
@@ -920,6 +921,7 @@
 - [[rolling-window-calibration-plus-aci-feedback-restore-coverage-under-drift|Rolling-window calibration plus ACI feedback restore coverage under drift]]
 - [[absence-proofs-need-a-verified-hash-chain-and-measured-witness-coverage|Absence proofs need a verified hash chain and measured witness coverage]]
 - [[sentence-level-grounding-judges-recalibrate-on-evidence-with-a-stratified-golden-set|Sentence-level grounding judges recalibrate on evidence with a stratified golden set]]
+- [[trained-solvability-judgment-turns-multi-turn-abstention-into-a-verifiable-skill|Trained solvability judgment turns multi-turn abstention into a verifiable skill]]
 
 ## Open questions
 

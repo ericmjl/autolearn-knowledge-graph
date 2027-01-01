@@ -51555,6 +51555,62 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/golden-run-fingerprints-catch-structural-regression-output-tests-miss.md"
+    },
+    {
+      "id": "raw-mitigating-lost-in-multi-turn-conversation-via-curriculum-rl-with-verifiable-accuracy-and",
+      "type": "RawArticle",
+      "label": "Mitigating Lost in Multi-turn Conversation via Curriculum RL with Verifiable Accuracy and Abstention Rewards",
+      "title": "Mitigating Lost in Multi-turn Conversation via Curriculum RL with Verifiable Accuracy and Abstention Rewards",
+      "url": "https://arxiv.org/html/2510.18731",
+      "hash_sha256": "d503f0ada3952571",
+      "fetched_at": "2027-01-01T09:01:24Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/mitigating-lost-in-multi-turn-conversation-via-curriculum-rl-with-verifiable-accuracy-and.md",
+      "created_at": "2027-01-01T09:07:53Z"
+    },
+    {
+      "id": "notes-on-mitigating-lost-in-multi-turn-conversation-via-curriculum-rl-with-verifiable-accuracy-and",
+      "type": "SourceNote",
+      "label": "Notes on: Mitigating Lost in Multi-turn Conversation via Curriculum RL with Verifiable Accuracy and Abstention Rewards",
+      "title": "Notes on: Mitigating Lost in Multi-turn Conversation via Curriculum RL with Verifiable Accuracy and Abstention Rewards",
+      "raw": "mitigating-lost-in-multi-turn-conversation-via-curriculum-rl-with-verifiable-accuracy-and",
+      "url": "https://arxiv.org/html/2510.18731",
+      "created_at": "2027-01-01T09:02:29Z",
+      "updated_at": "2027-01-01T09:02:29Z",
+      "path": "source-notes/notes-on-mitigating-lost-in-multi-turn-conversation-via-curriculum-rl-with-verifiable-accuracy-and.md"
+    },
+    {
+      "id": "trained-solvability-judgment-turns-multi-turn-abstention-into-a-verifiable-skill",
+      "type": "EvergreenNote",
+      "label": "Trained solvability judgment turns multi-turn abstention into a verifiable skill",
+      "title": "Trained solvability judgment turns multi-turn abstention into a verifiable skill",
+      "slug": "trained-solvability-judgment-turns-multi-turn-abstention-into-a-verifiable-skill",
+      "inputs": [
+        "notes-on-mitigating-lost-in-multi-turn-conversation-via-curriculum-rl-with-verifiable-accuracy-and",
+        "structured-abstention-rationales-turn-judge-refusal-into-a-coordination-signal",
+        "sft-on-synthetic-multi-turn-trajectories-lifts-small-verifiers-past-large-outcome-reward"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2510.18731",
+        "https://arxiv.org/html/2606.18668",
+        "https://arxiv.org/html/2611.09291v1",
+        "https://mlflow.org/articles/llm-judge-calibration/",
+        "https://hamel.dev/blog/posts/decision-model-evals/",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/html/2604.16004v1",
+        "https://www.ai21.com/blog/you-need-a-verifier/",
+        "https://en.wikipedia.org/wiki/Oversight",
+        "https://en.wikipedia.org/wiki/Multi-agent_system",
+        "https://blog.langchain.dev/langgraph-multi-agent-workflows/"
+      ],
+      "created_at": "2027-01-01T09:06:47Z",
+      "updated_at": "2027-01-01T09:06:47Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/trained-solvability-judgment-turns-multi-turn-abstention-into-a-verifiable-skill.md"
     }
   ],
   "edges": [
@@ -79337,6 +79393,83 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-handoff-protocols-4-patterns-for-multi-ai-systems",
+      "target": "openai-agents-sdk",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets",
+      "target": "openai-agents-sdk",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-compaction-and-why-long-agent-sessions-degrade",
+      "target": "openai-agents-sdk",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-compaction-in-agent-frameworks",
+      "target": "openai-agents-sdk",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-regression-testing-for-ai-agents-a-practical-guide",
+      "target": "openai-agents-sdk",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-regression-testing-for-ai-agents-a-practical-guide",
+      "target": "research-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-regression-testing-for-ai-agents-a-practical-guide",
+      "target": "langgraph",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-regression-testing-for-ai-agents-a-practical-guide",
+      "target": "exit-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-scaling-your-observability-for-multi-agent-ai-systems",
+      "target": "openai-agents-sdk",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "golden-run-fingerprints-catch-structural-regression-output-tests-miss",
+      "target": "research-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "golden-run-fingerprints-catch-structural-regression-output-tests-miss",
+      "target": "exit-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -82080,6 +82213,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-mitigating-conversational-inertia-in-multi-turn-agents",
       "target": "raw-mitigating-conversational-inertia-in-multi-turn-agents"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-mitigating-lost-in-multi-turn-conversation-via-curriculum-rl-with-verifiable-accuracy-and",
+      "target": "raw-mitigating-lost-in-multi-turn-conversation-via-curriculum-rl-with-verifiable-accuracy-and"
     },
     {
       "type": "SUMMARIZES",
@@ -94836,6 +94974,21 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "trained-solvability-judgment-turns-multi-turn-abstention-into-a-verifiable-skill",
+      "target": "notes-on-mitigating-lost-in-multi-turn-conversation-via-curriculum-rl-with-verifiable-accuracy-and"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "trained-solvability-judgment-turns-multi-turn-abstention-into-a-verifiable-skill",
+      "target": "structured-abstention-rationales-turn-judge-refusal-into-a-coordination-signal"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "trained-solvability-judgment-turns-multi-turn-abstention-into-a-verifiable-skill",
+      "target": "sft-on-synthetic-multi-turn-trajectories-lifts-small-verifiers-past-large-outcome-reward"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "trajectory-level-evals-expose-the-misalignment-task-success-hides",
       "target": "notes-on-a-benchmark-for-evaluating-outcome-driven-constraint-violations-in-autonomous-ai-agents"
     },
@@ -95518,83 +95671,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-agent-handoff-protocols-4-patterns-for-multi-ai-systems",
-      "target": "openai-agents-sdk",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets",
-      "target": "openai-agents-sdk",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-context-compaction-and-why-long-agent-sessions-degrade",
-      "target": "openai-agents-sdk",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-context-compaction-in-agent-frameworks",
-      "target": "openai-agents-sdk",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-regression-testing-for-ai-agents-a-practical-guide",
-      "target": "openai-agents-sdk",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-regression-testing-for-ai-agents-a-practical-guide",
-      "target": "research-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-regression-testing-for-ai-agents-a-practical-guide",
-      "target": "langgraph",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-regression-testing-for-ai-agents-a-practical-guide",
-      "target": "exit-code",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-scaling-your-observability-for-multi-agent-ai-systems",
-      "target": "openai-agents-sdk",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "golden-run-fingerprints-catch-structural-regression-output-tests-miss",
-      "target": "research-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "golden-run-fingerprints-catch-structural-regression-output-tests-miss",
-      "target": "exit-code",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }
