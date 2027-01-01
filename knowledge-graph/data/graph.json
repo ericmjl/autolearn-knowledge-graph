@@ -51136,6 +51136,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/evidence-grounded-verdicts-not-reviewer-count-decide-whether-adversarial-review-pays.md"
+    },
+    {
+      "id": "raw-risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base",
+      "type": "RawArticle",
+      "label": "Risk-Tiered Human Approval Gates for Agent Actions - AI Infrastructure Knowledge Base",
+      "title": "Risk-Tiered Human Approval Gates for Agent Actions - AI Infrastructure Knowledge Base",
+      "url": "https://ai-infrastructure.net/agent-risk-tiered-approval/",
+      "hash_sha256": "46668e4bb8d81f60",
+      "fetched_at": "2027-01-01T01:01:03Z",
+      "fetch_status": "ok",
+      "domain": "ai-infrastructure.net",
+      "path": "raw/risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base.md",
+      "created_at": "2027-01-01T01:07:36Z"
+    },
+    {
+      "id": "notes-on-risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base",
+      "type": "SourceNote",
+      "label": "Notes on: Risk-Tiered Human Approval Gates for Agent Actions - AI Infrastructure Knowledge Base",
+      "title": "Notes on: Risk-Tiered Human Approval Gates for Agent Actions - AI Infrastructure Knowledge Base",
+      "raw": "risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base",
+      "url": "https://ai-infrastructure.net/agent-risk-tiered-approval/",
+      "created_at": "2027-01-01T01:01:32Z",
+      "updated_at": "2027-01-01T01:01:32Z",
+      "path": "source-notes/notes-on-risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base.md"
+    },
+    {
+      "id": "per-action-risk-tiers-stay-honest-only-when-re-scored-as-new-action-types-appear",
+      "type": "EvergreenNote",
+      "label": "Per-action risk tiers stay honest only when re-scored as new action types appear",
+      "title": "Per-action risk tiers stay honest only when re-scored as new action types appear",
+      "slug": "per-action-risk-tiers-stay-honest-only-when-re-scored-as-new-action-types-appear",
+      "inputs": [
+        "notes-on-risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base",
+        "per-action-risk-tiers-not-a-global-toggle-decide-which-writes-need-approval"
+      ],
+      "provenance_urls": [
+        "https://ai-infrastructure.net/agent-risk-tiered-approval/",
+        "https://databackfill.com/blog/which-agent-actions-need-a-human-approval-gate-and-how-to-keep-the-gat",
+        "https://jeremycleland.com/blog/approval-fatigue-ai-agent-action-gates",
+        "https://dev.to/max_quimby/your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for-5233",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2027-01-01T01:06:25Z",
+      "updated_at": "2027-01-01T01:06:25Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/per-action-risk-tiers-stay-honest-only-when-re-scored-as-new-action-types-appear.md"
     }
   ],
   "edges": [
@@ -78722,6 +78771,76 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-evidence-grounded-disagreement-in-agentic-code-review-adversarial-review-agentpatterns-ai",
+      "target": "agent-count",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-evidence-grounded-disagreement-in-agentic-code-review-adversarial-review-agentpatterns-ai",
+      "target": "single-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-evidence-grounded-disagreement-in-agentic-code-review-adversarial-review-agentpatterns-ai",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-evidence-grounded-disagreement-in-agentic-code-review-adversarial-review-agentpatterns-ai",
+      "target": "main-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-evidence-grounded-disagreement-in-agentic-code-review-adversarial-review-agentpatterns-ai",
+      "target": "agent-writes",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-evidence-grounded-disagreement-in-agentic-code-review-adversarial-review-agentpatterns-ai",
+      "target": "code-review",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "evidence-grounded-verdicts-not-reviewer-count-decide-whether-adversarial-review-pays",
+      "target": "token-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "evidence-grounded-verdicts-not-reviewer-count-decide-whether-adversarial-review-pays",
+      "target": "agent-count",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "evidence-grounded-verdicts-not-reviewer-count-decide-whether-adversarial-review-pays",
+      "target": "main-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "evidence-grounded-verdicts-not-reviewer-count-decide-whether-adversarial-review-pays",
+      "target": "agent-writes",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -82115,6 +82234,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-rhscope",
       "target": "raw-rhscope"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base",
+      "target": "raw-risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base"
     },
     {
       "type": "SUMMARIZES",
@@ -90642,6 +90766,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "per-action-risk-tiers-stay-honest-only-when-re-scored-as-new-action-types-appear",
+      "target": "notes-on-risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "per-action-risk-tiers-stay-honest-only-when-re-scored-as-new-action-types-appear",
+      "target": "per-action-risk-tiers-not-a-global-toggle-decide-which-writes-need-approval"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "per-agent-calibration-needs-a-real-time-final-layer-guardrail-monitor",
       "target": "notes-on-llamafirewall-an-open-source-guardrail-system-for-building-secure-ai-agents"
     },
@@ -94786,71 +94920,43 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-evidence-grounded-disagreement-in-agentic-code-review-adversarial-review-agentpatterns-ai",
-      "target": "agent-count",
+      "source": "notes-on-risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base",
+      "target": "human-in-the-loop",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-evidence-grounded-disagreement-in-agentic-code-review-adversarial-review-agentpatterns-ai",
-      "target": "single-agent",
+      "source": "notes-on-risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base",
+      "target": "routing",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-evidence-grounded-disagreement-in-agentic-code-review-adversarial-review-agentpatterns-ai",
-      "target": "context-window",
+      "source": "notes-on-risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base",
+      "target": "langgraph",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-evidence-grounded-disagreement-in-agentic-code-review-adversarial-review-agentpatterns-ai",
-      "target": "main-agent",
+      "source": "notes-on-risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base",
+      "target": "access-tokens",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-evidence-grounded-disagreement-in-agentic-code-review-adversarial-review-agentpatterns-ai",
-      "target": "agent-writes",
+      "source": "per-action-risk-tiers-stay-honest-only-when-re-scored-as-new-action-types-appear",
+      "target": "human-in-the-loop",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-evidence-grounded-disagreement-in-agentic-code-review-adversarial-review-agentpatterns-ai",
-      "target": "code-review",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "evidence-grounded-verdicts-not-reviewer-count-decide-whether-adversarial-review-pays",
-      "target": "token-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "evidence-grounded-verdicts-not-reviewer-count-decide-whether-adversarial-review-pays",
-      "target": "agent-count",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "evidence-grounded-verdicts-not-reviewer-count-decide-whether-adversarial-review-pays",
-      "target": "main-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "evidence-grounded-verdicts-not-reviewer-count-decide-whether-adversarial-review-pays",
-      "target": "agent-writes",
+      "source": "per-action-risk-tiers-stay-honest-only-when-re-scored-as-new-action-types-appear",
+      "target": "langgraph",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

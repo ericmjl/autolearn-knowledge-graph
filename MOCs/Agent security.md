@@ -316,6 +316,7 @@
 - [[remove-a-leg-not-a-phrase-to-close-an-mcp-trust-boundary|Remove a leg, not a phrase, to close an MCP trust boundary]]
 - [[fail-closed-controls-stop-poison-before-the-model-output-monitoring-catches-it-after|Fail-closed controls stop poison before the model; output monitoring catches it after]]
 - [[intent-verification-on-each-delegation-hop-is-the-mitigation-floor-under-delegation|Intent verification on each delegation hop is the mitigation floor under delegation]]
+- [[per-action-risk-tiers-stay-honest-only-when-re-scored-as-new-action-types-appear|Per-action risk tiers stay honest only when re-scored as new action types appear]]
 
 ## Open questions
 

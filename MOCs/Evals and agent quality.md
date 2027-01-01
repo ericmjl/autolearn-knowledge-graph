@@ -438,6 +438,7 @@
 - [[notes-on-github-regulusv-agentic-gtheory|GitHub - regulusv/agentic-gtheory]]
 - [[notes-on-how-we-test-our-agents-by-committing-fraud|How we test our agents: by committing fraud]]
 - [[notes-on-evidence-grounded-disagreement-in-agentic-code-review-adversarial-review-agentpatterns-ai|Evidence-Grounded Disagreement in Agentic Code Review (Adversarial Review) — AgentPatterns.ai]]
+- [[notes-on-risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base|Risk-Tiered Human Approval Gates for Agent Actions - AI Infrastructure Knowledge Base]]
 
 ## Notes
 
@@ -907,6 +908,7 @@
 - [[agent-level-d-study-sizing-moves-the-variance-unit-from-a-call-to-a-trajectory|Agent-level D-study sizing moves the variance unit from a call to a trajectory]]
 - [[pr-time-simulation-gates-keep-drift-attributable-to-the-change|PR-time simulation gates keep drift attributable to the change]]
 - [[evidence-grounded-verdicts-not-reviewer-count-decide-whether-adversarial-review-pays|Evidence-grounded verdicts, not reviewer count, decide whether adversarial review pays]]
+- [[per-action-risk-tiers-stay-honest-only-when-re-scored-as-new-action-types-appear|Per-action risk tiers stay honest only when re-scored as new action types appear]]
 
 ## Open questions
 
