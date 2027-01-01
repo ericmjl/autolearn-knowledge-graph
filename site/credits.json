@@ -1294,6 +1294,13 @@
   "publication": "AgentField",
   "date": "2026-11-21"
  },
+ "ci-cd-llm-eval-with-github-actions-2026-workflow": {
+  "title": "CI/CD LLM Eval with GitHub Actions: 2026 Workflow",
+  "url": "https://futureagi.com/blog/ci-cd-llm-eval-github-actions-2026/",
+  "authors": "Nikhil Pareek",
+  "publication": "Future AGI",
+  "date": "2026-03-31"
+ },
  "citations-were-not-enough-for-safety-critical-requirements-rag-konstantin-tarandevich": {
   "title": "Citations Were Not Enough for Safety-Critical Requirements RAG | Konstantin Tarandevich",
   "url": "https://site.tarandevich.org/blog/citations-were-not-enough-safety-critical-requirements-rag/",
