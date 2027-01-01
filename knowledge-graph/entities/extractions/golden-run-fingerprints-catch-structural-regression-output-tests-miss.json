@@ -1,0 +1,121 @@
+{
+ "note": "golden-run-fingerprints-catch-structural-regression-output-tests-miss",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "cff32c5fc8d7a8f9",
+ "extracted_at": "2027-01-01T03:11:28-05:00",
+ "prompt_tokens": 1377,
+ "completion_tokens": 6484,
+ "reasoning_tokens": 5612,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 260.3,
+ "completion_tokens_all": 18484,
+ "entities": [
+  {
+   "name": "Golden-run fingerprints",
+   "type": "Concept",
+   "quote": "Golden-run fingerprints catch structural regression that output tests miss."
+  },
+  {
+   "name": "output tests",
+   "type": "Concept",
+   "quote": "Golden-run fingerprints catch structural regression that output tests miss."
+  },
+  {
+   "name": "structural regression",
+   "type": "Concept",
+   "quote": "Golden-run fingerprints catch structural regression that output tests miss."
+  },
+  {
+   "name": "golden baseline",
+   "type": "Concept",
+   "quote": "Start by committing one golden baseline per workflow with the pytest --dprov-update-golden flow"
+  },
+  {
+   "name": "pytest",
+   "type": "Tool",
+   "quote": "Start by committing one golden baseline per workflow with the pytest --dprov-update-golden flow"
+  },
+  {
+   "name": "Tool Drop and Looping",
+   "type": "Concept",
+   "quote": "Tool Drop and Looping ship as anomaly rules in a JSON registry"
+  },
+  {
+   "name": "JSON registry",
+   "type": "Tool",
+   "quote": "Tool Drop and Looping ship as anomaly rules in a JSON registry"
+  },
+  {
+   "name": "structural diffing",
+   "type": "Method",
+   "quote": "Deterministic structural diffing needs no judge and no per-run API cost, so it can gate every pull request while evals keep scoring semantic quality"
+  },
+  {
+   "name": "evals",
+   "type": "Concept",
+   "quote": "Deterministic structural diffing needs no judge and no per-run API cost, so it can gate every pull request while evals keep scoring semantic quality"
+  },
+  {
+   "name": "pass rate",
+   "type": "Metric",
+   "quote": "the drift the pass rate cannot see the central risk: a suite scoring only pass rates on a near-100% baseline still misses an agent that answers well by a broken path"
+  },
+  {
+   "name": "DProvenanceKit",
+   "type": "Tool",
+   "quote": "According to the DProvenanceKit guide, a research agent that reworded its planner prompt looped search.web three times and dropped verify.claims entirely"
+  },
+  {
+   "name": "SHA-1",
+   "type": "Method",
+   "quote": "a SHA-1 run fingerprint over type-and-engine signatures flags that drift"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Golden-run fingerprints",
+   "relation": "contrasts_with",
+   "target": "output tests",
+   "quote": "Golden-run fingerprints catch structural regression that output tests miss.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets golden-run fingerprints against output tests that miss structural regression."
+  },
+  {
+   "source": "Tool Drop and Looping",
+   "relation": "part_of",
+   "target": "JSON registry",
+   "quote": "Tool Drop and Looping ship as anomaly rules in a JSON registry",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Tool Drop and Looping ship as anomaly rules in a JSON registry."
+  },
+  {
+   "source": "structural diffing",
+   "relation": "contrasts_with",
+   "target": "evals",
+   "quote": "Deterministic structural diffing needs no judge and no per-run API cost, so it can gate every pull request while evals keep scoring semantic quality",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts structural diffing with evals, assigning them different roles."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "pytest",
+   "relation": "uses",
+   "target": "golden baseline",
+   "quote": "Start by committing one golden baseline per workflow with the pytest --dprov-update-golden flow",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions pytest flow and golden baseline together, but does not say pytest uses the baseline."
+  }
+ ]
+}

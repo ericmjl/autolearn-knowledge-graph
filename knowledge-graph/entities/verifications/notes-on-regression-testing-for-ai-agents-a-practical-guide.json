@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-regression-testing-for-ai-agents-a-practical-guide",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1094,
+ "completion_tokens": 708,
+ "reasoning_tokens": 493,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.1,
+ "completion_tokens_all": 708,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Golden-run workflow",
+   "relation": "uses",
+   "target": "SQLite",
+   "verdict": "supported",
+   "reason": "Workflow saves trusted trace as a SQLite baseline."
+  },
+  {
+   "id": 1,
+   "source": "run fingerprint",
+   "relation": "uses",
+   "target": "SHA-1",
+   "verdict": "supported",
+   "reason": "Fingerprint is defined as SHA-1 over signatures."
+  },
+  {
+   "id": 2,
+   "source": "Structural diffing",
+   "relation": "contrasts_with",
+   "target": "evals",
+   "verdict": "co_mention",
+   "reason": "Quote says complementary, not contrasting."
+  },
+  {
+   "id": 3,
+   "source": "Structural diffing",
+   "relation": "contrasts_with",
+   "target": "LLM-as-a-judge",
+   "verdict": "co_mention",
+   "reason": "Quote says complementary, not contrasting."
+  },
+  {
+   "id": 4,
+   "source": "JSON rule registry",
+   "relation": "uses",
+   "target": "Tool Drop",
+   "verdict": "supported",
+   "reason": "Tool Drop ships in the JSON rule registry."
+  },
+  {
+   "id": 5,
+   "source": "JSON rule registry",
+   "relation": "uses",
+   "target": "Looping",
+   "verdict": "supported",
+   "reason": "Looping ships in the JSON rule registry."
+  }
+ ]
+}

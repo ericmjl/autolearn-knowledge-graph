@@ -1,0 +1,46 @@
+{
+ "note": "golden-run-fingerprints-catch-structural-regression-output-tests-miss",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 970,
+ "completion_tokens": 697,
+ "reasoning_tokens": 520,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.8,
+ "completion_tokens_all": 697,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Golden-run fingerprints",
+   "relation": "contrasts_with",
+   "target": "output tests",
+   "verdict": "supported",
+   "reason": "Quote sets golden-run fingerprints against output tests that miss structural regression."
+  },
+  {
+   "id": 1,
+   "source": "pytest",
+   "relation": "uses",
+   "target": "golden baseline",
+   "verdict": "co_mention",
+   "reason": "Quote mentions pytest flow and golden baseline together, but does not say pytest uses the baseline."
+  },
+  {
+   "id": 2,
+   "source": "Tool Drop and Looping",
+   "relation": "part_of",
+   "target": "JSON registry",
+   "verdict": "supported",
+   "reason": "Quote says Tool Drop and Looping ship as anomaly rules in a JSON registry."
+  },
+  {
+   "id": 3,
+   "source": "structural diffing",
+   "relation": "contrasts_with",
+   "target": "evals",
+   "verdict": "supported",
+   "reason": "Quote contrasts structural diffing with evals, assigning them different roles."
+  }
+ ]
+}

@@ -34893,6 +34893,114 @@
   "how": "alias"
  },
  {
+  "note": "golden-run-fingerprints-catch-structural-regression-output-tests-miss",
+  "kind": "evergreen",
+  "surface": "Golden-run fingerprints",
+  "type": "Concept",
+  "quote": "Golden-run fingerprints catch structural regression that output tests miss.",
+  "id": "golden-run-fingerprints",
+  "how": "new"
+ },
+ {
+  "note": "golden-run-fingerprints-catch-structural-regression-output-tests-miss",
+  "kind": "evergreen",
+  "surface": "output tests",
+  "type": "Concept",
+  "quote": "Golden-run fingerprints catch structural regression that output tests miss.",
+  "id": "output-tests",
+  "how": "new"
+ },
+ {
+  "note": "golden-run-fingerprints-catch-structural-regression-output-tests-miss",
+  "kind": "evergreen",
+  "surface": "structural regression",
+  "type": "Concept",
+  "quote": "Golden-run fingerprints catch structural regression that output tests miss.",
+  "id": "structural-regression",
+  "how": "new"
+ },
+ {
+  "note": "golden-run-fingerprints-catch-structural-regression-output-tests-miss",
+  "kind": "evergreen",
+  "surface": "golden baseline",
+  "type": "Concept",
+  "quote": "Start by committing one golden baseline per workflow with the pytest --dprov-update-golden flow",
+  "id": "golden-baseline",
+  "how": "new"
+ },
+ {
+  "note": "golden-run-fingerprints-catch-structural-regression-output-tests-miss",
+  "kind": "evergreen",
+  "surface": "pytest",
+  "type": "Tool",
+  "quote": "Start by committing one golden baseline per workflow with the pytest --dprov-update-golden flow",
+  "id": "pytest",
+  "how": "alias"
+ },
+ {
+  "note": "golden-run-fingerprints-catch-structural-regression-output-tests-miss",
+  "kind": "evergreen",
+  "surface": "Tool Drop and Looping",
+  "type": "Concept",
+  "quote": "Tool Drop and Looping ship as anomaly rules in a JSON registry",
+  "id": "tool-drop-and-looping",
+  "how": "new"
+ },
+ {
+  "note": "golden-run-fingerprints-catch-structural-regression-output-tests-miss",
+  "kind": "evergreen",
+  "surface": "JSON registry",
+  "type": "Tool",
+  "quote": "Tool Drop and Looping ship as anomaly rules in a JSON registry",
+  "id": "json-registry",
+  "how": "new"
+ },
+ {
+  "note": "golden-run-fingerprints-catch-structural-regression-output-tests-miss",
+  "kind": "evergreen",
+  "surface": "structural diffing",
+  "type": "Method",
+  "quote": "Deterministic structural diffing needs no judge and no per-run API cost, so it can gate every pull request while evals keep scoring semantic quality",
+  "id": "structural-diffing",
+  "how": "new"
+ },
+ {
+  "note": "golden-run-fingerprints-catch-structural-regression-output-tests-miss",
+  "kind": "evergreen",
+  "surface": "evals",
+  "type": "Concept",
+  "quote": "Deterministic structural diffing needs no judge and no per-run API cost, so it can gate every pull request while evals keep scoring semantic quality",
+  "id": "evals",
+  "how": "alias"
+ },
+ {
+  "note": "golden-run-fingerprints-catch-structural-regression-output-tests-miss",
+  "kind": "evergreen",
+  "surface": "pass rate",
+  "type": "Metric",
+  "quote": "the drift the pass rate cannot see the central risk: a suite scoring only pass rates on a near-100% baseline still misses an agent that answers well by a broken path",
+  "id": "pass-rate",
+  "how": "alias"
+ },
+ {
+  "note": "golden-run-fingerprints-catch-structural-regression-output-tests-miss",
+  "kind": "evergreen",
+  "surface": "DProvenanceKit",
+  "type": "Tool",
+  "quote": "According to the DProvenanceKit guide, a research agent that reworded its planner prompt looped search.web three times and dropped verify.claims entirely",
+  "id": "dprovenancekit",
+  "how": "new"
+ },
+ {
+  "note": "golden-run-fingerprints-catch-structural-regression-output-tests-miss",
+  "kind": "evergreen",
+  "surface": "SHA-1",
+  "type": "Method",
+  "quote": "a SHA-1 run fingerprint over type-and-engine signatures flags that drift",
+  "id": "sha-1",
+  "how": "new"
+ },
+ {
   "note": "golden-set-ci-gates-and-production-sampling-keep-judges-honest",
   "kind": "evergreen",
   "surface": "golden dataset",
@@ -100752,7 +100860,7 @@
   "type": "Concept",
   "quote": "RAG-specific drift comes from noisy retrieved chunks and unanswerable queries.",
   "id": "rag-specific-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-a-judge-still-drifts-calibrating-automated-rag-evaluation",
@@ -100761,7 +100869,7 @@
   "type": "Concept",
   "quote": "RAG-specific drift comes from noisy retrieved chunks and unanswerable queries.",
   "id": "noisy-retrieved-chunks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-a-judge-still-drifts-calibrating-automated-rag-evaluation",
@@ -100770,7 +100878,7 @@
   "type": "Concept",
   "quote": "RAG-specific drift comes from noisy retrieved chunks and unanswerable queries.",
   "id": "unanswerable-queries",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-a-judge-still-drifts-calibrating-automated-rag-evaluation",
@@ -100824,7 +100932,7 @@
   "type": "Metric",
   "quote": "inter-annotator alpha >= 0.7",
   "id": "inter-annotator-alpha",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-a-judge-why-frontier-models-fail-50-bias-tests",
@@ -120507,6 +120615,114 @@
   "type": "Metric",
   "quote": "Harm rate <= 5%",
   "id": "harm-rate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-regression-testing-for-ai-agents-a-practical-guide",
+  "kind": "source-note",
+  "surface": "Structural diffing",
+  "type": "Concept",
+  "quote": "Structural diffing is deterministic, fast, and free",
+  "id": "structural-diffing",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-regression-testing-for-ai-agents-a-practical-guide",
+  "kind": "source-note",
+  "surface": "Golden-run workflow",
+  "type": "Method",
+  "quote": "the golden-run workflow: record a trusted trace",
+  "id": "golden-run-workflow",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-regression-testing-for-ai-agents-a-practical-guide",
+  "kind": "source-note",
+  "surface": "SQLite",
+  "type": "Tool",
+  "quote": "save it as a golden baseline (a plain SQLite file you can commit)",
+  "id": "sqlite",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-regression-testing-for-ai-agents-a-practical-guide",
+  "kind": "source-note",
+  "surface": "run fingerprint",
+  "type": "Method",
+  "quote": "A one-string run fingerprint (SHA-1 over type-and-engine signatures in sequence order)",
+  "id": "run-fingerprint",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-regression-testing-for-ai-agents-a-practical-guide",
+  "kind": "source-note",
+  "surface": "SHA-1",
+  "type": "Method",
+  "quote": "A SHA-1 over each event's type-and-engine signature in sequence order",
+  "id": "sha-1",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-regression-testing-for-ai-agents-a-practical-guide",
+  "kind": "source-note",
+  "surface": "JSON rule registry",
+  "type": "Tool",
+  "quote": "ship in a JSON rule registry",
+  "id": "json-rule-registry",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-regression-testing-for-ai-agents-a-practical-guide",
+  "kind": "source-note",
+  "surface": "Tool Drop",
+  "type": "Concept",
+  "quote": "Tool Drop (a required step never ran)",
+  "id": "tool-drop",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-regression-testing-for-ai-agents-a-practical-guide",
+  "kind": "source-note",
+  "surface": "Looping",
+  "type": "Concept",
+  "quote": "Looping (a step repeated past a threshold)",
+  "id": "looping",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-regression-testing-for-ai-agents-a-practical-guide",
+  "kind": "source-note",
+  "surface": "evals",
+  "type": "Concept",
+  "quote": "Structural diffing is complementary to evals",
+  "id": "evals",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-regression-testing-for-ai-agents-a-practical-guide",
+  "kind": "source-note",
+  "surface": "LLM-as-a-judge",
+  "type": "Method",
+  "quote": "LLM-as-a-judge complements it for semantic quality but makes a poor sole gate",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-regression-testing-for-ai-agents-a-practical-guide",
+  "kind": "source-note",
+  "surface": "pytest plugin",
+  "type": "Tool",
+  "quote": "a pytest plugin ships a golden_trace fixture and --dprov-update-golden to record the baseline",
+  "id": "pytest-plugin",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-regression-testing-for-ai-agents-a-practical-guide",
+  "kind": "source-note",
+  "surface": "MCP",
+  "type": "Tool",
+  "quote": "FastAPI, Jupyter, and MCP",
+  "id": "mcp",
   "how": "alias"
  },
  {
@@ -165435,7 +165651,7 @@
   "type": "Method",
   "quote": "The calibration fix starts with a stratified golden set of 100-300 examples",
   "id": "calibration-fix",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "sentence-level-grounding-judges-recalibrate-on-evidence-with-a-stratified-golden-set",

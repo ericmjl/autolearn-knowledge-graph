@@ -47402,6 +47402,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says credentials are sender-constrained and DPoP binds the token to a proof key held by the harness, preventing replay of a leaked token."
   },
+  "dprovenancekit": {
+   "evidence_quote": "According to the DProvenanceKit guide, a research agent that reworded its planner prompt looped search.web three times and dropped verify.claims entirely",
+   "generated_at": "2027-01-01T03:45:07-05:00",
+   "input_hash": "706af8110df0eab3",
+   "model": "inkling-2-mini",
+   "name": "DProvenanceKit",
+   "prompt_version": "d4",
+   "source_notes": [
+    "golden-run-fingerprints-catch-structural-regression-output-tests-miss"
+   ],
+   "text": "DProvenanceKit is a tool whose guide records a trusted trace as a SQLite baseline, re-runs the agent after changes, and diffs the candidate against it to flag structural drift.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes the DProvenanceKit guide/workflow recording a trusted trace as a SQLite baseline, re-running after changes, and diffing to flag structural drift."
+  },
   "dr-bench": {
    "evidence_quote": "DR-Bench improves from 0.5479 (Vanilla) to 0.7075 (Rubric)",
    "generated_at": "2026-12-28T07:44:47-05:00",
@@ -52986,24 +53001,24 @@
    "verifier_reason": "Passages identify evalgate as evaluation-driven CI for AI features and state INCONCLUSIVE escalates a PR from cheap smoke tier to full tier."
   },
   "evals": {
-   "evidence_quote": "An eval is a quality thermometer, not a pass/fail smoke detector: it runs a real system on a fixed dataset, scores every result, and compares each run to the last accepted baseline.",
-   "generated_at": "2026-12-27T23:43:26-05:00",
-   "input_hash": "869febbd1d141a1b",
+   "evidence_quote": "eval turns quality into comparable metrics",
+   "generated_at": "2027-01-01T03:44:43-05:00",
+   "input_hash": "2813f0fc08565152",
    "model": "inkling-2-mini",
    "name": "evals",
    "prompt_version": "d4",
    "source_notes": [
+    "golden-run-fingerprints-catch-structural-regression-output-tests-miss",
     "notes-on-agent-observability-in-practice-from-trace-to-eval-in-a-production-loop-llm-pioneer-hub",
     "notes-on-ai-evaluation-in-production-evals-as-regression-tests-pavel-glukhikh",
     "notes-on-evaluation-how-do-you-know-any-of-this-is-working",
     "notes-on-judge-calibration-meta-evaluation",
-    "notes-on-what-we-learned-evaluating-an-llm-classifier-and-a-code-parser-against-their-previous",
-    "specification-gaming-lives-in-the-criteria-not-the-algorithm"
+    "notes-on-regression-testing-for-ai-agents-a-practical-guide"
    ],
-   "text": "Evals are a method for turning quality into comparable metrics: they run a real system on a fixed dataset, score every result, and compare each run to the last accepted baseline.",
+   "text": "Evals are a method for scoring the quality of agent outputs against a rubric or dataset, turning quality into comparable metrics and catching silent regressions.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages directly state evals turn quality into comparable metrics and run a real system on a fixed dataset, score results, and compare to baseline."
+   "verifier_reason": "Passages state evals score output quality against rubric/dataset, turn quality into comparable metrics, and catch silent regressions."
   },
   "evals-tailored-to-users-tasks": {
    "evidence_quote": "evals tailored to users' tasks beat generic benchmarks",
@@ -68363,6 +68378,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says a golden-answer check waves through deadlocks, double-refunds, and budget blowouts."
   },
+  "golden-baseline": {
+   "evidence_quote": "Start by committing one golden baseline per workflow with the pytest --dprov-update-golden flow",
+   "generated_at": "2027-01-01T03:45:07-05:00",
+   "input_hash": "97e4c41ab25c7c68",
+   "model": "inkling-2-mini",
+   "name": "golden baseline",
+   "prompt_version": "d4",
+   "source_notes": [
+    "golden-run-fingerprints-catch-structural-regression-output-tests-miss"
+   ],
+   "text": "A golden baseline is a per-workflow baseline committed with the pytest --dprov-update-golden flow.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says to commit one golden baseline per workflow with the pytest --dprov-update-golden flow."
+  },
   "golden-dataset": {
    "evidence_quote": "A golden dataset is a curated collection of real production inputs paired with reviewed expected outputs, versioned in Git and run before every deploy",
    "generated_at": "2026-12-27T23:47:03-05:00",
@@ -68493,6 +68523,36 @@
    "type": "Dataset",
    "verdict": "supported",
    "verifier_reason": "Passage directly states it is a fast 40-to-60 case subset wired into GitHub Actions to block regressions on safety/revenue-critical slices."
+  },
+  "golden-run-fingerprints": {
+   "evidence_quote": "Golden-run fingerprints catch structural regression that output tests miss.",
+   "generated_at": "2027-01-01T03:45:07-05:00",
+   "input_hash": "acfbc8323a474334",
+   "model": "inkling-2-mini",
+   "name": "Golden-run fingerprints",
+   "prompt_version": "d4",
+   "source_notes": [
+    "golden-run-fingerprints-catch-structural-regression-output-tests-miss"
+   ],
+   "text": "Golden-run fingerprints catch structural regression in an agent's execution path that output tests miss.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states verbatim that golden-run fingerprints catch structural regression that output tests miss."
+  },
+  "golden-run-workflow": {
+   "evidence_quote": "the golden-run workflow: record a trusted trace",
+   "generated_at": "2027-01-01T03:45:07-05:00",
+   "input_hash": "aeea530581401afc",
+   "model": "inkling-2-mini",
+   "name": "Golden-run workflow",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-regression-testing-for-ai-agents-a-practical-guide"
+   ],
+   "text": "The golden-run workflow is a regression-testing method for AI agents that treats execution structure as the thing under test: record a trusted trace, save it as a SQLite baseline, re-run after each change, and diff the candidate against the golden.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it as regression testing AI agents by treating execution structure as the thing under test, with the stated steps."
   },
   "golden-set": {
    "evidence_quote": "A golden set detached from live traffic becomes a green lie.",
@@ -83919,6 +83979,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages state a JSON ledger tracks every iteration until scores converge in a closed-loop optimizer."
   },
+  "json-registry": {
+   "evidence_quote": "Tool Drop and Looping ship as anomaly rules in a JSON registry",
+   "generated_at": "2027-01-01T03:45:34-05:00",
+   "input_hash": "156113443689262c",
+   "model": "inkling-2-mini",
+   "name": "JSON registry",
+   "prompt_version": "d4",
+   "source_notes": [
+    "golden-run-fingerprints-catch-structural-regression-output-tests-miss"
+   ],
+   "text": "A JSON registry is a registry that ships anomaly rules, including Tool Drop and Looping.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage states Tool Drop and Looping ship as anomaly rules in a JSON registry."
+  },
   "json-rpc-2.0": {
    "evidence_quote": "Google's A2A protocol (JSON-RPC 2.0 over HTTPS, Agent Cards, 50+ partners)",
    "generated_at": "2026-12-04T20:19:31-05:00",
@@ -83933,6 +84008,21 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passage identifies Google's A2A protocol as JSON-RPC 2.0 over HTTPS."
+  },
+  "json-rule-registry": {
+   "evidence_quote": "Tool Drop (a required step never ran) and Looping (a step repeated past a threshold) ship in a JSON rule registry",
+   "generated_at": "2027-01-01T03:45:34-05:00",
+   "input_hash": "878a783b0bd8dc38",
+   "model": "inkling-2-mini",
+   "name": "JSON rule registry",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-regression-testing-for-ai-agents-a-practical-guide"
+   ],
+   "text": "A JSON rule registry is a registry for anomaly rules such as Tool Drop and Looping, configured through entries like required_step and max_repeats.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage says anomaly rules ship in a JSON rule registry configured via required_step and max_repeats entries."
   },
   "json-schema": {
    "evidence_quote": "JSON Schema can prove shape, not truth",
@@ -93248,6 +93338,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage defines looped models by prompt transmission within the looped state (carry loops) versus re-supply at every iteration (re-read loops)."
   },
+  "looping": {
+   "evidence_quote": "Looping (a step repeated past a threshold)",
+   "generated_at": "2027-01-01T03:45:34-05:00",
+   "input_hash": "4ac1081e5e34d2c8",
+   "model": "inkling-2-mini",
+   "name": "Looping",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-regression-testing-for-ai-agents-a-practical-guide"
+   ],
+   "text": "Looping is a failure mode where a step is repeated past a threshold.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines Looping as a step repeated past a threshold."
+  },
   "loopus": {
    "evidence_quote": "Carry loops (Ouro, LoopUS) transmit the prompt only within the looped state",
    "generated_at": "2026-12-29T13:48:32-05:00",
@@ -96839,6 +96944,36 @@
    "verdict": "supported",
    "verifier_reason": "Passage states a small oracle-labeled slice trains a mean-preserving calibrator for cheap judge scores."
   },
+  "mean-rank-correlation": {
+   "evidence_quote": "the mean rank correlation is 0.71 within one model but only 0.26 across two models",
+   "generated_at": "2027-01-01T03:45:34-05:00",
+   "input_hash": "2d588db0a8260b94",
+   "model": "inkling-2-mini",
+   "name": "mean rank correlation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-27-280-agent-runs-prove-your-harness-matters-more-than-your-model"
+   ],
+   "text": "Mean rank correlation is a metric for ranking stability across split attempts, showing stronger agreement within one model than across two models.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage uses it to compare split attempts, 0.71 within one model vs 0.26 across two."
+  },
+  "mean-residual-test": {
+   "evidence_quote": "The audit runs a mean-residual test on a small oracle slice in each target policy",
+   "generated_at": "2027-01-01T03:46:00-05:00",
+   "input_hash": "fc03068bf015a5b0",
+   "model": "inkling-2-mini",
+   "name": "mean-residual test",
+   "prompt_version": "d4",
+   "source_notes": [
+    "oracle-label-budgets-follow-the-square-root-law-not-a-fixed-quota"
+   ],
+   "text": "A mean-residual test is a technique run on a small oracle slice in each target policy to check whether oracle-label investment is too low relative to surrogate spend.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it is run on a small oracle slice per target policy to detect under-investment in oracle labels relative to surrogate spend."
+  },
   "mean-reward": {
    "evidence_quote": "Pass rate and mean reward rank models differently (Spearman rho=0.74)",
    "generated_at": "2026-12-29T14:42:49-05:00",
@@ -96869,6 +97004,21 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passage uses mean score to compare/rank harnesses under a delivery objective."
+  },
+  "mean-shift-probes": {
+   "evidence_quote": "zero-hyperparameter mean-shift probes (gamma = 1.0) transfer best",
+   "generated_at": "2027-01-01T03:46:00-05:00",
+   "input_hash": "fb7c3179fdee1392",
+   "model": "inkling-2-mini",
+   "name": "mean-shift probes",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-runelabai-linear-probe-transfer-code-verified-metrics-and-pre-registration-records"
+   ],
+   "text": "Mean-shift probes are probes used to compare transfer across datasets; zero-hyperparameter versions (gamma = 1.0) transfer best.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says zero-hyperparameter mean-shift probes (gamma = 1.0) transfer best across datasets."
   },
   "mean-test-success": {
    "evidence_quote": "raises mean test success across seven enterprise tasks from 29.2% under the base harness to 78.0% under the evolved harness",
@@ -96963,6 +97113,95 @@
    "verdict": "supported",
    "verifier_reason": "Passage ties measured coordination cost to staying below the gain for focused decomposition to pay off."
   },
+  "measured-coverage-rate": {
+   "evidence_quote": "Completeness is the measured coverage rate against independent downstream witnesses",
+   "generated_at": "2027-01-01T03:46:00-05:00",
+   "input_hash": "a8ff1a76693d1ac9",
+   "model": "inkling-2-mini",
+   "name": "measured coverage rate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "absence-proofs-need-a-verified-hash-chain-and-measured-witness-coverage"
+   ],
+   "text": "A measured coverage rate is the completeness measure against independent downstream witnesses, reconciled against the ledger.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines completeness as the measured coverage rate against independent downstream witnesses, reconciled against the ledger."
+  },
+  "measured-segment-table": {
+   "evidence_quote": "the band is re-derived on the measured segment table and the error rate on kept answers",
+   "generated_at": "2027-01-01T03:46:00-05:00",
+   "input_hash": "dd8c5060e1623de0",
+   "model": "inkling-2-mini",
+   "name": "measured segment table",
+   "prompt_version": "d4",
+   "source_notes": [
+    "escalation-bands-re-derive-from-live-long-tail-traffic-not-the-benchmark-distribution"
+   ],
+   "text": "A measured segment table is the segment-level measurement used to re-derive escalation bands, together with the error rate on kept answers.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says the escalation band is re-derived on the measured segment table and the error rate on kept answers."
+  },
+  "measured-sprint-of-small-changes": {
+   "evidence_quote": "Joint cost-accuracy wins come from a measured sprint of small changes, not a single model swap.",
+   "generated_at": "2027-01-01T03:46:25-05:00",
+   "input_hash": "db6eecdc37154d53",
+   "model": "inkling-2-mini",
+   "name": "measured sprint of small changes",
+   "prompt_version": "d4",
+   "source_notes": [
+    "joint-cost-accuracy-wins-come-from-a-measured-sprint-of-small-changes"
+   ],
+   "text": "A measured sprint of small changes is a tuning approach that measures each workflow step separately, exposing where tokens, tool calls, latency and quality failures go before any lever is pulled, rather than relying on a single model swap.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes per-step tuning sweep exposing token/tool/latency/quality failures before levers are pulled, contrasted with single model swap."
+  },
+  "measurement": {
+   "generated_at": "2027-01-01T03:46:25-05:00",
+   "input_hash": "7c4a31df11833cb3",
+   "model": "inkling-2-mini",
+   "name": "measurement",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-counting-the-prompt-the-model-actually-saw"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "measurement-backbone": {
+   "evidence_quote": "GAP (text refusal coexisting with tool-call execution), LEAK (forbidden call plus PII in the text response), and tool-call-conditioned TC-safe rates give the measurement backbone",
+   "generated_at": "2027-01-01T03:46:25-05:00",
+   "input_hash": "9468afd413729a2c",
+   "model": "inkling-2-mini",
+   "name": "measurement backbone",
+   "prompt_version": "d4",
+   "source_notes": [
+    "text-safety-cannot-govern-tool-call-behavior-so-agents-need-action-level-measurement"
+   ],
+   "text": "A measurement backbone is the set of signals used to evaluate agents at the tool-call boundary and score divergence, since text refusal is not a proxy for action-level safety.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage names GAP, LEAK and TC-safe rates as the backbone for evaluating agents at tool-call boundary and scoring divergence."
+  },
+  "measurement-defect": {
+   "evidence_quote": "until the replays say otherwise, it is a measurement defect, not a product verdict.",
+   "generated_at": "2027-01-01T03:46:25-05:00",
+   "input_hash": "89a6404c69bfe073",
+   "model": "inkling-2-mini",
+   "name": "measurement defect",
+   "prompt_version": "d4",
+   "source_notes": [
+    "an-unattributed-judge-score-change-stays-out-of-the-release-decision"
+   ],
+   "text": "A measurement defect is an unattributed judge score change that stays out of the release decision until replays say otherwise, rather than a product verdict.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it as an unattributed judge score change excluded from release decision until replays say otherwise, not a product verdict."
+  },
   "measurement-discipline": {
    "evidence_quote": "the gap between successful and struggling deployments is measurement discipline, not technology",
    "generated_at": "2026-12-29T14:42:49-05:00",
@@ -96993,6 +97232,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "measurement-error": {
+   "evidence_quote": "Decomposition introduces measurement error",
+   "generated_at": "2027-01-01T03:46:49-05:00",
+   "input_hash": "101577771a8eff52",
+   "model": "inkling-2-mini",
+   "name": "measurement error",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-a-closer-look-at-claim-decomposition"
+   ],
+   "text": "Measurement error is the error introduced when a decomposition step adds unclaimed information or omits existing claims, making downstream scores less reliable.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly defines it as error added when decomposition introduces unclaimed information or omits existing claims."
+  },
   "measurement-gated-escalation": {
    "evidence_quote": "start single, add reflection, and escalate to multi-agent only when measurement says you must",
    "generated_at": "2026-12-07T16:26:30-05:00",
@@ -97007,6 +97261,35 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage directly frames it as start single, add reflection, escalate only when measurement says so, justifying overhead with measured gain."
+  },
+  "measurement-stack": {
+   "evidence_quote": "The measurement stack comes from the Genαi source",
+   "generated_at": "2027-01-01T03:46:49-05:00",
+   "input_hash": "c4afe519639d490e",
+   "model": "inkling-2-mini",
+   "name": "Measurement stack",
+   "prompt_version": "d4",
+   "source_notes": [
+    "judge-reliability-not-raw-agreement-sets-the-release-bar"
+   ],
+   "text": "The measurement stack is the Genαi set of kappa tiers, sample-size math, failure-mode effects and drift-attribution machinery used to judge judge reliability and set release, monitor and stop-ship decisions.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists kappa tiers, sample-size math, failure modes and drift-attribution machinery used for judge reliability and release/monitor/stop-ship decisions."
+  },
+  "mechanical-re-runs": {
+   "generated_at": "2027-01-01T03:46:49-05:00",
+   "input_hash": "bedc6c8fb6772b2b",
+   "model": "inkling-2-mini",
+   "name": "mechanical re-runs",
+   "prompt_version": "d4",
+   "source_notes": [
+    "code-release-does-not-buy-verification-in-research-agents"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "mechanical-testing": {
    "evidence_quote": "Mechanical testing (Proof test, a stress test to demonstrate the fitness of a load-bearing structure)",
@@ -97040,6 +97323,20 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe inspection protocols for looped LMs and tracing mental arithmetic via mechanistic interpretability."
   },
+  "mechanistic-study-of-automated-failure-attribution-in-llm-based-agentic-systems": {
+   "generated_at": "2027-01-01T03:46:49-05:00",
+   "input_hash": "e6f39b5bdac6adbb",
+   "model": "inkling-2-mini",
+   "name": "A Mechanistic Study of Automated Failure Attribution in LLM-based Agentic Systems",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-a-mechanistic-study-of-automated-failure-attribution-in-llm-based-agentic-systems"
+   ],
+   "text": "",
+   "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "medagentbench": {
    "evidence_quote": "MedAgentBench is planner-critical (phi_P = 29.0% vs phi_E = 3.0%)",
    "generated_at": "2026-12-29T14:42:49-05:00",
@@ -97072,6 +97369,36 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passages use median for latency/cost baselines and state it resists inflation from a single previous incident."
+  },
+  "median-3x-speed-gain": {
+   "evidence_quote": "reported a median 3x speed gain and a median 29% salary sacrifice",
+   "generated_at": "2027-01-01T03:47:07-05:00",
+   "input_hash": "5a6d654af0ef3f15",
+   "model": "inkling-2-mini",
+   "name": "median 3x speed gain",
+   "prompt_version": "d4",
+   "source_notes": [
+    "pr-outcomes-replace-stopwatch-timing-once-ai-is-the-baseline"
+   ],
+   "text": "A median 3x speed gain is the median speed improvement reported by a survey of 349 technical workers (87 software engineers), which METR flags as weak.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly reports the survey's median 3x speed gain and METR's weak flag."
+  },
+  "median-absolute-deviation": {
+   "evidence_quote": "The detector uses median absolute deviation of the last seven successful runs",
+   "generated_at": "2027-01-01T03:47:07-05:00",
+   "input_hash": "6b0f9232920b6a08",
+   "model": "inkling-2-mini",
+   "name": "median absolute deviation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-your-agent-didn-t-fail-it-drifted-detecting-output-and"
+   ],
+   "text": "Median absolute deviation is a technique used by a drift detector to compare a run's output against its recent history, computed over the last seven successful runs.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the detector uses median absolute deviation over the last seven successful runs."
   },
   "median-decision-latency": {
    "generated_at": "2026-12-04T18:36:29-05:00",
@@ -97131,6 +97458,21 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passage compares session similarity by tool mix and ties it to judging whether a session behaves unlike normal sessions."
+  },
+  "medical-chat": {
+   "evidence_quote": "-22.4% reward hacking at a -1.2% performance cost in medical chat",
+   "generated_at": "2027-01-01T03:47:07-05:00",
+   "input_hash": "ad61da66eb4fe76b",
+   "model": "inkling-2-mini",
+   "name": "medical chat",
+   "prompt_version": "d4",
+   "source_notes": [
+    "screening-and-high-recall-thresholds-beat-naive-penalties-in-rl-reward-hacking-defense"
+   ],
+   "text": "Medical chat is a held-out environment used to evaluate reward-hacking defenses, where lowering the threshold to raise recall, screening, and a stronger judge reduced reward hacking by 22.4% at a 1.2% performance cost.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies medical chat as a held-out environment in reward-hacking defense evaluation; the 22.4% result is reported there."
   },
   "medkgent-kg": {
    "evidence_quote": "Evaluated on three biomedical benchmarks (RiTeK, MedKGent-KG, PMC)",
@@ -97211,6 +97553,20 @@
    "verdict": "supported",
    "verifier_reason": "Passages state meltdown is the pathological end state of incoherent looping, self-contradiction, and hallucinated tool outputs, ending the coherent-but-wrong phase."
   },
+  "mem-t": {
+   "generated_at": "2027-01-01T03:47:07-05:00",
+   "input_hash": "6c1bb0d8b86244ae",
+   "model": "inkling-2-mini",
+   "name": "Mem-T",
+   "prompt_version": "d4",
+   "source_notes": [
+    "cross-session-memory-decay-is-an-evidence-use-failure"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "mem0": {
    "generated_at": "2026-12-28T09:44:56-05:00",
    "input_hash": "324dc66a87b86848",
@@ -97247,6 +97603,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe memory as an execution mechanism/set of stores (scratchpad, episodic log, keyed facts, structured note-taking) retaining context across sessions and treated as a clue to re-query."
   },
+  "memory-age": {
+   "evidence_quote": "memory age (sessions elapsed since first appearance)",
+   "generated_at": "2027-01-01T03:47:42-05:00",
+   "input_hash": "5ad770d3388d17b2",
+   "model": "inkling-2-mini",
+   "name": "memory age",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory"
+   ],
+   "text": "Memory age is the number of sessions elapsed since a fact first appeared, used to probe facts in long-term memory evaluation.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines memory age as sessions elapsed since first appearance and says facts are probed across it in long-term memory evaluation."
+  },
   "memory-augmented-scaffold": {
    "evidence_quote": "the memory-augmented scaffold never improves long-horizon GDS over the ReAct baseline",
    "generated_at": "2026-12-04T22:35:58-05:00",
@@ -97261,6 +97632,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage states it never improves long-horizon GDS over ReAct baseline and that memory scaffolds hurt reliability; type as method fits."
+  },
+  "memory-correlation-bias": {
+   "evidence_quote": "memories written by different agents often trace back to the same upstream source or shared bias",
+   "generated_at": "2027-01-01T03:47:42-05:00",
+   "input_hash": "4dd4bf0c4a6b7658",
+   "model": "inkling-2-mini",
+   "name": "Memory Correlation Bias",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-beyond-memory-majority-latent-source-reasoning-for-multi-agent-memory-arbitration"
+   ],
+   "text": "Memory Correlation Bias is a failure mode in long-term multi-agent systems where memories written by different agents trace back to the same upstream source or shared bias, so treating them as independent evidence creates a false majority.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the bias: memories from different agents trace to same upstream source/shared bias, making independent-evidence treatment create a false majority."
   },
   "memory-lifecycle": {
    "evidence_quote": "a memory lifecycle (confidence scoring, supersession, retention decay)",
@@ -97292,6 +97678,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage places it among agentic AI failure modes and states a successful injection seeds persistent memory propagated across sessions."
   },
+  "memory-retrieval": {
+   "generated_at": "2027-01-01T03:47:42-05:00",
+   "input_hash": "30b80ec00f568cb3",
+   "model": "inkling-2-mini",
+   "name": "memory retrieval",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-designing-spend-guardrails-for-agents-that-amplify-token-usage-openagent-mom"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "memoryagentbench": {
    "evidence_quote": "Experiments on MemoryAgentBench, LongMemEval, and LoCoMo",
    "generated_at": "2026-12-29T14:43:15-05:00",
@@ -97307,6 +97707,35 @@
    "type": "Dataset",
    "verdict": "supported",
    "verifier_reason": "Passages describe experiments on MemoryAgentBench comparing CAMA against Vanilla RAG, majority voting, Mem0, HippoRAG, MAD, and MADAM-RAG."
+  },
+  "memtoolagent": {
+   "generated_at": "2027-01-01T03:47:42-05:00",
+   "input_hash": "3b17d9aafd70b7b2",
+   "model": "inkling-2-mini",
+   "name": "MemToolAgent",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-evoharnessbench-can-your-agents-keep-pace-with-an-evolving-harness"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "memtrace": {
+   "evidence_quote": "MemTrace: Probing What Final Accuracy Misses in Long-Term Memory",
+   "generated_at": "2027-01-01T03:47:55-05:00",
+   "input_hash": "c6e69fa78ac35219",
+   "model": "inkling-2-mini",
+   "name": "MemTrace",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory"
+   ],
+   "text": "MemTrace is a paper probing what final accuracy misses in long-term memory.",
+   "type": "Paper",
+   "verdict": "supported",
+   "verifier_reason": "Passage is the source/title for the MemTrace paper probing final accuracy in long-term memory."
   },
   "mercor": {
    "evidence_quote": "Mercor argues model routing is a cost-quality optimization problem",
@@ -97353,6 +97782,37 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes a merge gate for PRs touching prompts, models, or retrieval config, using tiered golden sets and paired bootstrap significance, returning PASS/BLOCK/INCONCLUSIVE."
   },
+  "merged-dropped-and-reverted-pr-rates": {
+   "candidate": "Merged, dropped, and reverted PR rates are outcome-level measures tracked as the durable productivity signal.",
+   "evidence_quote": "Track merged, dropped, and reverted PR rates as the durable productivity signal",
+   "generated_at": "2027-01-01T03:47:55-05:00",
+   "input_hash": "94bcf70341c0db1c",
+   "model": "inkling-2-mini",
+   "name": "merged, dropped, and reverted PR rates",
+   "prompt_version": "d4",
+   "source_notes": [
+    "pr-outcomes-replace-stopwatch-timing-once-ai-is-the-baseline"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "unsupported",
+   "verifier_reason": "Passage says track these rates as the durable productivity signal, but does not say they are outcome-level measures."
+  },
+  "merged-dropped-and-reverted-pull-requests": {
+   "evidence_quote": "merged, dropped, and reverted pull requests, which measure value through the review gate rather than through a clocked task",
+   "generated_at": "2027-01-01T03:47:55-05:00",
+   "input_hash": "bbe1e2830928db98",
+   "model": "inkling-2-mini",
+   "name": "merged, dropped, and reverted pull requests",
+   "prompt_version": "d4",
+   "source_notes": [
+    "pr-outcomes-replace-stopwatch-timing-once-ai-is-the-baseline"
+   ],
+   "text": "Merged, dropped, and reverted pull requests are outcome-level tracking measures that capture value through the review gate rather than through a clocked task.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly calls them outcome-level tracking that measure value through the review gate rather than a clocked task."
+  },
   "merged-read-records": {
    "generated_at": "2026-12-06T17:22:38-05:00",
    "input_hash": "294905afb8938673",
@@ -97398,6 +97858,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages state third-party verification of single records/events against a published root with short proof, and order/integrity preservation over session blocks."
+  },
+  "merkleaudit": {
+   "evidence_quote": "In merkleaudit, the agent proposes a transaction through fiscalgate; fiscalgate approves or rejects based on policy; both the proposal and the decision get written to the merkle chain.",
+   "generated_at": "2027-01-01T03:47:55-05:00",
+   "input_hash": "b2ae1dd4f4a535a1",
+   "model": "inkling-2-mini",
+   "name": "merkleaudit",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-append-only-merkle-trees-for-agent-audit-trails"
+   ],
+   "text": "merkleaudit is a tool for append-only Merkle-chain audit trails where an agent proposes transactions through a policy gate, and the proposal and decision are written to a hash-linked chain that the agent cannot write to.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes agent proposals through a policy gate, hash-linked chain entries recording proposal and decision, and no agent write access."
   },
   "message-board-archive": {
    "evidence_quote": "the message-board archive captured only what crossed the channel",
@@ -97701,6 +98176,36 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe MetaGPT as an LLM multi-agent system whose agents produce standardized engineering documents and structured handoffs rather than free-form conversation."
   },
+  "metaroles": {
+   "evidence_quote": "The MetaRoles trial review shows the follow-up collapsing",
+   "generated_at": "2027-01-01T03:48:20-05:00",
+   "input_hash": "5d7f0dada4ee2c4f",
+   "model": "inkling-2-mini",
+   "name": "MetaRoles",
+   "prompt_version": "d4",
+   "source_notes": [
+    "randomized-slowdowns-failed-to-replicate-observational-gains-took-over"
+   ],
+   "text": "MetaRoles is a trial whose review shows the follow-up collapsing, with developers refusing the no-AI arm and time records turning unreliable.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies MetaRoles as a trial whose review shows follow-up collapse, refusals of no-AI arm, and unreliable time records."
+  },
+  "meteora": {
+   "evidence_quote": "The METEORA framework replaces opaque similarity-based re-ranking in sensitive-domain RAG with rationale-driven selection.",
+   "generated_at": "2027-01-01T03:48:20-05:00",
+   "input_hash": "ce9c24d73322d290",
+   "model": "inkling-2-mini",
+   "name": "METEORA",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-ranking-free-rag-replacing-re-ranking-with-selection-in-rag-for-sensitive-domains"
+   ],
+   "text": "METEORA is a framework that replaces opaque similarity-based re-ranking in sensitive-domain RAG with rationale-driven selection.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states directly that METEORA replaces opaque similarity-based re-ranking in sensitive-domain RAG with rationale-driven selection."
+  },
   "metering": {
    "evidence_quote": "The mechanism is metering, not cleverness.",
    "generated_at": "2026-12-04T19:37:28-05:00",
@@ -97767,6 +98272,35 @@
    "type": "Dataset",
    "verdict": "supported",
    "verifier_reason": "Passages describe 5,391 MALT trajectories used to calibrate thresholds and report classifier F1 performance."
+  },
+  "metr-s-own-staff": {
+   "generated_at": "2027-01-01T03:48:20-05:00",
+   "input_hash": "d727fdf23eba3eb4",
+   "model": "inkling-2-mini",
+   "name": "METR's own staff",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-study-metr-couldn-t-run-what-a-failed-control-group-reveals-about-ai-coding"
+   ],
+   "text": "",
+   "type": "Organization",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "metr-time-horizon-1.1": {
+   "evidence_quote": "As of METR Time Horizon 1.1 in January 2026, Claude Opus 4.5 sits at 320 minutes",
+   "generated_at": "2027-01-01T03:48:20-05:00",
+   "input_hash": "8770e563136befd6",
+   "model": "inkling-2-mini",
+   "name": "METR Time Horizon 1.1",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-long-horizon-task-reliability"
+   ],
+   "text": "METR Time Horizon 1.1 is a benchmark of long-horizon task reliability that reports 50% horizons for models, such as Claude Opus 4.5 at 320 minutes in January 2026.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage ties METR Time Horizon 1.1 to long-horizon reliability and 50% horizons, including Claude Opus 4.5 at 320 minutes in January 2026."
   },
   "metr-trial": {
    "candidate": "A trial showing that experienced engineers gain nothing from AI and lose 19%.",
@@ -97860,6 +98394,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage defines metric swap as a production-derived failure type: correct customer and period, wrong metric."
   },
+  "mgg.needs_reevaluation-true": {
+   "evidence_quote": "tagged mgg.needs_reevaluation=true in the registry",
+   "generated_at": "2027-01-01T03:48:46-05:00",
+   "input_hash": "1f754bb7266749ea",
+   "model": "inkling-2-mini",
+   "name": "mgg.needs_reevaluation=true",
+   "prompt_version": "d4",
+   "source_notes": [
+    "windowed-drift-monitoring-is-the-fence-that-catches-a-frozen-eval-set-lying"
+   ],
+   "text": "mgg.needs_reevaluation=true is a registry tag that flags a model for re-evaluation when a monitoring window crosses the PSI threshold or accuracy falls below the 90% floor.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the tag is applied in the registry when a window crosses the PSI threshold or accuracy falls below the 90% floor, flagging the model for re-evaluation."
+  },
   "mi-training": {
    "evidence_quote": "MI training without the divergence term raises hack recall from 1.4% to 54.5%",
    "generated_at": "2026-12-10T15:45:20-05:00",
@@ -97905,6 +98454,20 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passage says pooling every covered decision gives micro-kappa, weighting frequent criteria more than macro-averaging."
+  },
+  "microcompact": {
+   "generated_at": "2027-01-01T03:48:46-05:00",
+   "input_hash": "f66a001fa197b12e",
+   "model": "inkling-2-mini",
+   "name": "microcompact",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "microsandbox": {
    "evidence_quote": "self-hosted microsandbox on libkrun",
@@ -97989,6 +98552,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage says Microsoft AI Red Team updated its agentic AI failure taxonomy after red team engagements against deployed agentic systems."
   },
+  "microsoft-foundry": {
+   "generated_at": "2027-01-01T03:48:46-05:00",
+   "input_hash": "3e42dbee55f4f51f",
+   "model": "inkling-2-mini",
+   "name": "Microsoft Foundry",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-before-you-ship-your-agent-a-five-step-path-to-evaluations-you-can-trust-microsoft"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "microsoft-learn": {
    "evidence_quote": "Microsoft Learn suggests 50 to 100 expert-labelled interactions with a kappa above 0.7 treated as good agreement",
    "generated_at": "2026-12-10T16:41:26-05:00",
@@ -98017,6 +98594,21 @@
    "type": "Tool",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "microsoft-s-framework": {
+   "evidence_quote": "Microsoft's framework keeps pending approval requests inside the same checkpoint used for crash recovery",
+   "generated_at": "2027-01-01T03:48:46-05:00",
+   "input_hash": "b8fe2f2c4a44eff0",
+   "model": "inkling-2-mini",
+   "name": "Microsoft's framework",
+   "prompt_version": "d4",
+   "source_notes": [
+    "checkpoints-holding-graph-state-and-pending-approvals-make-long-running-agents-recoverable"
+   ],
+   "text": "Microsoft's framework is a framework for recoverable long-running agents that keeps pending approval requests inside the same checkpoint used for crash recovery, so a restored workflow re-emits the request that interrupted it.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly says Microsoft's framework keeps pending approval requests in the same crash-recovery checkpoint, so a restored workflow re-emits the interrupting request."
   },
   "microvm-fleet": {
    "evidence_quote": "whether a microVM fleet actually holds sub-second cold starts",
@@ -98188,6 +98780,35 @@
    "verdict": "supported",
    "verifier_reason": "Passage defines milestone boundaries as approvals, external mutations, incident handoffs where state is rebuilt from durable typed checkpoints plus selected source events."
   },
+  "milestone-credit": {
+   "evidence_quote": "Long-horizon evals should carry milestone credit alongside pass^k and end-state checks, not replace either.",
+   "generated_at": "2027-01-01T03:49:04-05:00",
+   "input_hash": "9c5bf37901527184",
+   "model": "inkling-2-mini",
+   "name": "milestone credit",
+   "prompt_version": "d4",
+   "source_notes": [
+    "milestone-credit-must-supplement-binary-task-success-for-long-horizon-evals"
+   ],
+   "text": "Milestone credit is a way of scoring long-horizon trajectories by crediting milestones along the path, carried alongside pass^k and end-state checks rather than replacing them.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says milestone credit is carried alongside pass^k and end-state checks, not replacing them, for long-horizon evals."
+  },
+  "milestone-path": {
+   "generated_at": "2027-01-01T03:49:04-05:00",
+   "input_hash": "f1d9ab00290c3504",
+   "model": "inkling-2-mini",
+   "name": "milestone path",
+   "prompt_version": "d4",
+   "source_notes": [
+    "step-credit-and-per-bucket-pass-k-are-the-same-specificity-problem"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "miller": {
    "candidate": "Miller is a person who argues for resampling answers, inference on paired task-level differences, and sizing tasks around power and the smallest meaningful difference.",
    "evidence_quote": "Miller argues for resampling answers, inference on paired task-level differences, and sizing tasks around power and the smallest meaningful difference.",
@@ -98203,6 +98824,21 @@
    "type": "Person",
    "verdict": "not_a_definition",
    "verifier_reason": "Passage only reports what Miller argues for, not what kind of person or role he is."
+  },
+  "milliseconds": {
+   "evidence_quote": "scores each response in milliseconds",
+   "generated_at": "2027-01-01T03:49:04-05:00",
+   "input_hash": "0452f9c1a3d66b75",
+   "model": "inkling-2-mini",
+   "name": "milliseconds",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-run-a-tiny-judge-model-on-live-production-traffic"
+   ],
+   "text": "Milliseconds are the unit in which Galileo's Luna model scores each response.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage states Galileo's Luna model scores each response in milliseconds."
   },
   "mimo-code": {
    "evidence_quote": "a terminal-based coding agent built on OpenCode",
@@ -98281,6 +98917,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages state it rescales each system's scores relative to its own max and min for a query, keeping unbounded BM25 comparable to bounded cosine."
   },
+  "min_confidence": {
+   "evidence_quote": "Below min_confidence (0.7 default) the node takes an uncertain route instead of choosing a best guess.",
+   "generated_at": "2027-01-01T03:49:04-05:00",
+   "input_hash": "e9625cdbed1a0b95",
+   "model": "inkling-2-mini",
+   "name": "min_confidence",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide"
+   ],
+   "text": "min_confidence is the confidence threshold below which a node takes an uncertain route instead of choosing a best guess; the default is 0.7.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage states below min_confidence (0.7 default) the node takes an uncertain route instead of choosing a best guess."
+  },
   "mindstudio": {
    "generated_at": "2026-12-05T07:47:34-05:00",
    "input_hash": "c0940bd55319087a",
@@ -98339,6 +98990,51 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "minhash": {
+   "evidence_quote": "k independent hash functions produce signature vectors whose probability of matching equals the Jaccard similarity of the underlying sets, cutting O(NM) to O(N+M).",
+   "generated_at": "2027-01-01T03:49:25-05:00",
+   "input_hash": "7c49e781cd50b836",
+   "model": "inkling-2-mini",
+   "name": "MinHash",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-benchmark-contamination-in-llms-detection"
+   ],
+   "text": "MinHash is a technique that uses k independent hash functions to produce signature vectors whose probability of matching equals the Jaccard similarity of the underlying sets, cutting near-duplicate detection from O(NM) to O(N+M) and scaling to trillion-token corpora.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states k independent hash functions, signature vectors, Jaccard probability, O(NM) to O(N+M), and trillion-token scaling."
+  },
+  "minhash-sketch": {
+   "evidence_quote": "The mechanism is a MinHash sketch",
+   "generated_at": "2027-01-01T03:49:25-05:00",
+   "input_hash": "5a88a9b8c821d29a",
+   "model": "inkling-2-mini",
+   "name": "MinHash sketch",
+   "prompt_version": "d4",
+   "source_notes": [
+    "diversity-sampling-buys-breadth-where-uniform-sampling-buys-fidelity"
+   ],
+   "text": "A MinHash sketch is the mechanism behind diversity sampling: farthest-first traversal over the signatures selects a subset that covers as much of the input space as possible, server-side, with zero extra per-token cost and no LLM or embedding calls.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies MinHash sketch as the mechanism, with farthest-first traversal, server-side, zero per-token cost, no LLM/embedding calls."
+  },
+  "minhash-with-lsh": {
+   "evidence_quote": "MinHash with LSH at a 0.5 Jaccard threshold to screen trillion-token corpora in hours",
+   "generated_at": "2027-01-01T03:49:25-05:00",
+   "input_hash": "cc09f076abefbe52",
+   "model": "inkling-2-mini",
+   "name": "MinHash with LSH",
+   "prompt_version": "d4",
+   "source_notes": [
+    "content-level-overlap-not-substring-matching-certifies-a-rewritten-benchmark-prompt"
+   ],
+   "text": "MinHash with LSH is a screening method that applies MinHash and locality-sensitive hashing at a 0.5 Jaccard threshold to screen trillion-token corpora in hours.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes MinHash with LSH at 0.5 Jaccard threshold screening trillion-token corpora in hours."
+  },
   "mini-swe-agent": {
    "evidence_quote": "SWE-bench Verified results from mini-SWE-agent 1.x and 2.x are not comparable",
    "generated_at": "2026-12-28T01:44:38-05:00",
@@ -98358,6 +99054,21 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passages compare mini-SWE-agent on DeepSWE and SWE-bench Verified, noting 1.x parses actions from output strings while 2.x uses tool calling."
+  },
+  "minicheck": {
+   "evidence_quote": "learned detectors (FactCC, MiniCheck, TRUE)",
+   "generated_at": "2027-01-01T03:49:25-05:00",
+   "input_hash": "79deb292a6921e2b",
+   "model": "inkling-2-mini",
+   "name": "MiniCheck",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-hallucination-detection-nli-self-consistency"
+   ],
+   "text": "MiniCheck is a learned detector for hallucination detection, grouped with FactCC and TRUE among the learned-detector methods.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage groups MiniCheck with FactCC and TRUE as learned detectors for hallucination detection."
   },
   "minihack": {
    "generated_at": "2026-12-06T18:23:42-05:00",
@@ -114303,21 +115014,22 @@
   },
   "pytest": {
    "evidence_quote": "DeepEval's assert_test() and deepeval test run layer evaluation onto pytest",
-   "generated_at": "2026-12-31T05:41:23-05:00",
-   "input_hash": "a7d869cd044495a6",
+   "generated_at": "2027-01-01T03:44:43-05:00",
+   "input_hash": "ea5beedb7daf668d",
    "model": "inkling-2-mini",
    "name": "pytest",
    "prompt_version": "d4",
    "source_notes": [
     "a-checkable-goal-does-not-stop-an-agent-from-hacking-the-evaluator",
+    "golden-run-fingerprints-catch-structural-regression-output-tests-miss",
     "notes-on-encode-your-ai-evaluation-release-gate-in-ci",
     "notes-on-flaky-test-quarantine-policy-rate-owner-expiry-exit",
     "the-measured-failure-rate-sizes-the-clean-run-count-that-proves-a-fix"
    ],
-   "text": "pytest is a test runner used to rerun quarantined tests and to layer evaluation onto test runs.",
+   "text": "pytest is a test runner used to run evaluation and regression checks, including golden-baseline updates and quarantine reruns.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages show pytest as test-runner plumbing, used in shell loops over quarantined tests and as the layer for evaluation."
+   "verifier_reason": "Passages describe pytest as test-runner plumbing used for evaluation, golden-baseline updates, and quarantine reruns."
   },
   "python": {
    "evidence_quote": "stop reasons are checked in Python before any grade is trusted",
@@ -127418,6 +128130,22 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "sha-1": {
+   "evidence_quote": "A SHA-1 over each event's type-and-engine signature in sequence order",
+   "generated_at": "2027-01-01T03:44:43-05:00",
+   "input_hash": "2c02aa3e47f8e05e",
+   "model": "inkling-2-mini",
+   "name": "SHA-1",
+   "prompt_version": "d4",
+   "source_notes": [
+    "golden-run-fingerprints-catch-structural-regression-output-tests-miss",
+    "notes-on-regression-testing-for-ai-agents-a-practical-guide"
+   ],
+   "text": "SHA-1 is a hash over each event's type-and-engine signature in sequence order, used to fingerprint a run and flag structural drift.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages define SHA-1 over each event's type-and-engine signature in sequence order, fingerprinting runs and flagging structural drift."
+  },
   "sha-256": {
    "evidence_quote": "Record a SHA-256 digest of each approved document in a manifest protected by a digital signature or MAC",
    "generated_at": "2026-12-28T05:39:22-05:00",
@@ -133629,6 +134357,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages define it as the interaction mechanism that inadvertently contracts agent exploration, causing collective diversity collapse in multi-agent systems."
+  },
+  "structural-diffing": {
+   "evidence_quote": "Structural diffing is deterministic, fast, and free",
+   "generated_at": "2027-01-01T03:44:43-05:00",
+   "input_hash": "db599222796caa99",
+   "model": "inkling-2-mini",
+   "name": "structural diffing",
+   "prompt_version": "d4",
+   "source_notes": [
+    "golden-run-fingerprints-catch-structural-regression-output-tests-miss",
+    "notes-on-regression-testing-for-ai-agents-a-practical-guide"
+   ],
+   "text": "Structural diffing is a deterministic method that compares traces to detect structural drift between runs, gating pull requests without a judge or per-run API cost.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages state it is deterministic, compares traces for structural drift, and gates pull requests without judge or per-run API cost."
   },
   "structural-lint": {
    "evidence_quote": "Structural lint catches broken links, orphan pages, duplicate titles, missing source sections, missing review dates, and current pages past their review threshold.",
@@ -147220,5 +147964,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2027-01-01T02:49:59-05:00"
+ "updated_at": "2027-01-01T03:49:46-05:00"
 }

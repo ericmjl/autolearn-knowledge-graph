@@ -71800,6 +71800,102 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "golden-run-fingerprints": {
+   "name": "Golden-run fingerprints",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "output-tests": {
+   "name": "output tests",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "structural-regression": {
+   "name": "structural regression",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "golden-baseline": {
+   "name": "golden baseline",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tool-drop-and-looping": {
+   "name": "Tool Drop and Looping",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "json-registry": {
+   "name": "JSON registry",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "structural-diffing": {
+   "name": "structural diffing",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dprovenancekit": {
+   "name": "DProvenanceKit",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sha-1": {
+   "name": "SHA-1",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "golden-run-workflow": {
+   "name": "Golden-run workflow",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sqlite": {
+   "name": "SQLite",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "run-fingerprint": {
+   "name": "run fingerprint",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "json-rule-registry": {
+   "name": "JSON rule registry",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tool-drop": {
+   "name": "Tool Drop",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "looping": {
+   "name": "Looping",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pytest-plugin": {
+   "name": "pytest plugin",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -112385,6 +112481,96 @@
    "string": 0.846,
    "cosine": 0.879,
    "note": "sentence-level-grounding-judges-recalibrate-on-evidence-with-a-stratified-golden-set",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "output tests",
+   "b": "output style",
+   "b_id": "output-style",
+   "string": 0.783,
+   "cosine": 0.8,
+   "note": "golden-run-fingerprints-catch-structural-regression-output-tests-miss",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "structural regression",
+   "b": "product regression",
+   "b_id": "product-regression",
+   "string": 0.769,
+   "cosine": 0.82,
+   "note": "golden-run-fingerprints-catch-structural-regression-output-tests-miss",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "golden baseline",
+   "b": "pooled baseline",
+   "b_id": "pooled-baseline",
+   "string": 0.8,
+   "cosine": 0.76,
+   "note": "golden-run-fingerprints-catch-structural-regression-output-tests-miss",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "JSON registry",
+   "b": "registry",
+   "b_id": "registry",
+   "string": 0.762,
+   "cosine": 0.837,
+   "note": "golden-run-fingerprints-catch-structural-regression-output-tests-miss",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "structural diffing",
+   "b": "structural lint",
+   "b_id": "structural-lint",
+   "string": 0.788,
+   "cosine": 0.754,
+   "note": "golden-run-fingerprints-catch-structural-regression-output-tests-miss",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "run fingerprint",
+   "b": "fingerprint",
+   "b_id": "fingerprint",
+   "string": 0.846,
+   "cosine": 0.83,
+   "note": "notes-on-regression-testing-for-ai-agents-a-practical-guide",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "JSON rule registry",
+   "b": "JSON registry",
+   "b_id": "json-registry",
+   "string": 0.839,
+   "cosine": 0.927,
+   "note": "notes-on-regression-testing-for-ai-agents-a-practical-guide",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Tool Drop",
+   "b": "tool loops",
+   "b_id": "tool-loops",
+   "string": 0.778,
+   "cosine": 0.765,
+   "note": "notes-on-regression-testing-for-ai-agents-a-practical-guide",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Looping",
+   "b": "loop",
+   "b_id": "loop",
+   "string": 0.727,
+   "cosine": 0.907,
+   "note": "notes-on-regression-testing-for-ai-agents-a-practical-guide",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -1,0 +1,145 @@
+{
+ "note": "notes-on-regression-testing-for-ai-agents-a-practical-guide",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "661ab9f4cacfd618",
+ "extracted_at": "2027-01-01T03:09:05-05:00",
+ "prompt_tokens": 1946,
+ "completion_tokens": 6168,
+ "reasoning_tokens": 5222,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 120.1,
+ "completion_tokens_all": 6168,
+ "entities": [
+  {
+   "name": "Structural diffing",
+   "type": "Concept",
+   "quote": "Structural diffing is deterministic, fast, and free"
+  },
+  {
+   "name": "Golden-run workflow",
+   "type": "Method",
+   "quote": "the golden-run workflow: record a trusted trace"
+  },
+  {
+   "name": "SQLite",
+   "type": "Tool",
+   "quote": "save it as a golden baseline (a plain SQLite file you can commit)"
+  },
+  {
+   "name": "run fingerprint",
+   "type": "Method",
+   "quote": "A one-string run fingerprint (SHA-1 over type-and-engine signatures in sequence order)"
+  },
+  {
+   "name": "SHA-1",
+   "type": "Method",
+   "quote": "A SHA-1 over each event's type-and-engine signature in sequence order"
+  },
+  {
+   "name": "JSON rule registry",
+   "type": "Tool",
+   "quote": "ship in a JSON rule registry"
+  },
+  {
+   "name": "Tool Drop",
+   "type": "Concept",
+   "quote": "Tool Drop (a required step never ran)"
+  },
+  {
+   "name": "Looping",
+   "type": "Concept",
+   "quote": "Looping (a step repeated past a threshold)"
+  },
+  {
+   "name": "evals",
+   "type": "Concept",
+   "quote": "Structural diffing is complementary to evals"
+  },
+  {
+   "name": "LLM-as-a-judge",
+   "type": "Method",
+   "quote": "LLM-as-a-judge complements it for semantic quality but makes a poor sole gate"
+  },
+  {
+   "name": "pytest plugin",
+   "type": "Tool",
+   "quote": "a pytest plugin ships a golden_trace fixture and --dprov-update-golden to record the baseline"
+  },
+  {
+   "name": "MCP",
+   "type": "Tool",
+   "quote": "FastAPI, Jupyter, and MCP"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Golden-run workflow",
+   "relation": "uses",
+   "target": "SQLite",
+   "quote": "lays out the golden-run workflow: record a trusted trace, save it as a SQLite baseline",
+   "verifier": "supported",
+   "verifier_reason": "Workflow saves trusted trace as a SQLite baseline.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "run fingerprint",
+   "relation": "uses",
+   "target": "SHA-1",
+   "quote": "A one-string run fingerprint (SHA-1 over type-and-engine signatures in sequence order)",
+   "verifier": "supported",
+   "verifier_reason": "Fingerprint is defined as SHA-1 over signatures.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "JSON rule registry",
+   "relation": "uses",
+   "target": "Tool Drop",
+   "quote": "Tool Drop (a required step never ran) and Looping (a step repeated past a threshold) ship in a JSON rule registry",
+   "verifier": "supported",
+   "verifier_reason": "Tool Drop ships in the JSON rule registry.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "JSON rule registry",
+   "relation": "uses",
+   "target": "Looping",
+   "quote": "Tool Drop (a required step never ran) and Looping (a step repeated past a threshold) ship in a JSON rule registry",
+   "verifier": "supported",
+   "verifier_reason": "Looping ships in the JSON rule registry.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Structural diffing",
+   "relation": "contrasts_with",
+   "target": "evals",
+   "quote": "Structural diffing is complementary to evals",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says complementary, not contrasting."
+  },
+  {
+   "source": "Structural diffing",
+   "relation": "contrasts_with",
+   "target": "LLM-as-a-judge",
+   "quote": "Structural diffing is deterministic, fast, and free, the same two traces always produce the same verdict, so it can gate a pull request with zero judge flakiness and zero per-run API cost; LLM-as-a-judge complements it for semantic quality but makes a poor sole gate.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says complementary, not contrasting."
+  }
+ ]
+}
