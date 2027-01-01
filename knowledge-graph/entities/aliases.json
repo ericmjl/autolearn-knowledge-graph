@@ -72381,6 +72381,60 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "bias-aware-prompting": {
+   "name": "bias-aware prompting",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "self-debiasing": {
+   "name": "self-debiasing",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "authority-bias": {
+   "name": "authority bias",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "confidence-bias": {
+   "name": "confidence bias",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "formatting-bias": {
+   "name": "formatting bias",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "seven-bias-types": {
+   "name": "seven bias types",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fine-tuned-external-critic": {
+   "name": "fine-tuned external critic",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cue-channels": {
+   "name": "cue channels",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "average-error-rate": {
+   "name": "average error rate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -113366,6 +113420,46 @@
    "string": 0.828,
    "cosine": 0.785,
    "note": "two-tier-rotation-not-the-detection-layer-keeps-a-private-benchmark-s-scores-honest",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "authority bias",
+   "b": "authority signals",
+   "b_id": "authority-signals",
+   "string": 0.828,
+   "cosine": 0.74,
+   "note": "notes-on-the-judge-can-debias-itself-awareness-and-self-debiasing-for-reliable-llm-as-a-judge",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "confidence bias",
+   "b": "confidence band",
+   "b_id": "confidence-band",
+   "string": 0.897,
+   "cosine": 0.784,
+   "note": "notes-on-the-judge-can-debias-itself-awareness-and-self-debiasing-for-reliable-llm-as-a-judge",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "formatting bias",
+   "b": "format-bias patterns",
+   "b_id": "format-bias-patterns",
+   "string": 0.833,
+   "cosine": 0.888,
+   "note": "notes-on-the-judge-can-debias-itself-awareness-and-self-debiasing-for-reliable-llm-as-a-judge",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "cue channels",
+   "b": "covert channel",
+   "b_id": "covert-channel",
+   "string": 0.8,
+   "cosine": 0.711,
+   "note": "prompting-the-judge-to-reason-about-bias-closes-the-channels-error-rate-calibration",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

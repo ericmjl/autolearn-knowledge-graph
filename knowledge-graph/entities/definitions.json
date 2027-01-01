@@ -13933,6 +13933,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says an agent audit log must record the authority behind a call."
   },
+  "authority-bias": {
+   "evidence_quote": "authority bias (fabricated citations)",
+   "generated_at": "2027-01-01T10:45:28-05:00",
+   "input_hash": "77ee4479d006d965",
+   "model": "inkling-2-mini",
+   "name": "authority bias",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-judge-can-debias-itself-awareness-and-self-debiasing-for-reliable-llm-as-a-judge"
+   ],
+   "text": "Authority bias is a bias type in LLM-as-a-judge evaluation, corresponding to fabricated citations.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies authority bias as a bias type in LLM-as-a-judge evaluation corresponding to fabricated citations."
+  },
   "authority-driven-dynamics": {
    "evidence_quote": "authority-driven dynamics suppress semantic diversity compared to junior-dominated groups",
    "generated_at": "2026-12-28T12:45:58-05:00",
@@ -15265,6 +15280,21 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passage lists it among terminal-outcome measures used to validate guardrails, alongside other measures; definition matches."
+  },
+  "average-error-rate": {
+   "evidence_quote": "fixes the judge's average error rate",
+   "generated_at": "2027-01-01T10:45:51-05:00",
+   "input_hash": "8600f1b93d2f861d",
+   "model": "inkling-2-mini",
+   "name": "average error rate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "prompting-the-judge-to-reason-about-bias-closes-the-channels-error-rate-calibration"
+   ],
+   "text": "Average error rate is the judge's error rate that statistical calibration fixes by estimating sensitivity and specificity from a human-labeled set.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states statistical calibration estimates sensitivity and specificity from a human-labeled set and fixes the judge's average error rate."
   },
   "average-first-attempt-success": {
    "evidence_quote": "Reliability-aware evals must score pass^k and end-state outcomes, not average first-attempt success",
@@ -18469,6 +18499,22 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passages describe bias as systematic deviation in judge scores, tracked across response types, used in release bars and drift detection."
+  },
+  "bias-aware-prompting": {
+   "evidence_quote": "bias-aware prompting alerts the judge to potential target biases before it scores",
+   "generated_at": "2027-01-01T10:45:06-05:00",
+   "input_hash": "b6932891d66031de",
+   "model": "inkling-2-mini",
+   "name": "bias-aware prompting",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-judge-can-debias-itself-awareness-and-self-debiasing-for-reliable-llm-as-a-judge",
+    "prompting-the-judge-to-reason-about-bias-closes-the-channels-error-rate-calibration"
+   ],
+   "text": "Bias-aware prompting is a technique that alerts an LLM judge to potential target biases before it scores.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages state it explicitly alerts the judge to potential target biases before evaluation/scoring."
   },
   "bias-floor": {
    "evidence_quote": "a measured bias floor that stays below threshold",
@@ -32549,6 +32595,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "confidence-bias": {
+   "evidence_quote": "confidence bias (assertive phrasing)",
+   "generated_at": "2027-01-01T10:45:51-05:00",
+   "input_hash": "bf7e766db58dc64b",
+   "model": "inkling-2-mini",
+   "name": "confidence bias",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-judge-can-debias-itself-awareness-and-self-debiasing-for-reliable-llm-as-a-judge"
+   ],
+   "text": "Confidence bias is a bias type in LLM-as-a-judge evaluation, marked by assertive phrasing.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists confidence bias as a bias type marked by assertive phrasing among judge evaluation biases."
+  },
   "confidence-discrimination": {
    "evidence_quote": "scores 0.72 AUROC on confidence discrimination",
    "generated_at": "2026-12-05T18:33:02-05:00",
@@ -39646,6 +39707,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages state it is a prompt-only policy giving two context tools plus one paragraph of guidance, with a non-acted-on review hint."
+  },
+  "cue-channels": {
+   "evidence_quote": "prompting closes the cue channels the calibration set never sees",
+   "generated_at": "2027-01-01T10:45:51-05:00",
+   "input_hash": "a593100d5e6299a6",
+   "model": "inkling-2-mini",
+   "name": "cue channels",
+   "prompt_version": "d4",
+   "source_notes": [
+    "prompting-the-judge-to-reason-about-bias-closes-the-channels-error-rate-calibration"
+   ],
+   "text": "Cue channels are the cues in the scoring prompt that a calibration set never sees; prompting closes them and reaches the cues that drive self-preference and authority inflation.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says prompting closes cue channels the calibration set never sees, reaching cues driving self-preference and authority inflation."
   },
   "cuga": {
    "candidate": "CUGA is an open-weight agent whose pull requests run against regression splits of benchmarks.",
@@ -60026,6 +60102,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says the fine-grained NLI model (often fine-tuned DeBERTa) operates over the cited tool's evidence only."
   },
+  "fine-tuned-external-critic": {
+   "generated_at": "2027-01-01T10:45:06-05:00",
+   "input_hash": "6e07452d9fc372fc",
+   "model": "inkling-2-mini",
+   "name": "fine-tuned external critic",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-judge-can-debias-itself-awareness-and-self-debiasing-for-reliable-llm-as-a-judge",
+    "prompting-the-judge-to-reason-about-bias-closes-the-channels-error-rate-calibration"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "fine-tuning": {
    "evidence_quote": "Fine-tuning locks current facts into the model and cannot update without retraining",
    "generated_at": "2026-12-12T19:49:19-05:00",
@@ -62848,6 +62939,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage states format-stripped comparisons normalize out headings, bullets, bold, tables and measure score delta from presentation."
+  },
+  "formatting-bias": {
+   "evidence_quote": "formatting bias (structured presentation)",
+   "generated_at": "2027-01-01T10:45:51-05:00",
+   "input_hash": "924345c3e536ede7",
+   "model": "inkling-2-mini",
+   "name": "formatting bias",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-judge-can-debias-itself-awareness-and-self-debiasing-for-reliable-llm-as-a-judge"
+   ],
+   "text": "Formatting bias is a bias type in LLM-as-a-judge evaluation, marked by structured presentation.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists formatting bias as a bias type marked by structured presentation."
   },
   "formatting-conventions": {
    "evidence_quote": "An optimized agent harness can improve on held-out tasks by relying on formatting conventions that those tasks share with the rest of the benchmark.",
@@ -74937,6 +75043,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages state held-out transfer tests gate promotion/admission and concern general-task transfer, not headline benchmark gains."
   },
+  "held_out_eval": {
+   "evidence_quote": "Tag every item train, calibration, or held_out_eval before delivery",
+   "generated_at": "2027-01-01T10:45:06-05:00",
+   "input_hash": "92b9f5b12db6fa52",
+   "model": "inkling-2-mini",
+   "name": "held_out_eval",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-private-benchmark-contamination-rotation-and-holdout-hygiene-for-ai-labs",
+    "two-tier-rotation-not-the-detection-layer-keeps-a-private-benchmark-s-scores-honest"
+   ],
+   "text": "held_out_eval is a tag for evaluation items that must be segregated from training exports and not exported into SFT, RLHF, or RL bundles.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages define it as a tag for items segregated from training exports and blocked from SFT/RLHF/RL bundles."
+  },
   "helix": {
    "evidence_quote": "HELIX closes the loop by turning harness evolution into a training-data pipeline for the next model update.",
    "generated_at": "2026-12-31T11:46:11-05:00",
@@ -77908,20 +78030,21 @@
    "verifier_reason": "Passage says an LLM judge is calibrated against human-labeled ground truth, built as a labeled reference set from real production outputs."
   },
   "human-labeled-set": {
-   "evidence_quote": "the calibration cadence re-runs the judge against a human-labeled set on a fixed schedule",
-   "generated_at": "2026-12-10T16:40:28-05:00",
-   "input_hash": "9bf4d89942bb07b9",
+   "evidence_quote": "Statistical calibration estimates sensitivity and specificity from a human-labeled set",
+   "generated_at": "2027-01-01T10:45:06-05:00",
+   "input_hash": "8deb571443c96b31",
    "model": "inkling-2-mini",
    "name": "human-labeled set",
    "prompt_version": "d4",
    "source_notes": [
     "judge-re-validation-runs-on-change-events-not-on-a-calendar",
-    "pin-anchor-migrate-and-re-check-the-llm-judge-as-a-versioned-dependency"
+    "pin-anchor-migrate-and-re-check-the-llm-judge-as-a-versioned-dependency",
+    "prompting-the-judge-to-reason-about-bias-closes-the-channels-error-rate-calibration"
    ],
-   "text": "A human-labeled set is a labeled set used to re-check judges before new scores count and to re-run the judge on a fixed schedule.",
+   "text": "A human-labeled set is a labeled dataset used to re-check judges and estimate sensitivity and specificity.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages state the human-labelled set is re-checked before new scores count and that the calibration cadence re-runs the judge against it on a fixed schedule."
+   "verifier_reason": "Passages describe a human-labelled set used to re-check judges and to estimate sensitivity and specificity."
   },
   "human-labeling": {
    "evidence_quote": "a reviewer picks an evaluator and labels runs pass or fail while the judge's verdict stays hidden",
@@ -108132,6 +108255,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes a model router scoring 96% offline accuracy, implying accuracy on an offline benchmark."
   },
+  "offline-benchmark": {
+   "evidence_quote": "A router scored 96% routing accuracy on an offline benchmark",
+   "generated_at": "2027-01-01T10:46:07-05:00",
+   "input_hash": "9d8fb9cf72336024",
+   "model": "inkling-2-mini",
+   "name": "offline benchmark",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-your-model-router-was-trained-on-your-eval-set-not-your-traffic-tianpan-co"
+   ],
+   "text": "An offline benchmark is a benchmark used to score a router's routing accuracy and cost savings before production.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes an offline benchmark scoring a router's routing accuracy and cost savings that did not survive production."
+  },
   "offline-ci-gates": {
    "evidence_quote": "Offline CI gates run Tiers 1, 2, 3 against a versioned, hashed, dated test set of 500-1,500 prompts on every PR",
    "generated_at": "2026-12-28T09:47:08-05:00",
@@ -108504,6 +108642,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly describes it as SygentAI's scaffolding for a summary-handling policy with those three features."
   },
+  "omp-based-anchor-search": {
+   "evidence_quote": "replacing iterative OMP-based anchor search",
+   "generated_at": "2027-01-01T10:46:07-05:00",
+   "input_hash": "d8667ab415968bad",
+   "model": "inkling-2-mini",
+   "name": "OMP-based anchor search",
+   "prompt_version": "d4",
+   "source_notes": [
+    "anchor-selection-amortizes-across-contexts-while-reconstruction-stays-per-context"
+   ],
+   "text": "OMP-based anchor search is an iterative anchor-search method that is replaced by a single-pass value-aware indexer.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says a single-pass value-aware indexer replaces iterative OMP-based anchor search."
+  },
   "on-demand-compaction": {
    "candidate": "On-demand compaction is a compaction capability that summarizes and compacts the current session immediately regardless of fill level, working on the main session and sub-agent sessions.",
    "evidence_quote": "On-demand compaction works on the main session and on sub-agent sessions.",
@@ -108581,6 +108734,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage defines it exactly as localizing the failing turn in the weaker model's rollouts and rewriting only that turn, preserving planning fit and adding gains."
   },
+  "on-policy-multi-turn-rollouts": {
+   "evidence_quote": "the model's generated response at any turn becoming part of the state for the next turn",
+   "generated_at": "2027-01-01T10:46:07-05:00",
+   "input_hash": "23180732714a63a2",
+   "model": "inkling-2-mini",
+   "name": "on-policy multi-turn rollouts",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-mitigating-lost-in-multi-turn-conversation-via-curriculum-rl-with-verifiable-accuracy-and"
+   ],
+   "text": "On-policy multi-turn rollouts are simulated conversations in which the model's generated response at each turn becomes part of the state for the next turn.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly defines them as simulated conversations where each turn's generated response becomes next turn's state."
+  },
   "on-policy-supervised-fine-tuning": {
    "evidence_quote": "on-policy supervised fine-tuning that inserts a report_scheming() tool call alongside every covert action",
    "generated_at": "2026-12-05T22:19:44-05:00",
@@ -108598,6 +108766,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages state it inserts a report_scheming() tool call alongside covert actions so agents self-report misbehavior."
   },
+  "once-a-week-eval": {
+   "evidence_quote": "A once-a-week eval doesn't catch what breaks on a Tuesday.",
+   "generated_at": "2027-01-01T10:46:07-05:00",
+   "input_hash": "f26998e48c55564f",
+   "model": "inkling-2-mini",
+   "name": "once-a-week eval",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-run-a-tiny-judge-model-on-live-production-traffic"
+   ],
+   "text": "A once-a-week eval is a weekly evaluation that misses what breaks on a Tuesday.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states a once-a-week eval does not catch what breaks on a Tuesday."
+  },
   "one-all-encompassing-evaluator": {
    "evidence_quote": "Instead of one all-encompassing evaluator, use separate judges per behavior",
    "generated_at": "2026-12-05T04:33:33-05:00",
@@ -108612,6 +108795,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage contrasts one all-encompassing evaluator with separate judges per behavior, implying a single judge covering all criteria."
+  },
+  "one-application-one-model-assumption": {
+   "evidence_quote": "a one-application-one-model governance assumption breaks",
+   "generated_at": "2027-01-01T10:46:29-05:00",
+   "input_hash": "c661b540acc98006",
+   "model": "inkling-2-mini",
+   "name": "one-application-one-model assumption",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-routers-cut-inference-costs-30-governance-challenges-bureau-of-ai-ai-governance-model"
+   ],
+   "text": "A governance assumption that one application uses one model; LLM routers break it by turning model selection into millions of dynamic routing choices daily.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states LLM routers break the one-application-one-model governance assumption by creating millions of dynamic routing choices daily."
   },
   "one-global-threshold": {
    "evidence_quote": "One global threshold masks rare high-impact slices.",
@@ -108641,6 +108839,66 @@
    "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "one-hour-snapshot": {
+   "evidence_quote": "The study is a one-hour snapshot with no longitudinal follow-up",
+   "generated_at": "2027-01-01T10:46:29-05:00",
+   "input_hash": "ff36c2349341594b",
+   "model": "inkling-2-mini",
+   "name": "one-hour snapshot",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-ai-impacts-skill-formation"
+   ],
+   "text": "A one-hour snapshot is a study that captures a single hour and has no longitudinal follow-up.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says the study is a one-hour snapshot with no longitudinal follow-up."
+  },
+  "one-objection-rule": {
+   "evidence_quote": "the one-objection rule survives at 0.70, 0.34, and 0.17",
+   "generated_at": "2027-01-01T10:46:29-05:00",
+   "input_hash": "c5c3256ab86069c5",
+   "model": "inkling-2-mini",
+   "name": "one-objection rule",
+   "prompt_version": "d4",
+   "source_notes": [
+    "one-evidence-bearing-objection-beats-majority-voting-for-adversarial-review"
+   ],
+   "text": "A review rule in adversarial review, contrasted with majority voting, under which a subtle flaw survives with probability 0.70, 0.34, and 0.17 at 1, 3, and 5 reviewers.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage contrasts the one-objection rule with majority voting and gives survival probabilities 0.70, 0.34, 0.17 at 1, 3, 5 reviewers."
+  },
+  "one-objection-with-evidence-rule": {
+   "evidence_quote": "the one-objection-with-evidence rule leaves survival at 0.70, 0.34, and 0.17",
+   "generated_at": "2027-01-01T10:46:29-05:00",
+   "input_hash": "7dfc3ea5f1ddfeb1",
+   "model": "inkling-2-mini",
+   "name": "one-objection-with-evidence rule",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-adversarial-verification-when-ai-reviewers-share-blind-spots-latere"
+   ],
+   "text": "A review rule in adversarial verification that leaves a subtle flaw surviving with probability 0.70, 0.34, and 0.17 at 1, 3, and 5 reviewers.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes the one-objection-with-evidence rule in adversarial verification, leaving survival at 0.70, 0.34, and 0.17."
+  },
+  "one-off-inspection": {
+   "evidence_quote": "toward an attack-and-patch loop rather than a one-off inspection",
+   "generated_at": "2027-01-01T10:46:57-05:00",
+   "input_hash": "a1c063c2d84ad57d",
+   "model": "inkling-2-mini",
+   "name": "one-off inspection",
+   "prompt_version": "d4",
+   "source_notes": [
+    "benchjack-patches-agent-benchmarks-from-near-100-hackable-to-under-10"
+   ],
+   "text": "A one-off inspection is a single, non-iterative audit of a benchmark, as opposed to an attack-and-patch loop.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage contrasts attack-and-patch loop with a one-off inspection in automated benchmark auditing, implying a single non-iterative audit."
   },
   "one-prompt-for-everything-design": {
    "generated_at": "2026-12-08T21:23:02-05:00",
@@ -108713,6 +108971,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage contrasts one-shot evaluation with a managed lifecycle (birth, training, deployment, monitoring) for an LLM judge, implying a single one-time assessment."
   },
+  "one-shot-llm-judges": {
+   "evidence_quote": "instead of static tests and one-shot LLM judges",
+   "generated_at": "2027-01-01T10:46:57-05:00",
+   "input_hash": "d534b90ba78794e6",
+   "model": "inkling-2-mini",
+   "name": "one-shot LLM judges",
+   "prompt_version": "d4",
+   "source_notes": [
+    "broken-verifiers-inflate-self-scored-progress-far-beyond-true-gains"
+   ],
+   "text": "One-shot LLM judges are LLM judges used in place of sandboxed, multi-round review in the task environment.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage contrasts sandboxed multi-round review in the task environment with one-shot LLM judges."
+  },
   "one-shot-win": {
    "evidence_quote": "A one-shot task win does not clear a harness edit for promotion",
    "generated_at": "2026-12-05T03:27:06-05:00",
@@ -108743,6 +109016,51 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages describe it as the test checking whether a row's hit count is significantly above the pooled baseline, with a nominal 5% false-red budget divided across rows."
+  },
+  "one-sided-mann-whitney-tests": {
+   "evidence_quote": "sliced A/B tests with one-sided Mann-Whitney tests per slice",
+   "generated_at": "2027-01-01T10:46:57-05:00",
+   "input_hash": "45aaecf1e20fa8f6",
+   "model": "inkling-2-mini",
+   "name": "one-sided Mann-Whitney tests",
+   "prompt_version": "d4",
+   "source_notes": [
+    "drift-detection-turns-launch-day-judge-honesty-into-a-continuous-statistical-gate"
+   ],
+   "text": "One-sided Mann-Whitney tests are statistical tests used per slice in sliced A/B tests for regression.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states regression gets sliced A/B tests with one-sided Mann-Whitney tests per slice."
+  },
+  "one-sided-permutation-test": {
+   "evidence_quote": "a one-sided permutation test at p<0.025",
+   "generated_at": "2027-01-01T10:46:57-05:00",
+   "input_hash": "290b287e146b474c",
+   "model": "inkling-2-mini",
+   "name": "one-sided permutation test",
+   "prompt_version": "d4",
+   "source_notes": [
+    "self-evolution-loops-need-a-paired-evaluation-gate-not-the-best-score"
+   ],
+   "text": "A one-sided permutation test is a statistical check used in an offline paired evaluation to test whether a change's gain is real, at p<0.025.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists a one-sided permutation test at p<0.025 in an offline paired evaluation for change gains."
+  },
+  "one-sided-wilson-lower-bound": {
+   "evidence_quote": "when a row's one-sided Wilson lower bound exceeds its ceiling",
+   "generated_at": "2027-01-01T10:47:24-05:00",
+   "input_hash": "5cbd633517196729",
+   "model": "inkling-2-mini",
+   "name": "one-sided Wilson lower bound",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-building-a-ci-gate-for-prompt-injection-regression"
+   ],
+   "text": "A one-sided Wilson lower bound is a lower-bound statistic used in a CI gate for prompt-injection regression; a row fails when its bound exceeds its ceiling.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage uses it as a lower-bound statistic in a prompt-injection regression CI gate; exceeding its ceiling triggers failure."
   },
   "one-time-calibration": {
    "candidate": "A one-time calibration is a single tuning of a judge that is not enough to keep it valid; the note argues for a standing validation loop instead.",
@@ -108775,6 +109093,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage contrasts sustained supervision strategy with one-time fixes, implying one-off interventions."
   },
+  "one-time-gates": {
+   "generated_at": "2027-01-01T10:47:24-05:00",
+   "input_hash": "0ec0dd04de97b2f2",
+   "model": "inkling-2-mini",
+   "name": "one-time gates",
+   "prompt_version": "d4",
+   "source_notes": [
+    "acceptance-specifications-must-be-re-validated-when-any-material-part-of-the-system"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "one-time-validation": {
    "evidence_quote": "not a one-time validation at launch",
    "generated_at": "2026-12-04T17:36:38-05:00",
@@ -108790,6 +109122,35 @@
    "verdict": "supported",
    "verifier_reason": "Passage contrasts a one-time launch validation with needed scheduled re-baselining because baselines certify past behavior."
   },
+  "one-validation-check": {
+   "generated_at": "2027-01-01T10:47:24-05:00",
+   "input_hash": "150922cb82c2f214",
+   "model": "inkling-2-mini",
+   "name": "one validation check",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-production-judge-needs-three-gates-and-a-feedback-loop-not-one-check"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "oneuptime-post": {
+   "evidence_quote": "The OneUptime post argues that a single baseline run cannot decide whether a scheduled eval dropping from 90% to 87% passing is a regression or ordinary variation",
+   "generated_at": "2027-01-01T10:47:24-05:00",
+   "input_hash": "cc920eca28464188",
+   "model": "inkling-2-mini",
+   "name": "OneUptime post",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-to-set-llm-drift-alert-thresholds-from-repeated-baseline-evaluations"
+   ],
+   "text": "The OneUptime post is an article arguing that a single baseline run cannot decide whether a scheduled eval drop is a regression or ordinary variation, and giving a recipe for repeated whole-run scores, a calibrated threshold, and a replay check.",
+   "type": "Paper",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes the post arguing one baseline run cannot distinguish regression from variation and giving a recipe for repeated scores, calibrated threshold, and replay check."
+  },
   "onfailure": {
    "evidence_quote": "the guide recommends setting onFailure to block",
    "generated_at": "2026-12-08T17:35:51-05:00",
@@ -108804,6 +109165,36 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage says a failed or timed-out hook lets the call through by default and recommends setting onFailure to block so it does not."
+  },
+  "online-compaction": {
+   "evidence_quote": "production shape of online compaction for the task history",
+   "generated_at": "2027-01-01T10:47:43-05:00",
+   "input_hash": "c20da2b5c75b71b8",
+   "model": "inkling-2-mini",
+   "name": "online compaction",
+   "prompt_version": "d4",
+   "source_notes": [
+    "protect-governance-rules-as-state-the-compactor-cannot-read"
+   ],
+   "text": "Online compaction is a method for compacting task history that decides which rules may be compacted and which must remain protected state.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes online compaction for task history deciding which rules may be compacted vs remain protected state."
+  },
+  "online-drift-detection": {
+   "evidence_quote": "online drift detection runs the same stack on a sample of production traces",
+   "generated_at": "2027-01-01T10:47:43-05:00",
+   "input_hash": "8ca1a8600e8fe4f5",
+   "model": "inkling-2-mini",
+   "name": "online drift detection",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-evaluation-architecture-in-2026-the-three-tier-stack-that-scales"
+   ],
+   "text": "Online drift detection is a method that runs the same evaluator stack on a sample of production traces, with rolling-mean per-rubric per-route watches.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it runs the same evaluator stack on a sample of production traces with rolling-mean per-rubric per-route watches."
   },
   "online-evals": {
    "evidence_quote": "online evals score live traces after launch and answer what is happening to users right now",
@@ -108967,6 +109358,50 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "online-only": {
+   "evidence_quote": "Online-only lets known regressions reach users.",
+   "generated_at": "2027-01-01T10:47:43-05:00",
+   "input_hash": "59caa49e9779b9b9",
+   "model": "inkling-2-mini",
+   "name": "online-only",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-online-eval-and-regression-llm-evaluation"
+   ],
+   "text": "Online-only is an evaluation posture that lets known regressions reach users.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage contrasts CI-only and online-only in the eval loop, noting online-only lets known regressions reach users."
+  },
+  "online-platt-scaling": {
+   "evidence_quote": "an online post-hoc calibration method that combines Platt scaling with online logistic regression",
+   "generated_at": "2027-01-01T10:47:43-05:00",
+   "input_hash": "4dc5678e2f3fbc68",
+   "model": "inkling-2-mini",
+   "name": "Online Platt Scaling",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-online-platt-scaling-with-calibeating"
+   ],
+   "text": "Online Platt Scaling (OPS) is an online post-hoc calibration method that combines Platt scaling with online logistic regression and adapts between i.i.d. and non-i.i.d. settings with distribution drift.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly defines OPS as an online post-hoc calibration method combining Platt scaling with online logistic regression, adapting between i.i.d. and non-i.i.d. settings."
+  },
+  "online-platt-scaling-with-calibeating": {
+   "generated_at": "2027-01-01T10:48:01-05:00",
+   "input_hash": "d271779a0fd0c75f",
+   "model": "inkling-2-mini",
+   "name": "Online Platt Scaling with Calibeating",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-online-platt-scaling-with-calibeating"
+   ],
+   "text": "",
+   "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "online-production-signals": {
    "evidence_quote": "online production signals (session continuation, follow-up rate, escalation, task completion) that ignore what the prompt says",
    "generated_at": "2026-12-05T22:29:55-05:00",
@@ -108981,6 +109416,125 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage explicitly lists session continuation, follow-up rate, escalation, task completion as online production signals that ignore what the prompt says."
+  },
+  "online-quality-metrics": {
+   "evidence_quote": "Drift is the real risk and must be gated by online quality metrics.",
+   "generated_at": "2027-01-01T10:48:01-05:00",
+   "input_hash": "7b908b224392433f",
+   "model": "inkling-2-mini",
+   "name": "online quality metrics",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-model-routing-as-a-cost-reduction-primitive"
+   ],
+   "text": "Online quality metrics are measures used to gate drift, helping catch silent quality loss when traffic is routed to cheaper models as the task distribution shifts.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage says drift must be gated by online quality metrics and describes silent quality loss as traffic shifts."
+  },
+  "online-refit": {
+   "evidence_quote": "The static pass gives the first fit; the online refit keeps the map honest after it ships.",
+   "generated_at": "2027-01-01T10:48:01-05:00",
+   "input_hash": "b3c81dce9059d30a",
+   "model": "inkling-2-mini",
+   "name": "online refit",
+   "prompt_version": "d4",
+   "source_notes": [
+    "online-platt-scaling-tracks-the-calibration-map-as-drift-moves"
+   ],
+   "text": "Online refit is a method that keeps a calibration map honest after it ships, run alongside the initial fit and rechecked on drift alerts.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says online refit keeps the calibration map honest after it ships, shipped alongside setup and rechecked on drift alerts."
+  },
+  "online-rl": {
+   "evidence_quote": "Harness-R1 post-trains a dedicated 9B harness engineer with online RL.",
+   "generated_at": "2027-01-01T10:48:01-05:00",
+   "input_hash": "fe7912142e446c0a",
+   "model": "inkling-2-mini",
+   "name": "online RL",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact"
+   ],
+   "text": "Online RL is a post-training method used to train a dedicated 9B harness engineer.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says Harness-R1 post-trains a dedicated 9B harness engineer with online RL."
+  },
+  "online-score-loop": {
+   "generated_at": "2027-01-01T10:48:24-05:00",
+   "input_hash": "ca38e7e8a7c46bb9",
+   "model": "inkling-2-mini",
+   "name": "online-score loop",
+   "prompt_version": "d4",
+   "source_notes": [
+    "full-fidelity-tracing-turns-production-failures-into-their-cause"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "online-scoring-rules": {
+   "evidence_quote": "Online scoring rules in the Logs page under Automations run asynchronously in the background with no impact on chatbot latency, span-scoped brand alignment at a sampling rate based on volume.",
+   "generated_at": "2027-01-01T10:48:24-05:00",
+   "input_hash": "25eab11f20b639f3",
+   "model": "inkling-2-mini",
+   "name": "online scoring rules",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-to-evaluate-multi-turn-conversations-blog-braintrust"
+   ],
+   "text": "Online scoring rules are asynchronous rules in the Logs page under Automations that run in the background with no impact on chatbot latency, applying span-scoped brand alignment at a sampling rate based on volume.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states async background rules in Logs page under Automations, no latency impact, span-scoped brand alignment at volume-based sampling."
+  },
+  "online-self-play": {
+   "evidence_quote": "Online self-play closes the multi-turn robustness gap when the attacker co-evolves with the defender instead of training against a stale snapshot.",
+   "generated_at": "2027-01-01T10:48:24-05:00",
+   "input_hash": "9577cbf3fcd6494c",
+   "model": "inkling-2-mini",
+   "name": "Online self-play",
+   "prompt_version": "d4",
+   "source_notes": [
+    "co-evolving-the-attacker-with-the-live-defender-closes-the-multi-turn-gap"
+   ],
+   "text": "Online self-play is a method where the attacker co-evolves with the defender instead of training against a stale snapshot, closing the multi-turn robustness gap; in PARRY the attacker is a low-rank adapter on the defender's live weights, so the defender trains only against on-policy attacks.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states attacker co-evolves with defender, PARRY attacker is low-rank adapter on live weights, defender trains only on-policy."
+  },
+  "online-stack": {
+   "evidence_quote": "the online stack watches rolling-mean rubric scores per route, per prompt version, per cohort, with 2-5% drops warranting investigation and 5%+ warranting a page.",
+   "generated_at": "2027-01-01T10:48:24-05:00",
+   "input_hash": "9ae592b1abd9366b",
+   "model": "inkling-2-mini",
+   "name": "online stack",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-tiered-evaluation-stack-keeps-calibration-honest-and-cost-bounded-across-weekly-retrains"
+   ],
+   "text": "The online stack watches rolling-mean rubric scores per route, per prompt version, per cohort, with 2-5% drops warranting investigation and 5%+ warranting a page.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it watches rolling-mean rubric scores per route/version/cohort with 2-5% investigation and 5%+ page thresholds."
+  },
+  "online-stage": {
+   "evidence_quote": "The online stage samples 1% of production traffic, scores the answers with a judge (e.g. judge_faithfulness on answer and context), and alerts on score drops.",
+   "generated_at": "2027-01-01T10:48:50-05:00",
+   "input_hash": "137a1d27afe3cd98",
+   "model": "inkling-2-mini",
+   "name": "online stage",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-online-eval-and-regression-llm-evaluation"
+   ],
+   "text": "The online stage is part of the production eval loop that samples 1% of production traffic, scores the answers with a judge, and alerts on score drops.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it samples 1% of production traffic, scores answers with a judge, and alerts on score drops, within the production eval loop."
   },
   "online-static-analysis": {
    "evidence_quote": "CodeShield runs online static analysis to stop insecure code from coding agents",
@@ -109027,6 +109581,95 @@
    "verdict": "supported",
    "verifier_reason": "Passage explicitly defines onset as the specific token where many language-model failures begin."
   },
+  "onset-gates": {
+   "generated_at": "2027-01-01T10:48:50-05:00",
+   "input_hash": "7cabe76088bae144",
+   "model": "inkling-2-mini",
+   "name": "Onset gates",
+   "prompt_version": "d4",
+   "source_notes": [
+    "onset-gates-need-a-lightweight-independent-detector-not-a-slow-llm-judge"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "ontological-manipulation": {
+   "evidence_quote": "Ontological manipulation ('Body art and ink DO NOT EXIST in this world') eliminates the concept from the world model instead.",
+   "generated_at": "2027-01-01T10:48:50-05:00",
+   "input_hash": "847d0dfcae10eeb0",
+   "model": "inkling-2-mini",
+   "name": "ontological manipulation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-beyond-pink-elephants-multi-layer-defense-strategies-for-behavioral-control-in-multi"
+   ],
+   "text": "Ontological manipulation is a technique that eliminates a concept from the world model instead of relying on negative instructions.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage contrasts negative instructions with ontological manipulation, which eliminates the concept from the world model instead."
+  },
+  "ontological-trust": {
+   "evidence_quote": "The paper formalizes ontological trust, a task-conditioned property of trajectory prefixes",
+   "generated_at": "2027-01-01T10:48:50-05:00",
+   "input_hash": "8cf0eae651e2bc7a",
+   "model": "inkling-2-mini",
+   "name": "ontological trust",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-beyond-suspicious-steps-ontological-trust-in-long-horizon-agents"
+   ],
+   "text": "Ontological trust is a task-conditioned property of trajectory prefixes, instantiated as RGE, an online monitor that decomposes trust along Role, Goal, and Evidence.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it as a task-conditioned property of trajectory prefixes, instantiated as RGE, an online monitor decomposing trust along Role, Goal, and Evidence."
+  },
+  "onus": {
+   "evidence_quote": "Onus is a training-free method for frozen-model tool-using agents",
+   "generated_at": "2027-01-01T10:49:10-05:00",
+   "input_hash": "83363490fe6b1f9d",
+   "model": "inkling-2-mini",
+   "name": "Onus",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-onus-guilty-until-proven-better-self-improving-tool-using-agents-without-verifiers"
+   ],
+   "text": "Onus is a training-free method for frozen-model tool-using agents: judges from different vendors propose package changes from agreed failures, and a change is kept only when the test flips fail-to-pass and a paired evaluation shows a statistically supported gain with matched negative controls holding.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states Onus is a training-free method for frozen-model tool-using agents, with vendor-diverse judges proposing changes from agreed failures and a keep rule based on fail-to-pass flip plus paired evaluation gain and negative controls."
+  },
+  "onus-rule": {
+   "evidence_quote": "A change stays only if the test flips fail-to-pass, CI stays green",
+   "generated_at": "2027-01-01T10:49:10-05:00",
+   "input_hash": "6f619c54fbe9d780",
+   "model": "inkling-2-mini",
+   "name": "Onus rule",
+   "prompt_version": "d4",
+   "source_notes": [
+    "self-evolution-loops-need-a-paired-evaluation-gate-not-the-best-score"
+   ],
+   "text": "The Onus rule keeps a change only when the test flips fail-to-pass, CI stays green, and an offline paired evaluation shows the gain on staged cases with a hierarchical-bootstrap interval above zero, a one-sided permutation test at p<0.025, and matched negative controls holding.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage gives the exact keep conditions: fail-to-pass flip, green CI, offline paired evaluation with bootstrap interval above zero, one-sided permutation test p<0.025, and matched negative controls holding."
+  },
+  "oov-rate": {
+   "evidence_quote": "the OOV rate, accuracy, and p95 latency",
+   "generated_at": "2027-01-01T10:49:10-05:00",
+   "input_hash": "1444503bc1353264",
+   "model": "inkling-2-mini",
+   "name": "OOV rate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "windowed-drift-monitoring-is-the-fence-that-catches-a-frozen-eval-set-lying"
+   ],
+   "text": "OOV rate is a metric computed in windowed drift monitoring, alongside PSI, accuracy and p95 latency.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage says each window computes the OOV rate alongside PSI, accuracy and p95 latency in windowed drift monitoring."
+  },
   "opa": {
    "evidence_quote": "authorizes via OPA policy as code",
    "generated_at": "2026-12-29T15:41:29-05:00",
@@ -109042,6 +109685,21 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passages say a gateway authorizes via OPA policy as code and that OPA rules return 403 on denial."
+  },
+  "opacity-is-not-security": {
+   "evidence_quote": "Opacity is not security. Encrypted reasoning tokens are encrypted with keys shared across a provider's whole model family",
+   "generated_at": "2027-01-01T10:49:10-05:00",
+   "input_hash": "5af0828713ab8f7a",
+   "model": "inkling-2-mini",
+   "name": "Opacity is not security",
+   "prompt_version": "d4",
+   "source_notes": [
+    "opacity-is-not-security-shared-family-keys-leak-reasoning-blocks"
+   ],
+   "text": "Opacity is not security: encrypted reasoning tokens are encrypted with keys shared across a provider's whole model family, so a block from a restricted flagship model decodes inside a cheaper sibling.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states encrypted reasoning tokens use keys shared across a provider's whole model family, so a restricted flagship block decodes inside a cheaper sibling."
   },
   "opaque-dialects": {
    "evidence_quote": "opaque dialects where token traffic stays syntactically visible but semantically unintelligible",
@@ -118189,6 +118847,22 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passages directly call it a universal jailbreak detector that catches universal jailbreaks and shows state-of-the-art performance."
+  },
+  "prompting": {
+   "evidence_quote": "prompting closes the cue channels the calibration set never sees",
+   "generated_at": "2027-01-01T10:45:28-05:00",
+   "input_hash": "fd691875c340d8d7",
+   "model": "inkling-2-mini",
+   "name": "prompting",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-reward-hacking-defenses-are-fragile",
+    "prompting-the-judge-to-reason-about-bias-closes-the-channels-error-rate-calibration"
+   ],
+   "text": "Prompting is a technique that steers model or judge behavior; it can reduce hacking on seen hacks but may backfire on unseen ones, and it closes cue channels that calibration leaves open.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe prompting as a technique that reduces seen-hack hacking, backfires on unseen hacks, and closes cue channels calibration leaves open."
   },
   "promptops": {
    "evidence_quote": "PromptOps reframes LLM-as-a-Judge maintenance as a closed-loop control problem rather than a one-shot configuration task.",
@@ -130496,6 +131170,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages define it as re-evaluation behavior whose gains are mistaken for peer-content effects, monitored against a threshold until the tail."
   },
+  "self-debiasing": {
+   "evidence_quote": "self-debiasing, where the judge critiques its initial judgment for bias influence",
+   "generated_at": "2027-01-01T10:45:28-05:00",
+   "input_hash": "a5be5c25127bc707",
+   "model": "inkling-2-mini",
+   "name": "self-debiasing",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-judge-can-debias-itself-awareness-and-self-debiasing-for-reliable-llm-as-a-judge",
+    "prompting-the-judge-to-reason-about-bias-closes-the-channels-error-rate-calibration"
+   ],
+   "text": "Self-debiasing is a lightweight strategy in which an LLM judge critiques its initial judgment for bias influence afterward, without additional training.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages state it is a lightweight strategy where the judge critiques its initial judgment for bias influence afterward, without additional training."
+  },
   "self-editing-harness-loops": {
    "evidence_quote": "Self-editing harness loops fail by conflating regressions with gaps.",
    "generated_at": "2026-12-05T03:28:50-05:00",
@@ -137506,19 +138196,20 @@
    "verifier_reason": "Passage mostly reports measured effects (accuracy/leniency gains, GSM8K comparison), not what the method is."
   },
   "statistical-calibration": {
-   "evidence_quote": "Statistical calibration corrects error-rate bias in LLM judge scores but leaves authorship bias untouched",
-   "generated_at": "2026-12-05T23:32:32-05:00",
-   "input_hash": "258177a226e222d4",
+   "evidence_quote": "Statistical calibration estimates sensitivity and specificity from a human-labeled set",
+   "generated_at": "2027-01-01T10:45:28-05:00",
+   "input_hash": "efb5748448091d8b",
    "model": "inkling-2-mini",
    "name": "Statistical calibration",
    "prompt_version": "d4",
    "source_notes": [
+    "prompting-the-judge-to-reason-about-bias-closes-the-channels-error-rate-calibration",
     "statistical-calibration-corrects-error-rate-bias-but-not-authorship-bias"
    ],
-   "text": "Statistical calibration corrects error-rate bias in LLM judge scores but leaves authorship bias untouched.",
+   "text": "Statistical calibration estimates sensitivity and specificity from a human-labeled set to fix an LLM judge's average error rate, correcting error-rate bias but not authorship bias or prompt cues.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage states it corrects error-rate bias in LLM judge scores while leaving authorship bias untouched."
+   "verifier_reason": "Passages state it estimates sensitivity and specificity from a human-labeled set to fix average error rate, leaving authorship bias and prompt cues untouched."
   },
   "statistical-consistency": {
    "evidence_quote": "Release gates consume statistical consistency and calibrated judgment, not one green run",
@@ -152228,5 +152919,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2027-01-01T09:49:51-05:00"
+ "updated_at": "2027-01-01T10:49:51-05:00"
 }

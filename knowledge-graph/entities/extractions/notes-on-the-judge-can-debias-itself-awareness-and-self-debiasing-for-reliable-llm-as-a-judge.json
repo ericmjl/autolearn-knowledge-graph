@@ -1,0 +1,121 @@
+{
+ "note": "notes-on-the-judge-can-debias-itself-awareness-and-self-debiasing-for-reliable-llm-as-a-judge",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "4e2edfc0e01b5ac4",
+ "extracted_at": "2027-01-01T10:11:28-05:00",
+ "prompt_tokens": 1720,
+ "completion_tokens": 3571,
+ "reasoning_tokens": 2641,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 69.3,
+ "completion_tokens_all": 3571,
+ "entities": [
+  {
+   "name": "LLM-as-a-Judge",
+   "type": "Concept",
+   "quote": "LLM-as-a-Judge systems remain susceptible to systematic biases"
+  },
+  {
+   "name": "bias-aware prompting",
+   "type": "Method",
+   "quote": "bias-aware prompting, which explicitly alerts the judge to potential target biases before evaluation"
+  },
+  {
+   "name": "self-debiasing",
+   "type": "Method",
+   "quote": "self-debiasing, where the judge critiques its initial judgment for bias influence"
+  },
+  {
+   "name": "authority bias",
+   "type": "Concept",
+   "quote": "authority bias (fabricated citations)"
+  },
+  {
+   "name": "confidence bias",
+   "type": "Concept",
+   "quote": "confidence bias (assertive phrasing)"
+  },
+  {
+   "name": "formatting bias",
+   "type": "Concept",
+   "quote": "formatting bias (structured presentation)"
+  },
+  {
+   "name": "seven bias types",
+   "type": "Concept",
+   "quote": "extending the evaluation across seven bias types in total"
+  },
+  {
+   "name": "fine-tuned external critic",
+   "type": "Tool",
+   "quote": "A fine-tuned external critic does not generalize as reliably to the new bias types"
+  }
+ ],
+ "relations": [
+  {
+   "source": "authority bias",
+   "relation": "part_of",
+   "target": "seven bias types",
+   "quote": "Three new benchmarks cover authority bias (fabricated citations), confidence bias (assertive phrasing), and formatting bias (structured presentation), extending the evaluation across seven bias types in total.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists authority bias among biases extending evaluation across seven bias types."
+  },
+  {
+   "source": "confidence bias",
+   "relation": "part_of",
+   "target": "seven bias types",
+   "quote": "Three new benchmarks cover authority bias (fabricated citations), confidence bias (assertive phrasing), and formatting bias (structured presentation), extending the evaluation across seven bias types in total.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists confidence bias among biases extending evaluation across seven bias types."
+  },
+  {
+   "source": "formatting bias",
+   "relation": "part_of",
+   "target": "seven bias types",
+   "quote": "Three new benchmarks cover authority bias (fabricated citations), confidence bias (assertive phrasing), and formatting bias (structured presentation), extending the evaluation across seven bias types in total.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists formatting bias among biases extending evaluation across seven bias types."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "The Judge Can Debias Itself: Awareness and Self-Debiasing for Reliable LLM-as-a-Judge",
+    "type": "Paper",
+    "quote": "The captured source is the arXiv abstract page for the paper \"The Judge Can Debias Itself: Awareness and Self-Debiasing for Reliable LLM-as-a-Judge\" (2026, Yin et al.)."
+   },
+   "reason": "quote not in note"
+  },
+  {
+   "kind": "entity",
+   "item": {
+    "name": "Yin et al.",
+    "type": "Person",
+    "quote": "The captured source is the arXiv abstract page for the paper \"The Judge Can Debias Itself: Awareness and Self-Debiasing for Reliable LLM-as-a-Judge\" (2026, Yin et al.)."
+   },
+   "reason": "quote not in note"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "The Judge Can Debias Itself: Awareness and Self-Debiasing for Reliable LLM-as-a-Judge",
+    "relation": "proposed_by",
+    "target": "Yin et al.",
+    "quote": "The captured source is the arXiv abstract page for the paper \"The Judge Can Debias Itself: Awareness and Self-Debiasing for Reliable LLM-as-a-Judge\" (2026, Yin et al.)."
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

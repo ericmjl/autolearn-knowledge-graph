@@ -117204,7 +117204,7 @@
   "type": "Concept",
   "quote": "Two-tier rotation: confidential anchor slice plus rotating fresh slice.",
   "id": "two-tier-rotation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-private-benchmark-contamination-rotation-and-holdout-hygiene-for-ai-labs",
@@ -117213,7 +117213,7 @@
   "type": "Concept",
   "quote": "Two-tier rotation: confidential anchor slice plus rotating fresh slice.",
   "id": "confidential-anchor-slice",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-private-benchmark-contamination-rotation-and-holdout-hygiene-for-ai-labs",
@@ -117222,7 +117222,7 @@
   "type": "Concept",
   "quote": "Two-tier rotation: confidential anchor slice plus rotating fresh slice.",
   "id": "rotating-fresh-slice",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-private-benchmark-contamination-rotation-and-holdout-hygiene-for-ai-labs",
@@ -117258,7 +117258,7 @@
   "type": "Method",
   "quote": "Canary strings and SHA-256 item hashes catch accidental leakage.",
   "id": "sha-256-item-hashes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-private-benchmark-contamination-rotation-and-holdout-hygiene-for-ai-labs",
@@ -117267,7 +117267,7 @@
   "type": "Tool",
   "quote": "A Regression Bank ensures previously fixed production failures never return, while a blind held-out suite tests unseen generalization; both belong in pre-release verification and neither should leak into training splits.",
   "id": "regression-bank",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-private-benchmark-contamination-rotation-and-holdout-hygiene-for-ai-labs",
@@ -117276,7 +117276,7 @@
   "type": "Concept",
   "quote": "A Regression Bank ensures previously fixed production failures never return, while a blind held-out suite tests unseen generalization; both belong in pre-release verification and neither should leak into training splits.",
   "id": "blind-held-out-suite",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-private-benchmark-contamination-rotation-and-holdout-hygiene-for-ai-labs",
@@ -117285,7 +117285,7 @@
   "type": "Concept",
   "quote": "A Regression Bank ensures previously fixed production failures never return, while a blind held-out suite tests unseen generalization; both belong in pre-release verification and neither should leak into training splits.",
   "id": "pre-release-verification",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-private-benchmark-contamination-rotation-and-holdout-hygiene-for-ai-labs",
@@ -117294,7 +117294,7 @@
   "type": "Concept",
   "quote": "Tag every item train, calibration, or held_out_eval before delivery, and block any pipeline from exporting held_out_eval items into training bundles (SFT, RLHF, RL).",
   "id": "held_out_eval",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-private-benchmark-contamination-rotation-and-holdout-hygiene-for-ai-labs",
@@ -117303,7 +117303,7 @@
   "type": "Concept",
   "quote": "Two-tier rotation catches silent overfitting.",
   "id": "silent-overfitting",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms",
@@ -135088,6 +135088,78 @@
   "quote": "with accuracy dropping 25-30% once measured on a realistic query distribution",
   "id": "accuracy",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-the-judge-can-debias-itself-awareness-and-self-debiasing-for-reliable-llm-as-a-judge",
+  "kind": "source-note",
+  "surface": "LLM-as-a-Judge",
+  "type": "Concept",
+  "quote": "LLM-as-a-Judge systems remain susceptible to systematic biases",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-judge-can-debias-itself-awareness-and-self-debiasing-for-reliable-llm-as-a-judge",
+  "kind": "source-note",
+  "surface": "bias-aware prompting",
+  "type": "Method",
+  "quote": "bias-aware prompting, which explicitly alerts the judge to potential target biases before evaluation",
+  "id": "bias-aware-prompting",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-judge-can-debias-itself-awareness-and-self-debiasing-for-reliable-llm-as-a-judge",
+  "kind": "source-note",
+  "surface": "self-debiasing",
+  "type": "Method",
+  "quote": "self-debiasing, where the judge critiques its initial judgment for bias influence",
+  "id": "self-debiasing",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-judge-can-debias-itself-awareness-and-self-debiasing-for-reliable-llm-as-a-judge",
+  "kind": "source-note",
+  "surface": "authority bias",
+  "type": "Concept",
+  "quote": "authority bias (fabricated citations)",
+  "id": "authority-bias",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-judge-can-debias-itself-awareness-and-self-debiasing-for-reliable-llm-as-a-judge",
+  "kind": "source-note",
+  "surface": "confidence bias",
+  "type": "Concept",
+  "quote": "confidence bias (assertive phrasing)",
+  "id": "confidence-bias",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-judge-can-debias-itself-awareness-and-self-debiasing-for-reliable-llm-as-a-judge",
+  "kind": "source-note",
+  "surface": "formatting bias",
+  "type": "Concept",
+  "quote": "formatting bias (structured presentation)",
+  "id": "formatting-bias",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-judge-can-debias-itself-awareness-and-self-debiasing-for-reliable-llm-as-a-judge",
+  "kind": "source-note",
+  "surface": "seven bias types",
+  "type": "Concept",
+  "quote": "extending the evaluation across seven bias types in total",
+  "id": "seven-bias-types",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-judge-can-debias-itself-awareness-and-self-debiasing-for-reliable-llm-as-a-judge",
+  "kind": "source-note",
+  "surface": "fine-tuned external critic",
+  "type": "Tool",
+  "quote": "A fine-tuned external critic does not generalize as reliably to the new bias types",
+  "id": "fine-tuned-external-critic",
+  "how": "new"
  },
  {
   "note": "notes-on-the-lethal-trifecta-for-ai-agents-simon-willison",
@@ -157221,6 +157293,87 @@
   "how": "alias"
  },
  {
+  "note": "prompting-the-judge-to-reason-about-bias-closes-the-channels-error-rate-calibration",
+  "kind": "evergreen",
+  "surface": "calibration",
+  "type": "Concept",
+  "quote": "Calibration closes the average error rate with a labeled set and an interval; prompting closes the cue channels the calibration set never sees.",
+  "id": "calibration",
+  "how": "alias"
+ },
+ {
+  "note": "prompting-the-judge-to-reason-about-bias-closes-the-channels-error-rate-calibration",
+  "kind": "evergreen",
+  "surface": "prompting",
+  "type": "Method",
+  "quote": "prompting closes the cue channels the calibration set never sees",
+  "id": "prompting",
+  "how": "alias"
+ },
+ {
+  "note": "prompting-the-judge-to-reason-about-bias-closes-the-channels-error-rate-calibration",
+  "kind": "evergreen",
+  "surface": "statistical calibration",
+  "type": "Concept",
+  "quote": "Statistical calibration estimates sensitivity and specificity from a human-labeled set",
+  "id": "statistical-calibration",
+  "how": "alias"
+ },
+ {
+  "note": "prompting-the-judge-to-reason-about-bias-closes-the-channels-error-rate-calibration",
+  "kind": "evergreen",
+  "surface": "human-labeled set",
+  "type": "Concept",
+  "quote": "Statistical calibration estimates sensitivity and specificity from a human-labeled set",
+  "id": "human-labeled-set",
+  "how": "alias"
+ },
+ {
+  "note": "prompting-the-judge-to-reason-about-bias-closes-the-channels-error-rate-calibration",
+  "kind": "evergreen",
+  "surface": "bias-aware prompting",
+  "type": "Method",
+  "quote": "bias-aware prompting alerts the judge to potential target biases before it scores",
+  "id": "bias-aware-prompting",
+  "how": "alias"
+ },
+ {
+  "note": "prompting-the-judge-to-reason-about-bias-closes-the-channels-error-rate-calibration",
+  "kind": "evergreen",
+  "surface": "self-debiasing",
+  "type": "Method",
+  "quote": "self-debiasing makes the judge critique the initial judgment afterward",
+  "id": "self-debiasing",
+  "how": "alias"
+ },
+ {
+  "note": "prompting-the-judge-to-reason-about-bias-closes-the-channels-error-rate-calibration",
+  "kind": "evergreen",
+  "surface": "fine-tuned external critic",
+  "type": "Tool",
+  "quote": "A fine-tuned external critic does not generalize to those new types, degrading in 5 out of 9 cases, while prompting generalizes.",
+  "id": "fine-tuned-external-critic",
+  "how": "alias"
+ },
+ {
+  "note": "prompting-the-judge-to-reason-about-bias-closes-the-channels-error-rate-calibration",
+  "kind": "evergreen",
+  "surface": "cue channels",
+  "type": "Concept",
+  "quote": "prompting closes the cue channels the calibration set never sees",
+  "id": "cue-channels",
+  "how": "new"
+ },
+ {
+  "note": "prompting-the-judge-to-reason-about-bias-closes-the-channels-error-rate-calibration",
+  "kind": "evergreen",
+  "surface": "average error rate",
+  "type": "Concept",
+  "quote": "fixes the judge's average error rate",
+  "id": "average-error-rate",
+  "how": "new"
+ },
+ {
   "note": "protect-governance-rules-as-state-the-compactor-cannot-read",
   "kind": "evergreen",
   "surface": "compaction",
@@ -177999,7 +178152,7 @@
   "type": "Concept",
   "quote": "The anchor-versus-fresh split, not the detection score, is the instrument that tells a leaking checkpoint from a generalizing one.",
   "id": "anchor-versus-fresh-split",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "two-tier-rotation-not-the-detection-layer-keeps-a-private-benchmark-s-scores-honest",
@@ -178008,7 +178161,7 @@
   "type": "Concept",
   "quote": "The anchor-versus-fresh split, not the detection score, is the instrument that tells a leaking checkpoint from a generalizing one.",
   "id": "detection-score",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "two-tier-rotation-not-the-detection-layer-keeps-a-private-benchmark-s-scores-honest",
@@ -178044,7 +178197,7 @@
   "type": "Organization",
   "quote": "According to the AuraOne rotation source, every item gets tagged train, calibration, or held_out_eval before delivery",
   "id": "auraone",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "two-tier-rotation-not-the-detection-layer-keeps-a-private-benchmark-s-scores-honest",
@@ -178071,7 +178224,7 @@
   "type": "Method",
   "quote": "That segregation replaces the split-gap check when private-split data stays private",
   "id": "split-gap-check",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "two-versioned-baselines-refreshed-monthly-keep-the-nightly-replay-honest",

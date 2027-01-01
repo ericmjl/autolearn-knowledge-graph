@@ -1,0 +1,99 @@
+{
+ "note": "prompting-the-judge-to-reason-about-bias-closes-the-channels-error-rate-calibration",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "c804939df85abb73",
+ "extracted_at": "2027-01-01T10:11:40-05:00",
+ "prompt_tokens": 1442,
+ "completion_tokens": 4255,
+ "reasoning_tokens": 3620,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 82.2,
+ "completion_tokens_all": 4255,
+ "entities": [
+  {
+   "name": "calibration",
+   "type": "Concept",
+   "quote": "Calibration closes the average error rate with a labeled set and an interval; prompting closes the cue channels the calibration set never sees."
+  },
+  {
+   "name": "prompting",
+   "type": "Method",
+   "quote": "prompting closes the cue channels the calibration set never sees"
+  },
+  {
+   "name": "statistical calibration",
+   "type": "Concept",
+   "quote": "Statistical calibration estimates sensitivity and specificity from a human-labeled set"
+  },
+  {
+   "name": "human-labeled set",
+   "type": "Concept",
+   "quote": "Statistical calibration estimates sensitivity and specificity from a human-labeled set"
+  },
+  {
+   "name": "bias-aware prompting",
+   "type": "Method",
+   "quote": "bias-aware prompting alerts the judge to potential target biases before it scores"
+  },
+  {
+   "name": "self-debiasing",
+   "type": "Method",
+   "quote": "self-debiasing makes the judge critique the initial judgment afterward"
+  },
+  {
+   "name": "fine-tuned external critic",
+   "type": "Tool",
+   "quote": "A fine-tuned external critic does not generalize to those new types, degrading in 5 out of 9 cases, while prompting generalizes."
+  },
+  {
+   "name": "cue channels",
+   "type": "Concept",
+   "quote": "prompting closes the cue channels the calibration set never sees"
+  },
+  {
+   "name": "average error rate",
+   "type": "Concept",
+   "quote": "fixes the judge's average error rate"
+  }
+ ],
+ "relations": [
+  {
+   "source": "calibration",
+   "relation": "contrasts_with",
+   "target": "prompting",
+   "quote": "Calibration closes the average error rate with a labeled set and an interval; prompting closes the cue channels the calibration set never sees.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets calibration and prompting against each other."
+  },
+  {
+   "source": "statistical calibration",
+   "relation": "uses",
+   "target": "human-labeled set",
+   "quote": "Statistical calibration estimates sensitivity and specificity from a human-labeled set",
+   "verifier": "supported",
+   "verifier_reason": "Quote says statistical calibration estimates from a human-labeled set.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "fine-tuned external critic",
+   "relation": "contrasts_with",
+   "target": "prompting",
+   "quote": "A fine-tuned external critic does not generalize to those new types, degrading in 5 out of 9 cases, while prompting generalizes.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts critic's poor generalization with prompting's generalization."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

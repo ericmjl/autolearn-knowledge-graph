@@ -1,0 +1,38 @@
+{
+ "note": "prompting-the-judge-to-reason-about-bias-closes-the-channels-error-rate-calibration",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 947,
+ "completion_tokens": 350,
+ "reasoning_tokens": 227,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 5.4,
+ "completion_tokens_all": 350,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "calibration",
+   "relation": "contrasts_with",
+   "target": "prompting",
+   "verdict": "supported",
+   "reason": "Quote sets calibration and prompting against each other."
+  },
+  {
+   "id": 1,
+   "source": "statistical calibration",
+   "relation": "uses",
+   "target": "human-labeled set",
+   "verdict": "supported",
+   "reason": "Quote says statistical calibration estimates from a human-labeled set."
+  },
+  {
+   "id": 2,
+   "source": "fine-tuned external critic",
+   "relation": "contrasts_with",
+   "target": "prompting",
+   "verdict": "supported",
+   "reason": "Quote contrasts critic's poor generalization with prompting's generalization."
+  }
+ ]
+}
