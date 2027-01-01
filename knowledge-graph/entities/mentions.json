@@ -18024,7 +18024,7 @@
   "type": "Concept",
   "quote": "Chronic delegation of evaluative operations compounds a capacity deficit",
   "id": "chronic-delegation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "chronic-delegation-compounds-cognitive-debt-invisibly-until-unaided-performance-is",
@@ -18033,7 +18033,7 @@
   "type": "Concept",
   "quote": "Chronic delegation compounds cognitive debt invisibly until unaided performance is measured",
   "id": "cognitive-debt",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "chronic-delegation-compounds-cognitive-debt-invisibly-until-unaided-performance-is",
@@ -18042,7 +18042,7 @@
   "type": "Concept",
   "quote": "unaided performance is the only meter that catches it",
   "id": "unaided-performance",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "chronic-delegation-compounds-cognitive-debt-invisibly-until-unaided-performance-is",
@@ -18051,7 +18051,7 @@
   "type": "Concept",
   "quote": "Debt stays invisible under AI-assisted conditions",
   "id": "ai-assisted-conditions",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "chronic-delegation-compounds-cognitive-debt-invisibly-until-unaided-performance-is",
@@ -18060,7 +18060,7 @@
   "type": "Concept",
   "quote": "reduced retrieval practice weakens the pathways used to exercise the operation",
   "id": "reduced-retrieval-practice",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "chronic-delegation-compounds-cognitive-debt-invisibly-until-unaided-performance-is",
@@ -18069,7 +18069,7 @@
   "type": "Concept",
   "quote": "fluency-induced under-scrutiny lowers the threshold at which fluent output is accepted",
   "id": "fluency-induced-under-scrutiny",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "chronic-delegation-compounds-cognitive-debt-invisibly-until-unaided-performance-is",
@@ -18078,7 +18078,7 @@
   "type": "Concept",
   "quote": "illusory competence hides the loss so delegation continues",
   "id": "illusory-competence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "chronic-delegation-compounds-cognitive-debt-invisibly-until-unaided-performance-is",
@@ -18096,7 +18096,7 @@
   "type": "Method",
   "quote": "while the hint-giving tutor largely removed the deficit",
   "id": "hint-giving-tutor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "chronic-delegation-compounds-cognitive-debt-invisibly-until-unaided-performance-is",
@@ -18105,7 +18105,7 @@
   "type": "Method",
   "quote": "The hardest closest evidence is the field experiment",
   "id": "field-experiment",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "chronic-delegation-compounds-cognitive-debt-invisibly-until-unaided-performance-is",
@@ -18114,7 +18114,7 @@
   "type": "Paper",
   "quote": "Frontiers | Cognitive debt: a deskilling-based theoretical framework for the erosion of critical thinking under chronic generative AI use",
   "id": "cognitive-debt-a-deskilling-based-theoretical-framework",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "ci-retry-settings-gate-on-pass-k-not-on-reliability",
@@ -82122,7 +82122,7 @@
   "type": "Concept",
   "quote": "chronic delegation of higher-order reasoning operations to generative AI",
   "id": "generative-ai",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-frontiers-cognitive-debt-a-deskilling-based-theoretical-framework-for-the-erosion-of",
@@ -82131,7 +82131,7 @@
   "type": "Paper",
   "quote": "Kosmyna et al. (2025) found weakest neural connectivity in LLM-assisted writing",
   "id": "kosmyna-et-al.",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-frontiers-cognitive-debt-a-deskilling-based-theoretical-framework-for-the-erosion-of",
@@ -82140,7 +82140,7 @@
   "type": "Paper",
   "quote": "Gerlich (2025) found frequent use associated with lower critical-thinking scores mediated by offloading",
   "id": "gerlich",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-frontiers-cognitive-debt-a-deskilling-based-theoretical-framework-for-the-erosion-of",
@@ -82149,7 +82149,7 @@
   "type": "Paper",
   "quote": "Bastani et al. (2025) found unrestricted GPT-4 tutor users scored 17% lower on an unaided exam",
   "id": "bastani-et-al.",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-frontiers-cognitive-debt-a-deskilling-based-theoretical-framework-for-the-erosion-of",
@@ -82158,7 +82158,7 @@
   "type": "Metric",
   "quote": "weakest neural connectivity in LLM-assisted writing",
   "id": "neural-connectivity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-frontiers-cognitive-debt-a-deskilling-based-theoretical-framework-for-the-erosion-of",
@@ -82167,7 +82167,7 @@
   "type": "Metric",
   "quote": "lower critical-thinking scores mediated by offloading",
   "id": "critical-thinking-scores",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-frontiers-cognitive-debt-a-deskilling-based-theoretical-framework-for-the-erosion-of",
@@ -82185,7 +82185,7 @@
   "type": "Concept",
   "quote": "from deskilling theory, which is built for procedural industrial skill rather than evaluative reasoning",
   "id": "deskilling-theory",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
@@ -143982,6 +143982,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-why-your-llm-alerting-is-always-two-weeks-late-tianpan-co",
+  "kind": "source-note",
+  "surface": "LLM degradation",
+  "type": "Concept",
+  "quote": "The article argues that the 14-to-18-day detection lag for LLM degradation is an architectural choice, not a constant.",
+  "id": "llm-degradation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-why-your-llm-alerting-is-always-two-weeks-late-tianpan-co",
+  "kind": "source-note",
+  "surface": "semantic monitoring stack",
+  "type": "Concept",
+  "quote": "The fix is a semantic monitoring stack: token-length KL divergence, embedding-based semantic drift, schema conformance, user-repair rate, refusal-rate clustering, entity extraction accuracy per document type, and LLM-as-judge on sampled traffic",
+  "id": "semantic-monitoring-stack",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-why-your-llm-alerting-is-always-two-weeks-late-tianpan-co",
+  "kind": "source-note",
+  "surface": "token-length KL divergence",
+  "type": "Metric",
+  "quote": "The fix is a semantic monitoring stack: token-length KL divergence, embedding-based semantic drift, schema conformance, user-repair rate, refusal-rate clustering, entity extraction accuracy per document type, and LLM-as-judge on sampled traffic",
+  "id": "token-length-kl-divergence",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-why-your-llm-alerting-is-always-two-weeks-late-tianpan-co",
+  "kind": "source-note",
+  "surface": "embedding-based semantic drift",
+  "type": "Concept",
+  "quote": "**Embedding-based semantic drift catches same-words-different-meaning failures.**",
+  "id": "embedding-based-semantic-drift",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-why-your-llm-alerting-is-always-two-weeks-late-tianpan-co",
+  "kind": "source-note",
+  "surface": "user-repair rate",
+  "type": "Metric",
+  "quote": "**User-repair rate is the most honest signal.**",
+  "id": "user-repair-rate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-why-your-llm-alerting-is-always-two-weeks-late-tianpan-co",
+  "kind": "source-note",
+  "surface": "refusal-rate clustering",
+  "type": "Method",
+  "quote": "The fix is a semantic monitoring stack: token-length KL divergence, embedding-based semantic drift, schema conformance, user-repair rate, refusal-rate clustering, entity extraction accuracy per document type, and LLM-as-judge on sampled traffic",
+  "id": "refusal-rate-clustering",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-why-your-llm-alerting-is-always-two-weeks-late-tianpan-co",
+  "kind": "source-note",
+  "surface": "LLM-as-judge",
+  "type": "Method",
+  "quote": "**LLM-as-judge on sampled traffic catches degradation 5-8 days early.**",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-why-your-llm-alerting-is-always-two-weeks-late-tianpan-co",
+  "kind": "source-note",
+  "surface": "weighted multi-metric fusion",
+  "type": "Method",
+  "quote": "**Weighted multi-metric fusion beats single-metric alerting.**",
+  "id": "weighted-multi-metric-fusion",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-why-your-llm-alerting-is-always-two-weeks-late-tianpan-co",
+  "kind": "source-note",
+  "surface": "single-metric alerting",
+  "type": "Concept",
+  "quote": "**Weighted multi-metric fusion beats single-metric alerting.**",
+  "id": "single-metric-alerting",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-why-your-llm-alerting-is-always-two-weeks-late-tianpan-co",
+  "kind": "source-note",
+  "surface": "AUC",
+  "type": "Metric",
+  "quote": "teams report roughly 0.93 AUC for drift detection",
+  "id": "auroc",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-why-your-llm-alerting-is-always-two-weeks-late-tianpan-co",
+  "kind": "source-note",
+  "surface": "explicit thumbs-up/down feedback",
+  "type": "Concept",
+  "quote": "these implicit behavioral signals beat explicit thumbs-up/down feedback",
+  "id": "explicit-thumbs-up-down-feedback",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-why-your-llm-alerting-is-always-two-weeks-late-tianpan-co",
+  "kind": "source-note",
+  "surface": "PCA",
+  "type": "Method",
+  "quote": "apply PCA to 64 dimensions",
+  "id": "pca",
+  "how": "new"
+ },
+ {
   "note": "notes-on-why-your-llm-evaluators-are-miscalibrated-and-the-data-first-fix-tianpan-co",
   "kind": "source-note",
   "surface": "data-first workflow",
@@ -178108,6 +178216,87 @@
   "quote": "the length-or-language shift tell a team a slice stopped looking like production before the pass rate moves.",
   "id": "pass-rate",
   "how": "alias"
+ },
+ {
+  "note": "weighted-multi-metric-convergence-catches-silent-llm-degradation-days-before-complaints",
+  "kind": "evergreen",
+  "surface": "Silent LLM degradation",
+  "type": "Concept",
+  "quote": "Silent LLM degradation hides behind green dashboards: HTTP 200s, 180ms p50, $0.04 per request, while a model loses 23 points of task accuracy over 30 days",
+  "id": "silent-llm-degradation",
+  "how": "new"
+ },
+ {
+  "note": "weighted-multi-metric-convergence-catches-silent-llm-degradation-days-before-complaints",
+  "kind": "evergreen",
+  "surface": "weighted fusion",
+  "type": "Method",
+  "quote": "a weighted fusion of four signals (token KL 0.3, embedding 0.4, LLM-as-judge 0.2, refusal-rate change 0.1) reaches about 0.93 AUC",
+  "id": "weighted-fusion",
+  "how": "new"
+ },
+ {
+  "note": "weighted-multi-metric-convergence-catches-silent-llm-degradation-days-before-complaints",
+  "kind": "evergreen",
+  "surface": "LLM-as-judge",
+  "type": "Method",
+  "quote": "a weighted fusion of four signals (token KL 0.3, embedding 0.4, LLM-as-judge 0.2, refusal-rate change 0.1) reaches about 0.93 AUC",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "weighted-multi-metric-convergence-catches-silent-llm-degradation-days-before-complaints",
+  "kind": "evergreen",
+  "surface": "token length distribution drift",
+  "type": "Metric",
+  "quote": "In the TianPan alerting source, token length distribution drift (rolling 7-day baseline, 25-token bins, KL divergence over 0.15) fires about 11 days before complaints",
+  "id": "token-length-distribution-drift",
+  "how": "new"
+ },
+ {
+  "note": "weighted-multi-metric-convergence-catches-silent-llm-degradation-days-before-complaints",
+  "kind": "evergreen",
+  "surface": "KL divergence",
+  "type": "Metric",
+  "quote": "In the TianPan alerting source, token length distribution drift (rolling 7-day baseline, 25-token bins, KL divergence over 0.15) fires about 11 days before complaints",
+  "id": "kl-divergence",
+  "how": "alias"
+ },
+ {
+  "note": "weighted-multi-metric-convergence-catches-silent-llm-degradation-days-before-complaints",
+  "kind": "evergreen",
+  "surface": "AUC",
+  "type": "Metric",
+  "quote": "a weighted fusion of four signals (token KL 0.3, embedding 0.4, LLM-as-judge 0.2, refusal-rate change 0.1) reaches about 0.93 AUC",
+  "id": "auroc",
+  "how": "alias"
+ },
+ {
+  "note": "weighted-multi-metric-convergence-catches-silent-llm-degradation-days-before-complaints",
+  "kind": "evergreen",
+  "surface": "task accuracy",
+  "type": "Metric",
+  "quote": "Silent LLM degradation hides behind green dashboards: HTTP 200s, 180ms p50, $0.04 per request, while a model loses 23 points of task accuracy over 30 days",
+  "id": "task-accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "weighted-multi-metric-convergence-catches-silent-llm-degradation-days-before-complaints",
+  "kind": "evergreen",
+  "surface": "refusal-rate change",
+  "type": "Metric",
+  "quote": "a weighted fusion of four signals (token KL 0.3, embedding 0.4, LLM-as-judge 0.2, refusal-rate change 0.1) reaches about 0.93 AUC",
+  "id": "refusal-rate-change",
+  "how": "new"
+ },
+ {
+  "note": "weighted-multi-metric-convergence-catches-silent-llm-degradation-days-before-complaints",
+  "kind": "evergreen",
+  "surface": "TianPan alerting source",
+  "type": "Tool",
+  "quote": "In the TianPan alerting source, token length distribution drift (rolling 7-day baseline, 25-token bins, KL divergence over 0.15) fires about 11 days before complaints",
+  "id": "tianpan-alerting-source",
+  "how": "new"
  },
  {
   "note": "well-crafted-tool-interfaces-rival-model-choice",

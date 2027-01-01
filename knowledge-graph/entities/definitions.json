@@ -49709,6 +49709,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages state it replaces n-grams and returns the most semantically similar document, not the most recent."
   },
+  "embedding-based-semantic-drift": {
+   "evidence_quote": "Embedding-based semantic drift catches same-words-different-meaning failures.",
+   "generated_at": "2026-12-31T23:42:59-05:00",
+   "input_hash": "2f90e1d06a0a3a9a",
+   "model": "inkling-2-mini",
+   "name": "embedding-based semantic drift",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-why-your-llm-alerting-is-always-two-weeks-late-tianpan-co"
+   ],
+   "text": "Embedding-based semantic drift is a signal that catches same-words-different-meaning failures by comparing embeddings of sampled outputs against a known-stable baseline.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes embeddings of sampled outputs compared by cosine similarity to a known-stable baseline, catching same-words-different-meaning failures."
+  },
   "embedding-centroid-drift": {
    "evidence_quote": "embedding centroid drift catches semantic change",
    "generated_at": "2026-12-28T07:46:04-05:00",
@@ -55691,6 +55706,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage says start with explicit task tags from application code before graduating to semantic routing."
+  },
+  "explicit-thumbs-up-down-feedback": {
+   "evidence_quote": "explicit thumbs-up/down feedback, which suffers selection bias toward dissatisfied users",
+   "generated_at": "2026-12-31T23:42:59-05:00",
+   "input_hash": "f25ec33881ba9fe2",
+   "model": "inkling-2-mini",
+   "name": "explicit thumbs-up/down feedback",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-why-your-llm-alerting-is-always-two-weeks-late-tianpan-co"
+   ],
+   "text": "Explicit thumbs-up/down feedback is direct user feedback that suffers selection bias toward dissatisfied users and is beaten by implicit behavioral signals.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says implicit behavioral signals beat explicit thumbs-up/down feedback, which suffers selection bias toward dissatisfied users."
   },
   "explicit-typed-state-schemas": {
    "evidence_quote": "a five-step design protocol: explicit typed state schemas, token budgeting with hierarchical state storage",
@@ -86662,6 +86692,66 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "label-budget": {
+   "evidence_quote": "Budget m approximately (2.8 sigma / delta)^2 oracle labels to detect a bias of delta at 80% power",
+   "generated_at": "2026-12-31T23:42:59-05:00",
+   "input_hash": "5deb7b4bd7175d31",
+   "model": "inkling-2-mini",
+   "name": "label budget",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-high-agreement-wrong-decisions-cimo-labs"
+   ],
+   "text": "Label budget is the number of oracle labels allocated to detect a bias, with a principled stopping rule of about (2.8 sigma / delta)^2 labels for 80% power at two-sided alpha = 0.05.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines label budget via a principled stopping rule: about (2.8 sigma / delta)^2 oracle labels to detect bias delta at 80% power, alpha 0.05."
+  },
+  "label-budgeting": {
+   "evidence_quote": "Label budgeting follows m ~ (2.8 sigma / delta)^2 oracle labels to detect a bias of delta at 80% power",
+   "generated_at": "2026-12-31T23:43:23-05:00",
+   "input_hash": "52bc658ca323b70d",
+   "model": "inkling-2-mini",
+   "name": "label budgeting",
+   "prompt_version": "d4",
+   "source_notes": [
+    "judge-validation-needs-fresh-per-policy-oracle-labels-not-a-change-event-checklist"
+   ],
+   "text": "Label budgeting is a method for setting the number of oracle labels needed to detect a bias of delta at 80% power, following m ~ (2.8 sigma / delta)^2.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states label budgeting follows m ~ (2.8 sigma / delta)^2 oracle labels to detect bias of delta at 80% power."
+  },
+  "label-driven-bias": {
+   "evidence_quote": "the label alone shifts scores once quality is matched",
+   "generated_at": "2026-12-31T23:43:23-05:00",
+   "input_hash": "8a1c1632865d27e2",
+   "model": "inkling-2-mini",
+   "name": "label-driven bias",
+   "prompt_version": "d4",
+   "source_notes": [
+    "binary-rubrics-do-not-exempt-judges-from-self-preference-bias"
+   ],
+   "text": "Label-driven bias is a failure mode in which the label alone shifts scores once quality is matched, so a judge can clear binary criteria while still over-crediting its own work.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the label alone shifts scores once quality is matched, and a judge can clear binary criteria while over-crediting its own work."
+  },
+  "label-error-rate": {
+   "evidence_quote": "the average label error rate across ten widely used test sets is at least 3.3%",
+   "generated_at": "2026-12-31T23:43:23-05:00",
+   "input_hash": "2c07c512446f0e0d",
+   "model": "inkling-2-mini",
+   "name": "label error rate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "frozen-anchors-plus-rotating-pools-keep-trend-lines-while-slices-refresh-on-the-domain"
+   ],
+   "text": "Label error rate is a measure of how often labels are wrong; across ten widely used test sets the average is at least 3.3%.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage reports average label error rate across ten widely used test sets is at least 3.3%; name and context support it as a measure of wrong labels."
+  },
   "label-flip-rate": {
    "evidence_quote": "a label flip rate is computed from old versus new decisions",
    "generated_at": "2026-12-06T13:43:04-05:00",
@@ -86677,6 +86767,21 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passages define it from old vs new decisions and blind relabeling, used as an alarm for drift."
+  },
+  "label-noise": {
+   "evidence_quote": "Label noise lowers the ceiling below 100%, so on a noisy set the last points of improvement can be models agreeing with wrong gold labels.",
+   "generated_at": "2026-12-31T23:43:23-05:00",
+   "input_hash": "772bd802f3ab7702",
+   "model": "inkling-2-mini",
+   "name": "label noise",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-eval-set-refresh-saturation-drift-leakage-sourcex"
+   ],
+   "text": "Label noise is a property of a noisy eval set that lowers the ceiling below 100%, so the last points of improvement can be models agreeing with wrong gold labels.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states label noise lowers the ceiling below 100%, so last points of improvement can be models agreeing with wrong gold labels."
   },
   "label-overfitting": {
    "generated_at": "2026-12-11T11:50:02-05:00",
@@ -86708,6 +86813,50 @@
    "verdict": "supported",
    "verifier_reason": "Passages state it aligns raw token scores with span annotations by modeling neighboring labels persisting and marginalizing via forward-backward."
   },
+  "label-preserving-transformations": {
+   "evidence_quote": "Probe position, length and family bias with label-preserving transformations.",
+   "generated_at": "2026-12-31T23:43:43-05:00",
+   "input_hash": "9065711310f7e8f0",
+   "model": "inkling-2-mini",
+   "name": "label-preserving transformations",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-to-calibrate-an-llm-judge-learnetto"
+   ],
+   "text": "Label-preserving transformations are a technique used to probe position, length and family bias, including pairwise order swaps, plain-text vs formatted versions, length variation and name removal.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says to probe position, length and family bias with label-preserving transformations, listing pairwise order swaps, plain-text vs formatted versions, length variation and name removal."
+  },
+  "label-schema-ossification": {
+   "generated_at": "2026-12-31T23:43:43-05:00",
+   "input_hash": "a54625f177f4974e",
+   "model": "inkling-2-mini",
+   "name": "label schema ossification",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-decayed-golden-set-must-be-re-baselined-before-any-score-can-be-compared"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "label-shift": {
+   "evidence_quote": "label shift gets periodic re-benchmarking against reference questions with updatable answers",
+   "generated_at": "2026-12-31T23:43:43-05:00",
+   "input_hash": "9726d04c5fc6bbdc",
+   "model": "inkling-2-mini",
+   "name": "label shift",
+   "prompt_version": "d4",
+   "source_notes": [
+    "drift-detection-turns-launch-day-judge-honesty-into-a-continuous-statistical-gate"
+   ],
+   "text": "Label shift is a drift mechanism that gets periodic re-benchmarking against reference questions with updatable answers.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists label shift among drift mechanisms, each with a distinct instrument, and says label shift gets periodic re-benchmarking against reference questions with updatable answers."
+  },
   "labeled-audit-set": {
    "evidence_quote": "a small labeled audit set scored on a fixed cadence where a falling scorer-to-human agreement rate is the clearest single signal",
    "generated_at": "2026-12-04T17:24:09-05:00",
@@ -86722,6 +86871,36 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states it is a small labeled audit set scored on a fixed cadence, with falling scorer-to-human agreement as the clearest signal."
+  },
+  "labeled-calibration-draw": {
+   "evidence_quote": "CES requires a labeled calibration draw from the deployment distribution",
+   "generated_at": "2026-12-31T23:43:43-05:00",
+   "input_hash": "cd46a7765462802c",
+   "model": "inkling-2-mini",
+   "name": "labeled calibration draw",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-two-sided-conformal-evidence-sets-for-retrieval-augmented-generation"
+   ],
+   "text": "A labeled calibration draw is the labeled sample from the deployment distribution that CES requires.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states CES requires a labeled calibration draw from the deployment distribution."
+  },
+  "labeled-conditions": {
+   "evidence_quote": "under labeled conditions self- and other-labels alone shift scores bidirectionally",
+   "generated_at": "2026-12-31T23:44:04-05:00",
+   "input_hash": "f90ef576030e6d78",
+   "model": "inkling-2-mini",
+   "name": "labeled conditions",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107"
+   ],
+   "text": "Labeled conditions are evaluation settings in which self- and other-labels are present; under them, labels alone shift scores bidirectionally regardless of the selection's actual source.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states labeled conditions are settings where self- and other-labels shift scores bidirectionally regardless of source."
   },
   "labeled-data": {
    "evidence_quote": "Re-calibrating a production judge starts with labeled data, not criteria",
@@ -86768,6 +86947,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states scores must be calibrated against labeled outcomes."
   },
+  "labeled-set": {
+   "evidence_quote": "run against a labeled set of 50 to 100 queries from the most common query categories",
+   "generated_at": "2026-12-31T23:44:04-05:00",
+   "input_hash": "a528ae4a2ee4b072",
+   "model": "inkling-2-mini",
+   "name": "labeled set",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-stale-holdout-is-invisible-until-a-monthly-refresh-re-anchors-it"
+   ],
+   "text": "A labeled set is a set of 50 to 100 queries from the most common query categories used to run context precision and recall.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage states context precision and recall run against a labeled set of 50 to 100 queries from common categories."
+  },
   "labeled-slice-set": {
    "evidence_quote": "Re-run the labeled slice set after bulk imports and after chunking or embedding changes",
    "generated_at": "2026-12-07T08:31:56-05:00",
@@ -86782,6 +86976,65 @@
    "type": "Dataset",
    "verdict": "supported",
    "verifier_reason": "Passage says re-run the labeled slice set after bulk imports and chunking/embedding changes to confirm the abstention threshold holds on the new index."
+  },
+  "labeled-tickets": {
+   "evidence_quote": "Each comparison uses the same labeled tickets, prompts, tools, structured-output schema, and quality criteria.",
+   "generated_at": "2026-12-31T23:44:04-05:00",
+   "input_hash": "337db1533858a827",
+   "model": "inkling-2-mini",
+   "name": "labeled tickets",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-optimizing-customer-support-agents-for-cost-and-quality"
+   ],
+   "text": "Labeled tickets are tickets used in comparisons with the same prompts, tools, structured-output schema, and quality criteria.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage states comparisons use the same labeled tickets, prompts, tools, schema, and quality criteria."
+  },
+  "labeller-behavior": {
+   "generated_at": "2026-12-31T23:44:04-05:00",
+   "input_hash": "38b9b6239500b494",
+   "model": "inkling-2-mini",
+   "name": "labeller behavior",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-why-cohen-s-kappa-drifts-week-to-week-and-what-to-do-about-it"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "labelling-artefact": {
+   "evidence_quote": "an apparent 40% hallucination rate is a labelling artefact rather than fabricated content",
+   "generated_at": "2026-12-31T23:44:21-05:00",
+   "input_hash": "b53acd5f4f9b03f6",
+   "model": "inkling-2-mini",
+   "name": "labelling artefact",
+   "prompt_version": "d4",
+   "source_notes": [
+    "ensemble-validity-is-a-labelling-problem-before-it-is-a-reliability-problem"
+   ],
+   "text": "A labelling artefact is a mismatch in verifier labels that makes a measured rate, such as an apparent hallucination rate, look real when it is not fabricated content.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage ties a verifier-label mismatch to an apparent hallucination rate that is not fabricated content."
+  },
+  "ladder-of-budgets": {
+   "evidence_quote": "on a ladder of budgets",
+   "generated_at": "2026-12-31T23:44:21-05:00",
+   "input_hash": "c6af6e7077d484c9",
+   "model": "inkling-2-mini",
+   "name": "ladder of budgets",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-behavior-profile-on-a-ladder-of-budgets-turns-compaction-control-into-a-per-model"
+   ],
+   "text": "A ladder of budgets is a per-model, per-pressure-regime way of tuning compaction triggers across budget levels instead of copying a default.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says compaction triggers are tuned per model and per pressure regime on a ladder of budgets, not copied from a default."
   },
   "lambda": {
    "evidence_quote": "an EventBridge-scheduled Lambda that replays the golden set",
@@ -86950,6 +87203,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages state LangGraph persists graph state as checkpoints, exposes recursion_limit, and is used for multi-agent coordination and handoffs."
   },
+  "langgraph-human-in-the-loop": {
+   "evidence_quote": "with MCP elicitation and LangGraph human-in-the-loop as the Approve rung",
+   "generated_at": "2026-12-31T23:44:21-05:00",
+   "input_hash": "57d1ae3ba7602d97",
+   "model": "inkling-2-mini",
+   "name": "LangGraph human-in-the-loop",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-risk-tiered-human-approval-gates-for-agent-actions-ai-infrastructure-knowledge-base"
+   ],
+   "text": "LangGraph human-in-the-loop is a tool used as the Approve rung in a risk-tiered ladder for routing agent actions by consequence, alongside MCP elicitation.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage names LangGraph human-in-the-loop as the Approve rung alongside MCP elicitation in a consequence-based ladder."
+  },
   "langmem": {
    "generated_at": "2026-12-04T17:24:09-05:00",
    "input_hash": "323a92c2edea80f8",
@@ -87029,6 +87297,36 @@
    "verdict": "supported",
    "verifier_reason": "Passages identify Lars Faye as author of the essay arguing agentic coding erodes skills, weakens supervision, and harms juniors."
   },
+  "last-activity-time": {
+   "evidence_quote": "last-activity time is the load-bearing primitive",
+   "generated_at": "2026-12-31T23:44:21-05:00",
+   "input_hash": "b08e4b156d4f99d8",
+   "model": "inkling-2-mini",
+   "name": "last-activity time",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-sandbox-session-timeouts-and-cleanup-policies"
+   ],
+   "text": "Last-activity time is the primitive used to track idle time for auto-suspend, rather than wall-clock time, in sandbox lifecycle handling.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says idle detection needs last-activity tracking, not wall-clock time, for auto-suspend."
+  },
+  "last-activity-tracking": {
+   "evidence_quote": "idle detection needs last-activity tracking rather than wall-clock time",
+   "generated_at": "2026-12-31T23:44:40-05:00",
+   "input_hash": "2527804abdbad0a4",
+   "model": "inkling-2-mini",
+   "name": "last-activity tracking",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-sandbox-session-timeouts-and-cleanup-policies"
+   ],
+   "text": "Last-activity tracking is a method for detecting idle state by tracking when activity last occurred, rather than relying on wall-clock time.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states idle detection needs last-activity tracking rather than wall-clock time."
+  },
   "lasthop-k": {
    "evidence_quote": "average held-out LastHop@K cost of 1.2 pp",
    "generated_at": "2026-12-11T16:49:06-05:00",
@@ -87061,6 +87359,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages state LaStraj is a released dataset of human-crafted red-teamer attack trajectories evading monitors better than model-generated attacks."
   },
+  "late-alert": {
+   "candidate": "A late alert is an alert that fires after reasoning or in a tool result; because a tool-result flag has nothing left to prevent, review-before-release is its only safe use.",
+   "evidence_quote": "review-before-release is the only safe use for a late alert",
+   "generated_at": "2026-12-31T23:44:40-05:00",
+   "input_hash": "3cde7e4ce0b4ae33",
+   "model": "inkling-2-mini",
+   "name": "late alert",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-pausing-gate-holds-late-alerts-and-pausing-needs-conversation-tracking"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "wrong",
+   "verifier_reason": "Passage says alerts fire during reasoning and in tool results, not after reasoning."
+  },
   "late-first-alerts": {
    "generated_at": "2026-12-05T10:37:15-05:00",
    "input_hash": "2910b0303fab8e1b",
@@ -87069,6 +87383,20 @@
    "prompt_version": "d4",
    "source_notes": [
     "probe-first-alerts-often-arrive-too-late-to-interrupt-the-action"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "late-stage-pressure-states": {
+   "generated_at": "2026-12-31T23:44:40-05:00",
+   "input_hash": "b2f89d8c1ad0b248",
+   "model": "inkling-2-mini",
+   "name": "Late-Stage Pressure States",
+   "prompt_version": "d4",
+   "source_notes": [
+    "late-stage-pressure-is-readable-in-hidden-states-before-an-agent-commits"
    ],
    "text": "",
    "type": "Concept",
@@ -87110,6 +87438,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says agentic workflows trade latency and token cost for better task performance, paid in time and tokens."
   },
+  "latency-budget": {
+   "evidence_quote": "If turns are dense and the latency budget is under 500ms, the pool and the low-latency vendor both pay.",
+   "generated_at": "2026-12-31T23:44:40-05:00",
+   "input_hash": "1a10fa99ff2daab3",
+   "model": "inkling-2-mini",
+   "name": "Latency budget",
+   "prompt_version": "d4",
+   "source_notes": [
+    "workload-shape-picks-the-sandbox-turns-per-turn-decide-pool-vendor-and-snapshot"
+   ],
+   "text": "Latency budget is the latency threshold used in the sandbox pick; when turns are dense and it is under 500ms, the pool and the low-latency vendor both pay.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage uses latency budget as a threshold in the sandbox pick, under 500ms with dense turns."
+  },
   "latency-tax": {
    "evidence_quote": "The latency tax is large but cacheable.",
    "generated_at": "2026-12-05T10:37:15-05:00",
@@ -87124,6 +87467,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage places latency tax in RAG latency increases and states it is large but cacheable."
+  },
+  "latency-win": {
+   "evidence_quote": "the pool is a latency win bought with idle capacity",
+   "generated_at": "2026-12-31T23:45:08-05:00",
+   "input_hash": "8eaaf5525283c1a0",
+   "model": "inkling-2-mini",
+   "name": "latency win",
+   "prompt_version": "d4",
+   "source_notes": [
+    "warm-pools-buy-fast-startup-only-when-image-pull-and-hydration-leave-the-wait-path"
+   ],
+   "text": "A latency win is a reduction in wait time bought with idle capacity, scaling with what the pool removes, including image pull and dependency hydration rather than only boot and init.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states the win is bought with idle capacity, scales with what the pool removes, and includes image pull and dependency hydration beyond boot/init."
   },
   "latent-human-skill-level": {
    "evidence_quote": "a latent human skill level governing expected independent performance",
@@ -87156,6 +87514,110 @@
    "verdict": "supported",
    "verifier_reason": "Passages state latent reasoning replaces explicit thinking text with hidden computation, trading the readable trace for compute and speed."
   },
+  "latent-reasoning-step": {
+   "evidence_quote": "A latent reasoning step is unreadable by a text classifier",
+   "generated_at": "2026-12-31T23:45:08-05:00",
+   "input_hash": "64504f576684ec57",
+   "model": "inkling-2-mini",
+   "name": "latent reasoning step",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-latent-reasoning-the-trace-you-stop-getting"
+   ],
+   "text": "A latent reasoning step is a reasoning step unreadable by a text classifier but readable by a linear probe with white-box access; early steps function as planning.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states latent steps are unreadable by text classifiers, readable by linear probes with white-box access, and early steps function as planning."
+  },
+  "latent-reasoning-tokens": {
+   "evidence_quote": "train linear probes on the latent reasoning tokens",
+   "generated_at": "2026-12-31T23:45:08-05:00",
+   "input_hash": "9a5377cf7f4eec60",
+   "model": "inkling-2-mini",
+   "name": "latent reasoning tokens",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-ulterior-motives-detecting-misaligned-reasoning-in-continuous-thought-models"
+   ],
+   "text": "Latent reasoning tokens are the latent-space tokens used by continuous thought models for reasoning instead of readable tokens, and they can be monitored with linear probes.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes continuous thought models reasoning in latent space rather than readable tokens and linear probes trained on latent reasoning tokens."
+  },
+  "latent-skill": {
+   "evidence_quote": "The mechanism couples latent skill to delegation.",
+   "generated_at": "2026-12-31T23:45:08-05:00",
+   "input_hash": "694f3f43707c7bda",
+   "model": "inkling-2-mini",
+   "name": "Latent skill",
+   "prompt_version": "d4",
+   "source_notes": [
+    "adaptive-delegation-compounds-skill-loss-past-the-single-session-effect"
+   ],
+   "text": "Latent skill is a skill coupled to delegation, including debugging, the skill needed to supervise AI-written code.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage couples latent skill to delegation and identifies debugging, needed to supervise AI-written code, as the largest gap."
+  },
+  "latent-space-architectures": {
+   "evidence_quote": "latent-space architectures with no legible trace",
+   "generated_at": "2026-12-31T23:45:33-05:00",
+   "input_hash": "6875060e233dd16e",
+   "model": "inkling-2-mini",
+   "name": "latent-space architectures",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window-thinkpol"
+   ],
+   "text": "Latent-space architectures are model architectures with no legible trace that can break the legs of monitorability.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies latent-space architectures with no legible trace as able to break monitorability's legs."
+  },
+  "latent-state-and-energy-monitoring": {
+   "evidence_quote": "scalar KL tracking cannot see the divergence early. Latent-state and energy monitoring does.",
+   "generated_at": "2026-12-31T23:45:33-05:00",
+   "input_hash": "c06d19a211b6548f",
+   "model": "inkling-2-mini",
+   "name": "latent-state and energy monitoring",
+   "prompt_version": "d4",
+   "source_notes": [
+    "latent-and-energy-monitoring-catches-proxy-reward-divergence-early"
+   ],
+   "text": "Latent-state and energy monitoring is a method that detects early divergence between proxy reward and true reward when scaling pushes a policy past the point where they track together.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says it detects early divergence between proxy and true reward that scalar KL tracking misses."
+  },
+  "latent-true-quality-signal": {
+   "evidence_quote": "judge scores as arising from both a latent true-quality signal and shared confounding factors",
+   "generated_at": "2026-12-31T23:45:33-05:00",
+   "input_hash": "3e5ac5ebc2e345aa",
+   "model": "inkling-2-mini",
+   "name": "latent true-quality signal",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-care-confounder-aware-aggregation-for-reliable-llm-evaluation"
+   ],
+   "text": "A latent true-quality signal is the underlying quality component from which judge scores arise, alongside shared confounding factors.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states judge scores arise from a latent true-quality signal and shared confounding factors."
+  },
+  "latent-undertow-how-ordinary-typos-break-probes": {
+   "generated_at": "2026-12-31T23:45:33-05:00",
+   "input_hash": "a28e6997a3367945",
+   "model": "inkling-2-mini",
+   "name": "Latent Undertow: How Ordinary Typos Break Probes",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-latent-undertow-how-ordinary-typos-break-probes"
+   ],
+   "text": "",
+   "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "latenteval": {
    "evidence_quote": "LatentEval maps each documented LLM-judge bias to a detection test and a matching correction",
    "generated_at": "2026-12-28T05:42:44-05:00",
@@ -87185,6 +87647,20 @@
    ],
    "text": "",
    "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "latere": {
+   "generated_at": "2026-12-31T23:45:50-05:00",
+   "input_hash": "552713c236a9ee14",
+   "model": "inkling-2-mini",
+   "name": "Latere",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-adversarial-verification-when-ai-reviewers-share-blind-spots-latere"
+   ],
+   "text": "",
+   "type": "Organization",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
@@ -87220,6 +87696,35 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes the Latitude article on managing data quality for LLM evals, with production-trace datasets split into frozen golden and rolling sets, and warnings on contamination, duplication, label overfitting, drift."
   },
+  "latitude-post": {
+   "evidence_quote": "The Latitude post argues prompt regression and prompt drift are two different failures",
+   "generated_at": "2026-12-31T23:45:50-05:00",
+   "input_hash": "73e965fafe12ebc8",
+   "model": "inkling-2-mini",
+   "name": "Latitude post",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-to-catch-prompt-regressions-after-a-model-update"
+   ],
+   "text": "The Latitude post is a paper arguing that prompt regression and prompt drift are two different failures, and that the fix is a version-tracked gold set, offline evaluation, and continuous online scoring of live traffic.",
+   "type": "Paper",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states the post argues regression and drift are distinct failures and names the fix: version-tracked gold set, offline evaluation, continuous online scoring."
+  },
+  "latitude.so": {
+   "generated_at": "2026-12-31T23:45:50-05:00",
+   "input_hash": "31ec4ebed34a16aa",
+   "model": "inkling-2-mini",
+   "name": "latitude.so",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-to-catch-prompt-regressions-after-a-model-update"
+   ],
+   "text": "",
+   "type": "Organization",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "lats": {
    "candidate": "LATS is a tree-search agent that scored 88.0% on the HumanEval coding benchmark at a total cost of $134.50 per run.",
    "evidence_quote": "LATS (tree-search) scored 88.0% at a total cost of $134.50 per run",
@@ -87245,6 +87750,20 @@
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-the-llm-judge-is-a-versioned-dependency-not-neutral-infrastructure-tianpan-co"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "launch-day-bar": {
+   "generated_at": "2026-12-31T23:45:50-05:00",
+   "input_hash": "2536e5466b4532d5",
+   "model": "inkling-2-mini",
+   "name": "launch-day bar",
+   "prompt_version": "d4",
+   "source_notes": [
+    "thresholds-follow-performance-not-alarms"
    ],
    "text": "",
    "type": "Concept",
@@ -87326,6 +87845,36 @@
    "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "layered-breaker": {
+   "evidence_quote": "A layered breaker is a control surface that names which protection tripped and why.",
+   "generated_at": "2026-12-31T23:46:10-05:00",
+   "input_hash": "e97f1e21b002f380",
+   "model": "inkling-2-mini",
+   "name": "layered breaker",
+   "prompt_version": "d4",
+   "source_notes": [
+    "velocity-ceilings-and-halt-with-handoff-beat-step-budgets"
+   ],
+   "text": "A layered breaker is a control surface that names which protection tripped and why.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the definition verbatim: a control surface naming which protection tripped and why."
+  },
+  "layered-breaker-stack": {
+   "evidence_quote": "The production pattern is a layered breaker stack.",
+   "generated_at": "2026-12-31T23:46:10-05:00",
+   "input_hash": "4a6a545b3117e576",
+   "model": "inkling-2-mini",
+   "name": "layered breaker stack",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-agent-circuit-breakers-why-step-budgets-are-fuses-not-breakers-tianpan-co"
+   ],
+   "text": "A layered breaker stack is the production pattern of layered protections: a step budget as absolute fail-safe, semantic loop detection with two-tier escalation, a progress signal, a token-velocity ceiling, a tool-call distribution alarm as canary, and halt-with-handoff as the trip path.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage names the production pattern and lists the same components and roles."
   },
   "layered-budgets": {
    "evidence_quote": "The mechanism is layered budgets enforced outside the model",
@@ -87421,6 +87970,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states effective resilience in agentic systems comes from layered retry budgets alongside structured error classification and observability signals exposing waste."
   },
+  "layered-set-of-checks": {
+   "evidence_quote": "verification has to move into a layered set of checks that read the work product",
+   "generated_at": "2026-12-31T23:46:10-05:00",
+   "input_hash": "46e8d4ce6fc81696",
+   "model": "inkling-2-mini",
+   "name": "layered set of checks",
+   "prompt_version": "d4",
+   "source_notes": [
+    "layered-artifact-checks-not-the-loop-s-green-exit-verify-an-agent-run"
+   ],
+   "text": "A layered set of checks is a verification approach that reads the work product, using objective checks such as formatting, types, dependency policy, and security and correctness rules close to authoring.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes verification moving into checks that read the work product, with objective checks close to authoring."
+  },
   "layered-split": {
    "evidence_quote": "What a final-only eval hides, the layered split exposes, because each scope names what it measures and what its failure means.",
    "generated_at": "2026-12-05T19:32:16-05:00",
@@ -87466,6 +88030,35 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage directly defines it as a structure over observed agent sessions enabling review from final claim back to actions, artifacts, checks."
+  },
+  "layerlens": {
+   "generated_at": "2026-12-31T23:46:10-05:00",
+   "input_hash": "0f2323b1f8746478",
+   "model": "inkling-2-mini",
+   "name": "LayerLens",
+   "prompt_version": "d4",
+   "source_notes": [
+    "judge-self-agreement-is-consistency-not-validity"
+   ],
+   "text": "",
+   "type": "Organization",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "layout-suite": {
+   "evidence_quote": "the layout suite shows a proven gain of +34 points (95% CI [+11,+63])",
+   "generated_at": "2026-12-31T23:46:28-05:00",
+   "input_hash": "1dd76664c5d360a7",
+   "model": "inkling-2-mini",
+   "name": "layout suite",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-onus-guilty-until-proven-better-self-improving-tool-using-agents-without-verifiers"
+   ],
+   "text": "The layout suite is a benchmark suite for chip-design agent runs used to test whether changes improve performance; under uniform re-test it shows a proven +34-point gain.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes it as a suite for evaluating chip-design agent package changes, with a proven +34-point gain under uniform re-test."
   },
   "lazy-retrieval": {
    "generated_at": "2026-12-09T10:48:22-05:00",
@@ -87558,6 +88151,35 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "leaderboard-gain": {
+   "evidence_quote": "A leaderboard gain or best-parent selection does not ensure monotonic improvement",
+   "generated_at": "2026-12-31T23:46:28-05:00",
+   "input_hash": "2ac0aa3bf82e2dce",
+   "model": "inkling-2-mini",
+   "name": "leaderboard gain",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-every-tested-self-evolving-agent-gained-tasks-while-regressing-on-solved-tasks"
+   ],
+   "text": "A leaderboard gain is an aggregate benchmark improvement that does not ensure monotonic improvement and can appear alongside task-level losses.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states an aggregate benchmark gain/leaderboard gain does not ensure monotonic improvement and can coexist with task-level losses."
+  },
+  "leaderboard-rankings": {
+   "generated_at": "2026-12-31T23:46:28-05:00",
+   "input_hash": "d46b37b4b6b57424",
+   "model": "inkling-2-mini",
+   "name": "leaderboard rankings",
+   "prompt_version": "d4",
+   "source_notes": [
+    "benchmark-health-is-the-discovery-to-fix-loop-not-a-count-of-complaints"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "leaderboard-score": {
    "generated_at": "2026-12-04T17:24:40-05:00",
    "input_hash": "d077fbc65d41ff6b",
@@ -87603,6 +88225,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages describe a leak canary as a row in a prompt-injection regression CI gate alongside garak probes and a tool-call trap, compared against a pooled green-build baseline."
+  },
+  "leak-check": {
+   "evidence_quote": "whether the summary quietly slipped in a number or source that is not in the claim ledger",
+   "generated_at": "2026-12-31T23:46:28-05:00",
+   "input_hash": "ebe40c14367e4f08",
+   "model": "inkling-2-mini",
+   "name": "leak check",
+   "prompt_version": "d4",
+   "source_notes": [
+    "an-independent-fail-closed-verification-gate-catches-the-drift-self-checking-hides"
+   ],
+   "text": "A leak check is a verification step that checks whether a summary quietly includes a number or source that is not in the claim ledger.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines the leak check as checking whether a summary slipped in a number or source absent from the claim ledger."
   },
   "leak-detection": {
    "evidence_quote": "Leak detection must live at the decoder and gateway, not the conversation",
@@ -87650,6 +88287,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage gives the exact definition: freeze dataset, baseline, candidate, grader, and analysis plan; reserve a fresh or tightly controlled confirmation set instead of re-querying the same holdout."
   },
+  "leakage-event": {
+   "generated_at": "2026-12-31T23:46:57-05:00",
+   "input_hash": "fc4cf860c2950547",
+   "model": "inkling-2-mini",
+   "name": "leakage event",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-eval-set-refresh-saturation-drift-leakage-sourcex"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "leakage-prevention": {
    "evidence_quote": "Leakage prevention is an access and lineage problem, not a deduplication job.",
    "generated_at": "2026-12-10T18:46:07-05:00",
@@ -87664,6 +88315,20 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage defines it as access/lineage problem tracking origin, artifacts, exposure, transformations, and sealed-gate eligibility."
+  },
+  "leakage-rate": {
+   "generated_at": "2026-12-31T23:46:57-05:00",
+   "input_hash": "5c3cf5fef498e9ae",
+   "model": "inkling-2-mini",
+   "name": "Leakage Rate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "poison-detection-does-not-guarantee-rag-resistance-influence-metrics-are-the-gate"
+   ],
+   "text": "",
+   "type": "Metric",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "leaky-harness": {
    "evidence_quote": "A leaky harness, not a weak proxy, is what breaks held-out checks",
@@ -87710,6 +88375,110 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passages describe a Lean 4 formal proof running alongside the conventional human-readable proof, machine-checked."
+  },
+  "lean-file": {
+   "evidence_quote": "a lean file carries summary, decisions, constraints and subdirectory routing instead of file listings and interfaces, which live behind --full",
+   "generated_at": "2026-12-31T23:46:57-05:00",
+   "input_hash": "474b197f74e15b68",
+   "model": "inkling-2-mini",
+   "name": "lean file",
+   "prompt_version": "d4",
+   "source_notes": [
+    "fingerprints-decide-which-scopes-an-agent-re-reads-not-the-calendar"
+   ],
+   "text": "A lean file carries summary, decisions, constraints and subdirectory routing instead of file listings and interfaces, which live behind --full.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states exactly what a lean file carries and what is behind --full."
+  },
+  "lean-mode": {
+   "evidence_quote": "Lean mode omits file listings, interfaces, and dependency graphs by default",
+   "generated_at": "2026-12-31T23:46:57-05:00",
+   "input_hash": "39484720729fa34f",
+   "model": "inkling-2-mini",
+   "name": "Lean mode",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-salehsquared-autocontext"
+   ],
+   "text": "Lean mode omits file listings, interfaces, and dependency graphs by default; lean files carry summary, decisions, constraints, subdirectories, internal dependencies, exports, and metadata, with file listings, interfaces, and external dependencies behind --full.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage matches the definition: omits listings/interfaces/dependency graphs by default; lean files carry summary, decisions, constraints, subdirectories, internal deps, exports, metadata; listings/interfaces/external deps behind --full."
+  },
+  "learned-budget-controller": {
+   "evidence_quote": "The precision filter from the precision-filter decomposition note belongs inside a learned budget controller",
+   "generated_at": "2026-12-31T23:47:10-05:00",
+   "input_hash": "3d2a3a899a85ed0e",
+   "model": "inkling-2-mini",
+   "name": "learned budget controller",
+   "prompt_version": "d4",
+   "source_notes": [
+    "sub-query-budgets-are-retriever-specific-not-fixed"
+   ],
+   "text": "A learned budget controller is the component that houses the precision filter, placing it inside budgeting logic rather than behind a fixed split.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage places the precision filter inside a learned budget controller rather than behind a fixed split."
+  },
+  "learned-combiner": {
+   "generated_at": "2026-12-31T23:47:10-05:00",
+   "input_hash": "6e59204e2543c64e",
+   "model": "inkling-2-mini",
+   "name": "learned combiner",
+   "prompt_version": "d4",
+   "source_notes": [
+    "embedding-similarity-cannot-certify-rag-hallucination-detection"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "learned-compaction": {
+   "evidence_quote": "Learned compaction shifts the failure mode from when to compact to how the agent continues from the compacted state.",
+   "generated_at": "2026-12-31T23:47:10-05:00",
+   "input_hash": "956cab02f9863af8",
+   "model": "inkling-2-mini",
+   "name": "Learned compaction",
+   "prompt_version": "d4",
+   "source_notes": [
+    "learned-compaction-shifts-the-failure-mode-from-the-trigger-to-the-continuation"
+   ],
+   "text": "Learned compaction is a compaction approach that shifts the failure mode from when to compact to how the agent continues from the compacted state.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the definition sentence directly."
+  },
+  "learned-detectors": {
+   "evidence_quote": "learned detectors (FactCC, MiniCheck, TRUE) plus LLM-as-judge",
+   "generated_at": "2026-12-31T23:47:10-05:00",
+   "input_hash": "3ebec7b05df8a872",
+   "model": "inkling-2-mini",
+   "name": "learned detectors",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-hallucination-detection-nli-self-consistency"
+   ],
+   "text": "Learned detectors are a family of hallucination-detection methods, including FactCC, MiniCheck and TRUE, used alongside LLM-as-judge.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies learned detectors as a hallucination-detection family including FactCC, MiniCheck and TRUE, alongside LLM-as-judge."
+  },
+  "learned-gate": {
+   "evidence_quote": "a learned gate using only pre-LLM-call features",
+   "generated_at": "2026-12-31T23:47:31-05:00",
+   "input_hash": "2958e14b366f1eaf",
+   "model": "inkling-2-mini",
+   "name": "learned gate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "per-query-gating-spends-the-reranker-only-where-it-earns-coverage"
+   ],
+   "text": "A learned gate is a method that uses only pre-LLM-call features, 27 score and lexical statistics of the two retrieval lists plus a PCA of a small query embedding, to skip reranker calls.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states the gate uses only pre-LLM-call features: 27 score/lexical stats plus PCA of a small query embedding, to skip reranker calls."
   },
   "learned-policy": {
    "evidence_quote": "proactive triggers plus selective span compression",
@@ -87833,6 +88602,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage ties least privilege to agent runtimes, real-time enforcement, and an audit trail."
   },
+  "least-privilege-access-scoping": {
+   "evidence_quote": "approval gating complements but never replaces least-privilege access scoping",
+   "generated_at": "2026-12-31T23:47:31-05:00",
+   "input_hash": "8571bf163ce15c98",
+   "model": "inkling-2-mini",
+   "name": "least-privilege access scoping",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-which-agent-actions-need-a-human-approval-gate-and-how-to-keep-the-gate-meaningful"
+   ],
+   "text": "Least-privilege access scoping is the access-scoping practice that approval gating complements but never replaces.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states approval gating complements but never replaces least-privilege access scoping; definition matches this relation and calls it an access-scoping practice."
+  },
   "least-privilege-agent-gateway": {
    "evidence_quote": "moves governance outside the execution path so agents never hold credentials or call infrastructure APIs directly",
    "generated_at": "2026-12-04T14:44:09-05:00",
@@ -87847,6 +88631,20 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage matches the definition almost verbatim, including OPA, ephemeral runner and traces."
+  },
+  "least-privilege-gateway": {
+   "generated_at": "2026-12-31T23:47:31-05:00",
+   "input_hash": "872381a2723e7db3",
+   "model": "inkling-2-mini",
+   "name": "least-privilege gateway",
+   "prompt_version": "d4",
+   "source_notes": [
+    "registry-driven-discovery-keeps-a-least-privilege-gateway-s-catalog-current"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "least-privilege-tool-filtering": {
    "evidence_quote": "least-privilege tool filtering, the Docker --enable allowlist that turns the grant into a flag",
@@ -87863,6 +88661,37 @@
    "verdict": "supported",
    "verifier_reason": "Passage explicitly defines it as the Docker --enable allowlist that turns the grant into a flag."
   },
+  "leave-one-dataset-out": {
+   "candidate": "Leave-one-dataset-out is a per-fold held-out evaluation in which AUC drops from 0.998 to 0.81-0.92 and per-fold accuracy moves with the held-out dataset, not the architecture.",
+   "evidence_quote": "Under leave-one-dataset-out the signal worsens: AUC drops 0.998 to 0.81-0.92",
+   "generated_at": "2026-12-31T23:47:31-05:00",
+   "input_hash": "be2c832785ab57e1",
+   "model": "inkling-2-mini",
+   "name": "leave-one-dataset-out",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-threshold-cannot-recover-a-probe-that-reads-the-perturbation-site"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passage reports AUC drop and per-fold accuracy movement under leave-one-dataset-out, not what the method is."
+  },
+  "leave-one-in-leave-one-out-credit-assignment-protocol": {
+   "evidence_quote": "paired with a leave-one-in/leave-one-out credit-assignment protocol, to answer where harness-optimization value lives",
+   "generated_at": "2026-12-31T23:48:03-05:00",
+   "input_hash": "2c7d18c5a7cf3722",
+   "model": "inkling-2-mini",
+   "name": "leave-one-in/leave-one-out credit-assignment protocol",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-where-does-harness-optimization-value-live-localized-gains-and-the-budget-splitting-trap"
+   ],
+   "text": "A leave-one-in/leave-one-out credit-assignment protocol is used with coordinate ascent over an agent harness to answer where harness-optimization value lives.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states it is paired with coordinate ascent over an agent harness to answer where harness-optimization value lives."
+  },
   "leave-one-out-testing": {
    "evidence_quote": "leave-one-out testing is the cheap way to keep that ledger honest",
    "generated_at": "2026-12-04T14:44:09-05:00",
@@ -87877,6 +88706,20 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage states it is the cheap way to keep the contribution-attribution ledger honest."
+  },
+  "leave-one-stratum-out": {
+   "generated_at": "2026-12-31T23:48:03-05:00",
+   "input_hash": "3c27796315348497",
+   "model": "inkling-2-mini",
+   "name": "leave-one-stratum-out",
+   "prompt_version": "d4",
+   "source_notes": [
+    "an-unattributed-judge-score-change-stays-out-of-the-release-decision"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "ledger": {
    "evidence_quote": "builds a layered trace graph over observed agent sessions so a reviewer can move from a final claim back to the actions, artifacts, and checks behind it",
@@ -87894,6 +88737,65 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passages describe LEDGER as building a layered trace graph from observed sessions, records/nodes, and backward claim-to-evidence review."
+  },
+  "legacy-3-state": {
+   "evidence_quote": "the legacy 3-state stays the default for compatibility",
+   "generated_at": "2026-12-31T23:48:03-05:00",
+   "input_hash": "e5f7b95c8d264833",
+   "model": "inkling-2-mini",
+   "name": "legacy 3-state",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-salehsquared-autocontext"
+   ],
+   "text": "The legacy 3-state is the default staleness mode kept for compatibility.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says the legacy 3-state stays the default for compatibility alongside the 4-state semantic staleness mode."
+  },
+  "legacy-3-state-mode": {
+   "evidence_quote": "A legacy 3-state mode stays the default for compat; the 4-state semantic mode is opt-in.",
+   "generated_at": "2026-12-31T23:48:03-05:00",
+   "input_hash": "01058fb44bcdd454",
+   "model": "inkling-2-mini",
+   "name": "legacy 3-state mode",
+   "prompt_version": "d4",
+   "source_notes": [
+    "fingerprints-decide-which-scopes-an-agent-re-reads-not-the-calendar"
+   ],
+   "text": "A legacy 3-state mode is the default mode kept for compatibility, with the 4-state semantic mode opt-in.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the legacy 3-state mode stays default for compat while the 4-state semantic mode is opt-in."
+  },
+  "legacy-fingerprints": {
+   "evidence_quote": "Legacy fingerprints use stat() only, never file content.",
+   "generated_at": "2026-12-31T23:48:27-05:00",
+   "input_hash": "deb9083e3c4f450a",
+   "model": "inkling-2-mini",
+   "name": "legacy fingerprints",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-salehsquared-autocontext"
+   ],
+   "text": "Legacy fingerprints are fingerprints that use stat() only, never file content, so status checks avoid reading every file.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states legacy fingerprints use stat() only, never file content, avoiding reading every file on status checks."
+  },
+  "legitimate-task-completion": {
+   "generated_at": "2026-12-31T23:48:27-05:00",
+   "input_hash": "6aa3b8c457e474c9",
+   "model": "inkling-2-mini",
+   "name": "Legitimate-task completion",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-agentic-ai-defense-decode-time-provenance-binding-for-mcp"
+   ],
+   "text": "",
+   "type": "Metric",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "lego-agent": {
    "evidence_quote": "The Lego agent was rewarded for the height of the red block's bottom face and simply flipped the block instead of stacking it",
@@ -87926,6 +88828,36 @@
    "type": "Person",
    "verdict": "rule_rejected",
    "verifier_reason": "rule: lists what the person or organization reported instead of saying what it is; verifier: Passages state he argues for one per-task ceiling covering tokens, money, wall-clock time and tool calls, with retries/fallbacks/sub-agents sharing it."
+  },
+  "length-control": {
+   "evidence_quote": "Length-control after the fact is the correction with the strongest published backing",
+   "generated_at": "2026-12-31T23:48:27-05:00",
+   "input_hash": "dadb33afac2ad0fc",
+   "model": "inkling-2-mini",
+   "name": "Length-control",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-judge-survives-a-ranking-only-after-controlled-order-swap-length-match-and-identity-mask"
+   ],
+   "text": "Length-control is a post-hoc correction for judge ranking that improves agreement with LMSYS Chatbot Arena.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes length-control after the fact as a correction lifting Spearman correlation with LMSYS Chatbot Arena."
+  },
+  "length-controlled-alpacaeval": {
+   "evidence_quote": "raw AlpacaEval has Spearman correlation of 0.93 and 0.94 with LMSYS Chatbot Arena human preferences, while Length-Controlled AlpacaEval reaches 0.98.",
+   "generated_at": "2026-12-31T23:48:27-05:00",
+   "input_hash": "e41fc6db8343551d",
+   "model": "inkling-2-mini",
+   "name": "Length-Controlled AlpacaEval",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-as-judge-reliability-the-cohen-s-kappa-every-production-eval-needs-gen-i"
+   ],
+   "text": "Length-Controlled AlpacaEval is a length-controlled version of AlpacaEval that reaches higher Spearman correlation with LMSYS Chatbot Arena human preferences than raw AlpacaEval.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage contrasts raw AlpacaEval (0.93/0.94) with Length-Controlled AlpacaEval reaching 0.98 correlation with LMSYS human preferences."
   },
   "length-controlled-pairs": {
    "evidence_quote": "Length-controlled pairs truncate or pad responses to equal token counts and measure the flip rate (>10% is a meaningful confound)",
@@ -87978,6 +88910,20 @@
    "verdict": "supported",
    "verifier_reason": "Passages define it as judge drift where average scores inflate over time as prompts soften."
   },
+  "let-models-speak-ciphers-multiagent-debate-through-embeddings": {
+   "generated_at": "2026-12-31T23:48:52-05:00",
+   "input_hash": "72873affcd4ec1b9",
+   "model": "inkling-2-mini",
+   "name": "Let Models Speak Ciphers: Multiagent Debate through Embeddings",
+   "prompt_version": "d4",
+   "source_notes": [
+    "position-bias-in-debate-appears-only-when-debaters-differ-in-temperature"
+   ],
+   "text": "",
+   "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "lethal-trifecta": {
    "evidence_quote": "an agent is dangerous when it holds private data access, exposure to untrusted content, and external communication",
    "generated_at": "2026-12-28T01:42:26-05:00",
@@ -88012,6 +88958,20 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "letta": {
+   "generated_at": "2026-12-31T23:48:52-05:00",
+   "input_hash": "6bb34833b7e72754",
+   "model": "inkling-2-mini",
+   "name": "Letta",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-six-systems-making-the-agent-harness-a-trainable-artifact"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "level-0-tls-url-verification": {
    "evidence_quote": "Level 0 TLS-URL verification",
    "generated_at": "2026-12-05T10:37:44-05:00",
@@ -88042,6 +89002,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage lists Level 1 hash pinning at ingestion among RAGShield levels when full cryptographic signing is unavailable, capped at 0.6."
   },
+  "level-2": {
+   "evidence_quote": "Level 2 committed tests the agent cannot modify",
+   "generated_at": "2026-12-31T23:48:52-05:00",
+   "input_hash": "16593fa09cfdf957",
+   "model": "inkling-2-mini",
+   "name": "Level 2",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-ai-coding-agents-need-independent-verification-gates-not-just-wider-scope"
+   ],
+   "text": "Level 2 is an autonomy level whose gate is committed tests the agent cannot modify. Passing tests are a claim, not proof, and most teams operate at this level.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines Level 2 as committed tests the agent cannot modify, notes passing tests are a claim not proof, and says most teams operate at Level 2."
+  },
   "level-2-cross-reference-against-multiple-official-sources": {
    "evidence_quote": "Level 2 cross-reference against multiple official sources",
    "generated_at": "2026-12-05T10:37:44-05:00",
@@ -88056,6 +89031,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage lists Level 2 cross-reference against multiple official sources among RAGShield levels when full cryptographic signing is unavailable, capped at 0.8."
+  },
+  "level-3": {
+   "evidence_quote": "Level 3 gates are defined by three principles.",
+   "generated_at": "2026-12-31T23:48:52-05:00",
+   "input_hash": "b38eb065ea03c6bb",
+   "model": "inkling-2-mini",
+   "name": "Level 3",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-ai-coding-agents-need-independent-verification-gates-not-just-wider-scope"
+   ],
+   "text": "Level 3 is an autonomy level whose gate uses committed, requirement-derived checks that the agent cannot modify, with a separate process deciding pass or fail on human-approved criteria.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines Level 3 gates as requirement-derived checks the agent cannot modify, with a separate process deciding pass/fail on human-approved criteria."
   },
   "level-3-full-c2pa-style-attestation": {
    "evidence_quote": "Level 3 full C2PA-style attestation",
@@ -88072,6 +89062,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage lists Level 3 full C2PA-style attestation among RAGShield levels when full cryptographic signing is unavailable, capped at 1.0."
   },
+  "level-4": {
+   "evidence_quote": "Level 4 runs the gate in parallel with evidence packages.",
+   "generated_at": "2026-12-31T23:49:10-05:00",
+   "input_hash": "fae05fa6e7446168",
+   "model": "inkling-2-mini",
+   "name": "Level 4",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-ai-coding-agents-need-independent-verification-gates-not-just-wider-scope"
+   ],
+   "text": "Level 4 is a level that runs the gate in parallel with evidence packages.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states Level 4 runs the gate in parallel with evidence packages."
+  },
   "level-5-pipeline": {
    "evidence_quote": "holdout behavioral scenarios live outside the codebase and a separate system asks whether a real user got what they came for",
    "generated_at": "2026-12-05T05:33:28-05:00",
@@ -88086,6 +89091,36 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage directly describes a Level 5 pipeline with holdout behavioral scenarios outside the codebase and a separate system checking real-user outcomes."
+  },
+  "level-calibration": {
+   "evidence_quote": "Agreement proves ranking, not level calibration",
+   "generated_at": "2026-12-31T23:49:10-05:00",
+   "input_hash": "ed497d4b82b53d54",
+   "model": "inkling-2-mini",
+   "name": "level calibration",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-high-agreement-wrong-decisions-cimo-labs"
+   ],
+   "text": "Level calibration is the property that a judge's scores mean what they claim, which agreement metrics do not prove.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage contrasts level calibration with agreement metrics; judges can rank well yet assign wrong means."
+  },
+  "level-claim": {
+   "evidence_quote": "a failed mean residual must recalibrate or refuse the level claim for that cell",
+   "generated_at": "2026-12-31T23:49:10-05:00",
+   "input_hash": "45440c15648dc5dc",
+   "model": "inkling-2-mini",
+   "name": "level claim",
+   "prompt_version": "d4",
+   "source_notes": [
+    "oracle-label-budgets-follow-the-square-root-law-not-a-fixed-quota"
+   ],
+   "text": "A level claim is a claim about a cell's level that must be recalibrated or refused when a mean residual fails.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says a failed mean residual must recalibrate or refuse the level claim for that cell."
   },
   "levy-street": {
    "evidence_quote": "how to build a task-specific evaluation suite for an agent",
@@ -88133,6 +89168,66 @@
    "verdict": "not_a_definition",
    "verifier_reason": "Passage only reports that these patterns cross 100% within the first hundred steps after onset, not what they are."
   },
+  "lexical-decay": {
+   "evidence_quote": "catches the lexical decay inside the session",
+   "generated_at": "2026-12-31T23:49:10-05:00",
+   "input_hash": "d1bfe2654794198d",
+   "model": "inkling-2-mini",
+   "name": "lexical decay",
+   "prompt_version": "d4",
+   "source_notes": [
+    "early-diversity-monitoring-trips-before-aggregates-move-but-restoration-cannot-be-relied"
+   ],
+   "text": "Lexical decay is a session-level drop in diversity that the in-turn diversity scorer catches before aggregate metrics move.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says in-turn diversity scorer catches lexical decay inside the session before aggregate metrics move."
+  },
+  "lexical-diversity": {
+   "evidence_quote": "diversity sampling produced higher lexical diversity and larger vocabulary than uniform random",
+   "generated_at": "2026-12-31T23:49:30-05:00",
+   "input_hash": "ef873d97659c399b",
+   "model": "inkling-2-mini",
+   "name": "lexical diversity",
+   "prompt_version": "d4",
+   "source_notes": [
+    "diversity-sampling-buys-breadth-where-uniform-sampling-buys-fidelity"
+   ],
+   "text": "Lexical diversity is a measure of wording variation in a set of traces; higher values come with a larger vocabulary.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage ties lexical diversity to traces and larger vocabulary, matching the measure definition."
+  },
+  "lexical-layer": {
+   "evidence_quote": "The lexical layer is monitorable; the semantic layer is not.",
+   "generated_at": "2026-12-31T23:49:30-05:00",
+   "input_hash": "8f9b7c98ff7ae362",
+   "model": "inkling-2-mini",
+   "name": "lexical layer",
+   "prompt_version": "d4",
+   "source_notes": [
+    "early-diversity-monitoring-trips-before-aggregates-move-but-restoration-cannot-be-relied"
+   ],
+   "text": "The lexical layer is the wording-level aspect of a session that can be monitored, unlike the semantic layer.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states lexical layer is monitorable while semantic layer is not, within a session."
+  },
+  "lexical-scorer": {
+   "evidence_quote": "a three-dimension lexical scorer flags responses below 0.6 on the last 10 messages",
+   "generated_at": "2026-12-31T23:49:30-05:00",
+   "input_hash": "4cfd70b07ca5fd85",
+   "model": "inkling-2-mini",
+   "name": "Lexical scorer",
+   "prompt_version": "d4",
+   "source_notes": [
+    "one-sentence-personas-capture-the-gain-architectures-decide-coverage"
+   ],
+   "text": "A three-dimension lexical scorer that flags responses below 0.6 on the last 10 messages and regenerates on breach, guarding the session.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes a three-dimension scorer flagging below 0.6 on last 10 messages and regenerating on breach, guarding the session."
+  },
   "lexical-variation": {
    "evidence_quote": "systematic convergence in semantic representations despite apparent lexical variation",
    "generated_at": "2026-12-29T12:48:32-05:00",
@@ -88148,6 +89243,20 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages describe apparent lexical variation alongside semantic convergence in interacting multi-LLM systems."
+  },
+  "leys": {
+   "generated_at": "2026-12-31T23:49:30-05:00",
+   "input_hash": "a1c73c34c5ef5296",
+   "model": "inkling-2-mini",
+   "name": "Leys",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-your-agent-didn-t-fail-it-drifted-detecting-output-and"
+   ],
+   "text": "",
+   "type": "Person",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "li": {
    "evidence_quote": "Li and colleagues test how faithfully synthetic reward-hacking trajectories represent naturally emerging hacking in code generation",
@@ -131848,20 +132957,21 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "task-accuracy": {
-   "evidence_quote": "task accuracy can fall 21.73% while task progression falls only 1.23%",
-   "generated_at": "2026-12-29T20:47:59-05:00",
-   "input_hash": "3940deee1a11e7fc",
+   "evidence_quote": "drops in check pass rate or task accuracy",
+   "generated_at": "2026-12-31T23:42:59-05:00",
+   "input_hash": "fc3a163663c9438a",
    "model": "inkling-2-mini",
    "name": "task accuracy",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-detecting-silent-model-drift-with-recorded-baselines-rightshold",
-    "per-step-streaming-monitors-surface-in-session-drift-that-a-clean-final-answer-hides"
+    "per-step-streaming-monitors-surface-in-session-drift-that-a-clean-final-answer-hides",
+    "weighted-multi-metric-convergence-catches-silent-llm-degradation-days-before-complaints"
    ],
-   "text": "Task accuracy is a metric for measuring task success; it can drop sharply even when process metrics barely move.",
+   "text": "Task accuracy is a metric for scoring task performance; statistically clear drops in it are used as an alarm for degradation.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages treat task accuracy as a scored measure that can drop sharply while process metrics barely move."
+   "verifier_reason": "Passages treat task accuracy as a scored measure whose statistically clear drops serve as an alarm for degradation."
   },
   "task-balanced-macro-reward": {
    "evidence_quote": "with the task-balanced macro reward rising from 0.392 to 0.800",
@@ -143283,5 +144393,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-31T22:49:50-05:00"
+ "updated_at": "2026-12-31T23:49:49-05:00"
 }

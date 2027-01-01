@@ -1,0 +1,124 @@
+{
+ "note": "weighted-multi-metric-convergence-catches-silent-llm-degradation-days-before-complaints",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "807fac7116eba6c5",
+ "extracted_at": "2026-12-31T23:07:26-05:00",
+ "prompt_tokens": 1523,
+ "completion_tokens": 4418,
+ "reasoning_tokens": 3206,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 82.3,
+ "completion_tokens_all": 4418,
+ "entities": [
+  {
+   "name": "Silent LLM degradation",
+   "type": "Concept",
+   "quote": "Silent LLM degradation hides behind green dashboards: HTTP 200s, 180ms p50, $0.04 per request, while a model loses 23 points of task accuracy over 30 days"
+  },
+  {
+   "name": "weighted fusion",
+   "type": "Method",
+   "quote": "a weighted fusion of four signals (token KL 0.3, embedding 0.4, LLM-as-judge 0.2, refusal-rate change 0.1) reaches about 0.93 AUC"
+  },
+  {
+   "name": "LLM-as-judge",
+   "type": "Method",
+   "quote": "a weighted fusion of four signals (token KL 0.3, embedding 0.4, LLM-as-judge 0.2, refusal-rate change 0.1) reaches about 0.93 AUC"
+  },
+  {
+   "name": "token length distribution drift",
+   "type": "Metric",
+   "quote": "In the TianPan alerting source, token length distribution drift (rolling 7-day baseline, 25-token bins, KL divergence over 0.15) fires about 11 days before complaints"
+  },
+  {
+   "name": "KL divergence",
+   "type": "Metric",
+   "quote": "In the TianPan alerting source, token length distribution drift (rolling 7-day baseline, 25-token bins, KL divergence over 0.15) fires about 11 days before complaints"
+  },
+  {
+   "name": "AUC",
+   "type": "Metric",
+   "quote": "a weighted fusion of four signals (token KL 0.3, embedding 0.4, LLM-as-judge 0.2, refusal-rate change 0.1) reaches about 0.93 AUC"
+  },
+  {
+   "name": "task accuracy",
+   "type": "Metric",
+   "quote": "Silent LLM degradation hides behind green dashboards: HTTP 200s, 180ms p50, $0.04 per request, while a model loses 23 points of task accuracy over 30 days"
+  },
+  {
+   "name": "refusal-rate change",
+   "type": "Metric",
+   "quote": "a weighted fusion of four signals (token KL 0.3, embedding 0.4, LLM-as-judge 0.2, refusal-rate change 0.1) reaches about 0.93 AUC"
+  },
+  {
+   "name": "TianPan alerting source",
+   "type": "Tool",
+   "quote": "In the TianPan alerting source, token length distribution drift (rolling 7-day baseline, 25-token bins, KL divergence over 0.15) fires about 11 days before complaints"
+  }
+ ],
+ "relations": [
+  {
+   "source": "weighted fusion",
+   "relation": "measured_by",
+   "target": "AUC",
+   "quote": "a weighted fusion of four signals (token KL 0.3, embedding 0.4, LLM-as-judge 0.2, refusal-rate change 0.1) reaches about 0.93 AUC",
+   "verifier": "supported",
+   "verifier_reason": "Quote says weighted fusion reaches about 0.93 AUC."
+  },
+  {
+   "source": "LLM-as-judge",
+   "relation": "part_of",
+   "target": "weighted fusion",
+   "quote": "a weighted fusion of four signals (token KL 0.3, embedding 0.4, LLM-as-judge 0.2, refusal-rate change 0.1) reaches about 0.93 AUC",
+   "verifier": "supported",
+   "verifier_reason": "LLM-as-judge is listed as one of four fusion signals."
+  },
+  {
+   "source": "token length distribution drift",
+   "relation": "measured_by",
+   "target": "KL divergence",
+   "quote": "In the TianPan alerting source, token length distribution drift (rolling 7-day baseline, 25-token bins, KL divergence over 0.15) fires about 11 days before complaints",
+   "verifier": "supported",
+   "verifier_reason": "Drift is defined using KL divergence over 0.15."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "weighted fusion",
+   "relation": "uses",
+   "target": "refusal-rate change",
+   "quote": "a weighted fusion of four signals (token KL 0.3, embedding 0.4, LLM-as-judge 0.2, refusal-rate change 0.1) reaches about 0.93 AUC",
+   "verifier": "supported",
+   "verifier_reason": "Refusal-rate change is explicitly included among fusion signals.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "TianPan alerting source",
+   "relation": "uses",
+   "target": "token length distribution drift",
+   "quote": "In the TianPan alerting source, token length distribution drift (rolling 7-day baseline, 25-token bins, KL divergence over 0.15) fires about 11 days before complaints",
+   "verifier": "supported",
+   "verifier_reason": "Token length distribution drift is described as firing within TianPan alerting source.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "Silent LLM degradation",
+   "relation": "measured_by",
+   "target": "task accuracy",
+   "quote": "Silent LLM degradation hides behind green dashboards: HTTP 200s, 180ms p50, $0.04 per request, while a model loses 23 points of task accuracy over 30 days",
+   "verifier": "co_mention",
+   "verifier_reason": "Task accuracy is mentioned as a loss, not as the measurement of degradation."
+  }
+ ]
+}

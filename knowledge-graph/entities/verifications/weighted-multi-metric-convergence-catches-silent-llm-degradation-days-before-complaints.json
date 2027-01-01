@@ -1,0 +1,62 @@
+{
+ "note": "weighted-multi-metric-convergence-catches-silent-llm-degradation-days-before-complaints",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1204,
+ "completion_tokens": 1240,
+ "reasoning_tokens": 999,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 27.9,
+ "completion_tokens_all": 1240,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "weighted fusion",
+   "relation": "measured_by",
+   "target": "AUC",
+   "verdict": "supported",
+   "reason": "Quote says weighted fusion reaches about 0.93 AUC."
+  },
+  {
+   "id": 1,
+   "source": "LLM-as-judge",
+   "relation": "part_of",
+   "target": "weighted fusion",
+   "verdict": "supported",
+   "reason": "LLM-as-judge is listed as one of four fusion signals."
+  },
+  {
+   "id": 2,
+   "source": "weighted fusion",
+   "relation": "uses",
+   "target": "refusal-rate change",
+   "verdict": "supported",
+   "reason": "Refusal-rate change is explicitly included among fusion signals."
+  },
+  {
+   "id": 3,
+   "source": "TianPan alerting source",
+   "relation": "uses",
+   "target": "token length distribution drift",
+   "verdict": "supported",
+   "reason": "Token length distribution drift is described as firing within TianPan alerting source."
+  },
+  {
+   "id": 4,
+   "source": "token length distribution drift",
+   "relation": "measured_by",
+   "target": "KL divergence",
+   "verdict": "supported",
+   "reason": "Drift is defined using KL divergence over 0.15."
+  },
+  {
+   "id": 5,
+   "source": "Silent LLM degradation",
+   "relation": "measured_by",
+   "target": "task accuracy",
+   "verdict": "co_mention",
+   "reason": "Task accuracy is mentioned as a loss, not as the measurement of degradation."
+  }
+ ]
+}

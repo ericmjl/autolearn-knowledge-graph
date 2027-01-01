@@ -71527,6 +71527,96 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "llm-degradation": {
+   "name": "LLM degradation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "semantic-monitoring-stack": {
+   "name": "semantic monitoring stack",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "token-length-kl-divergence": {
+   "name": "token-length KL divergence",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "embedding-based-semantic-drift": {
+   "name": "embedding-based semantic drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "user-repair-rate": {
+   "name": "user-repair rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "refusal-rate-clustering": {
+   "name": "refusal-rate clustering",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "weighted-multi-metric-fusion": {
+   "name": "weighted multi-metric fusion",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "single-metric-alerting": {
+   "name": "single-metric alerting",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "explicit-thumbs-up-down-feedback": {
+   "name": "explicit thumbs-up/down feedback",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pca": {
+   "name": "PCA",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "silent-llm-degradation": {
+   "name": "Silent LLM degradation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "weighted-fusion": {
+   "name": "weighted fusion",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "token-length-distribution-drift": {
+   "name": "token length distribution drift",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "refusal-rate-change": {
+   "name": "refusal-rate change",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tianpan-alerting-source": {
+   "name": "TianPan alerting source",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -111952,6 +112042,66 @@
    "string": 0.75,
    "cosine": 0.785,
    "note": "notes-on-frontiers-cognitive-debt-a-deskilling-based-theoretical-framework-for-the-erosion-of",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "LLM degradation",
+   "b": "Silent degradation",
+   "b_id": "silent-degradation",
+   "string": 0.788,
+   "cosine": 0.72,
+   "note": "notes-on-why-your-llm-alerting-is-always-two-weeks-late-tianpan-co",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "semantic monitoring stack",
+   "b": "monitoring stack",
+   "b_id": "monitoring-stack",
+   "string": 0.78,
+   "cosine": 0.859,
+   "note": "notes-on-why-your-llm-alerting-is-always-two-weeks-late-tianpan-co",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "single-metric alerting",
+   "b": "multi-metric alerting",
+   "b_id": "multi-metric-alerting",
+   "string": 0.791,
+   "cosine": 0.903,
+   "note": "notes-on-why-your-llm-alerting-is-always-two-weeks-late-tianpan-co",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Silent LLM degradation",
+   "b": "Silent degradation",
+   "b_id": "silent-degradation",
+   "string": 0.9,
+   "cosine": 0.819,
+   "note": "weighted-multi-metric-convergence-catches-silent-llm-degradation-days-before-complaints",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "weighted fusion",
+   "b": "weighted baseline",
+   "b_id": "weighted-baseline",
+   "string": 0.75,
+   "cosine": 0.795,
+   "note": "weighted-multi-metric-convergence-catches-silent-llm-degradation-days-before-complaints",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "refusal-rate change",
+   "b": "refusal rate",
+   "b_id": "refusal-rate",
+   "string": 0.774,
+   "cosine": 0.906,
+   "note": "weighted-multi-metric-convergence-catches-silent-llm-degradation-days-before-complaints",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

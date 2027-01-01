@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-why-your-llm-alerting-is-always-two-weeks-late-tianpan-co",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1245,
+ "completion_tokens": 917,
+ "reasoning_tokens": 683,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.9,
+ "completion_tokens_all": 917,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "semantic monitoring stack",
+   "relation": "uses",
+   "target": "token-length KL divergence",
+   "verdict": "supported",
+   "reason": "Quote lists token-length KL divergence as part of the stack."
+  },
+  {
+   "id": 1,
+   "source": "semantic monitoring stack",
+   "relation": "uses",
+   "target": "embedding-based semantic drift",
+   "verdict": "supported",
+   "reason": "Quote lists embedding-based semantic drift as part of the stack."
+  },
+  {
+   "id": 2,
+   "source": "weighted multi-metric fusion",
+   "relation": "improves_on",
+   "target": "single-metric alerting",
+   "verdict": "supported",
+   "reason": "Quote explicitly says weighted fusion beats single-metric alerting."
+  },
+  {
+   "id": 3,
+   "source": "weighted multi-metric fusion",
+   "relation": "measured_by",
+   "target": "AUC",
+   "verdict": "supported",
+   "reason": "Quote reports roughly 0.93 AUC for drift detection."
+  },
+  {
+   "id": 4,
+   "source": "user-repair rate",
+   "relation": "contrasts_with",
+   "target": "explicit thumbs-up/down feedback",
+   "verdict": "supported",
+   "reason": "Quote contrasts implicit user-repair signals with explicit thumbs feedback."
+  },
+  {
+   "id": 5,
+   "source": "embedding-based semantic drift",
+   "relation": "uses",
+   "target": "PCA",
+   "verdict": "supported",
+   "reason": "Quote says apply PCA to 64 dimensions for drift detection."
+  }
+ ]
+}
