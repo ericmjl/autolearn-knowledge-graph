@@ -1259,6 +1259,13 @@
   "publication": "arXiv",
   "date": "2025-04-14"
  },
+ "certified-taps-private-white-box-monitoring-for-agentic-supply-chains": {
+  "title": "Certified Taps: Private White-Box Monitoring for Agentic Supply Chains",
+  "url": "https://arxiv.org/html/2612.31144",
+  "authors": "Mark Chen Affiliation Stanford University",
+  "publication": "arXiv",
+  "date": "2026-08-19"
+ },
  "chain-of-thought-prompting-elicits-reasoning-in-large-language-models-wei-et-al": {
   "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models (Wei et al., Google, 2022)",
   "url": "https://arxiv.org/abs/2201.11903",
