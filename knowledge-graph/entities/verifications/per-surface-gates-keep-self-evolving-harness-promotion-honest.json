@@ -1,0 +1,70 @@
+{
+ "note": "per-surface-gates-keep-self-evolving-harness-promotion-honest",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1157,
+ "completion_tokens": 1477,
+ "reasoning_tokens": 1201,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 58.3,
+ "completion_tokens_all": 1477,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Kimi K2.5",
+   "relation": "measured_by",
+   "target": "completion",
+   "verdict": "supported",
+   "reason": "Quote reports Kimi K2.5's completion fell 12.5 points."
+  },
+  {
+   "id": 1,
+   "source": "controller",
+   "relation": "uses",
+   "target": "automated gate",
+   "verdict": "co_mention",
+   "reason": "Controller promotions clear the gate; no active use asserted."
+  },
+  {
+   "id": 2,
+   "source": "memory",
+   "relation": "uses",
+   "target": "automated gate",
+   "verdict": "co_mention",
+   "reason": "Memory promotions clear the gate; no active use asserted."
+  },
+  {
+   "id": 3,
+   "source": "automated gate",
+   "relation": "depends_on",
+   "target": "CoT monitoring",
+   "verdict": "supported",
+   "reason": "Gate is explicitly keyed to CoT monitoring."
+  },
+  {
+   "id": 4,
+   "source": "tool/skill surface",
+   "relation": "contrasts_with",
+   "target": "controller",
+   "verdict": "supported",
+   "reason": "Tool/skill surface failures are set against controller percentage."
+  },
+  {
+   "id": 5,
+   "source": "tool/skill surface",
+   "relation": "contrasts_with",
+   "target": "memory",
+   "verdict": "supported",
+   "reason": "Tool/skill surface failures are set against memory percentage."
+  },
+  {
+   "id": 6,
+   "source": "SEABench per-surface source",
+   "relation": "measured_by",
+   "target": "safety failures",
+   "verdict": "co_mention",
+   "reason": "Safety failures are reported alongside trials, not as source's measure."
+  }
+ ]
+}

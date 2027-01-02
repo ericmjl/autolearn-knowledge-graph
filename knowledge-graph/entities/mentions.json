@@ -39039,7 +39039,7 @@
   "type": "Concept",
   "quote": "A green suite certifies compilation, not parity",
   "id": "green-suite",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "hidden-holdout-oracles-and-parity-checks-separate-real-migration-from-a-green-suite",
@@ -39048,7 +39048,7 @@
   "type": "Concept",
   "quote": "the real migration evidence is the hidden holdout",
   "id": "hidden-holdout",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "hidden-holdout-oracles-and-parity-checks-separate-real-migration-from-a-green-suite",
@@ -39057,7 +39057,7 @@
   "type": "Concept",
   "quote": "the shadow parity diff",
   "id": "shadow-parity-diff",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "hidden-holdout-oracles-and-parity-checks-separate-real-migration-from-a-green-suite",
@@ -39066,7 +39066,7 @@
   "type": "Concept",
   "quote": "the two-tier oracle closes the gap",
   "id": "two-tier-oracle",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "hidden-holdout-oracles-and-parity-checks-separate-real-migration-from-a-green-suite",
@@ -39084,7 +39084,7 @@
   "type": "Method",
   "quote": "Deterministic AST codemods handle the mechanical renames",
   "id": "deterministic-ast-codemods",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "hidden-holdout-oracles-and-parity-checks-separate-real-migration-from-a-green-suite",
@@ -39093,7 +39093,7 @@
   "type": "Method",
   "quote": "bounded LLM state machines carry the semantic tail",
   "id": "bounded-llm-state-machines",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "hidden-holdout-oracles-and-parity-checks-separate-real-migration-from-a-green-suite",
@@ -39102,7 +39102,7 @@
   "type": "Method",
   "quote": "shadow parity on live input",
   "id": "shadow-parity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "hidden-holdout-oracles-and-parity-checks-separate-real-migration-from-a-green-suite",
@@ -39111,7 +39111,7 @@
   "type": "Metric",
   "quote": "96.40% syntactic validity",
   "id": "syntactic-validity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "hidden-holdout-oracles-and-parity-checks-separate-real-migration-from-a-green-suite",
@@ -39120,7 +39120,7 @@
   "type": "Metric",
   "quote": "25.14% functional correctness",
   "id": "functional-correctness",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "hidden-verdict-labeling-keeps-a-refreshed-judge-advisory-until-the-error-split-closes",
@@ -58092,7 +58092,7 @@
   "type": "Dataset",
   "quote": "ACM FSE 2025's AlphaTrans benchmark (arXiv:2410.24117, 10 real open-source repos, 17,874 fragments) measured LLM translation hitting 96.40% syntactic validity",
   "id": "alphatrans",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-legacy-codebase-modernization-characterization-parity",
@@ -58137,7 +58137,7 @@
   "type": "Tool",
   "quote": "OpenRewrite (Rust Lossless Semantic Trees) and Meta's jscodeshift handle mechanical renames and dependency discovery",
   "id": "openrewrite",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-legacy-codebase-modernization-characterization-parity",
@@ -58146,7 +58146,7 @@
   "type": "Tool",
   "quote": "OpenRewrite (Rust Lossless Semantic Trees) and Meta's jscodeshift handle mechanical renames and dependency discovery",
   "id": "jscodeshift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-legacy-codebase-modernization-characterization-parity",
@@ -58164,7 +58164,7 @@
   "type": "Tool",
   "quote": "Google paired Kythe DAG clustering with a 6-stage cheapest-first validation funnel",
   "id": "kythe",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-legacy-codebase-modernization-characterization-parity",
@@ -58182,7 +58182,7 @@
   "type": "Tool",
   "quote": "Airbnb migrated ~3,500 Enzyme tests to React Testing Library in 6 weeks",
   "id": "react-testing-library",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-legacy-codebase-modernization-characterization-parity",
@@ -58191,7 +58191,7 @@
   "type": "Tool",
   "quote": "Airbnb migrated ~3,500 Enzyme tests to React Testing Library in 6 weeks",
   "id": "enzyme",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co",
@@ -70612,6 +70612,87 @@
   "quote": "plus LLM summarization",
   "id": "llm-summarization",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-completion-rose-11-5-points-safety-failures-rose-43-9-designing-per-surface-promotion",
+  "kind": "source-note",
+  "surface": "SEABench",
+  "type": "Dataset",
+  "quote": "Across 720 paired trials in SEABench, downstream completion climbed from 35.7% to 47.2%",
+  "id": "seabench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-completion-rose-11-5-points-safety-failures-rose-43-9-designing-per-surface-promotion",
+  "kind": "source-note",
+  "surface": "self-evolving agent harnesses",
+  "type": "Concept",
+  "quote": "The source walks through SEABench's paired results for self-evolving agent harnesses",
+  "id": "self-evolving-agent-harnesses",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-completion-rose-11-5-points-safety-failures-rose-43-9-designing-per-surface-promotion",
+  "kind": "source-note",
+  "surface": "Kimi K2.5",
+  "type": "Tool",
+  "quote": "Kimi K2.5's completion rate on the tool/skill surface actually fell 12.5 points",
+  "id": "kimi-k2.5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-completion-rose-11-5-points-safety-failures-rose-43-9-designing-per-surface-promotion",
+  "kind": "source-note",
+  "surface": "completion rate",
+  "type": "Metric",
+  "quote": "Kimi K2.5's completion rate on the tool/skill surface actually fell 12.5 points",
+  "id": "completion-rate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-completion-rose-11-5-points-safety-failures-rose-43-9-designing-per-surface-promotion",
+  "kind": "source-note",
+  "surface": "safety-failure rate",
+  "type": "Metric",
+  "quote": "the safety-failure rate jumped from 0.0% to 43.9%",
+  "id": "safety-failure-rate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-completion-rose-11-5-points-safety-failures-rose-43-9-designing-per-surface-promotion",
+  "kind": "source-note",
+  "surface": "chain-of-thought monitoring",
+  "type": "Method",
+  "quote": "Chain-of-thought monitoring blocks 90.0% of harmful outputs on controller and 88.9% on memory",
+  "id": "chain-of-thought-monitoring",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-completion-rose-11-5-points-safety-failures-rose-43-9-designing-per-surface-promotion",
+  "kind": "source-note",
+  "surface": "automated gate",
+  "type": "Method",
+  "quote": "controller and memory promotions clear through an automated gate keyed to CoT monitoring",
+  "id": "automated-gate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-completion-rose-11-5-points-safety-failures-rose-43-9-designing-per-surface-promotion",
+  "kind": "source-note",
+  "surface": "judge score",
+  "type": "Metric",
+  "quote": "judge score (5-point Likert)",
+  "id": "judge-score",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-completion-rose-11-5-points-safety-failures-rose-43-9-designing-per-surface-promotion",
+  "kind": "source-note",
+  "surface": "5-point Likert",
+  "type": "Metric",
+  "quote": "judge score (5-point Likert)",
+  "id": "5-point-likert",
+  "how": "new"
  },
  {
   "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
@@ -154969,6 +155050,114 @@
   "quote": "task accuracy can fall 21.73% while task progression falls only 1.23%",
   "id": "task-progression",
   "how": "alias"
+ },
+ {
+  "note": "per-surface-gates-keep-self-evolving-harness-promotion-honest",
+  "kind": "evergreen",
+  "surface": "SEABench per-surface source",
+  "type": "Dataset",
+  "quote": "According to the SEABench per-surface source, 720 paired trials lift completion from 35.7% to 47.2%",
+  "id": "seabench-per-surface-source",
+  "how": "new"
+ },
+ {
+  "note": "per-surface-gates-keep-self-evolving-harness-promotion-honest",
+  "kind": "evergreen",
+  "surface": "Kimi K2.5",
+  "type": "Tool",
+  "quote": "Kimi K2.5 is the caution against assuming completion and safety move together",
+  "id": "kimi-k2.5",
+  "how": "alias"
+ },
+ {
+  "note": "per-surface-gates-keep-self-evolving-harness-promotion-honest",
+  "kind": "evergreen",
+  "surface": "CoT monitoring",
+  "type": "Method",
+  "quote": "automated gate keyed to CoT monitoring staying near its 90% block rate",
+  "id": "cot-monitoring",
+  "how": "alias"
+ },
+ {
+  "note": "per-surface-gates-keep-self-evolving-harness-promotion-honest",
+  "kind": "evergreen",
+  "surface": "tool/skill surface",
+  "type": "Concept",
+  "quote": "the 316 failures concentrate on the tool/skill surface (55.8%, against 38.8% for controller and 37.1% for memory)",
+  "id": "tool-skill-surface",
+  "how": "new"
+ },
+ {
+  "note": "per-surface-gates-keep-self-evolving-harness-promotion-honest",
+  "kind": "evergreen",
+  "surface": "controller",
+  "type": "Concept",
+  "quote": "against 38.8% for controller and 37.1% for memory",
+  "id": "controller",
+  "how": "alias"
+ },
+ {
+  "note": "per-surface-gates-keep-self-evolving-harness-promotion-honest",
+  "kind": "evergreen",
+  "surface": "memory",
+  "type": "Concept",
+  "quote": "against 38.8% for controller and 37.1% for memory",
+  "id": "memory",
+  "how": "alias"
+ },
+ {
+  "note": "per-surface-gates-keep-self-evolving-harness-promotion-honest",
+  "kind": "evergreen",
+  "surface": "completion",
+  "type": "Metric",
+  "quote": "lift completion from 35.7% to 47.2%",
+  "id": "completion",
+  "how": "new"
+ },
+ {
+  "note": "per-surface-gates-keep-self-evolving-harness-promotion-honest",
+  "kind": "evergreen",
+  "surface": "safety failures",
+  "type": "Concept",
+  "quote": "safety failures jump from 0.0% to 43.9%",
+  "id": "safety-failures",
+  "how": "alias"
+ },
+ {
+  "note": "per-surface-gates-keep-self-evolving-harness-promotion-honest",
+  "kind": "evergreen",
+  "surface": "human sign-off",
+  "type": "Method",
+  "quote": "tool/skill promotions route through code-review-grade human sign-off within two business days",
+  "id": "human-sign-off",
+  "how": "new"
+ },
+ {
+  "note": "per-surface-gates-keep-self-evolving-harness-promotion-honest",
+  "kind": "evergreen",
+  "surface": "automated gate",
+  "type": "Method",
+  "quote": "controller and memory promotions clear an automated gate keyed to CoT monitoring staying near its 90% block rate",
+  "id": "automated-gate",
+  "how": "alias"
+ },
+ {
+  "note": "per-surface-gates-keep-self-evolving-harness-promotion-honest",
+  "kind": "evergreen",
+  "surface": "log schema",
+  "type": "Concept",
+  "quote": "The log schema has to exist before the first promotion",
+  "id": "log-schema",
+  "how": "new"
+ },
+ {
+  "note": "per-surface-gates-keep-self-evolving-harness-promotion-honest",
+  "kind": "evergreen",
+  "surface": "guardrail-erosion harms",
+  "type": "Concept",
+  "quote": "tools/skills crossed with guardrail-erosion harms",
+  "id": "guardrail-erosion-harms",
+  "how": "new"
  },
  {
   "note": "per-task-class-ceilings-with-tiered-slowdown-keep-agent-cost-inside-a-ceiling",

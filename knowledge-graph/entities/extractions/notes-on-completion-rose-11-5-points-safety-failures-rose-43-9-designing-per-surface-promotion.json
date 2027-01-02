@@ -1,0 +1,120 @@
+{
+ "note": "notes-on-completion-rose-11-5-points-safety-failures-rose-43-9-designing-per-surface-promotion",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "a24bc43bca134145",
+ "extracted_at": "2027-01-01T20:11:57-05:00",
+ "prompt_tokens": 1749,
+ "completion_tokens": 5072,
+ "reasoning_tokens": 4211,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 184.1,
+ "completion_tokens_all": 5072,
+ "entities": [
+  {
+   "name": "SEABench",
+   "type": "Dataset",
+   "quote": "Across 720 paired trials in SEABench, downstream completion climbed from 35.7% to 47.2%"
+  },
+  {
+   "name": "self-evolving agent harnesses",
+   "type": "Concept",
+   "quote": "The source walks through SEABench's paired results for self-evolving agent harnesses"
+  },
+  {
+   "name": "Kimi K2.5",
+   "type": "Tool",
+   "quote": "Kimi K2.5's completion rate on the tool/skill surface actually fell 12.5 points"
+  },
+  {
+   "name": "completion rate",
+   "type": "Metric",
+   "quote": "Kimi K2.5's completion rate on the tool/skill surface actually fell 12.5 points"
+  },
+  {
+   "name": "safety-failure rate",
+   "type": "Metric",
+   "quote": "the safety-failure rate jumped from 0.0% to 43.9%"
+  },
+  {
+   "name": "chain-of-thought monitoring",
+   "type": "Method",
+   "quote": "Chain-of-thought monitoring blocks 90.0% of harmful outputs on controller and 88.9% on memory"
+  },
+  {
+   "name": "automated gate",
+   "type": "Method",
+   "quote": "controller and memory promotions clear through an automated gate keyed to CoT monitoring"
+  },
+  {
+   "name": "judge score",
+   "type": "Metric",
+   "quote": "judge score (5-point Likert)"
+  },
+  {
+   "name": "5-point Likert",
+   "type": "Metric",
+   "quote": "judge score (5-point Likert)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Kimi K2.5",
+   "relation": "measured_by",
+   "target": "completion rate",
+   "quote": "Kimi K2.5's completion rate on the tool/skill surface actually fell 12.5 points while its safety failures rose in line with the other models.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states Kimi K2.5's completion rate fell, i.e. it is scored by completion rate."
+  },
+  {
+   "source": "judge score",
+   "relation": "measured_by",
+   "target": "5-point Likert",
+   "quote": "judge score (5-point Likert)",
+   "verifier": "supported",
+   "verifier_reason": "Quote parenthetically defines judge score as a 5-point Likert."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "self-evolving agent harnesses",
+    "relation": "evaluated_on",
+    "target": "SEABench",
+    "quote": "Across 720 paired trials in SEABench, downstream completion climbed from 35.7% to 47.2% (+11.5 points) while the safety-failure rate jumped from 0.0% to 43.9%"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "automated gate",
+    "relation": "depends_on",
+    "target": "chain-of-thought monitoring",
+    "quote": "controller and memory promotions clear through an automated gate keyed to CoT monitoring staying near its 90% block rate."
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "self-evolving agent harnesses",
+    "relation": "measured_by",
+    "target": "safety-failure rate",
+    "quote": "Across 720 paired trials in SEABench, downstream completion climbed from 35.7% to 47.2% (+11.5 points) while the safety-failure rate jumped from 0.0% to 43.9%"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

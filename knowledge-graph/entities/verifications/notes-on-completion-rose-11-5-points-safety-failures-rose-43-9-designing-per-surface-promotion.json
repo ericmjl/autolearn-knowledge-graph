@@ -1,0 +1,30 @@
+{
+ "note": "notes-on-completion-rose-11-5-points-safety-failures-rose-43-9-designing-per-surface-promotion",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 903,
+ "completion_tokens": 624,
+ "reasoning_tokens": 523,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 27.3,
+ "completion_tokens_all": 624,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Kimi K2.5",
+   "relation": "measured_by",
+   "target": "completion rate",
+   "verdict": "supported",
+   "reason": "Quote states Kimi K2.5's completion rate fell, i.e. it is scored by completion rate."
+  },
+  {
+   "id": 1,
+   "source": "judge score",
+   "relation": "measured_by",
+   "target": "5-point Likert",
+   "verdict": "supported",
+   "reason": "Quote parenthetically defines judge score as a 5-point Likert."
+  }
+ ]
+}

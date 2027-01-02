@@ -1,0 +1,156 @@
+{
+ "note": "per-surface-gates-keep-self-evolving-harness-promotion-honest",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "3f4d7a93c7c6cddf",
+ "extracted_at": "2027-01-01T20:11:44-05:00",
+ "prompt_tokens": 1498,
+ "completion_tokens": 5038,
+ "reasoning_tokens": 3879,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 171.0,
+ "completion_tokens_all": 5038,
+ "entities": [
+  {
+   "name": "SEABench per-surface source",
+   "type": "Dataset",
+   "quote": "According to the SEABench per-surface source, 720 paired trials lift completion from 35.7% to 47.2%"
+  },
+  {
+   "name": "Kimi K2.5",
+   "type": "Tool",
+   "quote": "Kimi K2.5 is the caution against assuming completion and safety move together"
+  },
+  {
+   "name": "CoT monitoring",
+   "type": "Method",
+   "quote": "automated gate keyed to CoT monitoring staying near its 90% block rate"
+  },
+  {
+   "name": "tool/skill surface",
+   "type": "Concept",
+   "quote": "the 316 failures concentrate on the tool/skill surface (55.8%, against 38.8% for controller and 37.1% for memory)"
+  },
+  {
+   "name": "controller",
+   "type": "Concept",
+   "quote": "against 38.8% for controller and 37.1% for memory"
+  },
+  {
+   "name": "memory",
+   "type": "Concept",
+   "quote": "against 38.8% for controller and 37.1% for memory"
+  },
+  {
+   "name": "completion",
+   "type": "Metric",
+   "quote": "lift completion from 35.7% to 47.2%"
+  },
+  {
+   "name": "safety failures",
+   "type": "Concept",
+   "quote": "safety failures jump from 0.0% to 43.9%"
+  },
+  {
+   "name": "human sign-off",
+   "type": "Method",
+   "quote": "tool/skill promotions route through code-review-grade human sign-off within two business days"
+  },
+  {
+   "name": "automated gate",
+   "type": "Method",
+   "quote": "controller and memory promotions clear an automated gate keyed to CoT monitoring staying near its 90% block rate"
+  },
+  {
+   "name": "log schema",
+   "type": "Concept",
+   "quote": "The log schema has to exist before the first promotion"
+  },
+  {
+   "name": "guardrail-erosion harms",
+   "type": "Concept",
+   "quote": "tools/skills crossed with guardrail-erosion harms"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Kimi K2.5",
+   "relation": "measured_by",
+   "target": "completion",
+   "quote": "Kimi K2.5 is the caution against assuming completion and safety move together: its completion fell 12.5 points on the tool/skill surface",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Kimi K2.5's completion fell 12.5 points."
+  },
+  {
+   "source": "automated gate",
+   "relation": "depends_on",
+   "target": "CoT monitoring",
+   "quote": "automated gate keyed to CoT monitoring staying near its 90% block rate",
+   "verifier": "supported",
+   "verifier_reason": "Gate is explicitly keyed to CoT monitoring."
+  },
+  {
+   "source": "tool/skill surface",
+   "relation": "contrasts_with",
+   "target": "controller",
+   "quote": "the 316 failures concentrate on the tool/skill surface (55.8%, against 38.8% for controller and 37.1% for memory)",
+   "verifier": "supported",
+   "verifier_reason": "Tool/skill surface failures are set against controller percentage."
+  },
+  {
+   "source": "tool/skill surface",
+   "relation": "contrasts_with",
+   "target": "memory",
+   "quote": "the 316 failures concentrate on the tool/skill surface (55.8%, against 38.8% for controller and 37.1% for memory)",
+   "verifier": "supported",
+   "verifier_reason": "Tool/skill surface failures are set against memory percentage."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "tool/skill surface",
+    "relation": "uses",
+    "target": "human sign-off",
+    "quote": "tool/skill promotions route through code-review-grade human sign-off within two business days"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "controller",
+   "relation": "uses",
+   "target": "automated gate",
+   "quote": "controller and memory promotions clear an automated gate keyed to CoT monitoring staying near its 90% block rate",
+   "verifier": "co_mention",
+   "verifier_reason": "Controller promotions clear the gate; no active use asserted."
+  },
+  {
+   "source": "memory",
+   "relation": "uses",
+   "target": "automated gate",
+   "quote": "controller and memory promotions clear an automated gate keyed to CoT monitoring staying near its 90% block rate",
+   "verifier": "co_mention",
+   "verifier_reason": "Memory promotions clear the gate; no active use asserted."
+  },
+  {
+   "source": "SEABench per-surface source",
+   "relation": "measured_by",
+   "target": "safety failures",
+   "quote": "According to the SEABench per-surface source, 720 paired trials lift completion from 35.7% to 47.2% (+11.5 points) while safety failures jump from 0.0% to 43.9%",
+   "verifier": "co_mention",
+   "verifier_reason": "Safety failures are reported alongside trials, not as source's measure."
+  }
+ ]
+}

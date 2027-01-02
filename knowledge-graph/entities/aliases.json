@@ -73150,6 +73150,60 @@
    "type": "Tool",
    "aliases": [],
    "status": "auto"
+  },
+  "safety-failure-rate": {
+   "name": "safety-failure rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "automated-gate": {
+   "name": "automated gate",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "5-point-likert": {
+   "name": "5-point Likert",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "seabench-per-surface-source": {
+   "name": "SEABench per-surface source",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tool-skill-surface": {
+   "name": "tool/skill surface",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "completion": {
+   "name": "completion",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "human-sign-off": {
+   "name": "human sign-off",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "log-schema": {
+   "name": "log schema",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "guardrail-erosion-harms": {
+   "name": "guardrail-erosion harms",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -114705,6 +114759,56 @@
    "string": 0.778,
    "cosine": 0.577,
    "note": "notes-on-ai-legacy-codebase-modernization-characterization-parity",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "safety-failure rate",
+   "b": "safety failures",
+   "b_id": "safety-failures",
+   "string": 0.848,
+   "cosine": 0.87,
+   "note": "notes-on-completion-rose-11-5-points-safety-failures-rose-43-9-designing-per-surface-promotion",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "automated gate",
+   "b": "automated layer",
+   "b_id": "automated-layer",
+   "string": 0.828,
+   "cosine": 0.762,
+   "note": "notes-on-completion-rose-11-5-points-safety-failures-rose-43-9-designing-per-surface-promotion",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "tool/skill surface",
+   "b": "tool surface",
+   "b_id": "tool-surface",
+   "string": 0.8,
+   "cosine": 0.909,
+   "note": "per-surface-gates-keep-self-evolving-harness-promotion-honest",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "completion",
+   "b": "completion rate",
+   "b_id": "completion-rate",
+   "string": 0.8,
+   "cosine": 0.883,
+   "note": "per-surface-gates-keep-self-evolving-harness-promotion-honest",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "log schema",
+   "b": "schema",
+   "b_id": "schema",
+   "string": 0.75,
+   "cosine": 0.878,
+   "note": "per-surface-gates-keep-self-evolving-harness-promotion-honest",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
