@@ -52602,6 +52602,56 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/signed-delegation-receipts-make-each-hop-s-authority-verifiable.md"
+    },
+    {
+      "id": "raw-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
+      "type": "RawArticle",
+      "label": "GitHub - enchanter-ai/mimir: Verifiable provenance for MCP tool-call results \u2014 signed envelopes + \u03c3-bound quality scoring + on-chain anchoring with EigenLayer slashing. Live on Sepolia.",
+      "title": "GitHub - enchanter-ai/mimir: Verifiable provenance for MCP tool-call results \u2014 signed envelopes + \u03c3-bound quality scoring + on-chain anchoring with EigenLayer slashing. Live on Sepolia.",
+      "url": "https://github.com/enchanter-ai/mimir",
+      "hash_sha256": "23aa5d85de336586",
+      "fetched_at": "2027-01-02T04:02:25Z",
+      "fetch_status": "ok",
+      "domain": "github.com",
+      "path": "raw/github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed.md",
+      "created_at": "2027-01-02T04:10:23Z"
+    },
+    {
+      "id": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
+      "type": "SourceNote",
+      "label": "Notes on: GitHub - enchanter-ai/mimir: Verifiable provenance for MCP tool-call results \u2014 signed envelopes + \u03c3-bound quality scoring + on-chain anchoring with EigenLayer slashing. Live on Sepolia.",
+      "title": "Notes on: GitHub - enchanter-ai/mimir: Verifiable provenance for MCP tool-call results \u2014 signed envelopes + \u03c3-bound quality scoring + on-chain anchoring with EigenLayer slashing. Live on Sepolia.",
+      "raw": "github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
+      "url": "https://github.com/enchanter-ai/mimir",
+      "created_at": "2027-01-02T04:03:02Z",
+      "updated_at": "2027-01-02T04:03:02Z",
+      "path": "source-notes/notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed.md"
+    },
+    {
+      "id": "one-signature-over-the-whole-call-with-the-issuer-s-stake-on-the-line",
+      "type": "EvergreenNote",
+      "label": "One signature over the whole call, with the issuer's stake on the line",
+      "title": "One signature over the whole call, with the issuer's stake on the line",
+      "slug": "one-signature-over-the-whole-call-with-the-issuer-s-stake-on-the-line",
+      "inputs": [
+        "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
+        "signed-provenance-carries-an-origin-assertion-across-the-gateway-boundary"
+      ],
+      "provenance_urls": [
+        "https://github.com/enchanter-ai/mimir",
+        "https://purplehootie.com/posts/mcp-signed-trust-envelope/",
+        "https://arxiv.org/html/2610.31974",
+        "https://antigravitylab.net/en/articles/agents/antigravity-untrusted-input-taint-tracking-capability-downgrade",
+        "https://martinfowler.com/articles/agentic-ai-security.html",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2027-01-02T04:09:08Z",
+      "updated_at": "2027-01-02T04:09:08Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/one-signature-over-the-whole-call-with-the-issuer-s-stake-on-the-line.md"
     }
   ],
   "edges": [
@@ -80916,6 +80966,62 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
+      "target": "receiving-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility",
+      "target": "receiving-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "agent-boundaries-break-w3c-tracing-unless-context-travels-inside-the-message",
+      "target": "receiving-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "authority-records-not-traces-decide-what-stays-per-agent-at-delegation-boundaries",
+      "target": "receiving-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "delegation-breaks-the-single-chain-action-baseline",
+      "target": "receiving-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "intent-verification-on-each-delegation-hop-is-the-mitigation-floor-under-delegation",
+      "target": "receiving-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "interim-monitoring-across-delegation-hops-rests-on-trace-continuity-and-per-agent",
+      "target": "receiving-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "signed-delegation-receipts-make-each-hop-s-authority-verifiable",
+      "target": "receiving-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -82604,6 +82710,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-github-effram360-judgecal-statistically-rigorous-batch-first-reliability-auditing-for-llm",
       "target": "raw-github-effram360-judgecal-statistically-rigorous-batch-first-reliability-auditing-for-llm"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
+      "target": "raw-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed"
     },
     {
       "type": "SUMMARIZES",
@@ -92899,6 +93010,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "one-signature-over-the-whole-call-with-the-issuer-s-stake-on-the-line",
+      "target": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "one-signature-over-the-whole-call-with-the-issuer-s-stake-on-the-line",
+      "target": "signed-provenance-carries-an-origin-assertion-across-the-gateway-boundary"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "online-platt-scaling-tracks-the-calibration-map-as-drift-moves",
       "target": "notes-on-online-platt-scaling-with-calibeating"
     },
@@ -97405,57 +97526,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
-      "target": "receiving-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility",
-      "target": "receiving-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "agent-boundaries-break-w3c-tracing-unless-context-travels-inside-the-message",
-      "target": "receiving-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "authority-records-not-traces-decide-what-stays-per-agent-at-delegation-boundaries",
-      "target": "receiving-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "delegation-breaks-the-single-chain-action-baseline",
-      "target": "receiving-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "intent-verification-on-each-delegation-hop-is-the-mitigation-floor-under-delegation",
-      "target": "receiving-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "interim-monitoring-across-delegation-hops-rests-on-trace-continuity-and-per-agent",
-      "target": "receiving-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "signed-delegation-receipts-make-each-hop-s-authority-verifiable",
-      "target": "receiving-agent",
+      "source": "one-signature-over-the-whole-call-with-the-issuer-s-stake-on-the-line",
+      "target": "claude-code",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

@@ -322,6 +322,7 @@
 - [[hidden-holdout-oracles-and-parity-checks-separate-real-migration-from-a-green-suite|Hidden holdout oracles and parity checks separate real migration from a green suite]]
 - [[per-surface-gates-keep-self-evolving-harness-promotion-honest|Per-surface gates keep self-evolving harness promotion honest]]
 - [[signed-delegation-receipts-make-each-hop-s-authority-verifiable|Signed delegation receipts make each hop's authority verifiable]]
+- [[one-signature-over-the-whole-call-with-the-issuer-s-stake-on-the-line|One signature over the whole call, with the issuer's stake on the line]]
 
 ## Open questions
 

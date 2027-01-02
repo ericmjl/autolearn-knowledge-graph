@@ -458,6 +458,7 @@
 - [[notes-on-ai-legacy-codebase-modernization-characterization-parity|AI Legacy Codebase Modernization: Characterization & Parity]]
 - [[notes-on-your-llm-judge-is-a-measurement-instrument-calibrate-it|Your LLM Judge Is a Measurement Instrument. Calibrate It.]]
 - [[notes-on-agent-delegation-receipts|Agent Delegation Receipts]]
+- [[notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed|GitHub - enchanter-ai/mimir: Verifiable provenance for MCP tool-call results — signed envelopes + σ-bound quality scoring + on-chain anchoring with EigenLayer slashing. Live on Sepolia.]]
 
 ## Notes
 
@@ -944,6 +945,7 @@
 - [[authority-records-not-traces-decide-what-stays-per-agent-at-delegation-boundaries|Authority records, not traces, decide what stays per-agent at delegation boundaries]]
 - [[detecting-judge-drift-is-a-sample-sizing-problem-not-a-calendar-cadence|Detecting judge drift is a sample-sizing problem, not a calendar cadence]]
 - [[signed-delegation-receipts-make-each-hop-s-authority-verifiable|Signed delegation receipts make each hop's authority verifiable]]
+- [[one-signature-over-the-whole-call-with-the-issuer-s-stake-on-the-line|One signature over the whole call, with the issuer's stake on the line]]
 
 ## Open questions
 

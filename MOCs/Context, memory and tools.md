@@ -91,6 +91,7 @@
 - [[notes-on-longmemeval-v2-evaluating-long-term-agent-memory-toward-experienced-colleagues|LongMemEval-V2: Evaluating Long-Term Agent Memory Toward Experienced Colleagues]]
 - [[notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts|Signed provenance for MCP tool results: the envelope, and the consumer that acts]]
 - [[notes-on-understanding-authorization-in-mcp-model-context-protocol|Understanding Authorization in MCP - Model Context Protocol]]
+- [[notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed|GitHub - enchanter-ai/mimir: Verifiable provenance for MCP tool-call results — signed envelopes + σ-bound quality scoring + on-chain anchoring with EigenLayer slashing. Live on Sepolia.]]
 
 ## Notes
 
