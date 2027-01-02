@@ -216,6 +216,13 @@
   "publication": "AI Cost Estimator",
   "date": "2026-08-27"
  },
+ "agent-delegation-receipts": {
+  "title": "Agent Delegation Receipts",
+  "url": "https://datatracker.ietf.org/doc/draft-nelson-agent-delegation-receipts/",
+  "authors": "Ryan Nelson",
+  "publication": "IETF Datatracker",
+  "date": "2026-10-09"
+ },
  "agent-drift-quantifying-behavioral-degradation-in-multi-agent-llm-systems-over-extended": {
   "title": "Agent Drift: Quantifying Behavioral Degradation in Multi-Agent LLM Systems Over Extended Interactions",
   "url": "https://arxiv.org/abs/2601.04170",
