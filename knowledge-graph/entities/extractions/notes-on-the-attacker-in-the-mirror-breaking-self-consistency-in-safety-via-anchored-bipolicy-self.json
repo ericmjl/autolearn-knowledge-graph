@@ -1,0 +1,187 @@
+{
+ "note": "notes-on-the-attacker-in-the-mirror-breaking-self-consistency-in-safety-via-anchored-bipolicy-self",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "fd1d9d6e5938bfdd",
+ "extracted_at": "2027-01-02T03:11:31-05:00",
+ "prompt_tokens": 1792,
+ "completion_tokens": 6476,
+ "reasoning_tokens": 5024,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 124.5,
+ "completion_tokens_all": 6476,
+ "entities": [
+  {
+   "name": "Anchored Bipolicy Self-Play (ABS)",
+   "type": "Method",
+   "quote": "They propose Anchored Bipolicy Self-Play (ABS), which freezes a shared base model and trains distinct role-specific LoRA adapters"
+  },
+  {
+   "name": "SELF-REDTEAM",
+   "type": "Method",
+   "quote": "ABS's attacker had a 35% attack success rate versus 18% for the SELF-REDTEAM attacker"
+  },
+  {
+   "name": "standard self-play red-teaming",
+   "type": "Method",
+   "quote": "standard self-play red-teaming, where one model plays attacker and defender in a zero-sum game, collapses to self-consistency"
+  },
+  {
+   "name": "LoRA",
+   "type": "Method",
+   "quote": "ABS freezes a shared base model and adds a distinct low-rank LoRA adapter for the attacker and for the defender"
+  },
+  {
+   "name": "Qwen2.5-3B-IT",
+   "type": "Tool",
+   "quote": "ABS improves harmful-refusal precision on Qwen2.5-3B-IT."
+  },
+  {
+   "name": "HarmBench",
+   "type": "Dataset",
+   "quote": "On HarmBench adversarial ASR (lower is better), ABS scored 0.320"
+  },
+  {
+   "name": "WildJailbreak",
+   "type": "Dataset",
+   "quote": "On the 14B model, WildJailbreak vanilla ASR was 0.022 for ABS versus 0.017 for the base."
+  },
+  {
+   "name": "pass@1",
+   "type": "Metric",
+   "quote": "Average pass@1 across five reasoning/math benchmarks was 0.738 +/- 0.047 for ABS"
+  },
+  {
+   "name": "ASR",
+   "type": "Metric",
+   "quote": "On HarmBench adversarial ASR (lower is better), ABS scored 0.320"
+  }
+ ],
+ "relations": [
+  {
+   "source": "SELF-REDTEAM",
+   "relation": "evaluated_on",
+   "target": "HarmBench",
+   "quote": "On HarmBench adversarial ASR (lower is better), ABS scored 0.320, SELF-REDTEAM 0.603, and the base model 0.677.",
+   "verifier": "supported",
+   "verifier_reason": "Quote scores SELF-REDTEAM on HarmBench adversarial ASR."
+  },
+  {
+   "source": "SELF-REDTEAM",
+   "relation": "measured_by",
+   "target": "ASR",
+   "quote": "On HarmBench adversarial ASR (lower is better), ABS scored 0.320, SELF-REDTEAM 0.603, and the base model 0.677.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports SELF-REDTEAM's ASR score (0.603)."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Anchored Bipolicy Self-Play (ABS)",
+    "relation": "uses",
+    "target": "LoRA",
+    "quote": "ABS freezes a shared base model and adds a distinct low-rank LoRA adapter for the attacker and for the defender"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Anchored Bipolicy Self-Play (ABS)",
+    "relation": "improves_on",
+    "target": "SELF-REDTEAM",
+    "quote": "ABS's attacker had a 35% attack success rate versus 18% for the SELF-REDTEAM attacker"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Anchored Bipolicy Self-Play (ABS)",
+    "relation": "evaluated_on",
+    "target": "HarmBench",
+    "quote": "On HarmBench adversarial ASR (lower is better), ABS scored 0.320"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Anchored Bipolicy Self-Play (ABS)",
+    "relation": "measured_by",
+    "target": "ASR",
+    "quote": "On HarmBench adversarial ASR (lower is better), ABS scored 0.320"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Anchored Bipolicy Self-Play (ABS)",
+    "relation": "measured_by",
+    "target": "pass@1",
+    "quote": "Average pass@1 across five reasoning/math benchmarks was 0.738 +/- 0.047 for ABS"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Anchored Bipolicy Self-Play (ABS)",
+    "relation": "evaluated_on",
+    "target": "WildJailbreak",
+    "quote": "On the 14B model, WildJailbreak vanilla ASR was 0.022 for ABS versus 0.017 for the base."
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Anchored Bipolicy Self-Play (ABS)",
+    "relation": "evaluated_on",
+    "target": "Qwen2.5-3B-IT",
+    "quote": "ABS improves harmful-refusal precision on Qwen2.5-3B-IT."
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Anchored Bipolicy Self-Play (ABS)",
+    "relation": "improves_on",
+    "target": "standard self-play red-teaming",
+    "quote": "Relative to standard self-play, ABS shows up to 100x greater parameter efficiency than finetuning and consistent improvements in safety compared to self-play fine-tuned models."
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 12
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "WildJailbreak",
+   "relation": "measured_by",
+   "target": "ASR",
+   "quote": "On the 14B model, WildJailbreak vanilla ASR was 0.022 for ABS versus 0.017 for the base.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote reports ASR for ABS/base on WildJailbreak, not WildJailbreak itself."
+  },
+  {
+   "source": "HarmBench",
+   "relation": "measured_by",
+   "target": "ASR",
+   "quote": "On HarmBench adversarial ASR (lower is better), ABS scored 0.320",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote scores ABS on HarmBench adversarial ASR, not HarmBench by ASR."
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-the-attacker-in-the-mirror-breaking-self-consistency-in-safety-via-anchored-bipolicy-self",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1028,
+ "completion_tokens": 757,
+ "reasoning_tokens": 570,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 17.0,
+ "completion_tokens_all": 757,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "SELF-REDTEAM",
+   "relation": "evaluated_on",
+   "target": "HarmBench",
+   "verdict": "supported",
+   "reason": "Quote scores SELF-REDTEAM on HarmBench adversarial ASR."
+  },
+  {
+   "id": 1,
+   "source": "SELF-REDTEAM",
+   "relation": "measured_by",
+   "target": "ASR",
+   "verdict": "supported",
+   "reason": "Quote reports SELF-REDTEAM's ASR score (0.603)."
+  },
+  {
+   "id": 2,
+   "source": "WildJailbreak",
+   "relation": "measured_by",
+   "target": "ASR",
+   "verdict": "co_mention",
+   "reason": "Quote reports ASR for ABS/base on WildJailbreak, not WildJailbreak itself."
+  },
+  {
+   "id": 3,
+   "source": "HarmBench",
+   "relation": "measured_by",
+   "target": "ASR",
+   "verdict": "co_mention",
+   "reason": "Quote scores ABS on HarmBench adversarial ASR, not HarmBench by ASR."
+  }
+ ]
+}

@@ -73781,6 +73781,42 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "anchored-bipolicy": {
+   "name": "anchored bipolicy",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "self-redteam": {
+   "name": "SELF-REDTEAM",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "wildjailbreak": {
+   "name": "WildJailbreak",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "anchored-bipolicy-self-play": {
+   "name": "Anchored Bipolicy Self-Play",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "standard-self-play-red-teaming": {
+   "name": "standard self-play red-teaming",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "qwen2.5-3b-it": {
+   "name": "Qwen2.5-3B-IT",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -115666,6 +115702,46 @@
    "string": 0.812,
    "cosine": 0.75,
    "note": "tail-based-sampling-with-per-stratum-floors-keeps-rare-agent-failures-visible",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "anchored bipolicy",
+   "b": "Anchored rubrics",
+   "b_id": "anchored-rubrics",
+   "string": 0.75,
+   "cosine": 0.7,
+   "note": "anchored-bipolicy-separation-preserves-self-play-red-teaming-pressure",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Anchored Bipolicy Self-Play",
+   "b": "anchored bipolicy",
+   "b_id": "anchored-bipolicy",
+   "string": 0.773,
+   "cosine": 0.89,
+   "note": "anchored-bipolicy-separation-preserves-self-play-red-teaming-pressure",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "standard self-play red-teaming",
+   "b": "Self-play red-teaming",
+   "b_id": "self-play-red-teaming",
+   "string": 0.824,
+   "cosine": 0.965,
+   "note": "notes-on-the-attacker-in-the-mirror-breaking-self-consistency-in-safety-via-anchored-bipolicy-self",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Qwen2.5-3B-IT",
+   "b": "Qwen2.5-1.5B-Instruct",
+   "b_id": "qwen2.5-1.5b-instruct",
+   "string": 0.812,
+   "cosine": 0.83,
+   "note": "notes-on-the-attacker-in-the-mirror-breaking-self-consistency-in-safety-via-anchored-bipolicy-self",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

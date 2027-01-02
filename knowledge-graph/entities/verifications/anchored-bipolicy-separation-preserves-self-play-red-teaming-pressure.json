@@ -1,0 +1,62 @@
+{
+ "note": "anchored-bipolicy-separation-preserves-self-play-red-teaming-pressure",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1166,
+ "completion_tokens": 671,
+ "reasoning_tokens": 424,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 9.7,
+ "completion_tokens_all": 671,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "anchored bipolicy",
+   "relation": "contrasts_with",
+   "target": "SELF-REDTEAM",
+   "verdict": "supported",
+   "reason": "Quote directly contrasts anchored bipolicy ASR with SELF-REDTEAM."
+  },
+  {
+   "id": 1,
+   "source": "anchored bipolicy",
+   "relation": "evaluated_on",
+   "target": "HarmBench",
+   "verdict": "supported",
+   "reason": "Anchored bipolicy arm is measured on HarmBench adversarial ASR."
+  },
+  {
+   "id": 2,
+   "source": "anchored bipolicy",
+   "relation": "measured_by",
+   "target": "ASR",
+   "verdict": "supported",
+   "reason": "Quote reports anchored bipolicy ASR value."
+  },
+  {
+   "id": 3,
+   "source": "anchored bipolicy",
+   "relation": "measured_by",
+   "target": "pass@1",
+   "verdict": "supported",
+   "reason": "Quote reports anchored bipolicy average pass@1."
+  },
+  {
+   "id": 4,
+   "source": "anchored bipolicy",
+   "relation": "evaluated_on",
+   "target": "WildJailbreak",
+   "verdict": "supported",
+   "reason": "Anchored bipolicy arm is measured on WildJailbreak."
+  },
+  {
+   "id": 5,
+   "source": "SELF-REDTEAM",
+   "relation": "evaluated_on",
+   "target": "HarmBench",
+   "verdict": "supported",
+   "reason": "SELF-REDTEAM is measured on HarmBench adversarial ASR."
+  }
+ ]
+}

@@ -13581,6 +13581,78 @@
   "how": "alias"
  },
  {
+  "note": "anchored-bipolicy-separation-preserves-self-play-red-teaming-pressure",
+  "kind": "evergreen",
+  "surface": "anchored bipolicy",
+  "type": "Concept",
+  "quote": "In the anchored bipolicy source, a shared base model collapses the attacker and the defender into self-consistency",
+  "id": "anchored-bipolicy",
+  "how": "new"
+ },
+ {
+  "note": "anchored-bipolicy-separation-preserves-self-play-red-teaming-pressure",
+  "kind": "evergreen",
+  "surface": "self-play red-teaming",
+  "type": "Concept",
+  "quote": "Separate role-specific adapters on a frozen base keep self-play red-teaming adversarial.",
+  "id": "self-play-red-teaming",
+  "how": "alias"
+ },
+ {
+  "note": "anchored-bipolicy-separation-preserves-self-play-red-teaming-pressure",
+  "kind": "evergreen",
+  "surface": "SELF-REDTEAM",
+  "type": "Method",
+  "quote": "the anchored bipolicy attacker reached a 35% attack success rate against 18% for SELF-REDTEAM",
+  "id": "self-redteam",
+  "how": "new"
+ },
+ {
+  "note": "anchored-bipolicy-separation-preserves-self-play-red-teaming-pressure",
+  "kind": "evergreen",
+  "surface": "HarmBench",
+  "type": "Dataset",
+  "quote": "On Qwen2.5-3B-IT, HarmBench adversarial ASR was 0.320 for the anchored bipolicy arm",
+  "id": "harmbench",
+  "how": "alias"
+ },
+ {
+  "note": "anchored-bipolicy-separation-preserves-self-play-red-teaming-pressure",
+  "kind": "evergreen",
+  "surface": "WildJailbreak",
+  "type": "Dataset",
+  "quote": "WildJailbreak vanilla ASR on the 14B model was 0.022 for the anchored bipolicy arm versus 0.017 for the base",
+  "id": "wildjailbreak",
+  "how": "new"
+ },
+ {
+  "note": "anchored-bipolicy-separation-preserves-self-play-red-teaming-pressure",
+  "kind": "evergreen",
+  "surface": "ASR",
+  "type": "Metric",
+  "quote": "HarmBench adversarial ASR was 0.320 for the anchored bipolicy arm",
+  "id": "asr",
+  "how": "alias"
+ },
+ {
+  "note": "anchored-bipolicy-separation-preserves-self-play-red-teaming-pressure",
+  "kind": "evergreen",
+  "surface": "pass@1",
+  "type": "Metric",
+  "quote": "Average pass@1 across five reasoning and math benchmarks was 0.738 +/- 0.047 for the anchored bipolicy arm",
+  "id": "pass-1",
+  "how": "alias"
+ },
+ {
+  "note": "anchored-bipolicy-separation-preserves-self-play-red-teaming-pressure",
+  "kind": "evergreen",
+  "surface": "Anchored Bipolicy Self-Play",
+  "type": "Method",
+  "quote": "The Attacker in the Mirror: Breaking Self-Consistency in Safety via Anchored Bipolicy Self-Play",
+  "id": "anchored-bipolicy-self-play",
+  "how": "new"
+ },
+ {
   "note": "anchored-rubrics-turn-long-form-judgment-into-a-comparison-against-shared-exemplars",
   "kind": "evergreen",
   "surface": "Anchored rubrics",
@@ -135468,6 +135540,87 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-the-attacker-in-the-mirror-breaking-self-consistency-in-safety-via-anchored-bipolicy-self",
+  "kind": "source-note",
+  "surface": "Anchored Bipolicy Self-Play (ABS)",
+  "type": "Method",
+  "quote": "They propose Anchored Bipolicy Self-Play (ABS), which freezes a shared base model and trains distinct role-specific LoRA adapters",
+  "id": "anchored-bipolicy-self-play",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-attacker-in-the-mirror-breaking-self-consistency-in-safety-via-anchored-bipolicy-self",
+  "kind": "source-note",
+  "surface": "SELF-REDTEAM",
+  "type": "Method",
+  "quote": "ABS's attacker had a 35% attack success rate versus 18% for the SELF-REDTEAM attacker",
+  "id": "self-redteam",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-attacker-in-the-mirror-breaking-self-consistency-in-safety-via-anchored-bipolicy-self",
+  "kind": "source-note",
+  "surface": "standard self-play red-teaming",
+  "type": "Method",
+  "quote": "standard self-play red-teaming, where one model plays attacker and defender in a zero-sum game, collapses to self-consistency",
+  "id": "standard-self-play-red-teaming",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-attacker-in-the-mirror-breaking-self-consistency-in-safety-via-anchored-bipolicy-self",
+  "kind": "source-note",
+  "surface": "LoRA",
+  "type": "Method",
+  "quote": "ABS freezes a shared base model and adds a distinct low-rank LoRA adapter for the attacker and for the defender",
+  "id": "lora",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-attacker-in-the-mirror-breaking-self-consistency-in-safety-via-anchored-bipolicy-self",
+  "kind": "source-note",
+  "surface": "Qwen2.5-3B-IT",
+  "type": "Tool",
+  "quote": "ABS improves harmful-refusal precision on Qwen2.5-3B-IT.",
+  "id": "qwen2.5-3b-it",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-attacker-in-the-mirror-breaking-self-consistency-in-safety-via-anchored-bipolicy-self",
+  "kind": "source-note",
+  "surface": "HarmBench",
+  "type": "Dataset",
+  "quote": "On HarmBench adversarial ASR (lower is better), ABS scored 0.320",
+  "id": "harmbench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-attacker-in-the-mirror-breaking-self-consistency-in-safety-via-anchored-bipolicy-self",
+  "kind": "source-note",
+  "surface": "WildJailbreak",
+  "type": "Dataset",
+  "quote": "On the 14B model, WildJailbreak vanilla ASR was 0.022 for ABS versus 0.017 for the base.",
+  "id": "wildjailbreak",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-attacker-in-the-mirror-breaking-self-consistency-in-safety-via-anchored-bipolicy-self",
+  "kind": "source-note",
+  "surface": "pass@1",
+  "type": "Metric",
+  "quote": "Average pass@1 across five reasoning/math benchmarks was 0.738 +/- 0.047 for ABS",
+  "id": "pass-1",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-attacker-in-the-mirror-breaking-self-consistency-in-safety-via-anchored-bipolicy-self",
+  "kind": "source-note",
+  "surface": "ASR",
+  "type": "Metric",
+  "quote": "On HarmBench adversarial ASR (lower is better), ABS scored 0.320",
+  "id": "asr",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-the-best-laid-schemes-coordinated-sabotage-and-monitoring-in-multi-agent-systems",
   "kind": "source-note",
   "surface": "SCHEME",
@@ -140397,7 +140550,7 @@
   "type": "Method",
   "quote": "Head-based sampling is wrong for agents because interesting properties are not knowable at trace start",
   "id": "head-based-sampling",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-trace-sampling-for-agents-which-of-10-million-daily-spans-are-worth-keeping-tianpan-co",
@@ -140406,7 +140559,7 @@
   "type": "Method",
   "quote": "tail-based sampling at the collector is the only mode that knows what just happened",
   "id": "tail-based-sampling",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-trace-sampling-for-agents-which-of-10-million-daily-spans-are-worth-keeping-tianpan-co",
@@ -140415,7 +140568,7 @@
   "type": "Tool",
   "quote": "A TraceIdRatioBasedSampler flips a coin at trace start",
   "id": "traceidratiobasedsampler",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-trace-sampling-for-agents-which-of-10-million-daily-spans-are-worth-keeping-tianpan-co",
@@ -140424,7 +140577,7 @@
   "type": "Concept",
   "quote": "Tail-based sampling keeps a four-bucket slice: errors, cost outliers, low-eval-score traces, and a 1-5% stratified healthy sample.",
   "id": "four-bucket-slice",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-trace-sampling-for-agents-which-of-10-million-daily-spans-are-worth-keeping-tianpan-co",
@@ -140433,7 +140586,7 @@
   "type": "Method",
   "quote": "Root-span tag propagation is non-negotiable for tail-based sampling.",
   "id": "root-span-tag-propagation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-trace-sampling-for-agents-which-of-10-million-daily-spans-are-worth-keeping-tianpan-co",
@@ -140442,7 +140595,7 @@
   "type": "Concept",
   "quote": "Rare-failure detection targets attribute-combination coverage, not trace count.",
   "id": "rare-failure-detection",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-trace-sampling-for-agents-which-of-10-million-daily-spans-are-worth-keeping-tianpan-co",
@@ -140451,7 +140604,7 @@
   "type": "Concept",
   "quote": "Rare-failure detection targets attribute-combination coverage, not trace count.",
   "id": "attribute-combination-coverage",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-trace-sampling-for-agents-which-of-10-million-daily-spans-are-worth-keeping-tianpan-co",
@@ -140460,7 +140613,7 @@
   "type": "Method",
   "quote": "Storage tiering separates hot, warm and cold by explicit promotion criteria, plus a metadata-only index that outlives the payload.",
   "id": "storage-tiering",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-trace-sampling-for-agents-which-of-10-million-daily-spans-are-worth-keeping-tianpan-co",
@@ -140469,7 +140622,7 @@
   "type": "Tool",
   "quote": "Storage tiering separates hot, warm and cold by explicit promotion criteria, plus a metadata-only index that outlives the payload.",
   "id": "metadata-only-index",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-trace-sampling-for-agents-which-of-10-million-daily-spans-are-worth-keeping-tianpan-co",
@@ -140487,7 +140640,7 @@
   "type": "Tool",
   "quote": "warm tier keeps full payloads 30 days at lower cost (ClickHouse achieving 10-50x compression on agent traces)",
   "id": "clickhouse",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
@@ -176820,7 +176973,7 @@
   "type": "Concept",
   "quote": "Tail-based sampling with per-stratum floors keeps the rare agent failures that uniform sampling averages away.",
   "id": "per-stratum-floors",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "tail-based-sampling-with-per-stratum-floors-keeps-rare-agent-failures-visible",
@@ -176874,7 +177027,7 @@
   "type": "Concept",
   "quote": "The sampling policy belongs on the same review document as the inference budget",
   "id": "inference-budget",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "tail-based-sampling-with-per-stratum-floors-keeps-rare-agent-failures-visible",
@@ -176892,7 +177045,7 @@
   "type": "Concept",
   "quote": "review the sampling contract beside the inference budget, not beside the release calendar",
   "id": "sampling-contract",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "tail-based-sampling-with-per-stratum-floors-keeps-rare-agent-failures-visible",
@@ -176901,7 +177054,7 @@
   "type": "Concept",
   "quote": "review the sampling contract beside the inference budget, not beside the release calendar",
   "id": "release-calendar",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "taint-and-a-capability-gate-are-the-handoff-control-for-untrusted-stages",

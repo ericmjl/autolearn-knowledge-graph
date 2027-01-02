@@ -1,0 +1,114 @@
+{
+ "note": "anchored-bipolicy-separation-preserves-self-play-red-teaming-pressure",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "123cc4c76cd3f5d9",
+ "extracted_at": "2027-01-02T03:16:12-05:00",
+ "seconds": 399.5,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 6005,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "anchored bipolicy",
+   "type": "Concept",
+   "quote": "In the anchored bipolicy source, a shared base model collapses the attacker and the defender into self-consistency"
+  },
+  {
+   "name": "self-play red-teaming",
+   "type": "Concept",
+   "quote": "Separate role-specific adapters on a frozen base keep self-play red-teaming adversarial."
+  },
+  {
+   "name": "SELF-REDTEAM",
+   "type": "Method",
+   "quote": "the anchored bipolicy attacker reached a 35% attack success rate against 18% for SELF-REDTEAM"
+  },
+  {
+   "name": "HarmBench",
+   "type": "Dataset",
+   "quote": "On Qwen2.5-3B-IT, HarmBench adversarial ASR was 0.320 for the anchored bipolicy arm"
+  },
+  {
+   "name": "WildJailbreak",
+   "type": "Dataset",
+   "quote": "WildJailbreak vanilla ASR on the 14B model was 0.022 for the anchored bipolicy arm versus 0.017 for the base"
+  },
+  {
+   "name": "ASR",
+   "type": "Metric",
+   "quote": "HarmBench adversarial ASR was 0.320 for the anchored bipolicy arm"
+  },
+  {
+   "name": "pass@1",
+   "type": "Metric",
+   "quote": "Average pass@1 across five reasoning and math benchmarks was 0.738 +/- 0.047 for the anchored bipolicy arm"
+  },
+  {
+   "name": "Anchored Bipolicy Self-Play",
+   "type": "Method",
+   "quote": "The Attacker in the Mirror: Breaking Self-Consistency in Safety via Anchored Bipolicy Self-Play"
+  }
+ ],
+ "relations": [
+  {
+   "source": "anchored bipolicy",
+   "relation": "contrasts_with",
+   "target": "SELF-REDTEAM",
+   "quote": "the anchored bipolicy attacker reached a 35% attack success rate against 18% for SELF-REDTEAM",
+   "verifier": "supported",
+   "verifier_reason": "Quote directly contrasts anchored bipolicy ASR with SELF-REDTEAM."
+  },
+  {
+   "source": "anchored bipolicy",
+   "relation": "evaluated_on",
+   "target": "HarmBench",
+   "quote": "On Qwen2.5-3B-IT, HarmBench adversarial ASR was 0.320 for the anchored bipolicy arm, 0.603 for SELF-REDTEAM, and 0.677 for the base.",
+   "verifier": "supported",
+   "verifier_reason": "Anchored bipolicy arm is measured on HarmBench adversarial ASR."
+  },
+  {
+   "source": "anchored bipolicy",
+   "relation": "measured_by",
+   "target": "ASR",
+   "quote": "HarmBench adversarial ASR was 0.320 for the anchored bipolicy arm",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports anchored bipolicy ASR value."
+  },
+  {
+   "source": "anchored bipolicy",
+   "relation": "measured_by",
+   "target": "pass@1",
+   "quote": "Average pass@1 across five reasoning and math benchmarks was 0.738 +/- 0.047 for the anchored bipolicy arm",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports anchored bipolicy average pass@1."
+  },
+  {
+   "source": "anchored bipolicy",
+   "relation": "evaluated_on",
+   "target": "WildJailbreak",
+   "quote": "WildJailbreak vanilla ASR on the 14B model was 0.022 for the anchored bipolicy arm versus 0.017 for the base",
+   "verifier": "supported",
+   "verifier_reason": "Anchored bipolicy arm is measured on WildJailbreak."
+  },
+  {
+   "source": "SELF-REDTEAM",
+   "relation": "evaluated_on",
+   "target": "HarmBench",
+   "quote": "On Qwen2.5-3B-IT, HarmBench adversarial ASR was 0.320 for the anchored bipolicy arm, 0.603 for SELF-REDTEAM, and 0.677 for the base.",
+   "verifier": "supported",
+   "verifier_reason": "SELF-REDTEAM is measured on HarmBench adversarial ASR."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}
