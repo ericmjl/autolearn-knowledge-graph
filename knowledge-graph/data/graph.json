@@ -52477,6 +52477,61 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/per-surface-gates-keep-self-evolving-harness-promotion-honest.md"
+    },
+    {
+      "id": "raw-your-llm-judge-is-a-measurement-instrument-calibrate-it",
+      "type": "RawArticle",
+      "label": "Your LLM Judge Is a Measurement Instrument. Calibrate It.",
+      "title": "Your LLM Judge Is a Measurement Instrument. Calibrate It.",
+      "url": "https://formation.dev/blog/llm-judge-calibration-evaluation-drift",
+      "hash_sha256": "bfcc2b7735110906",
+      "fetched_at": "2027-01-02T02:02:26Z",
+      "fetch_status": "ok",
+      "domain": "formation.dev",
+      "path": "raw/your-llm-judge-is-a-measurement-instrument-calibrate-it.md",
+      "created_at": "2027-01-02T02:12:37Z"
+    },
+    {
+      "id": "notes-on-your-llm-judge-is-a-measurement-instrument-calibrate-it",
+      "type": "SourceNote",
+      "label": "Notes on: Your LLM Judge Is a Measurement Instrument. Calibrate It.",
+      "title": "Notes on: Your LLM Judge Is a Measurement Instrument. Calibrate It.",
+      "raw": "your-llm-judge-is-a-measurement-instrument-calibrate-it",
+      "url": "https://formation.dev/blog/llm-judge-calibration-evaluation-drift",
+      "created_at": "2027-01-02T02:03:26Z",
+      "updated_at": "2027-01-02T02:03:26Z",
+      "path": "source-notes/notes-on-your-llm-judge-is-a-measurement-instrument-calibrate-it.md"
+    },
+    {
+      "id": "detecting-judge-drift-is-a-sample-sizing-problem-not-a-calendar-cadence",
+      "type": "EvergreenNote",
+      "label": "Detecting judge drift is a sample-sizing problem, not a calendar cadence",
+      "title": "Detecting judge drift is a sample-sizing problem, not a calendar cadence",
+      "slug": "detecting-judge-drift-is-a-sample-sizing-problem-not-a-calendar-cadence",
+      "inputs": [
+        "notes-on-your-llm-judge-is-a-measurement-instrument-calibrate-it",
+        "uncalibrated-judges-may-comment-but-must-never-block-the-merge"
+      ],
+      "provenance_urls": [
+        "https://formation.dev/blog/llm-judge-calibration-evaluation-drift",
+        "https://pnakhat.com/writing/llm-judge-calibration-ci.html",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/",
+        "https://www.ratkonikolic.com/p/evaluation-how-do-you-know-any-of",
+        "https://arxiv.org/html/2604.22891v4",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2027-01-02T02:11:26Z",
+      "updated_at": "2027-01-02T02:11:26Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/detecting-judge-drift-is-a-sample-sizing-problem-not-a-calendar-cadence.md"
     }
   ],
   "edges": [
@@ -80749,6 +80804,41 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-completion-rose-11-5-points-safety-failures-rose-43-9-designing-per-surface-promotion",
+      "target": "code-review",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-completion-rose-11-5-points-safety-failures-rose-43-9-designing-per-surface-promotion",
+      "target": "agent-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-completion-rose-11-5-points-safety-failures-rose-43-9-designing-per-surface-promotion",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "per-surface-gates-keep-self-evolving-harness-promotion-honest",
+      "target": "code-review",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "per-surface-gates-keep-self-evolving-harness-promotion-honest",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -85420,6 +85510,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-your-llm-judge-is-a-measurement-instrument-calibrate-it",
+      "target": "raw-your-llm-judge-is-a-measurement-instrument-calibrate-it"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-your-llm-judge-is-untested-software-gate-it-like-the-rest-of-the-suite",
       "target": "raw-your-llm-judge-is-untested-software-gate-it-like-the-rest-of-the-suite"
     },
@@ -89346,6 +89441,16 @@
       "target": "agentic-coding-expands-what-s-buildable-but-atrophies-skills",
       "why": "A builds on B's atrophy/supervision-paradox claim by adding concrete mechanisms, interventions, and a supervision rule.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "detecting-judge-drift-is-a-sample-sizing-problem-not-a-calendar-cadence",
+      "target": "notes-on-your-llm-judge-is-a-measurement-instrument-calibrate-it"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "detecting-judge-drift-is-a-sample-sizing-problem-not-a-calendar-cadence",
+      "target": "uncalibrated-judges-may-comment-but-must-never-block-the-merge"
     },
     {
       "type": "SYNTHESIZES",
@@ -97203,36 +97308,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-completion-rose-11-5-points-safety-failures-rose-43-9-designing-per-surface-promotion",
-      "target": "code-review",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-completion-rose-11-5-points-safety-failures-rose-43-9-designing-per-surface-promotion",
-      "target": "agent-harness",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-completion-rose-11-5-points-safety-failures-rose-43-9-designing-per-surface-promotion",
-      "target": "chain-of-thought",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "per-surface-gates-keep-self-evolving-harness-promotion-honest",
-      "target": "code-review",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "per-surface-gates-keep-self-evolving-harness-promotion-honest",
-      "target": "chain-of-thought",
+      "source": "detecting-judge-drift-is-a-sample-sizing-problem-not-a-calendar-cadence",
+      "target": "retrieved-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
