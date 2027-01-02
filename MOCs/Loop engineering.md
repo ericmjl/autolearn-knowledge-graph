@@ -243,6 +243,7 @@
 - [[notes-on-github-gjusev-reliagate-your-agent-passed-ci-once-that-proves-nothing-pass-k-paired|GitHub - Gjusev/reliagate: Your agent passed CI once. That proves nothing. pass^k, paired McNemar and an exit-coded CI gate for AI agents evaluated with repeated runs. Pure Python, zero dependencies.]]
 - [[notes-on-ai-legacy-codebase-modernization-characterization-parity|AI Legacy Codebase Modernization: Characterization & Parity]]
 - [[notes-on-completion-rose-11-5-points-safety-failures-rose-43-9-designing-per-surface-promotion|Completion Rose 11.5 Points, Safety Failures Rose 43.9: Designing Per-Surface Promotion Gates for Self-Evolving Agent Harnesses]]
+- [[notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai|Held-Out Tasks as a Harness Shortcut Defense — AgentPatterns.ai]]
 
 ## Notes
 
@@ -511,6 +512,7 @@
 - [[per-surface-gates-keep-self-evolving-harness-promotion-honest|Per-surface gates keep self-evolving harness promotion honest]]
 - [[drift-alarms-fire-the-refresh-staleness-leakage-and-kappa-gate-it|Drift alarms fire the refresh; staleness, leakage, and kappa gate it]]
 - [[reference-staleness-arrives-with-the-layer-change-not-on-the-calendar|Reference staleness arrives with the layer change, not on the calendar]]
+- [[a-surviving-gain-is-bounded-by-the-evaluated-counterfactual-family|A surviving gain is bounded by the evaluated counterfactual family]]
 
 ## Open questions
 

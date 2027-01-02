@@ -956,6 +956,7 @@
 - [[tiered-canary-thresholds-and-cost-tiered-judging-turn-drift-into-an-alert-ladder|Tiered canary thresholds and cost-tiered judging turn drift into an alert ladder]]
 - [[reference-staleness-arrives-with-the-layer-change-not-on-the-calendar|Reference staleness arrives with the layer change, not on the calendar]]
 - [[a-replay-record-with-repeats-makes-a-judge-score-defensible|A replay record with repeats makes a judge score defensible]]
+- [[a-surviving-gain-is-bounded-by-the-evaluated-counterfactual-family|A surviving gain is bounded by the evaluated counterfactual family]]
 
 ## Open questions
 

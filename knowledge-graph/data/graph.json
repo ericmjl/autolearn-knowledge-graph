@@ -53068,6 +53068,64 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-replay-record-with-repeats-makes-a-judge-score-defensible.md"
+    },
+    {
+      "id": "raw-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
+      "type": "RawArticle",
+      "label": "Held-Out Tasks as a Harness Shortcut Defense \u2014 AgentPatterns.ai",
+      "title": "Held-Out Tasks as a Harness Shortcut Defense \u2014 AgentPatterns.ai",
+      "url": "https://agentpatterns.ai/patterns/anti-patterns/held-out-tasks-as-shortcut-defense/",
+      "hash_sha256": "852ccc9bba17a876",
+      "fetched_at": "2027-01-02T12:01:14Z",
+      "fetch_status": "ok",
+      "domain": "agentpatterns.ai",
+      "path": "raw/held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai.md",
+      "created_at": "2027-01-02T12:05:55Z"
+    },
+    {
+      "id": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
+      "type": "SourceNote",
+      "label": "Notes on: Held-Out Tasks as a Harness Shortcut Defense \u2014 AgentPatterns.ai",
+      "title": "Notes on: Held-Out Tasks as a Harness Shortcut Defense \u2014 AgentPatterns.ai",
+      "raw": "held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
+      "url": "https://agentpatterns.ai/patterns/anti-patterns/held-out-tasks-as-shortcut-defense/",
+      "created_at": "2027-01-02T12:01:35Z",
+      "updated_at": "2027-01-02T12:01:35Z",
+      "path": "source-notes/notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai.md"
+    },
+    {
+      "id": "a-surviving-gain-is-bounded-by-the-evaluated-counterfactual-family",
+      "type": "EvergreenNote",
+      "label": "A surviving gain is bounded by the evaluated counterfactual family",
+      "title": "A surviving gain is bounded by the evaluated counterfactual family",
+      "slug": "a-surviving-gain-is-bounded-by-the-evaluated-counterfactual-family",
+      "inputs": [
+        "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
+        "credit-a-harness-gain-only-when-a-valid-protocol-transform-says-what-survives"
+      ],
+      "provenance_urls": [
+        "https://agentpatterns.ai/patterns/anti-patterns/held-out-tasks-as-shortcut-defense/",
+        "https://redreamality.com/blog/bad-genius-counterfactual-harness-evolution/",
+        "https://arxiv.org/html/2507.05619v2",
+        "https://arxiv.org/abs/2609.18366",
+        "https://arxiv.org/html/2607.12227v4",
+        "https://lilianweng.github.io/posts/2026-07-04-harness/",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://eugeneyan.com/writing/cybersecurity-evals",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent"
+      ],
+      "created_at": "2027-01-02T12:04:48Z",
+      "updated_at": "2027-01-02T12:04:48Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-surviving-gain-is-bounded-by-the-evaluated-counterfactual-family.md"
     }
   ],
   "edges": [
@@ -83648,6 +83706,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
+      "target": "raw-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-heterogeneous-llm-debate-under-adversarial-peers-honest-gains-replacement-costs-and",
       "target": "raw-heterogeneous-llm-debate-under-adversarial-peers-honest-gains-replacement-costs-and"
     },
@@ -87560,6 +87623,16 @@
       "type": "SYNTHESIZES",
       "source": "a-supervisor-boundary-and-persistent-working-memory-keep-self-improving-harness-edits",
       "target": "clustered-failure-mechanisms-not-one-shot-wins-drive-harness-self-edits"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-surviving-gain-is-bounded-by-the-evaluated-counterfactual-family",
+      "target": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-surviving-gain-is-bounded-by-the-evaluated-counterfactual-family",
+      "target": "credit-a-harness-gain-only-when-a-valid-protocol-transform-says-what-survives"
     },
     {
       "type": "SYNTHESIZES",
@@ -98338,6 +98411,48 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
+      "target": "evolved-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
+      "target": "harness-evolution",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
+      "target": "total-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
+      "target": "held-out-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
+      "target": "test-time-scaling",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-surviving-gain-is-bounded-by-the-evaluated-counterfactual-family",
+      "target": "evolved-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }
