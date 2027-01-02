@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1175,
+ "completion_tokens": 1087,
+ "reasoning_tokens": 801,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.1,
+ "completion_tokens_all": 1087,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Challenger",
+   "relation": "part_of",
+   "target": "CHASE",
+   "verdict": "supported",
+   "reason": "Quote says CHASE's Challenger, indicating Challenger is part of CHASE."
+  },
+  {
+   "id": 1,
+   "source": "harness evolution",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench 2.1",
+   "verdict": "supported",
+   "reason": "Terminal-Bench 2.1 is named as the benchmark context for the comparison."
+  },
+  {
+   "id": 2,
+   "source": "harness evolution",
+   "relation": "contrasts_with",
+   "target": "test-time scaling",
+   "verdict": "supported",
+   "reason": "Quote sets harness evolution against test-time scaling with \"may not beat\"."
+  },
+  {
+   "id": 3,
+   "source": "counterfactual search",
+   "relation": "contrasts_with",
+   "target": "fixed-gate baseline",
+   "verdict": "supported",
+   "reason": "Quote compares counterfactual search costs directly against fixed-gate baseline."
+  },
+  {
+   "id": 4,
+   "source": "shortcut",
+   "relation": "part_of",
+   "target": "protocol",
+   "verdict": "supported",
+   "reason": "Quote places the shortcut inside the protocol."
+  },
+  {
+   "id": 5,
+   "source": "CHASE",
+   "relation": "evaluated_on",
+   "target": "Syn-Ledger",
+   "verdict": "supported",
+   "reason": "Quote reports CHASE results on 208 Syn-Ledger certification tasks."
+  },
+  {
+   "id": 6,
+   "source": "CHASE",
+   "relation": "contrasts_with",
+   "target": "HarnessCompass",
+   "verdict": "supported",
+   "reason": "Quote explicitly says CHASE runs against HarnessCompass."
+  }
+ ]
+}

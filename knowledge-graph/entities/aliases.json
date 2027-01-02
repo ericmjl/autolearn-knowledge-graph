@@ -7257,7 +7257,9 @@
   "shortcuts": {
    "name": "shortcuts",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "shortcut"
+   ],
    "status": "auto"
   },
   "tool-level-held-out-tests": {
@@ -74042,6 +74044,132 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "counterfactual-protocol-change": {
+   "name": "Counterfactual protocol change",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "surviving-gain": {
+   "name": "Surviving gain",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "evaluated-family": {
+   "name": "Evaluated family",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "shortcut-neutralized-benchmark": {
+   "name": "Shortcut-neutralized benchmark",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "counterfactual-search": {
+   "name": "Counterfactual search",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fixed-gate-baseline": {
+   "name": "Fixed-gate baseline",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "epsilon-0.05-constraint": {
+   "name": "epsilon=0.05 constraint",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "released-gains": {
+   "name": "released gains",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "seven-validity-invariants": {
+   "name": "Seven validity invariants",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "held-out-tasks-as-a-harness-shortcut-defense": {
+   "name": "Held-Out Tasks as a Harness Shortcut Defense",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "protocol-level-shortcut": {
+   "name": "protocol-level shortcut",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "officeqa-full": {
+   "name": "OfficeQA Full",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "epsilon-0.05-gate": {
+   "name": "epsilon=0.05 gate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "protocol-correlation": {
+   "name": "protocol correlation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "protocol": {
+   "name": "protocol",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "counterfactual": {
+   "name": "counterfactual",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "harnesscompass": {
+   "name": "HarnessCompass",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "zhu-et-al.-2026": {
+   "name": "Zhu et al., 2026",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "llm-reasoning-tests": {
+   "name": "LLM reasoning tests",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "lgmt": {
+   "name": "LGMT",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "zhou-et-al.-2026": {
+   "name": "Zhou et al., 2026",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -116167,6 +116295,126 @@
    "string": 0.8,
    "cosine": 0.833,
    "note": "notes-on-can-you-replay-an-llm-evaluation-score-a-replay-record",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Counterfactual protocol change",
+   "b": "counterfactual probing",
+   "b_id": "counterfactual-probing",
+   "string": 0.769,
+   "cosine": 0.806,
+   "note": "a-surviving-gain-is-bounded-by-the-evaluated-counterfactual-family",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Shortcut-neutralized benchmark",
+   "b": "neutralized benchmark",
+   "b_id": "neutralized-benchmark",
+   "string": 0.824,
+   "cosine": 0.876,
+   "note": "a-surviving-gain-is-bounded-by-the-evaluated-counterfactual-family",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Counterfactual search",
+   "b": "Continual Search",
+   "b_id": "continual-search",
+   "string": 0.757,
+   "cosine": 0.695,
+   "note": "a-surviving-gain-is-bounded-by-the-evaluated-counterfactual-family",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Fixed-gate baseline",
+   "b": "fixed baseline",
+   "b_id": "fixed-baseline",
+   "string": 0.848,
+   "cosine": 0.863,
+   "note": "a-surviving-gain-is-bounded-by-the-evaluated-counterfactual-family",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "released gains",
+   "b": "Release gate",
+   "b_id": "release-gate",
+   "string": 0.8,
+   "cosine": 0.775,
+   "note": "a-surviving-gain-is-bounded-by-the-evaluated-counterfactual-family",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "OfficeQA Full",
+   "b": "OfficeQA",
+   "b_id": "officeqa",
+   "string": 0.762,
+   "cosine": 0.893,
+   "note": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "epsilon=0.05 gate",
+   "b": "epsilon=0.05 constraint",
+   "b_id": "epsilon-0.05-constraint",
+   "string": 0.75,
+   "cosine": 0.82,
+   "note": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "protocol correlation",
+   "b": "protocol perturbations",
+   "b_id": "protocol-perturbations",
+   "string": 0.78,
+   "cosine": 0.743,
+   "note": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "protocol",
+   "b": "protocol layer",
+   "b_id": "protocol-layer",
+   "string": 0.727,
+   "cosine": 0.904,
+   "note": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "counterfactual",
+   "b": "Counterfactual search",
+   "b_id": "counterfactual-search",
+   "string": 0.8,
+   "cosine": 0.932,
+   "note": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Zhu et al., 2026",
+   "b": "Si et al. 2024",
+   "b_id": "si-et-al.-2024",
+   "string": 0.759,
+   "cosine": 0.811,
+   "note": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Zhou et al., 2026",
+   "b": "Zhu et al., 2026",
+   "b_id": "zhu-et-al.-2026",
+   "string": 0.968,
+   "cosine": 0.896,
+   "note": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

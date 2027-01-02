@@ -1,0 +1,46 @@
+{
+ "note": "a-surviving-gain-is-bounded-by-the-evaluated-counterfactual-family",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1028,
+ "completion_tokens": 789,
+ "reasoning_tokens": 606,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.3,
+ "completion_tokens_all": 789,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Counterfactual protocol change",
+   "relation": "improves_on",
+   "target": "Held-out tasks",
+   "verdict": "supported",
+   "reason": "Quote implies counterfactual protocol change moves the variable held-out tasks cannot, extending beyond them."
+  },
+  {
+   "id": 1,
+   "source": "Surviving gain",
+   "relation": "depends_on",
+   "target": "Evaluated family",
+   "verdict": "supported",
+   "reason": "Surviving gain is explicitly bounded by the evaluated family, indicating dependence on it."
+  },
+  {
+   "id": 2,
+   "source": "Counterfactual search",
+   "relation": "contrasts_with",
+   "target": "Fixed-gate baseline",
+   "verdict": "supported",
+   "reason": "Quote sets counterfactual search against fixed-gate baseline via resource-use comparison."
+  },
+  {
+   "id": 3,
+   "source": "epsilon=0.05 constraint",
+   "relation": "contrasts_with",
+   "target": "released gains",
+   "verdict": "supported",
+   "reason": "\"despite\" contrasts epsilon=0.05 constraint with released gains."
+  }
+ ]
+}

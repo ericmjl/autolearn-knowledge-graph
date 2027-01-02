@@ -26301,23 +26301,23 @@
   },
   "chase": {
    "evidence_quote": "a Proposer edits the harness around a fixed model, a Challenger searches executable protocol transforms to maximize gain destruction",
-   "generated_at": "2026-12-06T03:25:41-05:00",
-   "input_hash": "25c48064cbd9cd99",
+   "generated_at": "2027-01-02T07:49:22-05:00",
+   "input_hash": "9566cbf57e535b20",
    "model": "inkling-2-mini",
    "name": "CHASE",
    "prompt_version": "d4",
    "source_notes": [
+    "a-surviving-gain-is-bounded-by-the-evaluated-counterfactual-family",
     "credit-a-harness-gain-only-when-a-valid-protocol-transform-says-what-survives",
     "held-out-gains-need-both-protocol-stress-and-a-reliability-tail",
     "held-out-tasks-still-share-one-protocol-so-harness-gains-need-protocol-stress-tests",
     "notes-on-bad-genius-counterfactual-guided-harness-evolution-beyond-task-specific-shortcuts",
-    "notes-on-bad-genius-when-counterfactual-protocols-expose-harness-evolution-cheats",
-    "when-a-stress-test-gain-evaporates-the-gain-lives-in-the-protocol"
+    "notes-on-bad-genius-when-counterfactual-protocols-expose-harness-evolution-cheats"
    ],
-   "text": "CHASE is a counterfactual harness search and evolution method: a Proposer edits the harness around a fixed model while a Challenger searches executable protocol transforms that preserve the tasks but cut the harness's gain, with a validity firewall rejecting transforms that alter the task, ground truth or scoring, and confirmed losses entering an archive that constrains later updates.",
+   "text": "CHASE is a counterfactual harness-evolution method: a Proposer edits a harness around a fixed model while a Challenger searches protocol transforms that preserve the task but cut the gain, with executable checks and a confirmation threshold gating what enters the archive.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages describe CHASE as a counterfactual harness search/evolution method with Proposer, Challenger, validity firewall, and archive constraining later updates."
+   "verifier_reason": "Passages describe CHASE as a counterfactual harness-evolution method with Proposer/Challenger, executable checks, confirmation threshold and archive."
   },
   "chase-w-hughes": {
    "candidate": "Chase W Hughes is a person who argues that a green exit code from an unattended agent is a self-assessment, not an observation.",
@@ -76560,22 +76560,24 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "held-out-tasks": {
-   "evidence_quote": "held-out tasks catch overfitting but not verifier exploits",
-   "generated_at": "2026-12-30T05:42:31-05:00",
-   "input_hash": "a5b992ababede6fa",
+   "evidence_quote": "Held-out tasks resample the semantic task and leave the benchmark protocol fixed",
+   "generated_at": "2027-01-02T07:49:22-05:00",
+   "input_hash": "8ba2725abc8f4654",
    "model": "inkling-2-mini",
    "name": "held-out tasks",
    "prompt_version": "d4",
    "source_notes": [
     "a-floor-monitor-readout-pushes-the-behavioral-gate-to-out-of-band-held-out-signals",
+    "a-surviving-gain-is-bounded-by-the-evaluated-counterfactual-family",
+    "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
     "notes-on-paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents",
     "notes-on-what-is-rlvr-verifiable-rewards-explained-vencur",
     "tool-evaluation-must-measure-more-than-accuracy"
    ],
-   "text": "Held-out tasks are evaluation tasks separated from search or training; they catch overfitting but not verifier exploits, and reveal improvements beyond expert implementations.",
+   "text": "Held-out tasks are evaluation tasks that resample the semantic task while leaving the benchmark protocol fixed; they help expose overfitting and marginal gains, but they are scored by the same verifier and do not catch verifier exploits.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages define held-out tasks as separated evaluation tasks that catch overfitting but not verifier exploits and reveal improvements beyond expert implementations."
+   "verifier_reason": "Passages define held-out tasks as resampling semantic tasks with fixed protocol, catching overfitting but not verifier exploits."
   },
   "held-out-test-execution": {
    "evidence_quote": "held-out test execution identifies mixed versus hacking regimes",
@@ -105179,24 +105181,24 @@
    "verifier_reason": "Passage directly states MS Teams Graph calls return HTTP 200 with valid token and empty media list, leaving agent to process nothing."
   },
   "mt-bench": {
-   "evidence_quote": "across Chatbot Arena, MT-Bench, and PandaLM",
-   "generated_at": "2026-12-29T13:46:44-05:00",
-   "input_hash": "ad0394adc38c5c42",
+   "evidence_quote": "Exact-match agreement overstates Cohen's kappa by 33 to 41 percentage points on MT-Bench",
+   "generated_at": "2027-01-02T07:49:22-05:00",
+   "input_hash": "a036e6acd72ef659",
    "model": "inkling-2-mini",
    "name": "MT-Bench",
    "prompt_version": "d4",
    "source_notes": [
     "a-judge-may-gate-ci-only-after-chance-corrected-kappa-position-swap-and-per-metric-checks",
+    "a-replay-record-with-repeats-makes-a-judge-score-defensible",
     "fresh-human-labels-and-kappa-keep-a-calibrated-judge-honest",
     "judge-self-agreement-is-consistency-not-validity",
     "notes-on-dial-position-debiased-llm-judges-with-adaptive-human-preference-calibration",
-    "notes-on-fix-llm-judge-consistency-for-engineers-mvvp-mlflow-mlflow",
-    "notes-on-how-to-diagnose-custom-llm-qa-failures-in-7-steps-divinci-ai"
+    "notes-on-fix-llm-judge-consistency-for-engineers-mvvp-mlflow-mlflow"
    ],
-   "text": "MT-Bench is a benchmark used to evaluate LLM judges and their agreement with humans across models.",
+   "text": "MT-Bench is a benchmark used to evaluate LLM judges and model comparisons, where raw agreement is compared against chance-corrected Cohen's kappa and judge reliability.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages use MT-Bench as a benchmark for evaluating LLM judges, raw agreement vs kappa, and judge-human alignment across models."
+   "verifier_reason": "Passages describe MT-Bench as a benchmark for LLM judges, comparing raw agreement against Cohen's kappa and reliability."
   },
   "mugesh-rao": {
    "candidate": "Mugesh Rao is a person who argues that prompt caches in Anthropic Claude, OpenAI, and vLLM work strictly on exact prefix matches, and describes epoch-based append-only compaction as the fix.",
@@ -116921,24 +116923,24 @@
    "verifier_reason": "Passage says the response combined account enforcement, technical controls, and partner coordination; it does not say partner coordination combines those."
   },
   "pass-1": {
-   "evidence_quote": "the user experiences pass@1, not pass@3",
-   "generated_at": "2027-01-02T04:47:25-05:00",
-   "input_hash": "13a624c259f43830",
+   "evidence_quote": "60,000 agentic trajectories swing single-run pass@1 by 2.2 to 6.0 points",
+   "generated_at": "2027-01-02T07:49:22-05:00",
+   "input_hash": "8b2523ea75e67206",
    "model": "inkling-2-mini",
    "name": "pass@1",
    "prompt_version": "d4",
    "source_notes": [
     "a-held-out-gain-counts-only-if-it-clears-a-matched-budget-baseline",
     "a-held-out-partition-inside-a-fixed-benchmark-measures-search-depth-not-design",
+    "a-replay-record-with-repeats-makes-a-judge-score-defensible",
     "agents-discover-solutions-but-rarely-act-on-them",
     "anchored-bipolicy-separation-preserves-self-play-red-teaming-pressure",
-    "checkpoints-holding-graph-state-and-pending-approvals-make-long-running-agents-recoverable",
-    "ci-retry-settings-gate-on-pass-k-not-on-reliability"
+    "checkpoints-holding-graph-state-and-pending-approvals-make-long-running-agents-recoverable"
    ],
-   "text": "pass@1 is the single-attempt success measure for agents and models, reported across benchmarks and horizons; users experience pass@1 rather than higher-k variants.",
+   "text": "pass@1 is a single-run success score used to compare harnesses, agents and checkpoints; it can swing across runs and fall as task horizon grows.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages report pass@1 across benchmarks and horizons and state users experience pass@1 rather than higher-k variants."
+   "verifier_reason": "Passages describe pass@1 as a single-run success score used to compare harnesses/agents, swinging across runs and falling with horizon."
   },
   "pass-10": {
    "candidate": "pass@10 is the score that falls when narrow in-distribution fine-tuning compresses the explored solution space, alongside interaction rate.",
@@ -157478,5 +157480,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2027-01-02T05:49:47-05:00"
+ "updated_at": "2027-01-02T07:49:56-05:00"
 }

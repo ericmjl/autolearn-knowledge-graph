@@ -1,0 +1,120 @@
+{
+ "note": "a-surviving-gain-is-bounded-by-the-evaluated-counterfactual-family",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "784df60cf1c5d41e",
+ "extracted_at": "2027-01-02T07:08:51-05:00",
+ "prompt_tokens": 1492,
+ "completion_tokens": 5610,
+ "reasoning_tokens": 4705,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 120.8,
+ "completion_tokens_all": 5610,
+ "entities": [
+  {
+   "name": "Held-out tasks",
+   "type": "Method",
+   "quote": "Held-out tasks resample the semantic question and leave the benchmark protocol fixed"
+  },
+  {
+   "name": "Counterfactual protocol change",
+   "type": "Concept",
+   "quote": "the counterfactual protocol change moves the one variable held-out tasks cannot"
+  },
+  {
+   "name": "Surviving gain",
+   "type": "Concept",
+   "quote": "A surviving gain is bounded by the evaluated family, not the benchmark."
+  },
+  {
+   "name": "Evaluated family",
+   "type": "Concept",
+   "quote": "A surviving gain is bounded by the evaluated family, not the benchmark."
+  },
+  {
+   "name": "Syn-Ledger",
+   "type": "Dataset",
+   "quote": "On the 208 Syn-Ledger certification tasks"
+  },
+  {
+   "name": "Shortcut-neutralized benchmark",
+   "type": "Concept",
+   "quote": "the same method gained 23.08% under the shortcut-neutralized benchmark against 5.29% released"
+  },
+  {
+   "name": "Counterfactual search",
+   "type": "Method",
+   "quote": "The counterfactual search ran 2.47 times the attempts and 2.43 times the tokens of the fixed-gate baseline"
+  },
+  {
+   "name": "Fixed-gate baseline",
+   "type": "Method",
+   "quote": "The counterfactual search ran 2.47 times the attempts and 2.43 times the tokens of the fixed-gate baseline"
+  },
+  {
+   "name": "epsilon=0.05 constraint",
+   "type": "Concept",
+   "quote": "every second-round candidate violated the epsilon=0.05 constraint despite released gains as high as 15.31%"
+  },
+  {
+   "name": "released gains",
+   "type": "Concept",
+   "quote": "every second-round candidate violated the epsilon=0.05 constraint despite released gains as high as 15.31%"
+  },
+  {
+   "name": "Seven validity invariants",
+   "type": "Concept",
+   "quote": "The seven validity invariants gate each transformation"
+  },
+  {
+   "name": "CHASE",
+   "type": "Dataset",
+   "quote": "on CHASE's first round the Challenger re-encoded retrieved text as table context"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Counterfactual protocol change",
+   "relation": "improves_on",
+   "target": "Held-out tasks",
+   "quote": "Held-out tasks resample the semantic question and leave the benchmark protocol fixed, so a shortcut that lives in the protocol survives the swap. In the held-out-tasks source, the counterfactual protocol change moves the one variable held-out tasks cannot",
+   "verifier": "supported",
+   "verifier_reason": "Quote implies counterfactual protocol change moves the variable held-out tasks cannot, extending beyond them."
+  },
+  {
+   "source": "Surviving gain",
+   "relation": "depends_on",
+   "target": "Evaluated family",
+   "quote": "A surviving gain is bounded by the evaluated family, not the benchmark.",
+   "verifier": "supported",
+   "verifier_reason": "Surviving gain is explicitly bounded by the evaluated family, indicating dependence on it."
+  },
+  {
+   "source": "Counterfactual search",
+   "relation": "contrasts_with",
+   "target": "Fixed-gate baseline",
+   "quote": "The counterfactual search ran 2.47 times the attempts and 2.43 times the tokens of the fixed-gate baseline",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets counterfactual search against fixed-gate baseline via resource-use comparison."
+  },
+  {
+   "source": "epsilon=0.05 constraint",
+   "relation": "contrasts_with",
+   "target": "released gains",
+   "quote": "every second-round candidate violated the epsilon=0.05 constraint despite released gains as high as 15.31%",
+   "verifier": "supported",
+   "verifier_reason": "\"despite\" contrasts epsilon=0.05 constraint with released gains."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

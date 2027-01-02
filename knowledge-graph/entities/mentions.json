@@ -5685,7 +5685,7 @@
   "type": "Concept",
   "quote": "A replay record with repeats makes a judge score defensible",
   "id": "replay-record",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-replay-record-with-repeats-makes-a-judge-score-defensible",
@@ -5703,7 +5703,7 @@
   "type": "Tool",
   "quote": "1,000 completions of one prompt at temperature 0 on Qwen3-235B-A22B-Instruct-2507 produced 80 unique outputs",
   "id": "qwen3-235b-a22b-instruct-2507",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-replay-record-with-repeats-makes-a-judge-score-defensible",
@@ -5730,7 +5730,7 @@
   "type": "Method",
   "quote": "only batch-invariant kernels made all 1,000 identical",
   "id": "batch-invariant-kernels",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-replay-record-with-repeats-makes-a-judge-score-defensible",
@@ -7395,6 +7395,114 @@
   "type": "Dataset",
   "quote": "an exp-020 late-budget trigger plus a verify-count gate plus an output-side reasoning downgrade moved large-scale-text-editing from 1/6 to 3/3",
   "id": "large-scale-text-editing",
+  "how": "alias"
+ },
+ {
+  "note": "a-surviving-gain-is-bounded-by-the-evaluated-counterfactual-family",
+  "kind": "evergreen",
+  "surface": "Held-out tasks",
+  "type": "Method",
+  "quote": "Held-out tasks resample the semantic question and leave the benchmark protocol fixed",
+  "id": "held-out-tasks",
+  "how": "alias"
+ },
+ {
+  "note": "a-surviving-gain-is-bounded-by-the-evaluated-counterfactual-family",
+  "kind": "evergreen",
+  "surface": "Counterfactual protocol change",
+  "type": "Concept",
+  "quote": "the counterfactual protocol change moves the one variable held-out tasks cannot",
+  "id": "counterfactual-protocol-change",
+  "how": "new"
+ },
+ {
+  "note": "a-surviving-gain-is-bounded-by-the-evaluated-counterfactual-family",
+  "kind": "evergreen",
+  "surface": "Surviving gain",
+  "type": "Concept",
+  "quote": "A surviving gain is bounded by the evaluated family, not the benchmark.",
+  "id": "surviving-gain",
+  "how": "new"
+ },
+ {
+  "note": "a-surviving-gain-is-bounded-by-the-evaluated-counterfactual-family",
+  "kind": "evergreen",
+  "surface": "Evaluated family",
+  "type": "Concept",
+  "quote": "A surviving gain is bounded by the evaluated family, not the benchmark.",
+  "id": "evaluated-family",
+  "how": "new"
+ },
+ {
+  "note": "a-surviving-gain-is-bounded-by-the-evaluated-counterfactual-family",
+  "kind": "evergreen",
+  "surface": "Syn-Ledger",
+  "type": "Dataset",
+  "quote": "On the 208 Syn-Ledger certification tasks",
+  "id": "syn-ledger",
+  "how": "alias"
+ },
+ {
+  "note": "a-surviving-gain-is-bounded-by-the-evaluated-counterfactual-family",
+  "kind": "evergreen",
+  "surface": "Shortcut-neutralized benchmark",
+  "type": "Concept",
+  "quote": "the same method gained 23.08% under the shortcut-neutralized benchmark against 5.29% released",
+  "id": "shortcut-neutralized-benchmark",
+  "how": "new"
+ },
+ {
+  "note": "a-surviving-gain-is-bounded-by-the-evaluated-counterfactual-family",
+  "kind": "evergreen",
+  "surface": "Counterfactual search",
+  "type": "Method",
+  "quote": "The counterfactual search ran 2.47 times the attempts and 2.43 times the tokens of the fixed-gate baseline",
+  "id": "counterfactual-search",
+  "how": "new"
+ },
+ {
+  "note": "a-surviving-gain-is-bounded-by-the-evaluated-counterfactual-family",
+  "kind": "evergreen",
+  "surface": "Fixed-gate baseline",
+  "type": "Method",
+  "quote": "The counterfactual search ran 2.47 times the attempts and 2.43 times the tokens of the fixed-gate baseline",
+  "id": "fixed-gate-baseline",
+  "how": "new"
+ },
+ {
+  "note": "a-surviving-gain-is-bounded-by-the-evaluated-counterfactual-family",
+  "kind": "evergreen",
+  "surface": "epsilon=0.05 constraint",
+  "type": "Concept",
+  "quote": "every second-round candidate violated the epsilon=0.05 constraint despite released gains as high as 15.31%",
+  "id": "epsilon-0.05-constraint",
+  "how": "new"
+ },
+ {
+  "note": "a-surviving-gain-is-bounded-by-the-evaluated-counterfactual-family",
+  "kind": "evergreen",
+  "surface": "released gains",
+  "type": "Concept",
+  "quote": "every second-round candidate violated the epsilon=0.05 constraint despite released gains as high as 15.31%",
+  "id": "released-gains",
+  "how": "new"
+ },
+ {
+  "note": "a-surviving-gain-is-bounded-by-the-evaluated-counterfactual-family",
+  "kind": "evergreen",
+  "surface": "Seven validity invariants",
+  "type": "Concept",
+  "quote": "The seven validity invariants gate each transformation",
+  "id": "seven-validity-invariants",
+  "how": "new"
+ },
+ {
+  "note": "a-surviving-gain-is-bounded-by-the-evaluated-counterfactual-family",
+  "kind": "evergreen",
+  "surface": "CHASE",
+  "type": "Dataset",
+  "quote": "on CHASE's first round the Challenger re-encoded retrieved text as table context",
+  "id": "chase",
   "how": "alias"
  },
  {
@@ -68514,7 +68622,7 @@
   "type": "Organization",
   "quote": "In the Thinking Machines Lab experiment",
   "id": "thinking-machines-lab",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-can-you-replay-an-llm-evaluation-score-a-replay-record",
@@ -68532,7 +68640,7 @@
   "type": "Concept",
   "quote": "scorer version, and the raw outputs.",
   "id": "raw-outputs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-can-you-replay-an-llm-evaluation-score-a-replay-record",
@@ -68550,7 +68658,7 @@
   "type": "Concept",
   "quote": "60,000 agentic trajectories",
   "id": "agentic-trajectories",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide",
@@ -90880,6 +90988,231 @@
   "quote": "Single-harness Global evolution stagnates on heterogeneous task sets, and variant isolation fixes it.",
   "id": "global-evolution",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "Held-Out Tasks as a Harness Shortcut Defense",
+  "type": "Concept",
+  "quote": "Notes on: Held-Out Tasks as a Harness Shortcut Defense — AgentPatterns.ai",
+  "id": "held-out-tasks-as-a-harness-shortcut-defense",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "AgentPatterns.ai",
+  "type": "Organization",
+  "quote": "Notes on: Held-Out Tasks as a Harness Shortcut Defense — AgentPatterns.ai",
+  "id": "agentpatterns.ai",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "Held-out tasks",
+  "type": "Concept",
+  "quote": "Held-out tasks resample the semantic task and leave the benchmark protocol fixed",
+  "id": "held-out-tasks",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "protocol-level shortcut",
+  "type": "Concept",
+  "quote": "so a protocol-level shortcut survives the swap",
+  "id": "protocol-level-shortcut",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "OfficeQA Full",
+  "type": "Dataset",
+  "quote": "58.1% of OfficeQA Full questions mentioning numerical scales",
+  "id": "officeqa-full",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "CHASE",
+  "type": "Method",
+  "quote": "CHASE's Challenger re-encoding retrieved text as table context",
+  "id": "chase",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "Challenger",
+  "type": "Method",
+  "quote": "CHASE's Challenger re-encoding retrieved text as table context",
+  "id": "challenger",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "Delta_BS",
+  "type": "Metric",
+  "quote": "the difference measures the 'bad genius' excess gain, Delta_BS",
+  "id": "delta_bs",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "Terminal-Bench 2.1",
+  "type": "Dataset",
+  "quote": "harness evolution may not beat test-time scaling (Terminal-Bench 2.1)",
+  "id": "terminal-bench-2.0",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "harness evolution",
+  "type": "Method",
+  "quote": "harness evolution may not beat test-time scaling (Terminal-Bench 2.1)",
+  "id": "harness-evolution",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "test-time scaling",
+  "type": "Method",
+  "quote": "harness evolution may not beat test-time scaling (Terminal-Bench 2.1)",
+  "id": "test-time-scaling",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "counterfactual search",
+  "type": "Method",
+  "quote": "the counterfactual search costs 2.47x attempts and 2.43x tokens of the fixed-gate baseline",
+  "id": "counterfactual-search",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "fixed-gate baseline",
+  "type": "Method",
+  "quote": "the counterfactual search costs 2.47x attempts and 2.43x tokens of the fixed-gate baseline",
+  "id": "fixed-gate-baseline",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "epsilon=0.05 gate",
+  "type": "Concept",
+  "quote": "second-round candidates all violated the epsilon=0.05 gate",
+  "id": "epsilon-0.05-gate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "protocol correlation",
+  "type": "Concept",
+  "quote": "A benchmark carries a protocol: file names, directory layout, metadata, tool aliases, demonstration order, feedback format (Zhu et al., 2026, section 3.1). Held-out evaluation resamples the tasks and holds that fixed, so tasks change but the protocol correlation does not.",
+  "id": "protocol-correlation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "protocol",
+  "type": "Concept",
+  "quote": "A benchmark carries a protocol: file names, directory layout, metadata, tool aliases, demonstration order, feedback format (Zhu et al., 2026, section 3.1).",
+  "id": "protocol",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "shortcut",
+  "type": "Concept",
+  "quote": "A shortcut in the protocol survives task swap.",
+  "id": "shortcuts",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "counterfactual",
+  "type": "Concept",
+  "quote": "One counterfactual flips a positive gain into a reversal.",
+  "id": "counterfactual",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "Syn-Ledger",
+  "type": "Dataset",
+  "quote": "On the 208 Syn-Ledger certification tasks, all three optimized methods gained more over the starting harness under the shortcut-neutralized benchmark than under the released one; CHASE gained 23.08% versus 5.29%, with absolute scores falling from 87.18% to 38.30% (Zhu et al., 2026, Table 2).",
+  "id": "syn-ledger",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "HarnessCompass",
+  "type": "Method",
+  "quote": "Against HarnessCompass, the fixed-gate baseline, CHASE runs 2.47 times as many attempts and uses 2.43 times as many total tokens during search (Zhu et al., 2026, section C.5).",
+  "id": "harnesscompass",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "Zhu et al., 2026",
+  "type": "Paper",
+  "quote": "A benchmark carries a protocol: file names, directory layout, metadata, tool aliases, demonstration order, feedback format (Zhu et al., 2026, section 3.1).",
+  "id": "zhu-et-al.-2026",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "semantic drift",
+  "type": "Concept",
+  "quote": "informal transformations frequently introduce semantic drift",
+  "id": "semantic-drift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "LLM reasoning tests",
+  "type": "Concept",
+  "quote": "Writing about LLM reasoning tests",
+  "id": "llm-reasoning-tests",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "LGMT",
+  "type": "Organization",
+  "quote": "the LGMT authors say informal transformations frequently introduce semantic drift",
+  "id": "lgmt",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "Zhou et al., 2026",
+  "type": "Paper",
+  "quote": "(Zhou et al., 2026, section 1)",
+  "id": "zhou-et-al.-2026",
+  "how": "new"
  },
  {
   "note": "notes-on-heterogeneous-llm-debate-under-adversarial-peers-honest-gains-replacement-costs-and",
