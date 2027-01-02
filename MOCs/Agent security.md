@@ -165,6 +165,7 @@
 - [[notes-on-private-benchmark-contamination-rotation-and-holdout-hygiene-for-ai-labs|Private Benchmark Contamination, Rotation, and Holdout Hygiene for AI Labs]]
 - [[notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility|Multi-Agent Observability: A Guide to Interaction-Level Visibility]]
 - [[notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains|Certified Taps: Private White-Box Monitoring for Agentic Supply Chains]]
+- [[notes-on-the-attacker-in-the-mirror-breaking-self-consistency-in-safety-via-anchored-bipolicy-self|The Attacker in the Mirror: Breaking Self-Consistency in Safety via Anchored Bipolicy Self-Play]]
 
 ## Notes
 
@@ -324,6 +325,7 @@
 - [[per-surface-gates-keep-self-evolving-harness-promotion-honest|Per-surface gates keep self-evolving harness promotion honest]]
 - [[signed-delegation-receipts-make-each-hop-s-authority-verifiable|Signed delegation receipts make each hop's authority verifiable]]
 - [[one-signature-over-the-whole-call-with-the-issuer-s-stake-on-the-line|One signature over the whole call, with the issuer's stake on the line]]
+- [[anchored-bipolicy-separation-preserves-self-play-red-teaming-pressure|Anchored bipolicy separation preserves self-play red-teaming pressure]]
 
 ## Open questions
 

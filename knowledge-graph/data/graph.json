@@ -52832,6 +52832,59 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/tail-based-sampling-with-per-stratum-floors-keeps-rare-agent-failures-visible.md"
+    },
+    {
+      "id": "raw-the-attacker-in-the-mirror-breaking-self-consistency-in-safety-via-anchored-bipolicy-self",
+      "type": "RawArticle",
+      "label": "The Attacker in the Mirror: Breaking Self-Consistency in Safety via Anchored Bipolicy Self-Play",
+      "title": "The Attacker in the Mirror: Breaking Self-Consistency in Safety via Anchored Bipolicy Self-Play",
+      "url": "https://www.alphaxiv.org/abs/2605.08427",
+      "hash_sha256": "db228c45a2715494",
+      "fetched_at": "2027-01-02T08:01:50Z",
+      "fetch_status": "ok",
+      "domain": "www.alphaxiv.org",
+      "path": "raw/the-attacker-in-the-mirror-breaking-self-consistency-in-safety-via-anchored-bipolicy-self.md",
+      "created_at": "2027-01-02T08:08:39Z"
+    },
+    {
+      "id": "notes-on-the-attacker-in-the-mirror-breaking-self-consistency-in-safety-via-anchored-bipolicy-self",
+      "type": "SourceNote",
+      "label": "Notes on: The Attacker in the Mirror: Breaking Self-Consistency in Safety via Anchored Bipolicy Self-Play",
+      "title": "Notes on: The Attacker in the Mirror: Breaking Self-Consistency in Safety via Anchored Bipolicy Self-Play",
+      "raw": "the-attacker-in-the-mirror-breaking-self-consistency-in-safety-via-anchored-bipolicy-self",
+      "url": "https://www.alphaxiv.org/abs/2605.08427",
+      "created_at": "2027-01-02T08:02:30Z",
+      "updated_at": "2027-01-02T08:02:30Z",
+      "path": "source-notes/notes-on-the-attacker-in-the-mirror-breaking-self-consistency-in-safety-via-anchored-bipolicy-self.md"
+    },
+    {
+      "id": "anchored-bipolicy-separation-preserves-self-play-red-teaming-pressure",
+      "type": "EvergreenNote",
+      "label": "Anchored bipolicy separation preserves self-play red-teaming pressure",
+      "title": "Anchored bipolicy separation preserves self-play red-teaming pressure",
+      "slug": "anchored-bipolicy-separation-preserves-self-play-red-teaming-pressure",
+      "inputs": [
+        "notes-on-the-attacker-in-the-mirror-breaking-self-consistency-in-safety-via-anchored-bipolicy-self",
+        "self-play-red-teaming-turns-improving-defenders-into-stronger-adversaries"
+      ],
+      "provenance_urls": [
+        "https://www.alphaxiv.org/abs/2605.08427",
+        "https://arxiv.org/abs/2607.26115",
+        "https://arxiv.org/abs/2605.09684?context=cs.AI",
+        "https://facebookresearch.github.io/RAM/blogs/hackbench/",
+        "https://arxiv.org/html/2606.04923v3",
+        "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2027-01-02T08:07:35Z",
+      "updated_at": "2027-01-02T08:07:35Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/anchored-bipolicy-separation-preserves-self-play-red-teaming-pressure.md"
     }
   ],
   "edges": [
@@ -81314,6 +81367,62 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-trace-sampling-for-agents-which-of-10-million-daily-spans-are-worth-keeping-tianpan-co",
+      "target": "agent-traces",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-trace-sampling-for-agents-which-of-10-million-daily-spans-are-worth-keeping-tianpan-co",
+      "target": "prompt-injection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-trace-sampling-for-agents-which-of-10-million-daily-spans-are-worth-keeping-tianpan-co",
+      "target": "lower-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-trace-sampling-for-agents-which-of-10-million-daily-spans-are-worth-keeping-tianpan-co",
+      "target": "token-spend",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "tail-based-sampling-with-per-stratum-floors-keeps-rare-agent-failures-visible",
+      "target": "agent-traces",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "tail-based-sampling-with-per-stratum-floors-keeps-rare-agent-failures-visible",
+      "target": "prompt-injection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "tail-based-sampling-with-per-stratum-floors-keeps-rare-agent-failures-visible",
+      "target": "tool-choice",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "tail-based-sampling-with-per-stratum-floors-keeps-rare-agent-failures-visible",
+      "target": "agent-failures",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -85275,6 +85384,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-the-attacker-in-the-mirror-breaking-self-consistency-in-safety-via-anchored-bipolicy-self",
+      "target": "raw-the-attacker-in-the-mirror-breaking-self-consistency-in-safety-via-anchored-bipolicy-self"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-the-best-laid-schemes-coordinated-sabotage-and-monitoring-in-multi-agent-systems",
       "target": "raw-the-best-laid-schemes-coordinated-sabotage-and-monitoring-in-multi-agent-systems"
     },
@@ -88023,6 +88137,16 @@
       "type": "SYNTHESIZES",
       "source": "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift",
       "target": "judge-drift-is-caught-by-strategic-sampling-over-component-level-traces"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "anchored-bipolicy-separation-preserves-self-play-red-teaming-pressure",
+      "target": "notes-on-the-attacker-in-the-mirror-breaking-self-consistency-in-safety-via-anchored-bipolicy-self"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "anchored-bipolicy-separation-preserves-self-play-red-teaming-pressure",
+      "target": "self-play-red-teaming-turns-improving-defenders-into-stronger-adversaries"
     },
     {
       "type": "SYNTHESIZES",
@@ -97863,57 +97987,15 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-trace-sampling-for-agents-which-of-10-million-daily-spans-are-worth-keeping-tianpan-co",
-      "target": "agent-traces",
+      "source": "notes-on-the-attacker-in-the-mirror-breaking-self-consistency-in-safety-via-anchored-bipolicy-self",
+      "target": "attack-success",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-trace-sampling-for-agents-which-of-10-million-daily-spans-are-worth-keeping-tianpan-co",
-      "target": "prompt-injection",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-trace-sampling-for-agents-which-of-10-million-daily-spans-are-worth-keeping-tianpan-co",
-      "target": "lower-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-trace-sampling-for-agents-which-of-10-million-daily-spans-are-worth-keeping-tianpan-co",
-      "target": "token-spend",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "tail-based-sampling-with-per-stratum-floors-keeps-rare-agent-failures-visible",
-      "target": "agent-traces",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "tail-based-sampling-with-per-stratum-floors-keeps-rare-agent-failures-visible",
-      "target": "prompt-injection",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "tail-based-sampling-with-per-stratum-floors-keeps-rare-agent-failures-visible",
-      "target": "tool-choice",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "tail-based-sampling-with-per-stratum-floors-keeps-rare-agent-failures-visible",
-      "target": "agent-failures",
+      "source": "anchored-bipolicy-separation-preserves-self-play-red-teaming-pressure",
+      "target": "attack-success",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
