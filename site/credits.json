@@ -1959,6 +1959,13 @@
   "publication": "LatentMesh",
   "date": "2026-04-05"
  },
+ "drift-to-action-controllers-budgeted-interventions-with-online-risk-certificates": {
+  "title": "Drift-to-Action Controllers: Budgeted Interventions with Online Risk Certificates",
+  "url": "https://arxiv.org/html/2603.08578",
+  "authors": "Ismail Lamaakal Email ismail lamaakal ac ma",
+  "publication": "arXiv",
+  "date": "2012-01-02"
+ },
  "duplicate-vector-search-chunks-deterministic-ids-beat-random-ids-during-ingestion": {
   "title": "Duplicate Vector Search Chunks: Deterministic IDs Beat Random IDs During Ingestion",
   "url": "https://dev.to/robertmiller4179/duplicate-vector-search-chunks-deterministic-ids-beat-random-ids-during-ingestion-1i81",
