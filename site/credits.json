@@ -2484,6 +2484,13 @@
   "publication": "GitHub",
   "date": "2026-08-05"
  },
+ "gke-agent-sandbox-rl-sdk-understanding-the-45-claim": {
+  "title": "GKE Agent Sandbox RL SDK: Understanding the 45× Claim",
+  "url": "https://musthave.ai/gke-agent-sandbox-rl-sdk-startup-benchmark/",
+  "authors": "Abdessalam Alaoui",
+  "publication": "Musthave.AI",
+  "date": "2026-09-30"
+ },
  "golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse": {
   "title": "Golden dataset evaluation: build and maintain LLM test sets - Langfuse",
   "url": "https://langfuse.com/resources/engineering/golden-dataset-evaluation",
