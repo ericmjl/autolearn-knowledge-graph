@@ -60,6 +60,7 @@ Agents that do data analysis and exploration: notebooks, dataframes, SQL, plotti
 - [[notes-on-arxiv-org-abs-2604-02767|arxiv.org/abs/2604.02767]]
 - [[notes-on-5-methods-to-detect-drift-in-ml-embeddings|5 methods to detect drift in ML embeddings]]
 - [[notes-on-golden-dataset-for-llm-testing-curate-label-version-2026-qaskills-sh|Golden Dataset for LLM Testing: Curate, Label, Version (2026) | QASkills.sh]]
+- [[notes-on-when-chain-of-thought-is-necessary-language-models-struggle-to-evade-monitors|When Chain of Thought is Necessary, Language Models Struggle to Evade Monitors]]
 
 ## Notes
 

@@ -246,6 +246,7 @@
 - [[notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai|Held-Out Tasks as a Harness Shortcut Defense — AgentPatterns.ai]]
 - [[notes-on-drift-to-action-controllers-budgeted-interventions-with-online-risk-certificates|Drift-to-Action Controllers: Budgeted Interventions with Online Risk Certificates]]
 - [[notes-on-gke-agent-sandbox-rl-sdk-understanding-the-45-claim|GKE Agent Sandbox RL SDK: Understanding the 45× Claim]]
+- [[notes-on-when-chain-of-thought-is-necessary-language-models-struggle-to-evade-monitors|When Chain of Thought is Necessary, Language Models Struggle to Evade Monitors]]
 
 ## Notes
 
@@ -517,6 +518,7 @@
 - [[a-surviving-gain-is-bounded-by-the-evaluated-counterfactual-family|A surviving gain is bounded by the evaluated counterfactual family]]
 - [[an-anytime-valid-risk-certificate-gates-operation-while-labels-lag|An anytime-valid risk certificate gates operation while labels lag]]
 - [[warm-pool-wins-only-survive-a-tail-aware-cost-ledger|Warm-pool wins only survive a tail-aware cost ledger]]
+- [[rl-training-against-a-cot-monitor-teaches-concealment-in-three-transitions|RL training against a CoT monitor teaches concealment in three transitions]]
 
 ## Open questions
 

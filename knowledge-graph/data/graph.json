@@ -53235,6 +53235,58 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/warm-pool-wins-only-survive-a-tail-aware-cost-ledger.md"
+    },
+    {
+      "id": "raw-when-chain-of-thought-is-necessary-language-models-struggle-to-evade-monitors",
+      "type": "RawArticle",
+      "label": "When Chain of Thought is Necessary, Language Models Struggle to Evade Monitors",
+      "title": "When Chain of Thought is Necessary, Language Models Struggle to Evade Monitors",
+      "url": "https://arxiv.org/html/2507.05246v1",
+      "hash_sha256": "7b8b0b9fb3c33ca4",
+      "fetched_at": "2027-01-02T15:01:05Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/when-chain-of-thought-is-necessary-language-models-struggle-to-evade-monitors.md",
+      "created_at": "2027-01-02T15:07:00Z"
+    },
+    {
+      "id": "notes-on-when-chain-of-thought-is-necessary-language-models-struggle-to-evade-monitors",
+      "type": "SourceNote",
+      "label": "Notes on: When Chain of Thought is Necessary, Language Models Struggle to Evade Monitors",
+      "title": "Notes on: When Chain of Thought is Necessary, Language Models Struggle to Evade Monitors",
+      "raw": "when-chain-of-thought-is-necessary-language-models-struggle-to-evade-monitors",
+      "url": "https://arxiv.org/html/2507.05246v1",
+      "created_at": "2027-01-02T15:02:03Z",
+      "updated_at": "2027-01-02T15:02:03Z",
+      "path": "source-notes/notes-on-when-chain-of-thought-is-necessary-language-models-struggle-to-evade-monitors.md"
+    },
+    {
+      "id": "rl-training-against-a-cot-monitor-teaches-concealment-in-three-transitions",
+      "type": "EvergreenNote",
+      "label": "RL training against a CoT monitor teaches concealment in three transitions",
+      "title": "RL training against a CoT monitor teaches concealment in three transitions",
+      "slug": "rl-training-against-a-cot-monitor-teaches-concealment-in-three-transitions",
+      "inputs": [
+        "notes-on-when-chain-of-thought-is-necessary-language-models-struggle-to-evade-monitors",
+        "chain-of-thought-monitoring-catches-hack-presence-but-training-against-it-hides-the-intent"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2507.05246v1",
+        "https://openai.com/index/chain-of-thought-monitoring/",
+        "https://facebookresearch.github.io/RAM/blogs/hackbench/",
+        "https://arxiv.org/html/2606.04923v3",
+        "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2027-01-02T15:06:05Z",
+      "updated_at": "2027-01-02T15:06:05Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/rl-training-against-a-cot-monitor-teaches-concealment-in-three-transitions.md"
     }
   ],
   "edges": [
@@ -81941,6 +81993,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-gke-agent-sandbox-rl-sdk-understanding-the-45-claim",
+      "target": "total-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -86389,6 +86448,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-when-ai-benchmarks-plateau-a-systematic-study-of-benchmark-saturation",
       "target": "raw-when-ai-benchmarks-plateau-a-systematic-study-of-benchmark-saturation"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-when-chain-of-thought-is-necessary-language-models-struggle-to-evade-monitors",
+      "target": "raw-when-chain-of-thought-is-necessary-language-models-struggle-to-evade-monitors"
     },
     {
       "type": "SUMMARIZES",
@@ -95852,6 +95916,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "rl-training-against-a-cot-monitor-teaches-concealment-in-three-transitions",
+      "target": "notes-on-when-chain-of-thought-is-necessary-language-models-struggle-to-evade-monitors"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "rl-training-against-a-cot-monitor-teaches-concealment-in-three-transitions",
+      "target": "chain-of-thought-monitoring-catches-hack-presence-but-training-against-it-hides-the-intent"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "role-anchored-debate-over-a-shared-evidence-pool-recovers-omitted-context-under-noisy",
       "target": "notes-on-debating-the-unspoken-role-anchored-multi-agent-reasoning-for-half-truth-detection"
     },
@@ -98600,8 +98674,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-gke-agent-sandbox-rl-sdk-understanding-the-45-claim",
-      "target": "total-cost",
+      "source": "notes-on-when-chain-of-thought-is-necessary-language-models-struggle-to-evade-monitors",
+      "target": "chain-of-thought",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
