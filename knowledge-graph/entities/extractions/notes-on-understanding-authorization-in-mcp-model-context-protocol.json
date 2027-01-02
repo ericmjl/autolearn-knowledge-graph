@@ -1,0 +1,177 @@
+{
+ "note": "notes-on-understanding-authorization-in-mcp-model-context-protocol",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "cb655991d843eceb",
+ "extracted_at": "2027-01-01T18:16:45-05:00",
+ "prompt_tokens": 1803,
+ "completion_tokens": 6914,
+ "reasoning_tokens": 5652,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 318.7,
+ "completion_tokens_all": 6914,
+ "entities": [
+  {
+   "name": "Model Context Protocol",
+   "type": "Tool",
+   "quote": "Authorization in the Model Context Protocol follows OAuth 2.1"
+  },
+  {
+   "name": "OAuth 2.1",
+   "type": "Concept",
+   "quote": "Authorization in the Model Context Protocol follows OAuth 2.1"
+  },
+  {
+   "name": "Protected Resource Metadata",
+   "type": "Concept",
+   "quote": "the WWW-Authenticate header can point to the Protected Resource Metadata document"
+  },
+  {
+   "name": "PKCE",
+   "type": "Method",
+   "quote": "User authorization uses PKCE and the resource parameter."
+  },
+  {
+   "name": "MCP server",
+   "type": "Tool",
+   "quote": "The MCP server is an OAuth resource server in which it validates access tokens and doesn't issue them"
+  },
+  {
+   "name": "Authorization header",
+   "type": "Concept",
+   "quote": "The MCP server requires the access token in the Authorization header and never in the URL"
+  },
+  {
+   "name": "401",
+   "type": "Concept",
+   "quote": "A client sending a request without a valid token gets a 401"
+  },
+  {
+   "name": "403",
+   "type": "Concept",
+   "quote": "When the token lacks a scope, the server responds 403 with an insufficient_scope challenge"
+  },
+  {
+   "name": "WWW-Authenticate header",
+   "type": "Concept",
+   "quote": "the WWW-Authenticate header can point to the Protected Resource Metadata document"
+  },
+  {
+   "name": "resource parameter",
+   "type": "Concept",
+   "quote": "The client opens the authorization_endpoint with a PKCE code_challenge and a resource parameter set to the MCP server's URL (RFC 8707)"
+  },
+  {
+   "name": "step-up flow",
+   "type": "Method",
+   "quote": "A valid token with a missing scope earns a 403 insufficient_scope challenge and a step-up flow."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Model Context Protocol",
+   "relation": "uses",
+   "target": "OAuth 2.1",
+   "quote": "Authorization in the Model Context Protocol follows OAuth 2.1",
+   "verifier": "supported",
+   "verifier_reason": "Quote says MCP authorization follows OAuth 2.1.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Model Context Protocol",
+   "relation": "uses",
+   "target": "Protected Resource Metadata",
+   "quote": "The Model Context Protocol guidance on authorization explains how an MCP server acts as an OAuth 2.1 resource server: it validates access tokens rather than issuing them, and drives the client through Protected Resource Metadata discovery",
+   "verifier": "supported",
+   "verifier_reason": "MCP server drives client through Protected Resource Metadata discovery.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "MCP server",
+   "relation": "uses",
+   "target": "Authorization header",
+   "quote": "The MCP server requires the access token in the Authorization header and never in the URL",
+   "verifier": "supported",
+   "verifier_reason": "Server requires access token in the Authorization header.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "MCP server",
+   "relation": "uses",
+   "target": "401",
+   "quote": "The MCP server requires the access token in the Authorization header and never in the URL; before processing, it validates the token and confirms it was issued for this server, rejecting with 401 when the token is invalid or expired",
+   "verifier": "supported",
+   "verifier_reason": "Server rejects invalid/expired tokens with 401.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "MCP server",
+   "relation": "uses",
+   "target": "OAuth 2.1",
+   "quote": "The Model Context Protocol guidance on authorization explains how an MCP server acts as an OAuth 2.1 resource server",
+   "verifier": "supported",
+   "verifier_reason": "MCP server acts as an OAuth 2.1 resource server.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Model Context Protocol",
+    "relation": "uses",
+    "target": "PKCE",
+    "quote": "The Model Context Protocol guidance on authorization explains how an MCP server acts as an OAuth 2.1 resource server: it validates access tokens rather than issuing them, and drives the client through Protected Resource Metadata discovery, authorization server discovery, client registration, PKCE-based user authorization, and per-request token validation."
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 10
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "WWW-Authenticate header",
+   "relation": "uses",
+   "target": "Protected Resource Metadata",
+   "quote": "the WWW-Authenticate header can point to the Protected Resource Metadata document",
+   "verifier": "co_mention",
+   "verifier_reason": "Header can point to PRM document; no active use asserted."
+  },
+  {
+   "source": "401",
+   "relation": "uses",
+   "target": "WWW-Authenticate header",
+   "quote": "A client sending a request without a valid token gets a 401; the WWW-Authenticate header can point to the Protected Resource Metadata document",
+   "verifier": "co_mention",
+   "verifier_reason": "401 and WWW-Authenticate mentioned together, no relation asserted."
+  },
+  {
+   "source": "PKCE",
+   "relation": "uses",
+   "target": "resource parameter",
+   "quote": "The client opens the authorization_endpoint with a PKCE code_challenge and a resource parameter set to the MCP server's URL (RFC 8707)",
+   "verifier": "co_mention",
+   "verifier_reason": "PKCE and resource parameter both used by client; no PKCE-uses-resource link."
+  },
+  {
+   "source": "403",
+   "relation": "uses",
+   "target": "step-up flow",
+   "quote": "A valid token with a missing scope earns a 403 insufficient_scope challenge and a step-up flow.",
+   "verifier": "co_mention",
+   "verifier_reason": "403 and step-up flow both earned; no use relation asserted."
+  }
+ ]
+}

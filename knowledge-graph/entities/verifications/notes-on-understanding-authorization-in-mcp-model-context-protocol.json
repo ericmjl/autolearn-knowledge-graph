@@ -1,0 +1,86 @@
+{
+ "note": "notes-on-understanding-authorization-in-mcp-model-context-protocol",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1238,
+ "completion_tokens": 1207,
+ "reasoning_tokens": 847,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 65.4,
+ "completion_tokens_all": 1207,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Model Context Protocol",
+   "relation": "uses",
+   "target": "OAuth 2.1",
+   "verdict": "supported",
+   "reason": "Quote says MCP authorization follows OAuth 2.1."
+  },
+  {
+   "id": 1,
+   "source": "Model Context Protocol",
+   "relation": "uses",
+   "target": "Protected Resource Metadata",
+   "verdict": "supported",
+   "reason": "MCP server drives client through Protected Resource Metadata discovery."
+  },
+  {
+   "id": 2,
+   "source": "MCP server",
+   "relation": "uses",
+   "target": "Authorization header",
+   "verdict": "supported",
+   "reason": "Server requires access token in the Authorization header."
+  },
+  {
+   "id": 3,
+   "source": "MCP server",
+   "relation": "uses",
+   "target": "401",
+   "verdict": "supported",
+   "reason": "Server rejects invalid/expired tokens with 401."
+  },
+  {
+   "id": 4,
+   "source": "WWW-Authenticate header",
+   "relation": "uses",
+   "target": "Protected Resource Metadata",
+   "verdict": "co_mention",
+   "reason": "Header can point to PRM document; no active use asserted."
+  },
+  {
+   "id": 5,
+   "source": "401",
+   "relation": "uses",
+   "target": "WWW-Authenticate header",
+   "verdict": "co_mention",
+   "reason": "401 and WWW-Authenticate mentioned together, no relation asserted."
+  },
+  {
+   "id": 6,
+   "source": "PKCE",
+   "relation": "uses",
+   "target": "resource parameter",
+   "verdict": "co_mention",
+   "reason": "PKCE and resource parameter both used by client; no PKCE-uses-resource link."
+  },
+  {
+   "id": 7,
+   "source": "403",
+   "relation": "uses",
+   "target": "step-up flow",
+   "verdict": "co_mention",
+   "reason": "403 and step-up flow both earned; no use relation asserted."
+  },
+  {
+   "id": 8,
+   "source": "MCP server",
+   "relation": "uses",
+   "target": "OAuth 2.1",
+   "verdict": "supported",
+   "reason": "MCP server acts as an OAuth 2.1 resource server."
+  }
+ ]
+}

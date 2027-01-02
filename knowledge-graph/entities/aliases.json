@@ -20196,7 +20196,9 @@
   "mcp-servers": {
    "name": "MCP servers",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "MCP server"
+   ],
    "status": "auto"
   },
   "agentic-loop": {
@@ -72980,6 +72982,84 @@
    "type": "Person",
    "aliases": [],
    "status": "auto"
+  },
+  "protected-resource-metadata": {
+   "name": "Protected Resource Metadata",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pkce": {
+   "name": "PKCE",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "authorization-header": {
+   "name": "Authorization header",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "401": {
+   "name": "401",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "403": {
+   "name": "403",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "www-authenticate-header": {
+   "name": "WWW-Authenticate header",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "resource-parameter": {
+   "name": "resource parameter",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "step-up-flow": {
+   "name": "step-up flow",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-tool-grants": {
+   "name": "per-tool grants",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "step-up-scopes": {
+   "name": "step-up scopes",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "insufficient_scope": {
+   "name": "insufficient_scope",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "refresh-token-rotation": {
+   "name": "refresh-token rotation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "audience-pinning": {
+   "name": "audience pinning",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -114455,6 +114535,46 @@
    "string": 0.786,
    "cosine": 0.848,
    "note": "per-task-paired-gates-catch-regressions-that-pass-k-hides",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "PKCE",
+   "b": "PACE",
+   "b_id": "pace",
+   "string": 0.75,
+   "cosine": 0.68,
+   "note": "notes-on-understanding-authorization-in-mcp-model-context-protocol",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Authorization header",
+   "b": "authorization layer",
+   "b_id": "authorization-layer",
+   "string": 0.872,
+   "cosine": 0.811,
+   "note": "notes-on-understanding-authorization-in-mcp-model-context-protocol",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "step-up scopes",
+   "b": "stale scope",
+   "b_id": "stale-scope",
+   "string": 0.75,
+   "cosine": 0.72,
+   "note": "oauth-step-up-scopes-make-per-tool-grants-re-checkable-in-a-registry-tracked-gateway",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "audience pinning",
+   "b": "naive pinning",
+   "b_id": "naive-pinning",
+   "string": 0.759,
+   "cosine": 0.765,
+   "note": "oauth-step-up-scopes-make-per-tool-grants-re-checkable-in-a-registry-tracked-gateway",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

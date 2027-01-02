@@ -1,0 +1,62 @@
+{
+ "note": "oauth-step-up-scopes-make-per-tool-grants-re-checkable-in-a-registry-tracked-gateway",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1042,
+ "completion_tokens": 1101,
+ "reasoning_tokens": 845,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 53.0,
+ "completion_tokens_all": 1101,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "MCP server",
+   "relation": "uses",
+   "target": "OAuth 2.1",
+   "verdict": "supported",
+   "reason": "Quote states MCP server is an OAuth 2.1 resource server."
+  },
+  {
+   "id": 1,
+   "source": "MCP server",
+   "relation": "uses",
+   "target": "PKCE",
+   "verdict": "supported",
+   "reason": "Quote says consent flow runs with PKCE pinned to MCP server URL."
+  },
+  {
+   "id": 2,
+   "source": "OAuth 2.1",
+   "relation": "uses",
+   "target": "step-up scopes",
+   "verdict": "co_mention",
+   "reason": "Quote mentions OAuth 2.1 step-up scopes but does not assert use."
+  },
+  {
+   "id": 3,
+   "source": "gateway",
+   "relation": "depends_on",
+   "target": "registry",
+   "verdict": "supported",
+   "reason": "Gateway re-checks grants whenever the registry changes."
+  },
+  {
+   "id": 4,
+   "source": "gateway",
+   "relation": "uses",
+   "target": "per-tool grants",
+   "verdict": "supported",
+   "reason": "Per-tool grants are re-checkable in the registry-tracked gateway."
+  },
+  {
+   "id": 5,
+   "source": "step-up flow",
+   "relation": "uses",
+   "target": "insufficient_scope",
+   "verdict": "co_mention",
+   "reason": "Insufficient_scope triggers step-up flow; not clearly used by it."
+  }
+ ]
+}

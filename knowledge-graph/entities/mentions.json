@@ -85191,7 +85191,7 @@
   "type": "Tool",
   "quote": "reliagate (Youssef Ouhaghi) is a zero-dependency, 148-test toolkit for evaluating agentic systems with repeated runs.",
   "id": "reliagate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-gjusev-reliagate-your-agent-passed-ci-once-that-proves-nothing-pass-k-paired",
@@ -85200,7 +85200,7 @@
   "type": "Person",
   "quote": "reliagate (Youssef Ouhaghi) is a zero-dependency, 148-test toolkit for evaluating agentic systems with repeated runs.",
   "id": "youssef-ouhaghi",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-gjusev-reliagate-your-agent-passed-ci-once-that-proves-nothing-pass-k-paired",
@@ -85218,7 +85218,7 @@
   "type": "Metric",
   "quote": "reliagate runs every task k times and asks whether it is solved consistently: pass^k measures all-k success, unbiased pass@k measures at-least-once",
   "id": "unbiased-pass-k",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-gjusev-reliagate-your-agent-passed-ci-once-that-proves-nothing-pass-k-paired",
@@ -140850,6 +140850,105 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-understanding-authorization-in-mcp-model-context-protocol",
+  "kind": "source-note",
+  "surface": "Model Context Protocol",
+  "type": "Tool",
+  "quote": "Authorization in the Model Context Protocol follows OAuth 2.1",
+  "id": "model-context-protocol",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-understanding-authorization-in-mcp-model-context-protocol",
+  "kind": "source-note",
+  "surface": "OAuth 2.1",
+  "type": "Concept",
+  "quote": "Authorization in the Model Context Protocol follows OAuth 2.1",
+  "id": "oauth-2.1",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-understanding-authorization-in-mcp-model-context-protocol",
+  "kind": "source-note",
+  "surface": "Protected Resource Metadata",
+  "type": "Concept",
+  "quote": "the WWW-Authenticate header can point to the Protected Resource Metadata document",
+  "id": "protected-resource-metadata",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-understanding-authorization-in-mcp-model-context-protocol",
+  "kind": "source-note",
+  "surface": "PKCE",
+  "type": "Method",
+  "quote": "User authorization uses PKCE and the resource parameter.",
+  "id": "pkce",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-understanding-authorization-in-mcp-model-context-protocol",
+  "kind": "source-note",
+  "surface": "MCP server",
+  "type": "Tool",
+  "quote": "The MCP server is an OAuth resource server in which it validates access tokens and doesn't issue them",
+  "id": "mcp-servers",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-understanding-authorization-in-mcp-model-context-protocol",
+  "kind": "source-note",
+  "surface": "Authorization header",
+  "type": "Concept",
+  "quote": "The MCP server requires the access token in the Authorization header and never in the URL",
+  "id": "authorization-header",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-understanding-authorization-in-mcp-model-context-protocol",
+  "kind": "source-note",
+  "surface": "401",
+  "type": "Concept",
+  "quote": "A client sending a request without a valid token gets a 401",
+  "id": "401",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-understanding-authorization-in-mcp-model-context-protocol",
+  "kind": "source-note",
+  "surface": "403",
+  "type": "Concept",
+  "quote": "When the token lacks a scope, the server responds 403 with an insufficient_scope challenge",
+  "id": "403",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-understanding-authorization-in-mcp-model-context-protocol",
+  "kind": "source-note",
+  "surface": "WWW-Authenticate header",
+  "type": "Concept",
+  "quote": "the WWW-Authenticate header can point to the Protected Resource Metadata document",
+  "id": "www-authenticate-header",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-understanding-authorization-in-mcp-model-context-protocol",
+  "kind": "source-note",
+  "surface": "resource parameter",
+  "type": "Concept",
+  "quote": "The client opens the authorization_endpoint with a PKCE code_challenge and a resource parameter set to the MCP server's URL (RFC 8707)",
+  "id": "resource-parameter",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-understanding-authorization-in-mcp-model-context-protocol",
+  "kind": "source-note",
+  "surface": "step-up flow",
+  "type": "Method",
+  "quote": "A valid token with a missing scope earns a 403 insufficient_scope challenge and a step-up flow.",
+  "id": "step-up-flow",
+  "how": "new"
+ },
+ {
   "note": "notes-on-updating-the-taxonomy-of-failure-modes-in-agentic-ai-systems-what-a-year-of-red-teaming",
   "kind": "source-note",
   "surface": "Microsoft AI Red Team",
@@ -151020,6 +151119,114 @@
   "how": "alias"
  },
  {
+  "note": "oauth-step-up-scopes-make-per-tool-grants-re-checkable-in-a-registry-tracked-gateway",
+  "kind": "evergreen",
+  "surface": "OAuth 2.1",
+  "type": "Concept",
+  "quote": "OAuth 2.1 step-up scopes are what make that check re-validatable",
+  "id": "oauth-2.1",
+  "how": "alias"
+ },
+ {
+  "note": "oauth-step-up-scopes-make-per-tool-grants-re-checkable-in-a-registry-tracked-gateway",
+  "kind": "evergreen",
+  "surface": "MCP server",
+  "type": "Tool",
+  "quote": "an MCP server is an OAuth 2.1 resource server",
+  "id": "mcp-servers",
+  "how": "alias"
+ },
+ {
+  "note": "oauth-step-up-scopes-make-per-tool-grants-re-checkable-in-a-registry-tracked-gateway",
+  "kind": "evergreen",
+  "surface": "gateway",
+  "type": "Concept",
+  "quote": "In the gateway note, the fix for catalog staleness is to re-check grants whenever the registry changes",
+  "id": "gateway",
+  "how": "alias"
+ },
+ {
+  "note": "oauth-step-up-scopes-make-per-tool-grants-re-checkable-in-a-registry-tracked-gateway",
+  "kind": "evergreen",
+  "surface": "registry",
+  "type": "Tool",
+  "quote": "In the gateway note, the fix for catalog staleness is to re-check grants whenever the registry changes",
+  "id": "registry",
+  "how": "alias"
+ },
+ {
+  "note": "oauth-step-up-scopes-make-per-tool-grants-re-checkable-in-a-registry-tracked-gateway",
+  "kind": "evergreen",
+  "surface": "per-tool grants",
+  "type": "Concept",
+  "quote": "OAuth step-up scopes make per-tool grants re-checkable in a registry-tracked gateway",
+  "id": "per-tool-grants",
+  "how": "new"
+ },
+ {
+  "note": "oauth-step-up-scopes-make-per-tool-grants-re-checkable-in-a-registry-tracked-gateway",
+  "kind": "evergreen",
+  "surface": "step-up scopes",
+  "type": "Concept",
+  "quote": "OAuth 2.1 step-up scopes are what make that check re-validatable",
+  "id": "step-up-scopes",
+  "how": "new"
+ },
+ {
+  "note": "oauth-step-up-scopes-make-per-tool-grants-re-checkable-in-a-registry-tracked-gateway",
+  "kind": "evergreen",
+  "surface": "step-up flow",
+  "type": "Method",
+  "quote": "the server answers 403 with an insufficient_scope challenge and the client starts a step-up flow",
+  "id": "step-up-flow",
+  "how": "alias"
+ },
+ {
+  "note": "oauth-step-up-scopes-make-per-tool-grants-re-checkable-in-a-registry-tracked-gateway",
+  "kind": "evergreen",
+  "surface": "insufficient_scope",
+  "type": "Concept",
+  "quote": "the server answers 403 with an insufficient_scope challenge and the client starts a step-up flow",
+  "id": "insufficient_scope",
+  "how": "new"
+ },
+ {
+  "note": "oauth-step-up-scopes-make-per-tool-grants-re-checkable-in-a-registry-tracked-gateway",
+  "kind": "evergreen",
+  "surface": "PKCE",
+  "type": "Method",
+  "quote": "runs the user consent flow with PKCE and a resource parameter pinned to the MCP server URL",
+  "id": "pkce",
+  "how": "alias"
+ },
+ {
+  "note": "oauth-step-up-scopes-make-per-tool-grants-re-checkable-in-a-registry-tracked-gateway",
+  "kind": "evergreen",
+  "surface": "Protected Resource Metadata",
+  "type": "Concept",
+  "quote": "an unauthenticated request earns a 401 challenge whose WWW-Authenticate header points at the Protected Resource Metadata document",
+  "id": "protected-resource-metadata",
+  "how": "alias"
+ },
+ {
+  "note": "oauth-step-up-scopes-make-per-tool-grants-re-checkable-in-a-registry-tracked-gateway",
+  "kind": "evergreen",
+  "surface": "refresh-token rotation",
+  "type": "Method",
+  "quote": "Short-lived access tokens with refresh-token rotation for public clients shrink the window in which a stolen token works",
+  "id": "refresh-token-rotation",
+  "how": "new"
+ },
+ {
+  "note": "oauth-step-up-scopes-make-per-tool-grants-re-checkable-in-a-registry-tracked-gateway",
+  "kind": "evergreen",
+  "surface": "audience pinning",
+  "type": "Concept",
+  "quote": "audience pinning keeps a token minted for one server from working on another",
+  "id": "audience-pinning",
+  "how": "new"
+ },
+ {
   "note": "on-a-long-window-compaction-moves-into-the-model",
   "kind": "evergreen",
   "surface": "CTXAgent",
@@ -154662,7 +154869,7 @@
   "type": "Concept",
   "quote": "Per-task paired gates catch regressions that pass@k hides",
   "id": "paired-gates",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-task-paired-gates-catch-regressions-that-pass-k-hides",
@@ -154707,7 +154914,7 @@
   "type": "Dataset",
   "quote": "On 494 tau-bench retail tasks at k=2",
   "id": "tau-bench-retail",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-task-paired-gates-catch-regressions-that-pass-k-hides",
@@ -154716,7 +154923,7 @@
   "type": "Person",
   "quote": "GitHub - Gjusev/reliagate: Your agent passed CI once.",
   "id": "gjusev",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-turn-conformal-error-budgets-turn-stopping-into-a-coverage-guaranteed-rule",
