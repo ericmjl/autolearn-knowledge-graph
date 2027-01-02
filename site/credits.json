@@ -2680,6 +2680,13 @@
   "publication": "Huggingface",
   "date": "2026-12-01"
  },
+ "harness-transferability-in-llm-agents-what-transfers-across-what-and-how-should-we": {
+  "title": "Harness Transferability in LLM Agents: What Transfers, Across What, and How Should We Measure It?",
+  "url": "https://arxiv.org/abs/2612.33451v2",
+  "authors": "Liu, Qi, Yao, Wang, Yulin, Yuan, Xiaoyang, Huang, Zhi, Deng, Bangjie, Lu, Xiaoxuan, Meng, Jiayue, Kan, Yuhong, Haoming, Wen, Chengge, Zhenda, Renee, Liang, Liying",
+  "publication": "arXiv.org",
+  "date": "2026-12-20"
+ },
  "harnessopt-bench-evaluating-llms-at-harness-optimization": {
   "title": "HarnessOpt-Bench: Evaluating LLMs at Harness Optimization",
   "url": "https://arxiv.org/html/2608.06301v1",
