@@ -53126,6 +53126,65 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-surviving-gain-is-bounded-by-the-evaluated-counterfactual-family.md"
+    },
+    {
+      "id": "raw-drift-to-action-controllers-budgeted-interventions-with-online-risk-certificates",
+      "type": "RawArticle",
+      "label": "Drift-to-Action Controllers: Budgeted Interventions with Online Risk Certificates",
+      "title": "Drift-to-Action Controllers: Budgeted Interventions with Online Risk Certificates",
+      "url": "https://arxiv.org/html/2603.08578",
+      "hash_sha256": "b88e18b2d09000ed",
+      "fetched_at": "2027-01-02T13:00:53Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/drift-to-action-controllers-budgeted-interventions-with-online-risk-certificates.md",
+      "created_at": "2027-01-02T13:08:30Z"
+    },
+    {
+      "id": "notes-on-drift-to-action-controllers-budgeted-interventions-with-online-risk-certificates",
+      "type": "SourceNote",
+      "label": "Notes on: Drift-to-Action Controllers: Budgeted Interventions with Online Risk Certificates",
+      "title": "Notes on: Drift-to-Action Controllers: Budgeted Interventions with Online Risk Certificates",
+      "raw": "drift-to-action-controllers-budgeted-interventions-with-online-risk-certificates",
+      "url": "https://arxiv.org/html/2603.08578",
+      "created_at": "2027-01-02T13:01:29Z",
+      "updated_at": "2027-01-02T13:01:29Z",
+      "path": "source-notes/notes-on-drift-to-action-controllers-budgeted-interventions-with-online-risk-certificates.md"
+    },
+    {
+      "id": "an-anytime-valid-risk-certificate-gates-operation-while-labels-lag",
+      "type": "EvergreenNote",
+      "label": "An anytime-valid risk certificate gates operation while labels lag",
+      "title": "An anytime-valid risk certificate gates operation while labels lag",
+      "slug": "an-anytime-valid-risk-certificate-gates-operation-while-labels-lag",
+      "inputs": [
+        "notes-on-drift-to-action-controllers-budgeted-interventions-with-online-risk-certificates",
+        "a-drift-monitor-not-a-calendar-re-derives-the-uncertain-verdict-threshold"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2603.08578",
+        "https://aiengineeringfromscratch.com/learn/ml-fundamentals/model-monitoring-and-drift",
+        "https://dev.to/anis_meziani_52aab42304a8/how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide-k7i",
+        "https://alpeshnakrani.com/blog/human-in-the-loop-evaluation/",
+        "https://www.fiddler.ai/blog/human-in-the-loop-evaluation-llm-apps",
+        "https://oneuptime.com/blog/post/2026-08-31-maintain-stale-llm-golden-dataset/view",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/",
+        "https://www.ratkonikolic.com/p/evaluation-how-do-you-know-any-of",
+        "https://arxiv.org/html/2604.22891v4",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2027-01-02T13:07:23Z",
+      "updated_at": "2027-01-02T13:07:23Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/an-anytime-valid-risk-certificate-gates-operation-while-labels-lag.md"
     }
   ],
   "edges": [
@@ -81790,6 +81849,48 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
+      "target": "evolved-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
+      "target": "harness-evolution",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
+      "target": "total-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
+      "target": "held-out-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
+      "target": "test-time-scaling",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-surviving-gain-is-bounded-by-the-evaluated-counterfactual-family",
+      "target": "evolved-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -83188,6 +83289,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-drift-detection-patterns-for-production-agents-latentmesh",
       "target": "raw-drift-detection-patterns-for-production-agents-latentmesh"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-drift-to-action-controllers-budgeted-interventions-with-online-risk-certificates",
+      "target": "raw-drift-to-action-controllers-budgeted-interventions-with-online-risk-certificates"
     },
     {
       "type": "SUMMARIZES",
@@ -88374,6 +88480,16 @@
       "type": "SYNTHESIZES",
       "source": "an-agentic-judge-earns-trust-through-held-out-reviewed-records-not-its-own-verdict",
       "target": "debugging-skill-survives-validation-only-through-observed-process-not-the-fix"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "an-anytime-valid-risk-certificate-gates-operation-while-labels-lag",
+      "target": "notes-on-drift-to-action-controllers-budgeted-interventions-with-online-risk-certificates"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "an-anytime-valid-risk-certificate-gates-operation-while-labels-lag",
+      "target": "a-drift-monitor-not-a-calendar-re-derives-the-uncertain-verdict-threshold"
     },
     {
       "type": "SYNTHESIZES",
@@ -98411,48 +98527,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
-      "target": "evolved-harness",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
-      "target": "harness-evolution",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
-      "target": "total-tokens",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
-      "target": "held-out-evaluation",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
-      "target": "test-time-scaling",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-surviving-gain-is-bounded-by-the-evaluated-counterfactual-family",
-      "target": "evolved-harness",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }
