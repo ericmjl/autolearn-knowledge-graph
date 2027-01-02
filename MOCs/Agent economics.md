@@ -40,6 +40,7 @@
 - [[notes-on-let-models-speak-ciphers-multiagent-debate-through-embeddings|Let Models Speak Ciphers: Multiagent Debate through Embeddings]]
 - [[notes-on-how-to-measure-agentic-workflow-costs-beyond-token-pricing|How to measure agentic workflow costs beyond token pricing]]
 - [[notes-on-conformal-risk-sharing-certified-cost-allocation-with-participation-guarantees|Conformal Risk Sharing: Certified Cost Allocation with Participation Guarantees]]
+- [[notes-on-gke-agent-sandbox-rl-sdk-understanding-the-45-claim|GKE Agent Sandbox RL SDK: Understanding the 45× Claim]]
 
 ## Notes
 
@@ -100,6 +101,7 @@
 - [[position-bias-in-debate-appears-only-when-debaters-differ-in-temperature|Position bias in debate appears only when debaters differ in temperature]]
 - [[span-level-per-outcome-cost-is-the-early-signal-for-agent-reliability|Span-level per-outcome cost is the early signal for agent reliability]]
 - [[a-bootstrap-bound-ci-gate-needs-a-rolling-baseline-and-a-canary-over-live-traffic|A bootstrap-bound CI gate needs a rolling baseline and a canary over live traffic]]
+- [[warm-pool-wins-only-survive-a-tail-aware-cost-ledger|Warm-pool wins only survive a tail-aware cost ledger]]
 
 ## Open questions
 

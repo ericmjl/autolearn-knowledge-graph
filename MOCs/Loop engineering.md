@@ -245,6 +245,7 @@
 - [[notes-on-completion-rose-11-5-points-safety-failures-rose-43-9-designing-per-surface-promotion|Completion Rose 11.5 Points, Safety Failures Rose 43.9: Designing Per-Surface Promotion Gates for Self-Evolving Agent Harnesses]]
 - [[notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai|Held-Out Tasks as a Harness Shortcut Defense — AgentPatterns.ai]]
 - [[notes-on-drift-to-action-controllers-budgeted-interventions-with-online-risk-certificates|Drift-to-Action Controllers: Budgeted Interventions with Online Risk Certificates]]
+- [[notes-on-gke-agent-sandbox-rl-sdk-understanding-the-45-claim|GKE Agent Sandbox RL SDK: Understanding the 45× Claim]]
 
 ## Notes
 
@@ -515,6 +516,7 @@
 - [[reference-staleness-arrives-with-the-layer-change-not-on-the-calendar|Reference staleness arrives with the layer change, not on the calendar]]
 - [[a-surviving-gain-is-bounded-by-the-evaluated-counterfactual-family|A surviving gain is bounded by the evaluated counterfactual family]]
 - [[an-anytime-valid-risk-certificate-gates-operation-while-labels-lag|An anytime-valid risk certificate gates operation while labels lag]]
+- [[warm-pool-wins-only-survive-a-tail-aware-cost-ledger|Warm-pool wins only survive a tail-aware cost ledger]]
 
 ## Open questions
 

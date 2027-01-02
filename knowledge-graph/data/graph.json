@@ -53185,6 +53185,56 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/an-anytime-valid-risk-certificate-gates-operation-while-labels-lag.md"
+    },
+    {
+      "id": "raw-gke-agent-sandbox-rl-sdk-understanding-the-45-claim",
+      "type": "RawArticle",
+      "label": "GKE Agent Sandbox RL SDK: Understanding the 45\u00d7 Claim",
+      "title": "GKE Agent Sandbox RL SDK: Understanding the 45\u00d7 Claim",
+      "url": "https://musthave.ai/gke-agent-sandbox-rl-sdk-startup-benchmark/",
+      "hash_sha256": "24710a72f36525a8",
+      "fetched_at": "2027-01-02T14:01:03Z",
+      "fetch_status": "ok",
+      "domain": "musthave.ai",
+      "path": "raw/gke-agent-sandbox-rl-sdk-understanding-the-45-claim.md",
+      "created_at": "2027-01-02T14:06:47Z"
+    },
+    {
+      "id": "notes-on-gke-agent-sandbox-rl-sdk-understanding-the-45-claim",
+      "type": "SourceNote",
+      "label": "Notes on: GKE Agent Sandbox RL SDK: Understanding the 45\u00d7 Claim",
+      "title": "Notes on: GKE Agent Sandbox RL SDK: Understanding the 45\u00d7 Claim",
+      "raw": "gke-agent-sandbox-rl-sdk-understanding-the-45-claim",
+      "url": "https://musthave.ai/gke-agent-sandbox-rl-sdk-startup-benchmark/",
+      "created_at": "2027-01-02T14:01:39Z",
+      "updated_at": "2027-01-02T14:01:39Z",
+      "path": "source-notes/notes-on-gke-agent-sandbox-rl-sdk-understanding-the-45-claim.md"
+    },
+    {
+      "id": "warm-pool-wins-only-survive-a-tail-aware-cost-ledger",
+      "type": "EvergreenNote",
+      "label": "Warm-pool wins only survive a tail-aware cost ledger",
+      "title": "Warm-pool wins only survive a tail-aware cost ledger",
+      "slug": "warm-pool-wins-only-survive-a-tail-aware-cost-ledger",
+      "inputs": [
+        "notes-on-gke-agent-sandbox-rl-sdk-understanding-the-45-claim",
+        "warm-pools-buy-fast-startup-with-idle-sandbox-capacity",
+        "bursts-size-the-pool-on-p99-and-success-rate-not-the-median"
+      ],
+      "provenance_urls": [
+        "https://musthave.ai/gke-agent-sandbox-rl-sdk-startup-benchmark/",
+        "https://docs.openhands.dev/cookbook/warm-sandbox-pool",
+        "https://dev.to/aiagentengineering/how-to-sandbox-ai-agents-in-2026-firecracker-gvisor-runtimes-isolation-strategies-14pk",
+        "https://bex.co/blog/2026/10/04/superagent-sandbox-benchmark-cold-start-concurrency",
+        "https://tianpan.co/blog/2026/07/02/the-warm-sandbox-pool",
+        "https://www.getqpro.com/blog/sandbox-startup-benchmark-2026"
+      ],
+      "created_at": "2027-01-02T14:05:46Z",
+      "updated_at": "2027-01-02T14:05:46Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/warm-pool-wins-only-survive-a-tail-aware-cost-ledger.md"
     }
   ],
   "edges": [
@@ -83667,6 +83717,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-gke-agent-sandbox-rl-sdk-understanding-the-45-claim",
+      "target": "raw-gke-agent-sandbox-rl-sdk-understanding-the-45-claim"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse",
       "target": "raw-golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse"
     },
@@ -98277,6 +98332,21 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "warm-pool-wins-only-survive-a-tail-aware-cost-ledger",
+      "target": "notes-on-gke-agent-sandbox-rl-sdk-understanding-the-45-claim"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "warm-pool-wins-only-survive-a-tail-aware-cost-ledger",
+      "target": "warm-pools-buy-fast-startup-with-idle-sandbox-capacity"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "warm-pool-wins-only-survive-a-tail-aware-cost-ledger",
+      "target": "bursts-size-the-pool-on-p99-and-success-rate-not-the-median"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "warm-pools-buy-fast-startup-only-when-image-pull-and-hydration-leave-the-wait-path",
       "target": "notes-on-multi-tenant-ai-agent-sandboxing-on-kubernetes-gvisor-kata-warm-pools-and-cold-start"
     },
@@ -98527,6 +98597,13 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-gke-agent-sandbox-rl-sdk-understanding-the-45-claim",
+      "target": "total-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }
