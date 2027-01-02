@@ -53423,6 +53423,59 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/transferred-harness-gains-count-only-against-a-matched-budget-reference.md"
+    },
+    {
+      "id": "raw-eval-set-rot-why-your-score-trends-up-while-users-trend-down-tianpan-co",
+      "type": "RawArticle",
+      "label": "Eval Set Rot: Why Your Score Trends Up While Users Trend Down - TianPan.co",
+      "title": "Eval Set Rot: Why Your Score Trends Up While Users Trend Down - TianPan.co",
+      "url": "https://tianpan.co/blog/2026/05/01/eval-set-rot-six-months-after-launch",
+      "hash_sha256": "4b98c55ba7a85940",
+      "fetched_at": "2027-01-02T18:01:54Z",
+      "fetch_status": "ok",
+      "domain": "tianpan.co",
+      "path": "raw/eval-set-rot-why-your-score-trends-up-while-users-trend-down-tianpan-co.md",
+      "created_at": "2027-01-02T18:09:33Z"
+    },
+    {
+      "id": "notes-on-eval-set-rot-why-your-score-trends-up-while-users-trend-down-tianpan-co",
+      "type": "SourceNote",
+      "label": "Notes on: Eval Set Rot: Why Your Score Trends Up While Users Trend Down - TianPan.co",
+      "title": "Notes on: Eval Set Rot: Why Your Score Trends Up While Users Trend Down - TianPan.co",
+      "raw": "eval-set-rot-why-your-score-trends-up-while-users-trend-down-tianpan-co",
+      "url": "https://tianpan.co/blog/2026/05/01/eval-set-rot-six-months-after-launch",
+      "created_at": "2027-01-02T18:03:12Z",
+      "updated_at": "2027-01-02T18:03:12Z",
+      "path": "source-notes/notes-on-eval-set-rot-why-your-score-trends-up-while-users-trend-down-tianpan-co.md"
+    },
+    {
+      "id": "shadow-to-gold-promotion-and-deletion-discipline-catch-eval-rot-between-calendars",
+      "type": "EvergreenNote",
+      "label": "Shadow-to-gold promotion and deletion discipline catch eval rot between calendars",
+      "title": "Shadow-to-gold promotion and deletion discipline catch eval rot between calendars",
+      "slug": "shadow-to-gold-promotion-and-deletion-discipline-catch-eval-rot-between-calendars",
+      "inputs": [
+        "notes-on-eval-set-rot-why-your-score-trends-up-while-users-trend-down-tianpan-co",
+        "four-rot-modes-hide-underneath-the-green"
+      ],
+      "provenance_urls": [
+        "https://tianpan.co/blog/2026/05/01/eval-set-rot-six-months-after-launch",
+        "https://tianpan.co/blog/2026-07-05-the-golden-dataset-that-rots",
+        "https://www.kunalganglani.com/blog/ai-engineering-evals-gates",
+        "https://tianpan.co/blog/2026/04/28/gold-eval-drift-shadow-eval-distribution-shift",
+        "https://stackoverflow.blog/2026/10/07/evals-as-a-deployment-gate-and-how-to-know-when-they-drift/",
+        "https://www.langchain.com/blog/agent-evaluation-readiness-checklist",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://tianpan.co/blog/2026/07/05/the-golden-dataset-that-rots"
+      ],
+      "created_at": "2027-01-02T18:08:23Z",
+      "updated_at": "2027-01-02T18:08:23Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/shadow-to-gold-promotion-and-deletion-discipline-catch-eval-rot-between-calendars.md"
     }
   ],
   "edges": [
@@ -82206,6 +82259,20 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-harness-transferability-in-llm-agents-what-transfers-across-what-and-how-should-we",
+      "target": "coding-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "transferred-harness-gains-count-only-against-a-matched-budget-reference",
+      "target": "harness-gains",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -83689,6 +83756,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-eval-set-refresh-saturation-drift-leakage-sourcex",
       "target": "raw-eval-set-refresh-saturation-drift-leakage-sourcex"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-eval-set-rot-why-your-score-trends-up-while-users-trend-down-tianpan-co",
+      "target": "raw-eval-set-rot-why-your-score-trends-up-while-users-trend-down-tianpan-co"
     },
     {
       "type": "SUMMARIZES",
@@ -96817,6 +96889,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "shadow-to-gold-promotion-and-deletion-discipline-catch-eval-rot-between-calendars",
+      "target": "notes-on-eval-set-rot-why-your-score-trends-up-while-users-trend-down-tianpan-co"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "shadow-to-gold-promotion-and-deletion-discipline-catch-eval-rot-between-calendars",
+      "target": "four-rot-modes-hide-underneath-the-green"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "shared-harness-evolution-buys-less-than-matched-test-time-compute",
       "target": "notes-on-rethinking-harness-evolution-why-test-time-scaling-still-beats-automatic-harness-design"
     },
@@ -98915,15 +98997,57 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-harness-transferability-in-llm-agents-what-transfers-across-what-and-how-should-we",
-      "target": "coding-agents",
+      "source": "notes-on-eval-set-rot-why-your-score-trends-up-while-users-trend-down-tianpan-co",
+      "target": "eval-set",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "transferred-harness-gains-count-only-against-a-matched-budget-reference",
-      "target": "harness-gains",
+      "source": "notes-on-eval-set-rot-why-your-score-trends-up-while-users-trend-down-tianpan-co",
+      "target": "golden-eval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-eval-set-rot-why-your-score-trends-up-while-users-trend-down-tianpan-co",
+      "target": "eval-cases",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-eval-set-rot-why-your-score-trends-up-while-users-trend-down-tianpan-co",
+      "target": "production-trace",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "shadow-to-gold-promotion-and-deletion-discipline-catch-eval-rot-between-calendars",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "shadow-to-gold-promotion-and-deletion-discipline-catch-eval-rot-between-calendars",
+      "target": "eval-cases",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "shadow-to-gold-promotion-and-deletion-discipline-catch-eval-rot-between-calendars",
+      "target": "overfitting",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "shadow-to-gold-promotion-and-deletion-discipline-catch-eval-rot-between-calendars",
+      "target": "production-trace",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

@@ -465,6 +465,7 @@
 - [[notes-on-llm-evaluation-golden-set-why-expected-answers-go-stale|LLM evaluation golden set: why expected answers go stale]]
 - [[notes-on-can-you-replay-an-llm-evaluation-score-a-replay-record|Can You Replay an LLM Evaluation Score? A Replay Record]]
 - [[notes-on-verifier-debt-how-tests-eval-harnesses-llm-judges-and-agents-md-files-go-stale-and-how-to|Verifier Debt: How Tests, Eval Harnesses, LLM Judges and AGENTS.md Files Go Stale, and How to Re-Validate Them]]
+- [[notes-on-eval-set-rot-why-your-score-trends-up-while-users-trend-down-tianpan-co|Eval Set Rot: Why Your Score Trends Up While Users Trend Down - TianPan.co]]
 
 ## Notes
 
@@ -960,6 +961,7 @@
 - [[a-surviving-gain-is-bounded-by-the-evaluated-counterfactual-family|A surviving gain is bounded by the evaluated counterfactual family]]
 - [[verifier-debt-needs-a-re-validation-discipline-not-a-green-pass|Verifier debt needs a re-validation discipline, not a green pass]]
 - [[transferred-harness-gains-count-only-against-a-matched-budget-reference|Transferred-harness gains count only against a matched-budget reference]]
+- [[shadow-to-gold-promotion-and-deletion-discipline-catch-eval-rot-between-calendars|Shadow-to-gold promotion and deletion discipline catch eval rot between calendars]]
 
 ## Open questions
 
