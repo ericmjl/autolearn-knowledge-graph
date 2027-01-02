@@ -455,6 +455,7 @@
 - [[notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility|Multi-Agent Observability: A Guide to Interaction-Level Visibility]]
 - [[notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow|CI/CD LLM Eval with GitHub Actions: 2026 Workflow]]
 - [[notes-on-github-gjusev-reliagate-your-agent-passed-ci-once-that-proves-nothing-pass-k-paired|GitHub - Gjusev/reliagate: Your agent passed CI once. That proves nothing. pass^k, paired McNemar and an exit-coded CI gate for AI agents evaluated with repeated runs. Pure Python, zero dependencies.]]
+- [[notes-on-ai-legacy-codebase-modernization-characterization-parity|AI Legacy Codebase Modernization: Characterization & Parity]]
 
 ## Notes
 

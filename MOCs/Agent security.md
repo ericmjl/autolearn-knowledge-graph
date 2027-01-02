@@ -319,6 +319,7 @@
 - [[fail-closed-controls-stop-poison-before-the-model-output-monitoring-catches-it-after|Fail-closed controls stop poison before the model; output monitoring catches it after]]
 - [[intent-verification-on-each-delegation-hop-is-the-mitigation-floor-under-delegation|Intent verification on each delegation hop is the mitigation floor under delegation]]
 - [[per-action-risk-tiers-stay-honest-only-when-re-scored-as-new-action-types-appear|Per-action risk tiers stay honest only when re-scored as new action types appear]]
+- [[hidden-holdout-oracles-and-parity-checks-separate-real-migration-from-a-green-suite|Hidden holdout oracles and parity checks separate real migration from a green suite]]
 
 ## Open questions
 

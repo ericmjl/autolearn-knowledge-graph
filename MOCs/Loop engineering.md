@@ -241,6 +241,7 @@
 - [[notes-on-conformal-prediction-silently-breaks-under-drift-and-how-to-make-it-hold|Conformal prediction silently breaks under drift - and how to make it hold]]
 - [[notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents|What 1,000+ Harness Experiments Taught Me About Self-Improving Agents]]
 - [[notes-on-github-gjusev-reliagate-your-agent-passed-ci-once-that-proves-nothing-pass-k-paired|GitHub - Gjusev/reliagate: Your agent passed CI once. That proves nothing. pass^k, paired McNemar and an exit-coded CI gate for AI agents evaluated with repeated runs. Pure Python, zero dependencies.]]
+- [[notes-on-ai-legacy-codebase-modernization-characterization-parity|AI Legacy Codebase Modernization: Characterization & Parity]]
 
 ## Notes
 

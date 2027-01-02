@@ -95,6 +95,7 @@ Agents that do data analysis and exploration: notebooks, dataframes, SQL, plotti
 - [[agent-level-d-study-sizing-moves-the-variance-unit-from-a-call-to-a-trajectory|Agent-level D-study sizing moves the variance unit from a call to a trajectory]]
 - [[golden-run-fingerprints-catch-structural-regression-output-tests-miss|Golden-run fingerprints catch structural regression output tests miss]]
 - [[model-based-domain-classifier-drift-detection-is-the-strongest-default-for-embedding|Model-based domain-classifier drift detection is the strongest default for embedding-space drift]]
+- [[hidden-holdout-oracles-and-parity-checks-separate-real-migration-from-a-green-suite|Hidden holdout oracles and parity checks separate real migration from a green suite]]
 
 ## Open questions
 
