@@ -73204,6 +73204,60 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "sample-sizing-problem": {
+   "name": "sample-sizing problem",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "calendar-cadence": {
+   "name": "calendar cadence",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "formation-source": {
+   "name": "Formation source",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "human-label-time-series": {
+   "name": "human-label time series",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "faithfulness-rate": {
+   "name": "faithfulness rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "promotion-contract": {
+   "name": "promotion contract",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "both-orderings": {
+   "name": "both-orderings",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "vicuna-13b": {
+   "name": "Vicuna-13B",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "chatgpt": {
+   "name": "ChatGPT",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -114809,6 +114863,36 @@
    "string": 0.75,
    "cosine": 0.878,
    "note": "per-surface-gates-keep-self-evolving-harness-promotion-honest",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "calendar cadence",
+   "b": "canary cadence",
+   "b_id": "canary-cadence",
+   "string": 0.867,
+   "cosine": 0.824,
+   "note": "detecting-judge-drift-is-a-sample-sizing-problem-not-a-calendar-cadence",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "human-label time series",
+   "b": "Human labels",
+   "b_id": "human-labels",
+   "string": 0.667,
+   "cosine": 0.875,
+   "note": "detecting-judge-drift-is-a-sample-sizing-problem-not-a-calendar-cadence",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "faithfulness rate",
+   "b": "faithfulness score",
+   "b_id": "faithfulness-score",
+   "string": 0.857,
+   "cosine": 0.881,
+   "note": "detecting-judge-drift-is-a-sample-sizing-problem-not-a-calendar-cadence",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

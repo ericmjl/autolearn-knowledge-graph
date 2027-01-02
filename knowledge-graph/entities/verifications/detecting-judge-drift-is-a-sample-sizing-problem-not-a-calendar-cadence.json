@@ -1,0 +1,38 @@
+{
+ "note": "detecting-judge-drift-is-a-sample-sizing-problem-not-a-calendar-cadence",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 945,
+ "completion_tokens": 518,
+ "reasoning_tokens": 375,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.5,
+ "completion_tokens_all": 518,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "judge drift",
+   "relation": "contrasts_with",
+   "target": "calendar cadence",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts judge drift with calendar cadence (\"not a calendar cadence\")."
+  },
+  {
+   "id": 1,
+   "source": "recalibration",
+   "relation": "depends_on",
+   "target": "human-label time series",
+   "verdict": "supported",
+   "reason": "Human-label time series is described as the canary that fires the recalibration."
+  },
+  {
+   "id": 2,
+   "source": "Formation source",
+   "relation": "uses",
+   "target": "Cohen's kappa",
+   "verdict": "supported",
+   "reason": "Formation source is said to provide agreement statistics like Cohen's kappa."
+  }
+ ]
+}

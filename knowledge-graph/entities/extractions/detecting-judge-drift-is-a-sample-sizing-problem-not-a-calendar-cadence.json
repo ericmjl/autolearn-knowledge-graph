@@ -1,0 +1,114 @@
+{
+ "note": "detecting-judge-drift-is-a-sample-sizing-problem-not-a-calendar-cadence",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "fa7d0c04f496aa05",
+ "extracted_at": "2027-01-01T21:16:00-05:00",
+ "prompt_tokens": 1636,
+ "completion_tokens": 3633,
+ "reasoning_tokens": 2819,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 156.1,
+ "completion_tokens_all": 3633,
+ "entities": [
+  {
+   "name": "judge drift",
+   "type": "Concept",
+   "quote": "Detecting judge drift is a sample-sizing problem, not a calendar cadence."
+  },
+  {
+   "name": "sample-sizing problem",
+   "type": "Concept",
+   "quote": "Detecting judge drift is a sample-sizing problem, not a calendar cadence."
+  },
+  {
+   "name": "calendar cadence",
+   "type": "Concept",
+   "quote": "Detecting judge drift is a sample-sizing problem, not a calendar cadence."
+  },
+  {
+   "name": "Formation source",
+   "type": "Paper",
+   "quote": "The sampling math and the volume accounting come from the Formation source: human labels per segment, agreement statistics like Cohen's kappa, and bias checks on the judge itself."
+  },
+  {
+   "name": "Cohen's kappa",
+   "type": "Metric",
+   "quote": "The sampling math and the volume accounting come from the Formation source: human labels per segment, agreement statistics like Cohen's kappa, and bias checks on the judge itself."
+  },
+  {
+   "name": "human-label time series",
+   "type": "Concept",
+   "quote": "treat the human-label time series as the canary that fires the recalibration."
+  },
+  {
+   "name": "recalibration",
+   "type": "Concept",
+   "quote": "treat the human-label time series as the canary that fires the recalibration."
+  },
+  {
+   "name": "drift gate",
+   "type": "Concept",
+   "quote": "The drift gate is only as good as the sample behind it: too small, and rare failures stay invisible."
+  },
+  {
+   "name": "precision",
+   "type": "Metric",
+   "quote": "comparing precision and recall per criterion and segment."
+  },
+  {
+   "name": "recall",
+   "type": "Metric",
+   "quote": "comparing precision and recall per criterion and segment."
+  },
+  {
+   "name": "faithfulness rate",
+   "type": "Metric",
+   "quote": "A faithfulness rate that falls the week the judge was upgraded may reflect a stricter instrument, not a worse assistant"
+  },
+  {
+   "name": "promotion contract",
+   "type": "Concept",
+   "quote": "the promotion contract runs advisory until calibrated, demoted on drift, no merge veto before the gate."
+  }
+ ],
+ "relations": [
+  {
+   "source": "judge drift",
+   "relation": "contrasts_with",
+   "target": "calendar cadence",
+   "quote": "Detecting judge drift is a sample-sizing problem, not a calendar cadence.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts judge drift with calendar cadence (\"not a calendar cadence\")."
+  },
+  {
+   "source": "recalibration",
+   "relation": "depends_on",
+   "target": "human-label time series",
+   "quote": "treat the human-label time series as the canary that fires the recalibration.",
+   "verifier": "supported",
+   "verifier_reason": "Human-label time series is described as the canary that fires the recalibration."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Formation source",
+   "relation": "uses",
+   "target": "Cohen's kappa",
+   "quote": "The sampling math and the volume accounting come from the Formation source: human labels per segment, agreement statistics like Cohen's kappa, and bias checks on the judge itself.",
+   "verifier": "supported",
+   "verifier_reason": "Formation source is said to provide agreement statistics like Cohen's kappa.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

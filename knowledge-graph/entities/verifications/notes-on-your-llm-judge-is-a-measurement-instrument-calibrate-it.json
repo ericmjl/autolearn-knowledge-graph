@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-your-llm-judge-is-a-measurement-instrument-calibrate-it",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1052,
+ "completion_tokens": 1640,
+ "reasoning_tokens": 1405,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 51.4,
+ "completion_tokens_all": 1640,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "judge",
+   "relation": "contrasts_with",
+   "target": "Deterministic checks",
+   "verdict": "supported",
+   "reason": "Quote sets judge against deterministic checks as distinct roles."
+  },
+  {
+   "id": 1,
+   "source": "judge",
+   "relation": "measured_by",
+   "target": "self-agreement",
+   "verdict": "supported",
+   "reason": "Rerunning the judge is to measure its self-agreement."
+  },
+  {
+   "id": 2,
+   "source": "judge",
+   "relation": "uses",
+   "target": "both-orderings",
+   "verdict": "wrong_type",
+   "reason": "Quote says measure both-orderings, not that judge uses it."
+  },
+  {
+   "id": 3,
+   "source": "Vicuna-13B",
+   "relation": "improves_on",
+   "target": "ChatGPT",
+   "verdict": "supported",
+   "reason": "Vicuna-13B beats ChatGPT on 66 of 80 queries."
+  },
+  {
+   "id": 4,
+   "source": "judge",
+   "relation": "measured_by",
+   "target": "precision",
+   "verdict": "supported",
+   "reason": "Judges are compared on precision per criterion and segment."
+  },
+  {
+   "id": 5,
+   "source": "judge",
+   "relation": "measured_by",
+   "target": "recall",
+   "verdict": "supported",
+   "reason": "Judges are compared on recall per criterion and segment."
+  }
+ ]
+}

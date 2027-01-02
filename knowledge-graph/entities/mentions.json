@@ -26253,6 +26253,114 @@
   "how": "alias"
  },
  {
+  "note": "detecting-judge-drift-is-a-sample-sizing-problem-not-a-calendar-cadence",
+  "kind": "evergreen",
+  "surface": "judge drift",
+  "type": "Concept",
+  "quote": "Detecting judge drift is a sample-sizing problem, not a calendar cadence.",
+  "id": "judge-drift",
+  "how": "alias"
+ },
+ {
+  "note": "detecting-judge-drift-is-a-sample-sizing-problem-not-a-calendar-cadence",
+  "kind": "evergreen",
+  "surface": "sample-sizing problem",
+  "type": "Concept",
+  "quote": "Detecting judge drift is a sample-sizing problem, not a calendar cadence.",
+  "id": "sample-sizing-problem",
+  "how": "new"
+ },
+ {
+  "note": "detecting-judge-drift-is-a-sample-sizing-problem-not-a-calendar-cadence",
+  "kind": "evergreen",
+  "surface": "calendar cadence",
+  "type": "Concept",
+  "quote": "Detecting judge drift is a sample-sizing problem, not a calendar cadence.",
+  "id": "calendar-cadence",
+  "how": "new"
+ },
+ {
+  "note": "detecting-judge-drift-is-a-sample-sizing-problem-not-a-calendar-cadence",
+  "kind": "evergreen",
+  "surface": "Formation source",
+  "type": "Paper",
+  "quote": "The sampling math and the volume accounting come from the Formation source: human labels per segment, agreement statistics like Cohen's kappa, and bias checks on the judge itself.",
+  "id": "formation-source",
+  "how": "new"
+ },
+ {
+  "note": "detecting-judge-drift-is-a-sample-sizing-problem-not-a-calendar-cadence",
+  "kind": "evergreen",
+  "surface": "Cohen's kappa",
+  "type": "Metric",
+  "quote": "The sampling math and the volume accounting come from the Formation source: human labels per segment, agreement statistics like Cohen's kappa, and bias checks on the judge itself.",
+  "id": "cohen-s-kappa",
+  "how": "alias"
+ },
+ {
+  "note": "detecting-judge-drift-is-a-sample-sizing-problem-not-a-calendar-cadence",
+  "kind": "evergreen",
+  "surface": "human-label time series",
+  "type": "Concept",
+  "quote": "treat the human-label time series as the canary that fires the recalibration.",
+  "id": "human-label-time-series",
+  "how": "new"
+ },
+ {
+  "note": "detecting-judge-drift-is-a-sample-sizing-problem-not-a-calendar-cadence",
+  "kind": "evergreen",
+  "surface": "recalibration",
+  "type": "Concept",
+  "quote": "treat the human-label time series as the canary that fires the recalibration.",
+  "id": "recalibration",
+  "how": "alias"
+ },
+ {
+  "note": "detecting-judge-drift-is-a-sample-sizing-problem-not-a-calendar-cadence",
+  "kind": "evergreen",
+  "surface": "drift gate",
+  "type": "Concept",
+  "quote": "The drift gate is only as good as the sample behind it: too small, and rare failures stay invisible.",
+  "id": "drift-gate",
+  "how": "alias"
+ },
+ {
+  "note": "detecting-judge-drift-is-a-sample-sizing-problem-not-a-calendar-cadence",
+  "kind": "evergreen",
+  "surface": "precision",
+  "type": "Metric",
+  "quote": "comparing precision and recall per criterion and segment.",
+  "id": "precision",
+  "how": "alias"
+ },
+ {
+  "note": "detecting-judge-drift-is-a-sample-sizing-problem-not-a-calendar-cadence",
+  "kind": "evergreen",
+  "surface": "recall",
+  "type": "Metric",
+  "quote": "comparing precision and recall per criterion and segment.",
+  "id": "recall",
+  "how": "alias"
+ },
+ {
+  "note": "detecting-judge-drift-is-a-sample-sizing-problem-not-a-calendar-cadence",
+  "kind": "evergreen",
+  "surface": "faithfulness rate",
+  "type": "Metric",
+  "quote": "A faithfulness rate that falls the week the judge was upgraded may reflect a stricter instrument, not a worse assistant",
+  "id": "faithfulness-rate",
+  "how": "new"
+ },
+ {
+  "note": "detecting-judge-drift-is-a-sample-sizing-problem-not-a-calendar-cadence",
+  "kind": "evergreen",
+  "surface": "promotion contract",
+  "type": "Concept",
+  "quote": "the promotion contract runs advisory until calibrated, demoted on drift, no merge veto before the gate.",
+  "id": "promotion-contract",
+  "how": "new"
+ },
+ {
   "note": "deterministic-gates-and-a-trace-grounded-critic-stop-verifier-gaming",
   "kind": "evergreen",
   "surface": "HarnessX",
@@ -70656,7 +70764,7 @@
   "type": "Metric",
   "quote": "the safety-failure rate jumped from 0.0% to 43.9%",
   "id": "safety-failure-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-completion-rose-11-5-points-safety-failures-rose-43-9-designing-per-surface-promotion",
@@ -70674,7 +70782,7 @@
   "type": "Method",
   "quote": "controller and memory promotions clear through an automated gate keyed to CoT monitoring",
   "id": "automated-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-completion-rose-11-5-points-safety-failures-rose-43-9-designing-per-surface-promotion",
@@ -70692,7 +70800,7 @@
   "type": "Metric",
   "quote": "judge score (5-point Likert)",
   "id": "5-point-likert",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
@@ -150525,6 +150633,78 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-your-llm-judge-is-a-measurement-instrument-calibrate-it",
+  "kind": "source-note",
+  "surface": "judge",
+  "type": "Concept",
+  "quote": "an LLM judge is a measurement instrument",
+  "id": "judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-llm-judge-is-a-measurement-instrument-calibrate-it",
+  "kind": "source-note",
+  "surface": "Deterministic checks",
+  "type": "Method",
+  "quote": "Deterministic checks cover objectively verifiable criteria on every trace",
+  "id": "deterministic-checks",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-llm-judge-is-a-measurement-instrument-calibrate-it",
+  "kind": "source-note",
+  "surface": "both-orderings",
+  "type": "Method",
+  "quote": "measure both-orderings for pairwise verdicts",
+  "id": "both-orderings",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-llm-judge-is-a-measurement-instrument-calibrate-it",
+  "kind": "source-note",
+  "surface": "self-agreement",
+  "type": "Metric",
+  "quote": "measure self-agreement",
+  "id": "self-agreement",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-llm-judge-is-a-measurement-instrument-calibrate-it",
+  "kind": "source-note",
+  "surface": "precision",
+  "type": "Metric",
+  "quote": "compare precision and recall per criterion and segment",
+  "id": "precision",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-llm-judge-is-a-measurement-instrument-calibrate-it",
+  "kind": "source-note",
+  "surface": "recall",
+  "type": "Metric",
+  "quote": "compare precision and recall per criterion and segment",
+  "id": "recall",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-llm-judge-is-a-measurement-instrument-calibrate-it",
+  "kind": "source-note",
+  "surface": "Vicuna-13B",
+  "type": "Tool",
+  "quote": "Vicuna-13B could beat ChatGPT on 66 of 80 queries",
+  "id": "vicuna-13b",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-llm-judge-is-a-measurement-instrument-calibrate-it",
+  "kind": "source-note",
+  "surface": "ChatGPT",
+  "type": "Tool",
+  "quote": "Vicuna-13B could beat ChatGPT on 66 of 80 queries",
+  "id": "chatgpt",
+  "how": "new"
+ },
+ {
   "note": "notes-on-your-llm-judge-is-untested-software-gate-it-like-the-rest-of-the-suite",
   "kind": "source-note",
   "surface": "LLM judge",
@@ -155058,7 +155238,7 @@
   "type": "Dataset",
   "quote": "According to the SEABench per-surface source, 720 paired trials lift completion from 35.7% to 47.2%",
   "id": "seabench-per-surface-source",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-surface-gates-keep-self-evolving-harness-promotion-honest",
@@ -155085,7 +155265,7 @@
   "type": "Concept",
   "quote": "the 316 failures concentrate on the tool/skill surface (55.8%, against 38.8% for controller and 37.1% for memory)",
   "id": "tool-skill-surface",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-surface-gates-keep-self-evolving-harness-promotion-honest",
@@ -155112,7 +155292,7 @@
   "type": "Metric",
   "quote": "lift completion from 35.7% to 47.2%",
   "id": "completion",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-surface-gates-keep-self-evolving-harness-promotion-honest",
@@ -155130,7 +155310,7 @@
   "type": "Method",
   "quote": "tool/skill promotions route through code-review-grade human sign-off within two business days",
   "id": "human-sign-off",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-surface-gates-keep-self-evolving-harness-promotion-honest",
@@ -155148,7 +155328,7 @@
   "type": "Concept",
   "quote": "The log schema has to exist before the first promotion",
   "id": "log-schema",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-surface-gates-keep-self-evolving-harness-promotion-honest",
@@ -155157,7 +155337,7 @@
   "type": "Concept",
   "quote": "tools/skills crossed with guardrail-erosion harms",
   "id": "guardrail-erosion-harms",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-task-class-ceilings-with-tiered-slowdown-keep-agent-cost-inside-a-ceiling",
