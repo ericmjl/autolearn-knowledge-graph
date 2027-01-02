@@ -1,0 +1,273 @@
+{
+ "note": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "c2c49538fe37968f",
+ "extracted_at": "2027-01-02T01:17:51-05:00",
+ "seconds": 540.1,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 10979,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Certified Taps: Private White-Box Monitoring for Agentic Supply Chains",
+   "type": "Paper",
+   "quote": "Notes on: Certified Taps: Private White-Box Monitoring for Agentic Supply Chains"
+  },
+  {
+   "name": "certified taps",
+   "type": "Concept",
+   "quote": "The authors introduce certified taps, a class of white-box monitoring mechanisms"
+  },
+  {
+   "name": "white-box taps",
+   "type": "Method",
+   "quote": "white-box taps (linear probes and chain-of-thought monitors) read internal activations or reasoning traces"
+  },
+  {
+   "name": "black-box monitoring",
+   "type": "Concept",
+   "quote": "separate stronger over black-box monitoring"
+  },
+  {
+   "name": "linear probes",
+   "type": "Method",
+   "quote": "white-box taps (linear probes and chain-of-thought monitors)"
+  },
+  {
+   "name": "chain-of-thought monitors",
+   "type": "Method",
+   "quote": "white-box taps (linear probes and chain-of-thought monitors)"
+  },
+  {
+   "name": "trusted execution environment",
+   "type": "Tool",
+   "quote": "Certification audits the tap inside a trusted execution environment"
+  },
+  {
+   "name": "secret test environment",
+   "type": "Concept",
+   "quote": "against a secret test environment"
+  },
+  {
+   "name": "multi-provider agent supply chains",
+   "type": "Concept",
+   "quote": "across trust boundaries in multi-provider agent supply chains"
+  },
+  {
+   "name": "Certification",
+   "type": "Method",
+   "quote": "Certification audits the tap inside a trusted execution environment"
+  },
+  {
+   "name": "monitoring efficacy",
+   "type": "Metric",
+   "quote": "the certificate attests monitoring efficacy"
+  },
+  {
+   "name": "Qwen3.8-27B",
+   "type": "Tool",
+   "quote": "on Qwen3.8-27B"
+  },
+  {
+   "name": "Constitutional Classifiers++",
+   "type": "Tool",
+   "quote": "Anthropic's Constitutional Classifiers++ uses a linear probe on Claude Opus 4.0 traffic"
+  },
+  {
+   "name": "Claude Opus 4.0",
+   "type": "Tool",
+   "quote": "on Claude Opus 4.0 traffic"
+  },
+  {
+   "name": "probe-LLM cascades",
+   "type": "Method",
+   "quote": "probe-LLM cascades for Gemini invoke the LLM on less than 10% of inputs"
+  },
+  {
+   "name": "Gemini",
+   "type": "Tool",
+   "quote": "probe-LLM cascades for Gemini invoke the LLM on less than 10% of inputs"
+  },
+  {
+   "name": "ImpossibleBench",
+   "type": "Dataset",
+   "quote": "On ImpossibleBench, the mean-pooled probe achieves 0.965"
+  },
+  {
+   "name": "mean-pooled probe",
+   "type": "Method",
+   "quote": "the mean-pooled probe achieves 0.965"
+  },
+  {
+   "name": "GLM-5.3-Flash",
+   "type": "Tool",
+   "quote": "for GLM-5.3-Flash, the strongest LLM-based monitor"
+  },
+  {
+   "name": "SWE-bench",
+   "type": "Dataset",
+   "quote": "on SWE-bench, giving the agent's reasoning trace to LLM monitors meaningfully improves Gemma-4-E4B"
+  },
+  {
+   "name": "Measurement granularity",
+   "type": "Concept",
+   "quote": "Measurement granularity trades reuse against leakage."
+  },
+  {
+   "name": "linear cost policy",
+   "type": "Concept",
+   "quote": "Releasing false-negative and false-positive counts over n trials supports every linear cost policy (a, b, theta)"
+  },
+  {
+   "name": "fixed-threshold release",
+   "type": "Concept",
+   "quote": "a fixed-threshold release leaks 1 bit"
+  },
+  {
+   "name": "per-trial outcomes",
+   "type": "Concept",
+   "quote": "per-trial outcomes leak 2n bits"
+  },
+  {
+   "name": "empirical generalization error",
+   "type": "Concept",
+   "quote": "empirical generalization error inflates by O(sqrt(q log K / n))"
+  },
+  {
+   "name": "leakage",
+   "type": "Concept",
+   "quote": "Measurement granularity trades reuse against leakage."
+  }
+ ],
+ "relations": [
+  {
+   "source": "white-box taps",
+   "relation": "improves_on",
+   "target": "black-box monitoring",
+   "quote": "white-box taps (linear probes and chain-of-thought monitors) read internal activations or reasoning traces and separate stronger over black-box monitoring",
+   "verifier": "supported",
+   "verifier_reason": "Quote says white-box taps separate stronger over black-box monitoring."
+  },
+  {
+   "source": "linear probes",
+   "relation": "part_of",
+   "target": "white-box taps",
+   "quote": "white-box taps (linear probes and chain-of-thought monitors)",
+   "verifier": "supported",
+   "verifier_reason": "Parenthetical lists linear probes as components of white-box taps."
+  },
+  {
+   "source": "chain-of-thought monitors",
+   "relation": "part_of",
+   "target": "white-box taps",
+   "quote": "white-box taps (linear probes and chain-of-thought monitors)",
+   "verifier": "supported",
+   "verifier_reason": "Parenthetical lists chain-of-thought monitors as components of white-box taps."
+  },
+  {
+   "source": "Certification",
+   "relation": "uses",
+   "target": "trusted execution environment",
+   "quote": "Certification audits the tap inside a trusted execution environment against a secret test environment",
+   "verifier": "supported",
+   "verifier_reason": "Certification audits the tap inside a trusted execution environment.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "linear probes",
+   "relation": "contrasts_with",
+   "target": "chain-of-thought monitors",
+   "quote": "The linear probe adds approximately 85 ms overhead per inference on Qwen3.8-27B, while the chain-of-thought monitor adds between 1.75 and 18.99 seconds depending on configuration",
+   "verifier": "supported",
+   "verifier_reason": "Linear probe and chain-of-thought monitor are contrasted with overhead."
+  },
+  {
+   "source": "Constitutional Classifiers++",
+   "relation": "uses",
+   "target": "linear probes",
+   "quote": "Anthropic's Constitutional Classifiers++ uses a linear probe on Claude Opus 4.0 traffic",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says Constitutional Classifiers++ uses a linear probe.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "mean-pooled probe",
+   "relation": "evaluated_on",
+   "target": "ImpossibleBench",
+   "quote": "On ImpossibleBench, the mean-pooled probe achieves 0.965 on conflicting tests",
+   "verifier": "supported",
+   "verifier_reason": "Probe achieves 0.965 on ImpossibleBench."
+  },
+  {
+   "source": "mean-pooled probe",
+   "relation": "contrasts_with",
+   "target": "GLM-5.3-Flash",
+   "quote": "the mean-pooled probe achieves 0.965 on conflicting tests and 0.946 on one-off tests, against 0.942 and 0.852 for GLM-5.3-Flash",
+   "verifier": "supported",
+   "verifier_reason": "Probe results are given against GLM-5.3-Flash results."
+  },
+  {
+   "source": "fixed-threshold release",
+   "relation": "contrasts_with",
+   "target": "per-trial outcomes",
+   "quote": "a fixed-threshold release leaks 1 bit and per-trial outcomes leak 2n bits",
+   "verifier": "supported",
+   "verifier_reason": "Fixed-threshold release and per-trial outcomes are contrasted alternatives."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 29,
+  "relations": 14
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Certification",
+   "relation": "uses",
+   "target": "secret test environment",
+   "quote": "Certification audits the tap inside a trusted execution environment against a secret test environment",
+   "verifier": "co_mention",
+   "verifier_reason": "Secret test environment is mentioned as comparison target, not used."
+  },
+  {
+   "source": "linear probes",
+   "relation": "uses",
+   "target": "Qwen3.8-27B",
+   "quote": "The linear probe adds approximately 85 ms overhead per inference on Qwen3.8-27B",
+   "verifier": "wrong_type",
+   "verifier_reason": "Probe is measured/run on Qwen3.8-27B, not shown to use it."
+  },
+  {
+   "source": "Constitutional Classifiers++",
+   "relation": "uses",
+   "target": "Claude Opus 4.0",
+   "quote": "Anthropic's Constitutional Classifiers++ uses a linear probe on Claude Opus 4.0 traffic",
+   "verifier": "co_mention",
+   "verifier_reason": "Probe is applied to Claude Opus 4.0 traffic, not Claude Opus 4.0 itself."
+  },
+  {
+   "source": "probe-LLM cascades",
+   "relation": "uses",
+   "target": "Gemini",
+   "quote": "probe-LLM cascades for Gemini invoke the LLM on less than 10% of inputs",
+   "verifier": "co_mention",
+   "verifier_reason": "Cascades are for Gemini; Gemini is not said to be used."
+  },
+  {
+   "source": "Measurement granularity",
+   "relation": "contrasts_with",
+   "target": "leakage",
+   "quote": "Measurement granularity trades reuse against leakage.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote trades reuse against leakage, not granularity against leakage."
+  }
+ ]
+}

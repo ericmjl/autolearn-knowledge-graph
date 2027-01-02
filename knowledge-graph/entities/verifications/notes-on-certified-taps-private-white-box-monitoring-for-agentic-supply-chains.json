@@ -1,0 +1,126 @@
+{
+ "note": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
+ "verifier_version": "v2",
+ "candidates": 14,
+ "prompt_tokens": 1444,
+ "completion_tokens": 2187,
+ "reasoning_tokens": 1608,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 42.1,
+ "completion_tokens_all": 2187,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "white-box taps",
+   "relation": "improves_on",
+   "target": "black-box monitoring",
+   "verdict": "supported",
+   "reason": "Quote says white-box taps separate stronger over black-box monitoring."
+  },
+  {
+   "id": 1,
+   "source": "linear probes",
+   "relation": "part_of",
+   "target": "white-box taps",
+   "verdict": "supported",
+   "reason": "Parenthetical lists linear probes as components of white-box taps."
+  },
+  {
+   "id": 2,
+   "source": "chain-of-thought monitors",
+   "relation": "part_of",
+   "target": "white-box taps",
+   "verdict": "supported",
+   "reason": "Parenthetical lists chain-of-thought monitors as components of white-box taps."
+  },
+  {
+   "id": 3,
+   "source": "Certification",
+   "relation": "uses",
+   "target": "trusted execution environment",
+   "verdict": "supported",
+   "reason": "Certification audits the tap inside a trusted execution environment."
+  },
+  {
+   "id": 4,
+   "source": "Certification",
+   "relation": "uses",
+   "target": "secret test environment",
+   "verdict": "co_mention",
+   "reason": "Secret test environment is mentioned as comparison target, not used."
+  },
+  {
+   "id": 5,
+   "source": "linear probes",
+   "relation": "uses",
+   "target": "Qwen3.8-27B",
+   "verdict": "wrong_type",
+   "reason": "Probe is measured/run on Qwen3.8-27B, not shown to use it."
+  },
+  {
+   "id": 6,
+   "source": "linear probes",
+   "relation": "contrasts_with",
+   "target": "chain-of-thought monitors",
+   "verdict": "supported",
+   "reason": "Linear probe and chain-of-thought monitor are contrasted with overhead."
+  },
+  {
+   "id": 7,
+   "source": "Constitutional Classifiers++",
+   "relation": "uses",
+   "target": "linear probes",
+   "verdict": "supported",
+   "reason": "Quote explicitly says Constitutional Classifiers++ uses a linear probe."
+  },
+  {
+   "id": 8,
+   "source": "Constitutional Classifiers++",
+   "relation": "uses",
+   "target": "Claude Opus 4.0",
+   "verdict": "co_mention",
+   "reason": "Probe is applied to Claude Opus 4.0 traffic, not Claude Opus 4.0 itself."
+  },
+  {
+   "id": 9,
+   "source": "probe-LLM cascades",
+   "relation": "uses",
+   "target": "Gemini",
+   "verdict": "co_mention",
+   "reason": "Cascades are for Gemini; Gemini is not said to be used."
+  },
+  {
+   "id": 10,
+   "source": "mean-pooled probe",
+   "relation": "evaluated_on",
+   "target": "ImpossibleBench",
+   "verdict": "supported",
+   "reason": "Probe achieves 0.965 on ImpossibleBench."
+  },
+  {
+   "id": 11,
+   "source": "mean-pooled probe",
+   "relation": "contrasts_with",
+   "target": "GLM-5.3-Flash",
+   "verdict": "supported",
+   "reason": "Probe results are given against GLM-5.3-Flash results."
+  },
+  {
+   "id": 12,
+   "source": "Measurement granularity",
+   "relation": "contrasts_with",
+   "target": "leakage",
+   "verdict": "co_mention",
+   "reason": "Quote trades reuse against leakage, not granularity against leakage."
+  },
+  {
+   "id": 13,
+   "source": "fixed-threshold release",
+   "relation": "contrasts_with",
+   "target": "per-trial outcomes",
+   "verdict": "supported",
+   "reason": "Fixed-threshold release and per-trial outcomes are contrasted alternatives."
+  }
+ ]
+}

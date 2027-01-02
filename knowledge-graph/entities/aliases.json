@@ -3390,7 +3390,8 @@
    "name": "Chain-of-thought monitoring",
    "type": "Method",
    "aliases": [
-    "chain-of-thought monitor"
+    "chain-of-thought monitor",
+    "chain-of-thought monitors"
    ],
    "status": "auto"
   },
@@ -18446,7 +18447,8 @@
    "name": "linear probe",
    "type": "Method",
    "aliases": [
-    "Linear probes"
+    "Linear probes",
+    "linear probes"
    ],
    "status": "auto"
   },
@@ -21272,7 +21274,9 @@
   "blackbox-monitoring": {
    "name": "blackbox monitoring",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "black-box monitoring"
+   ],
    "status": "auto"
   },
   "alignment-baselines": {
@@ -29894,7 +29898,8 @@
    "name": "Claude Opus 4.7",
    "type": "Tool",
    "aliases": [
-    "Claude Opus 4.1"
+    "Claude Opus 4.1",
+    "Claude Opus 4.0"
    ],
    "status": "auto"
   },
@@ -73594,6 +73599,102 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "certified-taps-private-white-box-monitoring-for-agentic-supply-chains": {
+   "name": "Certified Taps: Private White-Box Monitoring for Agentic Supply Chains",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "certified-taps": {
+   "name": "certified taps",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "white-box-taps": {
+   "name": "white-box taps",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "trusted-execution-environment": {
+   "name": "trusted execution environment",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "secret-test-environment": {
+   "name": "secret test environment",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "multi-provider-agent-supply-chains": {
+   "name": "multi-provider agent supply chains",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "certification": {
+   "name": "Certification",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "monitoring-efficacy": {
+   "name": "monitoring efficacy",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "constitutional-classifiers++": {
+   "name": "Constitutional Classifiers++",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "probe-llm-cascades": {
+   "name": "probe-LLM cascades",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mean-pooled-probe": {
+   "name": "mean-pooled probe",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "measurement-granularity": {
+   "name": "Measurement granularity",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "linear-cost-policy": {
+   "name": "linear cost policy",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fixed-threshold-release": {
+   "name": "fixed-threshold release",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-trial-outcomes": {
+   "name": "per-trial outcomes",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "empirical-generalization-error": {
+   "name": "empirical generalization error",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -115389,6 +115490,66 @@
    "string": 0.75,
    "cosine": 0.884,
    "note": "notes-on-llm-judges-and-golden-datasets-are-the-weakest-links-in-eval-gates-softwareseni",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "white-box taps",
+   "b": "White-box probes",
+   "b_id": "white-box-probes",
+   "string": 0.786,
+   "cosine": 0.852,
+   "note": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Certification",
+   "b": "verification",
+   "b_id": "verification",
+   "string": 0.88,
+   "cosine": 0.844,
+   "note": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "probe-LLM cascades",
+   "b": "probe-plus-LLM cascade",
+   "b_id": "probe-plus-llm-cascade",
+   "string": 0.872,
+   "cosine": 0.944,
+   "note": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Measurement granularity",
+   "b": "measurement drift",
+   "b_id": "measurement-drift",
+   "string": 0.75,
+   "cosine": 0.733,
+   "note": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "fixed-threshold release",
+   "b": "fixed-threshold baseline",
+   "b_id": "fixed-threshold-baseline",
+   "string": 0.809,
+   "cosine": 0.865,
+   "note": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "per-trial outcomes",
+   "b": "per-error outcomes",
+   "b_id": "per-error-outcomes",
+   "string": 0.765,
+   "cosine": 0.824,
+   "note": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

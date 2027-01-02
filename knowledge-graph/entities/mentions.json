@@ -27168,7 +27168,7 @@
   "type": "Metric",
   "quote": "AB/BA orderings with a slot skew under 0.10",
   "id": "slot-skew",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "drift-alarms-fire-the-refresh-staleness-leakage-and-kappa-gate-it",
@@ -27177,7 +27177,7 @@
   "type": "Method",
   "quote": "AB/BA orderings with a slot skew under 0.10",
   "id": "ab-ba-orderings",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "drift-alarms-fire-the-refresh-staleness-leakage-and-kappa-gate-it",
@@ -27195,7 +27195,7 @@
   "type": "Dataset",
   "quote": "against a frozen 50 to 200-item human set",
   "id": "frozen-50-to-200-item-human-set",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "drift-alarms-fire-the-refresh-staleness-leakage-and-kappa-gate-it",
@@ -27204,7 +27204,7 @@
   "type": "Method",
   "quote": "a meta-eval scoring the judge against the same frozen ground truth",
   "id": "meta-eval",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "drift-detection-turns-launch-day-judge-honesty-into-a-continuous-statistical-gate",
@@ -68841,6 +68841,240 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
+  "kind": "source-note",
+  "surface": "Certified Taps: Private White-Box Monitoring for Agentic Supply Chains",
+  "type": "Paper",
+  "quote": "Notes on: Certified Taps: Private White-Box Monitoring for Agentic Supply Chains",
+  "id": "certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
+  "kind": "source-note",
+  "surface": "certified taps",
+  "type": "Concept",
+  "quote": "The authors introduce certified taps, a class of white-box monitoring mechanisms",
+  "id": "certified-taps",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
+  "kind": "source-note",
+  "surface": "white-box taps",
+  "type": "Method",
+  "quote": "white-box taps (linear probes and chain-of-thought monitors) read internal activations or reasoning traces",
+  "id": "white-box-taps",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
+  "kind": "source-note",
+  "surface": "black-box monitoring",
+  "type": "Concept",
+  "quote": "separate stronger over black-box monitoring",
+  "id": "blackbox-monitoring",
+  "how": "auto-merge string=0.97 cos=0.94"
+ },
+ {
+  "note": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
+  "kind": "source-note",
+  "surface": "linear probes",
+  "type": "Method",
+  "quote": "white-box taps (linear probes and chain-of-thought monitors)",
+  "id": "linear-probe",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
+  "kind": "source-note",
+  "surface": "chain-of-thought monitors",
+  "type": "Method",
+  "quote": "white-box taps (linear probes and chain-of-thought monitors)",
+  "id": "chain-of-thought-monitoring",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
+  "kind": "source-note",
+  "surface": "trusted execution environment",
+  "type": "Tool",
+  "quote": "Certification audits the tap inside a trusted execution environment",
+  "id": "trusted-execution-environment",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
+  "kind": "source-note",
+  "surface": "secret test environment",
+  "type": "Concept",
+  "quote": "against a secret test environment",
+  "id": "secret-test-environment",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
+  "kind": "source-note",
+  "surface": "multi-provider agent supply chains",
+  "type": "Concept",
+  "quote": "across trust boundaries in multi-provider agent supply chains",
+  "id": "multi-provider-agent-supply-chains",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
+  "kind": "source-note",
+  "surface": "Certification",
+  "type": "Method",
+  "quote": "Certification audits the tap inside a trusted execution environment",
+  "id": "certification",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
+  "kind": "source-note",
+  "surface": "monitoring efficacy",
+  "type": "Metric",
+  "quote": "the certificate attests monitoring efficacy",
+  "id": "monitoring-efficacy",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
+  "kind": "source-note",
+  "surface": "Qwen3.8-27B",
+  "type": "Tool",
+  "quote": "on Qwen3.8-27B",
+  "id": "qwen3.8-27b",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
+  "kind": "source-note",
+  "surface": "Constitutional Classifiers++",
+  "type": "Tool",
+  "quote": "Anthropic's Constitutional Classifiers++ uses a linear probe on Claude Opus 4.0 traffic",
+  "id": "constitutional-classifiers++",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
+  "kind": "source-note",
+  "surface": "Claude Opus 4.0",
+  "type": "Tool",
+  "quote": "on Claude Opus 4.0 traffic",
+  "id": "claude-opus-4.7",
+  "how": "auto-merge string=0.93 cos=0.93"
+ },
+ {
+  "note": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
+  "kind": "source-note",
+  "surface": "probe-LLM cascades",
+  "type": "Method",
+  "quote": "probe-LLM cascades for Gemini invoke the LLM on less than 10% of inputs",
+  "id": "probe-llm-cascades",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
+  "kind": "source-note",
+  "surface": "Gemini",
+  "type": "Tool",
+  "quote": "probe-LLM cascades for Gemini invoke the LLM on less than 10% of inputs",
+  "id": "gemini",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
+  "kind": "source-note",
+  "surface": "ImpossibleBench",
+  "type": "Dataset",
+  "quote": "On ImpossibleBench, the mean-pooled probe achieves 0.965",
+  "id": "impossiblebench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
+  "kind": "source-note",
+  "surface": "mean-pooled probe",
+  "type": "Method",
+  "quote": "the mean-pooled probe achieves 0.965",
+  "id": "mean-pooled-probe",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
+  "kind": "source-note",
+  "surface": "GLM-5.3-Flash",
+  "type": "Tool",
+  "quote": "for GLM-5.3-Flash, the strongest LLM-based monitor",
+  "id": "glm-5.3-flash",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
+  "kind": "source-note",
+  "surface": "SWE-bench",
+  "type": "Dataset",
+  "quote": "on SWE-bench, giving the agent's reasoning trace to LLM monitors meaningfully improves Gemma-4-E4B",
+  "id": "swe-bench-verified",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
+  "kind": "source-note",
+  "surface": "Measurement granularity",
+  "type": "Concept",
+  "quote": "Measurement granularity trades reuse against leakage.",
+  "id": "measurement-granularity",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
+  "kind": "source-note",
+  "surface": "linear cost policy",
+  "type": "Concept",
+  "quote": "Releasing false-negative and false-positive counts over n trials supports every linear cost policy (a, b, theta)",
+  "id": "linear-cost-policy",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
+  "kind": "source-note",
+  "surface": "fixed-threshold release",
+  "type": "Concept",
+  "quote": "a fixed-threshold release leaks 1 bit",
+  "id": "fixed-threshold-release",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
+  "kind": "source-note",
+  "surface": "per-trial outcomes",
+  "type": "Concept",
+  "quote": "per-trial outcomes leak 2n bits",
+  "id": "per-trial-outcomes",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
+  "kind": "source-note",
+  "surface": "empirical generalization error",
+  "type": "Concept",
+  "quote": "empirical generalization error inflates by O(sqrt(q log K / n))",
+  "id": "empirical-generalization-error",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
+  "kind": "source-note",
+  "surface": "leakage",
+  "type": "Concept",
+  "quote": "Measurement granularity trades reuse against leakage.",
+  "id": "leakage",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-chain-of-thought-prompting-elicits-reasoning-in-large-language-models-wei-et-al",
   "kind": "source-note",
   "surface": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
@@ -106053,7 +106287,7 @@
   "type": "Concept",
   "quote": "the two components of a green eval gate, the LLM judge and the golden dataset",
   "id": "green-eval-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-judges-and-golden-datasets-are-the-weakest-links-in-eval-gates-softwareseni",
