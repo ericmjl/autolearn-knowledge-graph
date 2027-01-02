@@ -510,6 +510,7 @@
 - [[per-task-paired-gates-catch-regressions-that-pass-k-hides|Per-task paired gates catch regressions that pass@k hides]]
 - [[per-surface-gates-keep-self-evolving-harness-promotion-honest|Per-surface gates keep self-evolving harness promotion honest]]
 - [[drift-alarms-fire-the-refresh-staleness-leakage-and-kappa-gate-it|Drift alarms fire the refresh; staleness, leakage, and kappa gate it]]
+- [[reference-staleness-arrives-with-the-layer-change-not-on-the-calendar|Reference staleness arrives with the layer change, not on the calendar]]
 
 ## Open questions
 

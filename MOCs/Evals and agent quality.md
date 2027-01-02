@@ -462,6 +462,7 @@
 - [[notes-on-llm-judges-and-golden-datasets-are-the-weakest-links-in-eval-gates-softwareseni|LLM Judges and Golden Datasets Are the Weakest Links in Eval Gates - SoftwareSeni]]
 - [[notes-on-trace-sampling-for-agents-which-of-10-million-daily-spans-are-worth-keeping-tianpan-co|Trace Sampling for Agents: Which of 10 Million Daily Spans Are Worth Keeping - TianPan.co]]
 - [[notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide|Canary evaluation for production AI agents: a practical guide]]
+- [[notes-on-llm-evaluation-golden-set-why-expected-answers-go-stale|LLM evaluation golden set: why expected answers go stale]]
 
 ## Notes
 
@@ -952,6 +953,7 @@
 - [[drift-alarms-fire-the-refresh-staleness-leakage-and-kappa-gate-it|Drift alarms fire the refresh; staleness, leakage, and kappa gate it]]
 - [[certified-taps-turn-bounded-cost-probes-into-a-guarantee-bound-to-one-program|Certified taps turn bounded-cost probes into a guarantee bound to one program]]
 - [[tiered-canary-thresholds-and-cost-tiered-judging-turn-drift-into-an-alert-ladder|Tiered canary thresholds and cost-tiered judging turn drift into an alert ladder]]
+- [[reference-staleness-arrives-with-the-layer-change-not-on-the-calendar|Reference staleness arrives with the layer change, not on the calendar]]
 
 ## Open questions
 

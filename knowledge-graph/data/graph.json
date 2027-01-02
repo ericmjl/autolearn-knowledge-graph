@@ -52961,6 +52961,62 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/tiered-canary-thresholds-and-cost-tiered-judging-turn-drift-into-an-alert-ladder.md"
+    },
+    {
+      "id": "raw-llm-evaluation-golden-set-why-expected-answers-go-stale",
+      "type": "RawArticle",
+      "label": "LLM evaluation golden set: why expected answers go stale",
+      "title": "LLM evaluation golden set: why expected answers go stale",
+      "url": "https://tech.hoomanely.com/llm-evaluation-golden-set-stale-expected-answers/",
+      "hash_sha256": "e8fa143e38407ff2",
+      "fetched_at": "2027-01-02T10:01:19Z",
+      "fetch_status": "ok",
+      "domain": "tech.hoomanely.com",
+      "path": "raw/llm-evaluation-golden-set-why-expected-answers-go-stale.md",
+      "created_at": "2027-01-02T10:08:16Z"
+    },
+    {
+      "id": "notes-on-llm-evaluation-golden-set-why-expected-answers-go-stale",
+      "type": "SourceNote",
+      "label": "Notes on: LLM evaluation golden set: why expected answers go stale",
+      "title": "Notes on: LLM evaluation golden set: why expected answers go stale",
+      "raw": "llm-evaluation-golden-set-why-expected-answers-go-stale",
+      "url": "https://tech.hoomanely.com/llm-evaluation-golden-set-stale-expected-answers/",
+      "created_at": "2027-01-02T10:01:53Z",
+      "updated_at": "2027-01-02T10:01:53Z",
+      "path": "source-notes/notes-on-llm-evaluation-golden-set-why-expected-answers-go-stale.md"
+    },
+    {
+      "id": "reference-staleness-arrives-with-the-layer-change-not-on-the-calendar",
+      "type": "EvergreenNote",
+      "label": "Reference staleness arrives with the layer change, not on the calendar",
+      "title": "Reference staleness arrives with the layer change, not on the calendar",
+      "slug": "reference-staleness-arrives-with-the-layer-change-not-on-the-calendar",
+      "inputs": [
+        "notes-on-llm-evaluation-golden-set-why-expected-answers-go-stale",
+        "monthly-gold-set-re-scoring-turns-silent-judge-drift-into-an-alert-event"
+      ],
+      "provenance_urls": [
+        "https://tech.hoomanely.com/llm-evaluation-golden-set-stale-expected-answers/",
+        "https://eval.qa/learn/llm-judge-calibration",
+        "https://pnakhat.com/writing/llm-judge-calibration-ci.html",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/",
+        "https://www.ratkonikolic.com/p/evaluation-how-do-you-know-any-of",
+        "https://arxiv.org/html/2604.22891v4",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2027-01-02T10:07:11Z",
+      "updated_at": "2027-01-02T10:07:11Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/reference-staleness-arrives-with-the-layer-change-not-on-the-calendar.md"
     }
   ],
   "edges": [
@@ -81513,6 +81569,104 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-observability-in-practice-from-trace-to-eval-in-a-production-loop-llm-pioneer-hub",
+      "target": "retrieval-results",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-agent-regression-testing-from-production-failures",
+      "target": "retrieval-results",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-engineering-evals-regression-gates-in-ci",
+      "target": "retrieval-results",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide",
+      "target": "production-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide",
+      "target": "inference-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide",
+      "target": "retrieval-results",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide",
+      "target": "support-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide",
+      "target": "context-drift",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-rag-security-in-production-mirror-academy",
+      "target": "retrieval-results",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "fail-closed-controls-stop-poison-before-the-model-output-monitoring-catches-it-after",
+      "target": "retrieval-results",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "production-failures-not-synthetic-prompts-build-the-living-regression-dataset",
+      "target": "retrieval-results",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "risk-graded-retention-keeps-agent-traces-useful-at-production-scale",
+      "target": "retrieval-results",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "tiered-canary-thresholds-and-cost-tiered-judging-turn-drift-into-an-alert-ladder",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "tiered-canary-thresholds-and-cost-tiered-judging-turn-drift-into-an-alert-ladder",
+      "target": "support-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -84071,6 +84225,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
       "target": "raw-llm-evaluation-framework-trajectories-vs-outputs"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-llm-evaluation-golden-set-why-expected-answers-go-stale",
+      "target": "raw-llm-evaluation-golden-set-why-expected-answers-go-stale"
     },
     {
       "type": "SUMMARIZES",
@@ -94967,6 +95126,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "reference-staleness-arrives-with-the-layer-change-not-on-the-calendar",
+      "target": "notes-on-llm-evaluation-golden-set-why-expected-answers-go-stale"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "reference-staleness-arrives-with-the-layer-change-not-on-the-calendar",
+      "target": "monthly-gold-set-re-scoring-turns-silent-judge-drift-into-an-alert-event"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "refresh-eval-sets-on-the-traffic-cadence-and-retire-the-stale-slices",
       "target": "notes-on-managing-data-quality-for-llm-evals"
     },
@@ -98092,99 +98261,15 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-agent-observability-in-practice-from-trace-to-eval-in-a-production-loop-llm-pioneer-hub",
-      "target": "retrieval-results",
+      "source": "notes-on-llm-evaluation-golden-set-why-expected-answers-go-stale",
+      "target": "frozen-harness",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-ai-agent-regression-testing-from-production-failures",
-      "target": "retrieval-results",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-ai-engineering-evals-regression-gates-in-ci",
-      "target": "retrieval-results",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide",
-      "target": "production-agents",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide",
-      "target": "inference-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide",
-      "target": "retrieval-results",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide",
-      "target": "support-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide",
-      "target": "context-drift",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-rag-security-in-production-mirror-academy",
-      "target": "retrieval-results",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "fail-closed-controls-stop-poison-before-the-model-output-monitoring-catches-it-after",
-      "target": "retrieval-results",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "production-failures-not-synthetic-prompts-build-the-living-regression-dataset",
-      "target": "retrieval-results",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "risk-graded-retention-keeps-agent-traces-useful-at-production-scale",
-      "target": "retrieval-results",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "tiered-canary-thresholds-and-cost-tiered-judging-turn-drift-into-an-alert-ladder",
-      "target": "routing",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "tiered-canary-thresholds-and-cost-tiered-judging-turn-drift-into-an-alert-ladder",
-      "target": "support-agent",
+      "source": "reference-staleness-arrives-with-the-layer-change-not-on-the-calendar",
+      "target": "frozen-harness",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
