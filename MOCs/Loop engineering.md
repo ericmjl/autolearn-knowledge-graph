@@ -242,6 +242,7 @@
 - [[notes-on-what-1-000-harness-experiments-taught-me-about-self-improving-agents|What 1,000+ Harness Experiments Taught Me About Self-Improving Agents]]
 - [[notes-on-github-gjusev-reliagate-your-agent-passed-ci-once-that-proves-nothing-pass-k-paired|GitHub - Gjusev/reliagate: Your agent passed CI once. That proves nothing. pass^k, paired McNemar and an exit-coded CI gate for AI agents evaluated with repeated runs. Pure Python, zero dependencies.]]
 - [[notes-on-ai-legacy-codebase-modernization-characterization-parity|AI Legacy Codebase Modernization: Characterization & Parity]]
+- [[notes-on-completion-rose-11-5-points-safety-failures-rose-43-9-designing-per-surface-promotion|Completion Rose 11.5 Points, Safety Failures Rose 43.9: Designing Per-Surface Promotion Gates for Self-Evolving Agent Harnesses]]
 
 ## Notes
 
@@ -507,6 +508,7 @@
 - [[a-supervisor-boundary-and-persistent-working-memory-keep-self-improving-harness-edits|A supervisor boundary and persistent working memory keep self-improving harness edits compounding]]
 - [[a-bootstrap-bound-ci-gate-needs-a-rolling-baseline-and-a-canary-over-live-traffic|A bootstrap-bound CI gate needs a rolling baseline and a canary over live traffic]]
 - [[per-task-paired-gates-catch-regressions-that-pass-k-hides|Per-task paired gates catch regressions that pass@k hides]]
+- [[per-surface-gates-keep-self-evolving-harness-promotion-honest|Per-surface gates keep self-evolving harness promotion honest]]
 
 ## Open questions
 
