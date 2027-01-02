@@ -1,0 +1,62 @@
+{
+ "note": "tiered-canary-thresholds-and-cost-tiered-judging-turn-drift-into-an-alert-ladder",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1058,
+ "completion_tokens": 966,
+ "reasoning_tokens": 730,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 29.1,
+ "completion_tokens_all": 966,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Tiered canary thresholds",
+   "relation": "part_of",
+   "target": "Alert ladder",
+   "verdict": "co_mention",
+   "reason": "Quote mentions both but does not assert thresholds are part of the ladder."
+  },
+  {
+   "id": 1,
+   "source": "Cost tiering",
+   "relation": "uses",
+   "target": "Cheap groundedness checks",
+   "verdict": "supported",
+   "reason": "Quote says cheap groundedness checks run under cost tiering."
+  },
+  {
+   "id": 2,
+   "source": "Cost tiering",
+   "relation": "uses",
+   "target": "Expensive judge calls",
+   "verdict": "supported",
+   "reason": "Quote says expensive judge calls run only on flagged traces."
+  },
+  {
+   "id": 3,
+   "source": "Golden dataset",
+   "relation": "uses",
+   "target": "Production model IDs",
+   "verdict": "supported",
+   "reason": "Golden dataset replays daily against production model IDs."
+  },
+  {
+   "id": 4,
+   "source": "Daily replays",
+   "relation": "improves_on",
+   "target": "Infrastructure dashboards",
+   "verdict": "supported",
+   "reason": "Daily replays catch regressions infrastructure dashboards miss."
+  },
+  {
+   "id": 5,
+   "source": "Customer support agent",
+   "relation": "measured_by",
+   "target": "Overall success",
+   "verdict": "supported",
+   "reason": "Agent lifted overall success from 84 to 95 percent."
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1099,
+ "completion_tokens": 941,
+ "reasoning_tokens": 701,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 25.8,
+ "completion_tokens_all": 941,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Canary evaluation",
+   "relation": "uses",
+   "target": "Live-traffic sampling",
+   "verdict": "supported",
+   "reason": "Quote says Canary evaluation pairs with live-traffic sampling."
+  },
+  {
+   "id": 1,
+   "source": "Canary evaluation",
+   "relation": "uses",
+   "target": "Golden-dataset replay",
+   "verdict": "supported",
+   "reason": "Quote says Canary evaluation pairs with daily offline golden-dataset replay."
+  },
+  {
+   "id": 2,
+   "source": "Daily offline replay",
+   "relation": "improves_on",
+   "target": "Infrastructure metrics",
+   "verdict": "supported",
+   "reason": "Quote says daily offline replays catch regressions infrastructure metrics miss."
+  },
+  {
+   "id": 3,
+   "source": "Context drift",
+   "relation": "contrasts_with",
+   "target": "Latency and error-rate monitoring",
+   "verdict": "supported",
+   "reason": "Quote lists context drift among signatures that defeat latency/error-rate monitoring."
+  },
+  {
+   "id": 4,
+   "source": "Noveum.ai",
+   "relation": "uses",
+   "target": "Groundedness checks",
+   "verdict": "supported",
+   "reason": "Quote says Noveum.ai's case study ran groundedness checks."
+  },
+  {
+   "id": 5,
+   "source": "Lloyds Banking Group",
+   "relation": "uses",
+   "target": "Drift from baseline",
+   "verdict": "supported",
+   "reason": "Quote says deployment used drift from baseline to trigger alerts."
+  }
+ ]
+}

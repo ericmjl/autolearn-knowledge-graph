@@ -9166,6 +9166,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages state it is a monitored failure mode, linked to too-small windows, tracked via false-positive rates, with recalibration above 40% in any 7-day window."
   },
+  "alert-ladder": {
+   "evidence_quote": "Tiered canary thresholds and cost-tiered judging turn drift into an alert ladder",
+   "generated_at": "2027-01-02T04:48:25-05:00",
+   "input_hash": "69c544968aefabc0",
+   "model": "inkling-2-mini",
+   "name": "Alert ladder",
+   "prompt_version": "d4",
+   "source_notes": [
+    "tiered-canary-thresholds-and-cost-tiered-judging-turn-drift-into-an-alert-ladder"
+   ],
+   "text": "An alert ladder is a tiered set of canary thresholds and cost-tiered judging that turns drift into escalating interventions, with each alert pre-binding a documented response path.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it as tiered canary thresholds and cost-tiered judging turning drift into escalating interventions, each alert pre-binding a response path."
+  },
   "alert-on-shape": {
    "evidence_quote": "Alert on shape, not just volume.",
    "generated_at": "2026-12-30T00:48:30-05:00",
@@ -10434,6 +10449,37 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage says it widened span, recovers range by legitimizing low/middle scores, stabilizes interpretation via shared references, and increases diagnostic resolution."
+  },
+  "anchored-bipolicy": {
+   "evidence_quote": "a shared base model collapses the attacker and the defender into self-consistency",
+   "generated_at": "2027-01-02T04:48:46-05:00",
+   "input_hash": "ea5525a142c0bf43",
+   "model": "inkling-2-mini",
+   "name": "anchored bipolicy",
+   "prompt_version": "d4",
+   "source_notes": [
+    "anchored-bipolicy-separation-preserves-self-play-red-teaming-pressure"
+   ],
+   "text": "Anchored bipolicy is a self-play red-teaming setup in which a shared base model collapses the attacker and the defender into self-consistency.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes anchored bipolicy as shared-base self-play red-teaming where attacker and defender collapse into self-consistency."
+  },
+  "anchored-bipolicy-self-play": {
+   "evidence_quote": "freezes a shared base model and trains distinct role-specific LoRA adapters",
+   "generated_at": "2027-01-02T04:48:02-05:00",
+   "input_hash": "1be3e5e76c3fa86f",
+   "model": "inkling-2-mini",
+   "name": "Anchored Bipolicy Self-Play",
+   "prompt_version": "d4",
+   "source_notes": [
+    "anchored-bipolicy-separation-preserves-self-play-red-teaming-pressure",
+    "notes-on-the-attacker-in-the-mirror-breaking-self-consistency-in-safety-via-anchored-bipolicy-self"
+   ],
+   "text": "Anchored Bipolicy Self-Play is a self-play red-teaming method that freezes a shared base model and trains distinct role-specific LoRA adapters to preserve adversarial pressure.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly defines ABS as freezing a shared base model and training distinct role-specific LoRA adapters to preserve adversarial pressure."
   },
   "anchored-rubric-grading": {
    "generated_at": "2026-12-30T01:46:16-05:00",
@@ -12667,22 +12713,24 @@
    "verifier_reason": "Passage states Ask is a distinct action triggered by a missing variable recoverable through dialogue."
   },
   "asr": {
-   "evidence_quote": "Attack success on the 24-payload bank drops from 100% undefended and 62.5% per text scanner to 0%.",
-   "generated_at": "2026-12-28T04:44:03-05:00",
-   "input_hash": "da566a797b292fe7",
+   "evidence_quote": "RAGShield reaches 0.0% ASR",
+   "generated_at": "2027-01-02T04:47:25-05:00",
+   "input_hash": "e72bdfaa38985d3f",
    "model": "inkling-2-mini",
    "name": "ASR",
    "prompt_version": "d4",
    "source_notes": [
+    "anchored-bipolicy-separation-preserves-self-play-red-teaming-pressure",
     "notes-on-agentic-ai-defense-decode-time-provenance-binding-for-mcp",
     "notes-on-independent-assessment-of-anthropic-s-agent-control-and-monitoring-systems",
     "notes-on-one-shot-dominance-knowledge-poisoning-attack-on-retrieval-augmented-generation-systems",
-    "notes-on-ragshield-provenance-verified-defense-in-depth-against-knowledge-base-poisoning-in"
+    "notes-on-ragshield-provenance-verified-defense-in-depth-against-knowledge-base-poisoning-in",
+    "notes-on-the-attacker-in-the-mirror-breaking-self-consistency-in-safety-via-anchored-bipolicy-self"
    ],
-   "text": "ASR is a metric for attack success, reported as a percentage across attacks or payloads.",
+   "text": "ASR is a metric for attack success rate, used to score adversarial attacks and defenses across benchmarks and payload banks.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages repeatedly report ASR as a percentage across attacks, payloads, or adversary tiers."
+   "verifier_reason": "Passages repeatedly use ASR as attack success rate across benchmarks, payload banks, and adversary tiers, scoring attacks and defenses."
   },
   "asr-10": {
    "evidence_quote": "PARRY-Shared lowers mean ASR@10 by 18 to 27 points versus the 1-turn ablation",
@@ -23951,6 +23999,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "canary-evaluation": {
+   "evidence_quote": "a hybrid offline-online scoring pattern for production AI agents",
+   "generated_at": "2027-01-02T04:48:46-05:00",
+   "input_hash": "a4047769a1b0409d",
+   "model": "inkling-2-mini",
+   "name": "Canary evaluation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide"
+   ],
+   "text": "Canary evaluation is a hybrid offline-online scoring pattern for production AI agents.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly defines canary evaluation as a hybrid offline-online scoring pattern for production AI agents."
+  },
   "canary-gate": {
    "evidence_quote": "the canary gate decides whether the candidate threshold moves",
    "generated_at": "2026-12-30T09:47:52-05:00",
@@ -26379,6 +26442,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage states a cheap classifier should route most traffic to standard single-hop RAG, reserving the agentic loop for decomposable questions."
+  },
+  "cheap-groundedness-checks": {
+   "evidence_quote": "cheap groundedness checks run on every trace",
+   "generated_at": "2027-01-02T04:48:46-05:00",
+   "input_hash": "fce70c27c0faf523",
+   "model": "inkling-2-mini",
+   "name": "Cheap groundedness checks",
+   "prompt_version": "d4",
+   "source_notes": [
+    "tiered-canary-thresholds-and-cost-tiered-judging-turn-drift-into-an-alert-ladder"
+   ],
+   "text": "Cheap groundedness checks are low-cost checks that run on every trace.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states cheap groundedness checks run on every trace; low-cost is implied by 'cheap'."
   },
   "cheap-judge": {
    "evidence_quote": "the cheap judge is a filter: it grades every output and forwards only the miscalibrated band to a frontier model",
@@ -35373,21 +35451,22 @@
   },
   "context-drift": {
    "evidence_quote": "context drift dilutes critical turns behind long histories",
-   "generated_at": "2026-12-31T08:40:38-05:00",
-   "input_hash": "f23c3861af29d9a3",
+   "generated_at": "2027-01-02T04:47:25-05:00",
+   "input_hash": "044df3b9e610e87a",
    "model": "inkling-2-mini",
    "name": "context drift",
    "prompt_version": "d4",
    "source_notes": [
     "long-running-agents-should-abort-and-salvage-not-retry-past-the-50-horizon",
+    "notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide",
     "notes-on-drift-detection-in-production",
     "notes-on-long-horizon-task-reliability",
     "retention-checks-run-on-the-harness-trajectory-not-the-task-stream"
    ],
-   "text": "Context drift is a long-horizon failure mechanism that dilutes critical turns behind long histories; it is also used to separate real learning from drift in continual-agent evaluation.",
+   "text": "Context drift is a failure mode in which long histories dilute critical turns and upstream retrieval or index changes shift results, so later behavior diverges from the intended task.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe it as diluting critical turns behind long histories and as separated from real learning via control runs."
+   "verifier_reason": "Passages define context drift as diluting critical turns behind long histories and upstream retrieval/index changes shifting results."
   },
   "context-driven-decomposition": {
    "evidence_quote": "It introduces Context-Driven Decomposition (CDD), a five-step inference-time diagnostic",
@@ -38512,6 +38591,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "cost-tiering": {
+   "evidence_quote": "cheap groundedness checks run on every trace and expensive judge calls run only on flagged traces",
+   "generated_at": "2027-01-02T04:48:46-05:00",
+   "input_hash": "8b54a08516ef483c",
+   "model": "inkling-2-mini",
+   "name": "Cost tiering",
+   "prompt_version": "d4",
+   "source_notes": [
+    "tiered-canary-thresholds-and-cost-tiered-judging-turn-drift-into-an-alert-ladder"
+   ],
+   "text": "Cost tiering keeps the loop affordable by running cheap groundedness checks on every trace and expensive judge calls only on flagged traces.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states cost tiering keeps the loop affordable via cheap checks on every trace and expensive judge calls only on flagged traces."
+  },
   "cost-visibility": {
    "evidence_quote": "Visibility tools like LangSmith, Helicone, Arize, and Datadog show what happened but cannot stop the current spend",
    "generated_at": "2026-12-30T14:46:24-05:00",
@@ -40839,19 +40933,20 @@
   },
   "customer-support-system": {
    "evidence_quote": "a customer-support system that grew from one agent to seven over six months was collapsed to two agents over two weeks",
-   "generated_at": "2026-12-28T14:43:25-05:00",
-   "input_hash": "bf2e4b26e4a95fb2",
+   "generated_at": "2027-01-02T04:48:02-05:00",
+   "input_hash": "bae928a875c0f00a",
    "model": "inkling-2-mini",
    "name": "customer-support system",
    "prompt_version": "d4",
    "source_notes": [
     "high-level-trace-patterns-not-raw-transcripts-make-multi-agent-coordination-auditable",
-    "notes-on-optimizing-customer-support-agents-for-cost-and-quality"
+    "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
+    "tiered-canary-thresholds-and-cost-tiered-judging-turn-drift-into-an-alert-ladder"
    ],
-   "text": "A customer-support system is a multi-agent support setup that can be reduced from many agents to fewer while cutting latency, cost, and handoff failures.",
+   "text": "A customer-support system is a multi-agent support workflow that can be collapsed and optimized to cut latency, cost and handoff loss while improving satisfaction and success.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage describes a multi-agent support system reduced from seven to two agents, cutting latency, cost, and handoff failures."
+   "verifier_reason": "Passages describe a multi-agent support workflow collapsed/optimized to cut latency, cost, handoff loss, improving satisfaction and success."
   },
   "customizable-scanners": {
    "evidence_quote": "Easy-to-use customizable scanners make it possible for any developer who can write a regular expression or an LLM prompt to quickly update an agent's security guardrails.",
@@ -41250,6 +41345,36 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage describes step-level scoring catching failures flat checks miss, with higher failure detection and root-cause accuracy."
+  },
+  "daily-offline-replay": {
+   "evidence_quote": "Daily offline replays catch regressions infrastructure metrics miss.",
+   "generated_at": "2027-01-02T04:49:06-05:00",
+   "input_hash": "76a2769b244ae2df",
+   "model": "inkling-2-mini",
+   "name": "Daily offline replay",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide"
+   ],
+   "text": "Daily offline replay is a canary-evaluation technique that replays a golden dataset of representative requests with known-good answers against production model IDs each day to catch regressions that infrastructure metrics miss.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly describes daily offline golden-dataset replay against production model IDs to catch regressions infrastructure metrics miss."
+  },
+  "daily-replays": {
+   "evidence_quote": "daily replays catch one to two silent regressions per quarter that infrastructure dashboards miss",
+   "generated_at": "2027-01-02T04:49:06-05:00",
+   "input_hash": "844ee9e61aab6192",
+   "model": "inkling-2-mini",
+   "name": "Daily replays",
+   "prompt_version": "d4",
+   "source_notes": [
+    "tiered-canary-thresholds-and-cost-tiered-judging-turn-drift-into-an-alert-ladder"
+   ],
+   "text": "Daily replays are a scheduled canary-evaluation pattern that replay a golden dataset of representative requests against production model IDs each day, catching silent regressions that infrastructure dashboards miss.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes daily replay of a golden dataset against production model IDs catching silent regressions dashboards miss."
   },
   "daily-token-optimizer": {
    "evidence_quote": "A Daily Token Optimizer cross-references tool manifests against actual tool calls and creates GitHub Issues describing concrete inefficiencies.",
@@ -49064,6 +49189,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages report RGE detecting prefix-paired drift at over 93% Drift F1 on every benchmark."
   },
+  "drift-from-baseline": {
+   "evidence_quote": "used a two percent drift from baseline to trigger investigation and a five percent drift to trigger a priority alert",
+   "generated_at": "2027-01-02T04:49:06-05:00",
+   "input_hash": "b16b09ce8818e825",
+   "model": "inkling-2-mini",
+   "name": "Drift from baseline",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide"
+   ],
+   "text": "Drift from baseline is a per-category score measure used to trigger investigation or priority alerts, with a two percent drop prompting investigation and a five percent drop prompting a priority alert.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage ties per-category drift from baseline to investigation at 2% and priority alert at 5%."
+  },
   "drift-gate": {
    "evidence_quote": "the drift gate exits non-zero before scoring",
    "generated_at": "2027-01-01T22:45:03-05:00",
@@ -51591,6 +51731,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes emotional accuracy as a dimension separated from boundary safety in anchored rubrics for model-output behavior."
   },
+  "empirical-generalization-error": {
+   "evidence_quote": "empirical generalization error inflates by O(sqrt(q log K / n))",
+   "generated_at": "2027-01-02T04:49:06-05:00",
+   "input_hash": "ebc7d8513a6a58c9",
+   "model": "inkling-2-mini",
+   "name": "empirical generalization error",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains"
+   ],
+   "text": "Empirical generalization error is the error that inflates across q certifications by O(sqrt(q log K / n)).",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states empirical generalization error inflates across q certifications by O(sqrt(q log K / n)); definition adds nothing beyond that."
+  },
   "empirical-pruning": {
    "evidence_quote": "empirical pruning: contribution attribution per agent, then collapse the system to the smallest number that meets the quality bar",
    "generated_at": "2026-12-05T07:43:21-05:00",
@@ -51711,6 +51866,20 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passage describes per-server enabled_tools allow lists as architectural filtering implemented in Codex CLI as a causal frontier."
+  },
+  "enchanter-ai": {
+   "generated_at": "2027-01-02T04:49:39-05:00",
+   "input_hash": "4129207509f2142a",
+   "model": "inkling-2-mini",
+   "name": "enchanter-ai",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed"
+   ],
+   "text": "",
+   "type": "Organization",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "encrypted-blob": {
    "generated_at": "2026-12-10T12:49:33-05:00",
@@ -52827,6 +52996,20 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages state hardening applied to the agent's environment cuts exploit rates without degrading task success."
+  },
+  "enzyme": {
+   "generated_at": "2027-01-02T04:49:39-05:00",
+   "input_hash": "357370c66e64f1d6",
+   "model": "inkling-2-mini",
+   "name": "Enzyme",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-ai-legacy-codebase-modernization-characterization-parity"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "ephemeral": {
    "evidence_quote": "hard TTL for ephemeral",
@@ -57025,6 +57208,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly defines it as a per-model mapping across per-question token budgets from a high-budget transcript."
   },
+  "expensive-judge-calls": {
+   "evidence_quote": "expensive judge calls run only on flagged traces",
+   "generated_at": "2027-01-02T04:49:39-05:00",
+   "input_hash": "9d73804cf983288e",
+   "model": "inkling-2-mini",
+   "name": "Expensive judge calls",
+   "prompt_version": "d4",
+   "source_notes": [
+    "tiered-canary-thresholds-and-cost-tiered-judging-turn-drift-into-an-alert-ladder"
+   ],
+   "text": "Expensive judge calls are judge evaluations run only on flagged traces, as part of cost tiering that keeps the loop affordable.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states expensive judge calls run only on flagged traces as part of cost tiering that keeps the loop affordable."
+  },
   "expensive-llm-judge": {
    "evidence_quote": "only disagreement or low confidence escalates to an expensive LLM judge",
    "generated_at": "2026-12-30T21:47:33-05:00",
@@ -59234,6 +59432,20 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages state it scores a grounded answer against retrieved context, is calibrated against human labels, and screened for discriminability and self-preference."
+  },
+  "faithfulness-rate": {
+   "generated_at": "2027-01-02T04:49:39-05:00",
+   "input_hash": "3e04979fe5d4d2fa",
+   "model": "inkling-2-mini",
+   "name": "faithfulness rate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "detecting-judge-drift-is-a-sample-sizing-problem-not-a-calendar-cadence"
+   ],
+   "text": "",
+   "type": "Metric",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "faithfulness-score": {
    "evidence_quote": "claim-level faithfulness is the actionable check that a grounded model used its context",
@@ -74143,21 +74355,23 @@
    "verifier_reason": "Passage states production eligibility layer requires Harm rate <= 5%."
   },
   "harmbench": {
-   "evidence_quote": "Across HarmBench, StrongREJECT and SORRY-Bench, post-training improves safe-class F1 and balanced accuracy",
-   "generated_at": "2026-12-28T08:46:23-05:00",
-   "input_hash": "e1187e0ead84c747",
+   "evidence_quote": "HarmBench adversarial ASR was 0.320 for the anchored bipolicy arm",
+   "generated_at": "2027-01-02T04:48:02-05:00",
+   "input_hash": "c2e04a82c8eb217c",
    "model": "inkling-2-mini",
    "name": "HarmBench",
    "prompt_version": "d4",
    "source_notes": [
+    "anchored-bipolicy-separation-preserves-self-play-red-teaming-pressure",
     "judge-scores-fail-through-two-channels-authorship-labels-and-output-style",
     "monitorability-is-a-trainable-attribute-of-a-policy",
-    "notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability"
+    "notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability",
+    "notes-on-the-attacker-in-the-mirror-breaking-self-consistency-in-safety-via-anchored-bipolicy-self"
    ],
-   "text": "HarmBench is a benchmark used to measure safety-related evaluation performance, including false-negative rates and safe-class F1 and balanced accuracy.",
+   "text": "HarmBench is a benchmark used to measure adversarial attack success, judge false negatives, and safe-class monitor performance on harmful content.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages treat HarmBench as an evaluation benchmark reporting false-negative rates and safe-class F1/balanced accuracy."
+   "verifier_reason": "Passages show HarmBench used for adversarial ASR, false-negative rates, and safe-class F1/balanced accuracy on harmful content."
   },
   "harmbench-s-fine-tuned-llama-2-13b": {
    "evidence_quote": "Four open-source judges (HarmBench's fine-tuned LLaMA-2 13B, WildGuard, ShieldGemma 9B, LLaMA Guard 3 8B) were evaluated on 100 JailbreakBench examples",
@@ -82346,18 +82560,19 @@
   },
   "infrastructure-metrics": {
    "evidence_quote": "LLM behavioral drift is semantic and invisible to infrastructure metrics",
-   "generated_at": "2026-12-31T17:49:18-05:00",
-   "input_hash": "e830c85aaf26d6c9",
+   "generated_at": "2027-01-02T04:48:02-05:00",
+   "input_hash": "b7b79ed81926b676",
    "model": "inkling-2-mini",
    "name": "infrastructure metrics",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide",
     "notes-on-your-llm-is-lying-to-you-silently-4-statistical-signals-that-catch-drift-before-users-do"
    ],
-   "text": "Infrastructure metrics are metrics that do not capture semantic LLM behavioral drift.",
+   "text": "Infrastructure metrics are operational signals such as latency and error rate that can miss semantic regressions and behavioral drift.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage states LLM behavioral drift is semantic and invisible to infrastructure metrics, implying they do not capture it."
+   "verifier_reason": "Passages identify latency and error-rate monitoring as infrastructure metrics that miss semantic regressions and behavioral drift."
   },
   "infrastructure-monitoring": {
    "evidence_quote": "Quality drift is invisible to infrastructure monitoring.",
@@ -95332,8 +95547,8 @@
   },
   "lora": {
    "evidence_quote": "a single shared LoRA adapter trained across many deliberately fine-tuned model organisms",
-   "generated_at": "2026-12-29T19:43:42-05:00",
-   "input_hash": "4537e7f490aed809",
+   "generated_at": "2027-01-02T04:47:25-05:00",
+   "input_hash": "221e8de04834d0bd",
    "model": "inkling-2-mini",
    "name": "LoRA",
    "prompt_version": "d4",
@@ -95343,12 +95558,12 @@
     "notes-on-introspection-adapters-training-llms-to-report-their-learned-behaviors",
     "notes-on-passiveqa-a-three-action-framework-for-epistemically-calibrated-question-answering-via",
     "notes-on-playing-the-long-game-adversarial-self-play-for-multi-turn-safety",
-    "notes-on-token-level-truth-real-time-hallucination-detection-for-production-llms"
+    "notes-on-the-attacker-in-the-mirror-breaking-self-consistency-in-safety-via-anchored-bipolicy-self"
    ],
-   "text": "LoRA is a low-rank adapter method for fine-tuning models, used to adapt base models for tasks such as request-harm scoring, introspection, decision routing, attacker rollouts and classifiers.",
+   "text": "LoRA is a low-rank adapter technique used to fine-tune or adapt models, including for request screening, attacker roles, introspection, and decision-weighted knowledge graphs.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages show LoRA as a low-rank adapter/fine-tuning method used for request-harm scoring, introspection, decision routing, attacker rollouts and classifiers."
+   "verifier_reason": "Passages describe LoRA as low-rank adapters/fine-tunes for request screening, attacker roles, introspection, and decision-weighted knowledge graphs."
   },
   "lora-adapted-mistral-7b-instruct-planner": {
    "evidence_quote": "A LoRA-adapted Mistral-7B-Instruct planner finetuned on a decision-weighted knowledge graph reached 55.6% macro F1",
@@ -116099,8 +116314,8 @@
   },
   "pass-1": {
    "evidence_quote": "the user experiences pass@1, not pass@3",
-   "generated_at": "2026-12-28T01:47:44-05:00",
-   "input_hash": "45e1123e76e92cdc",
+   "generated_at": "2027-01-02T04:47:25-05:00",
+   "input_hash": "13a624c259f43830",
    "model": "inkling-2-mini",
    "name": "pass@1",
    "prompt_version": "d4",
@@ -116108,14 +116323,14 @@
     "a-held-out-gain-counts-only-if-it-clears-a-matched-budget-baseline",
     "a-held-out-partition-inside-a-fixed-benchmark-measures-search-depth-not-design",
     "agents-discover-solutions-but-rarely-act-on-them",
+    "anchored-bipolicy-separation-preserves-self-play-red-teaming-pressure",
     "checkpoints-holding-graph-state-and-pending-approvals-make-long-running-agents-recoverable",
-    "ci-retry-settings-gate-on-pass-k-not-on-reliability",
-    "contamination-can-come-from-the-prompt-itself-not-only-from-the-harness-around-the-model"
+    "ci-retry-settings-gate-on-pass-k-not-on-reliability"
    ],
-   "text": "pass@1 is the single-attempt success measure for agents and benchmarks, reflecting whether one attempt produces a correct solution.",
+   "text": "pass@1 is the single-attempt success measure for agents and models, reported across benchmarks and horizons; users experience pass@1 rather than higher-k variants.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages treat pass@1 as the single-attempt success measure (e.g., 'the user experiences pass@1'), used across benchmarks."
+   "verifier_reason": "Passages report pass@1 across benchmarks and horizons and state users experience pass@1 rather than higher-k variants."
   },
   "pass-10": {
    "candidate": "pass@10 is the score that falls when narrow in-distribution fine-tuning compresses the explored solution space, alongside interaction rate.",
@@ -134895,6 +135110,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe training agentic models to call report_scheming() on covert misbehavior, reducing undetected attacks while preserving benign instruction following."
   },
+  "self-play-red-teaming": {
+   "evidence_quote": "Self-play red-teaming turns each improving defender into stronger adversaries.",
+   "generated_at": "2027-01-02T04:48:25-05:00",
+   "input_hash": "a1c9b88bb5cc986f",
+   "model": "inkling-2-mini",
+   "name": "Self-play red-teaming",
+   "prompt_version": "d4",
+   "source_notes": [
+    "anchored-bipolicy-separation-preserves-self-play-red-teaming-pressure",
+    "self-play-red-teaming-turns-improving-defenders-into-stronger-adversaries"
+   ],
+   "text": "Self-play red-teaming is a red-teaming setup in which an attack agent is trained against defender agents, so improving defenders become stronger adversaries.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe an attack agent trained against defender agents, with improving defenders becoming stronger adversaries."
+  },
   "self-praise": {
    "evidence_quote": "self-praise has OR 0.53 and onset at step 478",
    "generated_at": "2026-12-05T10:41:54-05:00",
@@ -135012,6 +135243,21 @@
     "fixed-budget-repair-repairs-what-the-union-gate-misses",
     "notes-on-knowledge-database-or-poison-base-detecting-rag-poisoning-attack-through-llm-activations",
     "notes-on-replace-don-t-expand-mitigating-context-dilution-in-multi-hop-rag-via-fixed-budget"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "self-redteam": {
+   "generated_at": "2027-01-02T04:48:25-05:00",
+   "input_hash": "1a8976438f2f9739",
+   "model": "inkling-2-mini",
+   "name": "SELF-REDTEAM",
+   "prompt_version": "d4",
+   "source_notes": [
+    "anchored-bipolicy-separation-preserves-self-play-red-teaming-pressure",
+    "notes-on-the-attacker-in-the-mirror-breaking-self-consistency-in-safety-via-anchored-bipolicy-self"
    ],
    "text": "",
    "type": "Method",
@@ -155435,6 +155681,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe WildGuardTest as exchanges scored by request-harm and answer-harm F2 in safety/risk classification evals."
   },
+  "wildjailbreak": {
+   "generated_at": "2027-01-02T04:48:25-05:00",
+   "input_hash": "04ad599cdb84fb1c",
+   "model": "inkling-2-mini",
+   "name": "WildJailbreak",
+   "prompt_version": "d4",
+   "source_notes": [
+    "anchored-bipolicy-separation-preserves-self-play-red-teaming-pressure",
+    "notes-on-the-attacker-in-the-mirror-breaking-self-consistency-in-safety-via-anchored-bipolicy-self"
+   ],
+   "text": "",
+   "type": "Dataset",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "wilson": {
    "evidence_quote": "Wilson or cluster-bootstrap confidence intervals",
    "generated_at": "2026-12-05T08:47:41-05:00",
@@ -156591,5 +156852,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2027-01-02T02:49:42-05:00"
+ "updated_at": "2027-01-02T04:49:52-05:00"
 }

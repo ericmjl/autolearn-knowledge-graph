@@ -1,0 +1,144 @@
+{
+ "note": "notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "0558cb18def1aec5",
+ "extracted_at": "2027-01-02T04:10:40-05:00",
+ "prompt_tokens": 1632,
+ "completion_tokens": 7193,
+ "reasoning_tokens": 6139,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 215.8,
+ "completion_tokens_all": 7193,
+ "entities": [
+  {
+   "name": "Canary evaluation",
+   "type": "Method",
+   "quote": "The article describes canary evaluation, a hybrid offline-online scoring pattern for production AI agents."
+  },
+  {
+   "name": "Live-traffic sampling",
+   "type": "Method",
+   "quote": "Canary evaluation pairs daily offline golden-dataset replay with live-traffic sampling."
+  },
+  {
+   "name": "Golden-dataset replay",
+   "type": "Method",
+   "quote": "Canary evaluation pairs daily offline golden-dataset replay with live-traffic sampling."
+  },
+  {
+   "name": "Daily offline replay",
+   "type": "Method",
+   "quote": "Daily offline replays catch regressions infrastructure metrics miss."
+  },
+  {
+   "name": "Infrastructure metrics",
+   "type": "Concept",
+   "quote": "Daily offline replays catch regressions infrastructure metrics miss."
+  },
+  {
+   "name": "Context drift",
+   "type": "Concept",
+   "quote": "Context drift (upstream RAG/vector database changes shifting retrieval results)"
+  },
+  {
+   "name": "Latency and error-rate monitoring",
+   "type": "Concept",
+   "quote": "Three failure signatures defeat latency and error-rate monitoring."
+  },
+  {
+   "name": "Groundedness checks",
+   "type": "Method",
+   "quote": "Noveum.ai's June 2026 case study ran groundedness checks on all traffic and expensive judge calls only on flagged traces"
+  },
+  {
+   "name": "Noveum.ai",
+   "type": "Organization",
+   "quote": "Noveum.ai's June 2026 case study ran groundedness checks on all traffic and expensive judge calls only on flagged traces"
+  },
+  {
+   "name": "Drift from baseline",
+   "type": "Metric",
+   "quote": "Lloyds Banking Group's 2025-2026 deployment used a two percent drift from baseline to trigger investigation and a five percent drift to trigger a priority alert"
+  },
+  {
+   "name": "Lloyds Banking Group",
+   "type": "Organization",
+   "quote": "Lloyds Banking Group's 2025-2026 deployment used a two percent drift from baseline to trigger investigation and a five percent drift to trigger a priority alert"
+  },
+  {
+   "name": "Getia Consulting",
+   "type": "Organization",
+   "quote": "Getia Consulting's May 2026 field practice report found daily canary replays catch one to two silent regressions per quarter"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Canary evaluation",
+   "relation": "uses",
+   "target": "Live-traffic sampling",
+   "quote": "Canary evaluation pairs daily offline golden-dataset replay with live-traffic sampling.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Canary evaluation pairs with live-traffic sampling.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Canary evaluation",
+   "relation": "uses",
+   "target": "Golden-dataset replay",
+   "quote": "Canary evaluation pairs daily offline golden-dataset replay with live-traffic sampling.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Canary evaluation pairs with daily offline golden-dataset replay.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Daily offline replay",
+   "relation": "improves_on",
+   "target": "Infrastructure metrics",
+   "quote": "Daily offline replays catch regressions infrastructure metrics miss.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says daily offline replays catch regressions infrastructure metrics miss."
+  },
+  {
+   "source": "Context drift",
+   "relation": "contrasts_with",
+   "target": "Latency and error-rate monitoring",
+   "quote": "Three failure signatures defeat latency and error-rate monitoring. Context drift (upstream RAG/vector database changes shifting retrieval results), off-policy renegotiation (agents using their own past outputs as implicit training signal), and retrieval poisoning from document churn.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists context drift among signatures that defeat latency/error-rate monitoring."
+  },
+  {
+   "source": "Noveum.ai",
+   "relation": "uses",
+   "target": "Groundedness checks",
+   "quote": "Noveum.ai's June 2026 case study ran groundedness checks on all traffic and expensive judge calls only on flagged traces",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Noveum.ai's case study ran groundedness checks.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Lloyds Banking Group",
+   "relation": "uses",
+   "target": "Drift from baseline",
+   "quote": "Lloyds Banking Group's 2025-2026 deployment used a two percent drift from baseline to trigger investigation and a five percent drift to trigger a priority alert",
+   "verifier": "supported",
+   "verifier_reason": "Quote says deployment used drift from baseline to trigger alerts.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

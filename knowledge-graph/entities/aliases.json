@@ -8975,7 +8975,8 @@
    "name": "customer-support system",
    "type": "Concept",
    "aliases": [
-    "Customer Support Agents"
+    "Customer Support Agents",
+    "Customer support agent"
    ],
    "status": "auto"
   },
@@ -73817,6 +73818,120 @@
    "type": "Tool",
    "aliases": [],
    "status": "auto"
+  },
+  "canary-evaluation": {
+   "name": "Canary evaluation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "live-traffic-sampling": {
+   "name": "Live-traffic sampling",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "golden-dataset-replay": {
+   "name": "Golden-dataset replay",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "daily-offline-replay": {
+   "name": "Daily offline replay",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "latency-and-error-rate-monitoring": {
+   "name": "Latency and error-rate monitoring",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "groundedness-checks": {
+   "name": "Groundedness checks",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "noveum.ai": {
+   "name": "Noveum.ai",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "drift-from-baseline": {
+   "name": "Drift from baseline",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "lloyds-banking-group": {
+   "name": "Lloyds Banking Group",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "getia-consulting": {
+   "name": "Getia Consulting",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tiered-canary-thresholds": {
+   "name": "Tiered canary thresholds",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "alert-ladder": {
+   "name": "Alert ladder",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cost-tiering": {
+   "name": "Cost tiering",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cheap-groundedness-checks": {
+   "name": "Cheap groundedness checks",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "expensive-judge-calls": {
+   "name": "Expensive judge calls",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "production-model-ids": {
+   "name": "Production model IDs",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "daily-replays": {
+   "name": "Daily replays",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "infrastructure-dashboards": {
+   "name": "Infrastructure dashboards",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "overall-success": {
+   "name": "Overall success",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -115742,6 +115857,106 @@
    "string": 0.812,
    "cosine": 0.83,
    "note": "notes-on-the-attacker-in-the-mirror-breaking-self-consistency-in-safety-via-anchored-bipolicy-self",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Canary evaluation",
+   "b": "control evaluations",
+   "b_id": "control-evaluations",
+   "string": 0.8,
+   "cosine": 0.762,
+   "note": "notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Live-traffic sampling",
+   "b": "live traffic",
+   "b_id": "live-traffic",
+   "string": 0.727,
+   "cosine": 0.879,
+   "note": "notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Daily offline replay",
+   "b": "offline replay",
+   "b_id": "offline-replay",
+   "string": 0.824,
+   "cosine": 0.892,
+   "note": "notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Groundedness checks",
+   "b": "Groundedness scoring",
+   "b_id": "groundedness-scoring",
+   "string": 0.737,
+   "cosine": 0.875,
+   "note": "notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Cost tiering",
+   "b": "cost ceilings",
+   "b_id": "cost-ceilings",
+   "string": 0.75,
+   "cosine": 0.752,
+   "note": "tiered-canary-thresholds-and-cost-tiered-judging-turn-drift-into-an-alert-ladder",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Cheap groundedness checks",
+   "b": "Groundedness checks",
+   "b_id": "groundedness-checks",
+   "string": 0.857,
+   "cosine": 0.899,
+   "note": "tiered-canary-thresholds-and-cost-tiered-judging-turn-drift-into-an-alert-ladder",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Expensive judge calls",
+   "b": "expensive LLM judge",
+   "b_id": "expensive-llm-judge",
+   "string": 0.769,
+   "cosine": 0.836,
+   "note": "tiered-canary-thresholds-and-cost-tiered-judging-turn-drift-into-an-alert-ladder",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Production model IDs",
+   "b": "production model",
+   "b_id": "production-model",
+   "string": 0.914,
+   "cosine": 0.859,
+   "note": "tiered-canary-thresholds-and-cost-tiered-judging-turn-drift-into-an-alert-ladder",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Daily replays",
+   "b": "nightly replay",
+   "b_id": "nightly-replay",
+   "string": 0.769,
+   "cosine": 0.814,
+   "note": "tiered-canary-thresholds-and-cost-tiered-judging-turn-drift-into-an-alert-ladder",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Overall success",
+   "b": "average success",
+   "b_id": "average-success",
+   "string": 0.8,
+   "cosine": 0.856,
+   "note": "tiered-canary-thresholds-and-cost-tiered-judging-turn-drift-into-an-alert-ladder",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

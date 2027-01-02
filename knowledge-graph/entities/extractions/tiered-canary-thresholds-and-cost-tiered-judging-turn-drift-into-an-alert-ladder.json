@@ -1,0 +1,138 @@
+{
+ "note": "tiered-canary-thresholds-and-cost-tiered-judging-turn-drift-into-an-alert-ladder",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "cf61cf831e30e886",
+ "extracted_at": "2027-01-02T04:10:03-05:00",
+ "prompt_tokens": 1429,
+ "completion_tokens": 5340,
+ "reasoning_tokens": 4388,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 178.6,
+ "completion_tokens_all": 5340,
+ "entities": [
+  {
+   "name": "Tiered canary thresholds",
+   "type": "Concept",
+   "quote": "Tiered canary thresholds and cost-tiered judging turn drift into an alert ladder"
+  },
+  {
+   "name": "Alert ladder",
+   "type": "Concept",
+   "quote": "Tiered canary thresholds and cost-tiered judging turn drift into an alert ladder"
+  },
+  {
+   "name": "Cost tiering",
+   "type": "Method",
+   "quote": "Cost tiering keeps the loop affordable: cheap groundedness checks run on every trace and expensive judge calls run only on flagged traces"
+  },
+  {
+   "name": "Cheap groundedness checks",
+   "type": "Method",
+   "quote": "Cost tiering keeps the loop affordable: cheap groundedness checks run on every trace and expensive judge calls run only on flagged traces"
+  },
+  {
+   "name": "Expensive judge calls",
+   "type": "Method",
+   "quote": "Cost tiering keeps the loop affordable: cheap groundedness checks run on every trace and expensive judge calls run only on flagged traces"
+  },
+  {
+   "name": "Golden dataset",
+   "type": "Dataset",
+   "quote": "a golden dataset of thirty to one hundred representative requests per category replays daily against production model IDs"
+  },
+  {
+   "name": "Production model IDs",
+   "type": "Tool",
+   "quote": "a golden dataset of thirty to one hundred representative requests per category replays daily against production model IDs"
+  },
+  {
+   "name": "Daily replays",
+   "type": "Method",
+   "quote": "daily replays catch one to two silent regressions per quarter that infrastructure dashboards miss"
+  },
+  {
+   "name": "Infrastructure dashboards",
+   "type": "Tool",
+   "quote": "daily replays catch one to two silent regressions per quarter that infrastructure dashboards miss"
+  },
+  {
+   "name": "Customer support agent",
+   "type": "Concept",
+   "quote": "one customer support agent lifted overall success from 84 to 95 percent"
+  },
+  {
+   "name": "Overall success",
+   "type": "Metric",
+   "quote": "one customer support agent lifted overall success from 84 to 95 percent"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Cost tiering",
+   "relation": "uses",
+   "target": "Cheap groundedness checks",
+   "quote": "Cost tiering keeps the loop affordable: cheap groundedness checks run on every trace and expensive judge calls run only on flagged traces",
+   "verifier": "supported",
+   "verifier_reason": "Quote says cheap groundedness checks run under cost tiering.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Cost tiering",
+   "relation": "uses",
+   "target": "Expensive judge calls",
+   "quote": "Cost tiering keeps the loop affordable: cheap groundedness checks run on every trace and expensive judge calls run only on flagged traces",
+   "verifier": "supported",
+   "verifier_reason": "Quote says expensive judge calls run only on flagged traces.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Golden dataset",
+   "relation": "uses",
+   "target": "Production model IDs",
+   "quote": "a golden dataset of thirty to one hundred representative requests per category replays daily against production model IDs",
+   "verifier": "supported",
+   "verifier_reason": "Golden dataset replays daily against production model IDs.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Daily replays",
+   "relation": "improves_on",
+   "target": "Infrastructure dashboards",
+   "quote": "daily replays catch one to two silent regressions per quarter that infrastructure dashboards miss",
+   "verifier": "supported",
+   "verifier_reason": "Daily replays catch regressions infrastructure dashboards miss."
+  },
+  {
+   "source": "Customer support agent",
+   "relation": "measured_by",
+   "target": "Overall success",
+   "quote": "one customer support agent lifted overall success from 84 to 95 percent",
+   "verifier": "supported",
+   "verifier_reason": "Agent lifted overall success from 84 to 95 percent."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Tiered canary thresholds",
+   "relation": "part_of",
+   "target": "Alert ladder",
+   "quote": "Tiered canary thresholds and cost-tiered judging turn drift into an alert ladder",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions both but does not assert thresholds are part of the ladder."
+  }
+ ]
+}

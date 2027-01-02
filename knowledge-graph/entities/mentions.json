@@ -13587,7 +13587,7 @@
   "type": "Concept",
   "quote": "In the anchored bipolicy source, a shared base model collapses the attacker and the defender into self-consistency",
   "id": "anchored-bipolicy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "anchored-bipolicy-separation-preserves-self-play-red-teaming-pressure",
@@ -13605,7 +13605,7 @@
   "type": "Method",
   "quote": "the anchored bipolicy attacker reached a 35% attack success rate against 18% for SELF-REDTEAM",
   "id": "self-redteam",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "anchored-bipolicy-separation-preserves-self-play-red-teaming-pressure",
@@ -13623,7 +13623,7 @@
   "type": "Dataset",
   "quote": "WildJailbreak vanilla ASR on the 14B model was 0.022 for the anchored bipolicy arm versus 0.017 for the base",
   "id": "wildjailbreak",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "anchored-bipolicy-separation-preserves-self-play-red-teaming-pressure",
@@ -13650,7 +13650,7 @@
   "type": "Method",
   "quote": "The Attacker in the Mirror: Breaking Self-Consistency in Safety via Anchored Bipolicy Self-Play",
   "id": "anchored-bipolicy-self-play",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "anchored-rubrics-turn-long-form-judgment-into-a-comparison-against-shared-exemplars",
@@ -68407,6 +68407,114 @@
   "quote": "studies absolute-scoring bias",
   "id": "absolute-scoring-bias",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide",
+  "kind": "source-note",
+  "surface": "Canary evaluation",
+  "type": "Method",
+  "quote": "The article describes canary evaluation, a hybrid offline-online scoring pattern for production AI agents.",
+  "id": "canary-evaluation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide",
+  "kind": "source-note",
+  "surface": "Live-traffic sampling",
+  "type": "Method",
+  "quote": "Canary evaluation pairs daily offline golden-dataset replay with live-traffic sampling.",
+  "id": "live-traffic-sampling",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide",
+  "kind": "source-note",
+  "surface": "Golden-dataset replay",
+  "type": "Method",
+  "quote": "Canary evaluation pairs daily offline golden-dataset replay with live-traffic sampling.",
+  "id": "golden-dataset-replay",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide",
+  "kind": "source-note",
+  "surface": "Daily offline replay",
+  "type": "Method",
+  "quote": "Daily offline replays catch regressions infrastructure metrics miss.",
+  "id": "daily-offline-replay",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide",
+  "kind": "source-note",
+  "surface": "Infrastructure metrics",
+  "type": "Concept",
+  "quote": "Daily offline replays catch regressions infrastructure metrics miss.",
+  "id": "infrastructure-metrics",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide",
+  "kind": "source-note",
+  "surface": "Context drift",
+  "type": "Concept",
+  "quote": "Context drift (upstream RAG/vector database changes shifting retrieval results)",
+  "id": "context-drift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide",
+  "kind": "source-note",
+  "surface": "Latency and error-rate monitoring",
+  "type": "Concept",
+  "quote": "Three failure signatures defeat latency and error-rate monitoring.",
+  "id": "latency-and-error-rate-monitoring",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide",
+  "kind": "source-note",
+  "surface": "Groundedness checks",
+  "type": "Method",
+  "quote": "Noveum.ai's June 2026 case study ran groundedness checks on all traffic and expensive judge calls only on flagged traces",
+  "id": "groundedness-checks",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide",
+  "kind": "source-note",
+  "surface": "Noveum.ai",
+  "type": "Organization",
+  "quote": "Noveum.ai's June 2026 case study ran groundedness checks on all traffic and expensive judge calls only on flagged traces",
+  "id": "noveum.ai",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide",
+  "kind": "source-note",
+  "surface": "Drift from baseline",
+  "type": "Metric",
+  "quote": "Lloyds Banking Group's 2025-2026 deployment used a two percent drift from baseline to trigger investigation and a five percent drift to trigger a priority alert",
+  "id": "drift-from-baseline",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide",
+  "kind": "source-note",
+  "surface": "Lloyds Banking Group",
+  "type": "Organization",
+  "quote": "Lloyds Banking Group's 2025-2026 deployment used a two percent drift from baseline to trigger investigation and a five percent drift to trigger a priority alert",
+  "id": "lloyds-banking-group",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide",
+  "kind": "source-note",
+  "surface": "Getia Consulting",
+  "type": "Organization",
+  "quote": "Getia Consulting's May 2026 field practice report found daily canary replays catch one to two silent regressions per quarter",
+  "id": "getia-consulting",
+  "how": "new"
  },
  {
   "note": "notes-on-capable-language-models-can-outgrow-the-benefits-of-collaboration-mit-media-lab",
@@ -135564,7 +135672,7 @@
   "type": "Method",
   "quote": "standard self-play red-teaming, where one model plays attacker and defender in a zero-sum game, collapses to self-consistency",
   "id": "standard-self-play-red-teaming",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-attacker-in-the-mirror-breaking-self-consistency-in-safety-via-anchored-bipolicy-self",
@@ -135582,7 +135690,7 @@
   "type": "Tool",
   "quote": "ABS improves harmful-refusal precision on Qwen2.5-3B-IT.",
   "id": "qwen2.5-3b-it",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-attacker-in-the-mirror-breaking-self-consistency-in-safety-via-anchored-bipolicy-self",
@@ -178837,6 +178945,105 @@
   "quote": "attribute the spike with drift evidence such as a model endpoint switch",
   "id": "model-endpoint-switch",
   "how": "alias"
+ },
+ {
+  "note": "tiered-canary-thresholds-and-cost-tiered-judging-turn-drift-into-an-alert-ladder",
+  "kind": "evergreen",
+  "surface": "Tiered canary thresholds",
+  "type": "Concept",
+  "quote": "Tiered canary thresholds and cost-tiered judging turn drift into an alert ladder",
+  "id": "tiered-canary-thresholds",
+  "how": "new"
+ },
+ {
+  "note": "tiered-canary-thresholds-and-cost-tiered-judging-turn-drift-into-an-alert-ladder",
+  "kind": "evergreen",
+  "surface": "Alert ladder",
+  "type": "Concept",
+  "quote": "Tiered canary thresholds and cost-tiered judging turn drift into an alert ladder",
+  "id": "alert-ladder",
+  "how": "new"
+ },
+ {
+  "note": "tiered-canary-thresholds-and-cost-tiered-judging-turn-drift-into-an-alert-ladder",
+  "kind": "evergreen",
+  "surface": "Cost tiering",
+  "type": "Method",
+  "quote": "Cost tiering keeps the loop affordable: cheap groundedness checks run on every trace and expensive judge calls run only on flagged traces",
+  "id": "cost-tiering",
+  "how": "new"
+ },
+ {
+  "note": "tiered-canary-thresholds-and-cost-tiered-judging-turn-drift-into-an-alert-ladder",
+  "kind": "evergreen",
+  "surface": "Cheap groundedness checks",
+  "type": "Method",
+  "quote": "Cost tiering keeps the loop affordable: cheap groundedness checks run on every trace and expensive judge calls run only on flagged traces",
+  "id": "cheap-groundedness-checks",
+  "how": "new"
+ },
+ {
+  "note": "tiered-canary-thresholds-and-cost-tiered-judging-turn-drift-into-an-alert-ladder",
+  "kind": "evergreen",
+  "surface": "Expensive judge calls",
+  "type": "Method",
+  "quote": "Cost tiering keeps the loop affordable: cheap groundedness checks run on every trace and expensive judge calls run only on flagged traces",
+  "id": "expensive-judge-calls",
+  "how": "new"
+ },
+ {
+  "note": "tiered-canary-thresholds-and-cost-tiered-judging-turn-drift-into-an-alert-ladder",
+  "kind": "evergreen",
+  "surface": "Golden dataset",
+  "type": "Dataset",
+  "quote": "a golden dataset of thirty to one hundred representative requests per category replays daily against production model IDs",
+  "id": "golden-dataset",
+  "how": "alias"
+ },
+ {
+  "note": "tiered-canary-thresholds-and-cost-tiered-judging-turn-drift-into-an-alert-ladder",
+  "kind": "evergreen",
+  "surface": "Production model IDs",
+  "type": "Tool",
+  "quote": "a golden dataset of thirty to one hundred representative requests per category replays daily against production model IDs",
+  "id": "production-model-ids",
+  "how": "new"
+ },
+ {
+  "note": "tiered-canary-thresholds-and-cost-tiered-judging-turn-drift-into-an-alert-ladder",
+  "kind": "evergreen",
+  "surface": "Daily replays",
+  "type": "Method",
+  "quote": "daily replays catch one to two silent regressions per quarter that infrastructure dashboards miss",
+  "id": "daily-replays",
+  "how": "new"
+ },
+ {
+  "note": "tiered-canary-thresholds-and-cost-tiered-judging-turn-drift-into-an-alert-ladder",
+  "kind": "evergreen",
+  "surface": "Infrastructure dashboards",
+  "type": "Tool",
+  "quote": "daily replays catch one to two silent regressions per quarter that infrastructure dashboards miss",
+  "id": "infrastructure-dashboards",
+  "how": "new"
+ },
+ {
+  "note": "tiered-canary-thresholds-and-cost-tiered-judging-turn-drift-into-an-alert-ladder",
+  "kind": "evergreen",
+  "surface": "Customer support agent",
+  "type": "Concept",
+  "quote": "one customer support agent lifted overall success from 84 to 95 percent",
+  "id": "customer-support-system",
+  "how": "alias"
+ },
+ {
+  "note": "tiered-canary-thresholds-and-cost-tiered-judging-turn-drift-into-an-alert-ladder",
+  "kind": "evergreen",
+  "surface": "Overall success",
+  "type": "Metric",
+  "quote": "one customer support agent lifted overall success from 84 to 95 percent",
+  "id": "overall-success",
+  "how": "new"
  },
  {
   "note": "tight-price-gaps-make-the-evaluation-trust-tax-erase-routing-savings",
