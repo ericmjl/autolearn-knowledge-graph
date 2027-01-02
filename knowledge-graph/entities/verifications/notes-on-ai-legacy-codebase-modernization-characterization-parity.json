@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-ai-legacy-codebase-modernization-characterization-parity",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1010,
+ "completion_tokens": 856,
+ "reasoning_tokens": 654,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 42.8,
+ "completion_tokens_all": 856,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Reward hacking",
+   "relation": "measured_by",
+   "target": "METR",
+   "verdict": "supported",
+   "reason": "METR measured reward hacking, matching measured_by direction."
+  },
+  {
+   "id": 1,
+   "source": "GPT-5",
+   "relation": "evaluated_on",
+   "target": "SWE-bench",
+   "verdict": "supported",
+   "reason": "GPT-5 was tested on conflicting SWE-bench tasks."
+  },
+  {
+   "id": 2,
+   "source": "jscodeshift",
+   "relation": "proposed_by",
+   "target": "Meta",
+   "verdict": "co_mention",
+   "reason": "Meta's jscodeshift is mentioned but not said to be proposed by Meta."
+  },
+  {
+   "id": 3,
+   "source": "Google",
+   "relation": "uses",
+   "target": "Kythe",
+   "verdict": "supported",
+   "reason": "Google paired Kythe DAG clustering with a validation funnel."
+  },
+  {
+   "id": 4,
+   "source": "React Testing Library",
+   "relation": "contrasts_with",
+   "target": "Enzyme",
+   "verdict": "supported",
+   "reason": "Migration from Enzyme tests to React Testing Library implies alternatives."
+  }
+ ]
+}

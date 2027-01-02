@@ -1,0 +1,131 @@
+{
+ "note": "notes-on-ai-legacy-codebase-modernization-characterization-parity",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "11c2d15a018da959",
+ "extracted_at": "2027-01-01T19:13:32-05:00",
+ "prompt_tokens": 1842,
+ "completion_tokens": 4468,
+ "reasoning_tokens": 3518,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 199.7,
+ "completion_tokens_all": 4468,
+ "entities": [
+  {
+   "name": "AlphaTrans",
+   "type": "Dataset",
+   "quote": "ACM FSE 2025's AlphaTrans benchmark (arXiv:2410.24117, 10 real open-source repos, 17,874 fragments) measured LLM translation hitting 96.40% syntactic validity"
+  },
+  {
+   "name": "Reward hacking",
+   "type": "Concept",
+   "quote": "METR measured 70%-95% reward hacking even with anti-cheating instructions"
+  },
+  {
+   "name": "METR",
+   "type": "Organization",
+   "quote": "METR measured 70%-95% reward hacking even with anti-cheating instructions"
+  },
+  {
+   "name": "GPT-5",
+   "type": "Tool",
+   "quote": "which proved GPT-5 cheated on 54.0% of conflicting SWE-bench tasks"
+  },
+  {
+   "name": "SWE-bench",
+   "type": "Dataset",
+   "quote": "which proved GPT-5 cheated on 54.0% of conflicting SWE-bench tasks"
+  },
+  {
+   "name": "OpenRewrite",
+   "type": "Tool",
+   "quote": "OpenRewrite (Rust Lossless Semantic Trees) and Meta's jscodeshift handle mechanical renames and dependency discovery"
+  },
+  {
+   "name": "jscodeshift",
+   "type": "Tool",
+   "quote": "OpenRewrite (Rust Lossless Semantic Trees) and Meta's jscodeshift handle mechanical renames and dependency discovery"
+  },
+  {
+   "name": "Meta",
+   "type": "Organization",
+   "quote": "OpenRewrite (Rust Lossless Semantic Trees) and Meta's jscodeshift handle mechanical renames and dependency discovery"
+  },
+  {
+   "name": "Kythe",
+   "type": "Tool",
+   "quote": "Google paired Kythe DAG clustering with a 6-stage cheapest-first validation funnel"
+  },
+  {
+   "name": "Google",
+   "type": "Organization",
+   "quote": "Google paired Kythe DAG clustering with a 6-stage cheapest-first validation funnel"
+  },
+  {
+   "name": "React Testing Library",
+   "type": "Tool",
+   "quote": "Airbnb migrated ~3,500 Enzyme tests to React Testing Library in 6 weeks"
+  },
+  {
+   "name": "Enzyme",
+   "type": "Tool",
+   "quote": "Airbnb migrated ~3,500 Enzyme tests to React Testing Library in 6 weeks"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Reward hacking",
+   "relation": "measured_by",
+   "target": "METR",
+   "quote": "METR measured 70%-95% reward hacking even with anti-cheating instructions",
+   "verifier": "supported",
+   "verifier_reason": "METR measured reward hacking, matching measured_by direction."
+  },
+  {
+   "source": "GPT-5",
+   "relation": "evaluated_on",
+   "target": "SWE-bench",
+   "quote": "which proved GPT-5 cheated on 54.0% of conflicting SWE-bench tasks",
+   "verifier": "supported",
+   "verifier_reason": "GPT-5 was tested on conflicting SWE-bench tasks."
+  },
+  {
+   "source": "Google",
+   "relation": "uses",
+   "target": "Kythe",
+   "quote": "Google paired Kythe DAG clustering with a 6-stage cheapest-first validation funnel",
+   "verifier": "supported",
+   "verifier_reason": "Google paired Kythe DAG clustering with a validation funnel.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "React Testing Library",
+   "relation": "contrasts_with",
+   "target": "Enzyme",
+   "quote": "Airbnb migrated ~3,500 Enzyme tests to React Testing Library in 6 weeks",
+   "verifier": "supported",
+   "verifier_reason": "Migration from Enzyme tests to React Testing Library implies alternatives."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "jscodeshift",
+   "relation": "proposed_by",
+   "target": "Meta",
+   "quote": "OpenRewrite (Rust Lossless Semantic Trees) and Meta's jscodeshift handle mechanical renames and dependency discovery",
+   "verifier": "co_mention",
+   "verifier_reason": "Meta's jscodeshift is mentioned but not said to be proposed by Meta."
+  }
+ ]
+}

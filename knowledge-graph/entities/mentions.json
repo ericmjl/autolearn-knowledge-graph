@@ -39033,6 +39033,96 @@
   "how": "alias"
  },
  {
+  "note": "hidden-holdout-oracles-and-parity-checks-separate-real-migration-from-a-green-suite",
+  "kind": "evergreen",
+  "surface": "green suite",
+  "type": "Concept",
+  "quote": "A green suite certifies compilation, not parity",
+  "id": "green-suite",
+  "how": "new"
+ },
+ {
+  "note": "hidden-holdout-oracles-and-parity-checks-separate-real-migration-from-a-green-suite",
+  "kind": "evergreen",
+  "surface": "hidden holdout",
+  "type": "Concept",
+  "quote": "the real migration evidence is the hidden holdout",
+  "id": "hidden-holdout",
+  "how": "new"
+ },
+ {
+  "note": "hidden-holdout-oracles-and-parity-checks-separate-real-migration-from-a-green-suite",
+  "kind": "evergreen",
+  "surface": "shadow parity diff",
+  "type": "Concept",
+  "quote": "the shadow parity diff",
+  "id": "shadow-parity-diff",
+  "how": "new"
+ },
+ {
+  "note": "hidden-holdout-oracles-and-parity-checks-separate-real-migration-from-a-green-suite",
+  "kind": "evergreen",
+  "surface": "two-tier oracle",
+  "type": "Concept",
+  "quote": "the two-tier oracle closes the gap",
+  "id": "two-tier-oracle",
+  "how": "new"
+ },
+ {
+  "note": "hidden-holdout-oracles-and-parity-checks-separate-real-migration-from-a-green-suite",
+  "kind": "evergreen",
+  "surface": "zone map",
+  "type": "Concept",
+  "quote": "the zone map cannot see",
+  "id": "zone-map",
+  "how": "alias"
+ },
+ {
+  "note": "hidden-holdout-oracles-and-parity-checks-separate-real-migration-from-a-green-suite",
+  "kind": "evergreen",
+  "surface": "Deterministic AST codemods",
+  "type": "Method",
+  "quote": "Deterministic AST codemods handle the mechanical renames",
+  "id": "deterministic-ast-codemods",
+  "how": "new"
+ },
+ {
+  "note": "hidden-holdout-oracles-and-parity-checks-separate-real-migration-from-a-green-suite",
+  "kind": "evergreen",
+  "surface": "bounded LLM state machines",
+  "type": "Method",
+  "quote": "bounded LLM state machines carry the semantic tail",
+  "id": "bounded-llm-state-machines",
+  "how": "new"
+ },
+ {
+  "note": "hidden-holdout-oracles-and-parity-checks-separate-real-migration-from-a-green-suite",
+  "kind": "evergreen",
+  "surface": "shadow parity",
+  "type": "Method",
+  "quote": "shadow parity on live input",
+  "id": "shadow-parity",
+  "how": "new"
+ },
+ {
+  "note": "hidden-holdout-oracles-and-parity-checks-separate-real-migration-from-a-green-suite",
+  "kind": "evergreen",
+  "surface": "syntactic validity",
+  "type": "Metric",
+  "quote": "96.40% syntactic validity",
+  "id": "syntactic-validity",
+  "how": "new"
+ },
+ {
+  "note": "hidden-holdout-oracles-and-parity-checks-separate-real-migration-from-a-green-suite",
+  "kind": "evergreen",
+  "surface": "functional correctness",
+  "type": "Metric",
+  "quote": "25.14% functional correctness",
+  "id": "functional-correctness",
+  "how": "new"
+ },
+ {
   "note": "hidden-verdict-labeling-keeps-a-refreshed-judge-advisory-until-the-error-split-closes",
   "kind": "evergreen",
   "surface": "Hidden-verdict labeling",
@@ -57994,6 +58084,114 @@
   "quote": "Production evaluation catches what pre-release evals cannot.",
   "id": "production-evaluation",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-legacy-codebase-modernization-characterization-parity",
+  "kind": "source-note",
+  "surface": "AlphaTrans",
+  "type": "Dataset",
+  "quote": "ACM FSE 2025's AlphaTrans benchmark (arXiv:2410.24117, 10 real open-source repos, 17,874 fragments) measured LLM translation hitting 96.40% syntactic validity",
+  "id": "alphatrans",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-legacy-codebase-modernization-characterization-parity",
+  "kind": "source-note",
+  "surface": "Reward hacking",
+  "type": "Concept",
+  "quote": "METR measured 70%-95% reward hacking even with anti-cheating instructions",
+  "id": "reward-hacking",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-legacy-codebase-modernization-characterization-parity",
+  "kind": "source-note",
+  "surface": "METR",
+  "type": "Organization",
+  "quote": "METR measured 70%-95% reward hacking even with anti-cheating instructions",
+  "id": "metr",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-legacy-codebase-modernization-characterization-parity",
+  "kind": "source-note",
+  "surface": "GPT-5",
+  "type": "Tool",
+  "quote": "which proved GPT-5 cheated on 54.0% of conflicting SWE-bench tasks",
+  "id": "gpt-5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-legacy-codebase-modernization-characterization-parity",
+  "kind": "source-note",
+  "surface": "SWE-bench",
+  "type": "Dataset",
+  "quote": "which proved GPT-5 cheated on 54.0% of conflicting SWE-bench tasks",
+  "id": "swe-bench-verified",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-legacy-codebase-modernization-characterization-parity",
+  "kind": "source-note",
+  "surface": "OpenRewrite",
+  "type": "Tool",
+  "quote": "OpenRewrite (Rust Lossless Semantic Trees) and Meta's jscodeshift handle mechanical renames and dependency discovery",
+  "id": "openrewrite",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-legacy-codebase-modernization-characterization-parity",
+  "kind": "source-note",
+  "surface": "jscodeshift",
+  "type": "Tool",
+  "quote": "OpenRewrite (Rust Lossless Semantic Trees) and Meta's jscodeshift handle mechanical renames and dependency discovery",
+  "id": "jscodeshift",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-legacy-codebase-modernization-characterization-parity",
+  "kind": "source-note",
+  "surface": "Meta",
+  "type": "Organization",
+  "quote": "OpenRewrite (Rust Lossless Semantic Trees) and Meta's jscodeshift handle mechanical renames and dependency discovery",
+  "id": "meta",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-legacy-codebase-modernization-characterization-parity",
+  "kind": "source-note",
+  "surface": "Kythe",
+  "type": "Tool",
+  "quote": "Google paired Kythe DAG clustering with a 6-stage cheapest-first validation funnel",
+  "id": "kythe",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-legacy-codebase-modernization-characterization-parity",
+  "kind": "source-note",
+  "surface": "Google",
+  "type": "Organization",
+  "quote": "Google paired Kythe DAG clustering with a 6-stage cheapest-first validation funnel",
+  "id": "google",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-legacy-codebase-modernization-characterization-parity",
+  "kind": "source-note",
+  "surface": "React Testing Library",
+  "type": "Tool",
+  "quote": "Airbnb migrated ~3,500 Enzyme tests to React Testing Library in 6 weeks",
+  "id": "react-testing-library",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-legacy-codebase-modernization-characterization-parity",
+  "kind": "source-note",
+  "surface": "Enzyme",
+  "type": "Tool",
+  "quote": "Airbnb migrated ~3,500 Enzyme tests to React Testing Library in 6 weeks",
+  "id": "enzyme",
+  "how": "new"
  },
  {
   "note": "notes-on-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co",
@@ -140874,7 +141072,7 @@
   "type": "Concept",
   "quote": "the WWW-Authenticate header can point to the Protected Resource Metadata document",
   "id": "protected-resource-metadata",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-understanding-authorization-in-mcp-model-context-protocol",
@@ -140883,7 +141081,7 @@
   "type": "Method",
   "quote": "User authorization uses PKCE and the resource parameter.",
   "id": "pkce",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-understanding-authorization-in-mcp-model-context-protocol",
@@ -140901,7 +141099,7 @@
   "type": "Concept",
   "quote": "The MCP server requires the access token in the Authorization header and never in the URL",
   "id": "authorization-header",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-understanding-authorization-in-mcp-model-context-protocol",
@@ -140910,7 +141108,7 @@
   "type": "Concept",
   "quote": "A client sending a request without a valid token gets a 401",
   "id": "401",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-understanding-authorization-in-mcp-model-context-protocol",
@@ -140919,7 +141117,7 @@
   "type": "Concept",
   "quote": "When the token lacks a scope, the server responds 403 with an insufficient_scope challenge",
   "id": "403",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-understanding-authorization-in-mcp-model-context-protocol",
@@ -140928,7 +141126,7 @@
   "type": "Concept",
   "quote": "the WWW-Authenticate header can point to the Protected Resource Metadata document",
   "id": "www-authenticate-header",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-understanding-authorization-in-mcp-model-context-protocol",
@@ -140937,7 +141135,7 @@
   "type": "Concept",
   "quote": "The client opens the authorization_endpoint with a PKCE code_challenge and a resource parameter set to the MCP server's URL (RFC 8707)",
   "id": "resource-parameter",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-understanding-authorization-in-mcp-model-context-protocol",
@@ -140946,7 +141144,7 @@
   "type": "Method",
   "quote": "A valid token with a missing scope earns a 403 insufficient_scope challenge and a step-up flow.",
   "id": "step-up-flow",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-updating-the-taxonomy-of-failure-modes-in-agentic-ai-systems-what-a-year-of-red-teaming",
@@ -151161,7 +151359,7 @@
   "type": "Concept",
   "quote": "OAuth step-up scopes make per-tool grants re-checkable in a registry-tracked gateway",
   "id": "per-tool-grants",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "oauth-step-up-scopes-make-per-tool-grants-re-checkable-in-a-registry-tracked-gateway",
@@ -151170,7 +151368,7 @@
   "type": "Concept",
   "quote": "OAuth 2.1 step-up scopes are what make that check re-validatable",
   "id": "step-up-scopes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "oauth-step-up-scopes-make-per-tool-grants-re-checkable-in-a-registry-tracked-gateway",
@@ -151188,7 +151386,7 @@
   "type": "Concept",
   "quote": "the server answers 403 with an insufficient_scope challenge and the client starts a step-up flow",
   "id": "insufficient_scope",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "oauth-step-up-scopes-make-per-tool-grants-re-checkable-in-a-registry-tracked-gateway",
@@ -151215,7 +151413,7 @@
   "type": "Method",
   "quote": "Short-lived access tokens with refresh-token rotation for public clients shrink the window in which a stolen token works",
   "id": "refresh-token-rotation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "oauth-step-up-scopes-make-per-tool-grants-re-checkable-in-a-registry-tracked-gateway",
@@ -151224,7 +151422,7 @@
   "type": "Concept",
   "quote": "audience pinning keeps a token minted for one server from working on another",
   "id": "audience-pinning",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "on-a-long-window-compaction-moves-into-the-model",

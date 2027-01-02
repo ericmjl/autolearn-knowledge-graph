@@ -1,0 +1,119 @@
+{
+ "note": "hidden-holdout-oracles-and-parity-checks-separate-real-migration-from-a-green-suite",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "9b248e4076bad57a",
+ "extracted_at": "2027-01-01T19:13:52-05:00",
+ "prompt_tokens": 1449,
+ "completion_tokens": 4972,
+ "reasoning_tokens": 4247,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 220.1,
+ "completion_tokens_all": 4972,
+ "entities": [
+  {
+   "name": "green suite",
+   "type": "Concept",
+   "quote": "A green suite certifies compilation, not parity"
+  },
+  {
+   "name": "hidden holdout",
+   "type": "Concept",
+   "quote": "the real migration evidence is the hidden holdout"
+  },
+  {
+   "name": "shadow parity diff",
+   "type": "Concept",
+   "quote": "the shadow parity diff"
+  },
+  {
+   "name": "two-tier oracle",
+   "type": "Concept",
+   "quote": "the two-tier oracle closes the gap"
+  },
+  {
+   "name": "zone map",
+   "type": "Concept",
+   "quote": "the zone map cannot see"
+  },
+  {
+   "name": "Deterministic AST codemods",
+   "type": "Method",
+   "quote": "Deterministic AST codemods handle the mechanical renames"
+  },
+  {
+   "name": "bounded LLM state machines",
+   "type": "Method",
+   "quote": "bounded LLM state machines carry the semantic tail"
+  },
+  {
+   "name": "shadow parity",
+   "type": "Method",
+   "quote": "shadow parity on live input"
+  },
+  {
+   "name": "syntactic validity",
+   "type": "Metric",
+   "quote": "96.40% syntactic validity"
+  },
+  {
+   "name": "functional correctness",
+   "type": "Metric",
+   "quote": "25.14% functional correctness"
+  }
+ ],
+ "relations": [
+  {
+   "source": "green suite",
+   "relation": "contrasts_with",
+   "target": "hidden holdout",
+   "quote": "A green suite certifies compilation, not parity: the real migration evidence is the hidden holdout",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts green suite's compilation certification with hidden holdout as real evidence."
+  },
+  {
+   "source": "two-tier oracle",
+   "relation": "improves_on",
+   "target": "zone map",
+   "quote": "The synthesis is that the two-tier oracle closes the gap the zone map cannot see",
+   "verifier": "supported",
+   "verifier_reason": "Two-tier oracle closes the gap the zone map cannot see."
+  },
+  {
+   "source": "Deterministic AST codemods",
+   "relation": "contrasts_with",
+   "target": "bounded LLM state machines",
+   "quote": "Deterministic AST codemods handle the mechanical renames; bounded LLM state machines carry the semantic tail",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets mechanical renames vs semantic tail as distinct roles."
+  },
+  {
+   "source": "syntactic validity",
+   "relation": "contrasts_with",
+   "target": "functional correctness",
+   "quote": "measured 96.40% syntactic validity against 27.03% runtime validation and 25.14% functional correctness",
+   "verifier": "supported",
+   "verifier_reason": "Syntactic validity is measured against functional correctness."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "green suite",
+   "relation": "contrasts_with",
+   "target": "shadow parity diff",
+   "quote": "A green suite certifies compilation, not parity: the real migration evidence is the hidden holdout, the shadow parity diff",
+   "verifier": "co_mention",
+   "verifier_reason": "Shadow parity diff is listed alongside hidden holdout as evidence, not directly contrasted with green suite."
+  }
+ ]
+}

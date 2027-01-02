@@ -1,0 +1,54 @@
+{
+ "note": "hidden-holdout-oracles-and-parity-checks-separate-real-migration-from-a-green-suite",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1033,
+ "completion_tokens": 756,
+ "reasoning_tokens": 546,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 28.4,
+ "completion_tokens_all": 756,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "green suite",
+   "relation": "contrasts_with",
+   "target": "hidden holdout",
+   "verdict": "supported",
+   "reason": "Quote contrasts green suite's compilation certification with hidden holdout as real evidence."
+  },
+  {
+   "id": 1,
+   "source": "green suite",
+   "relation": "contrasts_with",
+   "target": "shadow parity diff",
+   "verdict": "co_mention",
+   "reason": "Shadow parity diff is listed alongside hidden holdout as evidence, not directly contrasted with green suite."
+  },
+  {
+   "id": 2,
+   "source": "two-tier oracle",
+   "relation": "improves_on",
+   "target": "zone map",
+   "verdict": "supported",
+   "reason": "Two-tier oracle closes the gap the zone map cannot see."
+  },
+  {
+   "id": 3,
+   "source": "Deterministic AST codemods",
+   "relation": "contrasts_with",
+   "target": "bounded LLM state machines",
+   "verdict": "supported",
+   "reason": "Quote sets mechanical renames vs semantic tail as distinct roles."
+  },
+  {
+   "id": 4,
+   "source": "syntactic validity",
+   "relation": "contrasts_with",
+   "target": "functional correctness",
+   "verdict": "supported",
+   "reason": "Syntactic validity is measured against functional correctness."
+  }
+ ]
+}

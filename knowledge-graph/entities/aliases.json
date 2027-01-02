@@ -73060,6 +73060,96 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "green-suite": {
+   "name": "green suite",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hidden-holdout": {
+   "name": "hidden holdout",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "shadow-parity-diff": {
+   "name": "shadow parity diff",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "two-tier-oracle": {
+   "name": "two-tier oracle",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "deterministic-ast-codemods": {
+   "name": "Deterministic AST codemods",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bounded-llm-state-machines": {
+   "name": "bounded LLM state machines",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "shadow-parity": {
+   "name": "shadow parity",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "syntactic-validity": {
+   "name": "syntactic validity",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "functional-correctness": {
+   "name": "functional correctness",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "alphatrans": {
+   "name": "AlphaTrans",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "openrewrite": {
+   "name": "OpenRewrite",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "jscodeshift": {
+   "name": "jscodeshift",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "kythe": {
+   "name": "Kythe",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "react-testing-library": {
+   "name": "React Testing Library",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "enzyme": {
+   "name": "Enzyme",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -114575,6 +114665,46 @@
    "string": 0.759,
    "cosine": 0.765,
    "note": "oauth-step-up-scopes-make-per-tool-grants-re-checkable-in-a-registry-tracked-gateway",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "green suite",
+   "b": "green lie",
+   "b_id": "green-lie",
+   "string": 0.8,
+   "cosine": 0.738,
+   "note": "hidden-holdout-oracles-and-parity-checks-separate-real-migration-from-a-green-suite",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Deterministic AST codemods",
+   "b": "deterministic code",
+   "b_id": "deterministic-code",
+   "string": 0.837,
+   "cosine": 0.817,
+   "note": "hidden-holdout-oracles-and-parity-checks-separate-real-migration-from-a-green-suite",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "shadow parity",
+   "b": "shadow parity diff",
+   "b_id": "shadow-parity-diff",
+   "string": 0.839,
+   "cosine": 0.922,
+   "note": "hidden-holdout-oracles-and-parity-checks-separate-real-migration-from-a-green-suite",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "OpenRewrite",
+   "b": "rewrites",
+   "b_id": "rewrites",
+   "string": 0.778,
+   "cosine": 0.577,
+   "note": "notes-on-ai-legacy-codebase-modernization-characterization-parity",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
