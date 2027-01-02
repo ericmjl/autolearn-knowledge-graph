@@ -33357,7 +33357,9 @@
   "two-judge-pipeline": {
    "name": "two-judge pipeline",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "two judges"
+   ],
    "status": "auto"
   },
   "frontier-model-judge": {
@@ -73930,6 +73932,78 @@
   "overall-success": {
    "name": "Overall success",
    "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "everwiz": {
+   "name": "EverWiz",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "amazon-bedrock-guardrail": {
+   "name": "Amazon Bedrock guardrail",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bedrock-applyguardrail": {
+   "name": "Bedrock ApplyGuardrail",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "frozen-text": {
+   "name": "frozen text",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "behavior-labels": {
+   "name": "behavior labels",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reference-text": {
+   "name": "reference text",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "provenance-audit": {
+   "name": "provenance audit",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "block-verdict": {
+   "name": "block verdict",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "wording": {
+   "name": "wording",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "raw-scores": {
+   "name": "raw scores",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reference-staleness": {
+   "name": "reference staleness",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "calendar-re-score": {
+   "name": "calendar re-score",
+   "type": "Method",
    "aliases": [],
    "status": "auto"
   }
@@ -115957,6 +116031,76 @@
    "string": 0.8,
    "cosine": 0.856,
    "note": "tiered-canary-thresholds-and-cost-tiered-judging-turn-drift-into-an-alert-ladder",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "frozen text",
+   "b": "free text",
+   "b_id": "free-text",
+   "string": 0.8,
+   "cosine": 0.768,
+   "note": "notes-on-llm-evaluation-golden-set-why-expected-answers-go-stale",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "behavior labels",
+   "b": "behavioral rules",
+   "b_id": "behavioral-rules",
+   "string": 0.759,
+   "cosine": 0.795,
+   "note": "notes-on-llm-evaluation-golden-set-why-expected-answers-go-stale",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "reference text",
+   "b": "reference dataset",
+   "b_id": "reference-dataset",
+   "string": 0.839,
+   "cosine": 0.794,
+   "note": "notes-on-llm-evaluation-golden-set-why-expected-answers-go-stale",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "provenance audit",
+   "b": "provenance verdict",
+   "b_id": "provenance-verdict",
+   "string": 0.824,
+   "cosine": 0.826,
+   "note": "notes-on-llm-evaluation-golden-set-why-expected-answers-go-stale",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "wording",
+   "b": "coding agents",
+   "b_id": "coding-agents",
+   "string": 0.769,
+   "cosine": 0.628,
+   "note": "notes-on-llm-evaluation-golden-set-why-expected-answers-go-stale",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "raw scores",
+   "b": "train score",
+   "b_id": "train-score",
+   "string": 0.8,
+   "cosine": 0.73,
+   "note": "notes-on-llm-evaluation-golden-set-why-expected-answers-go-stale",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "calendar re-score",
+   "b": "calendar re-checks",
+   "b_id": "calendar-re-checks",
+   "string": 0.824,
+   "cosine": 0.891,
+   "note": "reference-staleness-arrives-with-the-layer-change-not-on-the-calendar",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

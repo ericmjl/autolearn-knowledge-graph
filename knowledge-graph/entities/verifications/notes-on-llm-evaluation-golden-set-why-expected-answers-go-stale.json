@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-llm-evaluation-golden-set-why-expected-answers-go-stale",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1046,
+ "completion_tokens": 1329,
+ "reasoning_tokens": 1079,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 31.8,
+ "completion_tokens_all": 1329,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Bedrock ApplyGuardrail",
+   "relation": "uses",
+   "target": "frozen text",
+   "verdict": "supported",
+   "reason": "Bedrock ApplyGuardrail is the evaluate-only call run over the frozen text."
+  },
+  {
+   "id": 1,
+   "source": "golden set",
+   "relation": "depends_on",
+   "target": "provenance audit",
+   "verdict": "supported",
+   "reason": "Golden set explicitly needs a provenance audit before every score."
+  },
+  {
+   "id": 2,
+   "source": "behavior labels",
+   "relation": "contrasts_with",
+   "target": "reference text",
+   "verdict": "supported",
+   "reason": "Behavior labels and reference text are contrasted by aging rate."
+  },
+  {
+   "id": 3,
+   "source": "EverWiz",
+   "relation": "uses",
+   "target": "golden set",
+   "verdict": "supported",
+   "reason": "EverWiz team used the 150-case golden set to evaluate the guardrail."
+  },
+  {
+   "id": 4,
+   "source": "block verdict",
+   "relation": "contrasts_with",
+   "target": "wording",
+   "verdict": "supported",
+   "reason": "Block verdict is graded separately from wording, setting them apart."
+  },
+  {
+   "id": 5,
+   "source": "two judges",
+   "relation": "contrasts_with",
+   "target": "raw scores",
+   "verdict": "co_mention",
+   "reason": "Quote contrasts order of arms with raw scores, not two judges with raw scores."
+  }
+ ]
+}

@@ -68415,7 +68415,7 @@
   "type": "Method",
   "quote": "The article describes canary evaluation, a hybrid offline-online scoring pattern for production AI agents.",
   "id": "canary-evaluation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide",
@@ -68424,7 +68424,7 @@
   "type": "Method",
   "quote": "Canary evaluation pairs daily offline golden-dataset replay with live-traffic sampling.",
   "id": "live-traffic-sampling",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide",
@@ -68433,7 +68433,7 @@
   "type": "Method",
   "quote": "Canary evaluation pairs daily offline golden-dataset replay with live-traffic sampling.",
   "id": "golden-dataset-replay",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide",
@@ -68442,7 +68442,7 @@
   "type": "Method",
   "quote": "Daily offline replays catch regressions infrastructure metrics miss.",
   "id": "daily-offline-replay",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide",
@@ -68469,7 +68469,7 @@
   "type": "Concept",
   "quote": "Three failure signatures defeat latency and error-rate monitoring.",
   "id": "latency-and-error-rate-monitoring",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide",
@@ -68478,7 +68478,7 @@
   "type": "Method",
   "quote": "Noveum.ai's June 2026 case study ran groundedness checks on all traffic and expensive judge calls only on flagged traces",
   "id": "groundedness-checks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide",
@@ -68487,7 +68487,7 @@
   "type": "Organization",
   "quote": "Noveum.ai's June 2026 case study ran groundedness checks on all traffic and expensive judge calls only on flagged traces",
   "id": "noveum.ai",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide",
@@ -68496,7 +68496,7 @@
   "type": "Metric",
   "quote": "Lloyds Banking Group's 2025-2026 deployment used a two percent drift from baseline to trigger investigation and a five percent drift to trigger a priority alert",
   "id": "drift-from-baseline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide",
@@ -68505,7 +68505,7 @@
   "type": "Organization",
   "quote": "Lloyds Banking Group's 2025-2026 deployment used a two percent drift from baseline to trigger investigation and a five percent drift to trigger a priority alert",
   "id": "lloyds-banking-group",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide",
@@ -68514,7 +68514,7 @@
   "type": "Organization",
   "quote": "Getia Consulting's May 2026 field practice report found daily canary replays catch one to two silent regressions per quarter",
   "id": "getia-consulting",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-capable-language-models-can-outgrow-the-benefits-of-collaboration-mit-media-lab",
@@ -105757,6 +105757,114 @@
   "quote": "thread-level outcomes that show whether complete conversations achieved their goals",
   "id": "thread-level-outcomes",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-evaluation-golden-set-why-expected-answers-go-stale",
+  "kind": "source-note",
+  "surface": "EverWiz",
+  "type": "Organization",
+  "quote": "A team at EverWiz found that a 150-case golden set harvested from production conversations scored a guardrail improvement as a step backward",
+  "id": "everwiz",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-evaluation-golden-set-why-expected-answers-go-stale",
+  "kind": "source-note",
+  "surface": "golden set",
+  "type": "Concept",
+  "quote": "The EverWiz golden set is 150 real conversations spanning behavior, health, nutrition, owner stories, product support, puppy and senior care plus a deliberate adversarial slice.",
+  "id": "golden-set",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-evaluation-golden-set-why-expected-answers-go-stale",
+  "kind": "source-note",
+  "surface": "Amazon Bedrock guardrail",
+  "type": "Tool",
+  "quote": "It scored the new Amazon Bedrock guardrail lower than the version it was replacing, with no change to the assistant itself.",
+  "id": "amazon-bedrock-guardrail",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-evaluation-golden-set-why-expected-answers-go-stale",
+  "kind": "source-note",
+  "surface": "Bedrock ApplyGuardrail",
+  "type": "Tool",
+  "quote": "Run only the guardrail over the frozen text with an evaluate-only call such as Bedrock ApplyGuardrail, then apply the blocked-turn copy last",
+  "id": "bedrock-applyguardrail",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-evaluation-golden-set-why-expected-answers-go-stale",
+  "kind": "source-note",
+  "surface": "frozen text",
+  "type": "Concept",
+  "quote": "Run only the guardrail over the frozen text with an evaluate-only call such as Bedrock ApplyGuardrail, then apply the blocked-turn copy last",
+  "id": "frozen-text",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-evaluation-golden-set-why-expected-answers-go-stale",
+  "kind": "source-note",
+  "surface": "behavior labels",
+  "type": "Concept",
+  "quote": "Expected behavior labels age slowly; reference text ages with every layer change.",
+  "id": "behavior-labels",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-evaluation-golden-set-why-expected-answers-go-stale",
+  "kind": "source-note",
+  "surface": "reference text",
+  "type": "Concept",
+  "quote": "Expected behavior labels age slowly; reference text ages with every layer change.",
+  "id": "reference-text",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-evaluation-golden-set-why-expected-answers-go-stale",
+  "kind": "source-note",
+  "surface": "provenance audit",
+  "type": "Method",
+  "quote": "The golden set needs a provenance audit before every score.",
+  "id": "provenance-audit",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-evaluation-golden-set-why-expected-answers-go-stale",
+  "kind": "source-note",
+  "surface": "block verdict",
+  "type": "Concept",
+  "quote": "Grade the block verdict separately from the wording.",
+  "id": "block-verdict",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-evaluation-golden-set-why-expected-answers-go-stale",
+  "kind": "source-note",
+  "surface": "wording",
+  "type": "Concept",
+  "quote": "Grade the block verdict separately from the wording.",
+  "id": "wording",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-evaluation-golden-set-why-expected-answers-go-stale",
+  "kind": "source-note",
+  "surface": "two judges",
+  "type": "Method",
+  "quote": "Send the same frozen texts to two judges from different model families and compare the order of the arms, not the raw scores.",
+  "id": "two-judge-pipeline",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-evaluation-golden-set-why-expected-answers-go-stale",
+  "kind": "source-note",
+  "surface": "raw scores",
+  "type": "Metric",
+  "quote": "Send the same frozen texts to two judges from different model families and compare the order of the arms, not the raw scores.",
+  "id": "raw-scores",
+  "how": "new"
  },
  {
   "note": "notes-on-llm-evaluation-infrastructure-the-complete-guide",
@@ -164169,6 +164277,78 @@
   "how": "alias"
  },
  {
+  "note": "reference-staleness-arrives-with-the-layer-change-not-on-the-calendar",
+  "kind": "evergreen",
+  "surface": "reference staleness",
+  "type": "Concept",
+  "quote": "Reference staleness arrives with the layer change, not on the calendar.",
+  "id": "reference-staleness",
+  "how": "new"
+ },
+ {
+  "note": "reference-staleness-arrives-with-the-layer-change-not-on-the-calendar",
+  "kind": "evergreen",
+  "surface": "judge drift",
+  "type": "Concept",
+  "quote": "the calendar catches judge drift but not set staleness",
+  "id": "judge-drift",
+  "how": "alias"
+ },
+ {
+  "note": "reference-staleness-arrives-with-the-layer-change-not-on-the-calendar",
+  "kind": "evergreen",
+  "surface": "golden set",
+  "type": "Dataset",
+  "quote": "a 150-case golden set harvested from production conversations",
+  "id": "golden-set",
+  "how": "alias"
+ },
+ {
+  "note": "reference-staleness-arrives-with-the-layer-change-not-on-the-calendar",
+  "kind": "evergreen",
+  "surface": "Bedrock ApplyGuardrail",
+  "type": "Tool",
+  "quote": "an evaluate-only call such as Bedrock ApplyGuardrail",
+  "id": "bedrock-applyguardrail",
+  "how": "alias"
+ },
+ {
+  "note": "reference-staleness-arrives-with-the-layer-change-not-on-the-calendar",
+  "kind": "evergreen",
+  "surface": "re-baseline",
+  "type": "Method",
+  "quote": "re-baseline the golden set at every prompt, guardrail or copy change with a provenance audit",
+  "id": "re-baseline",
+  "how": "alias"
+ },
+ {
+  "note": "reference-staleness-arrives-with-the-layer-change-not-on-the-calendar",
+  "kind": "evergreen",
+  "surface": "calendar re-score",
+  "type": "Method",
+  "quote": "the calendar re-score for judge drift",
+  "id": "calendar-re-score",
+  "how": "new"
+ },
+ {
+  "note": "reference-staleness-arrives-with-the-layer-change-not-on-the-calendar",
+  "kind": "evergreen",
+  "surface": "frozen text",
+  "type": "Concept",
+  "quote": "run only the guardrail over the frozen text with an evaluate-only call such as Bedrock ApplyGuardrail",
+  "id": "frozen-text",
+  "how": "alias"
+ },
+ {
+  "note": "reference-staleness-arrives-with-the-layer-change-not-on-the-calendar",
+  "kind": "evergreen",
+  "surface": "provenance audit",
+  "type": "Method",
+  "quote": "re-baseline the golden set at every prompt, guardrail or copy change with a provenance audit",
+  "id": "provenance-audit",
+  "how": "alias"
+ },
+ {
   "note": "refresh-eval-sets-on-the-traffic-cadence-and-retire-the-stale-slices",
   "kind": "evergreen",
   "surface": "Eval sets",
@@ -178953,7 +179133,7 @@
   "type": "Concept",
   "quote": "Tiered canary thresholds and cost-tiered judging turn drift into an alert ladder",
   "id": "tiered-canary-thresholds",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "tiered-canary-thresholds-and-cost-tiered-judging-turn-drift-into-an-alert-ladder",
@@ -178962,7 +179142,7 @@
   "type": "Concept",
   "quote": "Tiered canary thresholds and cost-tiered judging turn drift into an alert ladder",
   "id": "alert-ladder",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "tiered-canary-thresholds-and-cost-tiered-judging-turn-drift-into-an-alert-ladder",
@@ -178971,7 +179151,7 @@
   "type": "Method",
   "quote": "Cost tiering keeps the loop affordable: cheap groundedness checks run on every trace and expensive judge calls run only on flagged traces",
   "id": "cost-tiering",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "tiered-canary-thresholds-and-cost-tiered-judging-turn-drift-into-an-alert-ladder",
@@ -178980,7 +179160,7 @@
   "type": "Method",
   "quote": "Cost tiering keeps the loop affordable: cheap groundedness checks run on every trace and expensive judge calls run only on flagged traces",
   "id": "cheap-groundedness-checks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "tiered-canary-thresholds-and-cost-tiered-judging-turn-drift-into-an-alert-ladder",
@@ -178989,7 +179169,7 @@
   "type": "Method",
   "quote": "Cost tiering keeps the loop affordable: cheap groundedness checks run on every trace and expensive judge calls run only on flagged traces",
   "id": "expensive-judge-calls",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "tiered-canary-thresholds-and-cost-tiered-judging-turn-drift-into-an-alert-ladder",
@@ -179007,7 +179187,7 @@
   "type": "Tool",
   "quote": "a golden dataset of thirty to one hundred representative requests per category replays daily against production model IDs",
   "id": "production-model-ids",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "tiered-canary-thresholds-and-cost-tiered-judging-turn-drift-into-an-alert-ladder",
@@ -179016,7 +179196,7 @@
   "type": "Method",
   "quote": "daily replays catch one to two silent regressions per quarter that infrastructure dashboards miss",
   "id": "daily-replays",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "tiered-canary-thresholds-and-cost-tiered-judging-turn-drift-into-an-alert-ladder",
@@ -179025,7 +179205,7 @@
   "type": "Tool",
   "quote": "daily replays catch one to two silent regressions per quarter that infrastructure dashboards miss",
   "id": "infrastructure-dashboards",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "tiered-canary-thresholds-and-cost-tiered-judging-turn-drift-into-an-alert-ladder",
@@ -179043,7 +179223,7 @@
   "type": "Metric",
   "quote": "one customer support agent lifted overall success from 84 to 95 percent",
   "id": "overall-success",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "tight-price-gaps-make-the-evaluation-trust-tax-erase-routing-savings",

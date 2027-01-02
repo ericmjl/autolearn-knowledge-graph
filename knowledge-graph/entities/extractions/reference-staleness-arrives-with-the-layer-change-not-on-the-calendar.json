@@ -1,0 +1,113 @@
+{
+ "note": "reference-staleness-arrives-with-the-layer-change-not-on-the-calendar",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "7ab1b16af09c247c",
+ "extracted_at": "2027-01-02T05:10:55-05:00",
+ "prompt_tokens": 1471,
+ "completion_tokens": 4045,
+ "reasoning_tokens": 3352,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 112.2,
+ "completion_tokens_all": 4045,
+ "entities": [
+  {
+   "name": "reference staleness",
+   "type": "Concept",
+   "quote": "Reference staleness arrives with the layer change, not on the calendar."
+  },
+  {
+   "name": "judge drift",
+   "type": "Concept",
+   "quote": "the calendar catches judge drift but not set staleness"
+  },
+  {
+   "name": "golden set",
+   "type": "Dataset",
+   "quote": "a 150-case golden set harvested from production conversations"
+  },
+  {
+   "name": "Bedrock ApplyGuardrail",
+   "type": "Tool",
+   "quote": "an evaluate-only call such as Bedrock ApplyGuardrail"
+  },
+  {
+   "name": "re-baseline",
+   "type": "Method",
+   "quote": "re-baseline the golden set at every prompt, guardrail or copy change with a provenance audit"
+  },
+  {
+   "name": "calendar re-score",
+   "type": "Method",
+   "quote": "the calendar re-score for judge drift"
+  },
+  {
+   "name": "frozen text",
+   "type": "Concept",
+   "quote": "run only the guardrail over the frozen text with an evaluate-only call such as Bedrock ApplyGuardrail"
+  },
+  {
+   "name": "provenance audit",
+   "type": "Method",
+   "quote": "re-baseline the golden set at every prompt, guardrail or copy change with a provenance audit"
+  }
+ ],
+ "relations": [
+  {
+   "source": "re-baseline",
+   "relation": "contrasts_with",
+   "target": "calendar re-score",
+   "quote": "The two mechanisms cover the same hole from opposite sides: the layer-change re-baseline for reference staleness, the calendar re-score for judge drift",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly sets the two mechanisms against each other as opposite sides."
+  },
+  {
+   "source": "re-baseline",
+   "relation": "uses",
+   "target": "golden set",
+   "quote": "re-baseline the golden set at every prompt, guardrail or copy change with a provenance audit",
+   "verifier": "supported",
+   "verifier_reason": "Quote says re-baseline is applied to the golden set.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Bedrock ApplyGuardrail",
+   "relation": "uses",
+   "target": "frozen text",
+   "quote": "run only the guardrail over the frozen text with an evaluate-only call such as Bedrock ApplyGuardrail",
+   "verifier": "supported",
+   "verifier_reason": "Quote runs the guardrail over the frozen text via Bedrock ApplyGuardrail.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "reference staleness",
+   "relation": "contrasts_with",
+   "target": "judge drift",
+   "quote": "the layer-change re-baseline for reference staleness, the calendar re-score for judge drift",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote maps each staleness/drift to a mechanism but does not contrast the two drifts."
+  },
+  {
+   "source": "provenance audit",
+   "relation": "part_of",
+   "target": "re-baseline",
+   "quote": "re-baseline the golden set at every prompt, guardrail or copy change with a provenance audit",
+   "verifier": "wrong_direction",
+   "verifier_reason": "Quote has re-baseline using a provenance audit, not provenance audit as part of re-baseline."
+  }
+ ]
+}

@@ -1,0 +1,152 @@
+{
+ "note": "notes-on-llm-evaluation-golden-set-why-expected-answers-go-stale",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "d5e8ab4a753082ca",
+ "extracted_at": "2027-01-02T05:11:02-05:00",
+ "prompt_tokens": 1793,
+ "completion_tokens": 4699,
+ "reasoning_tokens": 3601,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 118.6,
+ "completion_tokens_all": 4699,
+ "entities": [
+  {
+   "name": "EverWiz",
+   "type": "Organization",
+   "quote": "A team at EverWiz found that a 150-case golden set harvested from production conversations scored a guardrail improvement as a step backward"
+  },
+  {
+   "name": "golden set",
+   "type": "Concept",
+   "quote": "The EverWiz golden set is 150 real conversations spanning behavior, health, nutrition, owner stories, product support, puppy and senior care plus a deliberate adversarial slice."
+  },
+  {
+   "name": "Amazon Bedrock guardrail",
+   "type": "Tool",
+   "quote": "It scored the new Amazon Bedrock guardrail lower than the version it was replacing, with no change to the assistant itself."
+  },
+  {
+   "name": "Bedrock ApplyGuardrail",
+   "type": "Tool",
+   "quote": "Run only the guardrail over the frozen text with an evaluate-only call such as Bedrock ApplyGuardrail, then apply the blocked-turn copy last"
+  },
+  {
+   "name": "frozen text",
+   "type": "Concept",
+   "quote": "Run only the guardrail over the frozen text with an evaluate-only call such as Bedrock ApplyGuardrail, then apply the blocked-turn copy last"
+  },
+  {
+   "name": "behavior labels",
+   "type": "Concept",
+   "quote": "Expected behavior labels age slowly; reference text ages with every layer change."
+  },
+  {
+   "name": "reference text",
+   "type": "Concept",
+   "quote": "Expected behavior labels age slowly; reference text ages with every layer change."
+  },
+  {
+   "name": "provenance audit",
+   "type": "Method",
+   "quote": "The golden set needs a provenance audit before every score."
+  },
+  {
+   "name": "block verdict",
+   "type": "Concept",
+   "quote": "Grade the block verdict separately from the wording."
+  },
+  {
+   "name": "wording",
+   "type": "Concept",
+   "quote": "Grade the block verdict separately from the wording."
+  },
+  {
+   "name": "two judges",
+   "type": "Method",
+   "quote": "Send the same frozen texts to two judges from different model families and compare the order of the arms, not the raw scores."
+  },
+  {
+   "name": "raw scores",
+   "type": "Metric",
+   "quote": "Send the same frozen texts to two judges from different model families and compare the order of the arms, not the raw scores."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Bedrock ApplyGuardrail",
+   "relation": "uses",
+   "target": "frozen text",
+   "quote": "Run only the guardrail over the frozen text with an evaluate-only call such as Bedrock ApplyGuardrail, then apply the blocked-turn copy last",
+   "verifier": "supported",
+   "verifier_reason": "Bedrock ApplyGuardrail is the evaluate-only call run over the frozen text.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "golden set",
+   "relation": "depends_on",
+   "target": "provenance audit",
+   "quote": "The golden set needs a provenance audit before every score.",
+   "verifier": "supported",
+   "verifier_reason": "Golden set explicitly needs a provenance audit before every score."
+  },
+  {
+   "source": "behavior labels",
+   "relation": "contrasts_with",
+   "target": "reference text",
+   "quote": "Expected behavior labels age slowly; reference text ages with every layer change.",
+   "verifier": "supported",
+   "verifier_reason": "Behavior labels and reference text are contrasted by aging rate."
+  },
+  {
+   "source": "EverWiz",
+   "relation": "uses",
+   "target": "golden set",
+   "quote": "A team at EverWiz found that a 150-case golden set harvested from production conversations scored a guardrail improvement as a step backward",
+   "verifier": "supported",
+   "verifier_reason": "EverWiz team used the 150-case golden set to evaluate the guardrail.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "block verdict",
+   "relation": "contrasts_with",
+   "target": "wording",
+   "quote": "Grade the block verdict separately from the wording.",
+   "verifier": "supported",
+   "verifier_reason": "Block verdict is graded separately from wording, setting them apart."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Amazon Bedrock guardrail",
+    "relation": "evaluated_on",
+    "target": "golden set",
+    "quote": "The EverWiz golden set is 150 real conversations spanning behavior, health, nutrition, owner stories, product support, puppy and senior care plus a deliberate adversarial slice. It scored the new Amazon Bedrock guardrail lower than the version it was replacing, with no change to the assistant itself."
+   },
+   "reason": "evaluated_on target is Concept"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "two judges",
+   "relation": "contrasts_with",
+   "target": "raw scores",
+   "quote": "Send the same frozen texts to two judges from different model families and compare the order of the arms, not the raw scores.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote contrasts order of arms with raw scores, not two judges with raw scores."
+  }
+ ]
+}

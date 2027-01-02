@@ -1,0 +1,54 @@
+{
+ "note": "reference-staleness-arrives-with-the-layer-change-not-on-the-calendar",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1023,
+ "completion_tokens": 1764,
+ "reasoning_tokens": 1546,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 43.3,
+ "completion_tokens_all": 1764,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "re-baseline",
+   "relation": "contrasts_with",
+   "target": "calendar re-score",
+   "verdict": "supported",
+   "reason": "Quote explicitly sets the two mechanisms against each other as opposite sides."
+  },
+  {
+   "id": 1,
+   "source": "reference staleness",
+   "relation": "contrasts_with",
+   "target": "judge drift",
+   "verdict": "co_mention",
+   "reason": "Quote maps each staleness/drift to a mechanism but does not contrast the two drifts."
+  },
+  {
+   "id": 2,
+   "source": "re-baseline",
+   "relation": "uses",
+   "target": "golden set",
+   "verdict": "supported",
+   "reason": "Quote says re-baseline is applied to the golden set."
+  },
+  {
+   "id": 3,
+   "source": "provenance audit",
+   "relation": "part_of",
+   "target": "re-baseline",
+   "verdict": "wrong_direction",
+   "reason": "Quote has re-baseline using a provenance audit, not provenance audit as part of re-baseline."
+  },
+  {
+   "id": 4,
+   "source": "Bedrock ApplyGuardrail",
+   "relation": "uses",
+   "target": "frozen text",
+   "verdict": "supported",
+   "reason": "Quote runs the guardrail over the frozen text via Bedrock ApplyGuardrail."
+  }
+ ]
+}
