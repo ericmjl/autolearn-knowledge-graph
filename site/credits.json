@@ -2680,6 +2680,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai": {
+  "title": "Held-Out Tasks as a Harness Shortcut Defense — AgentPatterns.ai",
+  "url": "https://agentpatterns.ai/patterns/anti-patterns/held-out-tasks-as-shortcut-defense/",
+  "authors": "",
+  "publication": "AgentPatterns.ai",
+  "date": "2026-09-26"
+ },
  "heterogeneous-llm-debate-under-adversarial-peers-honest-gains-replacement-costs-and": {
   "title": "Heterogeneous LLM Debate Under Adversarial Peers: Honest Gains, Replacement Costs, and Resilience",
   "url": "https://arxiv.org/html/2606.19826",
