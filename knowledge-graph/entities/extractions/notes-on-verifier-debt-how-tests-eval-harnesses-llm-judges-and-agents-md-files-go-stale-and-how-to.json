@@ -1,0 +1,114 @@
+{
+ "note": "notes-on-verifier-debt-how-tests-eval-harnesses-llm-judges-and-agents-md-files-go-stale-and-how-to",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "9d79ba39c7ade283",
+ "extracted_at": "2027-01-02T11:13:39-05:00",
+ "prompt_tokens": 1995,
+ "completion_tokens": 3592,
+ "reasoning_tokens": 2634,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 168.8,
+ "completion_tokens_all": 3592,
+ "entities": [
+  {
+   "name": "verifier debt",
+   "type": "Concept",
+   "quote": "The article calls the decay of tests, eval harnesses, LLM judges and instruction files verifier debt"
+  },
+  {
+   "name": "Terminal-Bench 2.0",
+   "type": "Dataset",
+   "quote": "Buchanan, Zhou, Linderman and Ré audited Terminal-Bench 2.0 and repaired 28 of its 89 tasks in Terminal-Bench 2.1"
+  },
+  {
+   "name": "Terminal-Bench 2.1",
+   "type": "Dataset",
+   "quote": "Buchanan, Zhou, Linderman and Ré audited Terminal-Bench 2.0 and repaired 28 of its 89 tasks in Terminal-Bench 2.1"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "re-running 19 agents on the repaired version raised accuracy by over 10 points"
+  },
+  {
+   "name": "V-JEPA 2",
+   "type": "Tool",
+   "quote": "Huo, Wan, Mao and Ginde revised a V-JEPA 2 harness twice"
+  },
+  {
+   "name": "AutoRefine",
+   "type": "Method",
+   "quote": "Shahidi and colleagues built AutoRefine to re-tune a judge prompt from workflow outcomes"
+  },
+  {
+   "name": "Scott's pi",
+   "type": "Metric",
+   "quote": "on a held-out set it raised Scott's pi from 0.36 to 0.60"
+  },
+  {
+   "name": "Shahidi",
+   "type": "Person",
+   "quote": "Shahidi and colleagues built AutoRefine to re-tune a judge prompt from workflow outcomes"
+  },
+  {
+   "name": "Claude Sonnet 5.5",
+   "type": "Tool",
+   "quote": "in 19 of Claude Sonnet 5.5's 40 stale runs the first check of its own fix was a test run that ran zero tests"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Terminal-Bench 2.1",
+   "relation": "improves_on",
+   "target": "Terminal-Bench 2.0",
+   "quote": "Buchanan, Zhou, Linderman and Ré audited Terminal-Bench 2.0 and repaired 28 of its 89 tasks in Terminal-Bench 2.1; re-running 19 agents on the repaired version raised accuracy by over 10 points",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Terminal-Bench 2.1 repaired 2.0 tasks and raised accuracy."
+  },
+  {
+   "source": "V-JEPA 2",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "Huo, Wan, Mao and Ginde revised a V-JEPA 2 harness twice; the second revision flipped 114 tests regressed and 100 improved (214 of 506) while headline accuracy rose 2.6 points",
+   "verifier": "supported",
+   "verifier_reason": "Quote says headline accuracy rose for the V-JEPA 2 harness."
+  },
+  {
+   "source": "AutoRefine",
+   "relation": "proposed_by",
+   "target": "Shahidi",
+   "quote": "Shahidi and colleagues built AutoRefine to re-tune a judge prompt from workflow outcomes",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Shahidi and colleagues built AutoRefine."
+  },
+  {
+   "source": "AutoRefine",
+   "relation": "measured_by",
+   "target": "Scott's pi",
+   "quote": "Shahidi and colleagues built AutoRefine to re-tune a judge prompt from workflow outcomes; on a held-out set it raised Scott's pi from 0.36 to 0.60",
+   "verifier": "supported",
+   "verifier_reason": "Quote says AutoRefine raised Scott's pi from 0.36 to 0.60."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Terminal-Bench 2.1",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "Buchanan, Zhou, Linderman and Ré audited Terminal-Bench 2.0 and repaired 28 of its 89 tasks in Terminal-Bench 2.1; re-running 19 agents on the repaired version raised accuracy by over 10 points",
+   "verifier": "co_mention",
+   "verifier_reason": "Accuracy is reported for re-run agents, not clearly as Terminal-Bench 2.1's metric."
+  }
+ ]
+}

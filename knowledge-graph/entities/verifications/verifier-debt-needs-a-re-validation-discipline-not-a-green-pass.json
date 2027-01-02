@@ -1,0 +1,38 @@
+{
+ "note": "verifier-debt-needs-a-re-validation-discipline-not-a-green-pass",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 982,
+ "completion_tokens": 675,
+ "reasoning_tokens": 526,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 37.7,
+ "completion_tokens_all": 675,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "green check",
+   "relation": "contrasts_with",
+   "target": "verifier debt",
+   "verdict": "supported",
+   "reason": "Quote sets green check (ran) against verifier debt (decay), contrasting them."
+  },
+  {
+   "id": 1,
+   "source": "Terminal-Bench 2.0",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "co_mention",
+   "reason": "Accuracy is a reported statistic for re-run agents, not a measurement of Terminal-Bench itself."
+  },
+  {
+   "id": 2,
+   "source": "V-JEPA 2",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "co_mention",
+   "reason": "Accuracy is a headline statistic mentioned alongside V-JEPA 2, not asserted as its measure."
+  }
+ ]
+}

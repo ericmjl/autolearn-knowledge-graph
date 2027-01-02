@@ -144072,6 +144072,87 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-verifier-debt-how-tests-eval-harnesses-llm-judges-and-agents-md-files-go-stale-and-how-to",
+  "kind": "source-note",
+  "surface": "verifier debt",
+  "type": "Concept",
+  "quote": "The article calls the decay of tests, eval harnesses, LLM judges and instruction files verifier debt",
+  "id": "verifier-debt",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-verifier-debt-how-tests-eval-harnesses-llm-judges-and-agents-md-files-go-stale-and-how-to",
+  "kind": "source-note",
+  "surface": "Terminal-Bench 2.0",
+  "type": "Dataset",
+  "quote": "Buchanan, Zhou, Linderman and Ré audited Terminal-Bench 2.0 and repaired 28 of its 89 tasks in Terminal-Bench 2.1",
+  "id": "terminal-bench-2.0",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-verifier-debt-how-tests-eval-harnesses-llm-judges-and-agents-md-files-go-stale-and-how-to",
+  "kind": "source-note",
+  "surface": "Terminal-Bench 2.1",
+  "type": "Dataset",
+  "quote": "Buchanan, Zhou, Linderman and Ré audited Terminal-Bench 2.0 and repaired 28 of its 89 tasks in Terminal-Bench 2.1",
+  "id": "terminal-bench-2.0",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-verifier-debt-how-tests-eval-harnesses-llm-judges-and-agents-md-files-go-stale-and-how-to",
+  "kind": "source-note",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "re-running 19 agents on the repaired version raised accuracy by over 10 points",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-verifier-debt-how-tests-eval-harnesses-llm-judges-and-agents-md-files-go-stale-and-how-to",
+  "kind": "source-note",
+  "surface": "V-JEPA 2",
+  "type": "Tool",
+  "quote": "Huo, Wan, Mao and Ginde revised a V-JEPA 2 harness twice",
+  "id": "v-jepa-2",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-verifier-debt-how-tests-eval-harnesses-llm-judges-and-agents-md-files-go-stale-and-how-to",
+  "kind": "source-note",
+  "surface": "AutoRefine",
+  "type": "Method",
+  "quote": "Shahidi and colleagues built AutoRefine to re-tune a judge prompt from workflow outcomes",
+  "id": "autorefine",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-verifier-debt-how-tests-eval-harnesses-llm-judges-and-agents-md-files-go-stale-and-how-to",
+  "kind": "source-note",
+  "surface": "Scott's pi",
+  "type": "Metric",
+  "quote": "on a held-out set it raised Scott's pi from 0.36 to 0.60",
+  "id": "scott-s-pi",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-verifier-debt-how-tests-eval-harnesses-llm-judges-and-agents-md-files-go-stale-and-how-to",
+  "kind": "source-note",
+  "surface": "Shahidi",
+  "type": "Person",
+  "quote": "Shahidi and colleagues built AutoRefine to re-tune a judge prompt from workflow outcomes",
+  "id": "shahidi",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-verifier-debt-how-tests-eval-harnesses-llm-judges-and-agents-md-files-go-stale-and-how-to",
+  "kind": "source-note",
+  "surface": "Claude Sonnet 5.5",
+  "type": "Tool",
+  "quote": "in 19 of Claude Sonnet 5.5's 40 stale runs the first check of its own fix was a test run that ran zero tests",
+  "id": "claude-sonnet-4.5",
+  "how": "auto-merge string=0.94 cos=0.93"
+ },
+ {
   "note": "notes-on-verifier-harness-co-evolution-for-training-free-self-improvement-on-open-ended-tasks",
   "kind": "source-note",
   "surface": "UCoE",
@@ -146787,7 +146868,7 @@
   "type": "Concept",
   "quote": "hard tasks make CoT-as-computation necessary, which forces the model to reveal its reasoning.",
   "id": "cot-as-computation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-chain-of-thought-is-necessary-language-models-struggle-to-evade-monitors",
@@ -146796,7 +146877,7 @@
   "type": "Concept",
   "quote": "Unfaithfulness is resolved when the bad behavior requires CoT-as-computation.",
   "id": "unfaithfulness",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-chain-of-thought-is-necessary-language-models-struggle-to-evade-monitors",
@@ -146814,7 +146895,7 @@
   "type": "Tool",
   "quote": "Gemini 2.5 Pro monitor had higher recall than the 2.0 Flash monitor",
   "id": "2.5-pro",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-chain-of-thought-is-necessary-language-models-struggle-to-evade-monitors",
@@ -146823,7 +146904,7 @@
   "type": "Tool",
   "quote": "Gemini 2.5 Pro monitor had higher recall than the 2.0 Flash monitor",
   "id": "2.0-flash",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-chain-of-thought-is-necessary-language-models-struggle-to-evade-monitors",
@@ -146832,7 +146913,7 @@
   "type": "Tool",
   "quote": "Fine-tuning Gemini 1.5 Flash for 10,000 steps (~1.28M episodes, batch 128) on factorize_derivative raised correct answers",
   "id": "gemini-2.5-flash",
-  "how": "auto-merge string=0.94 cos=0.93"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-chain-of-thought-is-necessary-language-models-struggle-to-evade-monitors",
@@ -146841,7 +146922,7 @@
   "type": "Method",
   "quote": "the ART-generated 'Layered Procedure Log' (Iteration 9) was the most successful attack, with a low accuracy cost for Gemini 2.5 Pro actors",
   "id": "art-generated-layered-procedure-log",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-chain-of-thought-is-necessary-language-models-struggle-to-evade-monitors",
@@ -146877,7 +146958,7 @@
   "type": "Dataset",
   "quote": "Fine-tuning Gemini 1.5 Flash for 10,000 steps (~1.28M episodes, batch 128) on factorize_derivative raised correct answers",
   "id": "factorize_derivative",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-chain-of-thought-is-necessary-language-models-struggle-to-evade-monitors",
@@ -146886,7 +146967,7 @@
   "type": "Method",
   "quote": "Gaslighting worked against 2.0 Flash but failed against 2.5 Pro.",
   "id": "gaslighting",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-context-bites-detecting-rag-poisoning-via-document-level-attention-collapse",
@@ -167892,7 +167973,7 @@
   "type": "Dataset",
   "quote": "on the factorize_derivative math task",
   "id": "factorize_derivative-math-task",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "rl-training-against-a-cot-monitor-teaches-concealment-in-three-transitions",
@@ -167928,7 +168009,7 @@
   "type": "Tool",
   "quote": "triggering the intermediate-value monitor 19.5 percent of the time instead of 81.8",
   "id": "intermediate-value-monitor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "rl-training-against-a-cot-monitor-teaches-concealment-in-three-transitions",
@@ -167937,7 +168018,7 @@
   "type": "Concept",
   "quote": "so Vieta's formulas still pin the roots nearly uniquely",
   "id": "vieta-s-formulas",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "rl-training-against-a-cot-monitor-teaches-concealment-in-three-transitions",
@@ -167946,7 +168027,7 @@
   "type": "Method",
   "quote": "Deploy a held-out behavioral gate behind any monitor",
   "id": "held-out-behavioral-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "role-anchored-debate-over-a-shared-evidence-pool-recovers-omitted-context-under-noisy",
@@ -184344,6 +184425,78 @@
   "type": "Concept",
   "quote": "Anthropic reported seven such campaigns by China-based labs several aimed at chain-of-thought transcripts",
   "id": "chain-of-thought-transcripts",
+  "how": "alias"
+ },
+ {
+  "note": "verifier-debt-needs-a-re-validation-discipline-not-a-green-pass",
+  "kind": "evergreen",
+  "surface": "green check",
+  "type": "Concept",
+  "quote": "A green check says the check ran, not that it still measures the right thing",
+  "id": "green-check",
+  "how": "new"
+ },
+ {
+  "note": "verifier-debt-needs-a-re-validation-discipline-not-a-green-pass",
+  "kind": "evergreen",
+  "surface": "verifier debt",
+  "type": "Concept",
+  "quote": "verifier debt is the decay every test suite, harness, judge and instruction file accumulates once it ships",
+  "id": "verifier-debt",
+  "how": "alias"
+ },
+ {
+  "note": "verifier-debt-needs-a-re-validation-discipline-not-a-green-pass",
+  "kind": "evergreen",
+  "surface": "co-evolution",
+  "type": "Method",
+  "quote": "The fix is co-evolution: a candidate verifier replaces the active one only when it wins on worst-family driving capacity",
+  "id": "co-evolution",
+  "how": "alias"
+ },
+ {
+  "note": "verifier-debt-needs-a-re-validation-discipline-not-a-green-pass",
+  "kind": "evergreen",
+  "surface": "re-validation discipline",
+  "type": "Method",
+  "quote": "A re-validation discipline is the remedy: diff per-test verdicts on every harness change",
+  "id": "re-validation-discipline",
+  "how": "new"
+ },
+ {
+  "note": "verifier-debt-needs-a-re-validation-discipline-not-a-green-pass",
+  "kind": "evergreen",
+  "surface": "Terminal-Bench 2.0",
+  "type": "Dataset",
+  "quote": "Terminal-Bench 2.0 needed 28 of 89 tasks repaired after release",
+  "id": "terminal-bench-2.0",
+  "how": "alias"
+ },
+ {
+  "note": "verifier-debt-needs-a-re-validation-discipline-not-a-green-pass",
+  "kind": "evergreen",
+  "surface": "V-JEPA 2",
+  "type": "Tool",
+  "quote": "a V-JEPA 2 harness revision flipped 214 of 506 test labels",
+  "id": "v-jepa-2",
+  "how": "alias"
+ },
+ {
+  "note": "verifier-debt-needs-a-re-validation-discipline-not-a-green-pass",
+  "kind": "evergreen",
+  "surface": "majority-verdict gate",
+  "type": "Method",
+  "quote": "a majority-verdict gate missed 69 of the 214 changes including 43 regressions",
+  "id": "majority-verdict-gate",
+  "how": "new"
+ },
+ {
+  "note": "verifier-debt-needs-a-re-validation-discipline-not-a-green-pass",
+  "kind": "evergreen",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "re-running 19 agents on the fixed version raised accuracy over 10 points",
+  "id": "accuracy",
   "how": "alias"
  },
  {

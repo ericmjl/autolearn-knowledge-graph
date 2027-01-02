@@ -178,7 +178,8 @@
     "Claude Sonnet 3.5",
     "Claude-Sonnet-4.5",
     "Claude-4.5-Sonnet",
-    "Claude Sonnet 4.5"
+    "Claude Sonnet 4.5",
+    "Claude Sonnet 5.5"
    ],
    "status": "reviewed",
    "review": "Eric approved merge 2026-12-04; canonical name is Claude Sonnet-4.5"
@@ -74419,6 +74420,42 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "verifier-debt": {
+   "name": "verifier debt",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "v-jepa-2": {
+   "name": "V-JEPA 2",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "shahidi": {
+   "name": "Shahidi",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "green-check": {
+   "name": "green check",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "re-validation-discipline": {
+   "name": "re-validation discipline",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "majority-verdict-gate": {
+   "name": "majority-verdict gate",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -116784,6 +116821,46 @@
    "string": 0.769,
    "cosine": 0.821,
    "note": "rl-training-against-a-cot-monitor-teaches-concealment-in-three-transitions",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "verifier debt",
+   "b": "verified debate",
+   "b_id": "verified-debate",
+   "string": 0.857,
+   "cosine": 0.581,
+   "note": "notes-on-verifier-debt-how-tests-eval-harnesses-llm-judges-and-agents-md-files-go-stale-and-how-to",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "green check",
+   "b": "re-check",
+   "b_id": "re-check",
+   "string": 0.842,
+   "cosine": 0.771,
+   "note": "verifier-debt-needs-a-re-validation-discipline-not-a-green-pass",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "re-validation discipline",
+   "b": "recalibration discipline",
+   "b_id": "recalibration-discipline",
+   "string": 0.875,
+   "cosine": 0.799,
+   "note": "verifier-debt-needs-a-re-validation-discipline-not-a-green-pass",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "majority-verdict gate",
+   "b": "majority or rate",
+   "b_id": "majority-or-rate",
+   "string": 0.757,
+   "cosine": 0.74,
+   "note": "verifier-debt-needs-a-re-validation-discipline-not-a-green-pass",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

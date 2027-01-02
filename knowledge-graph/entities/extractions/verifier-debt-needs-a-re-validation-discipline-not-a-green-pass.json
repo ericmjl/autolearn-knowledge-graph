@@ -1,0 +1,93 @@
+{
+ "note": "verifier-debt-needs-a-re-validation-discipline-not-a-green-pass",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "cd6a70f1f8152015",
+ "extracted_at": "2027-01-02T11:14:31-05:00",
+ "prompt_tokens": 1457,
+ "completion_tokens": 4881,
+ "reasoning_tokens": 4226,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 221.1,
+ "completion_tokens_all": 4881,
+ "entities": [
+  {
+   "name": "green check",
+   "type": "Concept",
+   "quote": "A green check says the check ran, not that it still measures the right thing"
+  },
+  {
+   "name": "verifier debt",
+   "type": "Concept",
+   "quote": "verifier debt is the decay every test suite, harness, judge and instruction file accumulates once it ships"
+  },
+  {
+   "name": "co-evolution",
+   "type": "Method",
+   "quote": "The fix is co-evolution: a candidate verifier replaces the active one only when it wins on worst-family driving capacity"
+  },
+  {
+   "name": "re-validation discipline",
+   "type": "Method",
+   "quote": "A re-validation discipline is the remedy: diff per-test verdicts on every harness change"
+  },
+  {
+   "name": "Terminal-Bench 2.0",
+   "type": "Dataset",
+   "quote": "Terminal-Bench 2.0 needed 28 of 89 tasks repaired after release"
+  },
+  {
+   "name": "V-JEPA 2",
+   "type": "Tool",
+   "quote": "a V-JEPA 2 harness revision flipped 214 of 506 test labels"
+  },
+  {
+   "name": "majority-verdict gate",
+   "type": "Method",
+   "quote": "a majority-verdict gate missed 69 of the 214 changes including 43 regressions"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "re-running 19 agents on the fixed version raised accuracy over 10 points"
+  }
+ ],
+ "relations": [
+  {
+   "source": "green check",
+   "relation": "contrasts_with",
+   "target": "verifier debt",
+   "quote": "A green check says the check ran, not that it still measures the right thing, and verifier debt is the decay every test suite, harness, judge and instruction file accumulates once it ships",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets green check (ran) against verifier debt (decay), contrasting them."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Terminal-Bench 2.0",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "Terminal-Bench 2.0 needed 28 of 89 tasks repaired after release and re-running 19 agents on the fixed version raised accuracy over 10 points",
+   "verifier": "co_mention",
+   "verifier_reason": "Accuracy is a reported statistic for re-run agents, not a measurement of Terminal-Bench itself."
+  },
+  {
+   "source": "V-JEPA 2",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "a V-JEPA 2 harness revision flipped 214 of 506 test labels while headline accuracy rose 2.6 points",
+   "verifier": "co_mention",
+   "verifier_reason": "Accuracy is a headline statistic mentioned alongside V-JEPA 2, not asserted as its measure."
+  }
+ ]
+}

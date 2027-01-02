@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-verifier-debt-how-tests-eval-harnesses-llm-judges-and-agents-md-files-go-stale-and-how-to",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1145,
+ "completion_tokens": 1140,
+ "reasoning_tokens": 913,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 73.3,
+ "completion_tokens_all": 1140,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Terminal-Bench 2.1",
+   "relation": "improves_on",
+   "target": "Terminal-Bench 2.0",
+   "verdict": "supported",
+   "reason": "Quote says Terminal-Bench 2.1 repaired 2.0 tasks and raised accuracy."
+  },
+  {
+   "id": 1,
+   "source": "Terminal-Bench 2.1",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "co_mention",
+   "reason": "Accuracy is reported for re-run agents, not clearly as Terminal-Bench 2.1's metric."
+  },
+  {
+   "id": 2,
+   "source": "V-JEPA 2",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Quote says headline accuracy rose for the V-JEPA 2 harness."
+  },
+  {
+   "id": 3,
+   "source": "AutoRefine",
+   "relation": "proposed_by",
+   "target": "Shahidi",
+   "verdict": "supported",
+   "reason": "Quote says Shahidi and colleagues built AutoRefine."
+  },
+  {
+   "id": 4,
+   "source": "AutoRefine",
+   "relation": "measured_by",
+   "target": "Scott's pi",
+   "verdict": "supported",
+   "reason": "Quote says AutoRefine raised Scott's pi from 0.36 to 0.60."
+  }
+ ]
+}
