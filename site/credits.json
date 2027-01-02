@@ -1420,6 +1420,13 @@
   "publication": "developers.openai.com",
   "date": ""
  },
+ "completion-rose-11-5-points-safety-failures-rose-43-9-designing-per-surface-promotion": {
+  "title": "Completion Rose 11.5 Points, Safety Failures Rose 43.9: Designing Per-Surface Promotion Gates for Self-Evolving Agent Harnesses",
+  "url": "https://www.sunny34.com/blog/posts/self-evolving-agent-harness-promotion-gate.en",
+  "authors": "",
+  "publication": "sunny34.com",
+  "date": "2026-10-04"
+ },
  "confidence-intervals-for-llm-eval-release-gates": {
   "title": "Confidence Intervals for LLM Eval Release Gates",
   "url": "https://qabattle.com/blog/confidence-intervals-llm-eval-release-gates",
