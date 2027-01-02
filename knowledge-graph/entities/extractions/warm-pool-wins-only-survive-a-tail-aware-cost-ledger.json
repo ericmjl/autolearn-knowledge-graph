@@ -1,0 +1,123 @@
+{
+ "note": "warm-pool-wins-only-survive-a-tail-aware-cost-ledger",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "48d018199649b46a",
+ "extracted_at": "2027-01-02T09:11:35-05:00",
+ "prompt_tokens": 1458,
+ "completion_tokens": 5043,
+ "reasoning_tokens": 4159,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 235.7,
+ "completion_tokens_all": 17043,
+ "entities": [
+  {
+   "name": "cost ledger",
+   "type": "Concept",
+   "quote": "Warm-pool wins only survive when the benchmark separates the tail from the average and the adopter keeps a local cost ledger."
+  },
+  {
+   "name": "warm pool",
+   "type": "Concept",
+   "quote": "on a ten-node gVisor warm pool with image streaming across 500 SWE-bench and 4,578 R2E images"
+  },
+  {
+   "name": "gVisor",
+   "type": "Tool",
+   "quote": "on a ten-node gVisor warm pool with image streaming across 500 SWE-bench and 4,578 R2E images"
+  },
+  {
+   "name": "SWE-bench",
+   "type": "Dataset",
+   "quote": "on a ten-node gVisor warm pool with image streaming across 500 SWE-bench and 4,578 R2E images"
+  },
+  {
+   "name": "cold baseline",
+   "type": "Concept",
+   "quote": "Compare a cold baseline, a modest pool, and a larger pool on the same image set and schedule"
+  },
+  {
+   "name": "startup median",
+   "type": "Metric",
+   "quote": "record the startup median, a high percentile, the maximum wait, failed environment creation, and successful task completion"
+  },
+  {
+   "name": "maximum wait",
+   "type": "Metric",
+   "quote": "record the startup median, a high percentile, the maximum wait, failed environment creation, and successful task completion"
+  },
+  {
+   "name": "idle sandbox capacity",
+   "type": "Concept",
+   "quote": "the price is idle sandbox capacity that sits between uses"
+  },
+  {
+   "name": "two-timescale measurement",
+   "type": "Concept",
+   "quote": "The mechanism is a two-timescale measurement."
+  },
+  {
+   "name": "45x headline",
+   "type": "Concept",
+   "quote": "the 45x headline rests on a different comparison"
+  },
+  {
+   "name": "p99",
+   "type": "Metric",
+   "quote": "Warm capacity is a trade-off, not free speed (see: the p99 pool note)."
+  }
+ ],
+ "relations": [
+  {
+   "source": "warm pool",
+   "relation": "uses",
+   "target": "gVisor",
+   "quote": "on a ten-node gVisor warm pool with image streaming across 500 SWE-bench and 4,578 R2E images",
+   "verifier": "supported",
+   "verifier_reason": "Quote describes a gVisor warm pool, indicating the pool is built on/runs with gVisor.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "cost ledger",
+    "relation": "uses",
+    "target": "startup median",
+    "quote": "The prescription is a local ledger before adoption. Compare a cold baseline, a modest pool, and a larger pool on the same image set and schedule, changing one variable at a time, and record the startup median"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "cost ledger",
+    "relation": "uses",
+    "target": "maximum wait",
+    "quote": "The prescription is a local ledger before adoption. Compare a cold baseline, a modest pool, and a larger pool on the same image set and schedule, changing one variable at a time, and record the startup median, a high percentile, the maximum wait"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "warm pool",
+   "relation": "evaluated_on",
+   "target": "SWE-bench",
+   "quote": "on a ten-node gVisor warm pool with image streaming across 500 SWE-bench and 4,578 R2E images",
+   "verifier": "co_mention",
+   "verifier_reason": "SWE-bench is mentioned as image source/count, not as a benchmark the pool is evaluated on."
+  }
+ ]
+}

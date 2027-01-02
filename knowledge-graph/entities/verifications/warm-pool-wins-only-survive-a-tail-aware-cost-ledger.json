@@ -1,0 +1,30 @@
+{
+ "note": "warm-pool-wins-only-survive-a-tail-aware-cost-ledger",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 910,
+ "completion_tokens": 367,
+ "reasoning_tokens": 261,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 6.5,
+ "completion_tokens_all": 367,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "warm pool",
+   "relation": "uses",
+   "target": "gVisor",
+   "verdict": "supported",
+   "reason": "Quote describes a gVisor warm pool, indicating the pool is built on/runs with gVisor."
+  },
+  {
+   "id": 1,
+   "source": "warm pool",
+   "relation": "evaluated_on",
+   "target": "SWE-bench",
+   "verdict": "co_mention",
+   "reason": "SWE-bench is mentioned as image source/count, not as a benchmark the pool is evaluated on."
+  }
+ ]
+}

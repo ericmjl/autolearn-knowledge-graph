@@ -74278,6 +74278,78 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "agent-sandbox-sdk": {
+   "name": "Agent Sandbox SDK",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gymnasium": {
+   "name": "Gymnasium",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "nemo-gym": {
+   "name": "NeMo Gym",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "r2e": {
+   "name": "R2E",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "average-time-to-first-command": {
+   "name": "average time-to-first-command",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "45x-tail-latency-headline": {
+   "name": "45x tail-latency headline",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cost-ledger": {
+   "name": "cost ledger",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cold-baseline": {
+   "name": "cold baseline",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "startup-median": {
+   "name": "startup median",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "maximum-wait": {
+   "name": "maximum wait",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "two-timescale-measurement": {
+   "name": "two-timescale measurement",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "45x-headline": {
+   "name": "45x headline",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -116573,6 +116645,36 @@
    "string": 0.778,
    "cosine": 0.705,
    "note": "notes-on-drift-to-action-controllers-budgeted-interventions-with-online-risk-certificates",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Agent Sandbox SDK",
+   "b": "GKE Agent Sandbox",
+   "b_id": "gke-agent-sandbox",
+   "string": 0.765,
+   "cosine": 0.837,
+   "note": "notes-on-gke-agent-sandbox-rl-sdk-understanding-the-45-claim",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "cold baseline",
+   "b": "golden baseline",
+   "b_id": "golden-baseline",
+   "string": 0.857,
+   "cosine": 0.785,
+   "note": "warm-pool-wins-only-survive-a-tail-aware-cost-ledger",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "45x headline",
+   "b": "headline",
+   "b_id": "headline",
+   "string": 0.8,
+   "cosine": 0.728,
+   "note": "warm-pool-wins-only-survive-a-tail-aware-cost-ledger",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

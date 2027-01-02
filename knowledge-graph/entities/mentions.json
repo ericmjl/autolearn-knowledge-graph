@@ -12615,7 +12615,7 @@
   "type": "Paper",
   "quote": "In the Drift2Act source, the sensing layer turns three complementary signals",
   "id": "drift2act",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-anytime-valid-risk-certificate-gates-operation-while-labels-lag",
@@ -12633,7 +12633,7 @@
   "type": "Concept",
   "quote": "into a Markov belief over none, covariate, concept, and subgroup drift",
   "id": "markov-belief",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-anytime-valid-risk-certificate-gates-operation-while-labels-lag",
@@ -12651,7 +12651,7 @@
   "type": "Metric",
   "quote": "computes the empirical risk on the queried points",
   "id": "empirical-risk",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-anytime-valid-risk-certificate-gates-operation-while-labels-lag",
@@ -12660,7 +12660,7 @@
   "type": "Concept",
   "quote": "yielding a bound U_t(delta)",
   "id": "bound-u_t",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-anytime-valid-risk-certificate-gates-operation-while-labels-lag",
@@ -12669,7 +12669,7 @@
   "type": "Method",
   "quote": "the controller turns that diagnosis into an active sampling rule",
   "id": "active-sampling-rule",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-anytime-valid-risk-certificate-gates-operation-while-labels-lag",
@@ -12678,7 +12678,7 @@
   "type": "Dataset",
   "quote": "Across WILDS Camelyon17, DomainNet",
   "id": "wilds-camelyon17",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-anytime-valid-risk-certificate-gates-operation-while-labels-lag",
@@ -12687,7 +12687,7 @@
   "type": "Dataset",
   "quote": "Across WILDS Camelyon17, DomainNet",
   "id": "domainnet",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-anytime-valid-risk-certificate-gates-operation-while-labels-lag",
@@ -12696,7 +12696,7 @@
   "type": "Dataset",
   "quote": "and a controlled synthetic drift stream",
   "id": "controlled-synthetic-drift-stream",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-anytime-valid-risk-certificate-gates-operation-while-labels-lag",
@@ -12705,7 +12705,7 @@
   "type": "Method",
   "quote": "the certified controller reaches near-zero safety violations",
   "id": "certified-controller",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-anytime-valid-risk-certificate-gates-operation-while-labels-lag",
@@ -12714,7 +12714,7 @@
   "type": "Method",
   "quote": "ahead of alarm-only monitoring",
   "id": "alarm-only-monitoring",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-averaged-baseline-gate-keeps-ci-honest-humans-read-the-flips",
@@ -79908,7 +79908,7 @@
   "type": "Method",
   "quote": "A sensing layer maps unlabeled monitoring signals (MMD on embeddings, predictive-entropy drift, streaming ECE under delayed labels) into a belief over four drift types",
   "id": "sensing-layer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-drift-to-action-controllers-budgeted-interventions-with-online-risk-certificates",
@@ -79926,7 +79926,7 @@
   "type": "Metric",
   "quote": "A sensing layer maps unlabeled monitoring signals (MMD on embeddings, predictive-entropy drift, streaming ECE under delayed labels) into a belief over four drift types",
   "id": "predictive-entropy-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-drift-to-action-controllers-budgeted-interventions-with-online-risk-certificates",
@@ -79935,7 +79935,7 @@
   "type": "Metric",
   "quote": "A sensing layer maps unlabeled monitoring signals (MMD on embeddings, predictive-entropy drift, streaming ECE under delayed labels) into a belief over four drift types",
   "id": "streaming-ece",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-drift-to-action-controllers-budgeted-interventions-with-online-risk-certificates",
@@ -79962,7 +79962,7 @@
   "type": "Dataset",
   "quote": "Across WILDS Camelyon17, DomainNet, and SyntheticDrift-CIFAR, Drift2Act occupies the low-violation region of the safety-cost frontier",
   "id": "syntheticdrift-cifar",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-drift-to-action-controllers-budgeted-interventions-with-online-risk-certificates",
@@ -79971,7 +79971,7 @@
   "type": "Method",
   "quote": "Drift2Act occupies the low-violation region of the safety-cost frontier, recovering rapidly after drift events and outperforming alarm-only, adapt-always, schedule-based retraining, selective-prediction-only, and no-certificate ablation baselines",
   "id": "alarm-only",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-drift-to-action-controllers-budgeted-interventions-with-online-risk-certificates",
@@ -79980,7 +79980,7 @@
   "type": "Method",
   "quote": "Drift2Act occupies the low-violation region of the safety-cost frontier, recovering rapidly after drift events and outperforming alarm-only, adapt-always, schedule-based retraining, selective-prediction-only, and no-certificate ablation baselines",
   "id": "adapt-always",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-drift-to-action-controllers-budgeted-interventions-with-online-risk-certificates",
@@ -79989,7 +79989,7 @@
   "type": "Method",
   "quote": "Drift2Act occupies the low-violation region of the safety-cost frontier, recovering rapidly after drift events and outperforming alarm-only, adapt-always, schedule-based retraining, selective-prediction-only, and no-certificate ablation baselines",
   "id": "schedule-based-retraining",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-drift-to-action-controllers-budgeted-interventions-with-online-risk-certificates",
@@ -79998,7 +79998,7 @@
   "type": "Method",
   "quote": "Drift2Act occupies the low-violation region of the safety-cost frontier, recovering rapidly after drift events and outperforming alarm-only, adapt-always, schedule-based retraining, selective-prediction-only, and no-certificate ablation baselines",
   "id": "selective-prediction-only",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-duplicate-vector-search-chunks-deterministic-ids-beat-random-ids-during-ingestion",
@@ -88099,6 +88099,96 @@
   "quote": "Trust roots are key registries you control",
   "id": "trust-roots",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-gke-agent-sandbox-rl-sdk-understanding-the-45-claim",
+  "kind": "source-note",
+  "surface": "Agent Sandbox SDK",
+  "type": "Tool",
+  "quote": "RL-optimized Agent Sandbox SDK",
+  "id": "agent-sandbox-sdk",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-gke-agent-sandbox-rl-sdk-understanding-the-45-claim",
+  "kind": "source-note",
+  "surface": "Google",
+  "type": "Organization",
+  "quote": "Google announced general availability on September 29 of an RL-optimized Agent Sandbox SDK",
+  "id": "google",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-gke-agent-sandbox-rl-sdk-understanding-the-45-claim",
+  "kind": "source-note",
+  "surface": "Gymnasium",
+  "type": "Tool",
+  "quote": "integrations including Gymnasium, NeMo Gym and OpenHands",
+  "id": "gymnasium",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-gke-agent-sandbox-rl-sdk-understanding-the-45-claim",
+  "kind": "source-note",
+  "surface": "NeMo Gym",
+  "type": "Tool",
+  "quote": "integrations including Gymnasium, NeMo Gym and OpenHands",
+  "id": "nemo-gym",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-gke-agent-sandbox-rl-sdk-understanding-the-45-claim",
+  "kind": "source-note",
+  "surface": "OpenHands",
+  "type": "Tool",
+  "quote": "integrations including Gymnasium, NeMo Gym and OpenHands",
+  "id": "openhands",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-gke-agent-sandbox-rl-sdk-understanding-the-45-claim",
+  "kind": "source-note",
+  "surface": "SWE-bench",
+  "type": "Dataset",
+  "quote": "testing 500 SWE-bench images and 4,578 R2E images",
+  "id": "swe-bench-verified",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-gke-agent-sandbox-rl-sdk-understanding-the-45-claim",
+  "kind": "source-note",
+  "surface": "R2E",
+  "type": "Dataset",
+  "quote": "testing 500 SWE-bench images and 4,578 R2E images",
+  "id": "r2e",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-gke-agent-sandbox-rl-sdk-understanding-the-45-claim",
+  "kind": "source-note",
+  "surface": "gVisor",
+  "type": "Tool",
+  "quote": "ten-node gVisor warm pool",
+  "id": "gvisor",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-gke-agent-sandbox-rl-sdk-understanding-the-45-claim",
+  "kind": "source-note",
+  "surface": "average time-to-first-command",
+  "type": "Metric",
+  "quote": "separates the average time-to-first-command gain from the 45x tail-latency headline",
+  "id": "average-time-to-first-command",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-gke-agent-sandbox-rl-sdk-understanding-the-45-claim",
+  "kind": "source-note",
+  "surface": "45x tail-latency headline",
+  "type": "Concept",
+  "quote": "separates the average time-to-first-command gain from the 45x tail-latency headline",
+  "id": "45x-tail-latency-headline",
+  "how": "new"
  },
  {
   "note": "notes-on-golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse",
@@ -184398,6 +184488,105 @@
   "type": "Concept",
   "quote": "the loop closes through observability, not a sizing chart",
   "id": "observability",
+  "how": "alias"
+ },
+ {
+  "note": "warm-pool-wins-only-survive-a-tail-aware-cost-ledger",
+  "kind": "evergreen",
+  "surface": "cost ledger",
+  "type": "Concept",
+  "quote": "Warm-pool wins only survive when the benchmark separates the tail from the average and the adopter keeps a local cost ledger.",
+  "id": "cost-ledger",
+  "how": "new"
+ },
+ {
+  "note": "warm-pool-wins-only-survive-a-tail-aware-cost-ledger",
+  "kind": "evergreen",
+  "surface": "warm pool",
+  "type": "Concept",
+  "quote": "on a ten-node gVisor warm pool with image streaming across 500 SWE-bench and 4,578 R2E images",
+  "id": "warm-pools",
+  "how": "alias"
+ },
+ {
+  "note": "warm-pool-wins-only-survive-a-tail-aware-cost-ledger",
+  "kind": "evergreen",
+  "surface": "gVisor",
+  "type": "Tool",
+  "quote": "on a ten-node gVisor warm pool with image streaming across 500 SWE-bench and 4,578 R2E images",
+  "id": "gvisor",
+  "how": "alias"
+ },
+ {
+  "note": "warm-pool-wins-only-survive-a-tail-aware-cost-ledger",
+  "kind": "evergreen",
+  "surface": "SWE-bench",
+  "type": "Dataset",
+  "quote": "on a ten-node gVisor warm pool with image streaming across 500 SWE-bench and 4,578 R2E images",
+  "id": "swe-bench-verified",
+  "how": "alias"
+ },
+ {
+  "note": "warm-pool-wins-only-survive-a-tail-aware-cost-ledger",
+  "kind": "evergreen",
+  "surface": "cold baseline",
+  "type": "Concept",
+  "quote": "Compare a cold baseline, a modest pool, and a larger pool on the same image set and schedule",
+  "id": "cold-baseline",
+  "how": "new"
+ },
+ {
+  "note": "warm-pool-wins-only-survive-a-tail-aware-cost-ledger",
+  "kind": "evergreen",
+  "surface": "startup median",
+  "type": "Metric",
+  "quote": "record the startup median, a high percentile, the maximum wait, failed environment creation, and successful task completion",
+  "id": "startup-median",
+  "how": "new"
+ },
+ {
+  "note": "warm-pool-wins-only-survive-a-tail-aware-cost-ledger",
+  "kind": "evergreen",
+  "surface": "maximum wait",
+  "type": "Metric",
+  "quote": "record the startup median, a high percentile, the maximum wait, failed environment creation, and successful task completion",
+  "id": "maximum-wait",
+  "how": "new"
+ },
+ {
+  "note": "warm-pool-wins-only-survive-a-tail-aware-cost-ledger",
+  "kind": "evergreen",
+  "surface": "idle sandbox capacity",
+  "type": "Concept",
+  "quote": "the price is idle sandbox capacity that sits between uses",
+  "id": "idle-sandbox-capacity",
+  "how": "alias"
+ },
+ {
+  "note": "warm-pool-wins-only-survive-a-tail-aware-cost-ledger",
+  "kind": "evergreen",
+  "surface": "two-timescale measurement",
+  "type": "Concept",
+  "quote": "The mechanism is a two-timescale measurement.",
+  "id": "two-timescale-measurement",
+  "how": "new"
+ },
+ {
+  "note": "warm-pool-wins-only-survive-a-tail-aware-cost-ledger",
+  "kind": "evergreen",
+  "surface": "45x headline",
+  "type": "Concept",
+  "quote": "the 45x headline rests on a different comparison",
+  "id": "45x-headline",
+  "how": "new"
+ },
+ {
+  "note": "warm-pool-wins-only-survive-a-tail-aware-cost-ledger",
+  "kind": "evergreen",
+  "surface": "p99",
+  "type": "Metric",
+  "quote": "Warm capacity is a trade-off, not free speed (see: the p99 pool note).",
+  "id": "p99",
   "how": "alias"
  },
  {

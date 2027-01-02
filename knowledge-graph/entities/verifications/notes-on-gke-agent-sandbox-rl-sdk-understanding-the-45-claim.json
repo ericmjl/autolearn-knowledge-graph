@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-gke-agent-sandbox-rl-sdk-understanding-the-45-claim",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1174,
+ "completion_tokens": 621,
+ "reasoning_tokens": 294,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.7,
+ "completion_tokens_all": 621,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Agent Sandbox SDK",
+   "relation": "proposed_by",
+   "target": "Google",
+   "verdict": "supported",
+   "reason": "Google announced the Agent Sandbox SDK, indicating Google introduced/announced it."
+  },
+  {
+   "id": 1,
+   "source": "Agent Sandbox SDK",
+   "relation": "uses",
+   "target": "Gymnasium",
+   "verdict": "supported",
+   "reason": "SDK has integrations including Gymnasium."
+  },
+  {
+   "id": 2,
+   "source": "Agent Sandbox SDK",
+   "relation": "uses",
+   "target": "NeMo Gym",
+   "verdict": "supported",
+   "reason": "SDK has integrations including NeMo Gym."
+  },
+  {
+   "id": 3,
+   "source": "Agent Sandbox SDK",
+   "relation": "uses",
+   "target": "OpenHands",
+   "verdict": "supported",
+   "reason": "SDK has integrations including OpenHands."
+  },
+  {
+   "id": 4,
+   "source": "Google",
+   "relation": "evaluated_on",
+   "target": "SWE-bench",
+   "verdict": "supported",
+   "reason": "Google tested 500 SWE-bench images."
+  },
+  {
+   "id": 5,
+   "source": "Google",
+   "relation": "evaluated_on",
+   "target": "R2E",
+   "verdict": "supported",
+   "reason": "Google tested 4,578 R2E images."
+  },
+  {
+   "id": 6,
+   "source": "Google",
+   "relation": "uses",
+   "target": "gVisor",
+   "verdict": "supported",
+   "reason": "Google used a ten-node gVisor warm pool."
+  },
+  {
+   "id": 7,
+   "source": "average time-to-first-command",
+   "relation": "contrasts_with",
+   "target": "45x tail-latency headline",
+   "verdict": "supported",
+   "reason": "Quote separates average time-to-first-command gain from the 45x tail-latency headline."
+  }
+ ]
+}

@@ -1362,6 +1362,36 @@
    "verdict": "supported",
    "verifier_reason": "Passage uses 450 chains to report monitor position and type accuracy, implying they are the evaluation set."
   },
+  "45x-headline": {
+   "evidence_quote": "the 45x headline rests on a different comparison",
+   "generated_at": "2027-01-02T09:46:58-05:00",
+   "input_hash": "0b29759a2b22d7d4",
+   "model": "inkling-2-mini",
+   "name": "45x headline",
+   "prompt_version": "d4",
+   "source_notes": [
+    "warm-pool-wins-only-survive-a-tail-aware-cost-ledger"
+   ],
+   "text": "The 45x headline is the claim that worst-case waits drop from 450 seconds to under 10 seconds on a ten-node gVisor warm pool with image streaming across 500 SWE-bench and 4,578 R2E images.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the headline rests on worst-case waits dropping from 450 seconds to under 10 seconds under the named conditions."
+  },
+  "45x-tail-latency-headline": {
+   "evidence_quote": "separates the average time-to-first-command gain from the 45x tail-latency headline",
+   "generated_at": "2027-01-02T09:46:58-05:00",
+   "input_hash": "331f273f10e3b075",
+   "model": "inkling-2-mini",
+   "name": "45x tail-latency headline",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-gke-agent-sandbox-rl-sdk-understanding-the-45-claim"
+   ],
+   "text": "The 45x tail-latency headline is the worst-case wait comparison, roughly 450 seconds to under 10 seconds, distinct from the average time-to-first-command gain.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage distinguishes it from the average time-to-first-command gain and gives the worst-case comparison."
+  },
   "47-case-slice": {
    "evidence_quote": "one customer's 47-case slice fell from 43/47 to 36/47, and that 4%-of-set slice stayed invisible in the mean",
    "generated_at": "2026-12-29T22:48:37-05:00",
@@ -6479,6 +6509,21 @@
    "type": "Paper",
    "verdict": "supported",
    "verifier_reason": "Passage is a notes title for the paper on agent sandbox egress control and outbound allow-listing."
+  },
+  "agent-sandbox-sdk": {
+   "evidence_quote": "RL-optimized Agent Sandbox SDK",
+   "generated_at": "2027-01-02T09:46:58-05:00",
+   "input_hash": "d17786368d5aae63",
+   "model": "inkling-2-mini",
+   "name": "Agent Sandbox SDK",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-gke-agent-sandbox-rl-sdk-understanding-the-45-claim"
+   ],
+   "text": "Agent Sandbox SDK is Google's RL-optimized infrastructure for agentic reinforcement-learning workloads, with integrations including Gymnasium, NeMo Gym and OpenHands.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage says Google announced an RL-optimized Agent Sandbox SDK for agentic RL workloads with those integrations."
   },
   "agent-sdk": {
    "evidence_quote": "Sierra's Agent SDK enables declarative specification of agent behavior",
@@ -16005,6 +16050,21 @@
    "type": "Metric",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "average-time-to-first-command": {
+   "evidence_quote": "average time to first command moved from 44-85 seconds to 1.1-8.8 seconds",
+   "generated_at": "2027-01-02T09:47:19-05:00",
+   "input_hash": "e2e3f57aa08c7b24",
+   "model": "inkling-2-mini",
+   "name": "average time-to-first-command",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-gke-agent-sandbox-rl-sdk-understanding-the-45-claim"
+   ],
+   "text": "Average time-to-first-command is a metric for RL sandbox workloads that measures the average wait to first command, reported separately from worst-case tail latency.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes average waits to first command in RL sandbox workloads, separated from worst-case tail latency."
   },
   "averaged-baseline-gate": {
    "evidence_quote": "An averaged baseline gate keeps a flaky judge from flaking CI",
@@ -31076,6 +31136,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage identifies cohorts by usage frequency, with a per-engineer pre-AI baseline and quality gates, as the instrument closing the gap between perceived uplift and realized value."
   },
+  "cold-baseline": {
+   "evidence_quote": "Compare a cold baseline, a modest pool, and a larger pool on the same image set and schedule",
+   "generated_at": "2027-01-02T09:47:19-05:00",
+   "input_hash": "1aa860debbbc2b62",
+   "model": "inkling-2-mini",
+   "name": "cold baseline",
+   "prompt_version": "d4",
+   "source_notes": [
+    "warm-pool-wins-only-survive-a-tail-aware-cost-ledger"
+   ],
+   "text": "A cold baseline is the comparison point used against a modest pool and a larger pool on the same image set and schedule.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly compares a cold baseline with modest and larger pools on the same image set and schedule."
+  },
   "cold-boot": {
    "candidate": "Cold boot is the startup cost of a fresh sandbox or environment before work begins, from roughly 110-200ms for a Firecracker microVM to tens of seconds for a realistic cold environment.",
    "evidence_quote": "Cold boot is 110-200ms median, p99 past 300ms; a realistic cold environment is tens of seconds.",
@@ -38389,6 +38464,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage describes hidden cost differences between arms/models, such as per-task spend, hidden by sealed model-only scores."
+  },
+  "cost-ledger": {
+   "evidence_quote": "the adopter keeps a local cost ledger",
+   "generated_at": "2027-01-02T09:47:19-05:00",
+   "input_hash": "4dca189320493e84",
+   "model": "inkling-2-mini",
+   "name": "cost ledger",
+   "prompt_version": "d4",
+   "source_notes": [
+    "warm-pool-wins-only-survive-a-tail-aware-cost-ledger"
+   ],
+   "text": "A cost ledger is a local ledger an adopter keeps to judge whether warm-pool wins hold up.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says the adopter keeps a local cost ledger for warm-pool wins to survive."
   },
   "cost-line": {
    "evidence_quote": "Review time belongs inside the agent's cost line and on the dashboard",
@@ -73793,9 +73883,9 @@
    "verifier_reason": "Passage identifies Guidelines as custom LLM-judged criteria with default judge model openai:/gpt-4.1-mini and an override parameter."
   },
   "gvisor": {
-   "evidence_quote": "gVisor (runsc) gives a user-space kernel boundary, dense bin-packing and strong syscall interception for typical Python, Node or Go coding agents",
-   "generated_at": "2026-12-28T02:38:23-05:00",
-   "input_hash": "00b37f87322811af",
+   "evidence_quote": "Level 2 gVisor user-space kernel (stronger, some syscall compatibility issues)",
+   "generated_at": "2027-01-02T09:46:33-05:00",
+   "input_hash": "9620f2e0e09f1215",
    "model": "inkling-2-mini",
    "name": "gVisor",
    "prompt_version": "d4",
@@ -73804,13 +73894,13 @@
     "containment-depth-tracks-how-hostile-the-agent-s-code-is",
     "live-internet-evals-need-perimeters-and-an-offline-world-not-just-a-sandbox",
     "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
-    "notes-on-how-to-sandbox-ai-agents-in-2026-firecracker-gvisor-runtimes-isolation-strategies",
-    "notes-on-multi-tenant-ai-agent-sandboxing-on-kubernetes-gvisor-kata-warm-pools-and-cold-start"
+    "notes-on-gke-agent-sandbox-rl-sdk-understanding-the-45-claim",
+    "notes-on-how-to-sandbox-ai-agents-in-2026-firecracker-gvisor-runtimes-isolation-strategies"
    ],
-   "text": "gVisor is a user-space kernel isolation layer that gives a user-space kernel boundary, dense bin-packing and strong syscall interception for typical Python, Node or Go coding agents.",
+   "text": "gVisor is a user-space kernel isolation layer used for LLM-generated code and agent sandboxes, stronger than containers but with some syscall compatibility issues.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages state gVisor is a user-space kernel giving a user-space kernel boundary, dense bin-packing and strong syscall interception for typical Python, Node or Go coding agents."
+   "verifier_reason": "Passages describe gVisor as a user-space kernel isolation layer for LLM-generated code, stronger than containers with some syscall compatibility issues."
   },
   "gwet-s-ac1": {
    "evidence_quote": "conventions written for two-human Cohen's kappa do not transfer to judge-vs-human Gwet's AC1 or Fleiss' kappa",
@@ -73844,6 +73934,20 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passages state Gwet's AC2 tracks agreement better than Cohen's kappa or Krippendorff's alpha on skewed score distributions."
+  },
+  "gymnasium": {
+   "generated_at": "2027-01-02T09:47:19-05:00",
+   "input_hash": "fb21ef12cdbd7fd3",
+   "model": "inkling-2-mini",
+   "name": "Gymnasium",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-gke-agent-sandbox-rl-sdk-understanding-the-45-claim"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "h-v": {
    "generated_at": "2026-12-31T09:46:39-05:00",
@@ -81309,19 +81413,20 @@
    "verifier_reason": "Passage directly states execution-dominated sparse bursts waste the idle pool in favor of snapshot-restore."
   },
   "idle-sandbox-capacity": {
-   "evidence_quote": "The price is idle capacity: pool sandboxes cost idle time between uses",
-   "generated_at": "2026-12-04T14:39:20-05:00",
-   "input_hash": "492a24fd86a499b4",
+   "evidence_quote": "Warm pools buy fast startup with idle sandbox capacity",
+   "generated_at": "2027-01-02T09:46:58-05:00",
+   "input_hash": "c2debbbc6243169b",
    "model": "inkling-2-mini",
    "name": "idle sandbox capacity",
    "prompt_version": "d4",
    "source_notes": [
+    "warm-pool-wins-only-survive-a-tail-aware-cost-ledger",
     "warm-pools-buy-fast-startup-with-idle-sandbox-capacity"
    ],
-   "text": "Idle sandbox capacity is the idle time cost of keeping a pool of pre-initialized sandboxes ready for fast startup.",
+   "text": "Idle sandbox capacity is the unused sandbox capacity held between uses that warm pools spend to buy fast startup.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage says warm pools buy fast startup with idle sandbox capacity, and pool sandboxes cost idle time between uses."
+   "verifier_reason": "Passages define it as capacity sitting between uses that warm pools spend to buy fast startup."
   },
   "idle-timeouts": {
    "evidence_quote": "adding idle timeouts (destroy after 30 min unused)",
@@ -99204,6 +99309,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly states MMD compares two distributions of sentence embeddings without Gaussian assumption; squared statistic zero when same, grows as they differ."
   },
+  "maximum-wait": {
+   "evidence_quote": "the maximum wait",
+   "generated_at": "2027-01-02T09:47:46-05:00",
+   "input_hash": "e28196d10b635696",
+   "model": "inkling-2-mini",
+   "name": "maximum wait",
+   "prompt_version": "d4",
+   "source_notes": [
+    "warm-pool-wins-only-survive-a-tail-aware-cost-ledger"
+   ],
+   "text": "Maximum wait is a metric recorded alongside startup median, failed environment creation and successful task completion when comparing cold and warm pools.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists maximum wait among recorded metrics when comparing cold baseline, modest pool and larger pool."
+  },
   "maxturnsexceeded": {
    "evidence_quote": "OpenAI's Agents SDK raises MaxTurnsExceeded when a run passes its max_turns limit",
    "generated_at": "2026-12-04T21:38:39-05:00",
@@ -102178,6 +102298,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage title/source identifies mimir as verifiable provenance for MCP tool-call results."
   },
+  "mimirvalidationregistry": {
+   "evidence_quote": "MimirValidationRegistry (ERC-8004 shape) anchors envelope digests",
+   "generated_at": "2027-01-02T09:47:46-05:00",
+   "input_hash": "541d9d69144e91a8",
+   "model": "inkling-2-mini",
+   "name": "MimirValidationRegistry",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed"
+   ],
+   "text": "MimirValidationRegistry is a tool that anchors envelope digests on-chain in an ERC-8004 shape, so a successful revoke can route into an EigenLayer v2 slashing call.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it anchors envelope digests (ERC-8004 shape) and routes successful revoke into EigenLayer v2 slashing call."
+  },
   "mimo-code": {
    "evidence_quote": "a terminal-based coding agent built on OpenCode",
    "generated_at": "2026-12-29T14:43:57-05:00",
@@ -103517,20 +103652,22 @@
   },
   "mmd": {
    "evidence_quote": "MMD measures mean-embedding distance in an RKHS",
-   "generated_at": "2027-01-01T05:43:14-05:00",
-   "input_hash": "bc2c171bfdc0bbbc",
+   "generated_at": "2027-01-02T09:46:33-05:00",
+   "input_hash": "561a93a534917135",
    "model": "inkling-2-mini",
    "name": "MMD",
    "prompt_version": "d4",
    "source_notes": [
+    "an-anytime-valid-risk-certificate-gates-operation-while-labels-lag",
     "model-based-domain-classifier-drift-detection-is-the-strongest-default-for-embedding",
     "notes-on-5-methods-to-detect-drift-in-ml-embeddings",
+    "notes-on-drift-to-action-controllers-budgeted-interventions-with-online-risk-certificates",
     "per-slice-mmd-turns-a-stale-set-trigger-into-a-sized-refresh"
    ],
-   "text": "MMD is a drift-detection method that measures mean-embedding distance in an RKHS; it works well on small samples (under 1000 objects) but is not very sensitive to drift on noisy food reviews.",
+   "text": "MMD is a drift-detection method that measures mean-embedding distance in an RKHS; it works well on small samples but is not very sensitive to drift on noisy data.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages state MMD measures mean-embedding distance in an RKHS, works well under 1000 objects, and is insensitive on noisy food reviews."
+   "verifier_reason": "Passages state MMD measures mean-embedding distance in an RKHS, works well on small samples, and is not very sensitive to drift on noisy data."
   },
   "mmlu": {
    "evidence_quote": "a model strong on MMLU may miss a contract-review bar",
@@ -104954,6 +105091,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes a construction for LLM evaluation pipelines separating system regression from judge change."
   },
+  "monitoring-efficacy": {
+   "evidence_quote": "the certificate attests monitoring efficacy",
+   "generated_at": "2027-01-02T09:47:46-05:00",
+   "input_hash": "815da3c3e860f993",
+   "model": "inkling-2-mini",
+   "name": "monitoring efficacy",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains"
+   ],
+   "text": "Monitoring efficacy is a measure attested by a certificate after auditing a white-box tap inside a trusted execution environment against a secret test environment.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage states certification audits the tap inside a TEE against a secret test environment so the certificate attests monitoring efficacy."
+  },
   "monitoring-evasion": {
    "evidence_quote": "Monitor evasion rises with task pressure and test-time compute.",
    "generated_at": "2026-12-28T09:46:11-05:00",
@@ -105933,6 +106085,35 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "multi-agent-observability": {
+   "evidence_quote": "multi-agent observability reconstructs a task across agent boundaries",
+   "generated_at": "2027-01-02T09:47:46-05:00",
+   "input_hash": "1b9e61691ed7be19",
+   "model": "inkling-2-mini",
+   "name": "Multi-Agent Observability",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility"
+   ],
+   "text": "Multi-Agent Observability is the reconstruction of a task across agent boundaries by recording what was sent, what happened to it, who authorized it, and who the endpoints are.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it as reconstructing a task across agent boundaries by recording what was sent, what happened, who authorized it, and endpoint identity."
+  },
+  "multi-agent-observability-a-guide-to-interaction-level-visibility": {
+   "generated_at": "2027-01-02T09:48:02-05:00",
+   "input_hash": "55d3210c9965fb70",
+   "model": "inkling-2-mini",
+   "name": "Multi-Agent Observability: A Guide to Interaction-Level Visibility",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility"
+   ],
+   "text": "",
+   "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "multi-agent-reinforcement-learning": {
    "evidence_quote": "An attacker and a defender derived from the same language model are co-trained with multi-agent reinforcement learning",
    "generated_at": "2027-01-01T05:48:36-05:00",
@@ -106479,6 +106660,20 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages define it as architecture-level aggregation of probe readouts across positions, with attention/max holding up and uniform-mean dropping 16.8pp."
+  },
+  "multi-provider-agent-supply-chains": {
+   "generated_at": "2027-01-02T09:48:02-05:00",
+   "input_hash": "6e7f1f2484309b67",
+   "model": "inkling-2-mini",
+   "name": "multi-provider agent supply chains",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "multi-rollout-final-evaluation": {
    "evidence_quote": "then three independent rollouts on all five seeds for final evaluation",
@@ -108554,6 +108749,20 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "nemo-gym": {
+   "generated_at": "2027-01-02T09:48:02-05:00",
+   "input_hash": "40d984e4dc09d81e",
+   "model": "inkling-2-mini",
+   "name": "NeMo Gym",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-gke-agent-sandbox-rl-sdk-understanding-the-45-claim"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "nemotron-3-ultra": {
    "evidence_quote": "the tuned open model ran roughly 10x cheaper per run",
    "generated_at": "2026-12-05T14:41:51-05:00",
@@ -109166,6 +109375,21 @@
    "type": "Method",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "nli-backed-classifier": {
+   "evidence_quote": "the NLI-backed classifier rubrics (faithfulness, claim_support, rag_faithfulness, factual_consistency) score the semantic axes pattern-matching cannot see",
+   "generated_at": "2027-01-02T09:48:02-05:00",
+   "input_hash": "39c26207c62c0833",
+   "model": "inkling-2-mini",
+   "name": "NLI-backed classifier",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow"
+   ],
+   "text": "NLI-backed classifier is a classifier-cascade component that scores semantic axes such as faithfulness, claim_support, rag_faithfulness and factual_consistency that pattern-matching cannot see.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage places NLI-backed classifier rubrics in the classifier cascade and says they score semantic axes pattern-matching cannot see."
   },
   "nli-explainer": {
    "generated_at": "2027-01-01T07:48:29-05:00",
@@ -110088,6 +110312,20 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "noveum.ai": {
+   "generated_at": "2027-01-02T09:48:17-05:00",
+   "input_hash": "8157c916dab0896c",
+   "model": "inkling-2-mini",
+   "name": "Noveum.ai",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide"
+   ],
+   "text": "",
+   "type": "Organization",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "npm": {
    "evidence_quote": "much like how npm transformed package management for JavaScript",
    "generated_at": "2027-01-01T09:47:41-05:00",
@@ -110755,6 +110993,20 @@
    "type": "Dataset",
    "verdict": "supported",
    "verifier_reason": "Passages use OfficeQA to compare harness performance and note 58.1% of OfficeQA Full questions mention numerical scales."
+  },
+  "officeqa-full": {
+   "generated_at": "2027-01-02T09:48:17-05:00",
+   "input_hash": "dcdc25bdcaa3d064",
+   "model": "inkling-2-mini",
+   "name": "OfficeQA Full",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai"
+   ],
+   "text": "",
+   "type": "Dataset",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "officeqa-pro-v2": {
    "evidence_quote": "on OfficeQA Pro v2 (90 questions)",
@@ -112828,23 +113080,23 @@
   },
   "openhands": {
    "evidence_quote": "OpenHands uses an Event Store pattern",
-   "generated_at": "2026-12-28T01:46:25-05:00",
-   "input_hash": "3d23ddebe69958b5",
+   "generated_at": "2027-01-02T09:46:33-05:00",
+   "input_hash": "0a381d54c31186c0",
    "model": "inkling-2-mini",
    "name": "OpenHands",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-compaction-laundering-provenance-destruction-in-context-compacting-coding-agents",
     "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+    "notes-on-gke-agent-sandbox-rl-sdk-understanding-the-45-claim",
     "notes-on-how-do-ai-agents-spend-your-money-analyzing-and-predicting-token-consumption-in-agentic",
     "notes-on-warm-sandbox-pool-openhands-docs",
-    "pairing-specific-failures-and-token-cost-set-the-harness-choice",
-    "warm-pools-buy-fast-startup-with-idle-sandbox-capacity"
+    "pairing-specific-failures-and-token-cost-set-the-harness-choice"
    ],
-   "text": "OpenHands is a coding-agent harness that uses an Event Store pattern for compaction and documents a warm sandbox pool of pre-initialized sandboxes.",
+   "text": "OpenHands is a coding-agent harness used to run frontier LLMs on SWE-bench Verified, with an append-only Event Store pattern for compaction and a documented warm sandbox pool.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages describe OpenHands as a coding-agent harness using an Event Store pattern and documenting a warm sandbox pool."
+   "verifier_reason": "Passages describe OpenHands as a coding-agent harness run on SWE-bench Verified, with an append-only Event Store compaction pattern and a documented warm sandbox pool."
   },
   "openhands-saas": {
    "candidate": "OpenHands SaaS is a SaaS product where custom images are not yet supported, so API-driven preparation is used as an alternative.",
@@ -112920,6 +113172,21 @@
    "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "openrewrite": {
+   "evidence_quote": "OpenRewrite (Rust Lossless Semantic Trees) and Meta's jscodeshift handle mechanical renames and dependency discovery",
+   "generated_at": "2027-01-02T09:48:17-05:00",
+   "input_hash": "961e426872b1b6b2",
+   "model": "inkling-2-mini",
+   "name": "OpenRewrite",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-ai-legacy-codebase-modernization-characterization-parity"
+   ],
+   "text": "OpenRewrite is a tool that handles mechanical renames and dependency discovery.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states OpenRewrite handles mechanical renames and dependency discovery; type as tool is consistent."
   },
   "openrouter": {
    "evidence_quote": "deepseek/deepseek-v4-flash-0731 through OpenRouter",
@@ -113036,6 +113303,21 @@
    "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "operation-resource-keys": {
+   "evidence_quote": "scope attenuation is checked on literal operation::resource keys",
+   "generated_at": "2027-01-02T09:48:17-05:00",
+   "input_hash": "9b4c19b9da0ee737",
+   "model": "inkling-2-mini",
+   "name": "operation::resource keys",
+   "prompt_version": "d4",
+   "source_notes": [
+    "signed-delegation-receipts-make-each-hop-s-authority-verifiable"
+   ],
+   "text": "operation::resource keys are literal keys on which scope attenuation is checked, with child allowedActions entries required to exist in the parent and hold strictly fewer entries.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says scope attenuation is checked on literal operation::resource keys, with child entries required in parent and strictly fewer."
   },
   "operational-continuity": {
    "generated_at": "2026-12-07T07:36:18-05:00",
@@ -115279,6 +115561,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage lists overall agreement within declared tolerance as a promotion-gate check for a candidate judge."
   },
+  "overall-success": {
+   "candidate": "Overall success is a metric.",
+   "evidence_quote": "overall success from 84 to 95 percent",
+   "generated_at": "2027-01-02T09:48:38-05:00",
+   "input_hash": "44cee6b13cea0d2e",
+   "model": "inkling-2-mini",
+   "name": "Overall success",
+   "prompt_version": "d4",
+   "source_notes": [
+    "tiered-canary-thresholds-and-cost-tiered-judging-turn-drift-into-an-alert-ladder"
+   ],
+   "text": "",
+   "type": "Metric",
+   "verdict": "rule_rejected",
+   "verifier_reason": "rule: too short to be a definition (only gives a category); verifier: Passage reports overall success as a percentage that rose from 84 to 95, consistent with a metric."
+  },
   "overclaimbench": {
    "evidence_quote": "a suite of five file-review scenarios with transcript-based coverage checks and registered planted defects",
    "generated_at": "2026-12-06T17:21:42-05:00",
@@ -115856,8 +116154,8 @@
   },
   "p99": {
    "evidence_quote": "Latency tracks p50, p95, p99 separately for TTFT and total response time.",
-   "generated_at": "2026-12-28T05:46:35-05:00",
-   "input_hash": "fd82be3e8e4ebbc9",
+   "generated_at": "2027-01-02T09:46:33-05:00",
+   "input_hash": "31eff9db92ef5244",
    "model": "inkling-2-mini",
    "name": "p99",
    "prompt_version": "d4",
@@ -115865,12 +116163,13 @@
     "bursts-size-the-pool-on-p99-and-success-rate-not-the-median",
     "notes-on-agent-benchmark-leaderboard-2026-agentbench-swe-bench-gaia",
     "snapshot-restore-buys-warm-pool-speed-without-the-idle-tax",
-    "warm-pool-sizing-is-a-control-loop-over-burst-shape-cost-and-drain-rate"
+    "warm-pool-sizing-is-a-control-loop-over-burst-shape-cost-and-drain-rate",
+    "warm-pool-wins-only-survive-a-tail-aware-cost-ledger"
    ],
-   "text": "p99 is a tail-latency percentile used to measure latency and reliability, including TTFT and total response time, claim-to-ready latency, and warm-pool efficiency.",
+   "text": "p99 is the 99th-percentile latency measure used to track tail latency and reliability, including claim-to-ready latency and warm-pool efficiency.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages describe p99 as a tail-latency percentile used for latency/reliability, TTFT and total response time, claim-to-ready latency, and warm-pool efficiency."
+   "verifier_reason": "Passages use p99 as a tail-latency measure for reliability, claim-to-ready latency, and warm-pool efficiency."
   },
   "p99-routing-quality": {
    "evidence_quote": "Aggregate p99 routing quality keeps looking fine",
@@ -115961,6 +116260,20 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passage advises treating the package registry proxy as a security boundary, not like an internet-facing service, in egress/forensic stacks."
+  },
+  "page-counts": {
+   "generated_at": "2027-01-02T09:48:38-05:00",
+   "input_hash": "89f79531740b22bf",
+   "model": "inkling-2-mini",
+   "name": "page counts",
+   "prompt_version": "d4",
+   "source_notes": [
+    "provenance-verdicts-not-page-counts-set-what-an-agent-may-claim"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "page-hinkley-detector": {
    "evidence_quote": "A carefully calibrated Page-Hinkley detector holds its false-alarm budget but detects the real lenient bump only 8% of the time.",
@@ -116082,6 +116395,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states paired samples use McNemar with a paired bootstrap for the 95% CI."
   },
+  "paired-bootstrap-ci": {
+   "evidence_quote": "captured traces score against the incumbent rolling mean on a paired bootstrap CI",
+   "generated_at": "2027-01-02T09:48:38-05:00",
+   "input_hash": "6a7411e9206b5932",
+   "model": "inkling-2-mini",
+   "name": "paired bootstrap CI",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-bootstrap-bound-ci-gate-needs-a-rolling-baseline-and-a-canary-over-live-traffic"
+   ],
+   "text": "A paired bootstrap CI is a method for scoring captured traces against an incumbent rolling mean.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states captured traces score against the incumbent rolling mean on a paired bootstrap CI."
+  },
   "paired-bootstrap-confidence-intervals": {
    "evidence_quote": "gate on paired bootstrap confidence intervals against a frozen baseline instead of aggregate means",
    "generated_at": "2026-12-29T15:43:57-05:00",
@@ -116148,6 +116476,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages define it as comparing two versions/candidates on identical records/tasks/fixtures, yielding per-pair delta with lower variance and isolating which side moved."
   },
+  "paired-comparison-bootstrap-ci": {
+   "evidence_quote": "Paired-comparison bootstrap CI detects smaller regressions at the same sample budget",
+   "generated_at": "2027-01-02T09:48:38-05:00",
+   "input_hash": "923f9e8760ec9cc4",
+   "model": "inkling-2-mini",
+   "name": "paired-comparison bootstrap CI",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow"
+   ],
+   "text": "A paired-comparison bootstrap CI is a method that runs the same examples through a candidate and a baseline and returns the 95 percent CI for the delta, detecting smaller regressions at the same sample budget.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage matches the definition: same examples through candidate and baseline, 95% CI for delta, detects smaller regressions."
+  },
   "paired-counterfactual-view": {
    "evidence_quote": "The mechanism is a paired counterfactual view",
    "generated_at": "2026-12-06T01:26:02-05:00",
@@ -116193,6 +116536,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage states a pre-registered paired evaluation keeps a package change only when it shows a statistically supported gain, not merely the best score."
+  },
+  "paired-gates": {
+   "evidence_quote": "Per-task paired gates catch regressions that pass@k hides",
+   "generated_at": "2027-01-02T09:49:03-05:00",
+   "input_hash": "3450767d3d9ed77b",
+   "model": "inkling-2-mini",
+   "name": "paired gates",
+   "prompt_version": "d4",
+   "source_notes": [
+    "per-task-paired-gates-catch-regressions-that-pass-k-hides"
+   ],
+   "text": "Per-task paired gates are checks that catch regressions that pass@k hides.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states per-task paired gates catch regressions that pass@k hides; definition matches."
   },
   "paired-judge-prompt-comparisons": {
    "evidence_quote": "Use McNemar's test for paired judge-prompt comparisons.",
@@ -118083,6 +118441,36 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes applying PCA to 64 dimensions of daily output embeddings, then cosine similarity vs stable baseline, below 0.82 triggers investigation."
   },
+  "pdftotext": {
+   "evidence_quote": "pdftotext fails with syntax errors",
+   "generated_at": "2027-01-02T09:49:03-05:00",
+   "input_hash": "7e0bb0bae5490cf7",
+   "model": "inkling-2-mini",
+   "name": "pdftotext",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-arxiv-org-abs-2604-02767"
+   ],
+   "text": "pdftotext is a software tool that fails with syntax errors on truncated PDF streams.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage says pdftotext fails with syntax errors on a truncated PDF stream; tool type is consistent."
+  },
+  "pe": {
+   "evidence_quote": "Pe, the expected agreement by chance, which depends on the label mix in the calibration set",
+   "generated_at": "2027-01-02T09:49:03-05:00",
+   "input_hash": "baaae94cfc1261cf",
+   "model": "inkling-2-mini",
+   "name": "Pe",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-why-cohen-s-kappa-drifts-week-to-week-and-what-to-do-about-it"
+   ],
+   "text": "Pe is the expected agreement by chance, depending on the label mix in the calibration set.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines Pe as expected agreement by chance depending on label mix in calibration set."
+  },
   "peak": {
    "generated_at": "2026-12-04T15:20:45-05:00",
    "input_hash": "496a39ea5ef53c71",
@@ -118130,6 +118518,64 @@
    "verdict": "supported",
    "verifier_reason": "Passage uses Pearson r to quantify correlation between task accuracy and judging accuracy/directional bias."
   },
+  "pelt-changepoints": {
+   "generated_at": "2027-01-02T09:49:03-05:00",
+   "input_hash": "6f67acb94d5b2b2d",
+   "model": "inkling-2-mini",
+   "name": "PELT changepoints",
+   "prompt_version": "d4",
+   "source_notes": [
+    "layered-reward-hack-detection-regex-ml-and-misalignment-tracking"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "per-action-risk-tiers": {
+   "evidence_quote": "Per-action risk tiers stay honest only when they get re-scored as new action types appear",
+   "generated_at": "2027-01-02T09:49:27-05:00",
+   "input_hash": "77b359b15d6651cc",
+   "model": "inkling-2-mini",
+   "name": "per-action risk tiers",
+   "prompt_version": "d4",
+   "source_notes": [
+    "per-action-risk-tiers-stay-honest-only-when-re-scored-as-new-action-types-appear"
+   ],
+   "text": "Per-action risk tiers classify actions by risk to set auto, validate, approve or multi-approve handling; blast radius and data sensitivity set a 0..6 baseline, while reversibility and regulatory impact set a floor, and tiers must be re-scored as new action types appear.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states classification by risk, 0..6 baseline from blast radius/data sensitivity, floor from reversibility/regulatory impact, and re-scoring as action types appear."
+  },
+  "per-agent-action-chain": {
+   "generated_at": "2027-01-02T09:49:27-05:00",
+   "input_hash": "22a7583dcd544c92",
+   "model": "inkling-2-mini",
+   "name": "Per-agent action chain",
+   "prompt_version": "d4",
+   "source_notes": [
+    "intent-verification-on-each-delegation-hop-is-the-mitigation-floor-under-delegation"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "per-agent-attribution": {
+   "evidence_quote": "Interim monitoring across trust domains reduces to trace continuity and per-agent attribution.",
+   "generated_at": "2027-01-02T09:49:27-05:00",
+   "input_hash": "b563a198a53f543e",
+   "model": "inkling-2-mini",
+   "name": "Per-agent attribution",
+   "prompt_version": "d4",
+   "source_notes": [
+    "interim-monitoring-across-delegation-hops-rests-on-trace-continuity-and-per-agent"
+   ],
+   "text": "Per-agent attribution is the visibility needed for interim monitoring across trust domains, so each hop can see the task that originated it.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage links per-agent attribution to interim monitoring across trust domains and visibility into the originating task for each hop."
+  },
   "per-agent-calibration": {
    "evidence_quote": "Per-agent calibration, not static thresholds, is what makes risk-calibrated guardrails hold up in production.",
    "generated_at": "2026-12-28T09:48:04-05:00",
@@ -118146,6 +118592,20 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages describe per-agent risk-calibrated guardrail bars using shadow mode, replay, and feedback to measure false blocks and allows."
+  },
+  "per-agent-chain": {
+   "generated_at": "2027-01-02T09:49:27-05:00",
+   "input_hash": "2a770546b5ed7a1c",
+   "model": "inkling-2-mini",
+   "name": "Per-agent chain",
+   "prompt_version": "d4",
+   "source_notes": [
+    "delegation-breaks-the-single-chain-action-baseline"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "per-agent-credentials": {
    "evidence_quote": "pairing it with per-agent credentials and a default-deny tool map bounds the blast radius",
@@ -158018,5 +158478,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2027-01-02T08:50:00-05:00"
+ "updated_at": "2027-01-02T09:49:52-05:00"
 }
