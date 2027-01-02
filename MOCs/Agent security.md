@@ -321,6 +321,7 @@
 - [[per-action-risk-tiers-stay-honest-only-when-re-scored-as-new-action-types-appear|Per-action risk tiers stay honest only when re-scored as new action types appear]]
 - [[hidden-holdout-oracles-and-parity-checks-separate-real-migration-from-a-green-suite|Hidden holdout oracles and parity checks separate real migration from a green suite]]
 - [[per-surface-gates-keep-self-evolving-harness-promotion-honest|Per-surface gates keep self-evolving harness promotion honest]]
+- [[signed-delegation-receipts-make-each-hop-s-authority-verifiable|Signed delegation receipts make each hop's authority verifiable]]
 
 ## Open questions
 

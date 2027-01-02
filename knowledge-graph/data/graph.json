@@ -52532,6 +52532,76 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/detecting-judge-drift-is-a-sample-sizing-problem-not-a-calendar-cadence.md"
+    },
+    {
+      "id": "receiving-agent",
+      "type": "Concept",
+      "label": "Receiving Agent",
+      "created_at": "2027-01-02T03:05:38.931898Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "agent-boundaries-break-w3c-tracing-unless-context-travels-inside-the-message",
+        "authority-records-not-traces-decide-what-stays-per-agent-at-delegation-boundaries",
+        "delegation-breaks-the-single-chain-action-baseline",
+        "intent-verification-on-each-delegation-hop-is-the-mitigation-floor-under-delegation",
+        "interim-monitoring-across-delegation-hops-rests-on-trace-continuity-and-per-agent",
+        "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
+        "notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility",
+        "signed-delegation-receipts-make-each-hop-s-authority-verifiable"
+      ]
+    },
+    {
+      "id": "raw-agent-delegation-receipts",
+      "type": "RawArticle",
+      "label": "Agent Delegation Receipts",
+      "title": "Agent Delegation Receipts",
+      "url": "https://datatracker.ietf.org/doc/draft-nelson-agent-delegation-receipts/",
+      "hash_sha256": "4f02b3ad61f46257",
+      "fetched_at": "2027-01-02T03:00:51Z",
+      "fetch_status": "ok",
+      "domain": "datatracker.ietf.org",
+      "path": "raw/agent-delegation-receipts.md",
+      "created_at": "2027-01-02T03:05:38Z"
+    },
+    {
+      "id": "notes-on-agent-delegation-receipts",
+      "type": "SourceNote",
+      "label": "Notes on: Agent Delegation Receipts",
+      "title": "Notes on: Agent Delegation Receipts",
+      "raw": "agent-delegation-receipts",
+      "url": "https://datatracker.ietf.org/doc/draft-nelson-agent-delegation-receipts/",
+      "created_at": "2027-01-02T03:01:25Z",
+      "updated_at": "2027-01-02T03:01:25Z",
+      "path": "source-notes/notes-on-agent-delegation-receipts.md"
+    },
+    {
+      "id": "signed-delegation-receipts-make-each-hop-s-authority-verifiable",
+      "type": "EvergreenNote",
+      "label": "Signed delegation receipts make each hop's authority verifiable",
+      "title": "Signed delegation receipts make each hop's authority verifiable",
+      "slug": "signed-delegation-receipts-make-each-hop-s-authority-verifiable",
+      "inputs": [
+        "notes-on-agent-delegation-receipts",
+        "delegation-breaks-the-single-chain-action-baseline",
+        "intent-verification-on-each-delegation-hop-is-the-mitigation-floor-under-delegation"
+      ],
+      "provenance_urls": [
+        "https://datatracker.ietf.org/doc/draft-nelson-agent-delegation-receipts/",
+        "https://arxiv.org/html/2602.09433",
+        "https://www.armosec.io/blog/detecting-intent-drift-in-ai-agents-with-runtime-behavioral-data/",
+        "https://arxiv.org/abs/2601.04170",
+        "https://blog.langchain.dev/langgraph-multi-agent-workflows/",
+        "https://en.wikipedia.org/wiki/Multi-agent_system",
+        "https://arxiv.org/html/2505.24201v1",
+        "https://arxiv.org/pdf/2604.02767"
+      ],
+      "created_at": "2027-01-02T03:04:29Z",
+      "updated_at": "2027-01-02T03:04:29Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/signed-delegation-receipts-make-each-hop-s-authority-verifiable.md"
     }
   ],
   "edges": [
@@ -80839,6 +80909,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "detecting-judge-drift-is-a-sample-sizing-problem-not-a-calendar-cadence",
+      "target": "retrieved-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -80992,6 +81069,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-agent-context-compaction-cost-measure-summary-drift-before-tokens-saved",
       "target": "raw-agent-context-compaction-cost-measure-summary-drift-before-tokens-saved"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-agent-delegation-receipts",
+      "target": "raw-agent-delegation-receipts"
     },
     {
       "type": "SUMMARIZES",
@@ -95336,6 +95418,21 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "signed-delegation-receipts-make-each-hop-s-authority-verifiable",
+      "target": "notes-on-agent-delegation-receipts"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "signed-delegation-receipts-make-each-hop-s-authority-verifiable",
+      "target": "delegation-breaks-the-single-chain-action-baseline"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "signed-delegation-receipts-make-each-hop-s-authority-verifiable",
+      "target": "intent-verification-on-each-delegation-hop-is-the-mitigation-floor-under-delegation"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "signed-provenance-carries-an-origin-assertion-across-the-gateway-boundary",
       "target": "notes-on-signed-provenance-for-mcp-tool-results-the-envelope-and-the-consumer-that-acts"
     },
@@ -97308,8 +97405,57 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "detecting-judge-drift-is-a-sample-sizing-problem-not-a-calendar-cadence",
-      "target": "retrieved-context",
+      "source": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
+      "target": "receiving-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility",
+      "target": "receiving-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "agent-boundaries-break-w3c-tracing-unless-context-travels-inside-the-message",
+      "target": "receiving-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "authority-records-not-traces-decide-what-stays-per-agent-at-delegation-boundaries",
+      "target": "receiving-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "delegation-breaks-the-single-chain-action-baseline",
+      "target": "receiving-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "intent-verification-on-each-delegation-hop-is-the-mitigation-floor-under-delegation",
+      "target": "receiving-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "interim-monitoring-across-delegation-hops-rests-on-trace-continuity-and-per-agent",
+      "target": "receiving-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "signed-delegation-receipts-make-each-hop-s-authority-verifiable",
+      "target": "receiving-agent",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

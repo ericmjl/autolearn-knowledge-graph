@@ -457,6 +457,7 @@
 - [[notes-on-github-gjusev-reliagate-your-agent-passed-ci-once-that-proves-nothing-pass-k-paired|GitHub - Gjusev/reliagate: Your agent passed CI once. That proves nothing. pass^k, paired McNemar and an exit-coded CI gate for AI agents evaluated with repeated runs. Pure Python, zero dependencies.]]
 - [[notes-on-ai-legacy-codebase-modernization-characterization-parity|AI Legacy Codebase Modernization: Characterization & Parity]]
 - [[notes-on-your-llm-judge-is-a-measurement-instrument-calibrate-it|Your LLM Judge Is a Measurement Instrument. Calibrate It.]]
+- [[notes-on-agent-delegation-receipts|Agent Delegation Receipts]]
 
 ## Notes
 
@@ -942,6 +943,7 @@
 - [[joint-whole-conversation-scoring-exposes-the-accuracy-experience-tradeoff|Joint whole-conversation scoring exposes the accuracy-experience tradeoff]]
 - [[authority-records-not-traces-decide-what-stays-per-agent-at-delegation-boundaries|Authority records, not traces, decide what stays per-agent at delegation boundaries]]
 - [[detecting-judge-drift-is-a-sample-sizing-problem-not-a-calendar-cadence|Detecting judge drift is a sample-sizing problem, not a calendar cadence]]
+- [[signed-delegation-receipts-make-each-hop-s-authority-verifiable|Signed delegation receipts make each hop's authority verifiable]]
 
 ## Open questions
 
