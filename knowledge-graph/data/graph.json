@@ -52885,6 +52885,82 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/anchored-bipolicy-separation-preserves-self-play-red-teaming-pressure.md"
+    },
+    {
+      "id": "retrieval-results",
+      "type": "Concept",
+      "label": "Retrieval Results",
+      "created_at": "2027-01-02T09:06:17.845695Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "fail-closed-controls-stop-poison-before-the-model-output-monitoring-catches-it-after",
+        "notes-on-agent-observability-in-practice-from-trace-to-eval-in-a-production-loop-llm-pioneer-hub",
+        "notes-on-ai-agent-regression-testing-from-production-failures",
+        "notes-on-ai-engineering-evals-regression-gates-in-ci",
+        "notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide",
+        "notes-on-rag-security-in-production-mirror-academy",
+        "production-failures-not-synthetic-prompts-build-the-living-regression-dataset",
+        "risk-graded-retention-keeps-agent-traces-useful-at-production-scale"
+      ]
+    },
+    {
+      "id": "raw-canary-evaluation-for-production-ai-agents-a-practical-guide",
+      "type": "RawArticle",
+      "label": "Canary evaluation for production AI agents: a practical guide",
+      "title": "Canary evaluation for production AI agents: a practical guide",
+      "url": "https://prefactor.tech/blog/canary-evaluation-silent-drift-production-agents",
+      "hash_sha256": "10774c6a91f5ff82",
+      "fetched_at": "2027-01-02T09:00:56Z",
+      "fetch_status": "ok",
+      "domain": "prefactor.tech",
+      "path": "raw/canary-evaluation-for-production-ai-agents-a-practical-guide.md",
+      "created_at": "2027-01-02T09:06:17Z"
+    },
+    {
+      "id": "notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide",
+      "type": "SourceNote",
+      "label": "Notes on: Canary evaluation for production AI agents: a practical guide",
+      "title": "Notes on: Canary evaluation for production AI agents: a practical guide",
+      "raw": "canary-evaluation-for-production-ai-agents-a-practical-guide",
+      "url": "https://prefactor.tech/blog/canary-evaluation-silent-drift-production-agents",
+      "created_at": "2027-01-02T09:01:17Z",
+      "updated_at": "2027-01-02T09:01:17Z",
+      "path": "source-notes/notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide.md"
+    },
+    {
+      "id": "tiered-canary-thresholds-and-cost-tiered-judging-turn-drift-into-an-alert-ladder",
+      "type": "EvergreenNote",
+      "label": "Tiered canary thresholds and cost-tiered judging turn drift into an alert ladder",
+      "title": "Tiered canary thresholds and cost-tiered judging turn drift into an alert ladder",
+      "slug": "tiered-canary-thresholds-and-cost-tiered-judging-turn-drift-into-an-alert-ladder",
+      "inputs": [
+        "notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide",
+        "sliced-structural-signals-and-canary-replay-catch-drift-before-scores-move"
+      ],
+      "provenance_urls": [
+        "https://prefactor.tech/blog/canary-evaluation-silent-drift-production-agents",
+        "https://latentmesh.ai/blog/drift-detection-patterns-for-production-agents/",
+        "https://wandb.ai/site/articles/evaluating-llms-in-production/",
+        "https://mlflow.org/articles/judge-consistency-llm/",
+        "https://arxiv.org/html/2606.19544v1",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model",
+        "https://mlflow.org/articles/continuous-llm-evaluation/",
+        "https://arxiv.org/html/2608.18300v3",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/"
+      ],
+      "created_at": "2027-01-02T09:05:13Z",
+      "updated_at": "2027-01-02T09:05:13Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/tiered-canary-thresholds-and-cost-tiered-judging-turn-drift-into-an-alert-ladder.md"
     }
   ],
   "edges": [
@@ -81423,6 +81499,20 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-attacker-in-the-mirror-breaking-self-consistency-in-safety-via-anchored-bipolicy-self",
+      "target": "attack-success",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "anchored-bipolicy-separation-preserves-self-play-red-teaming-pressure",
+      "target": "attack-success",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -82296,6 +82386,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-can-we-trust-llm-judges-a-study-of-capability-dependent-biases-and-multi-judge-ensemble",
       "target": "raw-can-we-trust-llm-judges-a-study-of-capability-dependent-biases-and-multi-judge-ensemble"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide",
+      "target": "raw-canary-evaluation-for-production-ai-agents-a-practical-guide"
     },
     {
       "type": "SUMMARIZES",
@@ -97034,6 +97129,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "tiered-canary-thresholds-and-cost-tiered-judging-turn-drift-into-an-alert-ladder",
+      "target": "notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "tiered-canary-thresholds-and-cost-tiered-judging-turn-drift-into-an-alert-ladder",
+      "target": "sliced-structural-signals-and-canary-replay-catch-drift-before-scores-move"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "tight-price-gaps-make-the-evaluation-trust-tax-erase-routing-savings",
       "target": "notes-on-routing-cuts-ai-costs-but-the-model-still-needs-watching-fiddler-ai-blog"
     },
@@ -97987,15 +98092,99 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-the-attacker-in-the-mirror-breaking-self-consistency-in-safety-via-anchored-bipolicy-self",
-      "target": "attack-success",
+      "source": "notes-on-agent-observability-in-practice-from-trace-to-eval-in-a-production-loop-llm-pioneer-hub",
+      "target": "retrieval-results",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "anchored-bipolicy-separation-preserves-self-play-red-teaming-pressure",
-      "target": "attack-success",
+      "source": "notes-on-ai-agent-regression-testing-from-production-failures",
+      "target": "retrieval-results",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-engineering-evals-regression-gates-in-ci",
+      "target": "retrieval-results",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide",
+      "target": "production-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide",
+      "target": "inference-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide",
+      "target": "retrieval-results",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide",
+      "target": "support-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide",
+      "target": "context-drift",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-rag-security-in-production-mirror-academy",
+      "target": "retrieval-results",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "fail-closed-controls-stop-poison-before-the-model-output-monitoring-catches-it-after",
+      "target": "retrieval-results",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "production-failures-not-synthetic-prompts-build-the-living-regression-dataset",
+      "target": "retrieval-results",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "risk-graded-retention-keeps-agent-traces-useful-at-production-scale",
+      "target": "retrieval-results",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "tiered-canary-thresholds-and-cost-tiered-judging-turn-drift-into-an-alert-ladder",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "tiered-canary-thresholds-and-cost-tiered-judging-turn-drift-into-an-alert-ladder",
+      "target": "support-agent",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
