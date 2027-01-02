@@ -1,0 +1,167 @@
+{
+ "note": "an-anytime-valid-risk-certificate-gates-operation-while-labels-lag",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "86b3e990fec4bc4e",
+ "extracted_at": "2027-01-02T08:10:35-05:00",
+ "prompt_tokens": 1496,
+ "completion_tokens": 4369,
+ "reasoning_tokens": 3185,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 77.3,
+ "completion_tokens_all": 4369,
+ "entities": [
+  {
+   "name": "Drift2Act",
+   "type": "Paper",
+   "quote": "In the Drift2Act source, the sensing layer turns three complementary signals"
+  },
+  {
+   "name": "MMD",
+   "type": "Metric",
+   "quote": "MMD on model embeddings"
+  },
+  {
+   "name": "Markov belief",
+   "type": "Concept",
+   "quote": "into a Markov belief over none, covariate, concept, and subgroup drift"
+  },
+  {
+   "name": "certificate",
+   "type": "Concept",
+   "quote": "An anytime-valid risk certificate gates operation while labels lag"
+  },
+  {
+   "name": "empirical risk",
+   "type": "Metric",
+   "quote": "computes the empirical risk on the queried points"
+  },
+  {
+   "name": "bound U_t(delta)",
+   "type": "Concept",
+   "quote": "yielding a bound U_t(delta)"
+  },
+  {
+   "name": "active sampling rule",
+   "type": "Method",
+   "quote": "the controller turns that diagnosis into an active sampling rule"
+  },
+  {
+   "name": "WILDS Camelyon17",
+   "type": "Dataset",
+   "quote": "Across WILDS Camelyon17, DomainNet"
+  },
+  {
+   "name": "DomainNet",
+   "type": "Dataset",
+   "quote": "Across WILDS Camelyon17, DomainNet"
+  },
+  {
+   "name": "controlled synthetic drift stream",
+   "type": "Dataset",
+   "quote": "and a controlled synthetic drift stream"
+  },
+  {
+   "name": "certified controller",
+   "type": "Method",
+   "quote": "the certified controller reaches near-zero safety violations"
+  },
+  {
+   "name": "alarm-only monitoring",
+   "type": "Method",
+   "quote": "ahead of alarm-only monitoring"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Drift2Act",
+   "relation": "uses",
+   "target": "Markov belief",
+   "quote": "In the Drift2Act source, the sensing layer turns three complementary signals (MMD on model embeddings, a predictive-entropy drift score, and a streaming ECE proxy when delayed labels arrive) into a Markov belief",
+   "verifier": "supported",
+   "verifier_reason": "Signals are turned into a Markov belief.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Drift2Act",
+   "relation": "uses",
+   "target": "active sampling rule",
+   "quote": "In the Drift2Act source, the controller turns that diagnosis into an active sampling rule",
+   "verifier": "supported",
+   "verifier_reason": "Controller turns diagnosis into an active sampling rule.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "certified controller",
+   "relation": "evaluated_on",
+   "target": "WILDS Camelyon17",
+   "quote": "Across WILDS Camelyon17, DomainNet, and a controlled synthetic drift stream, the certified controller reaches near-zero safety violations at moderate cost",
+   "verifier": "supported",
+   "verifier_reason": "Controller evaluated across WILDS Camelyon17."
+  },
+  {
+   "source": "certified controller",
+   "relation": "evaluated_on",
+   "target": "DomainNet",
+   "quote": "Across WILDS Camelyon17, DomainNet, and a controlled synthetic drift stream, the certified controller reaches near-zero safety violations at moderate cost",
+   "verifier": "supported",
+   "verifier_reason": "Controller evaluated across DomainNet."
+  },
+  {
+   "source": "certified controller",
+   "relation": "evaluated_on",
+   "target": "controlled synthetic drift stream",
+   "quote": "Across WILDS Camelyon17, DomainNet, and a controlled synthetic drift stream, the certified controller reaches near-zero safety violations at moderate cost",
+   "verifier": "supported",
+   "verifier_reason": "Controller evaluated on synthetic drift stream."
+  },
+  {
+   "source": "certified controller",
+   "relation": "improves_on",
+   "target": "alarm-only monitoring",
+   "quote": "the certified controller reaches near-zero safety violations at moderate cost, ahead of alarm-only monitoring",
+   "verifier": "supported",
+   "verifier_reason": "Controller is ahead of alarm-only monitoring."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 9
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Drift2Act",
+   "relation": "uses",
+   "target": "MMD",
+   "quote": "In the Drift2Act source, the sensing layer turns three complementary signals (MMD on model embeddings, a predictive-entropy drift score, and a streaming ECE proxy when delayed labels arrive) into a Markov belief",
+   "verifier": "supported",
+   "verifier_reason": "Sensing layer turns MMD on embeddings into a belief.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "certificate",
+   "relation": "uses",
+   "target": "empirical risk",
+   "quote": "The certificate then requests labels for a uniform random subset of the recent window, computes the empirical risk on the queried points, and adds an anytime-valid radius around that estimate, yielding a bound U_t(delta).",
+   "verifier": "supported",
+   "verifier_reason": "Certificate computes empirical risk on queried points.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "certificate",
+   "relation": "uses",
+   "target": "bound U_t(delta)",
+   "quote": "The certificate then requests labels for a uniform random subset of the recent window, computes the empirical risk on the queried points, and adds an anytime-valid radius around that estimate, yielding a bound U_t(delta).",
+   "verifier": "co_mention",
+   "verifier_reason": "Certificate yields bound U_t(delta), not uses it."
+  }
+ ]
+}

@@ -1,0 +1,172 @@
+{
+ "note": "notes-on-drift-to-action-controllers-budgeted-interventions-with-online-risk-certificates",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "9aef2113b6e0d1e9",
+ "extracted_at": "2027-01-02T08:10:41-05:00",
+ "prompt_tokens": 1917,
+ "completion_tokens": 5064,
+ "reasoning_tokens": 3304,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 83.4,
+ "completion_tokens_all": 5064,
+ "entities": [
+  {
+   "name": "Drift2Act",
+   "type": "Method",
+   "quote": "Drift2Act occupies the low-violation region of the safety-cost frontier"
+  },
+  {
+   "name": "sensing layer",
+   "type": "Method",
+   "quote": "A sensing layer maps unlabeled monitoring signals (MMD on embeddings, predictive-entropy drift, streaming ECE under delayed labels) into a belief over four drift types"
+  },
+  {
+   "name": "MMD",
+   "type": "Metric",
+   "quote": "A sensing layer maps unlabeled monitoring signals (MMD on embeddings, predictive-entropy drift, streaming ECE under delayed labels) into a belief over four drift types"
+  },
+  {
+   "name": "predictive-entropy drift",
+   "type": "Metric",
+   "quote": "A sensing layer maps unlabeled monitoring signals (MMD on embeddings, predictive-entropy drift, streaming ECE under delayed labels) into a belief over four drift types"
+  },
+  {
+   "name": "streaming ECE",
+   "type": "Metric",
+   "quote": "A sensing layer maps unlabeled monitoring signals (MMD on embeddings, predictive-entropy drift, streaming ECE under delayed labels) into a belief over four drift types"
+  },
+  {
+   "name": "WILDS Camelyon17",
+   "type": "Dataset",
+   "quote": "Across WILDS Camelyon17, DomainNet, and SyntheticDrift-CIFAR, Drift2Act occupies the low-violation region of the safety-cost frontier"
+  },
+  {
+   "name": "DomainNet",
+   "type": "Dataset",
+   "quote": "Across WILDS Camelyon17, DomainNet, and SyntheticDrift-CIFAR, Drift2Act occupies the low-violation region of the safety-cost frontier"
+  },
+  {
+   "name": "SyntheticDrift-CIFAR",
+   "type": "Dataset",
+   "quote": "Across WILDS Camelyon17, DomainNet, and SyntheticDrift-CIFAR, Drift2Act occupies the low-violation region of the safety-cost frontier"
+  },
+  {
+   "name": "alarm-only",
+   "type": "Method",
+   "quote": "Drift2Act occupies the low-violation region of the safety-cost frontier, recovering rapidly after drift events and outperforming alarm-only, adapt-always, schedule-based retraining, selective-prediction-only, and no-certificate ablation baselines"
+  },
+  {
+   "name": "adapt-always",
+   "type": "Method",
+   "quote": "Drift2Act occupies the low-violation region of the safety-cost frontier, recovering rapidly after drift events and outperforming alarm-only, adapt-always, schedule-based retraining, selective-prediction-only, and no-certificate ablation baselines"
+  },
+  {
+   "name": "schedule-based retraining",
+   "type": "Method",
+   "quote": "Drift2Act occupies the low-violation region of the safety-cost frontier, recovering rapidly after drift events and outperforming alarm-only, adapt-always, schedule-based retraining, selective-prediction-only, and no-certificate ablation baselines"
+  },
+  {
+   "name": "selective-prediction-only",
+   "type": "Method",
+   "quote": "Drift2Act occupies the low-violation region of the safety-cost frontier, recovering rapidly after drift events and outperforming alarm-only, adapt-always, schedule-based retraining, selective-prediction-only, and no-certificate ablation baselines"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Drift2Act",
+   "relation": "evaluated_on",
+   "target": "WILDS Camelyon17",
+   "quote": "Across WILDS Camelyon17, DomainNet, and SyntheticDrift-CIFAR, Drift2Act occupies the low-violation region of the safety-cost frontier",
+   "verifier": "supported",
+   "verifier_reason": "Drift2Act is described across WILDS Camelyon17 and other datasets."
+  },
+  {
+   "source": "Drift2Act",
+   "relation": "evaluated_on",
+   "target": "DomainNet",
+   "quote": "Across WILDS Camelyon17, DomainNet, and SyntheticDrift-CIFAR, Drift2Act occupies the low-violation region of the safety-cost frontier",
+   "verifier": "supported",
+   "verifier_reason": "Drift2Act is described across DomainNet and other datasets."
+  },
+  {
+   "source": "Drift2Act",
+   "relation": "evaluated_on",
+   "target": "SyntheticDrift-CIFAR",
+   "quote": "Across WILDS Camelyon17, DomainNet, and SyntheticDrift-CIFAR, Drift2Act occupies the low-violation region of the safety-cost frontier",
+   "verifier": "supported",
+   "verifier_reason": "Drift2Act is described across SyntheticDrift-CIFAR and other datasets."
+  },
+  {
+   "source": "Drift2Act",
+   "relation": "contrasts_with",
+   "target": "alarm-only",
+   "quote": "Drift2Act occupies the low-violation region of the safety-cost frontier, recovering rapidly after drift events and outperforming alarm-only, adapt-always, schedule-based retraining, selective-prediction-only, and no-certificate ablation baselines",
+   "verifier": "supported",
+   "verifier_reason": "Drift2Act is set against alarm-only by outperforming it."
+  },
+  {
+   "source": "Drift2Act",
+   "relation": "contrasts_with",
+   "target": "adapt-always",
+   "quote": "Drift2Act occupies the low-violation region of the safety-cost frontier, recovering rapidly after drift events and outperforming alarm-only, adapt-always, schedule-based retraining, selective-prediction-only, and no-certificate ablation baselines",
+   "verifier": "supported",
+   "verifier_reason": "Drift2Act is set against adapt-always by outperforming it."
+  },
+  {
+   "source": "Drift2Act",
+   "relation": "contrasts_with",
+   "target": "schedule-based retraining",
+   "quote": "Drift2Act occupies the low-violation region of the safety-cost frontier, recovering rapidly after drift events and outperforming alarm-only, adapt-always, schedule-based retraining, selective-prediction-only, and no-certificate ablation baselines",
+   "verifier": "supported",
+   "verifier_reason": "Drift2Act is set against schedule-based retraining by outperforming it."
+  },
+  {
+   "source": "Drift2Act",
+   "relation": "contrasts_with",
+   "target": "selective-prediction-only",
+   "quote": "Drift2Act occupies the low-violation region of the safety-cost frontier, recovering rapidly after drift events and outperforming alarm-only, adapt-always, schedule-based retraining, selective-prediction-only, and no-certificate ablation baselines",
+   "verifier": "supported",
+   "verifier_reason": "Drift2Act is set against selective-prediction-only by outperforming it."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 10
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "sensing layer",
+   "relation": "uses",
+   "target": "MMD",
+   "quote": "A sensing layer maps unlabeled monitoring signals (MMD on embeddings, predictive-entropy drift, streaming ECE under delayed labels) into a belief over four drift types",
+   "verifier": "supported",
+   "verifier_reason": "Sensing layer maps MMD on embeddings as a monitoring signal.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "sensing layer",
+   "relation": "uses",
+   "target": "predictive-entropy drift",
+   "quote": "A sensing layer maps unlabeled monitoring signals (MMD on embeddings, predictive-entropy drift, streaming ECE under delayed labels) into a belief over four drift types",
+   "verifier": "supported",
+   "verifier_reason": "Predictive-entropy drift is listed as a signal mapped by the sensing layer.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "sensing layer",
+   "relation": "uses",
+   "target": "streaming ECE",
+   "quote": "A sensing layer maps unlabeled monitoring signals (MMD on embeddings, predictive-entropy drift, streaming ECE under delayed labels) into a belief over four drift types",
+   "verifier": "supported",
+   "verifier_reason": "Streaming ECE under delayed labels is listed as a mapped monitoring signal.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "note": "an-anytime-valid-risk-certificate-gates-operation-while-labels-lag",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1300,
+ "completion_tokens": 887,
+ "reasoning_tokens": 569,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.2,
+ "completion_tokens_all": 887,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Drift2Act",
+   "relation": "uses",
+   "target": "MMD",
+   "verdict": "supported",
+   "reason": "Sensing layer turns MMD on embeddings into a belief."
+  },
+  {
+   "id": 1,
+   "source": "Drift2Act",
+   "relation": "uses",
+   "target": "Markov belief",
+   "verdict": "supported",
+   "reason": "Signals are turned into a Markov belief."
+  },
+  {
+   "id": 2,
+   "source": "Drift2Act",
+   "relation": "uses",
+   "target": "active sampling rule",
+   "verdict": "supported",
+   "reason": "Controller turns diagnosis into an active sampling rule."
+  },
+  {
+   "id": 3,
+   "source": "certificate",
+   "relation": "uses",
+   "target": "empirical risk",
+   "verdict": "supported",
+   "reason": "Certificate computes empirical risk on queried points."
+  },
+  {
+   "id": 4,
+   "source": "certificate",
+   "relation": "uses",
+   "target": "bound U_t(delta)",
+   "verdict": "co_mention",
+   "reason": "Certificate yields bound U_t(delta), not uses it."
+  },
+  {
+   "id": 5,
+   "source": "certified controller",
+   "relation": "evaluated_on",
+   "target": "WILDS Camelyon17",
+   "verdict": "supported",
+   "reason": "Controller evaluated across WILDS Camelyon17."
+  },
+  {
+   "id": 6,
+   "source": "certified controller",
+   "relation": "evaluated_on",
+   "target": "DomainNet",
+   "verdict": "supported",
+   "reason": "Controller evaluated across DomainNet."
+  },
+  {
+   "id": 7,
+   "source": "certified controller",
+   "relation": "evaluated_on",
+   "target": "controlled synthetic drift stream",
+   "verdict": "supported",
+   "reason": "Controller evaluated on synthetic drift stream."
+  },
+  {
+   "id": 8,
+   "source": "certified controller",
+   "relation": "improves_on",
+   "target": "alarm-only monitoring",
+   "verdict": "supported",
+   "reason": "Controller is ahead of alarm-only monitoring."
+  }
+ ]
+}

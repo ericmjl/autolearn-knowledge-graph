@@ -74170,6 +74170,114 @@
    "type": "Paper",
    "aliases": [],
    "status": "auto"
+  },
+  "drift2act": {
+   "name": "Drift2Act",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "markov-belief": {
+   "name": "Markov belief",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "empirical-risk": {
+   "name": "empirical risk",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bound-u_t": {
+   "name": "bound U_t(delta)",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "active-sampling-rule": {
+   "name": "active sampling rule",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "wilds-camelyon17": {
+   "name": "WILDS Camelyon17",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "domainnet": {
+   "name": "DomainNet",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "controlled-synthetic-drift-stream": {
+   "name": "controlled synthetic drift stream",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "certified-controller": {
+   "name": "certified controller",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "alarm-only-monitoring": {
+   "name": "alarm-only monitoring",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sensing-layer": {
+   "name": "sensing layer",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "predictive-entropy-drift": {
+   "name": "predictive-entropy drift",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "streaming-ece": {
+   "name": "streaming ECE",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "syntheticdrift-cifar": {
+   "name": "SyntheticDrift-CIFAR",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "alarm-only": {
+   "name": "alarm-only",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "adapt-always": {
+   "name": "adapt-always",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "schedule-based-retraining": {
+   "name": "schedule-based retraining",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "selective-prediction-only": {
+   "name": "selective-prediction-only",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -116415,6 +116523,56 @@
    "string": 0.968,
    "cosine": 0.896,
    "note": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "bound U_t(delta)",
+   "b": "bound d",
+   "b_id": "bound-d",
+   "string": 0.75,
+   "cosine": 0.83,
+   "note": "an-anytime-valid-risk-certificate-gates-operation-while-labels-lag",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "active sampling rule",
+   "b": "Sampling rules",
+   "b_id": "sampling-rules",
+   "string": 0.788,
+   "cosine": 0.846,
+   "note": "an-anytime-valid-risk-certificate-gates-operation-while-labels-lag",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "alarm-only monitoring",
+   "b": "action-only monitoring",
+   "b_id": "action-only-monitoring",
+   "string": 0.791,
+   "cosine": 0.851,
+   "note": "an-anytime-valid-risk-certificate-gates-operation-while-labels-lag",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "sensing layer",
+   "b": "serving layer",
+   "b_id": "serving-layer",
+   "string": 0.846,
+   "cosine": 0.747,
+   "note": "notes-on-drift-to-action-controllers-budgeted-interventions-with-online-risk-certificates",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "alarm-only",
+   "b": "LLM-only",
+   "b_id": "llm-only",
+   "string": 0.778,
+   "cosine": 0.705,
+   "note": "notes-on-drift-to-action-controllers-budgeted-interventions-with-online-risk-certificates",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

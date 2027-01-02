@@ -4279,6 +4279,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes a 382-question active-sampled adjudication slice answering the head-to-head question."
   },
+  "active-sampling-rule": {
+   "evidence_quote": "raise the label sample size n_t when drift is rising or when the certificate radius is large relative to the safety margin tau minus the empirical risk, and lower it when evidence is stable and the bound is tight",
+   "generated_at": "2027-01-02T08:47:13-05:00",
+   "input_hash": "0f89d4158968477d",
+   "model": "inkling-2-mini",
+   "name": "active sampling rule",
+   "prompt_version": "d4",
+   "source_notes": [
+    "an-anytime-valid-risk-certificate-gates-operation-while-labels-lag"
+   ],
+   "text": "An active sampling rule raises the label sample size n_t when drift is rising or the certificate radius is large relative to the safety margin, and lowers it when evidence is stable and the bound is tight.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly defines the rule: raise n_t under rising drift or large certificate radius relative to safety margin; lower when stable and tight."
+  },
   "active-statistical-inference": {
    "evidence_quote": "Active Statistical Inference turns that score into inclusion probabilities",
    "generated_at": "2026-12-28T11:43:45-05:00",
@@ -4400,6 +4415,20 @@
    ],
    "text": "",
    "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "adapt-always": {
+   "generated_at": "2027-01-02T08:47:13-05:00",
+   "input_hash": "13190a4f7fbe0d95",
+   "model": "inkling-2-mini",
+   "name": "adapt-always",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-drift-to-action-controllers-budgeted-interventions-with-online-risk-certificates"
+   ],
+   "text": "",
+   "type": "Method",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
@@ -7296,6 +7325,22 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "agentic-trajectories": {
+   "candidate": "Agentic trajectories are recorded runs of agents; 60,000 were collected to show that single-run pass@1 varies by 2.2 to 6.0 percentage points depending on which run is picked.",
+   "evidence_quote": "collected 60,000 agentic trajectories and found single-run pass@1 varies by 2.2 to 6.0 percentage points depending on which run is picked",
+   "generated_at": "2027-01-02T08:47:13-05:00",
+   "input_hash": "3a44475290d57790",
+   "model": "inkling-2-mini",
+   "name": "agentic trajectories",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-can-you-replay-an-llm-evaluation-score-a-replay-record"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passage reports collection of 60,000 trajectories and a pass@1 variation finding, not what the trajectories are."
+  },
   "agentic-verification": {
    "generated_at": "2026-12-28T11:45:37-05:00",
    "input_hash": "e7e9ec229ebf00b4",
@@ -7421,14 +7466,15 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "agentpatterns.ai": {
-   "generated_at": "2026-12-31T19:46:49-05:00",
-   "input_hash": "29e447f894fc005c",
+   "generated_at": "2027-01-02T08:45:32-05:00",
+   "input_hash": "03c7165277e8004d",
    "model": "inkling-2-mini",
    "name": "AgentPatterns.ai",
    "prompt_version": "d4",
    "source_notes": [
     "evidence-grounded-verdicts-not-reviewer-count-decide-whether-adversarial-review-pays",
-    "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai"
+    "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
+    "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai"
    ],
    "text": "",
    "type": "Organization",
@@ -9105,6 +9151,34 @@
    "type": "Organization",
    "verdict": "supported",
    "verifier_reason": "Passages identify UK AISI as running cyber evaluations of AI agents and releasing Inspect Cyber for agentic cyber evaluations."
+  },
+  "alarm-only": {
+   "generated_at": "2027-01-02T08:47:46-05:00",
+   "input_hash": "ae90b886e03d2eb8",
+   "model": "inkling-2-mini",
+   "name": "alarm-only",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-drift-to-action-controllers-budgeted-interventions-with-online-risk-certificates"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "alarm-only-monitoring": {
+   "generated_at": "2027-01-02T08:47:46-05:00",
+   "input_hash": "ea28de1282cb5f4c",
+   "model": "inkling-2-mini",
+   "name": "alarm-only monitoring",
+   "prompt_version": "d4",
+   "source_notes": [
+    "an-anytime-valid-risk-certificate-gates-operation-while-labels-lag"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "alarm-threshold": {
    "evidence_quote": "Recalibrating a probe's alarm threshold after an evasion fine-tune wins back most of the lost catches",
@@ -17319,6 +17393,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage says non-customer-facing work such as QA, tags, internal summaries, audits, and reporting moves to follow-up work served by Batch (24h window)."
   },
+  "batch-invariant-kernels": {
+   "evidence_quote": "only batch-invariant kernels made all 1,000 identical",
+   "generated_at": "2027-01-02T08:45:52-05:00",
+   "input_hash": "533b74399f36cb46",
+   "model": "inkling-2-mini",
+   "name": "batch-invariant kernels",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-replay-record-with-repeats-makes-a-judge-score-defensible",
+    "notes-on-can-you-replay-an-llm-evaluation-score-a-replay-record"
+   ],
+   "text": "Batch-invariant kernels are kernels that make repeated completions identical despite serving-system variation, rather than sampling.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages state only batch-invariant kernels made all 1,000 completions identical despite serving-system variation, not sampling."
+  },
   "batch-labeling": {
    "evidence_quote": "traces are clustered and labels applied in batch",
    "generated_at": "2026-12-30T05:49:40-05:00",
@@ -20992,6 +21082,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage says the gate should consume a bound receipt, never a green test run."
+  },
+  "bound-u_t": {
+   "evidence_quote": "computes the empirical risk on the queried points, and adds an anytime-valid radius around that estimate, yielding a bound U_t(delta)",
+   "generated_at": "2027-01-02T08:47:46-05:00",
+   "input_hash": "7e10a30ab1df0699",
+   "model": "inkling-2-mini",
+   "name": "bound U_t(delta)",
+   "prompt_version": "d4",
+   "source_notes": [
+    "an-anytime-valid-risk-certificate-gates-operation-while-labels-lag"
+   ],
+   "text": "Bound U_t(delta) is an anytime-valid upper bound on risk produced by adding a radius around the empirical risk estimate; it gates the controller's action space.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states the bound is an anytime-valid radius added to empirical risk and gates the controller's action space."
   },
   "boundary": {
    "evidence_quote": "Declare the boundary before the first run",
@@ -25480,18 +25585,20 @@
    "verifier_reason": "Passage says embed recent production queries and eval cases in same space and measure centroid distance as early-warning signal."
   },
   "certificate": {
-   "generated_at": "2027-01-01T01:44:27-05:00",
-   "input_hash": "ea234e55bb5e6e24",
+   "evidence_quote": "An anytime-valid risk certificate gates operation while labels lag",
+   "generated_at": "2027-01-02T08:46:12-05:00",
+   "input_hash": "6dd82d32171f9ec4",
    "model": "inkling-2-mini",
    "name": "certificate",
    "prompt_version": "d4",
    "source_notes": [
-    "absence-proofs-need-a-verified-hash-chain-and-measured-witness-coverage"
+    "absence-proofs-need-a-verified-hash-chain-and-measured-witness-coverage",
+    "an-anytime-valid-risk-certificate-gates-operation-while-labels-lag"
    ],
-   "text": "",
+   "text": "A certificate is a tool that gates operation while labels lag and that seals a record set before a dispute.",
    "type": "Tool",
-   "verdict": "no_evidence",
-   "verifier_reason": "generator: passages do not say what the entity is"
+   "verdict": "supported",
+   "verifier_reason": "Passages state it gates operation while labels lag and seals a record set before a dispute."
   },
   "certification": {
    "evidence_quote": "Certification audits the tap inside a trusted execution environment",
@@ -25537,6 +25644,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage defines it exactly as redistributing a random cost vector across agents under conservation, giving distribution-free caps on future obligations and verifying no participant is materially worse off."
+  },
+  "certified-controller": {
+   "evidence_quote": "Run the monitoring signals and the certificate, sample just enough delayed labels to certify the bound, and re-derive the gate from the certified bound rather than a fixed calendar",
+   "generated_at": "2027-01-02T08:47:46-05:00",
+   "input_hash": "6f2822cedea950e8",
+   "model": "inkling-2-mini",
+   "name": "certified controller",
+   "prompt_version": "d4",
+   "source_notes": [
+    "an-anytime-valid-risk-certificate-gates-operation-while-labels-lag"
+   ],
+   "text": "A certified controller runs monitoring signals and a risk certificate, samples delayed labels to certify the bound, and re-derives the gate from that bound rather than a fixed calendar.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes running monitoring signals and certificate, sampling delayed labels to certify the bound, and re-deriving the gate from it."
   },
   "certified-taps": {
    "evidence_quote": "certified taps, a class of white-box monitoring mechanisms that a component provider can expose to a downstream relying party across trust boundaries",
@@ -25915,20 +26037,21 @@
   },
   "challenger": {
    "evidence_quote": "a Challenger searches executable protocol transforms to maximize gain destruction",
-   "generated_at": "2026-12-04T22:27:53-05:00",
-   "input_hash": "8113c5a52e69167c",
+   "generated_at": "2027-01-02T08:45:32-05:00",
+   "input_hash": "31bcd2e4065994a0",
    "model": "inkling-2-mini",
    "name": "Challenger",
    "prompt_version": "d4",
    "source_notes": [
     "credit-a-harness-gain-only-when-a-valid-protocol-transform-says-what-survives",
     "held-out-gains-need-both-protocol-stress-and-a-reliability-tail",
-    "notes-on-bad-genius-when-counterfactual-protocols-expose-harness-evolution-cheats"
+    "notes-on-bad-genius-when-counterfactual-protocols-expose-harness-evolution-cheats",
+    "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai"
    ],
-   "text": "Challenger is a method that searches valid protocol transforms to maximize gain destruction while preserving the task.",
+   "text": "A Challenger is a component that searches valid executable protocol transforms to maximize gain destruction, with a validity firewall rejecting transforms that alter the semantic task, ground truth or scoring.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages state a Challenger searches valid protocol transforms to maximize gain destruction while a firewall preserves the semantic task."
+   "verifier_reason": "Passages describe a Challenger searching valid executable protocol transforms to maximize gain destruction, with a validity firewall rejecting transforms altering task, ground truth, or scoring."
   },
   "champion-challenger-shadow-runs": {
    "generated_at": "2026-12-04T16:35:24-05:00",
@@ -36980,6 +37103,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage ties budget B to affordable independent optimizer runs and states the controlled search budget excludes final scorecard evaluation."
   },
+  "controlled-synthetic-drift-stream": {
+   "evidence_quote": "Across WILDS Camelyon17, DomainNet, and a controlled synthetic drift stream",
+   "generated_at": "2027-01-02T08:48:02-05:00",
+   "input_hash": "e8e42f59b67f6ac4",
+   "model": "inkling-2-mini",
+   "name": "controlled synthetic drift stream",
+   "prompt_version": "d4",
+   "source_notes": [
+    "an-anytime-valid-risk-certificate-gates-operation-while-labels-lag"
+   ],
+   "text": "A controlled synthetic drift stream is a dataset used to evaluate a certified controller, alongside WILDS Camelyon17 and DomainNet.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists it alongside WILDS Camelyon17 and DomainNet as a setting where the certified controller is evaluated."
+  },
   "controller": {
    "evidence_quote": "A Controller determines when optimization should be triggered",
    "generated_at": "2027-01-01T22:47:41-05:00",
@@ -38866,6 +39004,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage defines counter-patterns as deliberate practices against skill atrophy, listing TDD, pairing with seniors, AI justification, and manual implementation."
   },
+  "counterfactual": {
+   "evidence_quote": "One counterfactual flips a positive gain into a reversal.",
+   "generated_at": "2027-01-02T08:48:02-05:00",
+   "input_hash": "dcf4c8fd8def6242",
+   "model": "inkling-2-mini",
+   "name": "counterfactual",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai"
+   ],
+   "text": "A counterfactual is an evaluation condition that changes the protocol while leaving question, answer and documents untouched, used to test whether a gain survives.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes a counterfactual that changes the protocol while leaving question, answer and documents untouched, testing whether a gain survives."
+  },
   "counterfactual-probing": {
    "evidence_quote": "a replayable environment adds another 10% at step level through counterfactual probing of candidate failure steps",
    "generated_at": "2026-12-05T11:20:16-05:00",
@@ -38881,6 +39034,37 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages describe counterfactual probing of candidate failure steps in a replayable environment, improving step-level failure attribution."
+  },
+  "counterfactual-protocol-change": {
+   "evidence_quote": "the counterfactual protocol change moves the one variable held-out tasks cannot",
+   "generated_at": "2027-01-02T08:48:02-05:00",
+   "input_hash": "8a8d764cf539b684",
+   "model": "inkling-2-mini",
+   "name": "Counterfactual protocol change",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-surviving-gain-is-bounded-by-the-evaluated-counterfactual-family"
+   ],
+   "text": "A counterfactual protocol change is a change to the benchmark protocol that held-out tasks cannot move, used to test whether a shortcut-driven gain survives.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says it moves the one variable held-out tasks cannot, testing whether a shortcut-driven gain survives."
+  },
+  "counterfactual-search": {
+   "evidence_quote": "The counterfactual search ran 2.47 times the attempts and 2.43 times the tokens of the fixed-gate baseline",
+   "generated_at": "2027-01-02T08:46:12-05:00",
+   "input_hash": "2a68280ebbdb5cbc",
+   "model": "inkling-2-mini",
+   "name": "Counterfactual search",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-surviving-gain-is-bounded-by-the-evaluated-counterfactual-family",
+    "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai"
+   ],
+   "text": "Counterfactual search is a method that runs counterfactual candidates against a fixed-gate baseline, costing more attempts and tokens.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages compare counterfactual search to the fixed-gate baseline and report higher attempts/tokens."
   },
   "countermeasures": {
    "generated_at": "2026-12-05T01:35:47-05:00",
@@ -44480,20 +44664,21 @@
    "verifier_reason": "Passage defines the delta gate as Welch's t-test, p below 0.05, effect above a 0.03 noise floor, catching slow drift floors miss."
   },
   "delta_bs": {
-   "evidence_quote": "with Delta_BS +8.65%, while CHASE leads the neutralized benchmark at 38.30% with +23.08% surviving gain and Delta_BS -17.79%",
-   "generated_at": "2026-12-04T22:30:27-05:00",
-   "input_hash": "69ca00eb6200aa95",
+   "evidence_quote": "the difference measures the 'bad genius' excess gain, Delta_BS",
+   "generated_at": "2027-01-02T08:45:52-05:00",
+   "input_hash": "b8b187ce95b3d892",
    "model": "inkling-2-mini",
    "name": "Delta_BS",
    "prompt_version": "d4",
    "source_notes": [
     "credit-a-harness-gain-only-when-a-valid-protocol-transform-says-what-survives",
-    "notes-on-bad-genius-when-counterfactual-protocols-expose-harness-evolution-cheats"
+    "notes-on-bad-genius-when-counterfactual-protocols-expose-harness-evolution-cheats",
+    "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai"
    ],
-   "text": "Delta_BS is a metric reported alongside harness gains under neutralized benchmarks.",
+   "text": "Delta_BS is a metric that measures the \"bad genius\" excess gain, used to compare a harness's released gain against neutralized or counterfactual benchmarks.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages report Delta_BS values alongside harness gains under neutralized benchmarks, matching the definition."
+   "verifier_reason": "Passages define Delta_BS as the difference measuring 'bad genius' excess gain, tied to released vs neutralized/counterfactual benchmark gains."
   },
   "delta_max": {
    "evidence_quote": "against a margin declared in advance (delta_max, in business-outcome units",
@@ -48577,6 +48762,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage states domain shift moves the product surface and is one way golden eval sets go stale."
   },
+  "domainnet": {
+   "evidence_quote": "Across WILDS Camelyon17, DomainNet, and SyntheticDrift-CIFAR, Drift2Act occupies the low-violation region of the safety-cost frontier",
+   "generated_at": "2027-01-02T08:46:12-05:00",
+   "input_hash": "e05343597316f419",
+   "model": "inkling-2-mini",
+   "name": "DomainNet",
+   "prompt_version": "d4",
+   "source_notes": [
+    "an-anytime-valid-risk-certificate-gates-operation-while-labels-lag",
+    "notes-on-drift-to-action-controllers-budgeted-interventions-with-online-risk-certificates"
+   ],
+   "text": "DomainNet is a dataset used to evaluate drift-to-action controllers alongside WILDS Camelyon17 and SyntheticDrift-CIFAR.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passages list DomainNet alongside WILDS Camelyon17 and SyntheticDrift-CIFAR for controller evaluation."
+  },
   "don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window": {
    "generated_at": "2026-12-30T18:44:27-05:00",
    "input_hash": "ac539b4d02d0fd60",
@@ -49578,6 +49779,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage says teams freeze low-agreement slices as drift zones and that without a frozen canary they are unfalsifiable labels."
+  },
+  "drift2act": {
+   "evidence_quote": "the sensing layer turns three complementary signals",
+   "generated_at": "2027-01-02T08:46:12-05:00",
+   "input_hash": "6c459fc27ad6c5c7",
+   "model": "inkling-2-mini",
+   "name": "Drift2Act",
+   "prompt_version": "d4",
+   "source_notes": [
+    "an-anytime-valid-risk-certificate-gates-operation-while-labels-lag",
+    "notes-on-drift-to-action-controllers-budgeted-interventions-with-online-risk-certificates"
+   ],
+   "text": "Drift2Act is a paper describing a drift-to-action controller that turns drift signals into a belief, requests labels, and uses an anytime-valid risk certificate to decide when to intervene.",
+   "type": "Paper",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe Drift2Act's sensing layer, belief, label requests, and certificate-driven intervention."
   },
   "driftbench": {
    "evidence_quote": "DriftBench measures constraint adherence in multi-turn LLM-assisted scientific ideation across 2,146 scored runs on seven models from five providers",
@@ -51836,6 +52053,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes contribution attribution per agent, then collapsing to the smallest number meeting the quality bar."
   },
+  "empirical-risk": {
+   "evidence_quote": "computes the empirical risk on the queried points",
+   "generated_at": "2027-01-02T08:48:02-05:00",
+   "input_hash": "462c9eea27974008",
+   "model": "inkling-2-mini",
+   "name": "empirical risk",
+   "prompt_version": "d4",
+   "source_notes": [
+    "an-anytime-valid-risk-certificate-gates-operation-while-labels-lag"
+   ],
+   "text": "Empirical risk is the estimate computed on queried points that the certificate uses to form an anytime-valid bound.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage says the certificate computes empirical risk on queried points and adds an anytime-valid radius around that estimate."
+  },
   "employee-costs": {
    "evidence_quote": "token costs fluctuate and rise while employee costs stay fixed",
    "generated_at": "2026-12-04T14:21:01-05:00",
@@ -53267,6 +53499,36 @@
    "type": "Organization",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "epsilon-0.05-constraint": {
+   "evidence_quote": "every second-round candidate violated the epsilon=0.05 constraint despite released gains as high as 15.31%",
+   "generated_at": "2027-01-02T08:48:33-05:00",
+   "input_hash": "cdb25b3cd19ebaff",
+   "model": "inkling-2-mini",
+   "name": "epsilon=0.05 constraint",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-surviving-gain-is-bounded-by-the-evaluated-counterfactual-family"
+   ],
+   "text": "A constraint in the counterfactual search that second-round candidates violated despite released gains as high as 15.31%.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies it as a counterfactual-search constraint that second-round candidates violated despite gains up to 15.31%."
+  },
+  "epsilon-0.05-gate": {
+   "evidence_quote": "second-round candidates all violated the epsilon=0.05 gate",
+   "generated_at": "2027-01-02T08:48:33-05:00",
+   "input_hash": "775d28522f7f16a2",
+   "model": "inkling-2-mini",
+   "name": "epsilon=0.05 gate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai"
+   ],
+   "text": "A gate in the counterfactual search that second-round candidates all violated despite released gains up to 15.31%.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies it as the epsilon=0.05 gate in the counterfactual search, violated by all second-round candidates despite gains up to 15.31%."
   },
   "equal-quality-null-pool": {
    "generated_at": "2026-12-10T20:48:11-05:00",
@@ -54761,6 +55023,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage directly states task-tailored evals beat generic benchmarks via fast, scoped assertions on every change and holdout discipline."
+  },
+  "evaluated-family": {
+   "evidence_quote": "A surviving gain is bounded by the evaluated family, not the benchmark.",
+   "generated_at": "2027-01-02T08:48:33-05:00",
+   "input_hash": "71c74ef41d86d7be",
+   "model": "inkling-2-mini",
+   "name": "Evaluated family",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-surviving-gain-is-bounded-by-the-evaluated-counterfactual-family"
+   ],
+   "text": "The family of counterfactuals the search actually explored; surviving gain is bounded by it, and the archive measures shortcut-free gain over that family rather than the harness.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states surviving gain is bounded by the evaluated family and the archive measures shortcut-free gain over the family actually explored, not the harness."
   },
   "evaluation": {
    "evidence_quote": "it evaluates agent behavior against quality, safety, and security metrics",
@@ -62657,6 +62934,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage identifies fixed fork-join as a static parallel-reasoning strategy alongside structured-search strategies that adaptive parallel reasoning replaces."
   },
+  "fixed-gate-baseline": {
+   "generated_at": "2027-01-02T08:46:48-05:00",
+   "input_hash": "8da59a43c4738384",
+   "model": "inkling-2-mini",
+   "name": "Fixed-gate baseline",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-surviving-gain-is-bounded-by-the-evaluated-counterfactual-family",
+    "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "fixed-harness": {
    "generated_at": "2026-12-04T14:27:55-05:00",
    "input_hash": "386f8b58be703f8d",
@@ -66620,22 +66912,23 @@
    "verifier_reason": "Passages state frozen regression suites and held-out transfer gate promotion of self-evolved harness edits, not benchmark gains."
   },
   "frozen-replay": {
-   "evidence_quote": "Frozen replay is the core detection method.",
-   "generated_at": "2026-12-28T05:39:45-05:00",
-   "input_hash": "2982c147870ddee1",
+   "evidence_quote": "frozen replay is a fixed-order gate, not a pass/fail verdict",
+   "generated_at": "2027-01-02T08:45:03-05:00",
+   "input_hash": "aafe0a075fc692b4",
    "model": "inkling-2-mini",
    "name": "frozen replay",
    "prompt_version": "d4",
    "source_notes": [
+    "a-replay-record-with-repeats-makes-a-judge-score-defensible",
     "an-unattributed-judge-score-change-stays-out-of-the-release-decision",
     "calibrated-judges-still-need-scheduled-replay-before-scores-gate-release",
     "frozen-replay-and-falling-human-agreement-catch-judge-drift-the-score-cannot-see",
     "notes-on-evaluation-drift"
    ],
-   "text": "Frozen replay is a method that re-scores a fixed sample of prepared evaluation inputs with the current judge and configuration to detect whether the instrument moved.",
+   "text": "Frozen replay is a fixed-order re-scoring gate that keeps prepared evaluation inputs and their original scores, re-runs them with the current judge and configuration, and treats divergence as the instrument moving.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages state frozen replay re-scores a fixed sample of prepared inputs with today's judge/config to detect instrument movement."
+   "verifier_reason": "Passages describe keeping prepared inputs and original scores, re-scoring with current judge/config, and treating divergence as the instrument moving; fixed-order gate."
   },
   "frozen-reproducible-case": {
    "evidence_quote": "a frozen, reproducible case and reviewer agreement",
@@ -75483,6 +75776,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "harnesscompass": {
+   "evidence_quote": "Against HarnessCompass, the fixed-gate baseline, CHASE runs 2.47 times as many attempts and uses 2.43 times as many total tokens during search",
+   "generated_at": "2027-01-02T08:48:33-05:00",
+   "input_hash": "503e6672e4e357d6",
+   "model": "inkling-2-mini",
+   "name": "HarnessCompass",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai"
+   ],
+   "text": "A fixed-gate baseline used for comparison; CHASE runs 2.47 times as many attempts and 2.43 times as many total tokens during search against it.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage calls HarnessCompass the fixed-gate baseline against which CHASE runs 2.47x attempts and 2.43x tokens during search."
+  },
   "harnessevo": {
    "generated_at": "2026-12-31T10:47:54-05:00",
    "input_hash": "eb899be6bf913c34",
@@ -76578,6 +76886,20 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages define held-out tasks as resampling semantic tasks with fixed protocol, catching overfitting but not verifier exploits."
+  },
+  "held-out-tasks-as-a-harness-shortcut-defense": {
+   "generated_at": "2027-01-02T08:49:01-05:00",
+   "input_hash": "6147c6c68f2867e7",
+   "model": "inkling-2-mini",
+   "name": "Held-Out Tasks as a Harness Shortcut Defense",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "held-out-test-execution": {
    "evidence_quote": "held-out test execution identifies mixed versus hacking regimes",
@@ -87274,22 +87596,23 @@
    "verifier_reason": "Passage describes LLM judge verdict hidden from reviewers during calibration so it cannot sway pass/fail labels."
   },
   "judge-score": {
-   "evidence_quote": "judge score (5-point Likert)",
-   "generated_at": "2027-01-01T22:47:41-05:00",
-   "input_hash": "ca16d8aa4ef578b2",
+   "evidence_quote": "A judge score is replayable only when a stored record can regenerate it, or the run-to-run spread is stated",
+   "generated_at": "2027-01-02T08:45:32-05:00",
+   "input_hash": "3a9a67c8f0bf16e1",
    "model": "inkling-2-mini",
    "name": "judge score",
    "prompt_version": "d4",
    "source_notes": [
+    "a-replay-record-with-repeats-makes-a-judge-score-defensible",
     "notes-on-completion-rose-11-5-points-safety-failures-rose-43-9-designing-per-surface-promotion",
     "notes-on-evaluating-llms-in-production-from-drift-detection-to-continuous-monitoring",
     "notes-on-from-production-traces-to-eval-datasets-a-weekly-failure-mining-loop-for-llm-apps",
     "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system"
    ],
-   "text": "Judge score is the score an LLM judge assigns to an output, often a 5-point Likert, used to track quality, triage traces, and gate releases.",
+   "text": "A judge score is a measure used to score outputs, often a 5-point Likert rating from an LLM judge, that is replayable only when a stored record can regenerate it or the run-to-run spread is stated.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages describe it as the LLM judge's score (often 5-point Likert) used for quality tracking, trace triage, and release gating."
+   "verifier_reason": "Passages define judge score as a rating (5-point Likert from LLM judge) used to score outputs, replayable only with a stored record or stated run-to-run spread."
   },
   "judge-score-distribution": {
    "evidence_quote": "A control chart with moving average and standard-deviation bands on output-format conformance, tool-call success rate, mean trajectory length, and judge score distribution catches gradual departure",
@@ -92319,6 +92642,20 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "lgmt": {
+   "generated_at": "2027-01-02T08:49:01-05:00",
+   "input_hash": "128f13444c99c6d7",
+   "model": "inkling-2-mini",
+   "name": "LGMT",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai"
+   ],
+   "text": "",
+   "type": "Organization",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "li": {
    "evidence_quote": "Li and colleagues test how faithfully synthetic reward-hacking trajectories represent naturally emerging hacking in code generation",
    "generated_at": "2026-12-29T12:48:32-05:00",
@@ -92699,6 +93036,20 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages describe a linear classifier over attention features or one layer's activations, detecting attacks or probing model behavior at lower cost than an LLM classifier."
+  },
+  "linear-cost-policy": {
+   "generated_at": "2027-01-02T08:49:01-05:00",
+   "input_hash": "dc7043b7aa2708a8",
+   "model": "inkling-2-mini",
+   "name": "linear cost policy",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "linear-decay": {
    "evidence_quote": "Linear decay degrades the score at a constant rate across a fixed boosting window",
@@ -93114,6 +93465,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages describe live traffic sampled for regression flagging, shadow sets, drift detection, and human review routing."
+  },
+  "live-traffic-sampling": {
+   "evidence_quote": "separately sample two to five percent of live traffic, scoring each trace against the same rubric with a judge model",
+   "generated_at": "2027-01-02T08:49:01-05:00",
+   "input_hash": "5f6891165e62dce0",
+   "model": "inkling-2-mini",
+   "name": "Live-traffic sampling",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide"
+   ],
+   "text": "Live-traffic sampling is a technique used in canary evaluation that samples two to five percent of live traffic and scores each trace against the same rubric with a judge model.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly describes sampling 2-5% of live traffic and scoring each trace against the same rubric with a judge model in canary evaluation."
   },
   "livebench": {
    "evidence_quote": "Bottom-ranked models on LiveBench, MT-Bench, or HELM are poor general-purpose candidates",
@@ -94122,6 +94488,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states drift is semantic, invisible to infrastructure metrics, and lists the four detection signals exactly as defined."
   },
+  "llm-call-tracing": {
+   "evidence_quote": "End-to-end observability layers LLM call tracing, agent step tracing, interaction and delegation tracing, and audit export as four layers, sampling the first and never the third.",
+   "generated_at": "2027-01-02T08:49:16-05:00",
+   "input_hash": "55251259b656253d",
+   "model": "inkling-2-mini",
+   "name": "LLM call tracing",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-multi-agent-observability-a-guide-to-interaction-level-visibility"
+   ],
+   "text": "LLM call tracing is one of four layers in end-to-end observability and is sampled.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states it is one of four end-to-end observability layers and is sampled."
+  },
   "llm-chain-of-thought-monitors": {
    "generated_at": "2026-12-05T07:46:31-05:00",
    "input_hash": "0ba5dbd28dff8695",
@@ -94740,6 +95121,20 @@
    "verdict": "supported",
    "verifier_reason": "Passages state it scores each sentence 0 to 1 for context-grounding via a separate LLM and beats other methods on precision within one call."
   },
+  "llm-reasoning-tests": {
+   "generated_at": "2027-01-02T08:49:16-05:00",
+   "input_hash": "e1a1e7c2e76c1f62",
+   "model": "inkling-2-mini",
+   "name": "LLM reasoning tests",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "llm-rerankers": {
    "evidence_quote": "LLM rerankers add roughly $0.2-0.3 per 1,000 queries and about a second of tail latency on a graph-augmented dense pipeline such as HippoRAG2, and they improve final-hop top-K coverage",
    "generated_at": "2027-01-01T01:45:03-05:00",
@@ -95023,6 +95418,22 @@
    "type": "Tool",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "lloyds-banking-group": {
+   "candidate": "Lloyds Banking Group is an organization whose 2025-2026 deployment used a two percent drift from baseline to trigger investigation and a five percent drift to trigger a priority alert, calibrated with business teams on what degradation meant at the output level.",
+   "evidence_quote": "Lloyds Banking Group's 2025-2026 deployment used a two percent drift from baseline to trigger investigation and a five percent drift to trigger a priority alert",
+   "generated_at": "2027-01-02T08:49:16-05:00",
+   "input_hash": "ca885f8e4722ade6",
+   "model": "inkling-2-mini",
+   "name": "Lloyds Banking Group",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide"
+   ],
+   "text": "",
+   "type": "Organization",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passage only reports a specific 2025-2026 deployment's drift thresholds, not what the organization is."
   },
   "lme-v2": {
    "evidence_quote": "451 questions are split across five abilities",
@@ -95339,6 +95750,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states full conversation log and registry metadata live there, enabling status/wait/continue after restart."
+  },
+  "log-schema": {
+   "evidence_quote": "The log schema has to exist before the first promotion: evolution surface, task domain, harm type, judge score, CoT flag, and the final call",
+   "generated_at": "2027-01-02T08:49:16-05:00",
+   "input_hash": "c7845f550a6657bc",
+   "model": "inkling-2-mini",
+   "name": "log schema",
+   "prompt_version": "d4",
+   "source_notes": [
+    "per-surface-gates-keep-self-evolving-harness-promotion-honest"
+   ],
+   "text": "The log schema is the record required before the first promotion, capturing evolution surface, task domain, harm type, judge score, CoT flag, and the final call, cross-checked across at least two judge models with only disagreements escalated to a human reviewer.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly defines the log schema as the pre-promotion record with listed fields and cross-checking."
   },
   "log-streams": {
    "evidence_quote": "Log Streams send a copy of every event to storage under security team control such as a SIEM, data warehouse, or S3.",
@@ -97935,6 +98361,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states these mechanical checks in Dexio's Wiki Lint skill flag the listed link, secret, frontmatter, orphan, stale, long-page and duplicate-title issues."
   },
+  "markov-belief": {
+   "evidence_quote": "into a Markov belief over none, covariate, concept, and subgroup drift",
+   "generated_at": "2027-01-02T08:49:41-05:00",
+   "input_hash": "737c7728d2c9eb1f",
+   "model": "inkling-2-mini",
+   "name": "Markov belief",
+   "prompt_version": "d4",
+   "source_notes": [
+    "an-anytime-valid-risk-certificate-gates-operation-while-labels-lag"
+   ],
+   "text": "A Markov belief is a belief over none, covariate, concept, and subgroup drift, formed from complementary drift signals.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states complementary signals are turned into a Markov belief over none, covariate, concept, and subgroup drift."
+  },
   "markov-filter": {
    "evidence_quote": "A Markov filter keeps four states (clean, exposed, drifted, exposed and drifted) and only moves forward",
    "generated_at": "2026-12-29T13:49:19-05:00",
@@ -99674,6 +100115,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes mean pass rate in capability suites and warns a high average can hide little candidate-baseline separation."
   },
+  "mean-pooled-probe": {
+   "generated_at": "2027-01-02T08:49:41-05:00",
+   "input_hash": "ee1f0dcbf7c3cb28",
+   "model": "inkling-2-mini",
+   "name": "mean-pooled probe",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "mean-pooling": {
    "generated_at": "2026-12-05T22:29:55-05:00",
    "input_hash": "a0677f0d0b318597",
@@ -100050,6 +100505,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage directly frames it as start single, add reflection, escalate only when measurement says so, justifying overhead with measured gain."
+  },
+  "measurement-granularity": {
+   "evidence_quote": "Measurement granularity trades reuse against leakage.",
+   "generated_at": "2027-01-02T08:49:41-05:00",
+   "input_hash": "bdbd1d9dea750fc6",
+   "model": "inkling-2-mini",
+   "name": "Measurement granularity",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains"
+   ],
+   "text": "Measurement granularity is the tradeoff between reuse and leakage in what a certificate releases, from false-negative and false-positive counts to per-trial outcomes.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states granularity trades reuse against leakage, spanning counts to per-trial outcomes with different leakage."
   },
   "measurement-stack": {
    "evidence_quote": "The measurement stack comes from the Genαi source",
@@ -101692,6 +102162,21 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passages state dense search uses Milvus Lite over TF-IDF-SVD vectors in the retrieval benchmark."
+  },
+  "mimir": {
+   "evidence_quote": "Verifiable provenance for MCP tool-call results",
+   "generated_at": "2027-01-02T08:49:41-05:00",
+   "input_hash": "e526c6170401d3ab",
+   "model": "inkling-2-mini",
+   "name": "mimir",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed"
+   ],
+   "text": "mimir is a tool for verifiable provenance for MCP tool-call results.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage title/source identifies mimir as verifiable provenance for MCP tool-call results."
   },
   "mimo-code": {
    "evidence_quote": "a terminal-based coding agent built on OpenCode",
@@ -125283,6 +125768,23 @@
    "verdict": "supported",
    "verifier_reason": "Passages state it is evaluated in monitored reward-hacking runs and multi-turn constraint-adherence probes, with 55% knows-but-violates."
   },
+  "qwen3-235b-a22b-instruct-2507": {
+   "candidate": "Qwen3-235B-A22B-Instruct-2507 is a model used in replay-record experiments, where 1,000 temperature-0 completions of one prompt produced 80 unique outputs.",
+   "evidence_quote": "1,000 completions of one prompt at temperature 0 on Qwen3-235B-A22B-Instruct-2507 produced 80 unique outputs",
+   "generated_at": "2027-01-02T08:46:48-05:00",
+   "input_hash": "e50ee1fcf4715ea4",
+   "model": "inkling-2-mini",
+   "name": "Qwen3-235B-A22B-Instruct-2507",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-replay-record-with-repeats-makes-a-judge-score-defensible",
+    "notes-on-can-you-replay-an-llm-evaluation-score-a-replay-record"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passages only report a specific experiment result (1,000 completions, 80 unique outputs), not what the model is."
+  },
   "qwen3-235b-a22b-thinking-2507": {
    "evidence_quote": "Qwen3-235B-A22B-Thinking-2507 reaches beta=0.540 in Explanation tasks",
    "generated_at": "2026-12-05T09:23:51-05:00",
@@ -129534,6 +130036,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe the replay path as the route by which a stored reasoning block is reused across models/sessions, closed by replay controls but not the evidence gap."
   },
+  "replay-record": {
+   "evidence_quote": "The replay record has eight load-bearing fields.",
+   "generated_at": "2027-01-02T08:46:48-05:00",
+   "input_hash": "a2a930dcfacb05cf",
+   "model": "inkling-2-mini",
+   "name": "replay record",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-replay-record-with-repeats-makes-a-judge-score-defensible",
+    "notes-on-can-you-replay-an-llm-evaluation-score-a-replay-record"
+   ],
+   "text": "A replay record is a record with repeats that makes a judge score defensible; it stores the provider-returned model identifier, run date, sampling parameters, prompt hash, judge prompt hash, retrieval snapshot identifier, scorer version, and the raw outputs.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages state it makes a judge score defensible and list the eight stored fields."
+  },
   "replayable-environment": {
    "generated_at": "2026-12-04T18:42:12-05:00",
    "input_hash": "e6e16f262d4db256",
@@ -132976,21 +133494,21 @@
    "verifier_reason": "Passages identify τ² as the run-to-run variance component of the scored signal, alongside σ², defining the resolution floor/high-pass filter."
   },
   "run-to-run-spread": {
-   "candidate": "Run-to-run spread is the baseline's own variation used as the alarm line for detecting silent drift, with alerts only outside that spread.",
-   "evidence_quote": "alerting only outside the baseline's own run-to-run spread",
-   "generated_at": "2026-12-29T18:45:43-05:00",
-   "input_hash": "b9c415ae2b405de0",
+   "evidence_quote": "silent drift is caught by comparing a fresh run against the baseline's own run-to-run spread",
+   "generated_at": "2027-01-02T08:45:52-05:00",
+   "input_hash": "1c5995101ed63568",
    "model": "inkling-2-mini",
    "name": "run-to-run spread",
    "prompt_version": "d4",
    "source_notes": [
     "a-calibrated-baseline-threshold-survives-replay-before-it-pages",
+    "a-replay-record-with-repeats-makes-a-judge-score-defensible",
     "a-sealed-recorded-baseline-catches-the-drift-a-flat-score-cannot-see"
    ],
-   "text": "",
+   "text": "Run-to-run spread is the variation across repeated runs of a baseline or judge score, used as the alarm line for drift and stated when a score is replayable.",
    "type": "Concept",
-   "verdict": "wrong",
-   "verifier_reason": "Passages say spread is the baseline variation a fresh run is compared against and alerts occur outside it; the alarm line comes from a test/interval, not the spread itself."
+   "verdict": "supported",
+   "verifier_reason": "Passages describe it as baseline/judge variation used as drift alarm line and stated for replayable scores."
   },
   "runaway-loop": {
    "evidence_quote": "a runaway loop shows rising request count with roughly flat cost per request and rising input per request",
@@ -136181,8 +136699,8 @@
   },
   "semantic-drift": {
    "evidence_quote": "semantic drift (progressive deviation from original intent)",
-   "generated_at": "2026-12-31T01:43:20-05:00",
-   "input_hash": "f0519c7b35ee4e6d",
+   "generated_at": "2027-01-02T08:45:03-05:00",
+   "input_hash": "92eaa1997183cf86",
    "model": "inkling-2-mini",
    "name": "semantic drift",
    "prompt_version": "d4",
@@ -136190,14 +136708,14 @@
     "asi-dimension-weights-must-be-tuned-per-system-not-treated-as-a-universal-score",
     "notes-on-agent-drift-quantifying-behavioral-degradation-in-multi-agent-llm-systems-over-extended",
     "notes-on-agent-drift-why-multi-agent-ai-systems-degrade-over-time-odella-blog",
+    "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
     "notes-on-multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons-groundy",
-    "notes-on-your-users-drift-while-your-model-stands-still-tianpan-co",
-    "shadow-mode-agreement-turns-gating-thresholds-into-measurements"
+    "notes-on-your-users-drift-while-your-model-stands-still-tianpan-co"
    ],
-   "text": "Semantic drift is a drift failure mode: progressive deviation from original intent, measurable as the gap between a frozen launch-era eval and a refreshed one.",
+   "text": "Semantic drift is progressive deviation from original intent; it can appear when informal transformations or drifted messages change meaning while remaining spec-valid.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages define semantic drift as progressive deviation from original intent, a drift failure mode, and the gap between frozen launch-era eval and refreshed one."
+   "verifier_reason": "Passages define semantic drift as progressive deviation from original intent and note it arises via informal transformations and spec-valid drifted messages."
   },
   "semantic-embedding-distance": {
    "evidence_quote": "semantic embedding distance (topic displacement)",
@@ -138171,19 +138689,20 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "shortcuts": {
-   "evidence_quote": "removing the known shortcuts yields 38.30% for CHASE against 18.27% for HarnessEvolve",
-   "generated_at": "2026-12-04T18:46:56-05:00",
-   "input_hash": "d85cabb4abd439d5",
+   "evidence_quote": "A shortcut in the protocol survives task swap.",
+   "generated_at": "2027-01-02T08:46:48-05:00",
+   "input_hash": "ae3b3221950c796d",
    "model": "inkling-2-mini",
    "name": "shortcuts",
    "prompt_version": "d4",
    "source_notes": [
-    "held-out-tasks-still-share-one-protocol-so-harness-gains-need-protocol-stress-tests"
+    "held-out-tasks-still-share-one-protocol-so-harness-gains-need-protocol-stress-tests",
+    "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai"
    ],
-   "text": "Shortcuts are known shortcuts whose removal changes measured harness performance.",
+   "text": "Shortcuts are protocol features, such as file names, directory layout, metadata, tool aliases, demonstration order and feedback format, that survive task swap; removing known shortcuts changes benchmark scores.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage states removing known shortcuts changes measured harness performance (CHASE vs HarnessEvolve)."
+   "verifier_reason": "Passages define protocol features that survive task swap and show removing them changes scores."
   },
   "shushcast": {
    "evidence_quote": "In SHUSHCAST evaluations, all models performed worse when allowed to use reasoning",
@@ -145283,23 +145802,24 @@
    "verifier_reason": "Passage directly states seven recurring symptom categories from annotated episodes, with constraint violations and inaccurate self-reporting most prevalent."
   },
   "syn-ledger": {
-   "evidence_quote": "On Syn-Ledger, removing the known shortcuts yields 38.30% for CHASE against 18.27% for HarnessEvolve.",
-   "generated_at": "2026-12-06T03:26:11-05:00",
-   "input_hash": "a3612aa4fa8ba29d",
+   "evidence_quote": "On the 208 Syn-Ledger certification tasks",
+   "generated_at": "2027-01-02T08:45:03-05:00",
+   "input_hash": "fdf88fa53705f9d2",
    "model": "inkling-2-mini",
    "name": "Syn-Ledger",
    "prompt_version": "d4",
    "source_notes": [
+    "a-surviving-gain-is-bounded-by-the-evaluated-counterfactual-family",
     "credit-a-harness-gain-only-when-a-valid-protocol-transform-says-what-survives",
     "held-out-tasks-still-share-one-protocol-so-harness-gains-need-protocol-stress-tests",
     "notes-on-bad-genius-counterfactual-guided-harness-evolution-beyond-task-specific-shortcuts",
     "notes-on-bad-genius-when-counterfactual-protocols-expose-harness-evolution-cheats",
-    "when-a-stress-test-gain-evaporates-the-gain-lives-in-the-protocol"
+    "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai"
    ],
-   "text": "Syn-Ledger is a benchmark used to measure harness-evolution gains, including how much of a released gain survives shortcut removal or neutralization.",
+   "text": "Syn-Ledger is a set of certification tasks used to compare harness-evolution methods under released and shortcut-neutralized benchmarks.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages use Syn-Ledger to measure harness-evolution gains and how much of a released gain survives shortcut removal or neutralization."
+   "verifier_reason": "Passages describe Syn-Ledger as certification tasks (208) used to compare harness-evolution methods under released and shortcut-neutralized benchmarks."
   },
   "synca": {
    "evidence_quote": "four-stage text-to-SQL pipeline (SynCA)",
@@ -146728,20 +147248,21 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "temperature-0": {
-   "evidence_quote": "Temperature 0 no longer works as determinism advice",
-   "generated_at": "2026-12-11T19:49:25-05:00",
-   "input_hash": "2049fdecb0968678",
+   "evidence_quote": "Temperature 0 does not make a score replayable.",
+   "generated_at": "2027-01-02T08:45:52-05:00",
+   "input_hash": "0a7f04b3cedbd17e",
    "model": "inkling-2-mini",
    "name": "temperature 0",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-can-you-replay-an-llm-evaluation-score-a-replay-record",
     "notes-on-how-to-evaluate-rag-faithfulness-with-llm-as-a-judge-langfuse",
     "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression"
    ],
-   "text": "Temperature 0 is a sampling setting used to pin a judge model, but it is not reliable determinism advice: newer models reject it, and earlier models never guaranteed identical outputs.",
+   "text": "Temperature 0 is a sampling setting that does not make a score replayable or guarantee identical outputs; judges may be pinned at temperature 0, but it is not determinism advice.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe temperature 0 as a pinning setting for judges, not reliable determinism; newer models reject it, earlier ones never guaranteed identical outputs."
+   "verifier_reason": "Passages say temperature 0 does not make scores replayable, does not guarantee identical outputs, and is not determinism advice; judges may be pinned at it."
   },
   "template-lens": {
    "evidence_quote": "template lens flags later stages (the deletion step)",
@@ -147100,8 +147621,8 @@
   },
   "test-time-scaling": {
    "evidence_quote": "test-time scaling (extra inference compute the baseline can match by budget-matching)",
-   "generated_at": "2026-12-28T04:42:01-05:00",
-   "input_hash": "b807df32f2830912",
+   "generated_at": "2027-01-02T08:45:03-05:00",
+   "input_hash": "72355905aa972126",
    "model": "inkling-2-mini",
    "name": "test-time scaling",
    "prompt_version": "d4",
@@ -147109,13 +147630,14 @@
     "harness-evolution-gains-decompose-into-shortcuts-compute-and-small-residual-transfer",
     "notes-on-harness-delta-attribution-dissecting-gains-from-harness-evolution",
     "notes-on-harness-delta-attribution-what-evolves-when-we-talk-about-harness-evolution",
+    "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
     "notes-on-latent-reasoning-the-trace-you-stop-getting",
     "notes-on-rethinking-the-evaluation-of-harness-evolution-for-agents"
    ],
-   "text": "Test-time scaling is extra inference compute that a baseline can match by budget-matching; it is a component of harness-evolution gains and a baseline harness evolution must beat.",
+   "text": "Test-time scaling is extra inference compute that a baseline can match by budget-matching; in harness-evolution analysis it is one component of a gain, alongside overfitting and residual improvement.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages define it as extra inference compute a baseline can match by budget-matching, a harness-evolution gain component, and a baseline harness evolution must beat."
+   "verifier_reason": "Passages define it as extra inference compute the baseline can match by budget-matching, one of three gain components alongside overfitting and residual improvement."
   },
   "test-time-scaling-baselines": {
    "evidence_quote": "the evolved harness does not consistently beat simple test-time scaling baselines",
@@ -156324,6 +156846,22 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "wilds-camelyon17": {
+   "evidence_quote": "Across WILDS Camelyon17, DomainNet, and a controlled synthetic drift stream",
+   "generated_at": "2027-01-02T08:47:13-05:00",
+   "input_hash": "165790db369f2584",
+   "model": "inkling-2-mini",
+   "name": "WILDS Camelyon17",
+   "prompt_version": "d4",
+   "source_notes": [
+    "an-anytime-valid-risk-certificate-gates-operation-while-labels-lag",
+    "notes-on-drift-to-action-controllers-budgeted-interventions-with-online-risk-certificates"
+   ],
+   "text": "WILDS Camelyon17 is a dataset used in evaluations of drift-to-action controllers alongside DomainNet and synthetic drift streams.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passages place WILDS Camelyon17 alongside DomainNet and synthetic drift streams in evaluations of the drift-to-action controller."
+  },
   "wilson": {
    "evidence_quote": "Wilson or cluster-bootstrap confidence intervals",
    "generated_at": "2026-12-05T08:47:41-05:00",
@@ -157480,5 +158018,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2027-01-02T07:49:56-05:00"
+ "updated_at": "2027-01-02T08:50:00-05:00"
 }

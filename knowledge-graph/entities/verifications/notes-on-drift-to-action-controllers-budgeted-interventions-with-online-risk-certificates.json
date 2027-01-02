@@ -1,0 +1,94 @@
+{
+ "note": "notes-on-drift-to-action-controllers-budgeted-interventions-with-online-risk-certificates",
+ "verifier_version": "v2",
+ "candidates": 10,
+ "prompt_tokens": 1469,
+ "completion_tokens": 921,
+ "reasoning_tokens": 518,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.8,
+ "completion_tokens_all": 921,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "sensing layer",
+   "relation": "uses",
+   "target": "MMD",
+   "verdict": "supported",
+   "reason": "Sensing layer maps MMD on embeddings as a monitoring signal."
+  },
+  {
+   "id": 1,
+   "source": "sensing layer",
+   "relation": "uses",
+   "target": "predictive-entropy drift",
+   "verdict": "supported",
+   "reason": "Predictive-entropy drift is listed as a signal mapped by the sensing layer."
+  },
+  {
+   "id": 2,
+   "source": "sensing layer",
+   "relation": "uses",
+   "target": "streaming ECE",
+   "verdict": "supported",
+   "reason": "Streaming ECE under delayed labels is listed as a mapped monitoring signal."
+  },
+  {
+   "id": 3,
+   "source": "Drift2Act",
+   "relation": "evaluated_on",
+   "target": "WILDS Camelyon17",
+   "verdict": "supported",
+   "reason": "Drift2Act is described across WILDS Camelyon17 and other datasets."
+  },
+  {
+   "id": 4,
+   "source": "Drift2Act",
+   "relation": "evaluated_on",
+   "target": "DomainNet",
+   "verdict": "supported",
+   "reason": "Drift2Act is described across DomainNet and other datasets."
+  },
+  {
+   "id": 5,
+   "source": "Drift2Act",
+   "relation": "evaluated_on",
+   "target": "SyntheticDrift-CIFAR",
+   "verdict": "supported",
+   "reason": "Drift2Act is described across SyntheticDrift-CIFAR and other datasets."
+  },
+  {
+   "id": 6,
+   "source": "Drift2Act",
+   "relation": "contrasts_with",
+   "target": "alarm-only",
+   "verdict": "supported",
+   "reason": "Drift2Act is set against alarm-only by outperforming it."
+  },
+  {
+   "id": 7,
+   "source": "Drift2Act",
+   "relation": "contrasts_with",
+   "target": "adapt-always",
+   "verdict": "supported",
+   "reason": "Drift2Act is set against adapt-always by outperforming it."
+  },
+  {
+   "id": 8,
+   "source": "Drift2Act",
+   "relation": "contrasts_with",
+   "target": "schedule-based retraining",
+   "verdict": "supported",
+   "reason": "Drift2Act is set against schedule-based retraining by outperforming it."
+  },
+  {
+   "id": 9,
+   "source": "Drift2Act",
+   "relation": "contrasts_with",
+   "target": "selective-prediction-only",
+   "verdict": "supported",
+   "reason": "Drift2Act is set against selective-prediction-only by outperforming it."
+  }
+ ]
+}

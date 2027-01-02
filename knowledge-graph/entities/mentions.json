@@ -7413,7 +7413,7 @@
   "type": "Concept",
   "quote": "the counterfactual protocol change moves the one variable held-out tasks cannot",
   "id": "counterfactual-protocol-change",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-surviving-gain-is-bounded-by-the-evaluated-counterfactual-family",
@@ -7422,7 +7422,7 @@
   "type": "Concept",
   "quote": "A surviving gain is bounded by the evaluated family, not the benchmark.",
   "id": "surviving-gain",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-surviving-gain-is-bounded-by-the-evaluated-counterfactual-family",
@@ -7431,7 +7431,7 @@
   "type": "Concept",
   "quote": "A surviving gain is bounded by the evaluated family, not the benchmark.",
   "id": "evaluated-family",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-surviving-gain-is-bounded-by-the-evaluated-counterfactual-family",
@@ -7449,7 +7449,7 @@
   "type": "Concept",
   "quote": "the same method gained 23.08% under the shortcut-neutralized benchmark against 5.29% released",
   "id": "shortcut-neutralized-benchmark",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-surviving-gain-is-bounded-by-the-evaluated-counterfactual-family",
@@ -7458,7 +7458,7 @@
   "type": "Method",
   "quote": "The counterfactual search ran 2.47 times the attempts and 2.43 times the tokens of the fixed-gate baseline",
   "id": "counterfactual-search",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-surviving-gain-is-bounded-by-the-evaluated-counterfactual-family",
@@ -7467,7 +7467,7 @@
   "type": "Method",
   "quote": "The counterfactual search ran 2.47 times the attempts and 2.43 times the tokens of the fixed-gate baseline",
   "id": "fixed-gate-baseline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-surviving-gain-is-bounded-by-the-evaluated-counterfactual-family",
@@ -7476,7 +7476,7 @@
   "type": "Concept",
   "quote": "every second-round candidate violated the epsilon=0.05 constraint despite released gains as high as 15.31%",
   "id": "epsilon-0.05-constraint",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-surviving-gain-is-bounded-by-the-evaluated-counterfactual-family",
@@ -7485,7 +7485,7 @@
   "type": "Concept",
   "quote": "every second-round candidate violated the epsilon=0.05 constraint despite released gains as high as 15.31%",
   "id": "released-gains",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-surviving-gain-is-bounded-by-the-evaluated-counterfactual-family",
@@ -7494,7 +7494,7 @@
   "type": "Concept",
   "quote": "The seven validity invariants gate each transformation",
   "id": "seven-validity-invariants",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-surviving-gain-is-bounded-by-the-evaluated-counterfactual-family",
@@ -12607,6 +12607,114 @@
   "quote": "A self-report passes as easily as a confident explanation, which is why the record has to be checked.",
   "id": "self-reports",
   "how": "alias"
+ },
+ {
+  "note": "an-anytime-valid-risk-certificate-gates-operation-while-labels-lag",
+  "kind": "evergreen",
+  "surface": "Drift2Act",
+  "type": "Paper",
+  "quote": "In the Drift2Act source, the sensing layer turns three complementary signals",
+  "id": "drift2act",
+  "how": "new"
+ },
+ {
+  "note": "an-anytime-valid-risk-certificate-gates-operation-while-labels-lag",
+  "kind": "evergreen",
+  "surface": "MMD",
+  "type": "Metric",
+  "quote": "MMD on model embeddings",
+  "id": "mmd",
+  "how": "alias"
+ },
+ {
+  "note": "an-anytime-valid-risk-certificate-gates-operation-while-labels-lag",
+  "kind": "evergreen",
+  "surface": "Markov belief",
+  "type": "Concept",
+  "quote": "into a Markov belief over none, covariate, concept, and subgroup drift",
+  "id": "markov-belief",
+  "how": "new"
+ },
+ {
+  "note": "an-anytime-valid-risk-certificate-gates-operation-while-labels-lag",
+  "kind": "evergreen",
+  "surface": "certificate",
+  "type": "Concept",
+  "quote": "An anytime-valid risk certificate gates operation while labels lag",
+  "id": "certificate",
+  "how": "alias"
+ },
+ {
+  "note": "an-anytime-valid-risk-certificate-gates-operation-while-labels-lag",
+  "kind": "evergreen",
+  "surface": "empirical risk",
+  "type": "Metric",
+  "quote": "computes the empirical risk on the queried points",
+  "id": "empirical-risk",
+  "how": "new"
+ },
+ {
+  "note": "an-anytime-valid-risk-certificate-gates-operation-while-labels-lag",
+  "kind": "evergreen",
+  "surface": "bound U_t(delta)",
+  "type": "Concept",
+  "quote": "yielding a bound U_t(delta)",
+  "id": "bound-u_t",
+  "how": "new"
+ },
+ {
+  "note": "an-anytime-valid-risk-certificate-gates-operation-while-labels-lag",
+  "kind": "evergreen",
+  "surface": "active sampling rule",
+  "type": "Method",
+  "quote": "the controller turns that diagnosis into an active sampling rule",
+  "id": "active-sampling-rule",
+  "how": "new"
+ },
+ {
+  "note": "an-anytime-valid-risk-certificate-gates-operation-while-labels-lag",
+  "kind": "evergreen",
+  "surface": "WILDS Camelyon17",
+  "type": "Dataset",
+  "quote": "Across WILDS Camelyon17, DomainNet",
+  "id": "wilds-camelyon17",
+  "how": "new"
+ },
+ {
+  "note": "an-anytime-valid-risk-certificate-gates-operation-while-labels-lag",
+  "kind": "evergreen",
+  "surface": "DomainNet",
+  "type": "Dataset",
+  "quote": "Across WILDS Camelyon17, DomainNet",
+  "id": "domainnet",
+  "how": "new"
+ },
+ {
+  "note": "an-anytime-valid-risk-certificate-gates-operation-while-labels-lag",
+  "kind": "evergreen",
+  "surface": "controlled synthetic drift stream",
+  "type": "Dataset",
+  "quote": "and a controlled synthetic drift stream",
+  "id": "controlled-synthetic-drift-stream",
+  "how": "new"
+ },
+ {
+  "note": "an-anytime-valid-risk-certificate-gates-operation-while-labels-lag",
+  "kind": "evergreen",
+  "surface": "certified controller",
+  "type": "Method",
+  "quote": "the certified controller reaches near-zero safety violations",
+  "id": "certified-controller",
+  "how": "new"
+ },
+ {
+  "note": "an-anytime-valid-risk-certificate-gates-operation-while-labels-lag",
+  "kind": "evergreen",
+  "surface": "alarm-only monitoring",
+  "type": "Method",
+  "quote": "ahead of alarm-only monitoring",
+  "id": "alarm-only-monitoring",
+  "how": "new"
  },
  {
   "note": "an-averaged-baseline-gate-keeps-ci-honest-humans-read-the-flips",
@@ -79785,6 +79893,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-drift-to-action-controllers-budgeted-interventions-with-online-risk-certificates",
+  "kind": "source-note",
+  "surface": "Drift2Act",
+  "type": "Method",
+  "quote": "Drift2Act occupies the low-violation region of the safety-cost frontier",
+  "id": "drift2act",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-drift-to-action-controllers-budgeted-interventions-with-online-risk-certificates",
+  "kind": "source-note",
+  "surface": "sensing layer",
+  "type": "Method",
+  "quote": "A sensing layer maps unlabeled monitoring signals (MMD on embeddings, predictive-entropy drift, streaming ECE under delayed labels) into a belief over four drift types",
+  "id": "sensing-layer",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-drift-to-action-controllers-budgeted-interventions-with-online-risk-certificates",
+  "kind": "source-note",
+  "surface": "MMD",
+  "type": "Metric",
+  "quote": "A sensing layer maps unlabeled monitoring signals (MMD on embeddings, predictive-entropy drift, streaming ECE under delayed labels) into a belief over four drift types",
+  "id": "mmd",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-drift-to-action-controllers-budgeted-interventions-with-online-risk-certificates",
+  "kind": "source-note",
+  "surface": "predictive-entropy drift",
+  "type": "Metric",
+  "quote": "A sensing layer maps unlabeled monitoring signals (MMD on embeddings, predictive-entropy drift, streaming ECE under delayed labels) into a belief over four drift types",
+  "id": "predictive-entropy-drift",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-drift-to-action-controllers-budgeted-interventions-with-online-risk-certificates",
+  "kind": "source-note",
+  "surface": "streaming ECE",
+  "type": "Metric",
+  "quote": "A sensing layer maps unlabeled monitoring signals (MMD on embeddings, predictive-entropy drift, streaming ECE under delayed labels) into a belief over four drift types",
+  "id": "streaming-ece",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-drift-to-action-controllers-budgeted-interventions-with-online-risk-certificates",
+  "kind": "source-note",
+  "surface": "WILDS Camelyon17",
+  "type": "Dataset",
+  "quote": "Across WILDS Camelyon17, DomainNet, and SyntheticDrift-CIFAR, Drift2Act occupies the low-violation region of the safety-cost frontier",
+  "id": "wilds-camelyon17",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-drift-to-action-controllers-budgeted-interventions-with-online-risk-certificates",
+  "kind": "source-note",
+  "surface": "DomainNet",
+  "type": "Dataset",
+  "quote": "Across WILDS Camelyon17, DomainNet, and SyntheticDrift-CIFAR, Drift2Act occupies the low-violation region of the safety-cost frontier",
+  "id": "domainnet",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-drift-to-action-controllers-budgeted-interventions-with-online-risk-certificates",
+  "kind": "source-note",
+  "surface": "SyntheticDrift-CIFAR",
+  "type": "Dataset",
+  "quote": "Across WILDS Camelyon17, DomainNet, and SyntheticDrift-CIFAR, Drift2Act occupies the low-violation region of the safety-cost frontier",
+  "id": "syntheticdrift-cifar",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-drift-to-action-controllers-budgeted-interventions-with-online-risk-certificates",
+  "kind": "source-note",
+  "surface": "alarm-only",
+  "type": "Method",
+  "quote": "Drift2Act occupies the low-violation region of the safety-cost frontier, recovering rapidly after drift events and outperforming alarm-only, adapt-always, schedule-based retraining, selective-prediction-only, and no-certificate ablation baselines",
+  "id": "alarm-only",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-drift-to-action-controllers-budgeted-interventions-with-online-risk-certificates",
+  "kind": "source-note",
+  "surface": "adapt-always",
+  "type": "Method",
+  "quote": "Drift2Act occupies the low-violation region of the safety-cost frontier, recovering rapidly after drift events and outperforming alarm-only, adapt-always, schedule-based retraining, selective-prediction-only, and no-certificate ablation baselines",
+  "id": "adapt-always",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-drift-to-action-controllers-budgeted-interventions-with-online-risk-certificates",
+  "kind": "source-note",
+  "surface": "schedule-based retraining",
+  "type": "Method",
+  "quote": "Drift2Act occupies the low-violation region of the safety-cost frontier, recovering rapidly after drift events and outperforming alarm-only, adapt-always, schedule-based retraining, selective-prediction-only, and no-certificate ablation baselines",
+  "id": "schedule-based-retraining",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-drift-to-action-controllers-budgeted-interventions-with-online-risk-certificates",
+  "kind": "source-note",
+  "surface": "selective-prediction-only",
+  "type": "Method",
+  "quote": "Drift2Act occupies the low-violation region of the safety-cost frontier, recovering rapidly after drift events and outperforming alarm-only, adapt-always, schedule-based retraining, selective-prediction-only, and no-certificate ablation baselines",
+  "id": "selective-prediction-only",
+  "how": "new"
+ },
+ {
   "note": "notes-on-duplicate-vector-search-chunks-deterministic-ids-beat-random-ids-during-ingestion",
   "kind": "source-note",
   "surface": "ingestion",
@@ -90996,7 +91212,7 @@
   "type": "Concept",
   "quote": "Notes on: Held-Out Tasks as a Harness Shortcut Defense — AgentPatterns.ai",
   "id": "held-out-tasks-as-a-harness-shortcut-defense",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
@@ -91023,7 +91239,7 @@
   "type": "Concept",
   "quote": "so a protocol-level shortcut survives the swap",
   "id": "protocol-level-shortcut",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
@@ -91032,7 +91248,7 @@
   "type": "Dataset",
   "quote": "58.1% of OfficeQA Full questions mentioning numerical scales",
   "id": "officeqa-full",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
@@ -91113,7 +91329,7 @@
   "type": "Concept",
   "quote": "second-round candidates all violated the epsilon=0.05 gate",
   "id": "epsilon-0.05-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
@@ -91122,7 +91338,7 @@
   "type": "Concept",
   "quote": "A benchmark carries a protocol: file names, directory layout, metadata, tool aliases, demonstration order, feedback format (Zhu et al., 2026, section 3.1). Held-out evaluation resamples the tasks and holds that fixed, so tasks change but the protocol correlation does not.",
   "id": "protocol-correlation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
@@ -91131,7 +91347,7 @@
   "type": "Concept",
   "quote": "A benchmark carries a protocol: file names, directory layout, metadata, tool aliases, demonstration order, feedback format (Zhu et al., 2026, section 3.1).",
   "id": "protocol",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
@@ -91149,7 +91365,7 @@
   "type": "Concept",
   "quote": "One counterfactual flips a positive gain into a reversal.",
   "id": "counterfactual",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
@@ -91167,7 +91383,7 @@
   "type": "Method",
   "quote": "Against HarnessCompass, the fixed-gate baseline, CHASE runs 2.47 times as many attempts and uses 2.43 times as many total tokens during search (Zhu et al., 2026, section C.5).",
   "id": "harnesscompass",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
@@ -91176,7 +91392,7 @@
   "type": "Paper",
   "quote": "A benchmark carries a protocol: file names, directory layout, metadata, tool aliases, demonstration order, feedback format (Zhu et al., 2026, section 3.1).",
   "id": "zhu-et-al.-2026",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
@@ -91194,7 +91410,7 @@
   "type": "Concept",
   "quote": "Writing about LLM reasoning tests",
   "id": "llm-reasoning-tests",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
@@ -91203,7 +91419,7 @@
   "type": "Organization",
   "quote": "the LGMT authors say informal transformations frequently introduce semantic drift",
   "id": "lgmt",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-held-out-tasks-as-a-harness-shortcut-defense-agentpatterns-ai",
@@ -91212,7 +91428,7 @@
   "type": "Paper",
   "quote": "(Zhou et al., 2026, section 1)",
   "id": "zhou-et-al.-2026",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-heterogeneous-llm-debate-under-adversarial-peers-honest-gains-replacement-costs-and",
