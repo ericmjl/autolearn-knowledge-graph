@@ -1,0 +1,104 @@
+{
+ "note": "notes-on-can-you-replay-an-llm-evaluation-score-a-replay-record",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "1534366aaf421757",
+ "extracted_at": "2027-01-02T06:17:18-05:00",
+ "prompt_tokens": 2044,
+ "completion_tokens": 6491,
+ "reasoning_tokens": 5746,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 305.5,
+ "completion_tokens_all": 18491,
+ "entities": [
+  {
+   "name": "Temperature 0",
+   "type": "Concept",
+   "quote": "Temperature 0 does not make a score replayable."
+  },
+  {
+   "name": "batch-invariant kernels",
+   "type": "Method",
+   "quote": "Batch-invariant kernels made all 1,000 identical"
+  },
+  {
+   "name": "Qwen3-235B-A22B-Instruct-2507",
+   "type": "Tool",
+   "quote": "on Qwen3-235B-A22B-Instruct-2507 produced 80 unique outputs"
+  },
+  {
+   "name": "Thinking Machines Lab",
+   "type": "Organization",
+   "quote": "In the Thinking Machines Lab experiment"
+  },
+  {
+   "name": "replay record",
+   "type": "Concept",
+   "quote": "The replay record has eight load-bearing fields."
+  },
+  {
+   "name": "raw outputs",
+   "type": "Concept",
+   "quote": "scorer version, and the raw outputs."
+  },
+  {
+   "name": "pass@1",
+   "type": "Metric",
+   "quote": "single-run pass@1 varies"
+  },
+  {
+   "name": "agentic trajectories",
+   "type": "Concept",
+   "quote": "60,000 agentic trajectories"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Thinking Machines Lab",
+   "relation": "uses",
+   "target": "Qwen3-235B-A22B-Instruct-2507",
+   "quote": "In the Thinking Machines Lab experiment, 1,000 completions of one prompt at temperature 0 on Qwen3-235B-A22B-Instruct-2507 produced 80 unique outputs",
+   "verifier": "supported",
+   "verifier_reason": "Experiment ran 1,000 completions on Qwen3-235B-A22B-Instruct-2507.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Thinking Machines Lab",
+   "relation": "uses",
+   "target": "batch-invariant kernels",
+   "quote": "In the Thinking Machines Lab experiment, 1,000 completions of one prompt at temperature 0 on Qwen3-235B-A22B-Instruct-2507 produced 80 unique outputs; the completions agreed for the first 102 tokens and first diverged at the 103rd. Batch-invariant kernels made all 1,000 identical",
+   "verifier": "supported",
+   "verifier_reason": "Batch-invariant kernels made all 1,000 completions identical.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "raw outputs",
+   "relation": "part_of",
+   "target": "replay record",
+   "quote": "The replay record has eight load-bearing fields. Store the provider-returned model identifier, run date, sampling parameters, prompt hash, judge prompt hash, retrieval snapshot identifier, scorer version, and the raw outputs.",
+   "verifier": "supported",
+   "verifier_reason": "Raw outputs are listed as one of the replay record's fields."
+  },
+  {
+   "source": "agentic trajectories",
+   "relation": "measured_by",
+   "target": "pass@1",
+   "quote": "Bjarnason, Silva and Monperrus collected 60,000 agentic trajectories and found single-run pass@1 varies by 2.2 to 6.0 percentage points depending on which run is picked.",
+   "verifier": "supported",
+   "verifier_reason": "Single-run pass@1 is reported for the collected agentic trajectories."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

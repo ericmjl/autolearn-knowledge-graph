@@ -1,0 +1,76 @@
+{
+ "note": "a-replay-record-with-repeats-makes-a-judge-score-defensible",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "22b1e8d173a2e261",
+ "extracted_at": "2027-01-02T06:16:49-05:00",
+ "prompt_tokens": 1683,
+ "completion_tokens": 4843,
+ "reasoning_tokens": 4336,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 276.5,
+ "completion_tokens_all": 16843,
+ "entities": [
+  {
+   "name": "judge score",
+   "type": "Concept",
+   "quote": "A judge score is replayable only when a stored record can regenerate it, or the run-to-run spread is stated"
+  },
+  {
+   "name": "replay record",
+   "type": "Concept",
+   "quote": "A replay record with repeats makes a judge score defensible"
+  },
+  {
+   "name": "run-to-run spread",
+   "type": "Concept",
+   "quote": "or the run-to-run spread is stated"
+  },
+  {
+   "name": "Qwen3-235B-A22B-Instruct-2507",
+   "type": "Tool",
+   "quote": "1,000 completions of one prompt at temperature 0 on Qwen3-235B-A22B-Instruct-2507 produced 80 unique outputs"
+  },
+  {
+   "name": "MT-Bench",
+   "type": "Dataset",
+   "quote": "the most reliable of three judges on MT-Bench agreed on all 3 runs for only 61.3% of cases"
+  },
+  {
+   "name": "pass@1",
+   "type": "Metric",
+   "quote": "60,000 agentic trajectories swing single-run pass@1 by 2.2 to 6.0 points"
+  },
+  {
+   "name": "batch-invariant kernels",
+   "type": "Method",
+   "quote": "only batch-invariant kernels made all 1,000 identical"
+  },
+  {
+   "name": "frozen replay",
+   "type": "Concept",
+   "quote": "frozen replay is a fixed-order gate, not a pass/fail verdict"
+  }
+ ],
+ "relations": [],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 1
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "judge score",
+   "relation": "depends_on",
+   "target": "run-to-run spread",
+   "quote": "A judge score is replayable only when a stored record can regenerate it, or the run-to-run spread is stated",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote lists run-to-run spread as one alternative condition for replayability, not a strict dependency."
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "note": "a-replay-record-with-repeats-makes-a-judge-score-defensible",
+ "verifier_version": "v2",
+ "candidates": 1,
+ "prompt_tokens": 865,
+ "completion_tokens": 426,
+ "reasoning_tokens": 366,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 9.9,
+ "completion_tokens_all": 426,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "judge score",
+   "relation": "depends_on",
+   "target": "run-to-run spread",
+   "verdict": "co_mention",
+   "reason": "Quote lists run-to-run spread as one alternative condition for replayability, not a strict dependency."
+  }
+ ]
+}

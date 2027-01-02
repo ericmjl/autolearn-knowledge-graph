@@ -5670,6 +5670,78 @@
   "how": "alias"
  },
  {
+  "note": "a-replay-record-with-repeats-makes-a-judge-score-defensible",
+  "kind": "evergreen",
+  "surface": "judge score",
+  "type": "Concept",
+  "quote": "A judge score is replayable only when a stored record can regenerate it, or the run-to-run spread is stated",
+  "id": "judge-score",
+  "how": "alias"
+ },
+ {
+  "note": "a-replay-record-with-repeats-makes-a-judge-score-defensible",
+  "kind": "evergreen",
+  "surface": "replay record",
+  "type": "Concept",
+  "quote": "A replay record with repeats makes a judge score defensible",
+  "id": "replay-record",
+  "how": "new"
+ },
+ {
+  "note": "a-replay-record-with-repeats-makes-a-judge-score-defensible",
+  "kind": "evergreen",
+  "surface": "run-to-run spread",
+  "type": "Concept",
+  "quote": "or the run-to-run spread is stated",
+  "id": "run-to-run-spread",
+  "how": "alias"
+ },
+ {
+  "note": "a-replay-record-with-repeats-makes-a-judge-score-defensible",
+  "kind": "evergreen",
+  "surface": "Qwen3-235B-A22B-Instruct-2507",
+  "type": "Tool",
+  "quote": "1,000 completions of one prompt at temperature 0 on Qwen3-235B-A22B-Instruct-2507 produced 80 unique outputs",
+  "id": "qwen3-235b-a22b-instruct-2507",
+  "how": "new"
+ },
+ {
+  "note": "a-replay-record-with-repeats-makes-a-judge-score-defensible",
+  "kind": "evergreen",
+  "surface": "MT-Bench",
+  "type": "Dataset",
+  "quote": "the most reliable of three judges on MT-Bench agreed on all 3 runs for only 61.3% of cases",
+  "id": "mt-bench",
+  "how": "alias"
+ },
+ {
+  "note": "a-replay-record-with-repeats-makes-a-judge-score-defensible",
+  "kind": "evergreen",
+  "surface": "pass@1",
+  "type": "Metric",
+  "quote": "60,000 agentic trajectories swing single-run pass@1 by 2.2 to 6.0 points",
+  "id": "pass-1",
+  "how": "alias"
+ },
+ {
+  "note": "a-replay-record-with-repeats-makes-a-judge-score-defensible",
+  "kind": "evergreen",
+  "surface": "batch-invariant kernels",
+  "type": "Method",
+  "quote": "only batch-invariant kernels made all 1,000 identical",
+  "id": "batch-invariant-kernels",
+  "how": "new"
+ },
+ {
+  "note": "a-replay-record-with-repeats-makes-a-judge-score-defensible",
+  "kind": "evergreen",
+  "surface": "frozen replay",
+  "type": "Concept",
+  "quote": "frozen replay is a fixed-order gate, not a pass/fail verdict",
+  "id": "frozen-replay",
+  "how": "alias"
+ },
+ {
   "note": "a-routing-audit-trail-must-be-re-verified-or-it-reports-a-lie",
   "kind": "evergreen",
   "surface": "routing audit trail",
@@ -68409,6 +68481,78 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-can-you-replay-an-llm-evaluation-score-a-replay-record",
+  "kind": "source-note",
+  "surface": "Temperature 0",
+  "type": "Concept",
+  "quote": "Temperature 0 does not make a score replayable.",
+  "id": "temperature-0",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-can-you-replay-an-llm-evaluation-score-a-replay-record",
+  "kind": "source-note",
+  "surface": "batch-invariant kernels",
+  "type": "Method",
+  "quote": "Batch-invariant kernels made all 1,000 identical",
+  "id": "batch-invariant-kernels",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-can-you-replay-an-llm-evaluation-score-a-replay-record",
+  "kind": "source-note",
+  "surface": "Qwen3-235B-A22B-Instruct-2507",
+  "type": "Tool",
+  "quote": "on Qwen3-235B-A22B-Instruct-2507 produced 80 unique outputs",
+  "id": "qwen3-235b-a22b-instruct-2507",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-can-you-replay-an-llm-evaluation-score-a-replay-record",
+  "kind": "source-note",
+  "surface": "Thinking Machines Lab",
+  "type": "Organization",
+  "quote": "In the Thinking Machines Lab experiment",
+  "id": "thinking-machines-lab",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-can-you-replay-an-llm-evaluation-score-a-replay-record",
+  "kind": "source-note",
+  "surface": "replay record",
+  "type": "Concept",
+  "quote": "The replay record has eight load-bearing fields.",
+  "id": "replay-record",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-can-you-replay-an-llm-evaluation-score-a-replay-record",
+  "kind": "source-note",
+  "surface": "raw outputs",
+  "type": "Concept",
+  "quote": "scorer version, and the raw outputs.",
+  "id": "raw-outputs",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-can-you-replay-an-llm-evaluation-score-a-replay-record",
+  "kind": "source-note",
+  "surface": "pass@1",
+  "type": "Metric",
+  "quote": "single-run pass@1 varies",
+  "id": "pass-1",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-can-you-replay-an-llm-evaluation-score-a-replay-record",
+  "kind": "source-note",
+  "surface": "agentic trajectories",
+  "type": "Concept",
+  "quote": "60,000 agentic trajectories",
+  "id": "agentic-trajectories",
+  "how": "new"
+ },
+ {
   "note": "notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide",
   "kind": "source-note",
   "surface": "Canary evaluation",
@@ -105765,7 +105909,7 @@
   "type": "Organization",
   "quote": "A team at EverWiz found that a 150-case golden set harvested from production conversations scored a guardrail improvement as a step backward",
   "id": "everwiz",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-evaluation-golden-set-why-expected-answers-go-stale",
@@ -105783,7 +105927,7 @@
   "type": "Tool",
   "quote": "It scored the new Amazon Bedrock guardrail lower than the version it was replacing, with no change to the assistant itself.",
   "id": "amazon-bedrock-guardrail",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-evaluation-golden-set-why-expected-answers-go-stale",
@@ -105792,7 +105936,7 @@
   "type": "Tool",
   "quote": "Run only the guardrail over the frozen text with an evaluate-only call such as Bedrock ApplyGuardrail, then apply the blocked-turn copy last",
   "id": "bedrock-applyguardrail",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-evaluation-golden-set-why-expected-answers-go-stale",
@@ -105801,7 +105945,7 @@
   "type": "Concept",
   "quote": "Run only the guardrail over the frozen text with an evaluate-only call such as Bedrock ApplyGuardrail, then apply the blocked-turn copy last",
   "id": "frozen-text",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-evaluation-golden-set-why-expected-answers-go-stale",
@@ -105810,7 +105954,7 @@
   "type": "Concept",
   "quote": "Expected behavior labels age slowly; reference text ages with every layer change.",
   "id": "behavior-labels",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-evaluation-golden-set-why-expected-answers-go-stale",
@@ -105819,7 +105963,7 @@
   "type": "Concept",
   "quote": "Expected behavior labels age slowly; reference text ages with every layer change.",
   "id": "reference-text",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-evaluation-golden-set-why-expected-answers-go-stale",
@@ -105828,7 +105972,7 @@
   "type": "Method",
   "quote": "The golden set needs a provenance audit before every score.",
   "id": "provenance-audit",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-evaluation-golden-set-why-expected-answers-go-stale",
@@ -105837,7 +105981,7 @@
   "type": "Concept",
   "quote": "Grade the block verdict separately from the wording.",
   "id": "block-verdict",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-evaluation-golden-set-why-expected-answers-go-stale",
@@ -105846,7 +105990,7 @@
   "type": "Concept",
   "quote": "Grade the block verdict separately from the wording.",
   "id": "wording",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-evaluation-golden-set-why-expected-answers-go-stale",
@@ -105864,7 +106008,7 @@
   "type": "Metric",
   "quote": "Send the same frozen texts to two judges from different model families and compare the order of the arms, not the raw scores.",
   "id": "raw-scores",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-evaluation-infrastructure-the-complete-guide",
@@ -164283,7 +164427,7 @@
   "type": "Concept",
   "quote": "Reference staleness arrives with the layer change, not on the calendar.",
   "id": "reference-staleness",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "reference-staleness-arrives-with-the-layer-change-not-on-the-calendar",
@@ -164328,7 +164472,7 @@
   "type": "Method",
   "quote": "the calendar re-score for judge drift",
   "id": "calendar-re-score",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "reference-staleness-arrives-with-the-layer-change-not-on-the-calendar",

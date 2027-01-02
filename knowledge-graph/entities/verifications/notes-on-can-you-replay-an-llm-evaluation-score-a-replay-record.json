@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-can-you-replay-an-llm-evaluation-score-a-replay-record",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1114,
+ "completion_tokens": 620,
+ "reasoning_tokens": 441,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.3,
+ "completion_tokens_all": 620,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Thinking Machines Lab",
+   "relation": "uses",
+   "target": "Qwen3-235B-A22B-Instruct-2507",
+   "verdict": "supported",
+   "reason": "Experiment ran 1,000 completions on Qwen3-235B-A22B-Instruct-2507."
+  },
+  {
+   "id": 1,
+   "source": "Thinking Machines Lab",
+   "relation": "uses",
+   "target": "batch-invariant kernels",
+   "verdict": "supported",
+   "reason": "Batch-invariant kernels made all 1,000 completions identical."
+  },
+  {
+   "id": 2,
+   "source": "raw outputs",
+   "relation": "part_of",
+   "target": "replay record",
+   "verdict": "supported",
+   "reason": "Raw outputs are listed as one of the replay record's fields."
+  },
+  {
+   "id": 3,
+   "source": "agentic trajectories",
+   "relation": "measured_by",
+   "target": "pass@1",
+   "verdict": "supported",
+   "reason": "Single-run pass@1 is reported for the collected agentic trajectories."
+  }
+ ]
+}

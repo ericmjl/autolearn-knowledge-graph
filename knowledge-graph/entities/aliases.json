@@ -74006,6 +74006,42 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "replay-record": {
+   "name": "replay record",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "qwen3-235b-a22b-instruct-2507": {
+   "name": "Qwen3-235B-A22B-Instruct-2507",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "batch-invariant-kernels": {
+   "name": "batch-invariant kernels",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "thinking-machines-lab": {
+   "name": "Thinking Machines Lab",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "raw-outputs": {
+   "name": "raw outputs",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agentic-trajectories": {
+   "name": "agentic trajectories",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -116101,6 +116137,36 @@
    "string": 0.824,
    "cosine": 0.891,
    "note": "reference-staleness-arrives-with-the-layer-change-not-on-the-calendar",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Qwen3-235B-A22B-Instruct-2507",
+   "b": "Qwen3-30B-A3B-Instruct-2507",
+   "b_id": "qwen3-30b-a3b-instruct-2507",
+   "string": 0.893,
+   "cosine": 0.941,
+   "note": "a-replay-record-with-repeats-makes-a-judge-score-defensible",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Thinking Machines Lab",
+   "b": "Thinking Machines",
+   "b_id": "thinking-machines",
+   "string": 0.865,
+   "cosine": 0.884,
+   "note": "notes-on-can-you-replay-an-llm-evaluation-score-a-replay-record",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "agentic trajectories",
+   "b": "synthetic trajectories",
+   "b_id": "synthetic-trajectories",
+   "string": 0.8,
+   "cosine": 0.833,
+   "note": "notes-on-can-you-replay-an-llm-evaluation-score-a-replay-record",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
