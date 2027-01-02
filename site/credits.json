@@ -6229,6 +6229,13 @@
   "publication": "arXiv",
   "date": "2026-01-12"
  },
+ "when-chain-of-thought-is-necessary-language-models-struggle-to-evade-monitors": {
+  "title": "When Chain of Thought is Necessary, Language Models Struggle to Evade Monitors",
+  "url": "https://arxiv.org/html/2507.05246v1",
+  "authors": "Scott Emmons Affiliation \\thepa",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "when-context-bites-detecting-rag-poisoning-via-document-level-attention-collapse": {
   "title": "When Context Bites: Detecting RAG Poisoning via Document-Level Attention Collapse",
   "url": "https://arxiv.org/html/2608.06947",
