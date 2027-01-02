@@ -464,6 +464,7 @@
 - [[notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide|Canary evaluation for production AI agents: a practical guide]]
 - [[notes-on-llm-evaluation-golden-set-why-expected-answers-go-stale|LLM evaluation golden set: why expected answers go stale]]
 - [[notes-on-can-you-replay-an-llm-evaluation-score-a-replay-record|Can You Replay an LLM Evaluation Score? A Replay Record]]
+- [[notes-on-verifier-debt-how-tests-eval-harnesses-llm-judges-and-agents-md-files-go-stale-and-how-to|Verifier Debt: How Tests, Eval Harnesses, LLM Judges and AGENTS.md Files Go Stale, and How to Re-Validate Them]]
 
 ## Notes
 
@@ -957,6 +958,7 @@
 - [[reference-staleness-arrives-with-the-layer-change-not-on-the-calendar|Reference staleness arrives with the layer change, not on the calendar]]
 - [[a-replay-record-with-repeats-makes-a-judge-score-defensible|A replay record with repeats makes a judge score defensible]]
 - [[a-surviving-gain-is-bounded-by-the-evaluated-counterfactual-family|A surviving gain is bounded by the evaluated counterfactual family]]
+- [[verifier-debt-needs-a-re-validation-discipline-not-a-green-pass|Verifier debt needs a re-validation discipline, not a green pass]]
 
 ## Open questions
 

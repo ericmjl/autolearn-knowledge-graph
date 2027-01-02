@@ -53287,6 +53287,81 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/rl-training-against-a-cot-monitor-teaches-concealment-in-three-transitions.md"
+    },
+    {
+      "id": "harness-change",
+      "type": "Concept",
+      "label": "Harness Change",
+      "created_at": "2027-01-02T16:10:03.435592Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "eval-driven-model-routing-keeps-agents-on-the-cost-accuracy-frontier",
+        "future-commit-leakage-hides-reference-fixes-inside-coding-agent-benchmarks",
+        "harness-configuration-is-per-model-across-every-knob",
+        "notes-on-model-routing-as-an-eval-problem-mercor-enterprise",
+        "notes-on-tuning-the-harness-not-the-model-a-nemotron-3-ultra-playbook",
+        "notes-on-verifier-debt-how-tests-eval-harnesses-llm-judges-and-agents-md-files-go-stale-and-how-to",
+        "three-surface-instruments-detect-compaction-induced-agent-drift",
+        "verifier-debt-needs-a-re-validation-discipline-not-a-green-pass"
+      ]
+    },
+    {
+      "id": "raw-verifier-debt-how-tests-eval-harnesses-llm-judges-and-agents-md-files-go-stale-and-how-to",
+      "type": "RawArticle",
+      "label": "Verifier Debt: How Tests, Eval Harnesses, LLM Judges and AGENTS.md Files Go Stale, and How to Re-Validate Them",
+      "title": "Verifier Debt: How Tests, Eval Harnesses, LLM Judges and AGENTS.md Files Go Stale, and How to Re-Validate Them",
+      "url": "https://orangepro.ai/blog/verifier-debt",
+      "hash_sha256": "aaa07fdf8fda7329",
+      "fetched_at": "2027-01-02T16:01:47Z",
+      "fetch_status": "ok",
+      "domain": "orangepro.ai",
+      "path": "raw/verifier-debt-how-tests-eval-harnesses-llm-judges-and-agents-md-files-go-stale-and-how-to.md",
+      "created_at": "2027-01-02T16:10:03Z"
+    },
+    {
+      "id": "notes-on-verifier-debt-how-tests-eval-harnesses-llm-judges-and-agents-md-files-go-stale-and-how-to",
+      "type": "SourceNote",
+      "label": "Notes on: Verifier Debt: How Tests, Eval Harnesses, LLM Judges and AGENTS.md Files Go Stale, and How to Re-Validate Them",
+      "title": "Notes on: Verifier Debt: How Tests, Eval Harnesses, LLM Judges and AGENTS.md Files Go Stale, and How to Re-Validate Them",
+      "raw": "verifier-debt-how-tests-eval-harnesses-llm-judges-and-agents-md-files-go-stale-and-how-to",
+      "url": "https://orangepro.ai/blog/verifier-debt",
+      "created_at": "2027-01-02T16:02:43Z",
+      "updated_at": "2027-01-02T16:02:43Z",
+      "path": "source-notes/notes-on-verifier-debt-how-tests-eval-harnesses-llm-judges-and-agents-md-files-go-stale-and-how-to.md"
+    },
+    {
+      "id": "verifier-debt-needs-a-re-validation-discipline-not-a-green-pass",
+      "type": "EvergreenNote",
+      "label": "Verifier debt needs a re-validation discipline, not a green pass",
+      "title": "Verifier debt needs a re-validation discipline, not a green pass",
+      "slug": "verifier-debt-needs-a-re-validation-discipline-not-a-green-pass",
+      "inputs": [
+        "notes-on-verifier-debt-how-tests-eval-harnesses-llm-judges-and-agents-md-files-go-stale-and-how-to",
+        "a-fixed-verifier-goes-stale-as-the-harness-evolves"
+      ],
+      "provenance_urls": [
+        "https://orangepro.ai/blog/verifier-debt",
+        "https://arxiv.org/html/2610.17609v1",
+        "https://arxiv.org/html/2608.24804v1",
+        "https://arxiv.org/html/2607.12227v4",
+        "https://lilianweng.github.io/posts/2026-07-04-harness/",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://eugeneyan.com/writing/cybersecurity-evals",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent"
+      ],
+      "created_at": "2027-01-02T16:08:55Z",
+      "updated_at": "2027-01-02T16:08:55Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/verifier-debt-needs-a-re-validation-discipline-not-a-green-pass.md"
     }
   ],
   "edges": [
@@ -82000,6 +82075,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-when-chain-of-thought-is-necessary-language-models-struggle-to-evade-monitors",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -86338,6 +86420,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag-and",
       "target": "raw-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag-and"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-verifier-debt-how-tests-eval-harnesses-llm-judges-and-agents-md-files-go-stale-and-how-to",
+      "target": "raw-verifier-debt-how-tests-eval-harnesses-llm-judges-and-agents-md-files-go-stale-and-how-to"
     },
     {
       "type": "SUMMARIZES",
@@ -98371,6 +98458,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "verifier-debt-needs-a-re-validation-discipline-not-a-green-pass",
+      "target": "notes-on-verifier-debt-how-tests-eval-harnesses-llm-judges-and-agents-md-files-go-stale-and-how-to"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "verifier-debt-needs-a-re-validation-discipline-not-a-green-pass",
+      "target": "a-fixed-verifier-goes-stale-as-the-harness-evolves"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "verify-the-artifact-with-a-checker-the-agent-cannot-edit",
       "target": "notes-on-grade-the-artifact-a-checker-can-verify-not-the-agent-s-account-of-the-work-blog-sygentai"
     },
@@ -98674,8 +98771,64 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-when-chain-of-thought-is-necessary-language-models-struggle-to-evade-monitors",
-      "target": "chain-of-thought",
+      "source": "notes-on-model-routing-as-an-eval-problem-mercor-enterprise",
+      "target": "harness-change",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-tuning-the-harness-not-the-model-a-nemotron-3-ultra-playbook",
+      "target": "harness-change",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-verifier-debt-how-tests-eval-harnesses-llm-judges-and-agents-md-files-go-stale-and-how-to",
+      "target": "harness-change",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "eval-driven-model-routing-keeps-agents-on-the-cost-accuracy-frontier",
+      "target": "harness-change",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "future-commit-leakage-hides-reference-fixes-inside-coding-agent-benchmarks",
+      "target": "harness-change",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "harness-configuration-is-per-model-across-every-knob",
+      "target": "harness-change",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "three-surface-instruments-detect-compaction-induced-agent-drift",
+      "target": "harness-change",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "verifier-debt-needs-a-re-validation-discipline-not-a-green-pass",
+      "target": "every-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "verifier-debt-needs-a-re-validation-discipline-not-a-green-pass",
+      "target": "harness-change",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
