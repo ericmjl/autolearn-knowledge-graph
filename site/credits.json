@@ -3583,6 +3583,13 @@
   "publication": "LangChain",
   "date": "2026-04-08"
  },
+ "llm-evaluation-golden-set-why-expected-answers-go-stale": {
+  "title": "LLM evaluation golden set: why expected answers go stale",
+  "url": "https://tech.hoomanely.com/llm-evaluation-golden-set-stale-expected-answers/",
+  "authors": "Abhinav Singh",
+  "publication": "Tech@Hoomanely",
+  "date": "2026-12-05"
+ },
  "llm-evaluation-infrastructure-the-complete-guide": {
   "title": "LLM Evaluation Infrastructure: The Complete Guide",
   "url": "https://blog.prompt20.com/posts/eval-infrastructure/",
