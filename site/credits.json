@@ -1224,6 +1224,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "can-you-replay-an-llm-evaluation-score-a-replay-record": {
+  "title": "Can You Replay an LLM Evaluation Score? A Replay Record",
+  "url": "https://reliablecontext.com/articles/replay-llm-evaluation-score-replay-record",
+  "authors": "",
+  "publication": "Reliable Context",
+  "date": "2026-12-30"
+ },
  "canary-evaluation-for-production-ai-agents-a-practical-guide": {
   "title": "Canary evaluation for production AI agents: a practical guide",
   "url": "https://prefactor.tech/blog/canary-evaluation-silent-drift-production-agents",
