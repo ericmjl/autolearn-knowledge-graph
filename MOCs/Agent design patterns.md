@@ -214,6 +214,7 @@
 - [[failure-patterns-only-separate-fatal-from-non-fatal-when-measured-per-business-use-case|Failure patterns only separate fatal from non-fatal when measured per business use case]]
 - [[interim-monitoring-across-delegation-hops-rests-on-trace-continuity-and-per-agent|Interim monitoring across delegation hops rests on trace continuity and per-agent attribution]]
 - [[a-routing-audit-trail-records-model-rationale-and-measured-quality-against-a-task|A routing audit trail records model, rationale, and measured quality against a task threshold]]
+- [[tail-based-sampling-with-per-stratum-floors-keeps-rare-agent-failures-visible|Tail-based sampling with per-stratum floors keeps rare agent failures visible]]
 
 ## Open questions
 

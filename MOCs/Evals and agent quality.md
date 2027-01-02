@@ -460,6 +460,7 @@
 - [[notes-on-agent-delegation-receipts|Agent Delegation Receipts]]
 - [[notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed|GitHub - enchanter-ai/mimir: Verifiable provenance for MCP tool-call results — signed envelopes + σ-bound quality scoring + on-chain anchoring with EigenLayer slashing. Live on Sepolia.]]
 - [[notes-on-llm-judges-and-golden-datasets-are-the-weakest-links-in-eval-gates-softwareseni|LLM Judges and Golden Datasets Are the Weakest Links in Eval Gates - SoftwareSeni]]
+- [[notes-on-trace-sampling-for-agents-which-of-10-million-daily-spans-are-worth-keeping-tianpan-co|Trace Sampling for Agents: Which of 10 Million Daily Spans Are Worth Keeping - TianPan.co]]
 
 ## Notes
 
