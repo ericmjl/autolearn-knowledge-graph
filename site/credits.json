@@ -3618,6 +3618,13 @@
   "publication": "Ahzy Capital",
   "date": "2026-11-09"
  },
+ "llm-judges-and-golden-datasets-are-the-weakest-links-in-eval-gates-softwareseni": {
+  "title": "LLM Judges and Golden Datasets Are the Weakest Links in Eval Gates - SoftwareSeni",
+  "url": "https://www.softwareseni.com/llm-judges-and-golden-datasets-are-the-weakest-links-in-eval-gates/",
+  "authors": "James A Wondrasek",
+  "publication": "SoftwareSeni",
+  "date": "2026-11-29"
+ },
  "llm-judges-are-measurement-systems-not-oracles-opentrain-ai": {
   "title": "LLM Judges Are Measurement Systems, Not Oracles | OpenTrain AI",
   "url": "https://www.opentrain.ai/blog/llm-judge-reliability/",
