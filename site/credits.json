@@ -1224,6 +1224,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "canary-evaluation-for-production-ai-agents-a-practical-guide": {
+  "title": "Canary evaluation for production AI agents: a practical guide",
+  "url": "https://prefactor.tech/blog/canary-evaluation-silent-drift-production-agents",
+  "authors": "Matt Doughty",
+  "publication": "Prefactor",
+  "date": "2026-09-21"
+ },
  "capable-language-models-can-outgrow-the-benefits-of-collaboration-mit-media-lab": {
   "title": "Capable language models can outgrow the benefits of collaboration – MIT Media Lab",
   "url": "https://www.media.mit.edu/publications/capable-language-models-can-outgrow-the-benefits-of-collaboration/",
