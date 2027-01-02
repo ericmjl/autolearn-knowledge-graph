@@ -52720,6 +52720,59 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/drift-alarms-fire-the-refresh-staleness-leakage-and-kappa-gate-it.md"
+    },
+    {
+      "id": "raw-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
+      "type": "RawArticle",
+      "label": "Certified Taps: Private White-Box Monitoring for Agentic Supply Chains",
+      "title": "Certified Taps: Private White-Box Monitoring for Agentic Supply Chains",
+      "url": "https://arxiv.org/html/2612.31144",
+      "hash_sha256": "6b1c3578f231cf0b",
+      "fetched_at": "2027-01-02T06:00:56Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/certified-taps-private-white-box-monitoring-for-agentic-supply-chains.md",
+      "created_at": "2027-01-02T06:07:59Z"
+    },
+    {
+      "id": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
+      "type": "SourceNote",
+      "label": "Notes on: Certified Taps: Private White-Box Monitoring for Agentic Supply Chains",
+      "title": "Notes on: Certified Taps: Private White-Box Monitoring for Agentic Supply Chains",
+      "raw": "certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
+      "url": "https://arxiv.org/html/2612.31144",
+      "created_at": "2027-01-02T06:01:39Z",
+      "updated_at": "2027-01-02T06:01:39Z",
+      "path": "source-notes/notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains.md"
+    },
+    {
+      "id": "certified-taps-turn-bounded-cost-probes-into-a-guarantee-bound-to-one-program",
+      "type": "EvergreenNote",
+      "label": "Certified taps turn bounded-cost probes into a guarantee bound to one program",
+      "title": "Certified taps turn bounded-cost probes into a guarantee bound to one program",
+      "slug": "certified-taps-turn-bounded-cost-probes-into-a-guarantee-bound-to-one-program",
+      "inputs": [
+        "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
+        "concealment-pressure-comes-from-the-rewards-not-the-model"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2612.31144",
+        "https://alignment.anthropic.com/reports/active-concealment-of-information/",
+        "https://openai.com/index/how-we-detect-frontier-model-misalignment/",
+        "https://arxiv.org/html/2609.19101v2",
+        "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://www.goodfire.com/research/reward-hacking-activation-monitors"
+      ],
+      "created_at": "2027-01-02T06:06:51Z",
+      "updated_at": "2027-01-02T06:06:51Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/certified-taps-turn-bounded-cost-probes-into-a-guarantee-bound-to-one-program.md"
     }
   ],
   "edges": [
@@ -81097,6 +81150,69 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-quality-drift-fairness-continuous-evaluation",
+      "target": "eval-gate",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow",
+      "target": "eval-gate",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-judge-calibration-meta-evaluation",
+      "target": "eval-gate",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-judges-and-golden-datasets-are-the-weakest-links-in-eval-gates-softwareseni",
+      "target": "eval-gate",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-judges-and-golden-datasets-are-the-weakest-links-in-eval-gates-softwareseni",
+      "target": "eval-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-judges-and-golden-datasets-are-the-weakest-links-in-eval-gates-softwareseni",
+      "target": "test-retest-reliability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-part-2-evals-as-a-deployment-gate-and-how-to-know-when-they-drift",
+      "target": "eval-gate",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-ci-gate-misses-slow-leaks-baselines-and-shadow-evals-catch-them",
+      "target": "eval-gate",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "psi-trips-and-a-weekly-shadow-eval-keep-a-stale-gate-honest",
+      "target": "eval-gate",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -81995,6 +82111,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems",
       "target": "raw-causal-judge-evaluation-calibrated-surrogate-metrics-for-llm-systems"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
+      "target": "raw-certified-taps-private-white-box-monitoring-for-agentic-supply-chains"
     },
     {
       "type": "SUMMARIZES",
@@ -88399,6 +88520,16 @@
       "type": "SYNTHESIZES",
       "source": "catalog-pruning-is-necessary-but-retrieval-must-also-fail-loud",
       "target": "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "certified-taps-turn-bounded-cost-probes-into-a-guarantee-bound-to-one-program",
+      "target": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "certified-taps-turn-bounded-cost-probes-into-a-guarantee-bound-to-one-program",
+      "target": "concealment-pressure-comes-from-the-rewards-not-the-model"
     },
     {
       "type": "SYNTHESIZES",
@@ -97616,64 +97747,43 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-ai-quality-drift-fairness-continuous-evaluation",
-      "target": "eval-gate",
+      "source": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
+      "target": "chain-of-thought",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow",
-      "target": "eval-gate",
+      "source": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
+      "target": "inference-cost",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-judge-calibration-meta-evaluation",
-      "target": "eval-gate",
+      "source": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
+      "target": "reasoning-trace",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-llm-judges-and-golden-datasets-are-the-weakest-links-in-eval-gates-softwareseni",
-      "target": "eval-gate",
+      "source": "certified-taps-turn-bounded-cost-probes-into-a-guarantee-bound-to-one-program",
+      "target": "chain-of-thought",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-llm-judges-and-golden-datasets-are-the-weakest-links-in-eval-gates-softwareseni",
-      "target": "eval-scores",
+      "source": "certified-taps-turn-bounded-cost-probes-into-a-guarantee-bound-to-one-program",
+      "target": "tool-calls",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-llm-judges-and-golden-datasets-are-the-weakest-links-in-eval-gates-softwareseni",
-      "target": "test-retest-reliability",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-part-2-evals-as-a-deployment-gate-and-how-to-know-when-they-drift",
-      "target": "eval-gate",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-ci-gate-misses-slow-leaks-baselines-and-shadow-evals-catch-them",
-      "target": "eval-gate",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "psi-trips-and-a-weekly-shadow-eval-keep-a-stale-gate-honest",
-      "target": "eval-gate",
+      "source": "certified-taps-turn-bounded-cost-probes-into-a-guarantee-bound-to-one-program",
+      "target": "reasoning-trace",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

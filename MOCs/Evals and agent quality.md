@@ -948,6 +948,7 @@
 - [[signed-delegation-receipts-make-each-hop-s-authority-verifiable|Signed delegation receipts make each hop's authority verifiable]]
 - [[one-signature-over-the-whole-call-with-the-issuer-s-stake-on-the-line|One signature over the whole call, with the issuer's stake on the line]]
 - [[drift-alarms-fire-the-refresh-staleness-leakage-and-kappa-gate-it|Drift alarms fire the refresh; staleness, leakage, and kappa gate it]]
+- [[certified-taps-turn-bounded-cost-probes-into-a-guarantee-bound-to-one-program|Certified taps turn bounded-cost probes into a guarantee bound to one program]]
 
 ## Open questions
 
