@@ -5543,6 +5543,13 @@
   "publication": "desplega.ai",
   "date": "2026-08-04"
  },
+ "the-attacker-in-the-mirror-breaking-self-consistency-in-safety-via-anchored-bipolicy-self": {
+  "title": "The Attacker in the Mirror: Breaking Self-Consistency in Safety via Anchored Bipolicy Self-Play",
+  "url": "https://www.alphaxiv.org/abs/2605.08427",
+  "authors": "Gabriele La Malfa, Emanuele La Malfa, Saar Cohen, Jie M Zhang, Michael Luck, Michael Wooldridge, Elizabeth Black",
+  "publication": "Alphaxiv",
+  "date": "2026-05-08"
+ },
  "the-best-laid-schemes-coordinated-sabotage-and-monitoring-in-multi-agent-systems": {
   "title": "The Best-Laid SCHEMEs: Coordinated Sabotage and Monitoring in Multi-Agent Systems",
   "url": "https://arxiv.org/html/2605.29178",
