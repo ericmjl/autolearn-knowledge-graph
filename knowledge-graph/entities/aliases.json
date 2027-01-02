@@ -51976,7 +51976,9 @@
   "budget-matched-reference": {
    "name": "budget-matched reference",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "matched-budget reference"
+   ],
    "status": "auto"
   },
   "search-depth": {
@@ -74454,6 +74456,84 @@
   "majority-verdict-gate": {
    "name": "majority-verdict gate",
    "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "harness-transferability-in-llm-agents-what-transfers-across-what-and-how-should-we-measure-it": {
+   "name": "Harness Transferability in LLM Agents: What Transfers, Across What, and How Should We Measure It?",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ft-eval": {
+   "name": "FT-Eval",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "complete-harness": {
+   "name": "complete harness",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "initial-configuration": {
+   "name": "initial configuration",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reuse": {
+   "name": "Reuse",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "harness-developed-for-the-receiving-planner": {
+   "name": "harness developed for the receiving planner",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "matched-adaptation-and-inference-budgets": {
+   "name": "matched adaptation and inference budgets",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "transferred-harness-gains": {
+   "name": "transferred-harness gains",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "search-history": {
+   "name": "search history",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "video-agent-transfers": {
+   "name": "video-agent transfers",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "harness-built-for-the-receiving-planner": {
+   "name": "harness built for the receiving planner",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "transfer-lift": {
+   "name": "transfer lift",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "coding-agent-studies": {
+   "name": "coding-agent studies",
+   "type": "Concept",
    "aliases": [],
    "status": "auto"
   }
@@ -116861,6 +116941,76 @@
    "string": 0.757,
    "cosine": 0.74,
    "note": "verifier-debt-needs-a-re-validation-discipline-not-a-green-pass",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "FT-Eval",
+   "b": "G-Eval",
+   "b_id": "g-eval",
+   "string": 0.769,
+   "cosine": 0.801,
+   "note": "notes-on-harness-transferability-in-llm-agents-what-transfers-across-what-and-how-should-we",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "complete harness",
+   "b": "Meta-Harness",
+   "b_id": "meta-harness",
+   "string": 0.786,
+   "cosine": 0.758,
+   "note": "notes-on-harness-transferability-in-llm-agents-what-transfers-across-what-and-how-should-we",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "initial configuration",
+   "b": "misconfiguration",
+   "b_id": "misconfiguration",
+   "string": 0.757,
+   "cosine": 0.712,
+   "note": "notes-on-harness-transferability-in-llm-agents-what-transfers-across-what-and-how-should-we",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Reuse",
+   "b": "REFUSE",
+   "b_id": "refuse",
+   "string": 0.909,
+   "cosine": 0.75,
+   "note": "notes-on-harness-transferability-in-llm-agents-what-transfers-across-what-and-how-should-we",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "matched adaptation and inference budgets",
+   "b": "inference budget",
+   "b_id": "inference-budget",
+   "string": 0.582,
+   "cosine": 0.869,
+   "note": "notes-on-harness-transferability-in-llm-agents-what-transfers-across-what-and-how-should-we",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "search history",
+   "b": "shared chat history",
+   "b_id": "shared-chat-history",
+   "string": 0.788,
+   "cosine": 0.631,
+   "note": "transferred-harness-gains-count-only-against-a-matched-budget-reference",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "harness built for the receiving planner",
+   "b": "harness developed for the receiving planner",
+   "b_id": "harness-developed-for-the-receiving-planner",
+   "string": 0.854,
+   "cosine": 0.924,
+   "note": "transferred-harness-gains-count-only-against-a-matched-budget-reference",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

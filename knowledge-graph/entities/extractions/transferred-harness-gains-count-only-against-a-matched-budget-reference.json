@@ -1,0 +1,99 @@
+{
+ "note": "transferred-harness-gains-count-only-against-a-matched-budget-reference",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "2e16dc61744fbb0f",
+ "extracted_at": "2027-01-02T12:15:38-05:00",
+ "prompt_tokens": 1339,
+ "completion_tokens": 1759,
+ "reasoning_tokens": 1149,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 274.1,
+ "completion_tokens_all": 13759,
+ "entities": [
+  {
+   "name": "transferred-harness gains",
+   "type": "Concept",
+   "quote": "Transferred-harness gains only count when the new model clears a matched-budget reference"
+  },
+  {
+   "name": "matched-budget reference",
+   "type": "Concept",
+   "quote": "clears a matched-budget reference, not just the initial configuration"
+  },
+  {
+   "name": "search history",
+   "type": "Concept",
+   "quote": "reuse won in all four domains only once the optimizer inherited and updated the search history"
+  },
+  {
+   "name": "video-agent transfers",
+   "type": "Concept",
+   "quote": "video-agent transfers beat the initial configuration in five of six planner transfers"
+  },
+  {
+   "name": "harness built for the receiving planner",
+   "type": "Concept",
+   "quote": "fell short of a harness built for the receiving planner in all six"
+  },
+  {
+   "name": "transfer lift",
+   "type": "Metric",
+   "quote": "the two coding-agent studies reported a transfer lift of 3.4 to 10.1 percentage points"
+  },
+  {
+   "name": "coding-agent studies",
+   "type": "Concept",
+   "quote": "the two coding-agent studies reported a transfer lift of 3.4 to 10.1 percentage points"
+  }
+ ],
+ "relations": [
+  {
+   "source": "video-agent transfers",
+   "relation": "contrasts_with",
+   "target": "harness built for the receiving planner",
+   "quote": "video-agent transfers beat the initial configuration in five of six planner transfers yet fell short of a harness built for the receiving planner in all six",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts video-agent transfers with a harness built for the receiving planner."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "reuse",
+    "relation": "depends_on",
+    "target": "search history",
+    "quote": "reuse won in all four domains only once the optimizer inherited and updated the search history"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 7,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "transferred-harness gains",
+   "relation": "uses",
+   "target": "matched-budget reference",
+   "quote": "Transferred-harness gains only count when the new model clears a matched-budget reference",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote sets a threshold/comparison; gains count only when clearing the reference, not use."
+  },
+  {
+   "source": "coding-agent studies",
+   "relation": "measured_by",
+   "target": "transfer lift",
+   "quote": "the two coding-agent studies reported a transfer lift of 3.4 to 10.1 percentage points",
+   "verifier": "co_mention",
+   "verifier_reason": "Studies report a transfer lift statistic; no clear measurement/evaluation on it."
+  }
+ ]
+}

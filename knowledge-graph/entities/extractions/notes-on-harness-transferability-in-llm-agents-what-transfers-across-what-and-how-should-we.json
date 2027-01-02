@@ -1,0 +1,123 @@
+{
+ "note": "notes-on-harness-transferability-in-llm-agents-what-transfers-across-what-and-how-should-we",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ddebe38520333145",
+ "extracted_at": "2027-01-02T12:12:52-05:00",
+ "prompt_tokens": 1608,
+ "completion_tokens": 3291,
+ "reasoning_tokens": 2130,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 111.9,
+ "completion_tokens_all": 3291,
+ "entities": [
+  {
+   "name": "Harness Transferability in LLM Agents: What Transfers, Across What, and How Should We Measure It?",
+   "type": "Paper",
+   "quote": "Notes on: Harness Transferability in LLM Agents: What Transfers, Across What, and How Should We Measure It?"
+  },
+  {
+   "name": "FT-Eval",
+   "type": "Method",
+   "quote": "The authors propose FT-Eval to compare reuse and development strategies under matched adaptation and inference budgets."
+  },
+  {
+   "name": "complete harness",
+   "type": "Concept",
+   "quote": "transferring a complete harness across model families improved task success by 3.4 to 10.1 percentage points over the initial configuration"
+  },
+  {
+   "name": "initial configuration",
+   "type": "Concept",
+   "quote": "transferring a complete harness across model families improved task success by 3.4 to 10.1 percentage points over the initial configuration"
+  },
+  {
+   "name": "Reuse",
+   "type": "Concept",
+   "quote": "Reuse improved accuracy over the initial configuration in five of six planner transfers, but fell short of a harness developed for the receiving planner in all six."
+  },
+  {
+   "name": "harness developed for the receiving planner",
+   "type": "Concept",
+   "quote": "Reuse improved accuracy over the initial configuration in five of six planner transfers, but fell short of a harness developed for the receiving planner in all six."
+  },
+  {
+   "name": "task success",
+   "type": "Metric",
+   "quote": "transferring a complete harness across model families improved task success by 3.4 to 10.1 percentage points over the initial configuration"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "Reuse improved accuracy over the initial configuration in five of six planner transfers, but fell short of a harness developed for the receiving planner in all six."
+  },
+  {
+   "name": "matched adaptation and inference budgets",
+   "type": "Concept",
+   "quote": "The authors propose FT-Eval to compare reuse and development strategies under matched adaptation and inference budgets."
+  }
+ ],
+ "relations": [
+  {
+   "source": "complete harness",
+   "relation": "improves_on",
+   "target": "initial configuration",
+   "quote": "transferring a complete harness across model families improved task success by 3.4 to 10.1 percentage points over the initial configuration",
+   "verifier": "supported",
+   "verifier_reason": "Quote says complete harness improved task success over initial configuration."
+  },
+  {
+   "source": "complete harness",
+   "relation": "measured_by",
+   "target": "task success",
+   "quote": "transferring a complete harness across model families improved task success by 3.4 to 10.1 percentage points over the initial configuration",
+   "verifier": "supported",
+   "verifier_reason": "Quote frames improvement in task success as the metric."
+  },
+  {
+   "source": "Reuse",
+   "relation": "improves_on",
+   "target": "initial configuration",
+   "quote": "Reuse improved accuracy over the initial configuration in five of six planner transfers, but fell short of a harness developed for the receiving planner in all six.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Reuse improved accuracy over initial configuration."
+  },
+  {
+   "source": "Reuse",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "Reuse improved accuracy over the initial configuration in five of six planner transfers, but fell short of a harness developed for the receiving planner in all six.",
+   "verifier": "supported",
+   "verifier_reason": "Quote frames accuracy as the metric Reuse improved."
+  },
+  {
+   "source": "Reuse",
+   "relation": "contrasts_with",
+   "target": "harness developed for the receiving planner",
+   "quote": "Reuse improved accuracy over the initial configuration in five of six planner transfers, but fell short of a harness developed for the receiving planner in all six.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets Reuse against receiving-planner-developed harness."
+  },
+  {
+   "source": "FT-Eval",
+   "relation": "uses",
+   "target": "matched adaptation and inference budgets",
+   "quote": "The authors propose FT-Eval to compare reuse and development strategies under matched adaptation and inference budgets.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says FT-Eval compares strategies under matched budgets.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

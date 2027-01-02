@@ -91116,6 +91116,87 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-harness-transferability-in-llm-agents-what-transfers-across-what-and-how-should-we",
+  "kind": "source-note",
+  "surface": "Harness Transferability in LLM Agents: What Transfers, Across What, and How Should We Measure It?",
+  "type": "Paper",
+  "quote": "Notes on: Harness Transferability in LLM Agents: What Transfers, Across What, and How Should We Measure It?",
+  "id": "harness-transferability-in-llm-agents-what-transfers-across-what-and-how-should-we-measure-it",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-harness-transferability-in-llm-agents-what-transfers-across-what-and-how-should-we",
+  "kind": "source-note",
+  "surface": "FT-Eval",
+  "type": "Method",
+  "quote": "The authors propose FT-Eval to compare reuse and development strategies under matched adaptation and inference budgets.",
+  "id": "ft-eval",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-harness-transferability-in-llm-agents-what-transfers-across-what-and-how-should-we",
+  "kind": "source-note",
+  "surface": "complete harness",
+  "type": "Concept",
+  "quote": "transferring a complete harness across model families improved task success by 3.4 to 10.1 percentage points over the initial configuration",
+  "id": "complete-harness",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-harness-transferability-in-llm-agents-what-transfers-across-what-and-how-should-we",
+  "kind": "source-note",
+  "surface": "initial configuration",
+  "type": "Concept",
+  "quote": "transferring a complete harness across model families improved task success by 3.4 to 10.1 percentage points over the initial configuration",
+  "id": "initial-configuration",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-harness-transferability-in-llm-agents-what-transfers-across-what-and-how-should-we",
+  "kind": "source-note",
+  "surface": "Reuse",
+  "type": "Concept",
+  "quote": "Reuse improved accuracy over the initial configuration in five of six planner transfers, but fell short of a harness developed for the receiving planner in all six.",
+  "id": "reuse",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-harness-transferability-in-llm-agents-what-transfers-across-what-and-how-should-we",
+  "kind": "source-note",
+  "surface": "harness developed for the receiving planner",
+  "type": "Concept",
+  "quote": "Reuse improved accuracy over the initial configuration in five of six planner transfers, but fell short of a harness developed for the receiving planner in all six.",
+  "id": "harness-developed-for-the-receiving-planner",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-harness-transferability-in-llm-agents-what-transfers-across-what-and-how-should-we",
+  "kind": "source-note",
+  "surface": "task success",
+  "type": "Metric",
+  "quote": "transferring a complete harness across model families improved task success by 3.4 to 10.1 percentage points over the initial configuration",
+  "id": "task-success",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-harness-transferability-in-llm-agents-what-transfers-across-what-and-how-should-we",
+  "kind": "source-note",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "Reuse improved accuracy over the initial configuration in five of six planner transfers, but fell short of a harness developed for the receiving planner in all six.",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-harness-transferability-in-llm-agents-what-transfers-across-what-and-how-should-we",
+  "kind": "source-note",
+  "surface": "matched adaptation and inference budgets",
+  "type": "Concept",
+  "quote": "The authors propose FT-Eval to compare reuse and development strategies under matched adaptation and inference budgets.",
+  "id": "matched-adaptation-and-inference-budgets",
+  "how": "new"
+ },
+ {
   "note": "notes-on-harnessopt-bench-evaluating-llms-at-harness-optimization",
   "kind": "source-note",
   "surface": "HarnessOpt-Bench",
@@ -144078,7 +144159,7 @@
   "type": "Concept",
   "quote": "The article calls the decay of tests, eval harnesses, LLM judges and instruction files verifier debt",
   "id": "verifier-debt",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-verifier-debt-how-tests-eval-harnesses-llm-judges-and-agents-md-files-go-stale-and-how-to",
@@ -144114,7 +144195,7 @@
   "type": "Tool",
   "quote": "Huo, Wan, Mao and Ginde revised a V-JEPA 2 harness twice",
   "id": "v-jepa-2",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-verifier-debt-how-tests-eval-harnesses-llm-judges-and-agents-md-files-go-stale-and-how-to",
@@ -144141,7 +144222,7 @@
   "type": "Person",
   "quote": "Shahidi and colleagues built AutoRefine to re-tune a judge prompt from workflow outcomes",
   "id": "shahidi",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-verifier-debt-how-tests-eval-harnesses-llm-judges-and-agents-md-files-go-stale-and-how-to",
@@ -144150,7 +144231,7 @@
   "type": "Tool",
   "quote": "in 19 of Claude Sonnet 5.5's 40 stale runs the first check of its own fix was a test run that ran zero tests",
   "id": "claude-sonnet-4.5",
-  "how": "auto-merge string=0.94 cos=0.93"
+  "how": "alias"
  },
  {
   "note": "notes-on-verifier-harness-co-evolution-for-training-free-self-improvement-on-open-ended-tasks",
@@ -182502,6 +182583,69 @@
   "how": "alias"
  },
  {
+  "note": "transferred-harness-gains-count-only-against-a-matched-budget-reference",
+  "kind": "evergreen",
+  "surface": "transferred-harness gains",
+  "type": "Concept",
+  "quote": "Transferred-harness gains only count when the new model clears a matched-budget reference",
+  "id": "transferred-harness-gains",
+  "how": "new"
+ },
+ {
+  "note": "transferred-harness-gains-count-only-against-a-matched-budget-reference",
+  "kind": "evergreen",
+  "surface": "matched-budget reference",
+  "type": "Concept",
+  "quote": "clears a matched-budget reference, not just the initial configuration",
+  "id": "budget-matched-reference",
+  "how": "auto-merge string=1.00 cos=0.96"
+ },
+ {
+  "note": "transferred-harness-gains-count-only-against-a-matched-budget-reference",
+  "kind": "evergreen",
+  "surface": "search history",
+  "type": "Concept",
+  "quote": "reuse won in all four domains only once the optimizer inherited and updated the search history",
+  "id": "search-history",
+  "how": "new"
+ },
+ {
+  "note": "transferred-harness-gains-count-only-against-a-matched-budget-reference",
+  "kind": "evergreen",
+  "surface": "video-agent transfers",
+  "type": "Concept",
+  "quote": "video-agent transfers beat the initial configuration in five of six planner transfers",
+  "id": "video-agent-transfers",
+  "how": "new"
+ },
+ {
+  "note": "transferred-harness-gains-count-only-against-a-matched-budget-reference",
+  "kind": "evergreen",
+  "surface": "harness built for the receiving planner",
+  "type": "Concept",
+  "quote": "fell short of a harness built for the receiving planner in all six",
+  "id": "harness-built-for-the-receiving-planner",
+  "how": "new"
+ },
+ {
+  "note": "transferred-harness-gains-count-only-against-a-matched-budget-reference",
+  "kind": "evergreen",
+  "surface": "transfer lift",
+  "type": "Metric",
+  "quote": "the two coding-agent studies reported a transfer lift of 3.4 to 10.1 percentage points",
+  "id": "transfer-lift",
+  "how": "new"
+ },
+ {
+  "note": "transferred-harness-gains-count-only-against-a-matched-budget-reference",
+  "kind": "evergreen",
+  "surface": "coding-agent studies",
+  "type": "Concept",
+  "quote": "the two coding-agent studies reported a transfer lift of 3.4 to 10.1 percentage points",
+  "id": "coding-agent-studies",
+  "how": "new"
+ },
+ {
   "note": "transient-error-classes-and-circuit-breaker-thresholds-bound-retries",
   "kind": "evergreen",
   "surface": "transient classes",
@@ -184434,7 +184578,7 @@
   "type": "Concept",
   "quote": "A green check says the check ran, not that it still measures the right thing",
   "id": "green-check",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "verifier-debt-needs-a-re-validation-discipline-not-a-green-pass",
@@ -184461,7 +184605,7 @@
   "type": "Method",
   "quote": "A re-validation discipline is the remedy: diff per-test verdicts on every harness change",
   "id": "re-validation-discipline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "verifier-debt-needs-a-re-validation-discipline-not-a-green-pass",
@@ -184488,7 +184632,7 @@
   "type": "Method",
   "quote": "a majority-verdict gate missed 69 of the 214 changes including 43 regressions",
   "id": "majority-verdict-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "verifier-debt-needs-a-re-validation-discipline-not-a-green-pass",

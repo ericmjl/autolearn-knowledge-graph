@@ -1,0 +1,38 @@
+{
+ "note": "transferred-harness-gains-count-only-against-a-matched-budget-reference",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 952,
+ "completion_tokens": 766,
+ "reasoning_tokens": 625,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 27.2,
+ "completion_tokens_all": 766,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "transferred-harness gains",
+   "relation": "uses",
+   "target": "matched-budget reference",
+   "verdict": "co_mention",
+   "reason": "Quote sets a threshold/comparison; gains count only when clearing the reference, not use."
+  },
+  {
+   "id": 1,
+   "source": "video-agent transfers",
+   "relation": "contrasts_with",
+   "target": "harness built for the receiving planner",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts video-agent transfers with a harness built for the receiving planner."
+  },
+  {
+   "id": 2,
+   "source": "coding-agent studies",
+   "relation": "measured_by",
+   "target": "transfer lift",
+   "verdict": "co_mention",
+   "reason": "Studies report a transfer lift statistic; no clear measurement/evaluation on it."
+  }
+ ]
+}

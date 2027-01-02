@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-harness-transferability-in-llm-agents-what-transfers-across-what-and-how-should-we",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1105,
+ "completion_tokens": 965,
+ "reasoning_tokens": 733,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 26.3,
+ "completion_tokens_all": 965,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "complete harness",
+   "relation": "improves_on",
+   "target": "initial configuration",
+   "verdict": "supported",
+   "reason": "Quote says complete harness improved task success over initial configuration."
+  },
+  {
+   "id": 1,
+   "source": "complete harness",
+   "relation": "measured_by",
+   "target": "task success",
+   "verdict": "supported",
+   "reason": "Quote frames improvement in task success as the metric."
+  },
+  {
+   "id": 2,
+   "source": "Reuse",
+   "relation": "improves_on",
+   "target": "initial configuration",
+   "verdict": "supported",
+   "reason": "Quote says Reuse improved accuracy over initial configuration."
+  },
+  {
+   "id": 3,
+   "source": "Reuse",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Quote frames accuracy as the metric Reuse improved."
+  },
+  {
+   "id": 4,
+   "source": "Reuse",
+   "relation": "contrasts_with",
+   "target": "harness developed for the receiving planner",
+   "verdict": "supported",
+   "reason": "Quote sets Reuse against receiving-planner-developed harness."
+  },
+  {
+   "id": 5,
+   "source": "FT-Eval",
+   "relation": "uses",
+   "target": "matched adaptation and inference budgets",
+   "verdict": "supported",
+   "reason": "Quote says FT-Eval compares strategies under matched budgets."
+  }
+ ]
+}
