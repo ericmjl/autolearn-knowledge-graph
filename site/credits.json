@@ -6075,6 +6075,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "verifier-debt-how-tests-eval-harnesses-llm-judges-and-agents-md-files-go-stale-and-how-to": {
+  "title": "Verifier Debt: How Tests, Eval Harnesses, LLM Judges and AGENTS.md Files Go Stale, and How to Re-Validate Them",
+  "url": "https://orangepro.ai/blog/verifier-debt",
+  "authors": "Aamir Siddiqui",
+  "publication": "OrangePro",
+  "date": "2026-11-22"
+ },
  "verifier-harness-co-evolution-for-training-free-self-improvement-on-open-ended-tasks": {
   "title": "Verifier–Harness Co-Evolution for Training-Free Self-Improvement on Open-Ended Tasks",
   "url": "https://arxiv.org/html/2610.17609v1",
