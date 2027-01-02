@@ -63995,7 +63995,9 @@
   "agent-trace": {
    "name": "Agent Trace",
    "type": "Dataset",
-   "aliases": [],
+   "aliases": [
+    "agent traces"
+   ],
    "status": "auto"
   },
   "in-session-drift": {
@@ -73692,6 +73694,90 @@
   },
   "empirical-generalization-error": {
    "name": "empirical generalization error",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "head-based-sampling": {
+   "name": "Head-based sampling",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tail-based-sampling": {
+   "name": "tail-based sampling",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "traceidratiobasedsampler": {
+   "name": "TraceIdRatioBasedSampler",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "four-bucket-slice": {
+   "name": "four-bucket slice",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "root-span-tag-propagation": {
+   "name": "Root-span tag propagation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rare-failure-detection": {
+   "name": "rare-failure detection",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "attribute-combination-coverage": {
+   "name": "attribute-combination coverage",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "storage-tiering": {
+   "name": "Storage tiering",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "metadata-only-index": {
+   "name": "metadata-only index",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "clickhouse": {
+   "name": "ClickHouse",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-stratum-floors": {
+   "name": "per-stratum floors",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "inference-budget": {
+   "name": "inference budget",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sampling-contract": {
+   "name": "sampling contract",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "release-calendar": {
+   "name": "release calendar",
    "type": "Concept",
    "aliases": [],
    "status": "auto"
@@ -115550,6 +115636,36 @@
    "string": 0.765,
    "cosine": 0.824,
    "note": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Head-based sampling",
+   "b": "Risk-based sampling",
+   "b_id": "risk-based-sampling",
+   "string": 0.789,
+   "cosine": 0.769,
+   "note": "notes-on-trace-sampling-for-agents-which-of-10-million-daily-spans-are-worth-keeping-tianpan-co",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "tail-based sampling",
+   "b": "Head-based sampling",
+   "b_id": "head-based-sampling",
+   "string": 0.842,
+   "cosine": 0.814,
+   "note": "notes-on-trace-sampling-for-agents-which-of-10-million-daily-spans-are-worth-keeping-tianpan-co",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "sampling contract",
+   "b": "sprint contract",
+   "b_id": "sprint-contract",
+   "string": 0.812,
+   "cosine": 0.75,
+   "note": "tail-based-sampling-with-per-stratum-floors-keeps-rare-agent-failures-visible",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

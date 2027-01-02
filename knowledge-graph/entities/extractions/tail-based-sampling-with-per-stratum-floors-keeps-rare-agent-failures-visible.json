@@ -1,0 +1,123 @@
+{
+ "note": "tail-based-sampling-with-per-stratum-floors-keeps-rare-agent-failures-visible",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "06c703ab3d4fcd08",
+ "extracted_at": "2027-01-02T02:10:43-05:00",
+ "prompt_tokens": 1766,
+ "completion_tokens": 6055,
+ "reasoning_tokens": 5168,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 132.5,
+ "completion_tokens_all": 6055,
+ "entities": [
+  {
+   "name": "tail-based sampling",
+   "type": "Concept",
+   "quote": "Tail-based sampling with per-stratum floors keeps the rare agent failures that uniform sampling averages away."
+  },
+  {
+   "name": "uniform sampling",
+   "type": "Concept",
+   "quote": "Tail-based sampling with per-stratum floors keeps the rare agent failures that uniform sampling averages away."
+  },
+  {
+   "name": "per-stratum floors",
+   "type": "Concept",
+   "quote": "Tail-based sampling with per-stratum floors keeps the rare agent failures that uniform sampling averages away."
+  },
+  {
+   "name": "ClickHouse",
+   "type": "Tool",
+   "quote": "a 30-day warm tier (ClickHouse compresses agent traces 10 to 50 times)"
+  },
+  {
+   "name": "warm tier",
+   "type": "Concept",
+   "quote": "a 30-day warm tier (ClickHouse compresses agent traces 10 to 50 times)"
+  },
+  {
+   "name": "root-span tag propagation",
+   "type": "Concept",
+   "quote": "The synthesis is a stratum floor plus a selection rule under one contract: floors per tenant and task type, behaviors as grading strata, root-span tag propagation, a metadata index that outlives the payload, and a policy reviewed next to the inference spend."
+  },
+  {
+   "name": "metadata-only index",
+   "type": "Concept",
+   "quote": "a metadata-only index kept 90 days so that \"we don't have the trace, but we have the receipt\" is a real answer."
+  },
+  {
+   "name": "population ledger",
+   "type": "Concept",
+   "quote": "the population ledger is the only honest raw count"
+  },
+  {
+   "name": "inference budget",
+   "type": "Concept",
+   "quote": "The sampling policy belongs on the same review document as the inference budget"
+  },
+  {
+   "name": "TianPan",
+   "type": "Organization",
+   "quote": "the TianPan trace-sampling source moves the keep/drop decision to trace end"
+  },
+  {
+   "name": "sampling contract",
+   "type": "Concept",
+   "quote": "review the sampling contract beside the inference budget, not beside the release calendar"
+  },
+  {
+   "name": "release calendar",
+   "type": "Concept",
+   "quote": "review the sampling contract beside the inference budget, not beside the release calendar"
+  }
+ ],
+ "relations": [
+  {
+   "source": "tail-based sampling",
+   "relation": "contrasts_with",
+   "target": "uniform sampling",
+   "quote": "Tail-based sampling with per-stratum floors keeps the rare agent failures that uniform sampling averages away.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets tail-based sampling against uniform sampling."
+  },
+  {
+   "source": "tail-based sampling",
+   "relation": "uses",
+   "target": "per-stratum floors",
+   "quote": "Tail-based sampling with per-stratum floors keeps the rare agent failures that uniform sampling averages away.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says tail-based sampling uses per-stratum floors.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "sampling contract",
+   "relation": "contrasts_with",
+   "target": "release calendar",
+   "quote": "review the sampling contract beside the inference budget, not beside the release calendar",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts reviewing sampling contract with release calendar."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "warm tier",
+   "relation": "uses",
+   "target": "ClickHouse",
+   "quote": "a 30-day warm tier (ClickHouse compresses agent traces 10 to 50 times)",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions warm tier and ClickHouse but does not assert use."
+  }
+ ]
+}

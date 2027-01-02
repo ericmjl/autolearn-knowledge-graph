@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-trace-sampling-for-agents-which-of-10-million-daily-spans-are-worth-keeping-tianpan-co",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1082,
+ "completion_tokens": 1394,
+ "reasoning_tokens": 1139,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 29.3,
+ "completion_tokens_all": 1394,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Head-based sampling",
+   "relation": "uses",
+   "target": "TraceIdRatioBasedSampler",
+   "verdict": "supported",
+   "reason": "Quote ties head-based sampling to TraceIdRatioBasedSampler's trace-start coin flip."
+  },
+  {
+   "id": 1,
+   "source": "tail-based sampling",
+   "relation": "uses",
+   "target": "four-bucket slice",
+   "verdict": "supported",
+   "reason": "Quote explicitly says tail-based sampling keeps a four-bucket slice."
+  },
+  {
+   "id": 2,
+   "source": "tail-based sampling",
+   "relation": "depends_on",
+   "target": "Root-span tag propagation",
+   "verdict": "supported",
+   "reason": "Quote says root-span tag propagation is non-negotiable for tail-based sampling."
+  },
+  {
+   "id": 3,
+   "source": "rare-failure detection",
+   "relation": "uses",
+   "target": "attribute-combination coverage",
+   "verdict": "co_mention",
+   "reason": "Quote says rare-failure detection targets coverage, not that it uses it."
+  },
+  {
+   "id": 4,
+   "source": "metadata-only index",
+   "relation": "part_of",
+   "target": "Storage tiering",
+   "verdict": "supported",
+   "reason": "Quote lists metadata-only index as part of storage tiering."
+  },
+  {
+   "id": 5,
+   "source": "warm tier",
+   "relation": "uses",
+   "target": "ClickHouse",
+   "verdict": "co_mention",
+   "reason": "ClickHouse is mentioned as achieving compression, not as used by warm tier."
+  }
+ ]
+}

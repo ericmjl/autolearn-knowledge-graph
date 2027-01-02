@@ -1,0 +1,152 @@
+{
+ "note": "notes-on-trace-sampling-for-agents-which-of-10-million-daily-spans-are-worth-keeping-tianpan-co",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "56b4b03f2cf2710b",
+ "extracted_at": "2027-01-02T02:10:33-05:00",
+ "prompt_tokens": 2108,
+ "completion_tokens": 5544,
+ "reasoning_tokens": 4435,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 122.4,
+ "completion_tokens_all": 5544,
+ "entities": [
+  {
+   "name": "agent traces",
+   "type": "Concept",
+   "quote": "agent traces run about 25 kilobytes each, ~50 times larger than a traditional API trace"
+  },
+  {
+   "name": "Head-based sampling",
+   "type": "Method",
+   "quote": "Head-based sampling is wrong for agents because interesting properties are not knowable at trace start"
+  },
+  {
+   "name": "tail-based sampling",
+   "type": "Method",
+   "quote": "tail-based sampling at the collector is the only mode that knows what just happened"
+  },
+  {
+   "name": "TraceIdRatioBasedSampler",
+   "type": "Tool",
+   "quote": "A TraceIdRatioBasedSampler flips a coin at trace start"
+  },
+  {
+   "name": "four-bucket slice",
+   "type": "Concept",
+   "quote": "Tail-based sampling keeps a four-bucket slice: errors, cost outliers, low-eval-score traces, and a 1-5% stratified healthy sample."
+  },
+  {
+   "name": "Root-span tag propagation",
+   "type": "Method",
+   "quote": "Root-span tag propagation is non-negotiable for tail-based sampling."
+  },
+  {
+   "name": "rare-failure detection",
+   "type": "Concept",
+   "quote": "Rare-failure detection targets attribute-combination coverage, not trace count."
+  },
+  {
+   "name": "attribute-combination coverage",
+   "type": "Concept",
+   "quote": "Rare-failure detection targets attribute-combination coverage, not trace count."
+  },
+  {
+   "name": "Storage tiering",
+   "type": "Method",
+   "quote": "Storage tiering separates hot, warm and cold by explicit promotion criteria, plus a metadata-only index that outlives the payload."
+  },
+  {
+   "name": "metadata-only index",
+   "type": "Tool",
+   "quote": "Storage tiering separates hot, warm and cold by explicit promotion criteria, plus a metadata-only index that outlives the payload."
+  },
+  {
+   "name": "warm tier",
+   "type": "Concept",
+   "quote": "warm tier keeps full payloads 30 days at lower cost (ClickHouse achieving 10-50x compression on agent traces)"
+  },
+  {
+   "name": "ClickHouse",
+   "type": "Tool",
+   "quote": "warm tier keeps full payloads 30 days at lower cost (ClickHouse achieving 10-50x compression on agent traces)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Head-based sampling",
+   "relation": "uses",
+   "target": "TraceIdRatioBasedSampler",
+   "quote": "Head-based sampling is wrong for agents because interesting properties are not knowable at trace start. A TraceIdRatioBasedSampler flips a coin at trace start",
+   "verifier": "supported",
+   "verifier_reason": "Quote ties head-based sampling to TraceIdRatioBasedSampler's trace-start coin flip.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "tail-based sampling",
+   "relation": "uses",
+   "target": "four-bucket slice",
+   "quote": "Tail-based sampling keeps a four-bucket slice: errors, cost outliers, low-eval-score traces, and a 1-5% stratified healthy sample.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says tail-based sampling keeps a four-bucket slice.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "tail-based sampling",
+   "relation": "depends_on",
+   "target": "Root-span tag propagation",
+   "quote": "Root-span tag propagation is non-negotiable for tail-based sampling.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says root-span tag propagation is non-negotiable for tail-based sampling."
+  },
+  {
+   "source": "metadata-only index",
+   "relation": "part_of",
+   "target": "Storage tiering",
+   "quote": "Storage tiering separates hot, warm and cold by explicit promotion criteria, plus a metadata-only index that outlives the payload.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists metadata-only index as part of storage tiering."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Head-based sampling",
+    "relation": "contrasts_with",
+    "target": "tail-based sampling",
+    "quote": "Head-based sampling is wrong for agents because interesting properties are not knowable at trace start; tail-based sampling at the collector is the only mode that knows what just happened."
+   },
+   "reason": "quote not in note"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "rare-failure detection",
+   "relation": "uses",
+   "target": "attribute-combination coverage",
+   "quote": "Rare-failure detection targets attribute-combination coverage, not trace count.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says rare-failure detection targets coverage, not that it uses it."
+  },
+  {
+   "source": "warm tier",
+   "relation": "uses",
+   "target": "ClickHouse",
+   "quote": "warm tier keeps full payloads 30 days at lower cost (ClickHouse achieving 10-50x compression on agent traces)",
+   "verifier": "co_mention",
+   "verifier_reason": "ClickHouse is mentioned as achieving compression, not as used by warm tier."
+  }
+ ]
+}

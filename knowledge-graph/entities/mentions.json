@@ -68847,7 +68847,7 @@
   "type": "Paper",
   "quote": "Notes on: Certified Taps: Private White-Box Monitoring for Agentic Supply Chains",
   "id": "certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
@@ -68856,7 +68856,7 @@
   "type": "Concept",
   "quote": "The authors introduce certified taps, a class of white-box monitoring mechanisms",
   "id": "certified-taps",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
@@ -68865,7 +68865,7 @@
   "type": "Method",
   "quote": "white-box taps (linear probes and chain-of-thought monitors) read internal activations or reasoning traces",
   "id": "white-box-taps",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
@@ -68874,7 +68874,7 @@
   "type": "Concept",
   "quote": "separate stronger over black-box monitoring",
   "id": "blackbox-monitoring",
-  "how": "auto-merge string=0.97 cos=0.94"
+  "how": "alias"
  },
  {
   "note": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
@@ -68901,7 +68901,7 @@
   "type": "Tool",
   "quote": "Certification audits the tap inside a trusted execution environment",
   "id": "trusted-execution-environment",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
@@ -68910,7 +68910,7 @@
   "type": "Concept",
   "quote": "against a secret test environment",
   "id": "secret-test-environment",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
@@ -68919,7 +68919,7 @@
   "type": "Concept",
   "quote": "across trust boundaries in multi-provider agent supply chains",
   "id": "multi-provider-agent-supply-chains",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
@@ -68928,7 +68928,7 @@
   "type": "Method",
   "quote": "Certification audits the tap inside a trusted execution environment",
   "id": "certification",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
@@ -68937,7 +68937,7 @@
   "type": "Metric",
   "quote": "the certificate attests monitoring efficacy",
   "id": "monitoring-efficacy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
@@ -68955,7 +68955,7 @@
   "type": "Tool",
   "quote": "Anthropic's Constitutional Classifiers++ uses a linear probe on Claude Opus 4.0 traffic",
   "id": "constitutional-classifiers++",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
@@ -68964,7 +68964,7 @@
   "type": "Tool",
   "quote": "on Claude Opus 4.0 traffic",
   "id": "claude-opus-4.7",
-  "how": "auto-merge string=0.93 cos=0.93"
+  "how": "alias"
  },
  {
   "note": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
@@ -68973,7 +68973,7 @@
   "type": "Method",
   "quote": "probe-LLM cascades for Gemini invoke the LLM on less than 10% of inputs",
   "id": "probe-llm-cascades",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
@@ -69000,7 +69000,7 @@
   "type": "Method",
   "quote": "the mean-pooled probe achieves 0.965",
   "id": "mean-pooled-probe",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
@@ -69027,7 +69027,7 @@
   "type": "Concept",
   "quote": "Measurement granularity trades reuse against leakage.",
   "id": "measurement-granularity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
@@ -69036,7 +69036,7 @@
   "type": "Concept",
   "quote": "Releasing false-negative and false-positive counts over n trials supports every linear cost policy (a, b, theta)",
   "id": "linear-cost-policy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
@@ -69045,7 +69045,7 @@
   "type": "Concept",
   "quote": "a fixed-threshold release leaks 1 bit",
   "id": "fixed-threshold-release",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
@@ -69054,7 +69054,7 @@
   "type": "Concept",
   "quote": "per-trial outcomes leak 2n bits",
   "id": "per-trial-outcomes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
@@ -69063,7 +69063,7 @@
   "type": "Concept",
   "quote": "empirical generalization error inflates by O(sqrt(q log K / n))",
   "id": "empirical-generalization-error",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-certified-taps-private-white-box-monitoring-for-agentic-supply-chains",
@@ -140382,6 +140382,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-trace-sampling-for-agents-which-of-10-million-daily-spans-are-worth-keeping-tianpan-co",
+  "kind": "source-note",
+  "surface": "agent traces",
+  "type": "Concept",
+  "quote": "agent traces run about 25 kilobytes each, ~50 times larger than a traditional API trace",
+  "id": "agent-trace",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-trace-sampling-for-agents-which-of-10-million-daily-spans-are-worth-keeping-tianpan-co",
+  "kind": "source-note",
+  "surface": "Head-based sampling",
+  "type": "Method",
+  "quote": "Head-based sampling is wrong for agents because interesting properties are not knowable at trace start",
+  "id": "head-based-sampling",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-trace-sampling-for-agents-which-of-10-million-daily-spans-are-worth-keeping-tianpan-co",
+  "kind": "source-note",
+  "surface": "tail-based sampling",
+  "type": "Method",
+  "quote": "tail-based sampling at the collector is the only mode that knows what just happened",
+  "id": "tail-based-sampling",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-trace-sampling-for-agents-which-of-10-million-daily-spans-are-worth-keeping-tianpan-co",
+  "kind": "source-note",
+  "surface": "TraceIdRatioBasedSampler",
+  "type": "Tool",
+  "quote": "A TraceIdRatioBasedSampler flips a coin at trace start",
+  "id": "traceidratiobasedsampler",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-trace-sampling-for-agents-which-of-10-million-daily-spans-are-worth-keeping-tianpan-co",
+  "kind": "source-note",
+  "surface": "four-bucket slice",
+  "type": "Concept",
+  "quote": "Tail-based sampling keeps a four-bucket slice: errors, cost outliers, low-eval-score traces, and a 1-5% stratified healthy sample.",
+  "id": "four-bucket-slice",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-trace-sampling-for-agents-which-of-10-million-daily-spans-are-worth-keeping-tianpan-co",
+  "kind": "source-note",
+  "surface": "Root-span tag propagation",
+  "type": "Method",
+  "quote": "Root-span tag propagation is non-negotiable for tail-based sampling.",
+  "id": "root-span-tag-propagation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-trace-sampling-for-agents-which-of-10-million-daily-spans-are-worth-keeping-tianpan-co",
+  "kind": "source-note",
+  "surface": "rare-failure detection",
+  "type": "Concept",
+  "quote": "Rare-failure detection targets attribute-combination coverage, not trace count.",
+  "id": "rare-failure-detection",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-trace-sampling-for-agents-which-of-10-million-daily-spans-are-worth-keeping-tianpan-co",
+  "kind": "source-note",
+  "surface": "attribute-combination coverage",
+  "type": "Concept",
+  "quote": "Rare-failure detection targets attribute-combination coverage, not trace count.",
+  "id": "attribute-combination-coverage",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-trace-sampling-for-agents-which-of-10-million-daily-spans-are-worth-keeping-tianpan-co",
+  "kind": "source-note",
+  "surface": "Storage tiering",
+  "type": "Method",
+  "quote": "Storage tiering separates hot, warm and cold by explicit promotion criteria, plus a metadata-only index that outlives the payload.",
+  "id": "storage-tiering",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-trace-sampling-for-agents-which-of-10-million-daily-spans-are-worth-keeping-tianpan-co",
+  "kind": "source-note",
+  "surface": "metadata-only index",
+  "type": "Tool",
+  "quote": "Storage tiering separates hot, warm and cold by explicit promotion criteria, plus a metadata-only index that outlives the payload.",
+  "id": "metadata-only-index",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-trace-sampling-for-agents-which-of-10-million-daily-spans-are-worth-keeping-tianpan-co",
+  "kind": "source-note",
+  "surface": "warm tier",
+  "type": "Concept",
+  "quote": "warm tier keeps full payloads 30 days at lower cost (ClickHouse achieving 10-50x compression on agent traces)",
+  "id": "warm-tier",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-trace-sampling-for-agents-which-of-10-million-daily-spans-are-worth-keeping-tianpan-co",
+  "kind": "source-note",
+  "surface": "ClickHouse",
+  "type": "Tool",
+  "quote": "warm tier keeps full payloads 30 days at lower cost (ClickHouse achieving 10-50x compression on agent traces)",
+  "id": "clickhouse",
+  "how": "new"
+ },
+ {
   "note": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
   "kind": "source-note",
   "surface": "TraceLab",
@@ -176686,6 +176794,114 @@
   "quote": "The agentic-spend note names the levers that decide whether a workflow saves money: scope, routing, automated verification and token control.",
   "id": "token-control",
   "how": "alias"
+ },
+ {
+  "note": "tail-based-sampling-with-per-stratum-floors-keeps-rare-agent-failures-visible",
+  "kind": "evergreen",
+  "surface": "tail-based sampling",
+  "type": "Concept",
+  "quote": "Tail-based sampling with per-stratum floors keeps the rare agent failures that uniform sampling averages away.",
+  "id": "tail-based-sampling",
+  "how": "alias"
+ },
+ {
+  "note": "tail-based-sampling-with-per-stratum-floors-keeps-rare-agent-failures-visible",
+  "kind": "evergreen",
+  "surface": "uniform sampling",
+  "type": "Concept",
+  "quote": "Tail-based sampling with per-stratum floors keeps the rare agent failures that uniform sampling averages away.",
+  "id": "uniform-sampling",
+  "how": "alias"
+ },
+ {
+  "note": "tail-based-sampling-with-per-stratum-floors-keeps-rare-agent-failures-visible",
+  "kind": "evergreen",
+  "surface": "per-stratum floors",
+  "type": "Concept",
+  "quote": "Tail-based sampling with per-stratum floors keeps the rare agent failures that uniform sampling averages away.",
+  "id": "per-stratum-floors",
+  "how": "new"
+ },
+ {
+  "note": "tail-based-sampling-with-per-stratum-floors-keeps-rare-agent-failures-visible",
+  "kind": "evergreen",
+  "surface": "ClickHouse",
+  "type": "Tool",
+  "quote": "a 30-day warm tier (ClickHouse compresses agent traces 10 to 50 times)",
+  "id": "clickhouse",
+  "how": "alias"
+ },
+ {
+  "note": "tail-based-sampling-with-per-stratum-floors-keeps-rare-agent-failures-visible",
+  "kind": "evergreen",
+  "surface": "warm tier",
+  "type": "Concept",
+  "quote": "a 30-day warm tier (ClickHouse compresses agent traces 10 to 50 times)",
+  "id": "warm-tier",
+  "how": "alias"
+ },
+ {
+  "note": "tail-based-sampling-with-per-stratum-floors-keeps-rare-agent-failures-visible",
+  "kind": "evergreen",
+  "surface": "root-span tag propagation",
+  "type": "Concept",
+  "quote": "The synthesis is a stratum floor plus a selection rule under one contract: floors per tenant and task type, behaviors as grading strata, root-span tag propagation, a metadata index that outlives the payload, and a policy reviewed next to the inference spend.",
+  "id": "root-span-tag-propagation",
+  "how": "alias"
+ },
+ {
+  "note": "tail-based-sampling-with-per-stratum-floors-keeps-rare-agent-failures-visible",
+  "kind": "evergreen",
+  "surface": "metadata-only index",
+  "type": "Concept",
+  "quote": "a metadata-only index kept 90 days so that \"we don't have the trace, but we have the receipt\" is a real answer.",
+  "id": "metadata-only-index",
+  "how": "alias"
+ },
+ {
+  "note": "tail-based-sampling-with-per-stratum-floors-keeps-rare-agent-failures-visible",
+  "kind": "evergreen",
+  "surface": "population ledger",
+  "type": "Concept",
+  "quote": "the population ledger is the only honest raw count",
+  "id": "population-ledger",
+  "how": "alias"
+ },
+ {
+  "note": "tail-based-sampling-with-per-stratum-floors-keeps-rare-agent-failures-visible",
+  "kind": "evergreen",
+  "surface": "inference budget",
+  "type": "Concept",
+  "quote": "The sampling policy belongs on the same review document as the inference budget",
+  "id": "inference-budget",
+  "how": "new"
+ },
+ {
+  "note": "tail-based-sampling-with-per-stratum-floors-keeps-rare-agent-failures-visible",
+  "kind": "evergreen",
+  "surface": "TianPan",
+  "type": "Organization",
+  "quote": "the TianPan trace-sampling source moves the keep/drop decision to trace end",
+  "id": "tianpan",
+  "how": "alias"
+ },
+ {
+  "note": "tail-based-sampling-with-per-stratum-floors-keeps-rare-agent-failures-visible",
+  "kind": "evergreen",
+  "surface": "sampling contract",
+  "type": "Concept",
+  "quote": "review the sampling contract beside the inference budget, not beside the release calendar",
+  "id": "sampling-contract",
+  "how": "new"
+ },
+ {
+  "note": "tail-based-sampling-with-per-stratum-floors-keeps-rare-agent-failures-visible",
+  "kind": "evergreen",
+  "surface": "release calendar",
+  "type": "Concept",
+  "quote": "review the sampling contract beside the inference budget, not beside the release calendar",
+  "id": "release-calendar",
+  "how": "new"
  },
  {
   "note": "taint-and-a-capability-gate-are-the-handoff-control-for-untrusted-stages",

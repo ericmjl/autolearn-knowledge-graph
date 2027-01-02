@@ -1,0 +1,46 @@
+{
+ "note": "tail-based-sampling-with-per-stratum-floors-keeps-rare-agent-failures-visible",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 973,
+ "completion_tokens": 681,
+ "reasoning_tokens": 522,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.5,
+ "completion_tokens_all": 681,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "tail-based sampling",
+   "relation": "contrasts_with",
+   "target": "uniform sampling",
+   "verdict": "supported",
+   "reason": "Quote sets tail-based sampling against uniform sampling."
+  },
+  {
+   "id": 1,
+   "source": "tail-based sampling",
+   "relation": "uses",
+   "target": "per-stratum floors",
+   "verdict": "supported",
+   "reason": "Quote says tail-based sampling uses per-stratum floors."
+  },
+  {
+   "id": 2,
+   "source": "warm tier",
+   "relation": "uses",
+   "target": "ClickHouse",
+   "verdict": "co_mention",
+   "reason": "Quote mentions warm tier and ClickHouse but does not assert use."
+  },
+  {
+   "id": 3,
+   "source": "sampling contract",
+   "relation": "contrasts_with",
+   "target": "release calendar",
+   "verdict": "supported",
+   "reason": "Quote contrasts reviewing sampling contract with release calendar."
+  }
+ ]
+}
