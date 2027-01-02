@@ -5844,6 +5844,13 @@
   "publication": "arXiv",
   "date": "2026-06-15"
  },
+ "trace-sampling-for-agents-which-of-10-million-daily-spans-are-worth-keeping-tianpan-co": {
+  "title": "Trace Sampling for Agents: Which of 10 Million Daily Spans Are Worth Keeping - TianPan.co",
+  "url": "https://tianpan.co/blog/2026/04/24/trace-sampling-agents-which-spans-keep",
+  "authors": "Tian Pan",
+  "publication": "Tianpan_Co",
+  "date": "2026-04-24"
+ },
  "tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about": {
   "title": "TraceLab and the Anatomy of a Coding Agent Workload: What 350,000 LLM Steps Reveal About Prefix Caching, Compaction, and Token Budgets — and How to Tune Your Codex CLI Accordingly",
   "url": "https://codex.danielvaughan.com/2026/07/17/tracelab-coding-agent-workload-characterisation-codex-cli-prefix-cache-compaction-token-budget-serving/",
