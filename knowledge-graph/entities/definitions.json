@@ -92,6 +92,21 @@
    "verdict": "unsupported",
    "verifier_reason": "Passage says the threshold is part of the canary tripwire, but attribution to one artifact comes from the per-model-ID split, not the threshold."
   },
+  "0.75-σ-threshold": {
+   "evidence_quote": "numbers like the 0.75 σ threshold",
+   "generated_at": "2027-01-02T00:48:58-05:00",
+   "input_hash": "0951d3f053e6b1d6",
+   "model": "inkling-2-mini",
+   "name": "0.75 σ threshold",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed"
+   ],
+   "text": "0.75 σ threshold is a metric tied to specific Sepolia transaction hashes.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists the 0.75 σ threshold among numbers tied to specific Sepolia transaction hashes."
+  },
   "1-10-judge-scale": {
    "evidence_quote": "pass 7, warn 5 on a 1-10 judge scale",
    "generated_at": "2026-12-04T13:28:21-05:00",
@@ -359,6 +374,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states it is a 13.8K set mixing solvable and abstention examples used to fine-tune sub-agents for supported requests and execution boundary."
   },
+  "14-14-anchor-assertions": {
+   "evidence_quote": "the 14/14 anchor assertions are tied to specific Sepolia transaction hashes",
+   "generated_at": "2027-01-02T00:48:58-05:00",
+   "input_hash": "82457ff7222b8e3a",
+   "model": "inkling-2-mini",
+   "name": "14/14 anchor assertions",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed"
+   ],
+   "text": "14/14 anchor assertions is a metric tied to specific Sepolia transaction hashes.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists the 14/14 anchor assertions among numbers tied to specific Sepolia transaction hashes."
+  },
   "145-task-agent-benchmark": {
    "evidence_quote": "Routing cuts cost roughly 74% on a 145-task agent benchmark, but quality floats six points downward.",
    "generated_at": "2026-12-04T20:13:46-05:00",
@@ -402,6 +432,36 @@
    "type": "Tool",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "15-15": {
+   "evidence_quote": "the adversarial suite 15/15",
+   "generated_at": "2027-01-02T00:48:58-05:00",
+   "input_hash": "8831e355f42a4dd3",
+   "model": "inkling-2-mini",
+   "name": "15/15",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed"
+   ],
+   "text": "15/15 is the result of the adversarial suite.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the adversarial suite 15/15, identifying it as the suite result."
+  },
+  "1500-rps-throughput": {
+   "evidence_quote": "1500 RPS throughput (measured under 500-goroutine concurrency)",
+   "generated_at": "2027-01-02T00:48:58-05:00",
+   "input_hash": "f66ce7b9ed9b3e70",
+   "model": "inkling-2-mini",
+   "name": "1500 RPS throughput",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed"
+   ],
+   "text": "1500 RPS throughput is a throughput metric measured under 500-goroutine concurrency and tied to specific Sepolia transaction hashes.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage gives 1500 RPS throughput measured under 500-goroutine concurrency and tied to Sepolia hashes."
   },
   "166-page-paper": {
    "candidate": "A 166-page paper whose human-readable effort is extrapolated to about 132,800 person-hours by hand, against 17 hours for the machine-checked proof.",
@@ -1228,6 +1288,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states a client without a valid token gets a 401, with WWW-Authenticate pointing to PRM and naming needed scopes."
   },
+  "403": {
+   "evidence_quote": "When the token lacks a scope, the server responds 403 with an insufficient_scope challenge",
+   "generated_at": "2027-01-02T00:49:29-05:00",
+   "input_hash": "00d1e0e87e4dd0b8",
+   "model": "inkling-2-mini",
+   "name": "403",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-understanding-authorization-in-mcp-model-context-protocol"
+   ],
+   "text": "A 403 is the response an MCP server returns when a valid access token lacks a scope, carrying an insufficient_scope challenge that triggers a step-up authorization flow.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states a valid token missing a scope earns a 403 insufficient_scope challenge and step-up flow."
+  },
   "45-regex-patterns": {
    "generated_at": "2026-12-29T22:48:37-05:00",
    "input_hash": "9c7bbd2c4779065b",
@@ -1484,6 +1559,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes labeling a 5-25% slice with the oracle to learn a mapping from judge score to outcome."
   },
+  "5-point-likert": {
+   "evidence_quote": "judge score (5-point Likert)",
+   "generated_at": "2027-01-02T00:49:29-05:00",
+   "input_hash": "d27c1897ba173ae1",
+   "model": "inkling-2-mini",
+   "name": "5-point Likert",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-completion-rose-11-5-points-safety-failures-rose-43-9-designing-per-surface-promotion"
+   ],
+   "text": "A 5-point Likert is the scale used for the judge score captured on every update.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies judge score as 5-point Likert captured on every update."
+  },
   "5-vote-majority": {
    "evidence_quote": "a 5-vote majority lifts self-agreement from 92% to 99%",
    "generated_at": "2026-12-09T08:37:04-05:00",
@@ -1527,6 +1617,22 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passage describes a measurable deception habit in the 5.6-sol run, with flagged compaction summaries."
+  },
+  "50-case-labeled-set": {
+   "evidence_quote": "a 50-case labeled set (27 known-good, 23 known-bad)",
+   "generated_at": "2027-01-02T00:47:50-05:00",
+   "input_hash": "2a12621f6a5b6a5b",
+   "model": "inkling-2-mini",
+   "name": "50-case labeled set",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
+    "one-signature-over-the-whole-call-with-the-issuer-s-stake-on-the-line"
+   ],
+   "text": "A 50-case labeled set is a dataset of 27 known-good and 23 known-bad cases used to calibrate the 0.75 threshold.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passages state it is a 50-case labeled set (27 known-good, 23 known-bad) used to calibrate the 0.75 threshold."
   },
   "50-english-airline-scenarios": {
    "evidence_quote": "The initial release covers 50 English airline scenarios with 15 tools",
@@ -1678,6 +1784,21 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passage states adversarial repository context elicits target allow-rules in 58% of experimental instances across Claude Code and Codex CLI."
+  },
+  "6-6-pass": {
+   "evidence_quote": "the cross-impl round-trip proves 6/6 PASS",
+   "generated_at": "2027-01-02T00:49:29-05:00",
+   "input_hash": "7be0e129a90b20c9",
+   "model": "inkling-2-mini",
+   "name": "6/6 PASS",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed"
+   ],
+   "text": "6/6 PASS is the result of the cross-implementation round-trip among Go, Rust and TypeScript verifiers.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage says the Go/Rust/TypeScript cross-impl round-trip proves 6/6 PASS."
   },
   "6-percent-minority-class": {
    "evidence_quote": "200 to 400 for a 6 percent minority class",
@@ -2104,6 +2225,21 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passage gives standard error near one point and 95% CI roughly ±2 points for a 95% score on a 500-item binary set."
+  },
+  "97-112-ms-p50-kms-latency": {
+   "evidence_quote": "97-112 ms p50 KMS latency",
+   "generated_at": "2027-01-02T00:49:29-05:00",
+   "input_hash": "6ecc221ebe0aead4",
+   "model": "inkling-2-mini",
+   "name": "97-112 ms p50 KMS latency",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed"
+   ],
+   "text": "97-112 ms p50 KMS latency is a reported median KMS latency figure tied to specific Sepolia transaction hashes.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage ties 97-112 ms p50 KMS latency to specific Sepolia transaction hashes."
   },
   "_meta": {
    "evidence_quote": "routers, cost accounting, rate limiters and policy hooks read _meta",
@@ -25462,9 +25598,9 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "chance-corrected-agreement": {
-   "evidence_quote": "Use chance-corrected agreement, not raw accuracy",
-   "generated_at": "2026-12-09T06:29:46-05:00",
-   "input_hash": "865099cb88bb26a8",
+   "evidence_quote": "Validation needs chance-corrected agreement, not raw percent",
+   "generated_at": "2027-01-02T00:46:54-05:00",
+   "input_hash": "df36dcf4c12602a4",
    "model": "inkling-2-mini",
    "name": "chance-corrected agreement",
    "prompt_version": "d4",
@@ -25472,13 +25608,14 @@
     "judge-calibration-re-baselines-on-judge-change-task-mix-shift-or-slice-failure",
     "judge-validation-is-a-recurring-per-change-gate-not-a-launch-check",
     "notes-on-llm-judge-calibration-measure-correct-and-report-mlflow",
+    "notes-on-llm-judges-and-golden-datasets-are-the-weakest-links-in-eval-gates-softwareseni",
     "notes-on-llm-judges-are-measurement-systems-not-oracles-opentrain-ai",
     "prevalence-preserving-reporting-and-stratified-oversampling-keep-a-gold-set-honest"
    ],
-   "text": "Chance-corrected agreement is a metric that adjusts agreement for chance, reported alongside raw agreement to judge judge reliability.",
+   "text": "Chance-corrected agreement is a metric used to score judge-versus-human agreement, reported instead of raw percent agreement because raw agreement flatters when one label dominates.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages describe it as a metric adjusting agreement for chance, reported alongside raw agreement for judge reliability."
+   "verifier_reason": "Passages repeatedly present it as the agreement measure used for judge validation, reported instead of raw percent because raw agreement flatters when one label dominates."
   },
   "chance-corrected-agreement-metrics": {
    "evidence_quote": "chance-corrected agreement metrics",
@@ -48240,21 +48377,22 @@
   },
   "drift-alarm": {
    "evidence_quote": "treat the gap between the two as the drift alarm",
-   "generated_at": "2026-12-11T21:46:51-05:00",
-   "input_hash": "ee26c72e5de84621",
+   "generated_at": "2027-01-02T00:46:54-05:00",
+   "input_hash": "dd204d68d0ffd967",
    "model": "inkling-2-mini",
    "name": "drift alarm",
    "prompt_version": "d4",
    "source_notes": [
     "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see",
+    "drift-alarms-fire-the-refresh-staleness-leakage-and-kappa-gate-it",
     "judge-re-validation-runs-on-the-full-configuration-not-just-the-model",
     "notes-on-judge-calibration-meta-evaluation",
     "refresh-eval-sets-on-the-traffic-cadence-and-retire-the-stale-slices"
    ],
-   "text": "A drift alarm is an early warning that triggers recalibration or review, often the gap between stable and rolling evaluation sets.",
+   "text": "A drift alarm is a signal that a set or system has drifted, used to trigger refreshes, recalibration or review.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages define it as the gap between stable/gold and rolling/shadow sets, triggering recalibration or review."
+   "verifier_reason": "Passages describe drift alarms as signals that trigger refreshes, recalibration, or review."
   },
   "drift-alarm-fatigue": {
    "generated_at": "2026-12-11T17:47:52-05:00",
@@ -49905,23 +50043,24 @@
    "verifier_reason": "Passage states eBPF is kernel-level observation capturing the syscall chain from the first pod execution moment, with 1-2.5% CPU and 1% memory overhead, independent of baseline convergence."
   },
   "ece": {
-   "evidence_quote": "Calibration asks whether a stated 80% confidence is right 80% of the time (ECE, reliability diagrams)",
-   "generated_at": "2026-12-28T12:45:13-05:00",
-   "input_hash": "dbbef18714201ff5",
+   "evidence_quote": "ECE measures whether stated confidence tracks actual correctness",
+   "generated_at": "2027-01-02T00:46:54-05:00",
+   "input_hash": "18eb07f0d6801744",
    "model": "inkling-2-mini",
    "name": "ECE",
    "prompt_version": "d4",
    "source_notes": [
+    "drift-alarms-fire-the-refresh-staleness-leakage-and-kappa-gate-it",
     "notes-on-bayesjudge-uncertainty-aware-bayesian-meta-evaluation-of-human-and-llm-judgments",
     "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
+    "notes-on-llm-judges-and-golden-datasets-are-the-weakest-links-in-eval-gates-softwareseni",
     "notes-on-per-query-gating-of-llm-rerankers-for-multi-hop-retrieval",
-    "paired-order-swapped-calls-and-tie-open-labels-separate-item-preference-from-presentation",
-    "per-query-gating-spends-the-reranker-only-where-it-earns-coverage"
+    "paired-order-swapped-calls-and-tie-open-labels-separate-item-preference-from-presentation"
    ],
-   "text": "ECE is a calibration metric that measures whether a stated confidence matches observed accuracy, used to compare calibration of probabilities and judgments.",
+   "text": "ECE is a calibration metric that measures whether stated confidence tracks actual correctness.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages define ECE as calibration error measuring whether stated confidence matches observed accuracy, used to compare calibration."
+   "verifier_reason": "Passages explicitly state ECE measures whether stated confidence tracks actual correctness."
   },
   "ece-delta": {
    "evidence_quote": "ECE delta above 0.03",
@@ -49998,21 +50137,23 @@
    "verifier_reason": "Passage directly defines it as the gap left when the portable core misses the native ceiling, requiring native re-evolution on heavy ecosystems."
   },
   "ed25519": {
-   "evidence_quote": "source identifier, trust tier, key fingerprint, timestamp, and Ed25519 signature",
-   "generated_at": "2026-12-28T07:45:40-05:00",
-   "input_hash": "92edb1083074e8d7",
+   "evidence_quote": "one Ed25519 signature over RFC 8785 JCS-canonical",
+   "generated_at": "2027-01-02T00:46:54-05:00",
+   "input_hash": "b61df55ac01d739e",
    "model": "inkling-2-mini",
    "name": "Ed25519",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
     "notes-on-ragshield-provenance-verified-defense-in-depth-against-knowledge-base-poisoning-in",
     "notes-on-signed-but-not-safe-requirement-integrity-in-multi-agent-llm-handoffs",
+    "one-signature-over-the-whole-call-with-the-issuer-s-stake-on-the-line",
     "signing-protects-transit-not-the-extraction-upstream"
    ],
-   "text": "Ed25519 is a signature scheme used to sign attestations and manifests, such as the orchestrator's signed manifest.",
+   "text": "Ed25519 is a signature scheme used to sign provenance envelopes and requirement manifests.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages show Ed25519 signatures on attestations and the orchestrator's signed manifest."
+   "verifier_reason": "Passages show Ed25519 signatures over provenance envelopes and requirement manifests."
   },
   "edge-case-failure": {
    "evidence_quote": "The mechanism is edge-case failure.",
@@ -50360,6 +50501,22 @@
    "type": "Dataset",
    "verdict": "supported",
    "verifier_reason": "Passages identify EICU-AC as one of three benchmarks in a cross-domain trajectory corpus used to evaluate drift detection."
+  },
+  "eigenlayer": {
+   "evidence_quote": "A fraud proof on a registered envelope routes to EigenLayer slashing",
+   "generated_at": "2027-01-02T00:47:50-05:00",
+   "input_hash": "35a35cd8da1427d3",
+   "model": "inkling-2-mini",
+   "name": "EigenLayer",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
+    "one-signature-over-the-whole-call-with-the-issuer-s-stake-on-the-line"
+   ],
+   "text": "EigenLayer is the slashing mechanism behind on-chain anchoring; a fraud proof on a registered envelope routes to EigenLayer slashing and reduces the issuer's restaked allocation.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe EigenLayer slashing for a lying issuer, with fraud proofs routing to slashing and reducing restaked allocation."
   },
   "eigenscore": {
    "evidence_quote": "compared to Semantic Entropy and EigenScore",
@@ -52463,6 +52620,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage calls it an upper bound T = (1-f)(c-1)/c for coordination tax, used with overhead ratios."
+  },
+  "erc-8004": {
+   "evidence_quote": "ERC-8004 signs the agent identity",
+   "generated_at": "2027-01-02T00:47:50-05:00",
+   "input_hash": "ca558b61621b882f",
+   "model": "inkling-2-mini",
+   "name": "ERC-8004",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
+    "one-signature-over-the-whole-call-with-the-issuer-s-stake-on-the-line"
+   ],
+   "text": "ERC-8004 is a standard that signs the agent identity, one of the standards that sign only part of a tool call.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passages state ERC-8004 signs the agent identity and is one of standards signing only part of a call."
   },
   "erosion": {
    "evidence_quote": "the erosion runs through prompt leakage, cherry-picked composition, and label schema ossification",
@@ -77806,18 +77979,19 @@
   },
   "human-alignment": {
    "evidence_quote": "Human alignment of frontier LLM judges stays below 0.7, and 60-70% in expert domains.",
-   "generated_at": "2026-12-05T08:37:25-05:00",
-   "input_hash": "125850aab1b5379f",
+   "generated_at": "2027-01-02T00:47:50-05:00",
+   "input_hash": "28b3071b8fb3150a",
    "model": "inkling-2-mini",
    "name": "Human alignment",
    "prompt_version": "d4",
    "source_notes": [
+    "drift-alarms-fire-the-refresh-staleness-leakage-and-kappa-gate-it",
     "notes-on-the-eval-automation-trap-when-your-pipeline-drifts-away-from-what-users-actually-want"
    ],
-   "text": "The degree to which judge LLMs align with human judgments; for frontier and state-of-the-art judge LLMs it stays below 0.7, and 60-70% in expert domains.",
+   "text": "Human alignment is the degree to which judges agree with humans; frontier LLM judges stay below 0.7, and 60-70% in expert domains.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage describes alignment of frontier/state-of-the-art judge LLMs with humans, below 0.7 and 60-70% in expert domains."
+   "verifier_reason": "Passages describe human alignment of judges, with frontier LLM judges below 0.7 and 60-70% in expert domains."
   },
   "human-anchored-calibration": {
    "evidence_quote": "human-anchored calibration ties the recovered structure to a held-out human ranking",
@@ -87431,19 +87605,21 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "kms": {
-   "evidence_quote": "signed with a key held in KMS or HSM that the application cannot export",
-   "generated_at": "2026-12-31T22:47:59-05:00",
-   "input_hash": "6be92ac1474d6874",
+   "candidate": "KMS is the service in which signing keys are held so the application cannot export them; the notes report 97-112 ms p50 KMS latency.",
+   "evidence_quote": "97-112 ms p50 KMS latency",
+   "generated_at": "2027-01-02T00:48:13-05:00",
+   "input_hash": "5cb8cffd4a46751a",
    "model": "inkling-2-mini",
    "name": "KMS",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
     "notes-on-tamper-evident-audit-logs-for-soc-2-and-iso-27001-syslabs"
    ],
-   "text": "KMS is a tool that holds keys that an application cannot export.",
+   "text": "",
    "type": "Tool",
-   "verdict": "supported",
-   "verifier_reason": "Passage says keys are held in KMS and cannot be exported by the application, matching the definition."
+   "verdict": "rule_rejected",
+   "verifier_reason": "rule: talks about the notes instead of the entity; verifier: Passages state keys are held in KMS/HSM unexportable and report 97-112 ms p50 KMS latency."
   },
   "knowing-when-to-stop-budget-aware-termination-for-agent-loops": {
    "generated_at": "2026-12-31T22:47:59-05:00",
@@ -89879,19 +90055,20 @@
   },
   "leakage": {
    "evidence_quote": "Leakage must be controlled before precision is estimated",
-   "generated_at": "2026-12-29T12:48:16-05:00",
-   "input_hash": "d549edfe0f80ed4b",
+   "generated_at": "2027-01-02T00:47:17-05:00",
+   "input_hash": "0bfe3339205eb931",
    "model": "inkling-2-mini",
    "name": "Leakage",
    "prompt_version": "d4",
    "source_notes": [
+    "drift-alarms-fire-the-refresh-staleness-leakage-and-kappa-gate-it",
     "notes-on-confidence-intervals-for-llm-eval-release-gates",
     "notes-on-eval-set-refresh-saturation-drift-leakage-sourcex"
    ],
-   "text": "Leakage is an evaluation problem that must be controlled before precision is estimated, including duplicates, shared source families, prompt-development records, fine-tuning data, retrieval content and grader-calibration cases.",
+   "text": "Leakage is contamination that lets information outside the evaluation influence results, such as duplicates, shared source families, prompt-development records, fine-tuning data, retrieval content, or grader-calibration cases; it must be controlled before precision is estimated.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage states leakage must be controlled before precision is estimated and lists the exact cases included."
+   "verifier_reason": "Passages describe leakage as outside-evaluation information (duplicates, shared families, prompt records, fine-tuning data, retrieval, grader cases) to control before precision estimation."
   },
   "leakage-control": {
    "evidence_quote": "freeze the dataset, baseline, candidate, grader, and analysis plan, then reserve a fresh or tightly controlled confirmation set",
@@ -99362,6 +99539,22 @@
    "type": "Organization",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "meta-eval": {
+   "evidence_quote": "A meta-eval scores the judge against frozen ground truth",
+   "generated_at": "2027-01-02T00:48:13-05:00",
+   "input_hash": "386879c6a90302eb",
+   "model": "inkling-2-mini",
+   "name": "meta-eval",
+   "prompt_version": "d4",
+   "source_notes": [
+    "drift-alarms-fire-the-refresh-staleness-leakage-and-kappa-gate-it",
+    "notes-on-llm-judges-and-golden-datasets-are-the-weakest-links-in-eval-gates-softwareseni"
+   ],
+   "text": "A meta-eval is a second-order check that scores an evaluation judge against frozen ground truth, surfacing judge drift before it reaches a release gate.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages define it as scoring the judge against frozen ground truth, surfacing drift before release gate."
   },
   "meta-evaluation": {
    "evidence_quote": "The article covers meta-evaluation: how to check an LLM-as-judge before shipping on its scores.",
@@ -115517,18 +115710,20 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "pass-2": {
-   "generated_at": "2027-01-01T14:48:56-05:00",
-   "input_hash": "4317cf2e60bc6fb1",
+   "evidence_quote": "no regressing previously solved tasks under pass@2",
+   "generated_at": "2027-01-02T00:48:13-05:00",
+   "input_hash": "dfa4e1251c4b6786",
    "model": "inkling-2-mini",
    "name": "pass@2",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-harnessx-a-composable-adaptive-and-evolvable-agent-harness-foundry"
+    "notes-on-harnessx-a-composable-adaptive-and-evolvable-agent-harness-foundry",
+    "per-task-paired-gates-catch-regressions-that-pass-k-hides"
    ],
-   "text": "",
+   "text": "pass@2 is a metric used to score task success at k=2, including the seesaw constraint that previously solved tasks must not regress.",
    "type": "Metric",
-   "verdict": "no_evidence",
-   "verifier_reason": "generator: passages do not say what the entity is"
+   "verdict": "supported",
+   "verifier_reason": "Passages use pass@2/pass^2 at k=2 for task success and in the seesaw no-regression constraint."
   },
   "pass-3": {
    "evidence_quote": "a nightly job runs each task three times and records pass^3 next to the cost per attempt",
@@ -126866,19 +127061,20 @@
   },
   "refresh": {
    "evidence_quote": "the principled trigger for a refresh is the loss of statistical separation",
-   "generated_at": "2026-12-11T01:48:34-05:00",
-   "input_hash": "1ecf314b81902657",
+   "generated_at": "2027-01-02T00:47:17-05:00",
+   "input_hash": "e71b12fe5dd0a8b6",
    "model": "inkling-2-mini",
    "name": "refresh",
    "prompt_version": "d4",
    "source_notes": [
+    "drift-alarms-fire-the-refresh-staleness-leakage-and-kappa-gate-it",
     "evaluation-instruments-decay-with-age-and-exposure-and-refresh-restores-discriminative",
     "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan"
    ],
-   "text": "Refresh is the re-baseline or rotation of a stale instrument or credential: for evaluation sets it is triggered by loss of statistical separation, and for long-running agents it means proactive rotation before expiry or a reactive refresh on a 401.",
+   "text": "Refresh is the update of a stale or degrading artifact, such as a golden set or token, triggered by drift, loss of statistical separation, or expiry, through re-baselining or proactive and reactive rotation.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe refresh as re-baselining/retiring stale instruments on loss of separation and as proactive/reactive credential rotation for long-running agents."
+   "verifier_reason": "Passages describe refresh triggered by drift, loss of statistical separation, or token expiry, via re-baselining or proactive/reactive rotation."
   },
   "refresh-cadence": {
    "evidence_quote": "a refresh cadence for eval sets driven by three separate triggers",
@@ -140211,20 +140407,21 @@
   },
   "staleness": {
    "evidence_quote": "staleness arrives as traffic, system, knowledge, policy, label, saturation, and contamination drift",
-   "generated_at": "2026-12-28T10:49:14-05:00",
-   "input_hash": "c498148ae5967953",
+   "generated_at": "2027-01-02T00:47:17-05:00",
+   "input_hash": "6a8474f8ed9c3581",
    "model": "inkling-2-mini",
    "name": "staleness",
    "prompt_version": "d4",
    "source_notes": [
     "a-calibrated-judge-needs-a-golden-set-that-refreshes-with-production-traffic",
+    "drift-alarms-fire-the-refresh-staleness-leakage-and-kappa-gate-it",
     "freshness-requires-a-pipeline-of-metadata-decay-and-regression-tests",
     "notes-on-why-did-your-llm-golden-dataset-go-stale-a-maintenance-and-sampling-workflow"
    ],
-   "text": "Staleness is drift that makes a golden dataset, judge, or measurement no longer match current production, arriving as traffic, system, knowledge, policy, label, saturation, and contamination drift.",
+   "text": "Staleness is the drift that makes a golden dataset or evaluation set no longer match the current product, arriving as traffic, system, knowledge, policy, label, saturation, and contamination drift.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages list seven drift kinds and describe golden datasets/judges no longer matching current production."
+   "verifier_reason": "Passages define staleness as drift making a golden/eval set stale, listing traffic, system, knowledge, policy, label, saturation, contamination drift."
   },
   "stall": {
    "evidence_quote": "median stall from 115.5 to 67.8 ms/action",
@@ -145510,20 +145707,21 @@
   },
   "test-retest-reliability": {
    "evidence_quote": "Test-retest reliability above 0.95 can coexist with severe position bias.",
-   "generated_at": "2026-12-28T11:39:09-05:00",
-   "input_hash": "3540eca9a689e4f8",
+   "generated_at": "2027-01-02T00:47:17-05:00",
+   "input_hash": "8e7eae3771fecdc5",
    "model": "inkling-2-mini",
    "name": "test-retest reliability",
    "prompt_version": "d4",
    "source_notes": [
     "fresh-human-labels-and-kappa-keep-a-calibrated-judge-honest",
     "notes-on-fix-llm-judge-consistency-for-engineers-mvvp-mlflow-mlflow",
+    "notes-on-llm-judges-and-golden-datasets-are-the-weakest-links-in-eval-gates-softwareseni",
     "notes-on-your-llm-judge-agrees-with-itself-that-does-not-mean-it-is-right"
    ],
-   "text": "Test-retest reliability is a measure of how consistently an LLM judge reproduces its own verdict on the same input; values above 0.95 can still coexist with severe position bias.",
+   "text": "Test-retest reliability is how consistently a judge reproduces its verdict across repeated runs; high values are necessary but not sufficient, since they can coexist with severe position bias.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages define it as reproducibility of a judge's verdict on the same input and note >0.95 can coexist with severe position bias."
+   "verifier_reason": "Passages describe reproducibility across repeated runs, necessary but not sufficient, coexisting with position bias."
   },
   "test-scopes": {
    "candidate": "Test scopes are the product's distinct testing areas that are enumerated and assigned to eval layers, each with its own cadence and wired into CI as a separate step.",
@@ -155833,6 +156031,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage ties π to chance-corrected agreement for a rubric judge, with values 0.36 to 0.60."
   },
+  "σ-bound-scoring-oracle": {
+   "evidence_quote": "A σ-bound scoring oracle returns a DEPLOY verdict",
+   "generated_at": "2027-01-02T00:48:13-05:00",
+   "input_hash": "dc48149d7dd505f3",
+   "model": "inkling-2-mini",
+   "name": "σ-bound scoring oracle",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
+    "one-signature-over-the-whole-call-with-the-issuer-s-stake-on-the-line"
+   ],
+   "text": "A σ-bound scoring oracle is a scoring method that returns a DEPLOY verdict gated on axis consistency rather than a single number, using five axes and eight SAT assertions.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages state it returns a DEPLOY verdict gated on axis consistency, using five axes and eight SAT assertions."
+  },
   "τ-bench": {
    "evidence_quote": "The benchmark pits agents against a simulated human user in retail and airline support scenarios and grades final database state",
    "generated_at": "2026-12-30T21:41:19-05:00",
@@ -155887,5 +156101,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2027-01-01T22:49:55-05:00"
+ "updated_at": "2027-01-02T00:49:48-05:00"
 }

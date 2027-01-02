@@ -1,0 +1,156 @@
+{
+ "note": "notes-on-llm-judges-and-golden-datasets-are-the-weakest-links-in-eval-gates-softwareseni",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "e57aba2cf036611a",
+ "extracted_at": "2027-01-02T00:10:14-05:00",
+ "prompt_tokens": 1867,
+ "completion_tokens": 7400,
+ "reasoning_tokens": 6205,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 176.3,
+ "completion_tokens_all": 7400,
+ "entities": [
+  {
+   "name": "judge",
+   "type": "Concept",
+   "quote": "The judge carries position bias of 10 to 15 percentage points, verbosity bias, and self-preference bias, can drift between snapshots, and can stay confidently wrong."
+  },
+  {
+   "name": "golden dataset",
+   "type": "Concept",
+   "quote": "the two components of a green eval gate, the LLM judge and the golden dataset"
+  },
+  {
+   "name": "green eval gate",
+   "type": "Concept",
+   "quote": "the two components of a green eval gate, the LLM judge and the golden dataset"
+  },
+  {
+   "name": "kappa",
+   "type": "Metric",
+   "quote": "a judge looking 85% aligned with humans can sit at a kappa near 0.45"
+  },
+  {
+   "name": "MT-Bench",
+   "type": "Dataset",
+   "quote": "On MT-Bench, exact-match agreement overstated chance-corrected agreement by 33.8 to 41.3 percentage points across 21 judge models"
+  },
+  {
+   "name": "ECE",
+   "type": "Metric",
+   "quote": "ECE measures whether stated confidence tracks actual correctness"
+  },
+  {
+   "name": "test-retest reliability",
+   "type": "Metric",
+   "quote": "a judge can show test-retest reliability above 0.95 while carrying position bias above 0.10"
+  },
+  {
+   "name": "Qwen 3 8B",
+   "type": "Tool",
+   "quote": "with Qwen 3 8B and Gemini 2.5 Flash both showing the pattern"
+  },
+  {
+   "name": "Gemini 2.5 Flash",
+   "type": "Tool",
+   "quote": "with Qwen 3 8B and Gemini 2.5 Flash both showing the pattern"
+  },
+  {
+   "name": "meta-eval",
+   "type": "Method",
+   "quote": "A meta-eval scores the judge against frozen ground truth"
+  },
+  {
+   "name": "chance-corrected agreement",
+   "type": "Concept",
+   "quote": "Validation needs chance-corrected agreement, not raw percent"
+  }
+ ],
+ "relations": [
+  {
+   "source": "judge",
+   "relation": "part_of",
+   "target": "green eval gate",
+   "quote": "the two components of a green eval gate, the LLM judge and the golden dataset",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists the LLM judge as one of two components of the green eval gate."
+  },
+  {
+   "source": "golden dataset",
+   "relation": "part_of",
+   "target": "green eval gate",
+   "quote": "the two components of a green eval gate, the LLM judge and the golden dataset",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists the golden dataset as one of two components of the green eval gate."
+  },
+  {
+   "source": "judge",
+   "relation": "measured_by",
+   "target": "kappa",
+   "quote": "a judge looking 85% aligned with humans can sit at a kappa near 0.45",
+   "verifier": "supported",
+   "verifier_reason": "Quote states a judge can sit at kappa near 0.45."
+  },
+  {
+   "source": "judge",
+   "relation": "evaluated_on",
+   "target": "MT-Bench",
+   "quote": "On MT-Bench, exact-match agreement overstated chance-corrected agreement by 33.8 to 41.3 percentage points across 21 judge models",
+   "verifier": "supported",
+   "verifier_reason": "Quote situates judge-model agreement results on MT-Bench."
+  },
+  {
+   "source": "judge",
+   "relation": "measured_by",
+   "target": "test-retest reliability",
+   "quote": "a judge can show test-retest reliability above 0.95 while carrying position bias above 0.10",
+   "verifier": "supported",
+   "verifier_reason": "Quote says a judge can show test-retest reliability above 0.95."
+  },
+  {
+   "source": "Qwen 3 8B",
+   "relation": "measured_by",
+   "target": "test-retest reliability",
+   "quote": "a judge can show test-retest reliability above 0.95 while carrying position bias above 0.10, with Qwen 3 8B and Gemini 2.5 Flash both showing the pattern",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Qwen 3 8B shows the test-retest reliability pattern."
+  },
+  {
+   "source": "Gemini 2.5 Flash",
+   "relation": "measured_by",
+   "target": "test-retest reliability",
+   "quote": "a judge can show test-retest reliability above 0.95 while carrying position bias above 0.10, with Qwen 3 8B and Gemini 2.5 Flash both showing the pattern",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Gemini 2.5 Flash shows the test-retest reliability pattern."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 9
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "judge",
+   "relation": "measured_by",
+   "target": "ECE",
+   "quote": "ECE measures whether stated confidence tracks actual correctness; each judge configuration change invalidates prior validation",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote defines ECE and mentions judge configuration, but does not say judge is measured by ECE."
+  },
+  {
+   "source": "judge",
+   "relation": "depends_on",
+   "target": "chance-corrected agreement",
+   "quote": "Validation needs chance-corrected agreement, not raw percent. On MT-Bench, exact-match agreement overstated chance-corrected agreement by 33.8 to 41.3 percentage points across 21 judge models",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says validation needs chance-corrected agreement, not that the judge depends on it."
+  }
+ ]
+}

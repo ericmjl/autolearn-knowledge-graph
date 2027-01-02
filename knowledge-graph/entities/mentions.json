@@ -27099,6 +27099,114 @@
   "how": "alias"
  },
  {
+  "note": "drift-alarms-fire-the-refresh-staleness-leakage-and-kappa-gate-it",
+  "kind": "evergreen",
+  "surface": "drift alarm",
+  "type": "Concept",
+  "quote": "A slice-level drift alarm fires the refresh",
+  "id": "drift-alarm",
+  "how": "alias"
+ },
+ {
+  "note": "drift-alarms-fire-the-refresh-staleness-leakage-and-kappa-gate-it",
+  "kind": "evergreen",
+  "surface": "staleness",
+  "type": "Concept",
+  "quote": "the swapped golden set still needs staleness, leakage, and calibration evidence",
+  "id": "staleness",
+  "how": "alias"
+ },
+ {
+  "note": "drift-alarms-fire-the-refresh-staleness-leakage-and-kappa-gate-it",
+  "kind": "evergreen",
+  "surface": "leakage",
+  "type": "Concept",
+  "quote": "since leakage survives paraphrase",
+  "id": "leakage",
+  "how": "alias"
+ },
+ {
+  "note": "drift-alarms-fire-the-refresh-staleness-leakage-and-kappa-gate-it",
+  "kind": "evergreen",
+  "surface": "refresh",
+  "type": "Concept",
+  "quote": "A slice-level drift alarm fires the refresh",
+  "id": "refresh",
+  "how": "alias"
+ },
+ {
+  "note": "drift-alarms-fire-the-refresh-staleness-leakage-and-kappa-gate-it",
+  "kind": "evergreen",
+  "surface": "judge",
+  "type": "Tool",
+  "quote": "Then re-check the judge on every configuration change",
+  "id": "judge",
+  "how": "alias"
+ },
+ {
+  "note": "drift-alarms-fire-the-refresh-staleness-leakage-and-kappa-gate-it",
+  "kind": "evergreen",
+  "surface": "kappa",
+  "type": "Metric",
+  "quote": "with a kappa above 0.61 for consequential decisions",
+  "id": "kappa",
+  "how": "alias"
+ },
+ {
+  "note": "drift-alarms-fire-the-refresh-staleness-leakage-and-kappa-gate-it",
+  "kind": "evergreen",
+  "surface": "ECE",
+  "type": "Metric",
+  "quote": "ECE against actual accuracy",
+  "id": "ece",
+  "how": "alias"
+ },
+ {
+  "note": "drift-alarms-fire-the-refresh-staleness-leakage-and-kappa-gate-it",
+  "kind": "evergreen",
+  "surface": "slot skew",
+  "type": "Metric",
+  "quote": "AB/BA orderings with a slot skew under 0.10",
+  "id": "slot-skew",
+  "how": "new"
+ },
+ {
+  "note": "drift-alarms-fire-the-refresh-staleness-leakage-and-kappa-gate-it",
+  "kind": "evergreen",
+  "surface": "AB/BA orderings",
+  "type": "Method",
+  "quote": "AB/BA orderings with a slot skew under 0.10",
+  "id": "ab-ba-orderings",
+  "how": "new"
+ },
+ {
+  "note": "drift-alarms-fire-the-refresh-staleness-leakage-and-kappa-gate-it",
+  "kind": "evergreen",
+  "surface": "human alignment",
+  "type": "Metric",
+  "quote": "scoring a 20% slice of live traffic at 92% human alignment",
+  "id": "human-alignment",
+  "how": "alias"
+ },
+ {
+  "note": "drift-alarms-fire-the-refresh-staleness-leakage-and-kappa-gate-it",
+  "kind": "evergreen",
+  "surface": "frozen 50 to 200-item human set",
+  "type": "Dataset",
+  "quote": "against a frozen 50 to 200-item human set",
+  "id": "frozen-50-to-200-item-human-set",
+  "how": "new"
+ },
+ {
+  "note": "drift-alarms-fire-the-refresh-staleness-leakage-and-kappa-gate-it",
+  "kind": "evergreen",
+  "surface": "meta-eval",
+  "type": "Method",
+  "quote": "a meta-eval scoring the judge against the same frozen ground truth",
+  "id": "meta-eval",
+  "how": "new"
+ },
+ {
   "note": "drift-detection-turns-launch-day-judge-honesty-into-a-continuous-statistical-gate",
   "kind": "evergreen",
   "surface": "drift detection",
@@ -85686,7 +85794,7 @@
   "type": "Tool",
   "quote": "GitHub - enchanter-ai/mimir: Verifiable provenance for MCP tool-call results",
   "id": "mimir",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
@@ -85704,7 +85812,7 @@
   "type": "Tool",
   "quote": "on-chain anchoring with EigenLayer slashing",
   "id": "eigenlayer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
@@ -85713,7 +85821,7 @@
   "type": "Organization",
   "quote": "GitHub - enchanter-ai/mimir",
   "id": "enchanter-ai",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
@@ -85722,7 +85830,7 @@
   "type": "Method",
   "quote": "signed envelopes + σ-bound quality scoring",
   "id": "signed-envelopes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
@@ -85731,7 +85839,7 @@
   "type": "Method",
   "quote": "signed envelopes + σ-bound quality scoring",
   "id": "σ-bound-quality-scoring",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
@@ -85749,7 +85857,7 @@
   "type": "Concept",
   "quote": "with a σ-bound quality scoring oracle",
   "id": "σ-bound-quality-scoring-oracle",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
@@ -85758,7 +85866,7 @@
   "type": "Concept",
   "quote": "the DEPLOY verdict and real sources[] are tracked in ROADMAP.md",
   "id": "deploy-verdict",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
@@ -85767,7 +85875,7 @@
   "type": "Tool",
   "quote": "the DEPLOY verdict and real sources[] are tracked in ROADMAP.md",
   "id": "roadmap.md",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
@@ -85776,7 +85884,7 @@
   "type": "Method",
   "quote": "Ed25519 over RFC 8785 JCS canonical",
   "id": "rfc-8785-jcs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
@@ -85785,7 +85893,7 @@
   "type": "Tool",
   "quote": "standard JWT / COSE / ERC-8004 / EAS each sign only a piece of it",
   "id": "erc-8004",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
@@ -85803,7 +85911,7 @@
   "type": "Method",
   "quote": "A σ-bound scoring oracle returns a DEPLOY verdict",
   "id": "σ-bound-scoring-oracle",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
@@ -85812,7 +85920,7 @@
   "type": "Dataset",
   "quote": "The 0.75 threshold was empirically calibrated against a 50-case labeled set",
   "id": "50-case-labeled-set",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
@@ -85821,7 +85929,7 @@
   "type": "Tool",
   "quote": "MimirValidationRegistry (ERC-8004 shape) anchors envelope digests",
   "id": "mimirvalidationregistry",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
@@ -85830,7 +85938,7 @@
   "type": "Tool",
   "quote": "routes through EigenLayerSlasherAdapter into an EigenLayer v2 AllocationManager.slash(SlashingParams) call",
   "id": "eigenlayerslasheradapter",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
@@ -85839,7 +85947,7 @@
   "type": "Concept",
   "quote": "Three independent verifiers must agree on every vector.",
   "id": "three-independent-verifiers",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
@@ -85848,7 +85956,7 @@
   "type": "Method",
   "quote": "the cross-impl round-trip proves 6/6 PASS",
   "id": "cross-impl-round-trip",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
@@ -85857,7 +85965,7 @@
   "type": "Dataset",
   "quote": "the adversarial suite 15/15",
   "id": "adversarial-suite",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
@@ -85866,7 +85974,7 @@
   "type": "Concept",
   "quote": "**Honest-numbers contract.** Every README claim is backed by a runnable test",
   "id": "honest-numbers-contract",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
@@ -85884,7 +85992,7 @@
   "type": "Metric",
   "quote": "the 0.75 σ threshold",
   "id": "0.75-σ-threshold",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
@@ -85893,7 +86001,7 @@
   "type": "Metric",
   "quote": "1500 RPS throughput (measured under 500-goroutine concurrency)",
   "id": "1500-rps-throughput",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
@@ -85902,7 +86010,7 @@
   "type": "Metric",
   "quote": "97-112 ms p50 KMS latency",
   "id": "97-112-ms-p50-kms-latency",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
@@ -85911,7 +86019,7 @@
   "type": "Metric",
   "quote": "the 14/14 anchor assertions",
   "id": "14-14-anchor-assertions",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
@@ -85920,7 +86028,7 @@
   "type": "Metric",
   "quote": "the cross-impl round-trip proves 6/6 PASS",
   "id": "6-6-pass",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
@@ -85929,7 +86037,7 @@
   "type": "Metric",
   "quote": "the adversarial suite 15/15",
   "id": "15-15",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-gjusev-reliagate-your-agent-passed-ci-once-that-proves-nothing-pass-k-paired",
@@ -105918,6 +106026,105 @@
   "type": "Metric",
   "quote": "guaranteed over 80% agreement",
   "id": "agreement",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-judges-and-golden-datasets-are-the-weakest-links-in-eval-gates-softwareseni",
+  "kind": "source-note",
+  "surface": "judge",
+  "type": "Concept",
+  "quote": "The judge carries position bias of 10 to 15 percentage points, verbosity bias, and self-preference bias, can drift between snapshots, and can stay confidently wrong.",
+  "id": "judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-judges-and-golden-datasets-are-the-weakest-links-in-eval-gates-softwareseni",
+  "kind": "source-note",
+  "surface": "golden dataset",
+  "type": "Concept",
+  "quote": "the two components of a green eval gate, the LLM judge and the golden dataset",
+  "id": "golden-dataset",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-judges-and-golden-datasets-are-the-weakest-links-in-eval-gates-softwareseni",
+  "kind": "source-note",
+  "surface": "green eval gate",
+  "type": "Concept",
+  "quote": "the two components of a green eval gate, the LLM judge and the golden dataset",
+  "id": "green-eval-gate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-judges-and-golden-datasets-are-the-weakest-links-in-eval-gates-softwareseni",
+  "kind": "source-note",
+  "surface": "kappa",
+  "type": "Metric",
+  "quote": "a judge looking 85% aligned with humans can sit at a kappa near 0.45",
+  "id": "kappa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-judges-and-golden-datasets-are-the-weakest-links-in-eval-gates-softwareseni",
+  "kind": "source-note",
+  "surface": "MT-Bench",
+  "type": "Dataset",
+  "quote": "On MT-Bench, exact-match agreement overstated chance-corrected agreement by 33.8 to 41.3 percentage points across 21 judge models",
+  "id": "mt-bench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-judges-and-golden-datasets-are-the-weakest-links-in-eval-gates-softwareseni",
+  "kind": "source-note",
+  "surface": "ECE",
+  "type": "Metric",
+  "quote": "ECE measures whether stated confidence tracks actual correctness",
+  "id": "ece",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-judges-and-golden-datasets-are-the-weakest-links-in-eval-gates-softwareseni",
+  "kind": "source-note",
+  "surface": "test-retest reliability",
+  "type": "Metric",
+  "quote": "a judge can show test-retest reliability above 0.95 while carrying position bias above 0.10",
+  "id": "test-retest-reliability",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-judges-and-golden-datasets-are-the-weakest-links-in-eval-gates-softwareseni",
+  "kind": "source-note",
+  "surface": "Qwen 3 8B",
+  "type": "Tool",
+  "quote": "with Qwen 3 8B and Gemini 2.5 Flash both showing the pattern",
+  "id": "qwen-3-8b",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-judges-and-golden-datasets-are-the-weakest-links-in-eval-gates-softwareseni",
+  "kind": "source-note",
+  "surface": "Gemini 2.5 Flash",
+  "type": "Tool",
+  "quote": "with Qwen 3 8B and Gemini 2.5 Flash both showing the pattern",
+  "id": "gemini-2.5-flash",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-judges-and-golden-datasets-are-the-weakest-links-in-eval-gates-softwareseni",
+  "kind": "source-note",
+  "surface": "meta-eval",
+  "type": "Method",
+  "quote": "A meta-eval scores the judge against frozen ground truth",
+  "id": "meta-eval",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-judges-and-golden-datasets-are-the-weakest-links-in-eval-gates-softwareseni",
+  "kind": "source-note",
+  "surface": "chance-corrected agreement",
+  "type": "Concept",
+  "quote": "Validation needs chance-corrected agreement, not raw percent",
+  "id": "chance-corrected-agreement",
   "how": "alias"
  },
  {
@@ -152502,7 +152709,7 @@
   "type": "Method",
   "quote": "under RFC 8785 JCS canonicalization",
   "id": "rfc-8785-jcs-canonicalization",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "one-signature-over-the-whole-call-with-the-issuer-s-stake-on-the-line",
@@ -152511,7 +152718,7 @@
   "type": "Tool",
   "quote": "JWT signs the claims",
   "id": "jwt",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "one-signature-over-the-whole-call-with-the-issuer-s-stake-on-the-line",
@@ -152520,7 +152727,7 @@
   "type": "Tool",
   "quote": "COSE signs the header and payload",
   "id": "cose",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "one-signature-over-the-whole-call-with-the-issuer-s-stake-on-the-line",
@@ -152538,7 +152745,7 @@
   "type": "Tool",
   "quote": "EAS signs an attestation without binding it to the call that produced it",
   "id": "eas",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "one-signature-over-the-whole-call-with-the-issuer-s-stake-on-the-line",
@@ -152565,7 +152772,7 @@
   "type": "Method",
   "quote": "the last via a DPoP ClientIdentityProof that proves which client actually invoked the tool",
   "id": "dpop-clientidentityproof",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "one-signature-over-the-whole-call-with-the-issuer-s-stake-on-the-line",
@@ -152574,7 +152781,7 @@
   "type": "Tool",
   "quote": "A Sepolia-live registry anchors envelope digests",
   "id": "sepolia-live-registry",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "one-signature-over-the-whole-call-with-the-issuer-s-stake-on-the-line",
@@ -152583,7 +152790,7 @@
   "type": "Tool",
   "quote": "routes accepted fraud proofs to a real EigenLayer v2 AllocationManager.slash call",
   "id": "eigenlayer-v2-allocationmanager.slash",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "one-signature-over-the-whole-call-with-the-issuer-s-stake-on-the-line",

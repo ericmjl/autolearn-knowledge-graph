@@ -1,0 +1,54 @@
+{
+ "note": "drift-alarms-fire-the-refresh-staleness-leakage-and-kappa-gate-it",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1034,
+ "completion_tokens": 888,
+ "reasoning_tokens": 673,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.7,
+ "completion_tokens_all": 888,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "judge",
+   "relation": "measured_by",
+   "target": "kappa",
+   "verdict": "supported",
+   "reason": "Judge is re-checked via chance-corrected agreement with kappa above 0.61."
+  },
+  {
+   "id": 1,
+   "source": "judge",
+   "relation": "evaluated_on",
+   "target": "frozen 50 to 200-item human set",
+   "verdict": "supported",
+   "reason": "Judge is re-checked against a frozen 50-200-item human set."
+  },
+  {
+   "id": 2,
+   "source": "judge",
+   "relation": "measured_by",
+   "target": "human alignment",
+   "verdict": "supported",
+   "reason": "Judge scores a live-traffic slice at 92% human alignment."
+  },
+  {
+   "id": 3,
+   "source": "AB/BA orderings",
+   "relation": "measured_by",
+   "target": "slot skew",
+   "verdict": "supported",
+   "reason": "AB/BA orderings are characterized by slot skew under 0.10."
+  },
+  {
+   "id": 4,
+   "source": "meta-eval",
+   "relation": "uses",
+   "target": "judge",
+   "verdict": "supported",
+   "reason": "Meta-eval scores the judge against frozen ground truth."
+  }
+ ]
+}

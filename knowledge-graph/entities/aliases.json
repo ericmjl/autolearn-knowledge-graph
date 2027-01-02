@@ -73564,6 +73564,36 @@
    "type": "Tool",
    "aliases": [],
    "status": "auto"
+  },
+  "slot-skew": {
+   "name": "slot skew",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ab-ba-orderings": {
+   "name": "AB/BA orderings",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "frozen-50-to-200-item-human-set": {
+   "name": "frozen 50 to 200-item human set",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "meta-eval": {
+   "name": "meta-eval",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "green-eval-gate": {
+   "name": "green eval gate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -115329,6 +115359,36 @@
    "string": 0.857,
    "cosine": 0.89,
    "note": "one-signature-over-the-whole-call-with-the-issuer-s-stake-on-the-line",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "AB/BA orderings",
+   "b": "lead-lag ordering",
+   "b_id": "lead-lag-ordering",
+   "string": 0.774,
+   "cosine": 0.701,
+   "note": "drift-alarms-fire-the-refresh-staleness-leakage-and-kappa-gate-it",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "meta-eval",
+   "b": "meta-evolver",
+   "b_id": "meta-evolver",
+   "string": 0.762,
+   "cosine": 0.735,
+   "note": "drift-alarms-fire-the-refresh-staleness-leakage-and-kappa-gate-it",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "green eval gate",
+   "b": "Eval gates",
+   "b_id": "eval-gates",
+   "string": 0.75,
+   "cosine": 0.884,
+   "note": "notes-on-llm-judges-and-golden-datasets-are-the-weakest-links-in-eval-gates-softwareseni",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

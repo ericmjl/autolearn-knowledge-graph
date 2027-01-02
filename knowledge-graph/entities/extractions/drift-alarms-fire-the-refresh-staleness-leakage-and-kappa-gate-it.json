@@ -1,0 +1,130 @@
+{
+ "note": "drift-alarms-fire-the-refresh-staleness-leakage-and-kappa-gate-it",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "e4f369780193f6d1",
+ "extracted_at": "2027-01-02T00:12:21-05:00",
+ "prompt_tokens": 1499,
+ "completion_tokens": 4644,
+ "reasoning_tokens": 3807,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 300.4,
+ "completion_tokens_all": 16644,
+ "entities": [
+  {
+   "name": "drift alarm",
+   "type": "Concept",
+   "quote": "A slice-level drift alarm fires the refresh"
+  },
+  {
+   "name": "staleness",
+   "type": "Concept",
+   "quote": "the swapped golden set still needs staleness, leakage, and calibration evidence"
+  },
+  {
+   "name": "leakage",
+   "type": "Concept",
+   "quote": "since leakage survives paraphrase"
+  },
+  {
+   "name": "refresh",
+   "type": "Concept",
+   "quote": "A slice-level drift alarm fires the refresh"
+  },
+  {
+   "name": "judge",
+   "type": "Tool",
+   "quote": "Then re-check the judge on every configuration change"
+  },
+  {
+   "name": "kappa",
+   "type": "Metric",
+   "quote": "with a kappa above 0.61 for consequential decisions"
+  },
+  {
+   "name": "ECE",
+   "type": "Metric",
+   "quote": "ECE against actual accuracy"
+  },
+  {
+   "name": "slot skew",
+   "type": "Metric",
+   "quote": "AB/BA orderings with a slot skew under 0.10"
+  },
+  {
+   "name": "AB/BA orderings",
+   "type": "Method",
+   "quote": "AB/BA orderings with a slot skew under 0.10"
+  },
+  {
+   "name": "human alignment",
+   "type": "Metric",
+   "quote": "scoring a 20% slice of live traffic at 92% human alignment"
+  },
+  {
+   "name": "frozen 50 to 200-item human set",
+   "type": "Dataset",
+   "quote": "against a frozen 50 to 200-item human set"
+  },
+  {
+   "name": "meta-eval",
+   "type": "Method",
+   "quote": "a meta-eval scoring the judge against the same frozen ground truth"
+  }
+ ],
+ "relations": [
+  {
+   "source": "judge",
+   "relation": "measured_by",
+   "target": "kappa",
+   "quote": "Then re-check the judge on every configuration change: chance-corrected agreement against a frozen 50 to 200-item human set, with a kappa above 0.61 for consequential decisions",
+   "verifier": "supported",
+   "verifier_reason": "Judge is re-checked via chance-corrected agreement with kappa above 0.61."
+  },
+  {
+   "source": "judge",
+   "relation": "evaluated_on",
+   "target": "frozen 50 to 200-item human set",
+   "quote": "Then re-check the judge on every configuration change: chance-corrected agreement against a frozen 50 to 200-item human set",
+   "verifier": "supported",
+   "verifier_reason": "Judge is re-checked against a frozen 50-200-item human set."
+  },
+  {
+   "source": "judge",
+   "relation": "measured_by",
+   "target": "human alignment",
+   "quote": "names the online judge as the tripwire, scoring a 20% slice of live traffic at 92% human alignment",
+   "verifier": "supported",
+   "verifier_reason": "Judge scores a live-traffic slice at 92% human alignment."
+  },
+  {
+   "source": "AB/BA orderings",
+   "relation": "measured_by",
+   "target": "slot skew",
+   "quote": "AB/BA orderings with a slot skew under 0.10",
+   "verifier": "supported",
+   "verifier_reason": "AB/BA orderings are characterized by slot skew under 0.10."
+  },
+  {
+   "source": "meta-eval",
+   "relation": "uses",
+   "target": "judge",
+   "quote": "a meta-eval scoring the judge against the same frozen ground truth the agent is scored against",
+   "verifier": "supported",
+   "verifier_reason": "Meta-eval scores the judge against frozen ground truth.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

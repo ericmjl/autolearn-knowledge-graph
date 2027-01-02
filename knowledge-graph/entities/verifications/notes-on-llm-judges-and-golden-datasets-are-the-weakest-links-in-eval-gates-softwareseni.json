@@ -1,0 +1,86 @@
+{
+ "note": "notes-on-llm-judges-and-golden-datasets-are-the-weakest-links-in-eval-gates-softwareseni",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1249,
+ "completion_tokens": 1549,
+ "reasoning_tokens": 1165,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 42.7,
+ "completion_tokens_all": 1549,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "judge",
+   "relation": "part_of",
+   "target": "green eval gate",
+   "verdict": "supported",
+   "reason": "Quote lists the LLM judge as one of two components of the green eval gate."
+  },
+  {
+   "id": 1,
+   "source": "golden dataset",
+   "relation": "part_of",
+   "target": "green eval gate",
+   "verdict": "supported",
+   "reason": "Quote lists the golden dataset as one of two components of the green eval gate."
+  },
+  {
+   "id": 2,
+   "source": "judge",
+   "relation": "measured_by",
+   "target": "kappa",
+   "verdict": "supported",
+   "reason": "Quote states a judge can sit at kappa near 0.45."
+  },
+  {
+   "id": 3,
+   "source": "judge",
+   "relation": "evaluated_on",
+   "target": "MT-Bench",
+   "verdict": "supported",
+   "reason": "Quote situates judge-model agreement results on MT-Bench."
+  },
+  {
+   "id": 4,
+   "source": "judge",
+   "relation": "measured_by",
+   "target": "ECE",
+   "verdict": "co_mention",
+   "reason": "Quote defines ECE and mentions judge configuration, but does not say judge is measured by ECE."
+  },
+  {
+   "id": 5,
+   "source": "judge",
+   "relation": "measured_by",
+   "target": "test-retest reliability",
+   "verdict": "supported",
+   "reason": "Quote says a judge can show test-retest reliability above 0.95."
+  },
+  {
+   "id": 6,
+   "source": "Qwen 3 8B",
+   "relation": "measured_by",
+   "target": "test-retest reliability",
+   "verdict": "supported",
+   "reason": "Quote says Qwen 3 8B shows the test-retest reliability pattern."
+  },
+  {
+   "id": 7,
+   "source": "Gemini 2.5 Flash",
+   "relation": "measured_by",
+   "target": "test-retest reliability",
+   "verdict": "supported",
+   "reason": "Quote says Gemini 2.5 Flash shows the test-retest reliability pattern."
+  },
+  {
+   "id": 8,
+   "source": "judge",
+   "relation": "depends_on",
+   "target": "chance-corrected agreement",
+   "verdict": "co_mention",
+   "reason": "Quote says validation needs chance-corrected agreement, not that the judge depends on it."
+  }
+ ]
+}
