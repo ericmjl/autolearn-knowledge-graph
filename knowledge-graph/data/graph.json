@@ -52652,6 +52652,74 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/one-signature-over-the-whole-call-with-the-issuer-s-stake-on-the-line.md"
+    },
+    {
+      "id": "eval-gate",
+      "type": "Concept",
+      "label": "Eval Gate",
+      "created_at": "2027-01-02T05:06:32.178749Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "a-ci-gate-misses-slow-leaks-baselines-and-shadow-evals-catch-them",
+        "notes-on-ai-quality-drift-fairness-continuous-evaluation",
+        "notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow",
+        "notes-on-judge-calibration-meta-evaluation",
+        "notes-on-llm-judges-and-golden-datasets-are-the-weakest-links-in-eval-gates-softwareseni",
+        "notes-on-online-eval-and-regression-llm-evaluation",
+        "notes-on-part-2-evals-as-a-deployment-gate-and-how-to-know-when-they-drift",
+        "psi-trips-and-a-weekly-shadow-eval-keep-a-stale-gate-honest"
+      ]
+    },
+    {
+      "id": "raw-llm-judges-and-golden-datasets-are-the-weakest-links-in-eval-gates-softwareseni",
+      "type": "RawArticle",
+      "label": "LLM Judges and Golden Datasets Are the Weakest Links in Eval Gates - SoftwareSeni",
+      "title": "LLM Judges and Golden Datasets Are the Weakest Links in Eval Gates - SoftwareSeni",
+      "url": "https://www.softwareseni.com/llm-judges-and-golden-datasets-are-the-weakest-links-in-eval-gates/",
+      "hash_sha256": "5caad594acd0921b",
+      "fetched_at": "2027-01-02T05:01:06Z",
+      "fetch_status": "ok",
+      "domain": "www.softwareseni.com",
+      "path": "raw/llm-judges-and-golden-datasets-are-the-weakest-links-in-eval-gates-softwareseni.md",
+      "created_at": "2027-01-02T05:06:32Z"
+    },
+    {
+      "id": "notes-on-llm-judges-and-golden-datasets-are-the-weakest-links-in-eval-gates-softwareseni",
+      "type": "SourceNote",
+      "label": "Notes on: LLM Judges and Golden Datasets Are the Weakest Links in Eval Gates - SoftwareSeni",
+      "title": "Notes on: LLM Judges and Golden Datasets Are the Weakest Links in Eval Gates - SoftwareSeni",
+      "raw": "llm-judges-and-golden-datasets-are-the-weakest-links-in-eval-gates-softwareseni",
+      "url": "https://www.softwareseni.com/llm-judges-and-golden-datasets-are-the-weakest-links-in-eval-gates/",
+      "created_at": "2027-01-02T05:01:49Z",
+      "updated_at": "2027-01-02T05:01:49Z",
+      "path": "source-notes/notes-on-llm-judges-and-golden-datasets-are-the-weakest-links-in-eval-gates-softwareseni.md"
+    },
+    {
+      "id": "drift-alarms-fire-the-refresh-staleness-leakage-and-kappa-gate-it",
+      "type": "EvergreenNote",
+      "label": "Drift alarms fire the refresh; staleness, leakage, and kappa gate it",
+      "title": "Drift alarms fire the refresh; staleness, leakage, and kappa gate it",
+      "slug": "drift-alarms-fire-the-refresh-staleness-leakage-and-kappa-gate-it",
+      "inputs": [
+        "notes-on-llm-judges-and-golden-datasets-are-the-weakest-links-in-eval-gates-softwareseni",
+        "drift-evidence-not-the-calendar-triggers-the-gold-set-refresh"
+      ],
+      "provenance_urls": [
+        "https://www.softwareseni.com/llm-judges-and-golden-datasets-are-the-weakest-links-in-eval-gates/",
+        "https://latitude.so/blog/catch-prompt-regressions-after-model-updates",
+        "https://aitestingreviews.com/how-to-detect-evaluation-drift-in-llm-test-suites-before-your-scores-become-meaningless/",
+        "https://www.arthur.ai/column/regression-test-datasets-ai-agents-production-failures",
+        "https://www.splunk.com/en_us/blog/artificial-intelligence/rag-failure-modes.html",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2027-01-02T05:05:22Z",
+      "updated_at": "2027-01-02T05:05:22Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/drift-alarms-fire-the-refresh-staleness-leakage-and-kappa-gate-it.md"
     }
   ],
   "edges": [
@@ -81022,6 +81090,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "one-signature-over-the-whole-call-with-the-issuer-s-stake-on-the-line",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -83605,6 +83680,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-llm-judge-model-frontier-small-or-decision-model-trueiq",
       "target": "raw-llm-judge-model-frontier-small-or-decision-model-trueiq"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-llm-judges-and-golden-datasets-are-the-weakest-links-in-eval-gates-softwareseni",
+      "target": "raw-llm-judges-and-golden-datasets-are-the-weakest-links-in-eval-gates-softwareseni"
     },
     {
       "type": "SUMMARIZES",
@@ -89746,6 +89826,16 @@
       "type": "SYNTHESIZES",
       "source": "diversity-sampling-buys-breadth-where-uniform-sampling-buys-fidelity",
       "target": "eval-suites-stay-honest-when-production-failures-feed-back-into-them"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "drift-alarms-fire-the-refresh-staleness-leakage-and-kappa-gate-it",
+      "target": "notes-on-llm-judges-and-golden-datasets-are-the-weakest-links-in-eval-gates-softwareseni"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "drift-alarms-fire-the-refresh-staleness-leakage-and-kappa-gate-it",
+      "target": "drift-evidence-not-the-calendar-triggers-the-gold-set-refresh"
     },
     {
       "type": "SYNTHESIZES",
@@ -97526,8 +97616,64 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "one-signature-over-the-whole-call-with-the-issuer-s-stake-on-the-line",
-      "target": "claude-code",
+      "source": "notes-on-ai-quality-drift-fairness-continuous-evaluation",
+      "target": "eval-gate",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ci-cd-llm-eval-with-github-actions-2026-workflow",
+      "target": "eval-gate",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-judge-calibration-meta-evaluation",
+      "target": "eval-gate",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-judges-and-golden-datasets-are-the-weakest-links-in-eval-gates-softwareseni",
+      "target": "eval-gate",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-judges-and-golden-datasets-are-the-weakest-links-in-eval-gates-softwareseni",
+      "target": "eval-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-judges-and-golden-datasets-are-the-weakest-links-in-eval-gates-softwareseni",
+      "target": "test-retest-reliability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-part-2-evals-as-a-deployment-gate-and-how-to-know-when-they-drift",
+      "target": "eval-gate",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-ci-gate-misses-slow-leaks-baselines-and-shadow-evals-catch-them",
+      "target": "eval-gate",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "psi-trips-and-a-weekly-shadow-eval-keep-a-stale-gate-honest",
+      "target": "eval-gate",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

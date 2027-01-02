@@ -509,6 +509,7 @@
 - [[a-bootstrap-bound-ci-gate-needs-a-rolling-baseline-and-a-canary-over-live-traffic|A bootstrap-bound CI gate needs a rolling baseline and a canary over live traffic]]
 - [[per-task-paired-gates-catch-regressions-that-pass-k-hides|Per-task paired gates catch regressions that pass@k hides]]
 - [[per-surface-gates-keep-self-evolving-harness-promotion-honest|Per-surface gates keep self-evolving harness promotion honest]]
+- [[drift-alarms-fire-the-refresh-staleness-leakage-and-kappa-gate-it|Drift alarms fire the refresh; staleness, leakage, and kappa gate it]]
 
 ## Open questions
 
