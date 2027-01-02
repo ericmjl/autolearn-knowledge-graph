@@ -73258,6 +73258,126 @@
    "type": "Tool",
    "aliases": [],
    "status": "auto"
+  },
+  "agent-delegation-receipt": {
+   "name": "Agent Delegation Receipt",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "jws-profile": {
+   "name": "JWS profile",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cose_sign1-profile": {
+   "name": "COSE_Sign1 profile",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rfc-7515": {
+   "name": "RFC 7515",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rfc-8785": {
+   "name": "RFC 8785",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rfc-9052": {
+   "name": "RFC 9052",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rfc7638": {
+   "name": "RFC7638",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "scope-attenuation": {
+   "name": "scope attenuation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "revocation-registry": {
+   "name": "revocation registry",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pre-execution-gate": {
+   "name": "pre-execution gate",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "holder-binding": {
+   "name": "holder binding",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "immutable-audit-log": {
+   "name": "immutable audit log",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "signed-delegation-receipts": {
+   "name": "Signed delegation receipts",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sub-receipt-issuance": {
+   "name": "Sub-receipt issuance",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "delegateekey": {
+   "name": "delegateeKey",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "operation-resource-keys": {
+   "name": "operation::resource keys",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "revocation": {
+   "name": "revocation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ancestor-walk": {
+   "name": "ancestor walk",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "scopeschema": {
+   "name": "scopeSchema",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "jws": {
+   "name": "JWS",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -114893,6 +115013,66 @@
    "string": 0.857,
    "cosine": 0.881,
    "note": "detecting-judge-drift-is-a-sample-sizing-problem-not-a-calendar-cadence",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "JWS profile",
+   "b": "profiles",
+   "b_id": "profiles",
+   "string": 0.778,
+   "cosine": 0.697,
+   "note": "notes-on-agent-delegation-receipts",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "COSE_Sign1 profile",
+   "b": "session profile",
+   "b_id": "session-profile",
+   "string": 0.788,
+   "cosine": 0.637,
+   "note": "notes-on-agent-delegation-receipts",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "RFC 8785",
+   "b": "RFC 7515",
+   "b_id": "rfc-7515",
+   "string": 0.75,
+   "cosine": 0.805,
+   "note": "notes-on-agent-delegation-receipts",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "pre-execution gate",
+   "b": "pre-execution estimates",
+   "b_id": "pre-execution-estimates",
+   "string": 0.85,
+   "cosine": 0.818,
+   "note": "notes-on-agent-delegation-receipts",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Signed delegation receipts",
+   "b": "Agent Delegation Receipt",
+   "b_id": "agent-delegation-receipt",
+   "string": 0.857,
+   "cosine": 0.842,
+   "note": "signed-delegation-receipts-make-each-hop-s-authority-verifiable",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "revocation",
+   "b": "Eviction",
+   "b_id": "eviction",
+   "string": 0.778,
+   "cosine": 0.737,
+   "note": "signed-delegation-receipts-make-each-hop-s-authority-verifiable",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

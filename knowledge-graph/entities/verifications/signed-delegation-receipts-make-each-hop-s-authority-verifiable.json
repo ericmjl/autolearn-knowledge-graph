@@ -1,0 +1,46 @@
+{
+ "note": "signed-delegation-receipts-make-each-hop-s-authority-verifiable",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1012,
+ "completion_tokens": 540,
+ "reasoning_tokens": 383,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.1,
+ "completion_tokens_all": 540,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Sub-receipt issuance",
+   "relation": "depends_on",
+   "target": "delegateeKey",
+   "verdict": "supported",
+   "reason": "Issuance requires issuer key to match delegateeKey-named key."
+  },
+  {
+   "id": 1,
+   "source": "scope attenuation",
+   "relation": "uses",
+   "target": "operation::resource keys",
+   "verdict": "supported",
+   "reason": "Scope attenuation is checked on literal operation::resource keys."
+  },
+  {
+   "id": 2,
+   "source": "revocation",
+   "relation": "uses",
+   "target": "ancestor walk",
+   "verdict": "supported",
+   "reason": "Parent revocation denies subtree through the ancestor walk."
+  },
+  {
+   "id": 3,
+   "source": "pre-execution gate",
+   "relation": "uses",
+   "target": "immutable audit log",
+   "verdict": "supported",
+   "reason": "Gate signs every decision into an immutable audit log."
+  }
+ ]
+}

@@ -26268,7 +26268,7 @@
   "type": "Concept",
   "quote": "Detecting judge drift is a sample-sizing problem, not a calendar cadence.",
   "id": "sample-sizing-problem",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "detecting-judge-drift-is-a-sample-sizing-problem-not-a-calendar-cadence",
@@ -26277,7 +26277,7 @@
   "type": "Concept",
   "quote": "Detecting judge drift is a sample-sizing problem, not a calendar cadence.",
   "id": "calendar-cadence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "detecting-judge-drift-is-a-sample-sizing-problem-not-a-calendar-cadence",
@@ -26286,7 +26286,7 @@
   "type": "Paper",
   "quote": "The sampling math and the volume accounting come from the Formation source: human labels per segment, agreement statistics like Cohen's kappa, and bias checks on the judge itself.",
   "id": "formation-source",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "detecting-judge-drift-is-a-sample-sizing-problem-not-a-calendar-cadence",
@@ -26304,7 +26304,7 @@
   "type": "Concept",
   "quote": "treat the human-label time series as the canary that fires the recalibration.",
   "id": "human-label-time-series",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "detecting-judge-drift-is-a-sample-sizing-problem-not-a-calendar-cadence",
@@ -26349,7 +26349,7 @@
   "type": "Metric",
   "quote": "A faithfulness rate that falls the week the judge was upgraded may reflect a stricter instrument, not a worse assistant",
   "id": "faithfulness-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "detecting-judge-drift-is-a-sample-sizing-problem-not-a-calendar-cadence",
@@ -26358,7 +26358,7 @@
   "type": "Concept",
   "quote": "the promotion contract runs advisory until calibrated, demoted on drift, no merge veto before the gate.",
   "id": "promotion-contract",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "deterministic-gates-and-a-trace-grounded-critic-stop-verifier-gaming",
@@ -51739,6 +51739,114 @@
   "quote": "Use cost per accepted task and defect-adjusted completion, not average tokens alone; stop or revise compaction when a quality threshold is crossed even if token graphs look attractive.",
   "id": "cost-per-accepted-task",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-delegation-receipts",
+  "kind": "source-note",
+  "surface": "Agent Delegation Receipt",
+  "type": "Concept",
+  "quote": "The IETF draft defines the Agent Delegation Receipt, a signed record of what a human principal authorized an AI agent to do",
+  "id": "agent-delegation-receipt",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-delegation-receipts",
+  "kind": "source-note",
+  "surface": "JWS profile",
+  "type": "Method",
+  "quote": "Version -11 replaces the earlier custom signature format with a JWS profile (RFC 7515) over JCS-canonicalized JSON (RFC 8785) as the primary wire format",
+  "id": "jws-profile",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-delegation-receipts",
+  "kind": "source-note",
+  "surface": "COSE_Sign1 profile",
+  "type": "Method",
+  "quote": "plus a COSE_Sign1 profile (RFC 9052) for constrained environments",
+  "id": "cose_sign1-profile",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-delegation-receipts",
+  "kind": "source-note",
+  "surface": "RFC 7515",
+  "type": "Paper",
+  "quote": "with a JWS profile (RFC 7515) over JCS-canonicalized JSON",
+  "id": "rfc-7515",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-delegation-receipts",
+  "kind": "source-note",
+  "surface": "RFC 8785",
+  "type": "Paper",
+  "quote": "over JCS-canonicalized JSON (RFC 8785) as the primary wire format",
+  "id": "rfc-8785",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-delegation-receipts",
+  "kind": "source-note",
+  "surface": "RFC 9052",
+  "type": "Paper",
+  "quote": "plus a COSE_Sign1 profile (RFC 9052) for constrained environments",
+  "id": "rfc-9052",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-delegation-receipts",
+  "kind": "source-note",
+  "surface": "RFC7638",
+  "type": "Paper",
+  "quote": "the issuer's signing key must be the key named in the parent's delegateeKey ([RFC7638] SHA-256 thumbprints)",
+  "id": "rfc7638",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-delegation-receipts",
+  "kind": "source-note",
+  "surface": "scope attenuation",
+  "type": "Concept",
+  "quote": "it covers multi-agent delegation chains with scope attenuation rules",
+  "id": "scope-attenuation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-delegation-receipts",
+  "kind": "source-note",
+  "surface": "revocation registry",
+  "type": "Concept",
+  "quote": "a revocation registry with cascade semantics",
+  "id": "revocation-registry",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-delegation-receipts",
+  "kind": "source-note",
+  "surface": "pre-execution gate",
+  "type": "Method",
+  "quote": "Pre-execution gate is ordered and fail-closed. The gate runs signature, revocation, time window, scope, instruction-hash, program-hash, and sub-receipt containment checks in order",
+  "id": "pre-execution-gate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-delegation-receipts",
+  "kind": "source-note",
+  "surface": "holder binding",
+  "type": "Concept",
+  "quote": "Sub-receipt issuance requires holder binding: the issuer's signing key must be the key named in the parent's delegateeKey",
+  "id": "holder-binding",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-delegation-receipts",
+  "kind": "source-note",
+  "surface": "immutable audit log",
+  "type": "Tool",
+  "quote": "It signs every permit and deny decision and appends to an immutable audit log",
+  "id": "immutable-audit-log",
+  "how": "new"
  },
  {
   "note": "notes-on-agent-drift-quantifying-behavioral-degradation-in-multi-agent-llm-systems-over-extended",
@@ -150657,7 +150765,7 @@
   "type": "Method",
   "quote": "measure both-orderings for pairwise verdicts",
   "id": "both-orderings",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-llm-judge-is-a-measurement-instrument-calibrate-it",
@@ -150693,7 +150801,7 @@
   "type": "Tool",
   "quote": "Vicuna-13B could beat ChatGPT on 66 of 80 queries",
   "id": "vicuna-13b",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-llm-judge-is-a-measurement-instrument-calibrate-it",
@@ -150702,7 +150810,7 @@
   "type": "Tool",
   "quote": "Vicuna-13B could beat ChatGPT on 66 of 80 queries",
   "id": "chatgpt",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-llm-judge-is-untested-software-gate-it-like-the-rest-of-the-suite",
@@ -170287,6 +170395,105 @@
   "quote": "The Task-Scoped Access Engine intersects the approved task template with the initiating principal's authority at dispatch",
   "id": "task-scoped-access-engine",
   "how": "alias"
+ },
+ {
+  "note": "signed-delegation-receipts-make-each-hop-s-authority-verifiable",
+  "kind": "evergreen",
+  "surface": "Signed delegation receipts",
+  "type": "Concept",
+  "quote": "Signed delegation receipts turn multi-hop authority into a verifiable chain",
+  "id": "signed-delegation-receipts",
+  "how": "new"
+ },
+ {
+  "note": "signed-delegation-receipts-make-each-hop-s-authority-verifiable",
+  "kind": "evergreen",
+  "surface": "Sub-receipt issuance",
+  "type": "Method",
+  "quote": "Sub-receipt issuance holds the chain together rather than only recording it.",
+  "id": "sub-receipt-issuance",
+  "how": "new"
+ },
+ {
+  "note": "signed-delegation-receipts-make-each-hop-s-authority-verifiable",
+  "kind": "evergreen",
+  "surface": "delegateeKey",
+  "type": "Concept",
+  "quote": "The issuer's signing key must match the key the parent named in delegateeKey",
+  "id": "delegateekey",
+  "how": "new"
+ },
+ {
+  "note": "signed-delegation-receipts-make-each-hop-s-authority-verifiable",
+  "kind": "evergreen",
+  "surface": "scope attenuation",
+  "type": "Concept",
+  "quote": "scope attenuation is checked on literal operation::resource keys",
+  "id": "scope-attenuation",
+  "how": "alias"
+ },
+ {
+  "note": "signed-delegation-receipts-make-each-hop-s-authority-verifiable",
+  "kind": "evergreen",
+  "surface": "operation::resource keys",
+  "type": "Concept",
+  "quote": "scope attenuation is checked on literal operation::resource keys",
+  "id": "operation-resource-keys",
+  "how": "new"
+ },
+ {
+  "note": "signed-delegation-receipts-make-each-hop-s-authority-verifiable",
+  "kind": "evergreen",
+  "surface": "revocation",
+  "type": "Concept",
+  "quote": "Revocation adds a check that holds across the chain.",
+  "id": "revocation",
+  "how": "new"
+ },
+ {
+  "note": "signed-delegation-receipts-make-each-hop-s-authority-verifiable",
+  "kind": "evergreen",
+  "surface": "ancestor walk",
+  "type": "Concept",
+  "quote": "a parent revocation denies its whole subtree at check time through the ancestor walk",
+  "id": "ancestor-walk",
+  "how": "new"
+ },
+ {
+  "note": "signed-delegation-receipts-make-each-hop-s-authority-verifiable",
+  "kind": "evergreen",
+  "surface": "pre-execution gate",
+  "type": "Method",
+  "quote": "A pre-execution gate runs signature, revocation, window, scope, instruction-hash, program-hash, and parent-containment checks in order",
+  "id": "pre-execution-gate",
+  "how": "alias"
+ },
+ {
+  "note": "signed-delegation-receipts-make-each-hop-s-authority-verifiable",
+  "kind": "evergreen",
+  "surface": "immutable audit log",
+  "type": "Concept",
+  "quote": "signs every permit and deny decision into an immutable audit log",
+  "id": "immutable-audit-log",
+  "how": "alias"
+ },
+ {
+  "note": "signed-delegation-receipts-make-each-hop-s-authority-verifiable",
+  "kind": "evergreen",
+  "surface": "scopeSchema",
+  "type": "Concept",
+  "quote": "text scope is advisory while only scopeSchema is machine-enforced",
+  "id": "scopeschema",
+  "how": "new"
+ },
+ {
+  "note": "signed-delegation-receipts-make-each-hop-s-authority-verifiable",
+  "kind": "evergreen",
+  "surface": "JWS",
+  "type": "Tool",
+  "quote": "with a JWS (RFC 7515) profile over JCS-canonicalized JSON (RFC 8785) as the primary wire format",
+  "id": "jws",
+  "how": "new"
  },
  {
   "note": "signed-provenance-carries-an-origin-assertion-across-the-gateway-boundary",

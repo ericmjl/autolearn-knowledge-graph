@@ -1,0 +1,128 @@
+{
+ "note": "notes-on-agent-delegation-receipts",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "d9b1fb6deaed2009",
+ "extracted_at": "2027-01-01T22:10:27-05:00",
+ "prompt_tokens": 1764,
+ "completion_tokens": 6210,
+ "reasoning_tokens": 5291,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 238.8,
+ "completion_tokens_all": 18210,
+ "entities": [
+  {
+   "name": "Agent Delegation Receipt",
+   "type": "Concept",
+   "quote": "The IETF draft defines the Agent Delegation Receipt, a signed record of what a human principal authorized an AI agent to do"
+  },
+  {
+   "name": "JWS profile",
+   "type": "Method",
+   "quote": "Version -11 replaces the earlier custom signature format with a JWS profile (RFC 7515) over JCS-canonicalized JSON (RFC 8785) as the primary wire format"
+  },
+  {
+   "name": "COSE_Sign1 profile",
+   "type": "Method",
+   "quote": "plus a COSE_Sign1 profile (RFC 9052) for constrained environments"
+  },
+  {
+   "name": "RFC 7515",
+   "type": "Paper",
+   "quote": "with a JWS profile (RFC 7515) over JCS-canonicalized JSON"
+  },
+  {
+   "name": "RFC 8785",
+   "type": "Paper",
+   "quote": "over JCS-canonicalized JSON (RFC 8785) as the primary wire format"
+  },
+  {
+   "name": "RFC 9052",
+   "type": "Paper",
+   "quote": "plus a COSE_Sign1 profile (RFC 9052) for constrained environments"
+  },
+  {
+   "name": "RFC7638",
+   "type": "Paper",
+   "quote": "the issuer's signing key must be the key named in the parent's delegateeKey ([RFC7638] SHA-256 thumbprints)"
+  },
+  {
+   "name": "scope attenuation",
+   "type": "Concept",
+   "quote": "it covers multi-agent delegation chains with scope attenuation rules"
+  },
+  {
+   "name": "revocation registry",
+   "type": "Concept",
+   "quote": "a revocation registry with cascade semantics"
+  },
+  {
+   "name": "pre-execution gate",
+   "type": "Method",
+   "quote": "Pre-execution gate is ordered and fail-closed. The gate runs signature, revocation, time window, scope, instruction-hash, program-hash, and sub-receipt containment checks in order"
+  },
+  {
+   "name": "holder binding",
+   "type": "Concept",
+   "quote": "Sub-receipt issuance requires holder binding: the issuer's signing key must be the key named in the parent's delegateeKey"
+  },
+  {
+   "name": "immutable audit log",
+   "type": "Tool",
+   "quote": "It signs every permit and deny decision and appends to an immutable audit log"
+  }
+ ],
+ "relations": [
+  {
+   "source": "JWS profile",
+   "relation": "uses",
+   "target": "RFC 7515",
+   "quote": "with a JWS profile (RFC 7515) over JCS-canonicalized JSON",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly identifies the JWS profile as RFC 7515.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "JWS profile",
+   "relation": "uses",
+   "target": "RFC 8785",
+   "quote": "with a JWS profile (RFC 7515) over JCS-canonicalized JSON (RFC 8785)",
+   "verifier": "supported",
+   "verifier_reason": "JWS profile is stated to be over JCS-canonicalized JSON (RFC 8785).",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "COSE_Sign1 profile",
+   "relation": "uses",
+   "target": "RFC 9052",
+   "quote": "plus a COSE_Sign1 profile (RFC 9052) for constrained environments",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly identifies the COSE_Sign1 profile as RFC 9052.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "holder binding",
+   "relation": "uses",
+   "target": "RFC7638",
+   "quote": "Sub-receipt issuance requires holder binding: the issuer's signing key must be the key named in the parent's delegateeKey ([RFC7638] SHA-256 thumbprints)",
+   "verifier": "supported",
+   "verifier_reason": "Holder binding references delegateeKey SHA-256 thumbprints per RFC 7638.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

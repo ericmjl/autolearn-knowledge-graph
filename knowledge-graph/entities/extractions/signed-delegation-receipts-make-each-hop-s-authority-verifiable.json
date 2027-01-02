@@ -1,0 +1,141 @@
+{
+ "note": "signed-delegation-receipts-make-each-hop-s-authority-verifiable",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ceecc3ec027ae3f9",
+ "extracted_at": "2027-01-01T22:08:16-05:00",
+ "prompt_tokens": 1587,
+ "completion_tokens": 5890,
+ "reasoning_tokens": 4951,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 110.3,
+ "completion_tokens_all": 5890,
+ "entities": [
+  {
+   "name": "Signed delegation receipts",
+   "type": "Concept",
+   "quote": "Signed delegation receipts turn multi-hop authority into a verifiable chain"
+  },
+  {
+   "name": "Sub-receipt issuance",
+   "type": "Method",
+   "quote": "Sub-receipt issuance holds the chain together rather than only recording it."
+  },
+  {
+   "name": "delegateeKey",
+   "type": "Concept",
+   "quote": "The issuer's signing key must match the key the parent named in delegateeKey"
+  },
+  {
+   "name": "scope attenuation",
+   "type": "Concept",
+   "quote": "scope attenuation is checked on literal operation::resource keys"
+  },
+  {
+   "name": "operation::resource keys",
+   "type": "Concept",
+   "quote": "scope attenuation is checked on literal operation::resource keys"
+  },
+  {
+   "name": "revocation",
+   "type": "Concept",
+   "quote": "Revocation adds a check that holds across the chain."
+  },
+  {
+   "name": "ancestor walk",
+   "type": "Concept",
+   "quote": "a parent revocation denies its whole subtree at check time through the ancestor walk"
+  },
+  {
+   "name": "pre-execution gate",
+   "type": "Method",
+   "quote": "A pre-execution gate runs signature, revocation, window, scope, instruction-hash, program-hash, and parent-containment checks in order"
+  },
+  {
+   "name": "immutable audit log",
+   "type": "Concept",
+   "quote": "signs every permit and deny decision into an immutable audit log"
+  },
+  {
+   "name": "scopeSchema",
+   "type": "Concept",
+   "quote": "text scope is advisory while only scopeSchema is machine-enforced"
+  },
+  {
+   "name": "JWS",
+   "type": "Tool",
+   "quote": "with a JWS (RFC 7515) profile over JCS-canonicalized JSON (RFC 8785) as the primary wire format"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Sub-receipt issuance",
+   "relation": "depends_on",
+   "target": "delegateeKey",
+   "quote": "Sub-receipt issuance holds the chain together rather than only recording it. The issuer's signing key must match the key the parent named in delegateeKey",
+   "verifier": "supported",
+   "verifier_reason": "Issuance requires issuer key to match delegateeKey-named key."
+  },
+  {
+   "source": "scope attenuation",
+   "relation": "uses",
+   "target": "operation::resource keys",
+   "quote": "scope attenuation is checked on literal operation::resource keys: every child allowedActions entry must exist in the parent",
+   "verifier": "supported",
+   "verifier_reason": "Scope attenuation is checked on literal operation::resource keys.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "revocation",
+   "relation": "uses",
+   "target": "ancestor walk",
+   "quote": "a parent revocation denies its whole subtree at check time through the ancestor walk",
+   "verifier": "supported",
+   "verifier_reason": "Parent revocation denies subtree through the ancestor walk.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "pre-execution gate",
+   "relation": "uses",
+   "target": "immutable audit log",
+   "quote": "A pre-execution gate runs signature, revocation, window, scope, instruction-hash, program-hash, and parent-containment checks in order, stops at the first failure, and signs every permit and deny decision into an immutable audit log.",
+   "verifier": "supported",
+   "verifier_reason": "Gate signs every decision into an immutable audit log.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "JCS",
+    "type": "Tool",
+    "quote": "with a JWS (RFC 7515) profile over JCS-canonicalized JSON (RFC 8785) as the primary wire format"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "JWS",
+    "relation": "uses",
+    "target": "JCS",
+    "quote": "with a JWS (RFC 7515) profile over JCS-canonicalized JSON (RFC 8785) as the primary wire format"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

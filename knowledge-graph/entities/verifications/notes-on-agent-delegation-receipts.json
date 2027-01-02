@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-agent-delegation-receipts",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 991,
+ "completion_tokens": 1298,
+ "reasoning_tokens": 1122,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.0,
+ "completion_tokens_all": 1298,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "JWS profile",
+   "relation": "uses",
+   "target": "RFC 7515",
+   "verdict": "supported",
+   "reason": "Quote explicitly identifies the JWS profile as RFC 7515."
+  },
+  {
+   "id": 1,
+   "source": "JWS profile",
+   "relation": "uses",
+   "target": "RFC 8785",
+   "verdict": "supported",
+   "reason": "JWS profile is stated to be over JCS-canonicalized JSON (RFC 8785)."
+  },
+  {
+   "id": 2,
+   "source": "COSE_Sign1 profile",
+   "relation": "uses",
+   "target": "RFC 9052",
+   "verdict": "supported",
+   "reason": "Quote explicitly identifies the COSE_Sign1 profile as RFC 9052."
+  },
+  {
+   "id": 3,
+   "source": "holder binding",
+   "relation": "uses",
+   "target": "RFC7638",
+   "verdict": "supported",
+   "reason": "Holder binding references delegateeKey SHA-256 thumbprints per RFC 7638."
+  }
+ ]
+}
