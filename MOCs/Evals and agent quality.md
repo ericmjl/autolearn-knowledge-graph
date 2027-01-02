@@ -463,6 +463,7 @@
 - [[notes-on-trace-sampling-for-agents-which-of-10-million-daily-spans-are-worth-keeping-tianpan-co|Trace Sampling for Agents: Which of 10 Million Daily Spans Are Worth Keeping - TianPan.co]]
 - [[notes-on-canary-evaluation-for-production-ai-agents-a-practical-guide|Canary evaluation for production AI agents: a practical guide]]
 - [[notes-on-llm-evaluation-golden-set-why-expected-answers-go-stale|LLM evaluation golden set: why expected answers go stale]]
+- [[notes-on-can-you-replay-an-llm-evaluation-score-a-replay-record|Can You Replay an LLM Evaluation Score? A Replay Record]]
 
 ## Notes
 
@@ -954,6 +955,7 @@
 - [[certified-taps-turn-bounded-cost-probes-into-a-guarantee-bound-to-one-program|Certified taps turn bounded-cost probes into a guarantee bound to one program]]
 - [[tiered-canary-thresholds-and-cost-tiered-judging-turn-drift-into-an-alert-ladder|Tiered canary thresholds and cost-tiered judging turn drift into an alert ladder]]
 - [[reference-staleness-arrives-with-the-layer-change-not-on-the-calendar|Reference staleness arrives with the layer change, not on the calendar]]
+- [[a-replay-record-with-repeats-makes-a-judge-score-defensible|A replay record with repeats makes a judge score defensible]]
 
 ## Open questions
 
