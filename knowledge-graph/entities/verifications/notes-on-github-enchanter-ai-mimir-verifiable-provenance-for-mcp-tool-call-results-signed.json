@@ -1,0 +1,142 @@
+{
+ "note": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
+ "verifier_version": "v2",
+ "candidates": 16,
+ "prompt_tokens": 1639,
+ "completion_tokens": 2521,
+ "reasoning_tokens": 1899,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 37.0,
+ "completion_tokens_all": 2521,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "mimir",
+   "relation": "uses",
+   "target": "MCP",
+   "verdict": "supported",
+   "reason": "Quote describes mimir as provenance for MCP tool-call results."
+  },
+  {
+   "id": 1,
+   "source": "mimir",
+   "relation": "uses",
+   "target": "EigenLayer",
+   "verdict": "supported",
+   "reason": "Quote says on-chain anchoring with EigenLayer slashing."
+  },
+  {
+   "id": 2,
+   "source": "mimir",
+   "relation": "proposed_by",
+   "target": "enchanter-ai",
+   "verdict": "supported",
+   "reason": "Repo path enchanter-ai/mimir indicates enchanter-ai as source."
+  },
+  {
+   "id": 3,
+   "source": "mimir",
+   "relation": "uses",
+   "target": "signed envelopes",
+   "verdict": "supported",
+   "reason": "Quote lists signed envelopes as part of mimir."
+  },
+  {
+   "id": 4,
+   "source": "mimir",
+   "relation": "uses",
+   "target": "σ-bound quality scoring",
+   "verdict": "supported",
+   "reason": "Quote lists σ-bound quality scoring as part of mimir."
+  },
+  {
+   "id": 5,
+   "source": "mimir",
+   "relation": "uses",
+   "target": "Ed25519",
+   "verdict": "supported",
+   "reason": "Quote states one Ed25519 signature."
+  },
+  {
+   "id": 6,
+   "source": "mimir",
+   "relation": "uses",
+   "target": "RFC 8785 JCS",
+   "verdict": "supported",
+   "reason": "Quote says Ed25519 over RFC 8785 JCS canonical form."
+  },
+  {
+   "id": 7,
+   "source": "mimir",
+   "relation": "contrasts_with",
+   "target": "ERC-8004",
+   "verdict": "supported",
+   "reason": "Quote contrasts whole-context signing with ERC-8004 signing only a piece."
+  },
+  {
+   "id": 8,
+   "source": "σ-bound scoring oracle",
+   "relation": "uses",
+   "target": "Claude Sonnet 4.6",
+   "verdict": "supported",
+   "reason": "Quote says Claude Sonnet 4.6 scores the oracle's axes."
+  },
+  {
+   "id": 9,
+   "source": "σ-bound scoring oracle",
+   "relation": "evaluated_on",
+   "target": "50-case labeled set",
+   "verdict": "co_mention",
+   "reason": "Quote calibrates threshold against the set, not the oracle itself."
+  },
+  {
+   "id": 10,
+   "source": "DEPLOY verdict",
+   "relation": "depends_on",
+   "target": "σ-bound scoring oracle",
+   "verdict": "supported",
+   "reason": "Quote says the oracle returns the DEPLOY verdict."
+  },
+  {
+   "id": 11,
+   "source": "MimirValidationRegistry",
+   "relation": "uses",
+   "target": "ERC-8004",
+   "verdict": "co_mention",
+   "reason": "Quote says ERC-8004 shape, not active use of ERC-8004."
+  },
+  {
+   "id": 12,
+   "source": "MimirValidationRegistry",
+   "relation": "uses",
+   "target": "EigenLayerSlasherAdapter",
+   "verdict": "supported",
+   "reason": "Quote says revoke routes through EigenLayerSlasherAdapter."
+  },
+  {
+   "id": 13,
+   "source": "cross-impl round-trip",
+   "relation": "measured_by",
+   "target": "6/6 PASS",
+   "verdict": "supported",
+   "reason": "Quote states the round-trip proves 6/6 PASS."
+  },
+  {
+   "id": 14,
+   "source": "adversarial suite",
+   "relation": "measured_by",
+   "target": "15/15",
+   "verdict": "supported",
+   "reason": "Quote states the adversarial suite 15/15."
+  },
+  {
+   "id": 15,
+   "source": "KMS",
+   "relation": "measured_by",
+   "target": "97-112 ms p50 KMS latency",
+   "verdict": "supported",
+   "reason": "Quote gives p50 KMS latency as the measured result."
+  }
+ ]
+}

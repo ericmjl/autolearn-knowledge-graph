@@ -1,0 +1,135 @@
+{
+ "note": "one-signature-over-the-whole-call-with-the-issuer-s-stake-on-the-line",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "1d29aa2603a7ea96",
+ "extracted_at": "2027-01-01T23:13:09-05:00",
+ "prompt_tokens": 1695,
+ "completion_tokens": 5185,
+ "reasoning_tokens": 4296,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 109.3,
+ "completion_tokens_all": 5185,
+ "entities": [
+  {
+   "name": "Ed25519",
+   "type": "Method",
+   "quote": "One Ed25519 signature over the whole tool-call context"
+  },
+  {
+   "name": "RFC 8785 JCS canonicalization",
+   "type": "Method",
+   "quote": "under RFC 8785 JCS canonicalization"
+  },
+  {
+   "name": "JWT",
+   "type": "Tool",
+   "quote": "JWT signs the claims"
+  },
+  {
+   "name": "COSE",
+   "type": "Tool",
+   "quote": "COSE signs the header and payload"
+  },
+  {
+   "name": "ERC-8004",
+   "type": "Tool",
+   "quote": "ERC-8004 signs the agent identity"
+  },
+  {
+   "name": "EAS",
+   "type": "Tool",
+   "quote": "EAS signs an attestation without binding it to the call that produced it"
+  },
+  {
+   "name": "σ-bound scoring oracle",
+   "type": "Method",
+   "quote": "A σ-bound scoring oracle gates the DEPLOY verdict"
+  },
+  {
+   "name": "50-case labeled set",
+   "type": "Dataset",
+   "quote": "the threshold was calibrated against a 50-case labeled set"
+  },
+  {
+   "name": "DPoP ClientIdentityProof",
+   "type": "Method",
+   "quote": "the last via a DPoP ClientIdentityProof that proves which client actually invoked the tool"
+  },
+  {
+   "name": "Sepolia-live registry",
+   "type": "Tool",
+   "quote": "A Sepolia-live registry anchors envelope digests"
+  },
+  {
+   "name": "EigenLayer v2 AllocationManager.slash",
+   "type": "Tool",
+   "quote": "routes accepted fraud proofs to a real EigenLayer v2 AllocationManager.slash call"
+  },
+  {
+   "name": "EigenLayer",
+   "type": "Organization",
+   "quote": "A fraud proof on a registered envelope routes to EigenLayer slashing"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Ed25519",
+   "relation": "uses",
+   "target": "RFC 8785 JCS canonicalization",
+   "quote": "One Ed25519 signature over the whole tool-call context, signing tool_id, tool_version, invoked_at, invoked_by, request_digest, result_digest and sources[] under RFC 8785 JCS canonicalization",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Ed25519 signature is made under RFC 8785 JCS canonicalization.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "JWT",
+   "relation": "contrasts_with",
+   "target": "COSE",
+   "quote": "JWT signs the claims, COSE signs the header and payload",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets JWT and COSE against each other with different signing targets."
+  },
+  {
+   "source": "Sepolia-live registry",
+   "relation": "uses",
+   "target": "EigenLayer v2 AllocationManager.slash",
+   "quote": "A Sepolia-live registry anchors envelope digests and routes accepted fraud proofs to a real EigenLayer v2 AllocationManager.slash call",
+   "verifier": "supported",
+   "verifier_reason": "Registry routes fraud proofs to a real EigenLayer v2 AllocationManager.slash call.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Sepolia-live registry",
+   "relation": "uses",
+   "target": "EigenLayer",
+   "quote": "A Sepolia-live registry anchors envelope digests and routes accepted fraud proofs to a real EigenLayer v2 AllocationManager.slash call",
+   "verifier": "supported",
+   "verifier_reason": "Registry routes accepted fraud proofs to a real EigenLayer call.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "EigenLayer v2 AllocationManager.slash",
+   "relation": "part_of",
+   "target": "EigenLayer",
+   "quote": "routes accepted fraud proofs to a real EigenLayer v2 AllocationManager.slash call",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions the EigenLayer v2 AllocationManager.slash call but does not assert part_of."
+  }
+ ]
+}

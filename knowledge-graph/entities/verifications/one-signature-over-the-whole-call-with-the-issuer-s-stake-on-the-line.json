@@ -1,0 +1,54 @@
+{
+ "note": "one-signature-over-the-whole-call-with-the-issuer-s-stake-on-the-line",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1061,
+ "completion_tokens": 817,
+ "reasoning_tokens": 599,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.6,
+ "completion_tokens_all": 817,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Ed25519",
+   "relation": "uses",
+   "target": "RFC 8785 JCS canonicalization",
+   "verdict": "supported",
+   "reason": "Quote says Ed25519 signature is made under RFC 8785 JCS canonicalization."
+  },
+  {
+   "id": 1,
+   "source": "JWT",
+   "relation": "contrasts_with",
+   "target": "COSE",
+   "verdict": "supported",
+   "reason": "Quote sets JWT and COSE against each other with different signing targets."
+  },
+  {
+   "id": 2,
+   "source": "Sepolia-live registry",
+   "relation": "uses",
+   "target": "EigenLayer v2 AllocationManager.slash",
+   "verdict": "supported",
+   "reason": "Registry routes fraud proofs to a real EigenLayer v2 AllocationManager.slash call."
+  },
+  {
+   "id": 3,
+   "source": "EigenLayer v2 AllocationManager.slash",
+   "relation": "part_of",
+   "target": "EigenLayer",
+   "verdict": "co_mention",
+   "reason": "Quote mentions the EigenLayer v2 AllocationManager.slash call but does not assert part_of."
+  },
+  {
+   "id": 4,
+   "source": "Sepolia-live registry",
+   "relation": "uses",
+   "target": "EigenLayer",
+   "verdict": "supported",
+   "reason": "Registry routes accepted fraud proofs to a real EigenLayer call."
+  }
+ ]
+}

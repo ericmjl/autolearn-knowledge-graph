@@ -51747,7 +51747,7 @@
   "type": "Concept",
   "quote": "The IETF draft defines the Agent Delegation Receipt, a signed record of what a human principal authorized an AI agent to do",
   "id": "agent-delegation-receipt",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-delegation-receipts",
@@ -51756,7 +51756,7 @@
   "type": "Method",
   "quote": "Version -11 replaces the earlier custom signature format with a JWS profile (RFC 7515) over JCS-canonicalized JSON (RFC 8785) as the primary wire format",
   "id": "jws-profile",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-delegation-receipts",
@@ -51765,7 +51765,7 @@
   "type": "Method",
   "quote": "plus a COSE_Sign1 profile (RFC 9052) for constrained environments",
   "id": "cose_sign1-profile",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-delegation-receipts",
@@ -51774,7 +51774,7 @@
   "type": "Paper",
   "quote": "with a JWS profile (RFC 7515) over JCS-canonicalized JSON",
   "id": "rfc-7515",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-delegation-receipts",
@@ -51783,7 +51783,7 @@
   "type": "Paper",
   "quote": "over JCS-canonicalized JSON (RFC 8785) as the primary wire format",
   "id": "rfc-8785",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-delegation-receipts",
@@ -51792,7 +51792,7 @@
   "type": "Paper",
   "quote": "plus a COSE_Sign1 profile (RFC 9052) for constrained environments",
   "id": "rfc-9052",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-delegation-receipts",
@@ -51801,7 +51801,7 @@
   "type": "Paper",
   "quote": "the issuer's signing key must be the key named in the parent's delegateeKey ([RFC7638] SHA-256 thumbprints)",
   "id": "rfc7638",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-delegation-receipts",
@@ -51810,7 +51810,7 @@
   "type": "Concept",
   "quote": "it covers multi-agent delegation chains with scope attenuation rules",
   "id": "scope-attenuation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-delegation-receipts",
@@ -51819,7 +51819,7 @@
   "type": "Concept",
   "quote": "a revocation registry with cascade semantics",
   "id": "revocation-registry",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-delegation-receipts",
@@ -51828,7 +51828,7 @@
   "type": "Method",
   "quote": "Pre-execution gate is ordered and fail-closed. The gate runs signature, revocation, time window, scope, instruction-hash, program-hash, and sub-receipt containment checks in order",
   "id": "pre-execution-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-delegation-receipts",
@@ -51837,7 +51837,7 @@
   "type": "Concept",
   "quote": "Sub-receipt issuance requires holder binding: the issuer's signing key must be the key named in the parent's delegateeKey",
   "id": "holder-binding",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-delegation-receipts",
@@ -51846,7 +51846,7 @@
   "type": "Tool",
   "quote": "It signs every permit and deny decision and appends to an immutable audit log",
   "id": "immutable-audit-log",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-drift-quantifying-behavioral-degradation-in-multi-agent-llm-systems-over-extended",
@@ -85678,6 +85678,258 @@
   "quote": "a IJCNLP 2025 systematic study reports the median model flipping its verdict",
   "id": "ijcnlp-2025-systematic-study",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
+  "kind": "source-note",
+  "surface": "mimir",
+  "type": "Tool",
+  "quote": "GitHub - enchanter-ai/mimir: Verifiable provenance for MCP tool-call results",
+  "id": "mimir",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
+  "kind": "source-note",
+  "surface": "MCP",
+  "type": "Tool",
+  "quote": "Verifiable provenance for MCP tool-call results",
+  "id": "mcp",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
+  "kind": "source-note",
+  "surface": "EigenLayer",
+  "type": "Tool",
+  "quote": "on-chain anchoring with EigenLayer slashing",
+  "id": "eigenlayer",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
+  "kind": "source-note",
+  "surface": "enchanter-ai",
+  "type": "Organization",
+  "quote": "GitHub - enchanter-ai/mimir",
+  "id": "enchanter-ai",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
+  "kind": "source-note",
+  "surface": "signed envelopes",
+  "type": "Method",
+  "quote": "signed envelopes + σ-bound quality scoring",
+  "id": "signed-envelopes",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
+  "kind": "source-note",
+  "surface": "σ-bound quality scoring",
+  "type": "Method",
+  "quote": "signed envelopes + σ-bound quality scoring",
+  "id": "σ-bound-quality-scoring",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
+  "kind": "source-note",
+  "surface": "Ed25519",
+  "type": "Method",
+  "quote": "one Ed25519 signature over RFC 8785 JCS-canonical",
+  "id": "ed25519",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
+  "kind": "source-note",
+  "surface": "σ-bound quality scoring oracle",
+  "type": "Concept",
+  "quote": "with a σ-bound quality scoring oracle",
+  "id": "σ-bound-quality-scoring-oracle",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
+  "kind": "source-note",
+  "surface": "DEPLOY verdict",
+  "type": "Concept",
+  "quote": "the DEPLOY verdict and real sources[] are tracked in ROADMAP.md",
+  "id": "deploy-verdict",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
+  "kind": "source-note",
+  "surface": "ROADMAP.md",
+  "type": "Tool",
+  "quote": "the DEPLOY verdict and real sources[] are tracked in ROADMAP.md",
+  "id": "roadmap.md",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
+  "kind": "source-note",
+  "surface": "RFC 8785 JCS",
+  "type": "Method",
+  "quote": "Ed25519 over RFC 8785 JCS canonical",
+  "id": "rfc-8785-jcs",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
+  "kind": "source-note",
+  "surface": "ERC-8004",
+  "type": "Tool",
+  "quote": "standard JWT / COSE / ERC-8004 / EAS each sign only a piece of it",
+  "id": "erc-8004",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
+  "kind": "source-note",
+  "surface": "Claude Sonnet 4.6",
+  "type": "Tool",
+  "quote": "Claude Sonnet 4.6 scores 5 axes",
+  "id": "claude-sonnet-4.5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
+  "kind": "source-note",
+  "surface": "σ-bound scoring oracle",
+  "type": "Method",
+  "quote": "A σ-bound scoring oracle returns a DEPLOY verdict",
+  "id": "σ-bound-scoring-oracle",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
+  "kind": "source-note",
+  "surface": "50-case labeled set",
+  "type": "Dataset",
+  "quote": "The 0.75 threshold was empirically calibrated against a 50-case labeled set",
+  "id": "50-case-labeled-set",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
+  "kind": "source-note",
+  "surface": "MimirValidationRegistry",
+  "type": "Tool",
+  "quote": "MimirValidationRegistry (ERC-8004 shape) anchors envelope digests",
+  "id": "mimirvalidationregistry",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
+  "kind": "source-note",
+  "surface": "EigenLayerSlasherAdapter",
+  "type": "Tool",
+  "quote": "routes through EigenLayerSlasherAdapter into an EigenLayer v2 AllocationManager.slash(SlashingParams) call",
+  "id": "eigenlayerslasheradapter",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
+  "kind": "source-note",
+  "surface": "Three independent verifiers",
+  "type": "Concept",
+  "quote": "Three independent verifiers must agree on every vector.",
+  "id": "three-independent-verifiers",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
+  "kind": "source-note",
+  "surface": "cross-impl round-trip",
+  "type": "Method",
+  "quote": "the cross-impl round-trip proves 6/6 PASS",
+  "id": "cross-impl-round-trip",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
+  "kind": "source-note",
+  "surface": "adversarial suite",
+  "type": "Dataset",
+  "quote": "the adversarial suite 15/15",
+  "id": "adversarial-suite",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
+  "kind": "source-note",
+  "surface": "Honest-numbers contract",
+  "type": "Concept",
+  "quote": "**Honest-numbers contract.** Every README claim is backed by a runnable test",
+  "id": "honest-numbers-contract",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
+  "kind": "source-note",
+  "surface": "KMS",
+  "type": "Tool",
+  "quote": "97-112 ms p50 KMS latency",
+  "id": "kms",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
+  "kind": "source-note",
+  "surface": "0.75 σ threshold",
+  "type": "Metric",
+  "quote": "the 0.75 σ threshold",
+  "id": "0.75-σ-threshold",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
+  "kind": "source-note",
+  "surface": "1500 RPS throughput",
+  "type": "Metric",
+  "quote": "1500 RPS throughput (measured under 500-goroutine concurrency)",
+  "id": "1500-rps-throughput",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
+  "kind": "source-note",
+  "surface": "97-112 ms p50 KMS latency",
+  "type": "Metric",
+  "quote": "97-112 ms p50 KMS latency",
+  "id": "97-112-ms-p50-kms-latency",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
+  "kind": "source-note",
+  "surface": "14/14 anchor assertions",
+  "type": "Metric",
+  "quote": "the 14/14 anchor assertions",
+  "id": "14-14-anchor-assertions",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
+  "kind": "source-note",
+  "surface": "6/6 PASS",
+  "type": "Metric",
+  "quote": "the cross-impl round-trip proves 6/6 PASS",
+  "id": "6-6-pass",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
+  "kind": "source-note",
+  "surface": "15/15",
+  "type": "Metric",
+  "quote": "the adversarial suite 15/15",
+  "id": "15-15",
+  "how": "new"
  },
  {
   "note": "notes-on-github-gjusev-reliagate-your-agent-passed-ci-once-that-proves-nothing-pass-k-paired",
@@ -152235,6 +152487,114 @@
   "how": "alias"
  },
  {
+  "note": "one-signature-over-the-whole-call-with-the-issuer-s-stake-on-the-line",
+  "kind": "evergreen",
+  "surface": "Ed25519",
+  "type": "Method",
+  "quote": "One Ed25519 signature over the whole tool-call context",
+  "id": "ed25519",
+  "how": "alias"
+ },
+ {
+  "note": "one-signature-over-the-whole-call-with-the-issuer-s-stake-on-the-line",
+  "kind": "evergreen",
+  "surface": "RFC 8785 JCS canonicalization",
+  "type": "Method",
+  "quote": "under RFC 8785 JCS canonicalization",
+  "id": "rfc-8785-jcs-canonicalization",
+  "how": "new"
+ },
+ {
+  "note": "one-signature-over-the-whole-call-with-the-issuer-s-stake-on-the-line",
+  "kind": "evergreen",
+  "surface": "JWT",
+  "type": "Tool",
+  "quote": "JWT signs the claims",
+  "id": "jwt",
+  "how": "new"
+ },
+ {
+  "note": "one-signature-over-the-whole-call-with-the-issuer-s-stake-on-the-line",
+  "kind": "evergreen",
+  "surface": "COSE",
+  "type": "Tool",
+  "quote": "COSE signs the header and payload",
+  "id": "cose",
+  "how": "new"
+ },
+ {
+  "note": "one-signature-over-the-whole-call-with-the-issuer-s-stake-on-the-line",
+  "kind": "evergreen",
+  "surface": "ERC-8004",
+  "type": "Tool",
+  "quote": "ERC-8004 signs the agent identity",
+  "id": "erc-8004",
+  "how": "alias"
+ },
+ {
+  "note": "one-signature-over-the-whole-call-with-the-issuer-s-stake-on-the-line",
+  "kind": "evergreen",
+  "surface": "EAS",
+  "type": "Tool",
+  "quote": "EAS signs an attestation without binding it to the call that produced it",
+  "id": "eas",
+  "how": "new"
+ },
+ {
+  "note": "one-signature-over-the-whole-call-with-the-issuer-s-stake-on-the-line",
+  "kind": "evergreen",
+  "surface": "σ-bound scoring oracle",
+  "type": "Method",
+  "quote": "A σ-bound scoring oracle gates the DEPLOY verdict",
+  "id": "σ-bound-scoring-oracle",
+  "how": "alias"
+ },
+ {
+  "note": "one-signature-over-the-whole-call-with-the-issuer-s-stake-on-the-line",
+  "kind": "evergreen",
+  "surface": "50-case labeled set",
+  "type": "Dataset",
+  "quote": "the threshold was calibrated against a 50-case labeled set",
+  "id": "50-case-labeled-set",
+  "how": "alias"
+ },
+ {
+  "note": "one-signature-over-the-whole-call-with-the-issuer-s-stake-on-the-line",
+  "kind": "evergreen",
+  "surface": "DPoP ClientIdentityProof",
+  "type": "Method",
+  "quote": "the last via a DPoP ClientIdentityProof that proves which client actually invoked the tool",
+  "id": "dpop-clientidentityproof",
+  "how": "new"
+ },
+ {
+  "note": "one-signature-over-the-whole-call-with-the-issuer-s-stake-on-the-line",
+  "kind": "evergreen",
+  "surface": "Sepolia-live registry",
+  "type": "Tool",
+  "quote": "A Sepolia-live registry anchors envelope digests",
+  "id": "sepolia-live-registry",
+  "how": "new"
+ },
+ {
+  "note": "one-signature-over-the-whole-call-with-the-issuer-s-stake-on-the-line",
+  "kind": "evergreen",
+  "surface": "EigenLayer v2 AllocationManager.slash",
+  "type": "Tool",
+  "quote": "routes accepted fraud proofs to a real EigenLayer v2 AllocationManager.slash call",
+  "id": "eigenlayer-v2-allocationmanager.slash",
+  "how": "new"
+ },
+ {
+  "note": "one-signature-over-the-whole-call-with-the-issuer-s-stake-on-the-line",
+  "kind": "evergreen",
+  "surface": "EigenLayer",
+  "type": "Organization",
+  "quote": "A fraud proof on a registered envelope routes to EigenLayer slashing",
+  "id": "eigenlayer",
+  "how": "alias"
+ },
+ {
   "note": "online-platt-scaling-tracks-the-calibration-map-as-drift-moves",
   "kind": "evergreen",
   "surface": "OPS",
@@ -170403,7 +170763,7 @@
   "type": "Concept",
   "quote": "Signed delegation receipts turn multi-hop authority into a verifiable chain",
   "id": "signed-delegation-receipts",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "signed-delegation-receipts-make-each-hop-s-authority-verifiable",
@@ -170412,7 +170772,7 @@
   "type": "Method",
   "quote": "Sub-receipt issuance holds the chain together rather than only recording it.",
   "id": "sub-receipt-issuance",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "signed-delegation-receipts-make-each-hop-s-authority-verifiable",
@@ -170421,7 +170781,7 @@
   "type": "Concept",
   "quote": "The issuer's signing key must match the key the parent named in delegateeKey",
   "id": "delegateekey",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "signed-delegation-receipts-make-each-hop-s-authority-verifiable",
@@ -170439,7 +170799,7 @@
   "type": "Concept",
   "quote": "scope attenuation is checked on literal operation::resource keys",
   "id": "operation-resource-keys",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "signed-delegation-receipts-make-each-hop-s-authority-verifiable",
@@ -170448,7 +170808,7 @@
   "type": "Concept",
   "quote": "Revocation adds a check that holds across the chain.",
   "id": "revocation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "signed-delegation-receipts-make-each-hop-s-authority-verifiable",
@@ -170457,7 +170817,7 @@
   "type": "Concept",
   "quote": "a parent revocation denies its whole subtree at check time through the ancestor walk",
   "id": "ancestor-walk",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "signed-delegation-receipts-make-each-hop-s-authority-verifiable",
@@ -170484,7 +170844,7 @@
   "type": "Concept",
   "quote": "text scope is advisory while only scopeSchema is machine-enforced",
   "id": "scopeschema",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "signed-delegation-receipts-make-each-hop-s-authority-verifiable",
@@ -170493,7 +170853,7 @@
   "type": "Tool",
   "quote": "with a JWS (RFC 7515) profile over JCS-canonicalized JSON (RFC 8785) as the primary wire format",
   "id": "jws",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "signed-provenance-carries-an-origin-assertion-across-the-gateway-boundary",

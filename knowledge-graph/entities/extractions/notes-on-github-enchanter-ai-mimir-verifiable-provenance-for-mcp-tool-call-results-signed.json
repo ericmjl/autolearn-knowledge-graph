@@ -1,0 +1,379 @@
+{
+ "note": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "22217d39d40d4c19",
+ "extracted_at": "2027-01-01T23:20:16-05:00",
+ "seconds": 530.6,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 16598,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "mimir",
+   "type": "Tool",
+   "quote": "GitHub - enchanter-ai/mimir: Verifiable provenance for MCP tool-call results"
+  },
+  {
+   "name": "MCP",
+   "type": "Tool",
+   "quote": "Verifiable provenance for MCP tool-call results"
+  },
+  {
+   "name": "EigenLayer",
+   "type": "Tool",
+   "quote": "on-chain anchoring with EigenLayer slashing"
+  },
+  {
+   "name": "enchanter-ai",
+   "type": "Organization",
+   "quote": "GitHub - enchanter-ai/mimir"
+  },
+  {
+   "name": "signed envelopes",
+   "type": "Method",
+   "quote": "signed envelopes + σ-bound quality scoring"
+  },
+  {
+   "name": "σ-bound quality scoring",
+   "type": "Method",
+   "quote": "signed envelopes + σ-bound quality scoring"
+  },
+  {
+   "name": "Ed25519",
+   "type": "Method",
+   "quote": "one Ed25519 signature over RFC 8785 JCS-canonical"
+  },
+  {
+   "name": "σ-bound quality scoring oracle",
+   "type": "Concept",
+   "quote": "with a σ-bound quality scoring oracle"
+  },
+  {
+   "name": "DEPLOY verdict",
+   "type": "Concept",
+   "quote": "the DEPLOY verdict and real sources[] are tracked in ROADMAP.md"
+  },
+  {
+   "name": "ROADMAP.md",
+   "type": "Tool",
+   "quote": "the DEPLOY verdict and real sources[] are tracked in ROADMAP.md"
+  },
+  {
+   "name": "RFC 8785 JCS",
+   "type": "Method",
+   "quote": "Ed25519 over RFC 8785 JCS canonical"
+  },
+  {
+   "name": "ERC-8004",
+   "type": "Tool",
+   "quote": "standard JWT / COSE / ERC-8004 / EAS each sign only a piece of it"
+  },
+  {
+   "name": "Claude Sonnet 4.6",
+   "type": "Tool",
+   "quote": "Claude Sonnet 4.6 scores 5 axes"
+  },
+  {
+   "name": "σ-bound scoring oracle",
+   "type": "Method",
+   "quote": "A σ-bound scoring oracle returns a DEPLOY verdict"
+  },
+  {
+   "name": "50-case labeled set",
+   "type": "Dataset",
+   "quote": "The 0.75 threshold was empirically calibrated against a 50-case labeled set"
+  },
+  {
+   "name": "MimirValidationRegistry",
+   "type": "Tool",
+   "quote": "MimirValidationRegistry (ERC-8004 shape) anchors envelope digests"
+  },
+  {
+   "name": "EigenLayerSlasherAdapter",
+   "type": "Tool",
+   "quote": "routes through EigenLayerSlasherAdapter into an EigenLayer v2 AllocationManager.slash(SlashingParams) call"
+  },
+  {
+   "name": "Three independent verifiers",
+   "type": "Concept",
+   "quote": "Three independent verifiers must agree on every vector."
+  },
+  {
+   "name": "cross-impl round-trip",
+   "type": "Method",
+   "quote": "the cross-impl round-trip proves 6/6 PASS"
+  },
+  {
+   "name": "adversarial suite",
+   "type": "Dataset",
+   "quote": "the adversarial suite 15/15"
+  },
+  {
+   "name": "Honest-numbers contract",
+   "type": "Concept",
+   "quote": "**Honest-numbers contract.** Every README claim is backed by a runnable test"
+  },
+  {
+   "name": "KMS",
+   "type": "Tool",
+   "quote": "97-112 ms p50 KMS latency"
+  },
+  {
+   "name": "0.75 σ threshold",
+   "type": "Metric",
+   "quote": "the 0.75 σ threshold"
+  },
+  {
+   "name": "1500 RPS throughput",
+   "type": "Metric",
+   "quote": "1500 RPS throughput (measured under 500-goroutine concurrency)"
+  },
+  {
+   "name": "97-112 ms p50 KMS latency",
+   "type": "Metric",
+   "quote": "97-112 ms p50 KMS latency"
+  },
+  {
+   "name": "14/14 anchor assertions",
+   "type": "Metric",
+   "quote": "the 14/14 anchor assertions"
+  },
+  {
+   "name": "6/6 PASS",
+   "type": "Metric",
+   "quote": "the cross-impl round-trip proves 6/6 PASS"
+  },
+  {
+   "name": "15/15",
+   "type": "Metric",
+   "quote": "the adversarial suite 15/15"
+  }
+ ],
+ "relations": [
+  {
+   "source": "mimir",
+   "relation": "uses",
+   "target": "MCP",
+   "quote": "GitHub - enchanter-ai/mimir: Verifiable provenance for MCP tool-call results",
+   "verifier": "supported",
+   "verifier_reason": "Quote describes mimir as provenance for MCP tool-call results.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "mimir",
+   "relation": "uses",
+   "target": "EigenLayer",
+   "quote": "mimir: Verifiable provenance for MCP tool-call results — signed envelopes + σ-bound quality scoring + on-chain anchoring with EigenLayer slashing",
+   "verifier": "supported",
+   "verifier_reason": "Quote says on-chain anchoring with EigenLayer slashing.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "mimir",
+   "relation": "proposed_by",
+   "target": "enchanter-ai",
+   "quote": "GitHub - enchanter-ai/mimir",
+   "verifier": "supported",
+   "verifier_reason": "Repo path enchanter-ai/mimir indicates enchanter-ai as source."
+  },
+  {
+   "source": "mimir",
+   "relation": "uses",
+   "target": "signed envelopes",
+   "quote": "mimir: Verifiable provenance for MCP tool-call results — signed envelopes",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists signed envelopes as part of mimir.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "mimir",
+   "relation": "uses",
+   "target": "σ-bound quality scoring",
+   "quote": "mimir: Verifiable provenance for MCP tool-call results — signed envelopes + σ-bound quality scoring",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists σ-bound quality scoring as part of mimir.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "mimir",
+   "relation": "uses",
+   "target": "Ed25519",
+   "quote": "Mimir is a Standards Track envelope spec for MCP tool-call provenance: one Ed25519 signature",
+   "verifier": "supported",
+   "verifier_reason": "Quote states one Ed25519 signature.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "mimir",
+   "relation": "uses",
+   "target": "RFC 8785 JCS",
+   "quote": "Mimir signs the whole tool-call context under one canonical form.** Ed25519 over RFC 8785 JCS canonical",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Ed25519 over RFC 8785 JCS canonical form.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "mimir",
+   "relation": "contrasts_with",
+   "target": "ERC-8004",
+   "quote": "Mimir signs the whole tool-call context under one canonical form.** Ed25519 over RFC 8785 JCS canonical (tool_id, tool_version, invoked_at, invoked_by, request_digest, result_digest, sources[]); standard JWT / COSE / ERC-8004 / EAS each sign only a piece of it",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts whole-context signing with ERC-8004 signing only a piece."
+  },
+  {
+   "source": "σ-bound scoring oracle",
+   "relation": "uses",
+   "target": "Claude Sonnet 4.6",
+   "quote": "A σ-bound scoring oracle returns a DEPLOY verdict gated on axis consistency, not a single number.** Claude Sonnet 4.6 scores 5 axes",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Claude Sonnet 4.6 scores the oracle's axes.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "DEPLOY verdict",
+   "relation": "depends_on",
+   "target": "σ-bound scoring oracle",
+   "quote": "A σ-bound scoring oracle returns a DEPLOY verdict",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the oracle returns the DEPLOY verdict."
+  },
+  {
+   "source": "MimirValidationRegistry",
+   "relation": "uses",
+   "target": "EigenLayerSlasherAdapter",
+   "quote": "MimirValidationRegistry (ERC-8004 shape) anchors envelope digests; a successful revoke(digest, proof) routes through EigenLayerSlasherAdapter into an EigenLayer v2 AllocationManager.slash(SlashingParams) call",
+   "verifier": "supported",
+   "verifier_reason": "Quote says revoke routes through EigenLayerSlasherAdapter.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "cross-impl round-trip",
+   "relation": "measured_by",
+   "target": "6/6 PASS",
+   "quote": "the cross-impl round-trip proves 6/6 PASS",
+   "verifier": "supported",
+   "verifier_reason": "Quote states the round-trip proves 6/6 PASS."
+  },
+  {
+   "source": "adversarial suite",
+   "relation": "measured_by",
+   "target": "15/15",
+   "quote": "the adversarial suite 15/15",
+   "verifier": "supported",
+   "verifier_reason": "Quote states the adversarial suite 15/15."
+  },
+  {
+   "source": "KMS",
+   "relation": "measured_by",
+   "target": "97-112 ms p50 KMS latency",
+   "quote": "97-112 ms p50 KMS latency",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives p50 KMS latency as the measured result."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "RFC 8785 JCS",
+    "type": "Method",
+    "quote": "one Ed25519 signature over RFC 8785 JCS-canonical"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "entity",
+   "item": {
+    "name": "Sepolia",
+    "type": "Tool",
+    "quote": "a Sepolia-live on-chain anchor"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "entity",
+   "item": {
+    "name": "EigenLayer v2 AllocationManager",
+    "type": "Tool",
+    "quote": "EigenLayer v2 AllocationManager.slash(SlashingParams) call"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Mimir",
+    "relation": "uses",
+    "target": "RFC 8785 JCS",
+    "quote": "Mimir is a Standards Track envelope spec for MCP tool-call provenance: one Ed25519 signature over RFC 8785 JCS-canonical"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "DEPLOY verdict",
+    "relation": "depends_on",
+    "target": "Claude Sonnet 4.6",
+    "quote": "Claude Sonnet 4.6 scores 5 axes (clarity, specificity, faithfulness, safety, structure) plus 8 SAT assertions; DEPLOY requires σ across content axes < 0.75"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "EigenLayerSlasherAdapter",
+    "relation": "uses",
+    "target": "EigenLayer v2 AllocationManager",
+    "quote": "routes through EigenLayerSlasherAdapter into an EigenLayer v2 AllocationManager.slash(SlashingParams) call"
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "MimirValidationRegistry",
+    "relation": "uses",
+    "target": "EigenLayer v2 AllocationManager",
+    "quote": "MimirValidationRegistry (ERC-8004 shape) anchors envelope digests; a successful revoke(digest, proof) routes through EigenLayerSlasherAdapter into an EigenLayer v2 AllocationManager.slash(SlashingParams) call"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 37,
+  "relations": 22
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "σ-bound scoring oracle",
+   "relation": "evaluated_on",
+   "target": "50-case labeled set",
+   "quote": "A σ-bound scoring oracle returns a DEPLOY verdict gated on axis consistency, not a single number.** Claude Sonnet 4.6 scores 5 axes (clarity, specificity, faithfulness, safety, structure) plus 8 SAT assertions; DEPLOY requires σ across content axes < 0.75 and overall ≥ 9.0 and every axis ≥ 7.0 and 8/8 assertions pass. The 0.75 threshold was empirically calibrated against a 50-case labeled set",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote calibrates threshold against the set, not the oracle itself."
+  },
+  {
+   "source": "MimirValidationRegistry",
+   "relation": "uses",
+   "target": "ERC-8004",
+   "quote": "MimirValidationRegistry (ERC-8004 shape) anchors envelope digests",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says ERC-8004 shape, not active use of ERC-8004."
+  }
+ ]
+}

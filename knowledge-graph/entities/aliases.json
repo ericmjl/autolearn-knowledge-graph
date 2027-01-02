@@ -73378,6 +73378,192 @@
    "type": "Tool",
    "aliases": [],
    "status": "auto"
+  },
+  "mimir": {
+   "name": "mimir",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "eigenlayer": {
+   "name": "EigenLayer",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "enchanter-ai": {
+   "name": "enchanter-ai",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "signed-envelopes": {
+   "name": "signed envelopes",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "σ-bound-quality-scoring": {
+   "name": "σ-bound quality scoring",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "σ-bound-quality-scoring-oracle": {
+   "name": "σ-bound quality scoring oracle",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "deploy-verdict": {
+   "name": "DEPLOY verdict",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "roadmap.md": {
+   "name": "ROADMAP.md",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rfc-8785-jcs": {
+   "name": "RFC 8785 JCS",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "erc-8004": {
+   "name": "ERC-8004",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "σ-bound-scoring-oracle": {
+   "name": "σ-bound scoring oracle",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "50-case-labeled-set": {
+   "name": "50-case labeled set",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mimirvalidationregistry": {
+   "name": "MimirValidationRegistry",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "eigenlayerslasheradapter": {
+   "name": "EigenLayerSlasherAdapter",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "three-independent-verifiers": {
+   "name": "Three independent verifiers",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cross-impl-round-trip": {
+   "name": "cross-impl round-trip",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "adversarial-suite": {
+   "name": "adversarial suite",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "honest-numbers-contract": {
+   "name": "Honest-numbers contract",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "0.75-σ-threshold": {
+   "name": "0.75 σ threshold",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "1500-rps-throughput": {
+   "name": "1500 RPS throughput",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "97-112-ms-p50-kms-latency": {
+   "name": "97-112 ms p50 KMS latency",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "14-14-anchor-assertions": {
+   "name": "14/14 anchor assertions",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "6-6-pass": {
+   "name": "6/6 PASS",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "15-15": {
+   "name": "15/15",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rfc-8785-jcs-canonicalization": {
+   "name": "RFC 8785 JCS canonicalization",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "jwt": {
+   "name": "JWT",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cose": {
+   "name": "COSE",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "eas": {
+   "name": "EAS",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dpop-clientidentityproof": {
+   "name": "DPoP ClientIdentityProof",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sepolia-live-registry": {
+   "name": "Sepolia-live registry",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "eigenlayer-v2-allocationmanager.slash": {
+   "name": "EigenLayer v2 AllocationManager.slash",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -115073,6 +115259,76 @@
    "string": 0.778,
    "cosine": 0.737,
    "note": "signed-delegation-receipts-make-each-hop-s-authority-verifiable",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "signed envelopes",
+   "b": "Trained envelope",
+   "b_id": "trained-envelope",
+   "string": 0.839,
+   "cosine": 0.77,
+   "note": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "σ-bound quality scoring oracle",
+   "b": "σ-bound quality scoring",
+   "b_id": "σ-bound-quality-scoring",
+   "string": 0.868,
+   "cosine": 0.927,
+   "note": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "σ-bound scoring oracle",
+   "b": "σ-bound quality scoring oracle",
+   "b_id": "σ-bound-quality-scoring-oracle",
+   "string": 0.846,
+   "cosine": 0.936,
+   "note": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Three independent verifiers",
+   "b": "independent verifier",
+   "b_id": "independent-verifier",
+   "string": 0.87,
+   "cosine": 0.896,
+   "note": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "1500 RPS throughput",
+   "b": "PR throughput",
+   "b_id": "pr-throughput",
+   "string": 0.75,
+   "cosine": 0.752,
+   "note": "notes-on-github-enchanter-ai-mimir-verifiable-provenance-for-mcp-tool-call-results-signed",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "COSE",
+   "b": "UCoE",
+   "b_id": "ucoe",
+   "string": 0.75,
+   "cosine": 0.688,
+   "note": "one-signature-over-the-whole-call-with-the-issuer-s-stake-on-the-line",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "EAS",
+   "b": "EaaS",
+   "b_id": "eaas",
+   "string": 0.857,
+   "cosine": 0.89,
+   "note": "one-signature-over-the-whole-call-with-the-issuer-s-stake-on-the-line",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
