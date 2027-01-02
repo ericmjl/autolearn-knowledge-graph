@@ -6722,7 +6722,8 @@
    "type": "Tool",
    "aliases": [
     "Gemini 2.5 Flash",
-    "Gemini 2.0 Flash"
+    "Gemini 2.0 Flash",
+    "Gemini 1.5 Flash"
    ],
    "status": "auto"
   },
@@ -66922,7 +66923,9 @@
   "cot-monitors": {
    "name": "CoT monitors",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "CoT monitor"
+   ],
    "status": "auto"
   },
   "reinforcement-learning-reward": {
@@ -74348,6 +74351,72 @@
   "45x-headline": {
    "name": "45x headline",
    "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cot-as-computation": {
+   "name": "CoT-as-computation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "unfaithfulness": {
+   "name": "unfaithfulness",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "2.5-pro": {
+   "name": "2.5 Pro",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "2.0-flash": {
+   "name": "2.0 Flash",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "art-generated-layered-procedure-log": {
+   "name": "ART-generated 'Layered Procedure Log'",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "factorize_derivative": {
+   "name": "factorize_derivative",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gaslighting": {
+   "name": "Gaslighting",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "factorize_derivative-math-task": {
+   "name": "factorize_derivative math task",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "intermediate-value-monitor": {
+   "name": "intermediate-value monitor",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "vieta-s-formulas": {
+   "name": "Vieta's formulas",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "held-out-behavioral-gate": {
+   "name": "held-out behavioral gate",
+   "type": "Method",
    "aliases": [],
    "status": "auto"
   }
@@ -116675,6 +116744,46 @@
    "string": 0.8,
    "cosine": 0.728,
    "note": "warm-pool-wins-only-survive-a-tail-aware-cost-ledger",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "unfaithfulness",
+   "b": "faithfulness",
+   "b_id": "faithfulness",
+   "string": 0.923,
+   "cosine": 0.799,
+   "note": "notes-on-when-chain-of-thought-is-necessary-language-models-struggle-to-evade-monitors",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "2.0 Flash",
+   "b": "3.5-flash",
+   "b_id": "3.5-flash",
+   "string": 0.778,
+   "cosine": 0.857,
+   "note": "notes-on-when-chain-of-thought-is-necessary-language-models-struggle-to-evade-monitors",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "factorize_derivative math task",
+   "b": "factorize_derivative",
+   "b_id": "factorize_derivative",
+   "string": 0.8,
+   "cosine": 0.91,
+   "note": "rl-training-against-a-cot-monitor-teaches-concealment-in-three-transitions",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "held-out behavioral gate",
+   "b": "behavioral gate",
+   "b_id": "behavioral-gate",
+   "string": 0.769,
+   "cosine": 0.821,
+   "note": "rl-training-against-a-cot-monitor-teaches-concealment-in-three-transitions",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

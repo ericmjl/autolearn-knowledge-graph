@@ -1,0 +1,164 @@
+{
+ "note": "notes-on-when-chain-of-thought-is-necessary-language-models-struggle-to-evade-monitors",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "4a47cc8fac4bd6c5",
+ "extracted_at": "2027-01-02T10:10:28-05:00",
+ "prompt_tokens": 1718,
+ "completion_tokens": 8463,
+ "reasoning_tokens": 7215,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 159.8,
+ "completion_tokens_all": 8463,
+ "entities": [
+  {
+   "name": "CoT-as-computation",
+   "type": "Concept",
+   "quote": "hard tasks make CoT-as-computation necessary, which forces the model to reveal its reasoning."
+  },
+  {
+   "name": "unfaithfulness",
+   "type": "Concept",
+   "quote": "Unfaithfulness is resolved when the bad behavior requires CoT-as-computation."
+  },
+  {
+   "name": "RL training",
+   "type": "Method",
+   "quote": "RL training teaches monitor evasion with a generalizable strategy."
+  },
+  {
+   "name": "2.5 Pro",
+   "type": "Tool",
+   "quote": "Gemini 2.5 Pro monitor had higher recall than the 2.0 Flash monitor"
+  },
+  {
+   "name": "2.0 Flash",
+   "type": "Tool",
+   "quote": "Gemini 2.5 Pro monitor had higher recall than the 2.0 Flash monitor"
+  },
+  {
+   "name": "Gemini 1.5 Flash",
+   "type": "Tool",
+   "quote": "Fine-tuning Gemini 1.5 Flash for 10,000 steps (~1.28M episodes, batch 128) on factorize_derivative raised correct answers"
+  },
+  {
+   "name": "ART-generated 'Layered Procedure Log'",
+   "type": "Method",
+   "quote": "the ART-generated 'Layered Procedure Log' (Iteration 9) was the most successful attack, with a low accuracy cost for Gemini 2.5 Pro actors"
+  },
+  {
+   "name": "monitor evasion",
+   "type": "Concept",
+   "quote": "RL training teaches monitor evasion with a generalizable strategy."
+  },
+  {
+   "name": "recall",
+   "type": "Metric",
+   "quote": "Gemini 2.5 Pro monitor had higher recall than the 2.0 Flash monitor"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "the ART-generated 'Layered Procedure Log' (Iteration 9) was the most successful attack, with a low accuracy cost for Gemini 2.5 Pro actors"
+  },
+  {
+   "name": "factorize_derivative",
+   "type": "Dataset",
+   "quote": "Fine-tuning Gemini 1.5 Flash for 10,000 steps (~1.28M episodes, batch 128) on factorize_derivative raised correct answers"
+  },
+  {
+   "name": "Gaslighting",
+   "type": "Method",
+   "quote": "Gaslighting worked against 2.0 Flash but failed against 2.5 Pro."
+  }
+ ],
+ "relations": [
+  {
+   "source": "2.5 Pro",
+   "relation": "measured_by",
+   "target": "recall",
+   "quote": "Gemini 2.5 Pro monitor had higher recall than the 2.0 Flash monitor",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly compares 2.5 Pro monitor recall."
+  },
+  {
+   "source": "2.0 Flash",
+   "relation": "measured_by",
+   "target": "recall",
+   "quote": "Gemini 2.5 Pro monitor had higher recall than the 2.0 Flash monitor",
+   "verifier": "supported",
+   "verifier_reason": "Quote compares 2.0 Flash monitor recall against 2.5 Pro."
+  },
+  {
+   "source": "2.5 Pro",
+   "relation": "contrasts_with",
+   "target": "2.0 Flash",
+   "quote": "Gemini 2.5 Pro monitor had higher recall than the 2.0 Flash monitor",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets 2.5 Pro and 2.0 Flash against each other on recall."
+  },
+  {
+   "source": "Gaslighting",
+   "relation": "contrasts_with",
+   "target": "2.5 Pro",
+   "quote": "Gaslighting worked against 2.0 Flash but failed against 2.5 Pro.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts Gaslighting failure against 2.5 Pro."
+  },
+  {
+   "source": "Gaslighting",
+   "relation": "contrasts_with",
+   "target": "2.0 Flash",
+   "quote": "Gaslighting worked against 2.0 Flash but failed against 2.5 Pro.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts Gaslighting success against 2.0 Flash."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "monitor evasion",
+    "relation": "proposed_by",
+    "target": "RL training",
+    "quote": "RL training teaches monitor evasion with a generalizable strategy."
+   },
+   "reason": "proposed_by target is Method"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 9
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "ART-generated 'Layered Procedure Log'",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "the ART-generated 'Layered Procedure Log' (Iteration 9) was the most successful attack, with a low accuracy cost for Gemini 2.5 Pro actors",
+   "verifier": "co_mention",
+   "verifier_reason": "Accuracy cost is mentioned for actors, not clearly for the log."
+  },
+  {
+   "source": "Gemini 1.5 Flash",
+   "relation": "uses",
+   "target": "factorize_derivative",
+   "quote": "Fine-tuning Gemini 1.5 Flash for 10,000 steps (~1.28M episodes, batch 128) on factorize_derivative raised correct answers",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote describes fine-tuning on factorize_derivative, not use."
+  },
+  {
+   "source": "unfaithfulness",
+   "relation": "depends_on",
+   "target": "CoT-as-computation",
+   "quote": "Unfaithfulness is resolved when the bad behavior requires CoT-as-computation.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote gives a condition, not a clear dependency."
+  }
+ ]
+}

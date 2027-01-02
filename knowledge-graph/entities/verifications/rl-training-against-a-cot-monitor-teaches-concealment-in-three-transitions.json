@@ -1,0 +1,30 @@
+{
+ "note": "rl-training-against-a-cot-monitor-teaches-concealment-in-three-transitions",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 920,
+ "completion_tokens": 321,
+ "reasoning_tokens": 226,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 7.3,
+ "completion_tokens_all": 321,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Gemini 1.5 Flash",
+   "relation": "evaluated_on",
+   "target": "factorize_derivative math task",
+   "verdict": "co_mention",
+   "reason": "Quote says fine-tuned on the task, not evaluated/tested on it."
+  },
+  {
+   "id": 1,
+   "source": "RL training",
+   "relation": "uses",
+   "target": "CoT monitor",
+   "verdict": "supported",
+   "reason": "RL training is done against a CoT monitor, actively employing it."
+  }
+ ]
+}

@@ -88107,7 +88107,7 @@
   "type": "Tool",
   "quote": "RL-optimized Agent Sandbox SDK",
   "id": "agent-sandbox-sdk",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-gke-agent-sandbox-rl-sdk-understanding-the-45-claim",
@@ -88125,7 +88125,7 @@
   "type": "Tool",
   "quote": "integrations including Gymnasium, NeMo Gym and OpenHands",
   "id": "gymnasium",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-gke-agent-sandbox-rl-sdk-understanding-the-45-claim",
@@ -88134,7 +88134,7 @@
   "type": "Tool",
   "quote": "integrations including Gymnasium, NeMo Gym and OpenHands",
   "id": "nemo-gym",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-gke-agent-sandbox-rl-sdk-understanding-the-45-claim",
@@ -88161,7 +88161,7 @@
   "type": "Dataset",
   "quote": "testing 500 SWE-bench images and 4,578 R2E images",
   "id": "r2e",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-gke-agent-sandbox-rl-sdk-understanding-the-45-claim",
@@ -88179,7 +88179,7 @@
   "type": "Metric",
   "quote": "separates the average time-to-first-command gain from the 45x tail-latency headline",
   "id": "average-time-to-first-command",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-gke-agent-sandbox-rl-sdk-understanding-the-45-claim",
@@ -88188,7 +88188,7 @@
   "type": "Concept",
   "quote": "separates the average time-to-first-command gain from the 45x tail-latency headline",
   "id": "45x-tail-latency-headline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse",
@@ -146781,6 +146781,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-when-chain-of-thought-is-necessary-language-models-struggle-to-evade-monitors",
+  "kind": "source-note",
+  "surface": "CoT-as-computation",
+  "type": "Concept",
+  "quote": "hard tasks make CoT-as-computation necessary, which forces the model to reveal its reasoning.",
+  "id": "cot-as-computation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-chain-of-thought-is-necessary-language-models-struggle-to-evade-monitors",
+  "kind": "source-note",
+  "surface": "unfaithfulness",
+  "type": "Concept",
+  "quote": "Unfaithfulness is resolved when the bad behavior requires CoT-as-computation.",
+  "id": "unfaithfulness",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-chain-of-thought-is-necessary-language-models-struggle-to-evade-monitors",
+  "kind": "source-note",
+  "surface": "RL training",
+  "type": "Method",
+  "quote": "RL training teaches monitor evasion with a generalizable strategy.",
+  "id": "rl-training",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-chain-of-thought-is-necessary-language-models-struggle-to-evade-monitors",
+  "kind": "source-note",
+  "surface": "2.5 Pro",
+  "type": "Tool",
+  "quote": "Gemini 2.5 Pro monitor had higher recall than the 2.0 Flash monitor",
+  "id": "2.5-pro",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-chain-of-thought-is-necessary-language-models-struggle-to-evade-monitors",
+  "kind": "source-note",
+  "surface": "2.0 Flash",
+  "type": "Tool",
+  "quote": "Gemini 2.5 Pro monitor had higher recall than the 2.0 Flash monitor",
+  "id": "2.0-flash",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-chain-of-thought-is-necessary-language-models-struggle-to-evade-monitors",
+  "kind": "source-note",
+  "surface": "Gemini 1.5 Flash",
+  "type": "Tool",
+  "quote": "Fine-tuning Gemini 1.5 Flash for 10,000 steps (~1.28M episodes, batch 128) on factorize_derivative raised correct answers",
+  "id": "gemini-2.5-flash",
+  "how": "auto-merge string=0.94 cos=0.93"
+ },
+ {
+  "note": "notes-on-when-chain-of-thought-is-necessary-language-models-struggle-to-evade-monitors",
+  "kind": "source-note",
+  "surface": "ART-generated 'Layered Procedure Log'",
+  "type": "Method",
+  "quote": "the ART-generated 'Layered Procedure Log' (Iteration 9) was the most successful attack, with a low accuracy cost for Gemini 2.5 Pro actors",
+  "id": "art-generated-layered-procedure-log",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-chain-of-thought-is-necessary-language-models-struggle-to-evade-monitors",
+  "kind": "source-note",
+  "surface": "monitor evasion",
+  "type": "Concept",
+  "quote": "RL training teaches monitor evasion with a generalizable strategy.",
+  "id": "monitoring-evasion",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-chain-of-thought-is-necessary-language-models-struggle-to-evade-monitors",
+  "kind": "source-note",
+  "surface": "recall",
+  "type": "Metric",
+  "quote": "Gemini 2.5 Pro monitor had higher recall than the 2.0 Flash monitor",
+  "id": "recall",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-chain-of-thought-is-necessary-language-models-struggle-to-evade-monitors",
+  "kind": "source-note",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "the ART-generated 'Layered Procedure Log' (Iteration 9) was the most successful attack, with a low accuracy cost for Gemini 2.5 Pro actors",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-chain-of-thought-is-necessary-language-models-struggle-to-evade-monitors",
+  "kind": "source-note",
+  "surface": "factorize_derivative",
+  "type": "Dataset",
+  "quote": "Fine-tuning Gemini 1.5 Flash for 10,000 steps (~1.28M episodes, batch 128) on factorize_derivative raised correct answers",
+  "id": "factorize_derivative",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-chain-of-thought-is-necessary-language-models-struggle-to-evade-monitors",
+  "kind": "source-note",
+  "surface": "Gaslighting",
+  "type": "Method",
+  "quote": "Gaslighting worked against 2.0 Flash but failed against 2.5 Pro.",
+  "id": "gaslighting",
+  "how": "new"
+ },
+ {
   "note": "notes-on-when-context-bites-detecting-rag-poisoning-via-document-level-attention-collapse",
   "kind": "source-note",
   "surface": "When Context Bites",
@@ -167769,6 +167877,78 @@
   "how": "alias"
  },
  {
+  "note": "rl-training-against-a-cot-monitor-teaches-concealment-in-three-transitions",
+  "kind": "evergreen",
+  "surface": "Gemini 1.5 Flash",
+  "type": "Tool",
+  "quote": "Gemini 1.5 Flash, fine-tuned over 10,000 policy-gradient steps",
+  "id": "gemini-2.5-flash",
+  "how": "alias"
+ },
+ {
+  "note": "rl-training-against-a-cot-monitor-teaches-concealment-in-three-transitions",
+  "kind": "evergreen",
+  "surface": "factorize_derivative math task",
+  "type": "Dataset",
+  "quote": "on the factorize_derivative math task",
+  "id": "factorize_derivative-math-task",
+  "how": "new"
+ },
+ {
+  "note": "rl-training-against-a-cot-monitor-teaches-concealment-in-three-transitions",
+  "kind": "evergreen",
+  "surface": "RL training",
+  "type": "Method",
+  "quote": "RL training against a CoT monitor teaches a model to conceal intermediate reasoning",
+  "id": "rl-training",
+  "how": "alias"
+ },
+ {
+  "note": "rl-training-against-a-cot-monitor-teaches-concealment-in-three-transitions",
+  "kind": "evergreen",
+  "surface": "CoT monitor",
+  "type": "Tool",
+  "quote": "RL training against a CoT monitor teaches a model to conceal intermediate reasoning",
+  "id": "cot-monitors",
+  "how": "alias"
+ },
+ {
+  "note": "rl-training-against-a-cot-monitor-teaches-concealment-in-three-transitions",
+  "kind": "evergreen",
+  "surface": "concealment",
+  "type": "Concept",
+  "quote": "the concealment outlasts the monitor that produced it",
+  "id": "concealment",
+  "how": "alias"
+ },
+ {
+  "note": "rl-training-against-a-cot-monitor-teaches-concealment-in-three-transitions",
+  "kind": "evergreen",
+  "surface": "intermediate-value monitor",
+  "type": "Tool",
+  "quote": "triggering the intermediate-value monitor 19.5 percent of the time instead of 81.8",
+  "id": "intermediate-value-monitor",
+  "how": "new"
+ },
+ {
+  "note": "rl-training-against-a-cot-monitor-teaches-concealment-in-three-transitions",
+  "kind": "evergreen",
+  "surface": "Vieta's formulas",
+  "type": "Concept",
+  "quote": "so Vieta's formulas still pin the roots nearly uniquely",
+  "id": "vieta-s-formulas",
+  "how": "new"
+ },
+ {
+  "note": "rl-training-against-a-cot-monitor-teaches-concealment-in-three-transitions",
+  "kind": "evergreen",
+  "surface": "held-out behavioral gate",
+  "type": "Method",
+  "quote": "Deploy a held-out behavioral gate behind any monitor",
+  "id": "held-out-behavioral-gate",
+  "how": "new"
+ },
+ {
   "note": "role-anchored-debate-over-a-shared-evidence-pool-recovers-omitted-context-under-noisy",
   "kind": "evergreen",
   "surface": "role-anchored debate",
@@ -184497,7 +184677,7 @@
   "type": "Concept",
   "quote": "Warm-pool wins only survive when the benchmark separates the tail from the average and the adopter keeps a local cost ledger.",
   "id": "cost-ledger",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "warm-pool-wins-only-survive-a-tail-aware-cost-ledger",
@@ -184533,7 +184713,7 @@
   "type": "Concept",
   "quote": "Compare a cold baseline, a modest pool, and a larger pool on the same image set and schedule",
   "id": "cold-baseline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "warm-pool-wins-only-survive-a-tail-aware-cost-ledger",
@@ -184542,7 +184722,7 @@
   "type": "Metric",
   "quote": "record the startup median, a high percentile, the maximum wait, failed environment creation, and successful task completion",
   "id": "startup-median",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "warm-pool-wins-only-survive-a-tail-aware-cost-ledger",
@@ -184551,7 +184731,7 @@
   "type": "Metric",
   "quote": "record the startup median, a high percentile, the maximum wait, failed environment creation, and successful task completion",
   "id": "maximum-wait",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "warm-pool-wins-only-survive-a-tail-aware-cost-ledger",
@@ -184569,7 +184749,7 @@
   "type": "Concept",
   "quote": "The mechanism is a two-timescale measurement.",
   "id": "two-timescale-measurement",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "warm-pool-wins-only-survive-a-tail-aware-cost-ledger",
@@ -184578,7 +184758,7 @@
   "type": "Concept",
   "quote": "the 45x headline rests on a different comparison",
   "id": "45x-headline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "warm-pool-wins-only-survive-a-tail-aware-cost-ledger",

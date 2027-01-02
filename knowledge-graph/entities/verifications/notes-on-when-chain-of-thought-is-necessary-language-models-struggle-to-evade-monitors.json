@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-when-chain-of-thought-is-necessary-language-models-struggle-to-evade-monitors",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1174,
+ "completion_tokens": 2447,
+ "reasoning_tokens": 2124,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 43.2,
+ "completion_tokens_all": 2447,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "2.5 Pro",
+   "relation": "measured_by",
+   "target": "recall",
+   "verdict": "supported",
+   "reason": "Quote explicitly compares 2.5 Pro monitor recall."
+  },
+  {
+   "id": 1,
+   "source": "2.0 Flash",
+   "relation": "measured_by",
+   "target": "recall",
+   "verdict": "supported",
+   "reason": "Quote compares 2.0 Flash monitor recall against 2.5 Pro."
+  },
+  {
+   "id": 2,
+   "source": "2.5 Pro",
+   "relation": "contrasts_with",
+   "target": "2.0 Flash",
+   "verdict": "supported",
+   "reason": "Quote sets 2.5 Pro and 2.0 Flash against each other on recall."
+  },
+  {
+   "id": 3,
+   "source": "ART-generated 'Layered Procedure Log'",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "co_mention",
+   "reason": "Accuracy cost is mentioned for actors, not clearly for the log."
+  },
+  {
+   "id": 4,
+   "source": "Gemini 1.5 Flash",
+   "relation": "uses",
+   "target": "factorize_derivative",
+   "verdict": "wrong_type",
+   "reason": "Quote describes fine-tuning on factorize_derivative, not use."
+  },
+  {
+   "id": 5,
+   "source": "unfaithfulness",
+   "relation": "depends_on",
+   "target": "CoT-as-computation",
+   "verdict": "co_mention",
+   "reason": "Quote gives a condition, not a clear dependency."
+  },
+  {
+   "id": 6,
+   "source": "Gaslighting",
+   "relation": "contrasts_with",
+   "target": "2.5 Pro",
+   "verdict": "supported",
+   "reason": "Quote contrasts Gaslighting failure against 2.5 Pro."
+  },
+  {
+   "id": 7,
+   "source": "Gaslighting",
+   "relation": "contrasts_with",
+   "target": "2.0 Flash",
+   "verdict": "supported",
+   "reason": "Quote contrasts Gaslighting success against 2.0 Flash."
+  }
+ ]
+}
