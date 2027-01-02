@@ -130,6 +130,7 @@
 - [[notes-on-rag-security-in-production-mirror-academy|RAG Security in Production | Mirror Academy]]
 - [[notes-on-how-we-test-our-agents-by-committing-fraud|How we test our agents: by committing fraud]]
 - [[notes-on-llm-routers-cut-inference-costs-30-governance-challenges-bureau-of-ai-ai-governance-model|LLM Routers Cut Inference Costs 30%: Governance Challenges - Bureau of AI – AI Governance & Model Risk Management]]
+- [[notes-on-harness-transferability-in-llm-agents-what-transfers-across-what-and-how-should-we|Harness Transferability in LLM Agents: What Transfers, Across What, and How Should We Measure It?]]
 
 ## Notes
 

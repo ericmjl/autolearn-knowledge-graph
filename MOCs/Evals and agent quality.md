@@ -959,6 +959,7 @@
 - [[a-replay-record-with-repeats-makes-a-judge-score-defensible|A replay record with repeats makes a judge score defensible]]
 - [[a-surviving-gain-is-bounded-by-the-evaluated-counterfactual-family|A surviving gain is bounded by the evaluated counterfactual family]]
 - [[verifier-debt-needs-a-re-validation-discipline-not-a-green-pass|Verifier debt needs a re-validation discipline, not a green pass]]
+- [[transferred-harness-gains-count-only-against-a-matched-budget-reference|Transferred-harness gains count only against a matched-budget reference]]
 
 ## Open questions
 

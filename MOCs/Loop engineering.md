@@ -519,6 +519,7 @@
 - [[an-anytime-valid-risk-certificate-gates-operation-while-labels-lag|An anytime-valid risk certificate gates operation while labels lag]]
 - [[warm-pool-wins-only-survive-a-tail-aware-cost-ledger|Warm-pool wins only survive a tail-aware cost ledger]]
 - [[rl-training-against-a-cot-monitor-teaches-concealment-in-three-transitions|RL training against a CoT monitor teaches concealment in three transitions]]
+- [[transferred-harness-gains-count-only-against-a-matched-budget-reference|Transferred-harness gains count only against a matched-budget reference]]
 
 ## Open questions
 
